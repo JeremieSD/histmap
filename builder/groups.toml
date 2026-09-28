@@ -4,65 +4,65 @@
 [[group]]
 id = "settlements"
 name = "Settlements"
-color = "#E8DFC8"
+color = "#EDE3C8"
 roots = ["Q486972", "Q515", "Q3957", "Q532"]  # human settlement, city, town, village
 
 [[group]]
 id = "military"
 name = "Battles & Military"
-color = "#E34234"
+color = "#E0482A"
 roots = ["Q178561", "Q188055", "Q645883"]  # battle, siege, military operation
 
 [[group]]
 id = "buildings"
 name = "Buildings & Monuments"
-color = "#CC8E35"
+color = "#DB9C3E"
 roots = ["Q41176", "Q4989906", "Q57821", "Q23413"]  # building, monument, fortification, castle
 
 [[group]]
 id = "archaeology"
 name = "Archaeological Sites"
-color = "#C8577A"
+color = "#D46A92"
 roots = ["Q839954", "Q109607"]  # archaeological site, ruins
 
 [[group]]
 id = "natural"
 name = "Natural Features"
-color = "#3FA66B"
+color = "#309151"
 roots = ["Q8502", "Q4022", "Q23397", "Q23442", "Q8072", "Q55818"]  # mountain, river, lake, island, volcano, impact crater
 
 [[group]]
 id = "events"
 name = "Events"
-color = "#F2C230"
+color = "#F2CC3A"
 roots = ["Q1190554", "Q3839081", "Q852190"]  # occurrence, disaster, shipwreck
 
 [[group]]
 id = "transport"
 name = "Transport"
-color = "#43B3AE"
+color = "#4CC3BA"
 roots = ["Q55488", "Q1248784", "Q12280", "Q44782", "Q39715"]  # railway station, airport, bridge, port, lighthouse
 
 [[group]]
 id = "religion"
 name = "Religion"
-color = "#4F6FD9"
+color = "#6484EC"
 roots = ["Q1370598", "Q16970", "Q32815", "Q44539", "Q44613"]  # structure of worship, church building, mosque, temple, monastery
 
 [[group]]
 id = "education"
 name = "Education & Science"
-color = "#9B7FD4"
+color = "#CBA8F6"
 roots = ["Q3914", "Q3918", "Q33506", "Q7075", "Q62832"]  # school, university, museum, library, observatory
 
 [[group]]
 id = "space"
 name = "Space Features"
-color = "#B8C4D6"
+color = "#AEBFD3"
 roots = ["Q1348589"]  # lunar crater
 
 [[group]]
 id = "other"
 name = "Other"
-color = "#8C8274"
+color = "#A1927D"
 roots = []
