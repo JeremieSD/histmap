@@ -4,3 +4,6 @@ node_modules/
 *.pmtiles
 !web/public/sample/*.pmtiles
 *.work/
+web/dist/
+web/test-results/
+web/playwright-report/
