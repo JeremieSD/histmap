@@ -1,0 +1,23 @@
+[
+  {
+    "qid": 2,
+    "slug": "earth",
+    "name": "Earth",
+    "count": 40,
+    "file": "earth.pmtiles"
+  },
+  {
+    "qid": 111,
+    "slug": "mars",
+    "name": "Mars",
+    "count": 10,
+    "file": "mars.pmtiles"
+  },
+  {
+    "qid": 405,
+    "slug": "moon",
+    "name": "Moon",
+    "count": 10,
+    "file": "moon.pmtiles"
+  }
+]

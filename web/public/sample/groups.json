@@ -1,0 +1,68 @@
+[
+  {
+    "index": 0,
+    "id": "settlements",
+    "name": "Settlements",
+    "color": "#E8DFC8"
+  },
+  {
+    "index": 1,
+    "id": "military",
+    "name": "Battles & Military",
+    "color": "#E34234"
+  },
+  {
+    "index": 2,
+    "id": "buildings",
+    "name": "Buildings & Monuments",
+    "color": "#CC8E35"
+  },
+  {
+    "index": 3,
+    "id": "archaeology",
+    "name": "Archaeological Sites",
+    "color": "#C8577A"
+  },
+  {
+    "index": 4,
+    "id": "natural",
+    "name": "Natural Features",
+    "color": "#3FA66B"
+  },
+  {
+    "index": 5,
+    "id": "events",
+    "name": "Events",
+    "color": "#F2C230"
+  },
+  {
+    "index": 6,
+    "id": "transport",
+    "name": "Transport",
+    "color": "#43B3AE"
+  },
+  {
+    "index": 7,
+    "id": "religion",
+    "name": "Religion",
+    "color": "#4F6FD9"
+  },
+  {
+    "index": 8,
+    "id": "education",
+    "name": "Education & Science",
+    "color": "#9B7FD4"
+  },
+  {
+    "index": 9,
+    "id": "space",
+    "name": "Space Features",
+    "color": "#B8C4D6"
+  },
+  {
+    "index": 10,
+    "id": "other",
+    "name": "Other",
+    "color": "#8C8274"
+  }
+]
