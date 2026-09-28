@@ -48,7 +48,7 @@ One Git repository `histmap` has two parts.
                       offline (your computer)                         public
  ┌──────────────────────┐   ┌─────────────┐   ┌──────────────────┐   ┌───────────────────┐
  │ latest-all.json.gz   │──▶│ builder     │──▶│ items.parquet    │──▶│ builder tiles     │
- │ (Wikidata, ~140 GB)  │   │ extract     │   │ (~100–200 MB)    │   │ → <globe>.pmtiles │
+ │ (Wikidata, ~155 GB)  │   │ extract     │   │ (~100–200 MB)    │   │ → <globe>.pmtiles │
  └──────────────────────┘   └─────────────┘   └──────────────────┘   └─────────┬─────────┘
                                                                                │ upload
                                          ┌─────────────────────────────────────▼─────────┐
@@ -69,20 +69,21 @@ It runs offline on the developer's computer. It has two subcommands:
 
 ### 2.2 `web` — JavaScript site
 
-Vite, MapLibre GL JS v5 (globe projection), and the `pmtiles` JavaScript library. The build output is static files.
+Vite, MapLibre GL JS v6 (globe projection, available since v5), and the `pmtiles` JavaScript library. The build output is static files.
 
 ### 2.3 Hosting
 
 - Site files: Cloudflare Pages.
-- PMTiles files: Cloudflare R2. R2 supports HTTP range requests and has no download cost. The free tier is 10 GB. The estimated total size of all PMTiles files is 0.3–1 GB.
+- PMTiles files: Cloudflare R2, on a custom domain (not `r2.dev`) for production. R2 supports HTTP range requests and has no download cost. The free tier is 10 GB of storage and 10 million Class B reads for each month (one tile fetch is one read). The estimated total size of all PMTiles files is 0.3–1 GB.
+- R2 CORS policy: allowed methods `GET`, `HEAD`; allowed headers `range`, `if-match`; exposed header `etag`; allowed origin: the site domain (and `http://localhost:5173` for development).
 
 ### 2.4 Requirements on the developer's computer
 
 - Rust (stable) in WSL (Ubuntu). Installed: cargo 1.97.1. The builder is built and run in WSL.
 - The repository stays at `C:\Users\Jerem\Projects\histmap` (`/mnt/c/...` in WSL). To keep builds fast, `CARGO_TARGET_DIR` points into the WSL file system (for example `~/.cache/histmap-target`).
-- The dump and the builder output go into the WSL file system (for example `~/histmap-data/`), because file access through `/mnt/c` is slow. Approximately 150 GB of free disk space is necessary (949 GB is free). The builder reads the dump as a stream and does not unpack it to disk.
+- The dump and the builder output go into the WSL file system (for example `~/histmap-data/`), because file access through `/mnt/c` is slow. The dump is approximately 155 GB (August 2026). Approximately 170 GB of free disk space is necessary (949 GB is free). The builder reads the dump as a stream and does not unpack it to disk.
 - Node.js (v26 is installed on Windows) for the web site.
-- The first `extract` run takes approximately 3–8 hours. A `tiles` run takes minutes.
+- The first `extract` run takes some hours (estimate 2–6 hours with the pre-filter; the gzip decompression on one thread is the limit). A `tiles` run takes minutes.
 
 ## 3. Data extraction (`builder extract`)
 
@@ -90,7 +91,9 @@ Vite, MapLibre GL JS v5 (globe projection), and the `pmtiles` JavaScript library
 
 The Wikidata JSON dump `latest-all.json.gz` from `https://dumps.wikimedia.org/wikidatawiki/entities/`. The file has one JSON entity on each line, in one large JSON array.
 
-The builder decompresses the stream and parses lines in parallel (worker threads).
+The builder decompresses the stream with `flate2` (feature `zlib-ng`). Decompression is on one thread. Worker threads process the lines in parallel.
+
+Fast pre-filter: before the JSON parse, a worker tests each line for the substrings `"P625"` and `"enwiki"` (item candidate) or `"P279"` (class candidate). It parses only lines that pass one of these tests. Other lines are skipped without a parse.
 
 ### 3.2 Item filter
 
@@ -103,7 +106,7 @@ If an item has more than one P625 value, the builder uses the value with "prefer
 
 ### 3.3 Subclass links
 
-In the same pass, the builder collects all "subclass of" (P279) links from all entities (also entities that do not pass the item filter). It keeps them in memory as a graph for type classification (Section 3.6).
+In the same pass, the builder collects all "subclass of" (P279) links from all entities (also entities that do not pass the item filter). It writes them to an edge file (`p279.bin`, pairs of u32). The graph is complete only at the end of the pass. Thus classification (Section 3.6) is a separate stage after the pass (Section 3.7). The graph has approximately 4–5 million edges and uses less than 1 GB of memory.
 
 ### 3.4 Record fields
 
@@ -117,10 +120,13 @@ In the same pass, the builder collects all "subclass of" (P279) links from all e
 | `globe` | u32 | P625 globe QID (Q2 = Earth, Q405 = Moon, Q111 = Mars, …) |
 | `start_year` | i32 or null | Section 3.5 |
 | `end_year` | i32 or null | Section 3.5. Null with a start year means "open" (still exists). |
-| `group` | u8 | Section 3.6 |
+| `p31` | list of u32 | P31 (instance of) QIDs. Only in the stage A parts (Section 3.7). |
+| `group` | u8 | Section 3.6. Only in the final `items.parquet`. |
 | `importance` | u16 | Number of Wikipedia sitelinks (all languages) |
 
-Year numbering: astronomical numbering. Year 0 = 1 BCE, year −489 = 490 BCE. The web site shows BCE/CE labels.
+**Year numbering.** The stored years use astronomical numbering: year 0 = 1 BCE, year −489 = 490 BCE. The web site shows BCE/CE labels.
+
+The Wikidata dump uses historical numbering: 1 BCE is `-0001`, and there is no year 0. Conversion: for a dump year y < 0, stored year = y + 1. For y > 0, stored year = y. Examples: `-0490` → −489, `-0001` → 0, `+0001` → 1.
 
 ### 3.5 Dates
 
@@ -129,9 +135,16 @@ Year numbering: astronomical numbering. Year 0 = 1 BCE, year −489 = 490 BCE. T
 - If the start year came from P585 and there is no end year, the end year is the same as the start year.
 - If there is a start year and no end year (and the start is not from P585), the end year is null ("open").
 - If there is no start year, the item is "undated". An end year alone is ignored.
+- **Rank:** for each date property, use the same rank rule as P625 (Section 3.2): "preferred" first, then the first "normal" value. "Deprecated" values are ignored.
+- **Parse:** the builder reads the year with a regular expression on the time string: `^([+-]\d+)-`. It does not use a date library, because month and day can be `00`.
 - **Precision:** Wikidata time precision 9 (year) or finer gives that year. Precision 8 (decade), 7 (century), and 6 (millennium) give the middle year of that period. Precision coarser than 6 is ignored.
+- **Middle year formula.** Calculate on the historical year h (the dump value, no year 0), with a = |h| and sign = the sign of h. Then convert the result to astronomical numbering (Section 3.4).
+  - Precision 8 (decade): m = floor(a / 10) × 10 + 5.
+  - Precision 7 (century): m = floor((a − 1) / 100) × 100 + 50.
+  - Precision 6 (millennium): m = floor((a − 1) / 1000) × 1000 + 500.
+  - Result: sign × m.
+  - Examples: `+1801` p7 → 1850. `+1800` p7 → 1750 (Wikidata shows this value as "18th century"). `-0450` p7 → historical −450 → astronomical −449. `+1995` p8 → 1995.
 - **Calendar:** the builder uses the year as written in the Wikidata value. It does not convert between Julian and Gregorian calendars (the difference is less than one year in most cases).
-- Dates with "deprecated" rank are ignored.
 
 ### 3.6 Type groups
 
@@ -165,24 +178,42 @@ Classification:
 2. Stop at the first class that is a root of a group. The search depth limit is 10.
 3. If more than one P31 value gives a group, use the group with the smallest search depth. If the depths are equal, use the group that comes first in `groups.toml`.
 4. If no group is found, the group is "Other".
+5. **Globe rule:** "impact crater" and other natural features match both "Natural Features" and "Space Features". On a globe other than Earth, a natural feature goes to "Space Features". On Earth, an item never goes to "Space Features".
 
-### 3.7 Output and restart
+### 3.7 Stages, output, and restart
 
-- The output is `items.parquet`.
-- The builder writes the output in parts (one part for each N million input lines). It writes a small progress file. If the run stops, `extract --resume` continues from the last complete part.
+`extract` has two stages:
+
+- **Stage A — stream pass.** The builder reads the dump. It writes item parts (`items-NNNN.parquet`, with the raw `p31` list and no `group`) and appends P279 edges to `p279.bin`. It writes one part for each N million input lines, and a small progress file. If the run stops, `extract --resume` continues from the last complete part. It also truncates `p279.bin` to the length recorded for that part.
+- **Stage B — classify.** After the pass, the builder loads `p279.bin` as a graph. It classifies each item (Section 3.6) and writes the final `items.parquet` with `group` and without `p31`. Stage B takes minutes. The command `extract --classify-only` runs Stage B again (for example, after a change to `groups.toml`).
 - At the end, the builder writes a report: number of items read, number of items kept, number of items skipped for each reason (bad JSON, bad coordinates, bad dates), and the number of items in each globe and each group.
 
 ## 4. Tile generation (`builder tiles`)
 
 ### 4.1 Output
 
-One PMTiles file for each globe that has items: `earth.pmtiles`, `moon.pmtiles`, `mars.pmtiles`, and so on. The builder also writes `globes.json` with the list of globes, their names, and their item counts.
+One PMTiles file for each globe that has items. The file name is `<slug>.pmtiles`.
+
+**Globe slugs.** The file `builder/globes.toml` maps globe QIDs to slugs and names. Initial entries include Q2 = `earth`, Q405 = `moon`, Q111 = `mars`, Q308 = `mercury`, Q313 = `venus`, Q3123 = `io`, Q3143 = `europa`, Q3169 = `ganymede`, Q3134 = `callisto`, Q2565 = `titan`, Q3303 = `enceladus`, Q339 = `pluto`, Q596 = `ceres`, Q3030 = `vesta`. The QIDs are checked during implementation. A globe QID that is not in the file gets the slug `q<qid>` and the name from its Wikidata label if available, or else `Q<qid>`.
+
+**`globes.json`** — the contract between the builder and the site:
+
+```json
+[
+  { "qid": 2,   "slug": "earth", "name": "Earth", "count": 1400000, "file": "earth.pmtiles" },
+  { "qid": 111, "slug": "mars",  "name": "Mars",  "count": 2100,    "file": "mars.pmtiles" }
+]
+```
+
+The array is sorted by `count`, largest first.
 
 ### 4.2 Tile content
 
+This section and `globes.json` (Section 4.1) are the fixed contract between the builder and the web site.
+
 - Format: Mapbox Vector Tiles (MVT) in PMTiles v3.
 - One layer `items`. Point features.
-- Properties on each feature: `qid`, `title`, `label`, `s` (start year, absent if undated), `e` (end year, absent if open or undated), `g` (group index), `i` (importance), `u` (1 if undated).
+- Properties on each feature: `qid`, `title`, `label` (only when it is different from `title`), `s` (start year, absent if undated), `e` (end year, absent if open or undated), `g` (group index), `i` (importance), `u` (1 if undated).
 - Zoom levels: 0 to 12. At zoom 12, a tile keeps all its items. The site uses overzoom above 12.
 
 ### 4.3 Marker density (thinning)
@@ -206,33 +237,36 @@ Eras:
 - An item belongs to each era that its date range touches. An "open" end continues to the current year.
 - In each tile and each era, the builder keeps the items with the highest importance, up to a limit (initial value: 200 for each era for each tile; the value is a command-line option).
 - An item kept for one era is kept one time only in the tile (no duplicate features).
-- An item kept at zoom z is also kept at all higher zoom levels.
+- An item kept at zoom z is also kept at all higher zoom levels. Items that a tile gets from its parent tile count toward the limit first. Then the builder adds new items until each era reaches the limit.
 
 ### 4.4 Other bodies
 
 The coordinate values for other bodies are used as they are. The builder does not correct for the east/west longitude convention of each body. It writes the coordinates in the same Web Mercator tile scheme as Earth. (The display size of the body does not change the tiles.)
 
+### 4.5 Polar limit (known limit)
+
+Web Mercator tiles stop at latitude ±85.05°. Items nearer to a pole (for example Shackleton crater on the Moon, the Mars polar caps, Antarctic stations) are clamped to ±85.0°. The report counts them. Their markers show at the edge of the tile area, not at the true pole.
+
 ## 5. Web site
 
 ### 5.1 Globe configuration
 
-`web/src/globes.js` lists each globe that the site knows: ID (QID), name, base map (style URL or raster tile URL), attribution, and PMTiles URL. The site reads `globes.json` from the tile host to know which globes have data. A globe with data but no entry in `globes.js` shows with the fallback base map.
+`web/src/globes.js` lists each globe that the site knows, by slug (Section 4.1): QID, name, base map (style URL or raster tile URL), attribution,. The PMTiles URL comes from the `file` field in `globes.json`. The site reads `globes.json` from the tile host to know which globes have data. A globe with data but no entry in `globes.js` shows with the fallback base map.
 
 ### 5.2 Base maps
 
 - **Earth:** OpenFreeMap vector tiles, with a custom histmap style (Section 7).
-- **Moon and Mars:** raster tiles from OpenPlanetaryMap or NASA Trek.
-- **Other bodies:** a USGS global mosaic if one is available as tiles.
+- **Moon, Mars, and other bodies:** raster PMTiles that we make from USGS public-domain global mosaics (for example Moon LRO WAC, Mars MOLA/Viking). We host them on R2 with the marker tiles. Reason: NASA Trek WMTS uses an equirectangular projection, which MapLibre cannot use, and OpenPlanetaryMap gives no usage terms and looks for a new host (February 2026). A small script (outside the Rust builder, for example with GDAL) makes these raster PMTiles one time. The script and the source URLs are recorded in the repository.
 - **Fallback:** a plain dark sphere with a latitude/longitude grid.
 
-The exact tile URLs and their usage terms are checked during implementation. Each base map shows its attribution.
+Each base map shows its attribution.
 
 ### 5.3 Layout
 
 - The globe fills the screen.
 - Top left: globe menu.
 - Left panel: type group checkboxes (with colours) and the checkbox "Show undated items". On narrow screens, the panel folds into a button.
-- Bottom: time slider with two handles. Range: 3000 BCE to the current year. The scale is not linear. Recent centuries get more space.
+- Bottom: time slider with two handles. Range: 3000 BCE to the current year. The scale is not linear. Recent centuries get more space. The left handle at its minimum (3000 BCE) means "no lower limit", so items before 3000 BCE also show.
 - Right panel: info panel for the selected marker.
 
 ### 5.4 Markers and filters
@@ -240,8 +274,19 @@ The exact tile URLs and their usage terms are checked during implementation. Eac
 - Circle markers in the group colour. The radius increases with importance.
 - Labels show at higher zoom levels.
 - The filters are MapLibre filter expressions on the tile properties:
-  - Group: `g` is in the set of selected groups.
-  - Time: `(u = 1 and undated is on) or (s <= to and (e is absent or e >= from))`.
+  - Group: `["in", ["get", "g"], ["literal", selectedGroups]]`.
+  - Time: the expression below. The `has` guards are necessary. Without them, a comparison on an absent property gives a runtime type error and the feature disappears silently (MapLibre issue #7856).
+
+    ```js
+    ["any",
+      ["all", undatedOn, ["==", ["get", "u"], 1]],
+      ["all",
+        ["has", "s"],
+        ["<=", ["get", "s"], to],
+        ["any", ["!", ["has", "e"]], [">=", ["get", "e"], from]]]]
+    ```
+
+    `undatedOn` is the literal `true` or `false`. When the left handle is at its minimum, `from` is −1000000.
 - A filter change does not download new data.
 - Default values: all groups selected, "Show undated items" on, time range 3000 BCE to the current year. When the user moves the slider, "Show undated items" does not change.
 
@@ -254,7 +299,7 @@ The URL hash keeps: globe, latitude, longitude, zoom, time range, selected group
 When the user clicks a marker:
 
 1. The panel shows the label, the dates (with BCE/CE), and the group, from the tile data.
-2. The browser requests `https://en.wikipedia.org/api/rest_v1/page/summary/<title>`. When the answer arrives, the panel shows the summary text and the image.
+2. The browser requests `https://en.wikipedia.org/api/rest_v1/page/summary/<title>`. The title has spaces changed to underscores and is encoded with `encodeURIComponent`. When the answer arrives, the panel shows `extract` (summary text) and `thumbnail` (image), and uses `content_urls.desktop.page` for the link.
 3. A link opens the full article in a new tab.
 
 If the API request fails, the panel keeps the data from step 1 and the link.
@@ -267,6 +312,7 @@ If the API request fails, the panel keeps the data from step 1 and the link.
 |---|---|
 | A line is not valid JSON | Skip the line. Count it. Continue. |
 | Latitude not in −90…90 or longitude not in −180…360 | Skip the item. Count it. (Longitude 180…360 is changed to −180…180.) |
+| Latitude beyond ±85.0° | Clamp to ±85.0°. Count it (Section 4.5). |
 | A date cannot be parsed | Ignore that date value. Count it. |
 | A P31 class is not in the P279 graph | Group "Other". |
 | The run stops | `extract --resume` continues from the last complete part. |
@@ -299,12 +345,12 @@ The site looks like an old astronomer's atlas, but it stays modern and clean. Th
 
 ### 8.1 Rust
 
-- Unit tests: date parsing (all precisions, BCE, deprecated rank), coordinate selection and validation, type-group classification (depth, ties, cycles in the P279 graph), era assignment, and tile thinning.
-- Integration test: a small sample dump `builder/tests/fixtures/sample-dump.json` (approximately 50 real Wikidata items, including Moon and Mars items and BCE dates). The test runs `extract` and `tiles` and checks the PMTiles content.
+- Unit tests: date parsing (all precisions, BCE, deprecated rank, month/day `00`), year conversion (`-0490` → −489, `-0001` → 0, `+0001` → 1), the middle year examples in Section 3.5, coordinate selection, validation and polar clamp, type-group classification (depth, ties, cycles in the P279 graph, the globe rule), era assignment, and tile thinning (parent items count first).
+- Integration test: a small sample dump `builder/tests/fixtures/sample-dump.json` (approximately 50 real Wikidata items, including Moon and Mars items and BCE dates). The test runs `extract` (Stage A, Stage B, and `--resume` after a stop) and `tiles`, and checks the PMTiles content and `globes.json`.
 
 ### 8.2 JavaScript
 
-- Unit tests (Vitest): filter expressions, slider scale, URL state parse and write.
+- Unit tests (Vitest): filter expressions (including features with no `s` or no `e`, and the slider minimum), slider scale, URL state parse and write, and the title encoding for the summary API.
 - One end-to-end test (Playwright): open the site with the sample tiles, change the globe, move the slider, click a marker, and check the info panel.
 
 ## 9. Repository layout
@@ -314,15 +360,25 @@ histmap/
   builder/                  Rust workspace
     src/
     groups.toml
+    globes.toml
     tests/fixtures/sample-dump.json
   web/                      Vite + MapLibre site
     src/globes.js
+  scripts/basemaps/         One-time scripts for planetary raster PMTiles
   docs/superpowers/specs/
 ```
 
-## 10. Licences and attribution
+## 10. Implementation plans
+
+The work is split into three plans. Sections 4.1 and 4.2 are the fixed contract between Plan A and Plan B.
+
+- **Plan A — builder:** `extract` (Stage A, Stage B, resume), `tiles`, `groups.toml`, `globes.toml`, test fixtures, and the report.
+- **Plan B — web site:** Vite, globe, globe menu, filters, slider, URL state, info panel, error messages, and Playwright test. Plan B uses the sample tiles from the Plan A integration test.
+- **Plan C — visual style and base maps:** Section 7 and the planetary raster PMTiles (Section 5.2). It can start after Plan B.
+
+## 11. Licences and attribution
 
 - Wikidata data is CC0.
 - Wikipedia summaries and images have their own licences. The info panel shows the source link.
-- OpenFreeMap data is © OpenStreetMap contributors (ODbL). Planetary base maps show their sources.
+- OpenFreeMap data is © OpenStreetMap contributors (ODbL). USGS planetary mosaics are public domain; each base map shows its source.
 - The site has an "About" link with all attributions.
