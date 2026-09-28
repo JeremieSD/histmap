@@ -1,0 +1,15 @@
+{
+  "moon":      { "file": "Lunar_LRO_LROC-WAC_Mosaic_global_100m_June2013.tif", "attribution": "Moon: NASA/GSFC/ASU LRO LROC WAC, USGS Astrogeology (public domain)" },
+  "mars":      { "file": "Mars_Viking_ClrMosaic_global_925m.tif", "attribution": "Mars: NASA Viking, USGS Astrogeology (public domain)" },
+  "mercury":   { "file": "Mercury_MESSENGER_MDIS_Basemap_EnhancedColor_Mosaic_Global_665m.tif", "attribution": "Mercury: NASA/JHUAPL/CIW MESSENGER MDIS, USGS Astrogeology (public domain)" },
+  "venus":     { "file": "Venus_Magellan_C3-MDIR_Global_Mosaic_2025m.tif", "attribution": "Venus: NASA Magellan, USGS Astrogeology (public domain)" },
+  "io":        { "file": "Io_GalileoSSI-Voyager_Global_Mosaic_ClrMerge_1km.tif", "attribution": "Io: NASA Galileo SSI and Voyager, USGS Astrogeology (public domain)" },
+  "europa":    { "file": "Europa_Voyager_GalileoSSI_global_mosaic_500m.tif", "attribution": "Europa: NASA Voyager and Galileo SSI, USGS Astrogeology (public domain)" },
+  "ganymede":  { "file": "Ganymede_Voyager_GalileoSSI_global_mosaic_1km.tif", "attribution": "Ganymede: NASA Voyager and Galileo SSI, USGS Astrogeology (public domain)" },
+  "callisto":  { "file": "Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif", "attribution": "Callisto: NASA Voyager and Galileo SSI, USGS Astrogeology (public domain)" },
+  "titan":     { "file": "Titan_ISS_P19658_Mosaic_Global_4km.tif", "attribution": "Titan: NASA/JPL/SSI Cassini ISS, USGS Astrogeology (public domain)" },
+  "enceladus": { "file": "Enceladus_Cassini_ISS_Global_Mosaic_100m_HPF.tif", "attribution": "Enceladus: NASA/JPL/SSI Cassini ISS, USGS Astrogeology (public domain)" },
+  "pluto":     { "file": "Pluto_NewHorizons_Global_Mosaic_300m_Jul2017_8bit.tif", "attribution": "Pluto: NASA/JHUAPL/SwRI New Horizons, USGS Astrogeology (public domain)" },
+  "ceres":     { "file": "Ceres_Dawn_FC_DLR_global_20ppd_Oct2015.tif", "attribution": "Ceres: NASA/JPL/DLR Dawn FC, USGS Astrogeology (public domain)" },
+  "vesta":     { "file": "Vesta_Dawn_FC_HAMO_Mosaic_Global_74ppd.tif", "attribution": "Vesta: NASA/JPL/DLR Dawn FC, USGS Astrogeology (public domain)" }
+}
