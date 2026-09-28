@@ -1,0 +1,95 @@
+import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
+import { describe, expect, it } from 'vitest';
+import { baseStyle, fallbackStyle, graticule } from '../../src/basemap.js';
+import { mergeGlobes } from '../../src/globes.js';
+import { CIRCLE_LAYER, LABEL_LAYER, SOURCE_ID, colorExpression, withItems } from '../../src/items-layer.js';
+
+const ENTRIES = [
+  { qid: 2, slug: 'earth', name: 'Earth', count: 40, file: 'earth.pmtiles' },
+  { qid: 111, slug: 'mars', name: 'Mars', count: 10, file: 'mars.pmtiles' },
+];
+const CONFIG = { earth: { basemap: { kind: 'style', url: 'https://example.test/style.json' } } };
+const GROUPS = [
+  { index: 0, id: 'settlements', name: 'Settlements', color: '#E8DFC8' },
+  { index: 1, id: 'military', name: 'Battles & Military', color: '#E34234' },
+];
+
+describe('mergeGlobes', () => {
+  it('keeps the order of globes.json and makes absolute URLs', () => {
+    const g = mergeGlobes(ENTRIES, 'http://site.test/app/index.html', CONFIG, './sample/');
+    expect(g.map((x) => x.slug)).toEqual(['earth', 'mars']);
+    expect(g[0].url).toBe('http://site.test/app/sample/earth.pmtiles');
+    expect(g[0].basemap).toEqual(CONFIG.earth.basemap);
+    expect(g[1].basemap).toEqual({ kind: 'fallback' });
+  });
+
+  it('accepts an absolute data base', () => {
+    const g = mergeGlobes(ENTRIES, 'http://site.test/', CONFIG, 'https://tiles.test/v1/');
+    expect(g[1].url).toBe('https://tiles.test/v1/mars.pmtiles');
+  });
+
+  it('always has Earth, even without data', () => {
+    const g = mergeGlobes([], 'http://site.test/', CONFIG, './sample/');
+    expect(g).toEqual([{ slug: 'earth', name: 'Earth', qid: 2, count: 0, url: null, basemap: CONFIG.earth.basemap }]);
+  });
+
+  it('style url "none" means fallback', () => {
+    const g = mergeGlobes(ENTRIES, 'http://site.test/', { earth: { basemap: { kind: 'style', url: 'none' } } }, './');
+    expect(g[0].basemap).toEqual({ kind: 'fallback' });
+  });
+});
+
+describe('fallback base map', () => {
+  it('is a valid globe style', () => {
+    const s = fallbackStyle();
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.projection).toEqual({ type: 'globe' });
+  });
+
+  it('has meridians and parallels', () => {
+    const g = graticule(30);
+    const lines = g.features.map((f) => f.geometry.coordinates);
+    expect(lines.length).toBe(12 + 5); // meridians -180..150, parallels -60..60
+    expect(lines.every((c) => c.length >= 2)).toBe(true);
+  });
+});
+
+describe('baseStyle', () => {
+  const earth = { slug: 'earth', basemap: { kind: 'style', url: 'https://example.test/style.json' } };
+
+  it('loads a configured style and sets the globe projection', async () => {
+    const fetchOk = async () => ({ ok: true, json: async () => ({ version: 8, sources: {}, layers: [] }) });
+    const r = await baseStyle(earth, fetchOk);
+    expect(r.usedFallback).toBe(false);
+    expect(r.style.projection).toEqual({ type: 'globe' });
+  });
+
+  it('uses the fallback when the style fails', async () => {
+    const fetch404 = async () => ({ ok: false, status: 404, json: async () => ({}) });
+    const fetchThrows = async () => { throw new Error('offline'); };
+    expect((await baseStyle(earth, fetch404)).usedFallback).toBe(true);
+    expect((await baseStyle(earth, fetchThrows)).usedFallback).toBe(true);
+    const r = await baseStyle({ slug: 'mars', basemap: { kind: 'fallback' } }, fetchThrows);
+    expect(r.usedFallback).toBe(false);
+    expect(r.style.layers[0].id).toBe('background');
+  });
+});
+
+describe('withItems', () => {
+  it('adds the source and two layers with the filter, and stays valid', () => {
+    const filter = ['in', ['get', 'g'], ['literal', [0, 1]]];
+    const base = fallbackStyle();
+    const s = withItems(base, 'http://site.test/sample/earth.pmtiles', GROUPS, filter);
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.sources[SOURCE_ID]).toEqual({ type: 'vector', url: 'pmtiles://http://site.test/sample/earth.pmtiles' });
+    const ids = s.layers.map((l) => l.id);
+    expect(ids.slice(-2)).toEqual([CIRCLE_LAYER, LABEL_LAYER]);
+    expect(s.layers.at(-2).filter).toEqual(filter);
+    expect(s.layers.at(-1).filter).toEqual(filter);
+    expect(base.sources[SOURCE_ID]).toBeUndefined(); // input not changed
+  });
+
+  it('colours by group index', () => {
+    expect(colorExpression(GROUPS)).toEqual(['match', ['get', 'g'], 0, '#E8DFC8', 1, '#E34234', '#888888']);
+  });
+});
