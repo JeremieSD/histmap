@@ -91,7 +91,7 @@ Vite, MapLibre GL JS v6 (globe projection, available since v5), and the `pmtiles
 
 The Wikidata JSON dump `latest-all.json.gz` from `https://dumps.wikimedia.org/wikidatawiki/entities/`. The file has one JSON entity on each line, in one large JSON array.
 
-The builder decompresses the stream with `flate2` (feature `zlib-ng`). Decompression is on one thread. Worker threads process the lines in parallel.
+The builder decompresses the stream with `flate2` (feature `zlib-rs`, a fast pure-Rust backend that needs no CMake). Decompression is on one thread. Worker threads process the lines in parallel.
 
 Fast pre-filter: before the JSON parse, a worker tests each line for the substrings `"P625"` and `"enwiki"` (item candidate) or `"P279"` (class candidate). It parses only lines that pass one of these tests. Other lines are skipped without a parse.
 
@@ -205,7 +205,9 @@ One PMTiles file for each globe that has items. The file name is `<slug>.pmtiles
 ]
 ```
 
-The array is sorted by `count`, largest first.
+The array is sorted by `count`, largest first. If two counts are equal, the smaller QID comes first.
+
+**`groups.json`** — also written by `builder tiles`. It gives the meaning of the tile property `g`: `[{ "index": 0, "id": "settlements", "name": "Settlements", "color": "#E8DFC8" }, …]`, in the order of `groups.toml`.
 
 ### 4.2 Tile content
 
@@ -346,7 +348,8 @@ The site looks like an old astronomer's atlas, but it stays modern and clean. Th
 ### 8.1 Rust
 
 - Unit tests: date parsing (all precisions, BCE, deprecated rank, month/day `00`), year conversion (`-0490` → −489, `-0001` → 0, `+0001` → 1), the middle year examples in Section 3.5, coordinate selection, validation and polar clamp, type-group classification (depth, ties, cycles in the P279 graph, the globe rule), era assignment, and tile thinning (parent items count first).
-- Integration test: a small sample dump `builder/tests/fixtures/sample-dump.json` (approximately 50 real Wikidata items, including Moon and Mars items and BCE dates). The test runs `extract` (Stage A, Stage B, and `--resume` after a stop) and `tiles`, and checks the PMTiles content and `globes.json`.
+- Integration tests on a synthetic dump that the tests generate (13 entities in the exact dump format, with known expected results). The tests run `extract` (Stage A, Stage B, and `--resume` after a stop) and `tiles`, and check the PMTiles content, `globes.json`, and `groups.json`.
+- Smoke test on a real sample dump `builder/tests/fixtures/sample-dump.json` (approximately 60 real Wikidata items, trimmed, including Moon and Mars items and BCE dates), made by `scripts/make-sample-fixture.mjs`.
 
 ### 8.2 JavaScript
 
