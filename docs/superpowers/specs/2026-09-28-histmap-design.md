@@ -78,9 +78,10 @@ Vite, MapLibre GL JS v5 (globe projection), and the `pmtiles` JavaScript library
 
 ### 2.4 Requirements on the developer's computer
 
-- Rust (stable). Rust is not installed now. Installation is the first task.
-- Node.js (v26 is installed).
-- Approximately 150 GB of free disk space for the dump. The builder reads the dump as a stream and does not unpack it to disk.
+- Rust (stable) in WSL (Ubuntu). Installed: cargo 1.97.1. The builder is built and run in WSL.
+- The repository stays at `C:\Users\Jerem\Projects\histmap` (`/mnt/c/...` in WSL). To keep builds fast, `CARGO_TARGET_DIR` points into the WSL file system (for example `~/.cache/histmap-target`).
+- The dump and the builder output go into the WSL file system (for example `~/histmap-data/`), because file access through `/mnt/c` is slow. Approximately 150 GB of free disk space is necessary (949 GB is free). The builder reads the dump as a stream and does not unpack it to disk.
+- Node.js (v26 is installed on Windows) for the web site.
 - The first `extract` run takes approximately 3–8 hours. A `tiles` run takes minutes.
 
 ## 3. Data extraction (`builder extract`)
