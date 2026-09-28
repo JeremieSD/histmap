@@ -132,3 +132,20 @@ fn part_file_is_refused() {
     .to_string();
     assert!(err.contains("group"), "{err}");
 }
+
+#[test]
+fn bad_max_zoom_is_refused() {
+    let (dir, _out) = build();
+    let err = tiles::run(&TilesOptions {
+        items: dir.path().join("items.parquet"),
+        out_dir: dir.path().join("t23"),
+        groups: manifest("groups.toml"),
+        globes: manifest("globes.toml"),
+        max_zoom: 23,
+        limit: 200,
+        current_year: 2026,
+    })
+    .unwrap_err()
+    .to_string();
+    assert!(err.contains("max-zoom"), "{err}");
+}

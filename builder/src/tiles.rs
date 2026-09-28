@@ -156,7 +156,13 @@ fn write_globe(items: &[Item], path: &Path, slug: &str, o: &TilesOptions) -> Res
     Ok(())
 }
 
+/// Highest accepted `--max-zoom` (web maps do not use more; tile math is exact up to here).
+pub const MAX_ZOOM_LIMIT: u8 = 22;
+
 pub fn run(o: &TilesOptions) -> Result<Vec<GlobeEntry>> {
+    if o.max_zoom > MAX_ZOOM_LIMIT {
+        bail!("--max-zoom must be 0..={MAX_ZOOM_LIMIT} (got {})", o.max_zoom);
+    }
     let items = store::read_items(&o.items)?;
     if items.iter().any(|i| i.group.is_none()) {
         bail!("{} is not a final items file (it has no group column)", o.items.display());

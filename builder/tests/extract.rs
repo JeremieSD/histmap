@@ -137,3 +137,31 @@ fn bad_part_lines_is_refused() {
     o.part_lines = 0;
     assert!(extract::run(&o).is_err());
 }
+
+#[test]
+fn resume_after_crash_removes_leftovers() {
+    use std::io::Write;
+    let dir = tempfile::tempdir().unwrap();
+    let dump = write_synthetic_dump(dir.path());
+    let full_out = dir.path().join("full.parquet");
+    let Outcome::Done(full_report) = extract::run(&options(&dump, &full_out)).unwrap() else { panic!() };
+
+    let out = dir.path().join("items.parquet");
+    let mut o = options(&dump, &out);
+    o.stop_after_parts = Some(2);
+    assert_eq!(extract::run(&o).unwrap(), Outcome::Stopped { parts: 2 });
+
+    // Simulate a kill after more work was written but before progress.json was saved.
+    let work = extract::work_dir(&out);
+    let mut edges = std::fs::OpenOptions::new().append(true).open(work.join("p279.bin")).unwrap();
+    edges.write_all(&[1, 2, 3, 4, 5]).unwrap();
+    std::fs::copy(work.join("items-0000.parquet"), work.join("items-0002.parquet")).unwrap();
+    std::fs::write(work.join("items-0003.parquet.tmp"), b"partial").unwrap();
+
+    o.stop_after_parts = None;
+    o.resume = true;
+    let Outcome::Done(report) = extract::run(&o).unwrap() else { panic!() };
+    assert_eq!(report, full_report);
+    assert_eq!(store::read_items(&out).unwrap(), store::read_items(&full_out).unwrap());
+    assert!(!work.join("items-0003.parquet.tmp").exists());
+}
