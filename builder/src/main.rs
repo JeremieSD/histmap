@@ -3,7 +3,9 @@ use std::path::PathBuf;
 use anyhow::{Result, bail};
 use clap::{Parser, Subcommand};
 
+use builder::eras::current_year;
 use builder::extract::{self, ExtractOptions, Outcome};
+use builder::tiles::{self, TilesOptions};
 
 #[derive(Parser)]
 #[command(name = "builder", about = "histmap data builder")]
@@ -36,6 +38,26 @@ enum Cmd {
         #[arg(long, hide = true)]
         stop_after_parts: Option<u32>,
     },
+    /// Write one PMTiles file per globe, globes.json and groups.json (spec section 4).
+    Tiles {
+        #[arg(long)]
+        items: PathBuf,
+        /// Output directory.
+        #[arg(long)]
+        out: PathBuf,
+        #[arg(long, default_value = "groups.toml")]
+        groups: PathBuf,
+        #[arg(long, default_value = "globes.toml")]
+        globes: PathBuf,
+        #[arg(long, default_value_t = 12)]
+        max_zoom: u8,
+        /// Items for each era for each tile below max zoom.
+        #[arg(long, default_value_t = 200)]
+        limit: u32,
+        /// Year used for "open" end dates. Default: the current year.
+        #[arg(long)]
+        current_year: Option<i32>,
+    },
 }
 
 fn main() -> Result<()> {
@@ -58,6 +80,18 @@ fn main() -> Result<()> {
                 Outcome::Stopped { parts } => eprintln!("stopped after part {parts}; run again with --resume"),
                 Outcome::Done(report) => println!("{}", serde_json::to_string_pretty(&report)?),
             }
+        }
+        Cmd::Tiles { items, out, groups, globes, max_zoom, limit, current_year: year } => {
+            let entries = tiles::run(&TilesOptions {
+                items,
+                out_dir: out,
+                groups,
+                globes,
+                max_zoom,
+                limit,
+                current_year: year.unwrap_or_else(current_year),
+            })?;
+            println!("{}", serde_json::to_string_pretty(&entries)?);
         }
     }
     Ok(())

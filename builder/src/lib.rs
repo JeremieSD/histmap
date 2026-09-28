@@ -11,3 +11,4 @@ pub mod project;
 pub mod store;
 pub mod testutil;
 pub mod thin;
+pub mod tiles;
