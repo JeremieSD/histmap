@@ -3,6 +3,7 @@ node_modules/
 *.parquet
 *.pmtiles
 !web/public/sample/*.pmtiles
+!web/public/sample/basemaps/*.pmtiles
 *.work/
 web/dist/
 web/test-results/
