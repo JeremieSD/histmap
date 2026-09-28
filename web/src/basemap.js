@@ -29,10 +29,10 @@ export function fallbackStyle() {
   };
 }
 
-export async function baseStyle(globe, fetchFn = fetch) {
+export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000) {
   if (globe.basemap.kind !== 'style') return { style: fallbackStyle(), usedFallback: false };
   try {
-    const res = await fetchFn(globe.basemap.url);
+    const res = await fetchFn(globe.basemap.url, { signal: AbortSignal.timeout(timeoutMs) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const style = await res.json();
     return { style: { ...style, projection: { type: 'globe' } }, usedFallback: false };

@@ -15,6 +15,7 @@ import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildGlobeMenu, buildGroupList,
   clearMessage, openPanel, showMessage, showSummary,
 } from './ui.js';
+import { perFrame, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -31,9 +32,11 @@ async function getJson(path) {
 async function start() {
   let entries = [];
   let groups = [];
+  let dataFailed = false;
   try {
     [entries, groups] = await Promise.all([getJson('globes.json'), getJson('groups.json')]);
   } catch {
+    dataFailed = true;
     showMessage('Marker data is not available now.');
   }
   const globes = mergeGlobes(entries, document.baseURI, GLOBE_CONFIG);
@@ -50,17 +53,19 @@ async function start() {
   const debug = { map, state, globes, ready: false };
   window.histmap = debug;
 
-  const writeHash = () => {
+  // Browsers limit replaceState calls (Safari: 100 in 30 s), so the hash is written at most every 200 ms.
+  const writeHash = trailing(() => {
     const c = map.getCenter();
     Object.assign(state, { lat: c.lat, lon: c.lng, z: map.getZoom() });
     history.replaceState(null, '', formatHash(state));
-  };
+  }, 200);
 
-  const applyFilter = () => {
+  // Each setFilter reloads all tiles of the source, so filters change at most once per frame.
+  const applyFilter = perFrame(() => {
     const f = itemsFilter(state);
     for (const id of [CIRCLE_LAYER, LABEL_LAYER]) if (map.getLayer(id)) map.setFilter(id, f);
     writeHash();
-  };
+  });
 
   let generation = 0;
   async function showGlobe(slug) {
@@ -73,12 +78,12 @@ async function start() {
     let message = null;
     if (globe.url) {
       try {
-        let p = protocol.get(globe.url);
-        if (!p) {
-          p = new PMTiles(globe.url);
+        // pmtiles caches a failed header request, so an archive is added only after it loads.
+        if (!protocol.get(globe.url)) {
+          const p = new PMTiles(globe.url);
+          await p.getHeader();
           protocol.add(p);
         }
-        await p.getHeader();
         full = withItems(style, globe.url, groups, itemsFilter(state));
       } catch {
         message = `Markers for ${globe.name} are not available now.`;
@@ -86,7 +91,7 @@ async function start() {
     }
     if (my !== generation) return; // a newer globe change started
     if (message) showMessage(message);
-    else clearMessage();
+    else if (!dataFailed) clearMessage();
     map.setStyle(full, { diff: false });
     map.once('idle', () => {
       if (my === generation) debug.ready = true;

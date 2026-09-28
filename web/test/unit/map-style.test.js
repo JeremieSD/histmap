@@ -93,3 +93,14 @@ describe('withItems', () => {
     expect(colorExpression(GROUPS)).toEqual(['match', ['get', 'g'], 0, '#E8DFC8', 1, '#E34234', '#888888']);
   });
 });
+
+describe('baseStyle timeout', () => {
+  it('gives up on a hanging style request', async () => {
+    const earth = { slug: 'earth', basemap: { kind: 'style', url: 'https://example.test/style.json' } };
+    const hanging = (url, options) => new Promise((_, reject) => {
+      options?.signal?.addEventListener('abort', () => reject(options.signal.reason));
+    });
+    const r = await baseStyle(earth, hanging, 20);
+    expect(r.usedFallback).toBe(true);
+  }, 1000);
+});

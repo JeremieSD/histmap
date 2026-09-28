@@ -112,3 +112,25 @@ test('bad hash values are ignored', async ({ page }) => {
   await expect(page.locator('#globe')).toHaveValue('earth');
   await expect(page.locator('#from-label')).toHaveText('3000 BCE');
 });
+
+test('a globe that failed can load later', async ({ page }) => {
+  let block = true;
+  await page.route('**/mars.pmtiles', (r) => (block ? r.abort() : r.fallback()));
+  await open(page);
+  await page.locator('#globe').selectOption('mars');
+  await waitReady(page);
+  await expect(page.locator('#message')).toHaveText('Markers for Mars are not available now.');
+  block = false;
+  await page.locator('#globe').selectOption('earth');
+  await waitReady(page);
+  await page.locator('#globe').selectOption('mars');
+  await waitReady(page);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(await page.evaluate(() => window.histmap.map.getSource('items')?.url)).toContain('mars.pmtiles');
+});
+
+test('missing marker data keeps its message', async ({ page }) => {
+  await page.route('**/globes.json', (r) => r.abort());
+  await open(page);
+  await expect(page.locator('#message')).toHaveText('Marker data is not available now.');
+});
