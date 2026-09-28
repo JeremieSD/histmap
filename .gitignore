@@ -1,0 +1,5 @@
+/builder/target/
+node_modules/
+*.parquet
+*.pmtiles
+*.work/
