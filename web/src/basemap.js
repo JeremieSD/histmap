@@ -1,5 +1,7 @@
-// Base maps: a configured style, or the fallback dark sphere with a grid (spec 5.2).
+// Base maps: atlas Earth style, raster planet maps, a configured style, or the fallback grid (spec 5.2).
 import { GLYPHS_URL } from './config.js';
+import { atlasEarthStyle } from './earth-style.js';
+import { SKY, TOKENS } from './tokens.js';
 
 export function graticule(step = 30) {
   const features = [];
@@ -21,21 +23,60 @@ export function fallbackStyle() {
     version: 8,
     glyphs: GLYPHS_URL,
     projection: { type: 'globe' },
+    sky: SKY,
     sources: { graticule: { type: 'geojson', data: graticule() } },
     layers: [
-      { id: 'background', type: 'background', paint: { 'background-color': '#2b2b2b' } },
-      { id: 'graticule', type: 'line', source: 'graticule', paint: { 'line-color': '#5a5a5a', 'line-width': 0.6 } },
+      { id: 'background', type: 'background', paint: { 'background-color': TOKENS.lapis } },
+      { id: 'graticule', type: 'line', source: 'graticule', paint: { 'line-color': TOKENS.gilt, 'line-width': 0.5, 'line-opacity': 0.35 } },
     ],
   };
 }
 
-export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000) {
-  if (globe.basemap.kind !== 'style') return { style: fallbackStyle(), usedFallback: false };
+const WORLD = {
+  type: 'Feature',
+  properties: {},
+  geometry: { type: 'Polygon', coordinates: [[[-180, -85.06], [180, -85.06], [180, 85.06], [-180, 85.06], [-180, -85.06]]] },
+};
+
+/** USGS mosaic with less saturation and a warm tint, to match the Earth style (spec 7). */
+export function rasterStyle(url, attribution) {
+  return {
+    version: 8,
+    glyphs: GLYPHS_URL,
+    projection: { type: 'globe' },
+    sky: SKY,
+    sources: {
+      basemap: { type: 'raster', url: `pmtiles://${url}`, tileSize: 256, attribution },
+      tint: { type: 'geojson', data: WORLD },
+    },
+    layers: [
+      { id: 'background', type: 'background', paint: { 'background-color': TOKENS.lapis } },
+      {
+        id: 'basemap', type: 'raster', source: 'basemap',
+        paint: { 'raster-saturation': -0.35, 'raster-contrast': 0.08, 'raster-brightness-max': 0.9 },
+      },
+      { id: 'tint', type: 'fill', source: 'tint', paint: { 'fill-color': TOKENS.gilt, 'fill-opacity': 0.08 } },
+    ],
+  };
+}
+
+export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000, ensureArchive = async () => {}) {
+  const b = globe.basemap;
+  if (b.kind === 'atlas') return { style: atlasEarthStyle(), usedFallback: false };
+  if (b.kind === 'raster') {
+    try {
+      await ensureArchive(b.url);
+      return { style: rasterStyle(b.url, b.attribution), usedFallback: false };
+    } catch {
+      return { style: fallbackStyle(), usedFallback: true };
+    }
+  }
+  if (b.kind !== 'style') return { style: fallbackStyle(), usedFallback: false };
   try {
-    const res = await fetchFn(globe.basemap.url, { signal: AbortSignal.timeout(timeoutMs) });
+    const res = await fetchFn(b.url, { signal: AbortSignal.timeout(timeoutMs) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const style = await res.json();
-    return { style: { ...style, projection: { type: 'globe' } }, usedFallback: false };
+    return { style: { ...style, projection: { type: 'globe' }, sky: SKY }, usedFallback: false };
   } catch {
     return { style: fallbackStyle(), usedFallback: true };
   }

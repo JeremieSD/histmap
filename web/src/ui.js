@@ -1,5 +1,5 @@
 // DOM controls and the info panel. No map code here.
-import { SLIDER_MAX, normalizeRange, posOf, yearAt } from './timescale.js';
+import { SLIDER_MAX, eraTicks, normalizeRange, posOf, yearAt } from './timescale.js';
 import { formatYear } from './years.js';
 
 const $ = (id) => document.getElementById(id);
@@ -105,4 +105,15 @@ export function bindPanelClose() {
   $('info-close').addEventListener('click', () => {
     $('info').hidden = true;
   });
+}
+
+export function buildEraTicks() {
+  const box = $('ticks');
+  box.replaceChildren(...eraTicks().map((t) => {
+    const el = document.createElement('span');
+    el.className = 'tick';
+    el.style.left = `${(t.pos / SLIDER_MAX) * 100}%`;
+    el.textContent = t.label;
+    return el;
+  }));
 }

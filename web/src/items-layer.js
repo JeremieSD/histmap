@@ -1,4 +1,6 @@
 // Marker source and layers (spec 5.4). Plain styling; Plan C changes the look.
+import { TOKENS } from './tokens.js';
+
 export const SOURCE_ID = 'items';
 export const CIRCLE_LAYER = 'items-circles';
 export const LABEL_LAYER = 'items-labels';
@@ -24,8 +26,8 @@ export function withItems(style, pmtilesUrl, groups, filter) {
         0, ['interpolate', ['linear'], ['get', 'i'], 0, 1.5, 50, 4],
         10, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
       ],
-      'circle-stroke-width': 0.5,
-      'circle-stroke-color': '#000000',
+      'circle-stroke-width': 0.8,
+      'circle-stroke-color': TOKENS.space,
     },
   };
   const labels = {
@@ -37,13 +39,13 @@ export function withItems(style, pmtilesUrl, groups, filter) {
     filter,
     layout: {
       'text-field': ['coalesce', ['get', 'label'], ['get', 'title']],
-      'text-font': ['Noto Sans Regular'],
+      'text-font': ['Noto Sans Italic'],
       'text-size': 11,
       'text-offset': [0, 1],
       'text-anchor': 'top',
       'text-optional': true,
     },
-    paint: { 'text-color': '#ffffff', 'text-halo-color': '#000000', 'text-halo-width': 1 },
+    paint: { 'text-color': TOKENS.parchment, 'text-halo-color': TOKENS.space, 'text-halo-width': 1.2 },
   };
   return {
     ...style,

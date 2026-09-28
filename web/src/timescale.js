@@ -1,5 +1,6 @@
 // Non-linear time slider (spec 5.3): slider position 0..SLIDER_MAX ↔ year.
 import { CURRENT_YEAR, MIN_YEAR } from './config.js';
+import { formatYear } from './years.js';
 
 export const SLIDER_MAX = 1000;
 
@@ -42,4 +43,11 @@ export function posOf(year, current = CURRENT_YEAR) {
 /** The two handles can cross; the range is always [smaller, larger]. */
 export function normalizeRange(a, b) {
   return a <= b ? [a, b] : [b, a];
+}
+
+const ERA_BOUNDARIES = [-499, 500, 1000, 1500, 1800, 1900, 1950];
+
+/** Tick marks for the slider: the era boundaries of spec 4.3. */
+export function eraTicks(current = CURRENT_YEAR) {
+  return ERA_BOUNDARIES.map((y) => ({ pos: posOf(y, current), label: formatYear(y) }));
 }

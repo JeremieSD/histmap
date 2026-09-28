@@ -1,18 +1,24 @@
 // Wiring: data, map, controls, hash (spec 5).
 import 'maplibre-gl/dist/maplibre-gl.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/eb-garamond/400-italic.css';
+import '@fontsource/ibm-plex-mono/400.css';
 import * as maplibregl from 'maplibre-gl';
 // Vite bundles MapLibre's worker (it imports a shared chunk), so the default worker URL does not work.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { PMTiles, Protocol } from 'pmtiles';
 import { baseStyle, fallbackStyle } from './basemap.js';
+import { globeChangeCamera } from './camera.js';
 import { DATA_BASE } from './config.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
+import { bindHalo } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, LABEL_LAYER, withItems } from './items-layer.js';
 import { panelModel } from './panel-model.js';
 import {
-  bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildGlobeMenu, buildGroupList,
+  bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraTicks, buildGlobeMenu, buildGroupList,
   clearMessage, openPanel, showMessage, showSummary,
 } from './ui.js';
 import { perFrame, trailing } from './schedule.js';
@@ -50,6 +56,7 @@ async function start() {
     attributionControl: { compact: true },
   });
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
+  bindHalo(map, document.getElementById('halo'));
   const debug = { map, state, globes, ready: false };
   window.histmap = debug;
 
@@ -67,23 +74,26 @@ async function start() {
     writeHash();
   });
 
+  // pmtiles caches a failed header request, so an archive is added only after it loads.
+  async function ensureArchive(url) {
+    if (protocol.get(url)) return;
+    const p = new PMTiles(url);
+    await p.getHeader();
+    protocol.add(p);
+  }
+
   let generation = 0;
-  async function showGlobe(slug) {
+  async function showGlobe(slug, animate = false) {
     const my = ++generation;
     debug.ready = false;
     const globe = globes.find((g) => g.slug === slug) ?? globes[0];
     state.globe = globe.slug;
-    const { style } = await baseStyle(globe);
+    const { style } = await baseStyle(globe, fetch, 10000, ensureArchive);
     let full = style;
     let message = null;
     if (globe.url) {
       try {
-        // pmtiles caches a failed header request, so an archive is added only after it loads.
-        if (!protocol.get(globe.url)) {
-          const p = new PMTiles(globe.url);
-          await p.getHeader();
-          protocol.add(p);
-        }
+        await ensureArchive(globe.url);
         full = withItems(style, globe.url, groups, itemsFilter(state));
       } catch {
         message = `Markers for ${globe.name} are not available now.`;
@@ -93,6 +103,10 @@ async function start() {
     if (message) showMessage(message);
     else if (!dataFailed) clearMessage();
     map.setStyle(full, { diff: false });
+    if (animate) {
+      const { end } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
+      if (end) map.easeTo(end);
+    }
     map.once('idle', () => {
       if (my === generation) debug.ready = true;
     });
@@ -100,8 +114,9 @@ async function start() {
   }
 
   buildGlobeMenu(globes, state.globe, (slug) => {
-    map.jumpTo({ center: [0, 20], zoom: 1.5 });
-    showGlobe(slug);
+    const { start } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
+    map.jumpTo(start);
+    showGlobe(slug, true);
   });
   buildGroupList(groups, state.groups, (list) => {
     state.groups = list;
@@ -116,6 +131,7 @@ async function start() {
     state.to = to;
     applyFilter();
   });
+  buildEraTicks();
   bindPanelToggle();
   bindPanelClose();
 

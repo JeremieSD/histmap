@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SLIDER_MAX, anchors, normalizeRange, posOf, yearAt } from '../../src/timescale.js';
+import { SLIDER_MAX, anchors, eraTicks, normalizeRange, posOf, yearAt } from '../../src/timescale.js';
 
 const NOW = 2026;
 
@@ -43,5 +43,14 @@ describe('normalizeRange orders the handles', () => {
     expect(normalizeRange(1600, 1500)).toEqual([1500, 1600]);
     expect(normalizeRange(1500, 1600)).toEqual([1500, 1600]);
     expect(normalizeRange(1500, 1500)).toEqual([1500, 1500]);
+  });
+});
+
+describe('eraTicks', () => {
+  it('marks the era boundaries in slider order', () => {
+    const t = eraTicks(2026);
+    expect(t.map((x) => x.label)).toEqual(['500 BCE', '500 CE', '1000', '1500', '1800', '1900', '1950']);
+    expect(t.map((x) => x.pos)).toEqual([...t.map((x) => x.pos)].sort((a, b) => a - b));
+    expect(t[3].pos).toBe(600);
   });
 });

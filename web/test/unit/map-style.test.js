@@ -1,8 +1,9 @@
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
-import { baseStyle, fallbackStyle, graticule } from '../../src/basemap.js';
+import { baseStyle, fallbackStyle, graticule, rasterStyle } from '../../src/basemap.js';
 import { mergeGlobes } from '../../src/globes.js';
 import { CIRCLE_LAYER, LABEL_LAYER, SOURCE_ID, colorExpression, withItems } from '../../src/items-layer.js';
+import { SKY, TOKENS } from '../../src/tokens.js';
 
 const ENTRIES = [
   { qid: 2, slug: 'earth', name: 'Earth', count: 40, file: 'earth.pmtiles' },
@@ -103,4 +104,61 @@ describe('baseStyle timeout', () => {
     const r = await baseStyle(earth, hanging, 20);
     expect(r.usedFallback).toBe(true);
   }, 1000);
+});
+
+describe('raster base maps', () => {
+  const moon = { slug: 'moon', basemap: { kind: 'raster', url: 'http://site.test/b/moon.pmtiles', attribution: 'Moon: X' } };
+
+  it('rasterStyle is valid and uses the pmtiles protocol', () => {
+    const s = rasterStyle('http://site.test/b/moon.pmtiles', 'Moon: X');
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.sources.basemap).toMatchObject({ type: 'raster', url: 'pmtiles://http://site.test/b/moon.pmtiles', tileSize: 256, attribution: 'Moon: X' });
+    expect(s.layers.map((l) => l.id)).toEqual(['background', 'basemap', 'tint']);
+    expect(s.sky).toEqual(SKY);
+  });
+
+  it('baseStyle checks the archive and uses it', async () => {
+    const asked = [];
+    const r = await baseStyle(moon, undefined, 10000, async (url) => { asked.push(url); });
+    expect(asked).toEqual(['http://site.test/b/moon.pmtiles']);
+    expect(r.usedFallback).toBe(false);
+    expect(r.style.sources.basemap.type).toBe('raster');
+  });
+
+  it('raster base map falls back when its archive fails', async () => {
+    const r = await baseStyle(moon, undefined, 10000, async () => { throw new Error('404'); });
+    expect(r.usedFallback).toBe(true);
+    expect(r.style.layers.map((l) => l.id)).toContain('graticule');
+  });
+
+  it('atlas kind needs no network', async () => {
+    const r = await baseStyle({ slug: 'earth', basemap: { kind: 'atlas' } }, async () => { throw new Error('no fetch'); });
+    expect(r.usedFallback).toBe(false);
+    expect(r.style.sources.openmaptiles).toBeDefined();
+  });
+
+  it('every base style has the sky', async () => {
+    expect(fallbackStyle().sky).toEqual(SKY);
+  });
+});
+
+describe('mergeGlobes with raster base maps', () => {
+  it('resolves raster URLs against the base map base', () => {
+    const cfg = { mars: { basemap: { kind: 'raster', file: 'mars.pmtiles', attribution: 'Mars: X' } } };
+    const g = mergeGlobes(ENTRIES, 'http://site.test/app/', cfg, './sample/', './sample/basemaps/');
+    expect(g[1].basemap).toEqual({ kind: 'raster', file: 'mars.pmtiles', attribution: 'Mars: X', url: 'http://site.test/app/sample/basemaps/mars.pmtiles' });
+  });
+});
+
+describe('marker look', () => {
+  it('uses the tokens and the italic label font', () => {
+    const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1]);
+    const circles = s.layers.at(-2);
+    const labels = s.layers.at(-1);
+    expect(circles.paint['circle-stroke-color']).toBe(TOKENS.space);
+    expect(circles.paint['circle-stroke-width']).toBe(0.8);
+    expect(labels.paint['text-color']).toBe(TOKENS.parchment);
+    expect(labels.paint['text-halo-color']).toBe(TOKENS.space);
+    expect(labels.layout['text-font']).toEqual(['Noto Sans Italic']);
+  });
 });
