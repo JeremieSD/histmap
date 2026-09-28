@@ -258,7 +258,7 @@ Web Mercator tiles stop at latitude ±85.05°. Items nearer to a pole (for examp
 ### 5.2 Base maps
 
 - **Earth:** OpenFreeMap vector tiles, with a custom histmap style (Section 7).
-- **Moon, Mars, and other bodies:** raster PMTiles that we make from USGS public-domain global mosaics (for example Moon LRO WAC, Mars MOLA/Viking). We host them on R2 with the marker tiles. Reason: NASA Trek WMTS uses an equirectangular projection, which MapLibre cannot use, and OpenPlanetaryMap gives no usage terms and looks for a new host (February 2026). A small script (outside the Rust builder, for example with GDAL) makes these raster PMTiles one time. The script and the source URLs are recorded in the repository.
+- **Moon, Mars, and 11 other bodies:** raster PMTiles made by `scripts/basemaps/` from USGS Astrogeology public-domain global mosaics (list and attributions in `scripts/basemaps/sources.json`), maximum zoom 6. We host them on R2 with the marker tiles. Reason: NASA Trek WMTS uses an equirectangular projection, which MapLibre cannot use, and OpenPlanetaryMap gives no usage terms. PROJ does not transform between bodies, so the script gives each mosaic an Earth geographic reference with the same longitude/latitude grid before it warps it to Web Mercator.
 - **Fallback:** a plain dark sphere with a latitude/longitude grid.
 
 Each base map shows its attribution.
@@ -333,7 +333,7 @@ If the API request fails, the panel keeps the data from step 1 and the link.
 The site looks like an old astronomer's atlas, but it stays modern and clean. The style can change later.
 
 - **Space background:** very dark lapis blue-black, with a fine and quiet star field.
-- **Earth base map:** seas deep indigo, land warm umber, coasts and borders thin gilt lines, labels in a small serif font. The base map is quiet so that the markers are easy to see.
+- **Earth base map:** seas deep indigo, land warm umber, borders thin gilt lines, labels in Noto Sans Italic (OpenFreeMap provides no serif glyphs; OpenMapTiles has no coastline layer, so the coast is the land/water colour edge). The base map is quiet so that the markers are easy to see.
 - **Other bodies:** MapLibre raster paint properties reduce the saturation and add a warm tint, so the images match the Earth style.
 - **Globe halo:** a faint gold glow.
 - **Marker colours:** historical mineral pigments (lapis, vermilion, malachite, ochre, verdigris, madder rose, orpiment yellow, bone white, and others). The colours must be different for colour-blind users and have sufficient contrast on the dark map. A test checks this. If two groups are too similar, one colour changes.

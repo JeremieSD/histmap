@@ -32,3 +32,9 @@ Upload `dist/` to the static host. The tile host must allow range requests and C
 
 MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
 (`src/main.js` imports it with `?worker&url` and calls `setWorkerUrl`); do not remove this.
+
+## Base maps and Earth style
+
+- `VITE_BASEMAP_BASE`: the URL of the directory with the planet base maps `<slug>.pmtiles`
+  (default `./sample/basemaps/`, which has only Moon and Mars at zoom 0–2). See `scripts/basemaps/README.md`.
+- `VITE_EARTH_STYLE`: `atlas` (default, the site's own style on OpenFreeMap tiles), `none`, or a style URL.
