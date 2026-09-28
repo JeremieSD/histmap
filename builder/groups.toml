@@ -47,7 +47,7 @@ roots = ["Q55488", "Q1248784", "Q12280", "Q44782", "Q39715"]  # railway station,
 id = "religion"
 name = "Religion"
 color = "#4F6FD9"
-roots = ["Q1370598", "Q16970", "Q32815", "Q44539", "Q44613"]  # place of worship, church building, mosque, temple, monastery
+roots = ["Q1370598", "Q16970", "Q32815", "Q44539", "Q44613"]  # structure of worship, church building, mosque, temple, monastery
 
 [[group]]
 id = "education"
