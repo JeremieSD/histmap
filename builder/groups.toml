@@ -1,0 +1,68 @@
+# Type groups (spec 3.6). Order = group index in the tiles.
+# Required ids: natural, space, other.
+
+[[group]]
+id = "settlements"
+name = "Settlements"
+color = "#E8DFC8"
+roots = ["Q486972", "Q515", "Q3957", "Q532"]  # human settlement, city, town, village
+
+[[group]]
+id = "military"
+name = "Battles & Military"
+color = "#E34234"
+roots = ["Q178561", "Q188055", "Q645883"]  # battle, siege, military operation
+
+[[group]]
+id = "buildings"
+name = "Buildings & Monuments"
+color = "#CC8E35"
+roots = ["Q41176", "Q4989906", "Q57821", "Q23413"]  # building, monument, fortification, castle
+
+[[group]]
+id = "archaeology"
+name = "Archaeological Sites"
+color = "#C8577A"
+roots = ["Q839954", "Q109607"]  # archaeological site, ruins
+
+[[group]]
+id = "natural"
+name = "Natural Features"
+color = "#3FA66B"
+roots = ["Q8502", "Q4022", "Q23397", "Q23442", "Q8072", "Q55818"]  # mountain, river, lake, island, volcano, impact crater
+
+[[group]]
+id = "events"
+name = "Events"
+color = "#F2C230"
+roots = ["Q1190554", "Q3839081", "Q852190"]  # occurrence, disaster, shipwreck
+
+[[group]]
+id = "transport"
+name = "Transport"
+color = "#43B3AE"
+roots = ["Q55488", "Q1248784", "Q12280", "Q44782", "Q39715"]  # railway station, airport, bridge, port, lighthouse
+
+[[group]]
+id = "religion"
+name = "Religion"
+color = "#4F6FD9"
+roots = ["Q1370598", "Q16970", "Q32815", "Q44539", "Q44613"]  # place of worship, church building, mosque, temple, monastery
+
+[[group]]
+id = "education"
+name = "Education & Science"
+color = "#9B7FD4"
+roots = ["Q3914", "Q3918", "Q33506", "Q7075", "Q62832"]  # school, university, museum, library, observatory
+
+[[group]]
+id = "space"
+name = "Space Features"
+color = "#B8C4D6"
+roots = ["Q1348589"]  # lunar crater
+
+[[group]]
+id = "other"
+name = "Other"
+color = "#8C8274"
+roots = []

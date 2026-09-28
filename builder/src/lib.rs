@@ -1,5 +1,7 @@
 //! histmap builder: Wikidata dump → items.parquet → PMTiles.
 
+pub mod classify;
+pub mod config;
 pub mod dates;
 pub mod entity;
 pub mod model;

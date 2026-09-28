@@ -1,0 +1,72 @@
+# Globe QID → file slug and display name (spec 4.1).
+
+[[globe]]
+qid = "Q2"
+slug = "earth"
+name = "Earth"
+
+[[globe]]
+qid = "Q405"
+slug = "moon"
+name = "Moon"
+
+[[globe]]
+qid = "Q111"
+slug = "mars"
+name = "Mars"
+
+[[globe]]
+qid = "Q308"
+slug = "mercury"
+name = "Mercury"
+
+[[globe]]
+qid = "Q313"
+slug = "venus"
+name = "Venus"
+
+[[globe]]
+qid = "Q3123"
+slug = "io"
+name = "Io"
+
+[[globe]]
+qid = "Q3143"
+slug = "europa"
+name = "Europa"
+
+[[globe]]
+qid = "Q3169"
+slug = "ganymede"
+name = "Ganymede"
+
+[[globe]]
+qid = "Q3134"
+slug = "callisto"
+name = "Callisto"
+
+[[globe]]
+qid = "Q2565"
+slug = "titan"
+name = "Titan"
+
+[[globe]]
+qid = "Q3303"
+slug = "enceladus"
+name = "Enceladus"
+
+[[globe]]
+qid = "Q339"
+slug = "pluto"
+name = "Pluto"
+
+[[globe]]
+qid = "Q596"
+slug = "ceres"
+name = "Ceres"
+
+[[globe]]
+qid = "Q3030"
+slug = "vesta"
+name = "Vesta"
+wikidata_label = "4 Vesta"
