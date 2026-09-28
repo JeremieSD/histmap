@@ -251,7 +251,7 @@ Web Mercator tiles stop at latitude ±85.05°. Items nearer to a pole (for examp
 
 ### 5.1 Globe configuration
 
-`web/src/globes.js` lists each globe that the site knows, by slug (Section 4.1): QID, name, base map (style URL or raster tile URL), attribution,. The PMTiles URL comes from the `file` field in `globes.json`. The site reads `globes.json` from the tile host to know which globes have data. A globe with data but no entry in `globes.js` shows with the fallback base map.
+`web/src/globes.js` lists each globe that the site knows, by slug (Section 4.1): QID, name, base map (style URL or raster tile URL), and attribution. The PMTiles URL comes from the `file` field in `globes.json`. The site reads `globes.json` from the tile host to know which globes have data. A globe with data but no entry in `globes.js` shows with the fallback base map.
 
 ### 5.2 Base maps
 
