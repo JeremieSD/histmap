@@ -4,7 +4,7 @@
 # (EPSG:4326) with the same longitude/latitude grid. The tiles are only pictures on a sphere.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
-export PATH=$HOME/.local/bin:$PATH
+export PATH=$PATH:$HOME/.local/bin
 SLUG=$1
 OUT=${BASEMAP_OUT:-$HOME/histmap-data/basemaps}
 mkdir -p "$OUT/src"
@@ -21,13 +21,20 @@ else
   fi
 fi
 
-# Source geometry: origin x (-180 or 0 in degrees, or the same in metres), pixel width sign,
-# size, data type, band count.
-read -r X0 PXW W H DT BANDS < <(gdalinfo -json "$FILE" | python3 -c "
-import json, sys
+# Source geometry. The real longitude of the left edge is lon_0 (central meridian) plus the
+# origin x as a fraction of the full width: USGS mosaics use lon_0 = 0 or 180, and origin
+# x = -half or 0. SPLIT is the pixel column at real longitude -180 (0 = no split needed).
+read -r SPLIT LEFT PXW W H DT BANDS < <(gdalinfo -json "$FILE" | python3 -c "
+import json, re, sys
 j = json.load(sys.stdin)
 g = j['geoTransform']
-print(g[0], g[1], j['size'][0], j['size'][1], j['bands'][0]['type'], len(j['bands']))")
+w = j['size'][0]
+wkt = j.get('coordinateSystem', {}).get('wkt', '')
+m = re.search(r'(?:Longitude of natural origin|central_meridian)\",\s*([-0-9.]+)', wkt)
+lon0 = float(m.group(1)) if m else 0.0
+left = (lon0 + g[0] / (w * g[1]) * 360 + 180) % 360 - 180   # real longitude of the left edge
+split = round((-180 - left) % 360 / 360 * w) % w             # column where longitude is -180
+print(split, round(-180 + (w - split) / w * 360, 6) if split else -180, g[1], w, j['size'][1], j['bands'][0]['type'], len(j['bands']))")
 python3 -c "import sys; sys.exit(0 if float('$PXW') > 0 else 1)" || { echo "positive-west source: not supported"; exit 1; }
 
 if [ "$BANDS" -ge 3 ]; then BANDSEL="-b 1 -b 2 -b 3"; else BANDSEL="-b 1"; fi
@@ -40,12 +47,12 @@ print(b['minimum'], b['maximum'])")
   SCALE="-ot Byte -scale $MIN $MAX 1 255"
 fi
 
-if python3 -c "import sys; sys.exit(0 if float('$X0') < -1 else 1)"; then
+if [ "$SPLIT" -eq 0 ]; then
   gdal_translate -q -of VRT $BANDSEL $SCALE -a_srs EPSG:4326 -a_ullr -180 90 180 -90 "$FILE" "$WORK/geo.vrt"
 else
-  HALF=$((W / 2))
-  gdal_translate -q -of VRT $BANDSEL $SCALE -srcwin $HALF 0 $((W - HALF)) "$H" -a_srs EPSG:4326 -a_ullr -180 90 0 -90 "$FILE" "$WORK/west.vrt"
-  gdal_translate -q -of VRT $BANDSEL $SCALE -srcwin 0 0 "$HALF" "$H" -a_srs EPSG:4326 -a_ullr 0 90 180 -90 "$FILE" "$WORK/east.vrt"
+  # Columns SPLIT..W are longitudes -180..LEFT; columns 0..SPLIT are LEFT..180.
+  gdal_translate -q -of VRT $BANDSEL $SCALE -srcwin "$SPLIT" 0 $((W - SPLIT)) "$H" -a_srs EPSG:4326 -a_ullr -180 90 "$LEFT" -90 "$FILE" "$WORK/west.vrt"
+  gdal_translate -q -of VRT $BANDSEL $SCALE -srcwin 0 0 "$SPLIT" "$H" -a_srs EPSG:4326 -a_ullr "$LEFT" 90 180 -90 "$FILE" "$WORK/east.vrt"
   gdalbuildvrt -q "$WORK/geo.vrt" "$WORK/west.vrt" "$WORK/east.vrt"
 fi
 
@@ -62,5 +69,7 @@ gdal_translate -q -of MBTILES -co TILE_FORMAT=JPEG -co QUALITY=85 "$WORK/merc.ti
 LEVELS=""
 for ((f = 2; f <= (1 << Z); f *= 2)); do LEVELS="$LEVELS $f"; done
 if [ -n "$LEVELS" ]; then gdaladdo -q -r average "$WORK/out.mbtiles" $LEVELS; fi
-pmtiles convert "$WORK/out.mbtiles" "$OUT/$SLUG.pmtiles"
+# Convert inside the work folder; only a complete archive reaches $OUT (build-all.sh skips existing files).
+pmtiles convert "$WORK/out.mbtiles" "$WORK/out.pmtiles"
+mv "$WORK/out.pmtiles" "$OUT/$SLUG.pmtiles"
 echo "$SLUG: max zoom $Z, $(du -h "$OUT/$SLUG.pmtiles" | cut -f1)"

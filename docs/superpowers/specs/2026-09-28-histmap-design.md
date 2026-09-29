@@ -333,7 +333,7 @@ If the API request fails, the panel keeps the data from step 1 and the link.
 The site looks like an old astronomer's atlas, but it stays modern and clean. The style can change later.
 
 - **Space background:** very dark lapis blue-black, with a fine and quiet star field.
-- **Earth base map:** seas deep indigo, land warm umber, borders thin gilt lines, labels in Noto Sans Italic (OpenFreeMap provides no serif glyphs; OpenMapTiles has no coastline layer, so the coast is the land/water colour edge). The base map is quiet so that the markers are easy to see.
+- **Earth base map:** seas deep indigo, land warm umber, coasts and borders thin gilt lines, labels in Noto Sans Italic (OpenFreeMap provides no serif glyphs). The base map is quiet so that the markers are easy to see.
 - **Other bodies:** MapLibre raster paint properties reduce the saturation and add a warm tint, so the images match the Earth style.
 - **Globe halo:** a faint gold glow.
 - **Marker colours:** historical mineral pigments (lapis, vermilion, malachite, ochre, verdigris, madder rose, orpiment yellow, bone white, and others). The colours must be different for colour-blind users and have sufficient contrast on the dark map. A test checks this. If two groups are too similar, one colour changes.

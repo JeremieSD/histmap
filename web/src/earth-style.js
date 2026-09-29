@@ -25,7 +25,8 @@ export function atlasEarthStyle() {
         id: 'ice', type: 'fill', source: SRC, 'source-layer': 'landcover',
         filter: ['==', ['get', 'class'], 'ice'], paint: { 'fill-color': T.ice, 'fill-opacity': 0.45 },
       },
-      { id: 'water', type: 'fill', source: SRC, 'source-layer': 'water', paint: { 'fill-color': T.water } },
+      // fill-outline draws the coasts; edges clipped at tile borders lie in the tile buffer, so no seams.
+      { id: 'water', type: 'fill', source: SRC, 'source-layer': 'water', paint: { 'fill-color': T.water, 'fill-outline-color': T.gilt } },
       {
         id: 'rivers', type: 'line', source: SRC, 'source-layer': 'waterway', minzoom: 5,
         paint: { 'line-color': T.water, 'line-width': 0.8 },

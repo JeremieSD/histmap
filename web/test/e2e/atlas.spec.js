@@ -82,3 +82,12 @@ test('gold halo follows the globe', async ({ page }) => {
   await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 6 }));
   await expect(page.locator('#halo')).toBeHidden();
 });
+
+test('About lists every data source', async ({ page }) => {
+  await open(page);
+  await page.locator('#about summary').click();
+  const text = await page.locator('#about').innerText();
+  for (const source of ['Wikidata', 'Wikipedia', 'OpenStreetMap', 'OpenFreeMap', 'USGS Astrogeology', 'NASA']) {
+    expect(text).toContain(source);
+  }
+});

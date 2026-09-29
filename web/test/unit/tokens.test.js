@@ -33,6 +33,7 @@ describe('atlas Earth style', () => {
     const byId = Object.fromEntries(s.layers.map((l) => [l.id, l]));
     expect(byId.background.paint['background-color']).toBe(TOKENS.land);
     expect(byId.water.paint['fill-color']).toBe(TOKENS.water);
+    expect(byId.water.paint['fill-outline-color']).toBe(TOKENS.gilt); // coasts
     expect(byId.borders.paint['line-color']).toBe(TOKENS.gilt);
     expect(byId['country-labels'].layout['text-font']).toEqual(['Noto Sans Italic']);
     expect(s.sky).toEqual(SKY);

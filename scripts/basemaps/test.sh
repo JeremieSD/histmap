@@ -40,9 +40,30 @@ assert h['tile_type'] in ('jpeg', 'jpg'), h
 print('header ok')"
 }
 
+# Central meridian 180 (as Europa, Pluto, Titan …): origin x = -half, but the left edge is real
+# longitude 0, so the first half of the image is the east (bright).
+SRS180='+proj=eqc +lon_0=180 +R=1737400 +units=m +no_defs'
+gdal_translate -q -a_srs "$SRS180" -a_ullr -"$HALF" "$QUARTER" "$HALF" -"$QUARTER" "$T/m360.pgm" "$T/lon180.tif"
+
 mkdir -p "$T/out"
 BASEMAP_OUT="$T/out" BASEMAP_SOURCE="$T/m180.tif" BASEMAP_MAXZOOM=1 "$HERE/build.sh" t180
 BASEMAP_OUT="$T/out" BASEMAP_SOURCE="$T/m360.tif" BASEMAP_MAXZOOM=1 "$HERE/build.sh" t360
+BASEMAP_OUT="$T/out" BASEMAP_SOURCE="$T/lon180.tif" BASEMAP_MAXZOOM=1 "$HERE/build.sh" tlon180
 check t180
 check t360
+check tlon180
+
+# An interrupted or failed conversion must not leave a file that build-all.sh would skip.
+mkdir -p "$T/fakebin"
+cat > "$T/fakebin/pmtiles" <<'SHIM'
+#!/bin/bash
+if [ "$1" = convert ]; then echo partial > "$3"; exit 1; fi
+exec "$HOME/.local/bin/pmtiles" "$@"
+SHIM
+chmod +x "$T/fakebin/pmtiles"
+if PATH="$T/fakebin:$PATH" BASEMAP_OUT="$T/out" BASEMAP_SOURCE="$T/m180.tif" BASEMAP_MAXZOOM=1 "$HERE/build.sh" tfail; then
+  echo "FAIL tfail: build.sh succeeded with a failing converter"; exit 1
+fi
+[ ! -e "$T/out/tfail.pmtiles" ] || { echo "FAIL tfail: partial tfail.pmtiles left in the output"; exit 1; }
+echo "partial output: ok"
 echo "ALL OK"
