@@ -110,6 +110,30 @@ input[type='checkbox'] { accent-color: var(--gilt); }
 #eras button[aria-pressed='true'] { color: var(--gilt); border-bottom-color: var(--gilt); }
 #eras button:focus-visible { outline: 1px solid var(--gilt); outline-offset: 3px; }
 
+#wheel { position: absolute; z-index: 4; width: 0; height: 0; }
+#wheel .wheel-backdrop {
+  position: absolute; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(7, 11, 26, 0.92) 0%, rgba(7, 11, 26, 0.85) 70%, rgba(7, 11, 26, 0.6) 100%);
+  border: 1px solid rgba(201, 165, 74, 0.55); box-shadow: 0 0 0 4px rgba(7, 11, 26, 0.4);
+}
+#wheel .wheel-lines { position: absolute; transform: translate(-50%, -50%); overflow: visible; pointer-events: none; }
+#wheel .wheel-lines line { stroke: var(--gilt); stroke-width: 1; opacity: 0.7; }
+#wheel .wheel-hub {
+  position: absolute; width: 6px; height: 6px; transform: translate(-50%, -50%) rotate(45deg); background: var(--gilt);
+}
+#wheel .wheel-item {
+  position: absolute; width: 16px; height: 16px; padding: 0; border-radius: 50%; cursor: pointer;
+  border: 2px solid var(--space); box-shadow: 0 0 0 1px var(--gilt);
+  transform: translate(-50%, -50%); transition: transform 200ms ease-out;
+}
+#wheel.open .wheel-item { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))); }
+#wheel .wheel-item:hover, #wheel .wheel-item:focus-visible { box-shadow: 0 0 0 2px var(--parchment); outline: none; }
+#wheel .wheel-more {
+  position: absolute; transform: translate(-50%, 14px); white-space: nowrap; font-size: 12px; font-style: italic;
+  color: var(--parchment); background: var(--panel); padding: 1px 6px; border: 1px solid rgba(201, 165, 74, 0.55);
+}
+@media (prefers-reduced-motion: reduce) { #wheel .wheel-item { transition: none; } }
+
 #hover {
   position: absolute; z-index: 4; pointer-events: none; transform: translate(14px, -50%);
   background: var(--panel); border: 1px solid rgba(201, 165, 74, 0.55); padding: 3px 9px;

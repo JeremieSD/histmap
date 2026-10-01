@@ -19,9 +19,10 @@ import { CIRCLE_LAYER, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } f
 import { hoverText, panelModel } from './panel-model.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
-  buildGroupList, clearMessage, closePanel, hideHover, markPreset, openPanel, setLoading, showHover, showMessage,
-  showSummary,
+  buildGroupList, clearMessage, closePanel, closeWheel, hideHover, isWheelOpen, markPreset, openPanel, openWheel,
+  setLoading, showHover, showMessage, showSummary,
 } from './ui.js';
+import { pickWheelItems, wheelLayout } from './wheel.js';
 import { perFrame, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 
@@ -173,14 +174,51 @@ async function start() {
     // Leaving the canvas onto a panel gives no layer mouseleave.
     map.on('mouseout', hideHover);
   }
-  map.on('click', CIRCLE_LAYER, async (e) => {
-    const props = e.features?.[0]?.properties;
-    if (!props || !pointOnGlobe(map, e.point)) return;
+  async function openItem(feature) {
+    const props = feature.properties;
     const model = panelModel(props, groups);
     hideHover();
-    select(e.features[0]);
+    closeWheel();
+    select(feature);
     openPanel(model);
     showSummary(model.qid, await fetchSummary(props.title));
+  }
+
+  // One marker under the click opens the panel; two or more open the spider wheel.
+  // Only a small box is queried: large boxes find almost nothing in globe view (MapLibre).
+  const PICK_PX = 12;
+  const colorOf = (g) => groups.find((x) => x.index === g)?.color ?? '#888888';
+  map.on('click', (e) => {
+    closeWheel();
+    if (!map.getLayer(CIRCLE_LAYER) || !pointOnGlobe(map, e.point)) return;
+    const { x, y } = e.point;
+    const near = map
+      .queryRenderedFeatures([[x - PICK_PX, y - PICK_PX], [x + PICK_PX, y + PICK_PX]], { layers: [CIRCLE_LAYER] })
+      .filter((f) => {
+        const q = map.project(f.geometry.coordinates);
+        return Math.hypot(q.x - x, q.y - y) <= PICK_PX;
+      });
+    const { items, more } = pickWheelItems(near);
+    if (items.length === 0) return;
+    if (items.length === 1) {
+      openItem(items[0]);
+      return;
+    }
+    hideHover();
+    const layout = wheelLayout(items.length);
+    openWheel(
+      e.point,
+      items.map((f, k) => ({ label: hoverText(f.properties), color: colorOf(f.properties.g), at: layout[k] })),
+      more,
+      (k) => openItem(items[k]),
+      (k, px, py) => showHover(hoverText(items[k].properties), px, py),
+      hideHover,
+    );
+  });
+  map.on('movestart', () => closeWheel());
+  // A click on a panel (not the map) also closes the wheel.
+  document.addEventListener('pointerdown', (e) => {
+    if (isWheelOpen() && !e.target.closest('#wheel') && !e.target.closest('#map')) closeWheel();
   });
 
   await showGlobe(state.globe);

@@ -306,6 +306,7 @@ When the user clicks a marker:
 3. A link opens the full article in a new tab.
 4. A gilt ring marks the selected place on the map. Escape or the close button closes the panel and removes the ring; the keyboard focus moves into the panel and back.
 5. On devices with a mouse, a small label with the name and the dates shows when the pointer is on a marker. Points outside the globe disc never hit a marker (in globe view MapLibre maps them to the globe edge).
+6. Spider wheel: when two or more markers lie within 12 px of a click, they fan out into a ring (one ring up to 12, two rings up to 32, then "+N more — zoom in"), on a dark disc, with gold lines to the centre. A wheel marker opens the info panel; Escape, a click outside, or any map movement closes the wheel. The wheel markers are buttons (keyboard and touch).
 
 If the API request fails, the panel keeps the data from step 1 and the link.
 

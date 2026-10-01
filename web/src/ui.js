@@ -159,7 +159,9 @@ export function bindPanelClose(onClose) {
     if (closePanel()) onClose();
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && closePanel()) onClose();
+    if (e.key !== 'Escape') return;
+    if (closeWheel()) return;
+    if (closePanel()) onClose();
   });
 }
 
@@ -188,4 +190,75 @@ export function buildEraTicks() {
     el.textContent = t.label;
     return el;
   }));
+}
+
+const SVG = 'http://www.w3.org/2000/svg';
+
+/**
+ * Opens the spider wheel at a screen point. `items` are { label, color } with `at` = { x, y }
+ * relative to the point. `onPick(index)` runs on click; `onHover(index, x, y)` on mouse enter.
+ */
+export function openWheel(point, items, more, onPick, onHover, onLeave) {
+  const wheel = $('wheel');
+  wheel.style.left = `${point.x}px`;
+  wheel.style.top = `${point.y}px`;
+  const lines = document.createElementNS(SVG, 'svg');
+  lines.setAttribute('class', 'wheel-lines');
+  lines.setAttribute('aria-hidden', 'true');
+  const reach = Math.max(...items.map((it) => Math.hypot(it.at.x, it.at.y))) + 20;
+  lines.setAttribute('viewBox', `${-reach} ${-reach} ${2 * reach} ${2 * reach}`);
+  lines.style.width = lines.style.height = `${2 * reach}px`;
+  const buttons = items.map((it, k) => {
+    const line = document.createElementNS(SVG, 'line');
+    line.setAttribute('x1', '0');
+    line.setAttribute('y1', '0');
+    line.setAttribute('x2', String(it.at.x));
+    line.setAttribute('y2', String(it.at.y));
+    lines.append(line);
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'wheel-item';
+    b.setAttribute('aria-label', it.label);
+    b.style.setProperty('--dx', `${it.at.x}px`);
+    b.style.setProperty('--dy', `${it.at.y}px`);
+    b.style.background = it.color;
+    b.addEventListener('click', (e) => {
+      e.stopPropagation();
+      onPick(k);
+    });
+    b.addEventListener('mouseenter', () => onHover(k, point.x + it.at.x, point.y + it.at.y));
+    b.addEventListener('mouseleave', onLeave);
+    return b;
+  });
+  // A dark disc behind the wheel separates it from the markers and labels of the map.
+  const backdrop = document.createElement('span');
+  backdrop.className = 'wheel-backdrop';
+  backdrop.style.width = backdrop.style.height = `${2 * reach}px`;
+  const hub = document.createElement('span');
+  hub.className = 'wheel-hub';
+  const extra = [];
+  if (more > 0) {
+    const note = document.createElement('span');
+    note.className = 'wheel-more';
+    note.textContent = `+${more} more — zoom in`;
+    extra.push(note);
+  }
+  wheel.replaceChildren(backdrop, lines, hub, ...buttons, ...extra);
+  wheel.hidden = false;
+  // Next frame: the items move from the centre to their places (CSS transition).
+  requestAnimationFrame(() => wheel.classList.add('open'));
+  buttons[0]?.focus();
+}
+
+export function closeWheel() {
+  const wheel = $('wheel');
+  if (wheel.hidden) return false;
+  wheel.hidden = true;
+  wheel.classList.remove('open');
+  wheel.replaceChildren();
+  return true;
+}
+
+export function isWheelOpen() {
+  return !$('wheel').hidden;
 }
