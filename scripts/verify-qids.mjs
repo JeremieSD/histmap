@@ -33,11 +33,11 @@ async function labels(ids) {
   const result = {};
   for (let i = 0; i < ids.length; i += 50) {
     const batch = ids.slice(i, i + 50).join('|');
-    const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${batch}&props=labels&languages=en&format=json`;
+    const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${batch}&props=labels&languages=en|mul&format=json`;
     const res = await fetch(url, { headers: { 'User-Agent': UA } });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
     const json = await res.json();
-    for (const [id, e] of Object.entries(json.entities)) result[id] = e.labels?.en?.value ?? null;
+    for (const [id, e] of Object.entries(json.entities)) result[id] = e.labels?.en?.value ?? e.labels?.mul?.value ?? null;
   }
   return result;
 }

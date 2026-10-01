@@ -69,3 +69,115 @@ name = "Ceres"
 qid = "Q3030"
 slug = "vesta"
 name = "Vesta"
+
+# Small bodies found in the 2026-09-28 dump (no base map; they use the fallback grid).
+
+[[globe]]
+qid = "Q6604"
+slug = "charon"
+name = "Charon"
+
+[[globe]]
+qid = "Q17958"
+slug = "iapetus"
+name = "Iapetus"
+
+[[globe]]
+qid = "Q3359"
+slug = "triton"
+name = "Triton"
+
+[[globe]]
+qid = "Q3322"
+slug = "titania"
+name = "Titania"
+
+[[globe]]
+qid = "Q15047"
+slug = "tethys"
+name = "Tethys"
+
+[[globe]]
+qid = "Q3257"
+slug = "amalthea"
+name = "Amalthea"
+
+[[globe]]
+qid = "Q3338"
+slug = "umbriel"
+name = "Umbriel"
+
+[[globe]]
+qid = "Q3343"
+slug = "ariel"
+name = "Ariel"
+
+[[globe]]
+qid = "Q3352"
+slug = "miranda"
+name = "Miranda"
+
+[[globe]]
+qid = "Q3332"
+slug = "oberon"
+name = "Oberon"
+
+[[globe]]
+qid = "Q7547"
+slug = "phobos"
+name = "Phobos"
+
+[[globe]]
+qid = "Q7548"
+slug = "deimos"
+name = "Deimos"
+
+[[globe]]
+qid = "Q15040"
+slug = "dione"
+name = "Dione"
+
+[[globe]]
+qid = "Q15050"
+slug = "rhea"
+name = "Rhea"
+
+[[globe]]
+qid = "Q107556"
+slug = "lutetia"
+name = "21 Lutetia"
+
+[[globe]]
+qid = "Q149012"
+slug = "ida"
+name = "243 Ida"
+
+[[globe]]
+qid = "Q149417"
+slug = "mathilde"
+name = "253 Mathilde"
+
+[[globe]]
+qid = "Q319"
+slug = "jupiter"
+name = "Jupiter"
+
+[[globe]]
+qid = "Q15034"
+slug = "mimas"
+name = "Mimas"
+
+[[globe]]
+qid = "Q16081"
+slug = "proteus"
+name = "Proteus"
+
+[[globe]]
+qid = "Q17975"
+slug = "phoebe"
+name = "Phoebe"
+
+[[globe]]
+qid = "Q158244"
+slug = "gaspra"
+name = "951 Gaspra"

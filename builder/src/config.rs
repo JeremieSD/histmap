@@ -164,6 +164,8 @@ color = "#000000"
         let globes = Globes::parse(include_str!("../globes.toml")).unwrap();
         assert_eq!(globes.slug_and_name(2), ("earth".to_string(), "Earth".to_string()));
         assert_eq!(globes.slug_and_name(111), ("mars".to_string(), "Mars".to_string()));
+        assert_eq!(globes.slug_and_name(6604), ("charon".to_string(), "Charon".to_string()));
+        assert_eq!(globes.slug_and_name(107556), ("lutetia".to_string(), "21 Lutetia".to_string()));
     }
 
     #[test]
