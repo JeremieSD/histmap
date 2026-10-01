@@ -52,7 +52,7 @@ enum Cmd {
         #[arg(long, default_value_t = 12)]
         max_zoom: u8,
         /// Items for each era for each tile below max zoom.
-        #[arg(long, default_value_t = 200)]
+        #[arg(long, default_value_t = tiles::DEFAULT_ERA_LIMIT)]
         limit: u32,
         /// Year used for "open" end dates. Default: the current year.
         #[arg(long)]

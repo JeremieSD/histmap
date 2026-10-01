@@ -237,7 +237,7 @@ Eras:
 | 8 | 1950 and later |
 
 - An item belongs to each era that its date range touches. An "open" end continues to the current year.
-- In each tile and each era, the builder keeps the items with the highest importance, up to a limit (initial value: 200 for each era for each tile; the value is a command-line option).
+- In each tile and each era, the builder keeps the items with the highest importance, up to a limit (default 60 for each era for each tile, chosen after the first full build; the value is a command-line option).
 - An item kept for one era is kept one time only in the tile (no duplicate features).
 - An item kept at zoom z is also kept at all higher zoom levels. Items that a tile gets from its parent tile count toward the limit first. Then the builder adds new items until each era reaches the limit.
 

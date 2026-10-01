@@ -19,6 +19,8 @@ use crate::store;
 use crate::thin::{ThinInput, min_zooms};
 
 pub const EXTENT: u32 = 4096;
+/// Items for each era in each tile below the maximum zoom (spec 4.3).
+pub const DEFAULT_ERA_LIMIT: u32 = 60;
 
 pub struct TilesOptions {
     pub items: PathBuf,

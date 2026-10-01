@@ -5,19 +5,19 @@
 id = "settlements"
 name = "Settlements"
 color = "#EDE3C8"
-roots = ["Q486972", "Q515", "Q3957", "Q532"]  # human settlement, city, town, village
+roots = ["Q486972", "Q515", "Q3957", "Q532", "Q15284", "Q56061"]  # human settlement, city, town, village, municipality, administrative territorial entity
 
 [[group]]
 id = "military"
 name = "Battles & Military"
 color = "#E0482A"
-roots = ["Q178561", "Q188055", "Q645883"]  # battle, siege, military operation
+roots = ["Q178561", "Q188055", "Q645883", "Q245016"]  # battle, siege, military operation, military base
 
 [[group]]
 id = "buildings"
 name = "Buildings & Monuments"
 color = "#DB9C3E"
-roots = ["Q41176", "Q4989906", "Q57821", "Q23413"]  # building, monument, fortification, castle
+roots = ["Q41176", "Q4989906", "Q57821", "Q23413", "Q811979", "Q15243209", "Q860861", "Q39614"]  # building, monument, fortification, castle, built structure, historic district, sculpture, cemetery
 
 [[group]]
 id = "archaeology"
@@ -29,7 +29,7 @@ roots = ["Q839954", "Q109607"]  # archaeological site, ruins
 id = "natural"
 name = "Natural Features"
 color = "#309151"
-roots = ["Q8502", "Q4022", "Q23397", "Q23442", "Q8072", "Q55818"]  # mountain, river, lake, island, volcano, impact crater
+roots = ["Q8502", "Q4022", "Q23397", "Q23442", "Q8072", "Q55818", "Q618123", "Q271669", "Q473972", "Q22698", "Q15324", "Q47521", "Q46831", "Q35666"]  # mountain, river, lake, island, volcano, impact crater, geographical feature, landform, protected area, park, body of water, stream, mountain range, glacier
 
 [[group]]
 id = "events"
@@ -41,7 +41,7 @@ roots = ["Q1190554", "Q3839081", "Q852190"]  # occurrence, disaster, shipwreck
 id = "transport"
 name = "Transport"
 color = "#4CC3BA"
-roots = ["Q55488", "Q1248784", "Q12280", "Q44782", "Q39715"]  # railway station, airport, bridge, port, lighthouse
+roots = ["Q55488", "Q1248784", "Q12280", "Q44782", "Q39715", "Q34442", "Q79007", "Q548662"]  # railway station, airport, bridge, port, lighthouse, road, street, public transport stop
 
 [[group]]
 id = "religion"
@@ -53,7 +53,7 @@ roots = ["Q1370598", "Q16970", "Q32815", "Q44539", "Q44613"]  # structure of wor
 id = "education"
 name = "Education & Science"
 color = "#CBA8F6"
-roots = ["Q3914", "Q3918", "Q33506", "Q7075", "Q62832"]  # school, university, museum, library, observatory
+roots = ["Q3914", "Q3918", "Q33506", "Q7075", "Q62832", "Q4671277"]  # school, university, museum, library, observatory, academic institution
 
 [[group]]
 id = "space"

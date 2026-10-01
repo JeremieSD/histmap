@@ -162,3 +162,15 @@ describe('marker look', () => {
     expect(labels.layout['text-font']).toEqual(['Noto Sans Italic']);
   });
 });
+
+describe('marker size', () => {
+  it('is smaller at middle zoom levels', () => {
+    const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1]);
+    expect(s.layers.at(-2).paint['circle-radius']).toEqual([
+      'interpolate', ['linear'], ['zoom'],
+      0, ['interpolate', ['linear'], ['get', 'i'], 0, 1.2, 50, 3],
+      6, ['interpolate', ['linear'], ['get', 'i'], 0, 2.5, 50, 5],
+      12, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
+    ]);
+  });
+});

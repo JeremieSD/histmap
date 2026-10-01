@@ -149,3 +149,8 @@ fn bad_max_zoom_is_refused() {
     .to_string();
     assert!(err.contains("max-zoom"), "{err}");
 }
+
+#[test]
+fn default_era_limit_is_60() {
+    assert_eq!(tiles::DEFAULT_ERA_LIMIT, 60);
+}

@@ -161,6 +161,14 @@ color = "#000000"
         assert_eq!(g.defs.len(), 11);
         assert_eq!(g.defs[0].id, "settlements");
         assert_eq!(g.defs[g.other as usize].id, "other");
+        // Roots added after the full-dump analysis (2026-10-01).
+        let group_of = |q: u32| g.root_index.get(&q).map(|i| g.defs[*i as usize].id.as_str());
+        assert_eq!(group_of(15284), Some("settlements")); // municipality
+        assert_eq!(group_of(618123), Some("natural")); // geographical feature
+        assert_eq!(group_of(34442), Some("transport")); // road
+        assert_eq!(group_of(811979), Some("buildings")); // built structure
+        assert_eq!(group_of(4671277), Some("education")); // academic institution
+        assert_eq!(group_of(245016), Some("military")); // military base
         let globes = Globes::parse(include_str!("../globes.toml")).unwrap();
         assert_eq!(globes.slug_and_name(2), ("earth".to_string(), "Earth".to_string()));
         assert_eq!(globes.slug_and_name(111), ("mars".to_string(), "Mars".to_string()));

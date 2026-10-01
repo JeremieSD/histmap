@@ -23,8 +23,9 @@ export function withItems(style, pmtilesUrl, groups, filter) {
       'circle-color': colorExpression(groups),
       'circle-radius': [
         'interpolate', ['linear'], ['zoom'],
-        0, ['interpolate', ['linear'], ['get', 'i'], 0, 1.5, 50, 4],
-        10, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
+        0, ['interpolate', ['linear'], ['get', 'i'], 0, 1.2, 50, 3],
+        6, ['interpolate', ['linear'], ['get', 'i'], 0, 2.5, 50, 5],
+        12, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
       ],
       'circle-stroke-width': 0.8,
       'circle-stroke-color': TOKENS.space,
