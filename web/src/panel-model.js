@@ -11,3 +11,10 @@ export function panelModel(props, groups) {
     articleUrl: articleUrl(props.title),
   };
 }
+
+/** One-line text for the hover label: name and dates ("Undated" is left out). */
+export function hoverText(props) {
+  const name = props.label ?? props.title;
+  const dates = formatDates(props.s, props.e);
+  return dates === 'Undated' ? name : `${name} · ${dates}`;
+}

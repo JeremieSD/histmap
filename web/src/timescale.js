@@ -49,5 +49,25 @@ const ERA_BOUNDARIES = [-499, 500, 1000, 1500, 1800, 1900, 1950];
 
 /** Tick marks for the slider: the era boundaries of spec 4.3. */
 export function eraTicks(current = CURRENT_YEAR) {
-  return ERA_BOUNDARIES.map((y) => ({ pos: posOf(y, current), label: formatYear(y) }));
+  // The 1950 label is too close to 1900; CSS shows only its tick line.
+  return ERA_BOUNDARIES.map((y) => ({ pos: posOf(y, current), label: formatYear(y), minor: y === 1950 }));
+}
+
+/** Era shortcuts under the slider. The ranges touch, so together they cover the slider. */
+export function eraPresets(current = CURRENT_YEAR) {
+  return [
+    { id: 'antiquity', label: 'Antiquity', from: MIN_YEAR, to: 499 },
+    { id: 'middle-ages', label: 'Middle Ages', from: 500, to: 1499 },
+    { id: 'early-modern', label: 'Early modern', from: 1500, to: 1799 },
+    { id: '19th', label: '19th c.', from: 1800, to: 1899 },
+    { id: '20th', label: '20th c.', from: 1900, to: 1999 },
+    { id: 'today', label: 'Today', from: 2000, to: current },
+    { id: 'all', label: 'All', from: MIN_YEAR, to: current },
+  ];
+}
+export const ERA_PRESETS = eraPresets(2026);
+
+/** The preset whose range is exactly [from, to], or null. */
+export function presetFor(from, to, current = CURRENT_YEAR) {
+  return eraPresets(current).find((p) => p.from === from && p.to === to)?.id ?? null;
 }

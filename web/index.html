@@ -9,11 +9,13 @@
   <body>
     <div id="halo" hidden></div>
     <div id="map"></div>
+    <div id="hover" hidden></div>
 
     <header id="top">
       <label for="globe">Globe</label>
       <select id="globe"></select>
     </header>
+    <div id="loading" hidden aria-hidden="true"></div>
 
     <button id="panel-toggle" type="button" aria-controls="filters" aria-expanded="false">Filters</button>
     <aside id="filters" aria-label="Filters">
@@ -36,6 +38,7 @@
         <div id="ticks" aria-hidden="true"></div>
       </div>
       <span id="to-label"></span>
+      <div id="eras" role="group" aria-label="Era shortcuts"></div>
     </section>
 
     <div id="message" role="status" hidden></div>
@@ -43,7 +46,7 @@
     <aside id="info" hidden aria-label="Item details">
       <button id="info-close" type="button" aria-label="Close">×</button>
       <img id="info-image" alt="" hidden />
-      <h2 id="info-heading"></h2>
+      <h2 id="info-heading" tabindex="-1"></h2>
       <p id="info-dates"></p>
       <p id="info-group"></p>
       <p id="info-extract"></p>

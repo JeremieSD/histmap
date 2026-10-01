@@ -4,6 +4,9 @@ import { TOKENS } from './tokens.js';
 export const SOURCE_ID = 'items';
 export const CIRCLE_LAYER = 'items-circles';
 export const LABEL_LAYER = 'items-labels';
+export const SELECTED_SOURCE = 'selected';
+export const SELECTED_LAYER = 'selected-ring';
+export const NO_SELECTION = { type: 'FeatureCollection', features: [] };
 
 export function colorExpression(groups) {
   const e = ['match', ['get', 'g']];
@@ -48,9 +51,25 @@ export function withItems(style, pmtilesUrl, groups, filter) {
     },
     paint: { 'text-color': TOKENS.parchment, 'text-halo-color': TOKENS.space, 'text-halo-width': 1.2 },
   };
+  // Gilt ring around the place shown in the info panel.
+  const ring = {
+    id: SELECTED_LAYER,
+    type: 'circle',
+    source: SELECTED_SOURCE,
+    paint: {
+      'circle-radius': 11,
+      'circle-color': 'rgba(0, 0, 0, 0)',
+      'circle-stroke-color': TOKENS.gilt,
+      'circle-stroke-width': 2,
+    },
+  };
   return {
     ...style,
-    sources: { ...style.sources, [SOURCE_ID]: { type: 'vector', url: `pmtiles://${pmtilesUrl}` } },
-    layers: [...style.layers, circles, labels],
+    sources: {
+      ...style.sources,
+      [SOURCE_ID]: { type: 'vector', url: `pmtiles://${pmtilesUrl}` },
+      [SELECTED_SOURCE]: { type: 'geojson', data: NO_SELECTION },
+    },
+    layers: [...style.layers, circles, ring, labels],
   };
 }

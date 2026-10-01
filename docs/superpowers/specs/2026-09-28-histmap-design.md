@@ -266,10 +266,11 @@ Each base map shows its attribution.
 ### 5.3 Layout
 
 - The globe fills the screen.
-- Top left: globe menu.
+- Top left: globe menu, grouped by planetary system. A thin gilt line under it shows while tiles load.
 - Left panel: type group checkboxes (with colours) and the checkbox "Show undated items". On narrow screens, the panel folds into a button.
 - Bottom: time slider with two handles. Range: 3000 BCE to the current year. The scale is not linear. Recent centuries get more space. The left handle at its minimum (3000 BCE) means "no lower limit", so items before 3000 BCE also show.
 - Right panel: info panel for the selected marker.
+- Under the slider: era shortcuts (Antiquity, Middle Ages, Early modern, 19th c., 20th c., Today, All); the active one is underlined. The slider handles tell screen readers their year.
 
 ### 5.4 Markers and filters
 
@@ -303,6 +304,8 @@ When the user clicks a marker:
 1. The panel shows the label, the dates (with BCE/CE), and the group, from the tile data.
 2. The browser requests `https://en.wikipedia.org/api/rest_v1/page/summary/<title>`. The title has spaces changed to underscores and is encoded with `encodeURIComponent`. When the answer arrives, the panel shows `extract` (summary text) and `thumbnail` (image), and uses `content_urls.desktop.page` for the link.
 3. A link opens the full article in a new tab.
+4. A gilt ring marks the selected place on the map. Escape or the close button closes the panel and removes the ring; the keyboard focus moves into the panel and back.
+5. On devices with a mouse, a small label with the name and the dates shows when the pointer is on a marker. Points outside the globe disc never hit a marker (in globe view MapLibre maps them to the globe edge).
 
 If the API request fails, the panel keeps the data from step 1 and the link.
 

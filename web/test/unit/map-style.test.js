@@ -2,7 +2,7 @@ import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { baseStyle, fallbackStyle, graticule, rasterStyle } from '../../src/basemap.js';
 import { mergeGlobes } from '../../src/globes.js';
-import { CIRCLE_LAYER, LABEL_LAYER, SOURCE_ID, colorExpression, withItems } from '../../src/items-layer.js';
+import { CIRCLE_LAYER, LABEL_LAYER, SELECTED_LAYER, SELECTED_SOURCE, SOURCE_ID, colorExpression, withItems } from '../../src/items-layer.js';
 import { SKY, TOKENS } from '../../src/tokens.js';
 
 const ENTRIES = [
@@ -84,8 +84,9 @@ describe('withItems', () => {
     expect(validateStyleMin(s)).toEqual([]);
     expect(s.sources[SOURCE_ID]).toEqual({ type: 'vector', url: 'pmtiles://http://site.test/sample/earth.pmtiles' });
     const ids = s.layers.map((l) => l.id);
-    expect(ids.slice(-2)).toEqual([CIRCLE_LAYER, LABEL_LAYER]);
-    expect(s.layers.at(-2).filter).toEqual(filter);
+    expect(ids).toContain(CIRCLE_LAYER);
+    expect(ids.at(-1)).toBe(LABEL_LAYER);
+    expect(s.layers.find((l) => l.id === CIRCLE_LAYER).filter).toEqual(filter);
     expect(s.layers.at(-1).filter).toEqual(filter);
     expect(base.sources[SOURCE_ID]).toBeUndefined(); // input not changed
   });
@@ -153,7 +154,7 @@ describe('mergeGlobes with raster base maps', () => {
 describe('marker look', () => {
   it('uses the tokens and the italic label font', () => {
     const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1]);
-    const circles = s.layers.at(-2);
+    const circles = s.layers.find((l) => l.id === CIRCLE_LAYER);
     const labels = s.layers.at(-1);
     expect(circles.paint['circle-stroke-color']).toBe(TOKENS.space);
     expect(circles.paint['circle-stroke-width']).toBe(0.8);
@@ -166,11 +167,21 @@ describe('marker look', () => {
 describe('marker size', () => {
   it('is smaller at middle zoom levels', () => {
     const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1]);
-    expect(s.layers.at(-2).paint['circle-radius']).toEqual([
+    expect(s.layers.find((l) => l.id === CIRCLE_LAYER).paint['circle-radius']).toEqual([
       'interpolate', ['linear'], ['zoom'],
       0, ['interpolate', ['linear'], ['get', 'i'], 0, 1.2, 50, 3],
       6, ['interpolate', ['linear'], ['get', 'i'], 0, 2.5, 50, 5],
       12, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
     ]);
+  });
+});
+
+describe('selection ring', () => {
+  it('has an empty selection source and a ring layer between circles and labels', () => {
+    const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 1]);
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.sources[SELECTED_SOURCE]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    expect(s.layers.slice(-3).map((l) => l.id)).toEqual([CIRCLE_LAYER, SELECTED_LAYER, LABEL_LAYER]);
+    expect(s.layers.at(-2).paint['circle-stroke-color']).toBe(TOKENS.gilt);
   });
 });

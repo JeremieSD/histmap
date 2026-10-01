@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { panelModel } from '../../src/panel-model.js';
+import { hoverText, panelModel } from '../../src/panel-model.js';
 import { articleUrl, fetchSummary, summaryUrl } from '../../src/wiki.js';
 
 const GROUPS = [
@@ -62,5 +62,15 @@ describe('panelModel', () => {
   it('falls back to title, Undated and Other', () => {
     const m = panelModel({ qid: 7, title: 'Unknown Thing', u: 1, g: 10 }, GROUPS);
     expect([m.heading, m.dates, m.group]).toEqual(['Unknown Thing', 'Undated', 'Other']);
+  });
+});
+
+describe('hoverText', () => {
+  it('shows the label and the dates', () => {
+    expect(hoverText({ title: 'Osaka Test Castle', label: 'Ōsaka Testcastle', s: 1200 })).toBe('Ōsaka Testcastle · 1200 – present');
+    expect(hoverText({ title: 'Battle', s: -489, e: -489 })).toBe('Battle · 490 BCE');
+  });
+  it('leaves out "Undated"', () => {
+    expect(hoverText({ title: 'Unknown Thing', u: 1 })).toBe('Unknown Thing');
   });
 });

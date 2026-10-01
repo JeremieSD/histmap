@@ -13,13 +13,14 @@ import { globeChangeCamera } from './camera.js';
 import { DATA_BASE } from './config.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
-import { bindHalo } from './halo.js';
+import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
-import { CIRCLE_LAYER, LABEL_LAYER, withItems } from './items-layer.js';
-import { panelModel } from './panel-model.js';
+import { CIRCLE_LAYER, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } from './items-layer.js';
+import { hoverText, panelModel } from './panel-model.js';
 import {
-  bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraTicks, buildGlobeMenu, buildGroupList,
-  clearMessage, openPanel, showMessage, showSummary,
+  bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
+  buildGroupList, clearMessage, closePanel, hideHover, markPreset, openPanel, setLoading, showHover, showMessage,
+  showSummary,
 } from './ui.js';
 import { perFrame, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
@@ -113,7 +114,16 @@ async function start() {
     writeHash();
   }
 
+  // Gilt ring on the place in the info panel (the source exists only on globes with markers).
+  const select = (feature) => {
+    const data = feature
+      ? { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: feature.geometry }] }
+      : NO_SELECTION;
+    map.getSource(SELECTED_SOURCE)?.setData(data);
+  };
+
   buildGlobeMenu(globes, state.globe, (slug) => {
+    closePanel();
     const { start } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
     map.jumpTo(start);
     showGlobe(slug, true);
@@ -126,22 +136,49 @@ async function start() {
     state.undated = on;
     applyFilter();
   });
-  bindSlider(state.from, state.to, (from, to) => {
+  const slider = bindSlider(state.from, state.to, (from, to) => {
     state.from = from;
     state.to = to;
+    markPreset(from, to);
     applyFilter();
   });
   buildEraTicks();
+  buildEraPresets((from, to) => slider.setRange(from, to));
+  markPreset(state.from, state.to);
   bindPanelToggle();
-  bindPanelClose();
+  bindPanelClose(() => select(null));
+
+  map.on('dataloading', () => setLoading(true));
+  map.on('idle', () => setLoading(false));
 
   map.on('moveend', writeHash);
-  map.on('mouseenter', CIRCLE_LAYER, () => { map.getCanvas().style.cursor = 'pointer'; });
-  map.on('mouseleave', CIRCLE_LAYER, () => { map.getCanvas().style.cursor = ''; });
+  map.on('mouseenter', CIRCLE_LAYER, (e) => {
+    if (pointOnGlobe(map, e.point)) map.getCanvas().style.cursor = 'pointer';
+  });
+  map.on('mouseleave', CIRCLE_LAYER, () => {
+    map.getCanvas().style.cursor = '';
+    hideHover();
+  });
+  if (matchMedia('(hover: hover)').matches) {
+    map.on('mousemove', CIRCLE_LAYER, (e) => {
+      const props = e.features?.[0]?.properties;
+      if (!props || !pointOnGlobe(map, e.point)) {
+        hideHover();
+        map.getCanvas().style.cursor = '';
+        return;
+      }
+      map.getCanvas().style.cursor = 'pointer';
+      showHover(hoverText(props), e.point.x, e.point.y);
+    });
+    // Leaving the canvas onto a panel gives no layer mouseleave.
+    map.on('mouseout', hideHover);
+  }
   map.on('click', CIRCLE_LAYER, async (e) => {
     const props = e.features?.[0]?.properties;
-    if (!props) return;
+    if (!props || !pointOnGlobe(map, e.point)) return;
     const model = panelModel(props, groups);
+    hideHover();
+    select(e.features[0]);
     openPanel(model);
     showSummary(model.qid, await fetchSummary(props.title));
   });

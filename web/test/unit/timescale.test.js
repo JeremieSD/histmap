@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SLIDER_MAX, anchors, eraTicks, normalizeRange, posOf, yearAt } from '../../src/timescale.js';
+import { ERA_PRESETS, SLIDER_MAX, anchors, eraTicks, normalizeRange, posOf, presetFor, yearAt } from '../../src/timescale.js';
 
 const NOW = 2026;
 
@@ -52,5 +52,25 @@ describe('eraTicks', () => {
     expect(t.map((x) => x.label)).toEqual(['500 BCE', '500 CE', '1000', '1500', '1800', '1900', '1950']);
     expect(t.map((x) => x.pos)).toEqual([...t.map((x) => x.pos)].sort((a, b) => a - b));
     expect(t[3].pos).toBe(600);
+  });
+});
+
+describe('era presets', () => {
+  it('cover the whole slider without gaps', () => {
+    const eras = ERA_PRESETS.filter((p) => p.id !== 'all');
+    expect(eras[0].from).toBe(-2999);
+    for (let i = 1; i < eras.length; i++) expect(eras[i].from).toBe(eras[i - 1].to + 1);
+    expect(eras.at(-1).to).toBe(2026);
+    expect(ERA_PRESETS.map((p) => p.label)).toEqual(['Antiquity', 'Middle Ages', 'Early modern', '19th c.', '20th c.', 'Today', 'All']);
+  });
+
+  it('presetFor finds the preset of a range', () => {
+    expect(presetFor(500, 1499, 2026)).toBe('middle-ages');
+    expect(presetFor(-2999, 2026, 2026)).toBe('all');
+    expect(presetFor(500, 1500, 2026)).toBeNull();
+  });
+
+  it('marks 1950 as a minor tick', () => {
+    expect(eraTicks(2026).filter((t) => t.minor).map((t) => t.label)).toEqual(['1950']);
   });
 });
