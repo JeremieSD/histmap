@@ -8,12 +8,21 @@ async function open(page, hash = '') {
 }
 
 async function markerPoint(page) {
-  const p = await page.evaluate(() => {
+  // In globe view a large queryRenderedFeatures box finds almost nothing (MapLibre), so take the
+  // positions from the source data and confirm each with a small box around its screen point.
+  const find = () => {
     const { map } = window.histmap;
-    const f = map.queryRenderedFeatures({ layers: ['items-circles'] })[0];
-    const q = map.project(f.geometry.coordinates);
-    return { x: q.x, y: q.y };
-  });
+    const c = map.getCanvas();
+    for (const f of map.querySourceFeatures('items', { sourceLayer: 'items' })) {
+      const q = map.project(f.geometry.coordinates);
+      if (q.x < 20 || q.y < 20 || q.x > c.clientWidth - 20 || q.y > c.clientHeight - 20) continue;
+      const hit = map.queryRenderedFeatures([[q.x - 3, q.y - 3], [q.x + 3, q.y + 3]], { layers: ['items-circles'] });
+      if (hit.length) return { x: q.x, y: q.y };
+    }
+    return null;
+  };
+  await page.waitForFunction(`(${find})() !== null`);
+  const p = await page.evaluate((fn) => eval(fn)(), `(${find})`);
   const box = await page.locator('#map canvas').boundingBox();
   return { x: box.x + p.x, y: box.y + p.y };
 }
@@ -78,3 +87,23 @@ test('a click in empty space next to the globe opens nothing', async ({ page }) 
   await expect(page.locator('#info')).toBeHidden();
   await expect(page.locator('#hover')).toBeHidden();
 });
+
+const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+
+for (const size of [{ width: 390, height: 844 }, { width: 1280, height: 720 }]) {
+  test(`info panel with a long text stays clear of the slider (${size.width}px), no empty image frame`, async ({ page }) => {
+    await page.setViewportSize(size);
+    const long = 'A long summary sentence about this place. '.repeat(60);
+    await page.route('https://en.wikipedia.org/api/rest_v1/**', (r) => r.fulfill({ json: { extract: long, thumbnail: null, content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/X' } } } }));
+    await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
+    await page.goto('/');
+    await page.waitForFunction(() => window.histmap?.ready === true);
+    const pt = await markerPoint(page);
+    await page.mouse.click(pt.x, pt.y);
+    await expect(page.locator('#info-extract')).toContainText('A long summary');
+    await expect(page.locator('#info-image')).toBeHidden();
+    const info = await page.locator('#info').boundingBox();
+    const time = await page.locator('#time').boundingBox();
+    expect(overlap(info, time), `info ${JSON.stringify(info)} time ${JSON.stringify(time)}`).toBe(false);
+  });
+}

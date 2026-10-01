@@ -14,6 +14,8 @@
 }
 
 html, body { margin: 0; height: 100%; }
+/* Rules with display (for example #info img) must not show hidden elements. */
+[hidden] { display: none !important; }
 body {
   font-family: var(--serif);
   color: var(--ink);
@@ -124,8 +126,9 @@ input[type='checkbox'] { accent-color: var(--gilt); }
 
 #message { top: 12px; left: 50%; transform: translateX(-50%); font-style: italic; color: var(--parchment); }
 
-#info { top: 120px; right: 12px; width: 310px; max-height: calc(100% - 230px); overflow: auto; }
-#info img { max-width: 100%; display: block; margin: 4px 0 10px; padding: 3px; border: 1px solid var(--gilt); background: var(--space); }
+/* top 120px (below the zoom buttons); the bottom stays above the time slider (about 160px). */
+#info { top: 120px; right: 12px; width: 310px; max-height: calc(100% - 300px); overflow: auto; }
+#info img { max-width: 100%; max-height: 220px; object-fit: contain; display: block; margin: 4px 0 10px; padding: 3px; border: 1px solid var(--gilt); background: var(--space); }
 #info-heading:focus { outline: none; }
 #info-heading { font-size: 24px; line-height: 1.15; margin: 4px 0 6px; }
 #info-heading::first-letter { font-size: 2.2em; float: left; line-height: 0.85; margin: 4px 6px 0 0; color: var(--gilt); }
@@ -147,5 +150,6 @@ input[type='checkbox'] { accent-color: var(--gilt); }
   #eras button { font-size: 12px; }
   #time span { min-width: 52px; font-size: 11px; }
   #ticks .tick:nth-child(even) { display: none; }
-  #info { left: 12px; right: 12px; width: auto; top: auto; bottom: 130px; max-height: 45%; }
+  /* The time slider with two rows of era buttons ends about 165px above the bottom. */
+  #info { left: 12px; right: 12px; width: auto; top: auto; bottom: 175px; max-height: 45%; }
 }
