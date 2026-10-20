@@ -10,6 +10,7 @@ export const SUBJECT_YEARS = {
   outrigger: { from: -1500 },
   stupa: { from: -500 },
   geoglyph: { from: -500 },
+  rock_tomb: { from: -99 },
   apadana: { from: -559, to: -329 },
   great_wall: { from: -700 },
   trireme: { from: -700, to: 400 },
@@ -40,6 +41,7 @@ export const SUBJECT_YEARS = {
   brooklyn_bridge: { from: 1883 },
   statue_of_liberty: { from: 1886 },
   // Today (2000 on)
+  hydro_dam: { from: 1882 },
   research_station: { from: 1904 },
   radio_telescope: { from: 1937 },
   container_port: { from: 1956 },
@@ -229,7 +231,7 @@ export const PLACEMENTS = [
   { subject: 'tea', lon: 93.0, lat: 26.6, from: 1839, to: STILL, rank: 1 }, // Assam
   { subject: 'tea', lon: 80.75, lat: 7.0, from: 1867, to: STILL, rank: 2 }, // Ceylon
   { subject: 'railway', lon: 78.0, lat: 22.0, from: 1853, to: STILL, rank: 2 }, // Indian railways
-  { subject: 'elephant', lon: 76.0, lat: 15.0, from: 1900, to: STILL, rank: 2 }, // Mysore
+  { subject: 'elephant', lon: 76.6, lat: 12.3, from: 1900, to: STILL, rank: 2 }, // Mysore
   { subject: 'cotton', lon: 73.0, lat: 21.0, from: 1860, to: STILL, rank: 3 }, // Gujarat and Bombay mills
   { subject: 'factory', lon: 86.2, lat: 22.8, from: 1912, to: STILL, rank: 3 }, // Tata steel, Jamshedpur
   // East and Southeast Asia
@@ -237,7 +239,7 @@ export const PLACEMENTS = [
   { subject: 'factory', lon: 135.5, lat: 34.69, from: 1880, to: STILL, rank: 1 }, // Osaka, the Manchester of the East
   { subject: 'car', lon: 137.15, lat: 35.08, from: 1937, to: STILL, rank: 3 }, // Toyota
   { subject: 'tea', lon: 118.0, lat: 27.0, from: 1800, to: STILL, rank: 2 }, // Fujian
-  { subject: 'pagoda', lon: 114.36, lat: 34.8, from: 1049, to: STILL, rank: 2 }, // Iron Pagoda, Kaifeng
+  { subject: 'pagoda', lon: 114.36, lat: 34.8, from: 1900, to: STILL, rank: 2 }, // Iron Pagoda, Kaifeng (Pictorial only: no second Blaeu pagoda)
   { subject: 'sheep', lon: 112.0, lat: 45.5, from: 1800, to: STILL, rank: 2 }, // Mongolian herds
   { subject: 'elephant', lon: 98.5, lat: 18.8, from: 1800, to: STILL, rank: 3 }, // teak elephants, Burma and Siam
   { subject: 'sugar_cane', lon: 123.0, lat: 10.4, from: 1850, to: STILL, rank: 2 }, // Negros, Philippines
@@ -254,7 +256,7 @@ export const PLACEMENTS = [
   { subject: 'camel', lon: 5.0, lat: 23.0, from: 1800, to: STILL, rank: 1 }, // Saharan caravans
   { subject: 'cotton', lon: 31.0, lat: 30.9, from: 1820, to: STILL, rank: 3 }, // Nile Delta
   { subject: 'cotton', lon: 33.3, lat: 14.4, from: 1925, to: STILL, rank: 2 }, // Gezira Scheme, Sudan
-  { subject: 'railway', lon: 32.5, lat: 18.5, from: 1898, to: STILL, rank: 3 }, // Sudan railway (Cape to Cairo)
+  { subject: 'railway', lon: 33.5, lat: 19.3, from: 1898, to: STILL, rank: 3 }, // Sudan railway (Cape to Cairo)
   { subject: 'coffee', lon: 37.5, lat: 7.0, from: 1800, to: STILL, rank: 3 }, // Ethiopia
   { subject: 'elephant', lon: 38.5, lat: -3.0, from: 1800, to: STILL, rank: 1 }, // Tsavo, Kenya
   { subject: 'tea', lon: 35.3, lat: -0.4, from: 1924, to: STILL, rank: 3 }, // Kericho, Kenya
@@ -263,7 +265,7 @@ export const PLACEMENTS = [
   { subject: 'oil_derrick', lon: 6.3, lat: 4.75, from: 1956, to: STILL, rank: 2 }, // Oloibiri, Nigeria
   { subject: 'oil_derrick', lon: 19.8, lat: 28.9, from: 1959, to: STILL, rank: 2 }, // Zelten, Libya
   { subject: 'mine', lon: 28.2, lat: -12.8, from: 1928, to: STILL, rank: 2 }, // Copperbelt
-  { subject: 'railway', lon: 28.5, lat: -17.5, from: 1905, to: STILL, rank: 2 }, // Victoria Falls Bridge (Cape to Cairo)
+  { subject: 'railway', lon: 25.86, lat: -17.93, from: 1905, to: STILL, rank: 2 }, // Victoria Falls Bridge (Cape to Cairo)
   { subject: 'mine', lon: 28.0, lat: -26.2, from: 1886, to: STILL, rank: 1 }, // Witwatersrand gold
   { subject: 'mine', lon: 24.77, lat: -28.74, from: 1871, to: STILL, rank: 3 }, // Kimberley diamonds
   { subject: 'mine', lon: -6.9, lat: 32.9, from: 1921, to: STILL, rank: 3 }, // Khouribga phosphates
@@ -363,7 +365,7 @@ export const PLACEMENTS = [
   { subject: 'walled_city', lon: 2.35, lat: 48.86, from: 500, to: 1259, rank: 2 }, // Paris (Notre-Dame from 1260)
   { subject: 'walled_city', lon: -4.02, lat: 39.86, from: 500, to: 1499, rank: 3 }, // Toledo
   { subject: 'walled_city', lon: 19.94, lat: 50.06, from: 1038, to: 1499, rank: 3 }, // Krakow
-  { subject: 'walled_city', lon: 18.29, lat: 57.64, from: 1250, to: 1499, rank: 3 }, // Visby, Hanseatic walls
+  { subject: 'walled_city', lon: 18.29, lat: 57.64, from: 1288, to: 1499, rank: 3 }, // Visby, Hanseatic walls
   { subject: 'castle', lon: -3.59, lat: 37.18, from: 1238, to: 1492, rank: 2 }, // Alhambra, Granada
   { subject: 'castle', lon: 2.36, lat: 43.21, from: 1130, to: 1499, rank: 3 }, // Carcassonne
   { subject: 'castle', lon: 19.03, lat: 54.04, from: 1274, to: 1499, rank: 2 }, // Marienburg (Malbork), Teutonic Order
@@ -375,7 +377,8 @@ export const PLACEMENTS = [
   { subject: 'cathedral', lon: 10.4, lat: 63.43, from: 1070, to: 1499, rank: 2 }, // Nidaros, Trondheim
   { subject: 'church', lon: -6.41, lat: 56.33, from: 563, to: 1499, rank: 2 }, // Iona Abbey
   { subject: 'church', lon: -7.99, lat: 53.33, from: 545, to: 1499, rank: 3 }, // Clonmacnoise
-  { subject: 'church', lon: 13.81, lat: 41.49, from: 529, to: 1499, rank: 3 }, // Monte Cassino
+  { subject: 'church', lon: 13.81, lat: 41.49, from: 529, to: 576, rank: 3 }, // Monte Cassino (sacked by the Lombards about 577)
+  { subject: 'church', lon: 13.81, lat: 41.49, from: 718, to: 1499, rank: 3 }, // Monte Cassino, refounded 718
   { subject: 'church', lon: 4.66, lat: 46.43, from: 910, to: 1499, rank: 2 }, // Cluny Abbey
   { subject: 'church', lon: 6.08, lat: 50.78, from: 796, to: 1499, rank: 3 }, // Palatine Chapel, Aachen
   { subject: 'church', lon: 24.33, lat: 40.16, from: 963, to: 1499, rank: 3 }, // Mount Athos (Great Lavra)
@@ -409,10 +412,11 @@ export const PLACEMENTS = [
   { subject: 'elephant', lon: 80.5, lat: 22.0, from: 500, to: 1499, rank: 1 }, // India
   { subject: 'elephant', lon: 80.7, lat: 7.8, from: 500, to: 1499, rank: 3 }, // Sri Lanka
   // Medieval East and Southeast Asia
-  { subject: 'chinese_city', lon: 112.45, lat: 34.62, from: 500, to: 581, rank: 1 }, // Luoyang
+  { subject: 'chinese_city', lon: 112.45, lat: 34.62, from: 500, to: 534, rank: 1 }, // Luoyang
   { subject: 'chinese_city', lon: 108.94, lat: 34.26, from: 582, to: 904, rank: 1 }, // Chang'an
   { subject: 'pagoda', lon: 108.96, lat: 34.22, from: 905, to: 1499, rank: 3 }, // Giant Wild Goose Pagoda, Xi'an
   { subject: 'chinese_city', lon: 114.31, lat: 34.8, from: 960, to: 1127, rank: 1 }, // Kaifeng, Song capital
+  { subject: 'pagoda', lon: 114.36, lat: 34.8, from: 1128, to: 1499, rank: 2 }, // Iron Pagoda, Kaifeng (built 1049; shown once the Song capital is gone)
   { subject: 'chinese_city', lon: 120.16, lat: 30.27, from: 1132, to: 1499, rank: 1 }, // Hangzhou (Lin'an, Quinsai)
   { subject: 'chinese_city', lon: 116.4, lat: 39.9, from: 1267, to: 1499, rank: 1 }, // Khanbaliq (Dadu), Beijing
   { subject: 'chinese_city', lon: 118.78, lat: 32.06, from: 1368, to: 1430, rank: 3 }, // Nanjing, early Ming capital
@@ -425,7 +429,7 @@ export const PLACEMENTS = [
   // Medieval Africa
   { subject: 'enthroned_king', lon: -7.98, lat: 15.77, from: 700, to: 1076, rank: 1 }, // king of Ghana, Koumbi Saleh
   { subject: 'enthroned_king', lon: -6.5, lat: 13.0, from: 1235, to: 1499, rank: 1 }, // king of Mali (Mansa Musa in the Catalan Atlas)
-  { subject: 'walled_city', lon: -3.0, lat: 16.77, from: 1100, to: 1499, rank: 2 }, // Timbuktu
+  { subject: 'domed_city', lon: -3.0, lat: 16.77, from: 1100, to: 1499, rank: 2 }, // Timbuktu
   { subject: 'walled_city', lon: 5.62, lat: 6.34, from: 1180, to: 1499, rank: 2 }, // Benin City walls
   { subject: 'walled_city', lon: 14.5, lat: 13.8, from: 700, to: 1380, rank: 3 }, // Njimi, Kanem
   { subject: 'walled_city', lon: 14.24, lat: -6.27, from: 1390, to: 1499, rank: 3 }, // Mbanza Kongo
@@ -437,16 +441,16 @@ export const PLACEMENTS = [
   { subject: 'domed_city', lon: -4.78, lat: 37.88, from: 784, to: 1236, rank: 1 }, // Cordoba, the Mezquita
   { subject: 'stone_enclosure', lon: 30.93, lat: -20.27, from: 1100, to: 1450, rank: 1 }, // Great Zimbabwe
   { subject: 'stone_enclosure', lon: 29.39, lat: -22.2, from: 1075, to: 1220, rank: 3 }, // Mapungubwe
-  { subject: 'prester_john', lon: 39.04, lat: 12.03, from: 1181, to: 1499, rank: 1 }, // Lalibela, the land of Prester John
+  { subject: 'prester_john', lon: 39.04, lat: 12.03, from: 1306, to: 1499, rank: 1 }, // Lalibela, the land of Prester John
   { subject: 'church', lon: 38.72, lat: 14.13, from: 500, to: 940, rank: 1 }, // Aksum, St Mary of Zion
-  { subject: 'church', lon: 30.47, lat: 18.22, from: 500, to: 1400, rank: 2 }, // Old Dongola, Makuria
+  { subject: 'church', lon: 30.47, lat: 18.22, from: 569, to: 1400, rank: 2 }, // Old Dongola, Makuria
   { subject: 'camel', lon: -2.0, lat: 22.0, from: 500, to: 1499, rank: 1 }, // Saharan gold and salt caravans
   { subject: 'camel', lon: 14.0, lat: 25.0, from: 700, to: 1499, rank: 2 }, // Fezzan to Kanem
   { subject: 'elephant', lon: 24.0, lat: 2.0, from: 500, to: 1499, rank: 2 }, // Central Africa
   // The medieval Americas and Oceania
   { subject: 'mound_city', lon: -90.06, lat: 38.66, from: 1050, to: 1350, rank: 1 }, // Cahokia
   { subject: 'mound_city', lon: -87.63, lat: 33.0, from: 1100, to: 1450, rank: 3 }, // Moundville
-  { subject: 'step_pyramid', lon: -99.13, lat: 19.43, from: 1325, to: 1521, rank: 1 }, // Tenochtitlan, Templo Mayor
+  { subject: 'step_pyramid', lon: -99.13, lat: 19.43, from: 1325, to: 1499, rank: 1 }, // Tenochtitlan, Templo Mayor
   { subject: 'step_pyramid', lon: -98.84, lat: 19.69, from: 500, to: 550, rank: 1 }, // Teotihuacan
   { subject: 'step_pyramid', lon: -99.34, lat: 20.06, from: 950, to: 1150, rank: 2 }, // Tula, Toltecs
   { subject: 'step_pyramid', lon: -96.77, lat: 17.04, from: 500, to: 750, rank: 3 }, // Monte Alban
@@ -550,11 +554,11 @@ export const PLACEMENTS = [
   { subject: 'milestone', lon: -1.0, lat: 39.0, from: -7, to: 499, rank: 3 }, // Via Augusta, Hispania
   { subject: 'milestone', lon: 22.5, lat: 40.9, from: -145, to: 499, rank: 3 }, // Via Egnatia
   { subject: 'milestone', lon: 32.0, lat: 39.0, from: -129, to: 499, rank: 3 }, // roads of Asia Minor
-  { subject: 'milestone', lon: 6.0, lat: 35.5, from: 14, to: 439, rank: 3 }, // roads of Africa Proconsularis
+  { subject: 'milestone', lon: 9.5, lat: 35.5, from: 14, to: 439, rank: 3 }, // roads of Africa Proconsularis
   { subject: 'elephant', lon: 7.0, lat: 45.2, from: -217, to: -216, rank: 1 }, // Hannibal crosses the Alps
   // Africa
   { subject: 'walled_city', lon: 10.32, lat: 36.85, from: -813, to: -145, rank: 1 }, // Carthage
-  { subject: 'walled_city', lon: 10.32, lat: 36.85, from: -48, to: 499, rank: 1 }, // Roman Carthage
+  { subject: 'walled_city', lon: 10.32, lat: 36.85, from: -43, to: 499, rank: 1 }, // Roman Carthage
   { subject: 'amphitheatre', lon: 10.71, lat: 35.3, from: 238, to: 499, rank: 2 }, // Thysdrus (El Djem)
   { subject: 'elephant', lon: 9.0, lat: 34.6, from: -300, to: -145, rank: 2 }, // Carthaginian war elephants
   { subject: 'walled_city', lon: 29.92, lat: 31.2, from: -330, to: 499, rank: 1 }, // Alexandria
@@ -563,7 +567,7 @@ export const PLACEMENTS = [
   { subject: 'nubian_pyramids', lon: 31.9, lat: 18.5, from: -750, to: -300, rank: 1 }, // El-Kurru and Nuri (Napata)
   { subject: 'stele', lon: 38.72, lat: 14.13, from: 300, to: 499, rank: 1, scale: 0.85 }, // Aksum
   { subject: 'nubian_pyramids', lon: 33.75, lat: 16.94, from: -299, to: 350, rank: 1, scale: 0.85 }, // Meroe
-  { subject: 'nok_head', lon: 8.0, lat: 9.6, from: -1499, to: 499, rank: 1 }, // Nok
+  { subject: 'nok_head', lon: 8.0, lat: 9.6, from: -899, to: 499, rank: 1 }, // Nok
   { subject: 'walled_city', lon: 13.15, lat: 26.55, from: -499, to: 499, rank: 2 }, // Garama (Garamantes)
   { subject: 'camel', lon: 2.0, lat: 22.0, from: 200, to: 499, rank: 1 }, // Sahara
   { subject: 'camel', lon: 45.0, lat: 8.0, from: -1000, to: 499, rank: 3 }, // Horn of Africa
@@ -587,15 +591,15 @@ export const PLACEMENTS = [
   { subject: 'walled_city', lon: 44.58, lat: 33.09, from: 226, to: 499, rank: 2 }, // Ctesiphon
   { subject: 'temple', lon: 36.2, lat: 34.0, from: 60, to: 499, rank: 2 }, // Baalbek
   { subject: 'temple', lon: 38.27, lat: 34.55, from: 32, to: 499, rank: 3 }, // Temple of Bel, Palmyra
-  { subject: 'rock_tomb', lon: 35.44, lat: 30.32, from: -300, to: 499, rank: 1 }, // Petra
-  { subject: 'rock_tomb', lon: 37.95, lat: 26.79, from: -100, to: 499, rank: 3 }, // Hegra
+  { subject: 'rock_tomb', lon: 35.44, lat: 30.32, from: -99, to: 499, rank: 1 }, // Petra
+  { subject: 'rock_tomb', lon: 37.95, lat: 26.79, from: 0, to: 499, rank: 3 }, // Hegra
   { subject: 'apadana', lon: 52.89, lat: 29.93, from: -517, to: -329, rank: 1 }, // Persepolis
   { subject: 'apadana', lon: 48.25, lat: 32.19, from: -519, to: -329, rank: 2 }, // Susa
   { subject: 'camel', lon: 45.0, lat: 22.0, from: -1000, to: 499, rank: 1 }, // Arabia
   { subject: 'camel', lon: 37.5, lat: 27.0, from: -300, to: 106, rank: 3 }, // Nabataean incense road
   { subject: 'camel', lon: 57.0, lat: 32.0, from: -900, to: 499, rank: 3 }, // Persia
   { subject: 'camel', lon: 75.0, lat: 39.5, from: -129, to: 499, rank: 2 }, // Silk Road, Tarim Basin
-  { subject: 'elephant', lon: 38.0, lat: 35.5, from: -305, to: -63, rank: 3 }, // Seleucid war elephants (Apamea)
+  { subject: 'elephant', lon: 38.0, lat: 35.5, from: -305, to: -187, rank: 3 }, // Seleucid war elephants (Apamea)
   // Central and South Asia
   { subject: 'walled_city', lon: 62.17, lat: 38.21, from: -2299, to: -1700, rank: 2 }, // Gonur Tepe
   { subject: 'walled_city', lon: 61.33, lat: 30.6, from: -2999, to: -1800, rank: 3 }, // Shahr-i Sokhta
@@ -605,12 +609,12 @@ export const PLACEMENTS = [
   { subject: 'walled_city', lon: 68.14, lat: 27.33, from: -2499, to: -1900, rank: 1 }, // Mohenjo-daro
   { subject: 'walled_city', lon: 72.86, lat: 30.63, from: -2599, to: -1900, rank: 2 }, // Harappa
   { subject: 'walled_city', lon: 85.14, lat: 25.6, from: -489, to: 499, rank: 1 }, // Pataliputra
-  { subject: 'stupa', lon: 77.74, lat: 23.48, from: -249, to: 499, rank: 1 }, // Sanchi
+  { subject: 'stupa', lon: 77.74, lat: 23.48, from: -99, to: 499, rank: 1 }, // Sanchi (the motif draws the toranas of the 1st century BCE)
   { subject: 'stupa', lon: 80.82, lat: 24.45, from: -149, to: 499, rank: 3 }, // Bharhut
   { subject: 'stupa', lon: 80.36, lat: 16.57, from: -199, to: 499, rank: 2 }, // Amaravati
   { subject: 'stupa', lon: 80.39, lat: 8.35, from: -139, to: 499, rank: 1 }, // Ruwanwelisaya, Anuradhapura
   { subject: 'stupa', lon: 72.83, lat: 33.75, from: -249, to: 499, rank: 2 }, // Dharmarajika, Taxila
-  { subject: 'elephant', lon: 80.0, lat: 21.0, from: -1500, to: 499, rank: 1 }, // India
+  { subject: 'elephant', lon: 80.0, lat: 21.0, from: -999, to: 499, rank: 1 }, // India, war elephants
   { subject: 'elephant', lon: 80.7, lat: 7.6, from: -500, to: 499, rank: 3 }, // Taprobane (Sri Lanka)
   { subject: 'elephant', lon: 100.0, lat: 15.0, from: -500, to: 499, rank: 3 }, // mainland Southeast Asia
   { subject: 'walled_city', lon: 105.1, lat: 10.2, from: 100, to: 499, rank: 3 }, // Oc Eo (Funan)
@@ -621,7 +625,7 @@ export const PLACEMENTS = [
   { subject: 'chinese_city', lon: 114.3, lat: 36.12, from: -1299, to: -1045, rank: 1 }, // Yin (Anyang), Shang
   { subject: 'chinese_city', lon: 108.75, lat: 34.22, from: -1045, to: -770, rank: 1 }, // Haojing, Western Zhou
   { subject: 'chinese_city', lon: 112.45, lat: 34.68, from: -769, to: -255, rank: 1 }, // Luoyi, Eastern Zhou
-  { subject: 'chinese_city', lon: 118.3, lat: 36.85, from: -850, to: -221, rank: 3 }, // Linzi (Qi)
+  { subject: 'chinese_city', lon: 118.3, lat: 36.85, from: -850, to: -220, rank: 3 }, // Linzi (Qi)
   { subject: 'terracotta_warrior', lon: 109.27, lat: 34.38, from: -209, to: 499, rank: 1 }, // Terracotta Army, Lintong
   { subject: 'chinese_city', lon: 108.88, lat: 34.31, from: -201, to: 499, rank: 2 }, // Chang'an
   { subject: 'chinese_city', lon: 112.45, lat: 34.68, from: 25, to: 499, rank: 1 }, // Luoyang, Eastern Han
@@ -693,7 +697,8 @@ export const PLACEMENTS = [
   { subject: 'railway', lon: -1.4, lat: 54.55, from: 1825, to: 1899, rank: 3 }, // Stockton and Darlington
   { subject: 'railway', lon: 11.0, lat: 49.47, from: 1835, to: 1899, rank: 3 }, // Nuremberg and Furth
   { subject: 'railway', lon: 33.5, lat: 57.5, from: 1851, to: 1899, rank: 2 }, // St Petersburg and Moscow
-  { subject: 'crystal_palace', lon: -0.07, lat: 51.42, from: 1851, to: 1936, rank: 1 }, // Hyde Park 1851, Sydenham from 1854
+  { subject: 'crystal_palace', lon: -0.17, lat: 51.5, from: 1851, to: 1852, rank: 1 }, // Crystal Palace, Hyde Park (Great Exhibition)
+  { subject: 'crystal_palace', lon: -0.07, lat: 51.42, from: 1854, to: 1936, rank: 1 }, // Crystal Palace, Sydenham (rebuilt 1854)
   { subject: 'canal', lon: -4.7, lat: 57.1, from: 1822, to: 1899, rank: 3 }, // Caledonian Canal
   { subject: 'canal', lon: 14.5, lat: 58.5, from: 1832, to: 1899, rank: 3 }, // Gota Canal
   { subject: 'canal', lon: 9.6, lat: 54.2, from: 1895, to: 1899, rank: 3 }, // Kiel Canal
@@ -715,13 +720,13 @@ export const PLACEMENTS = [
   { subject: 'mine', lon: 60.0, lat: 57.0, from: 1800, to: 1899, rank: 3 }, // Ural iron and gold
   { subject: 'railway', lon: 75.0, lat: 55.0, from: 1896, to: 1899, rank: 2 }, // Trans-Siberian, West Siberian line
   { subject: 'railway', lon: 133.3, lat: 46.5, from: 1897, to: 1899, rank: 2 }, // Trans-Siberian, Ussuri line
-  { subject: 'railway', lon: 139.0, lat: 35.2, from: 1872, to: 1899, rank: 3 }, // Japan, Tokyo to Yokohama, Tokaido line
+  { subject: 'railway', lon: 139.7, lat: 35.5, from: 1872, to: 1899, rank: 3 }, // Japan, Tokyo to Yokohama
   { subject: 'explorer_camp', lon: 92.0, lat: 38.0, from: 1870, to: 1888, rank: 2 }, // Przhevalsky in Central Asia
   { subject: 'explorer_camp', lon: 83.0, lat: 39.0, from: 1895, to: 1899, rank: 3 }, // Hedin in the Taklamakan
   { subject: 'sugar_cane', lon: 112.5, lat: -7.6, from: 1830, to: 1899, rank: 3 }, // Java (Cultivation System)
   // Africa
-  { subject: 'explorer_camp', lon: -4.5, lat: 13.0, from: 1800, to: 1806, rank: 2 }, // Mungo Park on the Niger
-  { subject: 'explorer_camp', lon: 25.85, lat: -17.9, from: 1855, to: 1873, rank: 1 }, // Livingstone at Victoria Falls
+  { subject: 'explorer_camp', lon: -4.5, lat: 13.0, from: 1805, to: 1806, rank: 2 }, // Mungo Park on the Niger
+  { subject: 'explorer_camp', lon: 25.85, lat: -17.9, from: 1855, to: 1864, rank: 1 }, // Livingstone at Victoria Falls
   { subject: 'explorer_camp', lon: 34.5, lat: -12.0, from: 1859, to: 1873, rank: 2 }, // Livingstone at Lake Nyasa
   { subject: 'explorer_camp', lon: 29.6, lat: -4.9, from: 1869, to: 1873, rank: 2 }, // Livingstone and Stanley at Ujiji
   { subject: 'explorer_camp', lon: 33.2, lat: 0.4, from: 1858, to: 1863, rank: 2 }, // Speke at the source of the Nile
@@ -758,7 +763,7 @@ export const PLACEMENTS = [
   { subject: 'sheep', lon: -56.0, lat: -33.0, from: 1850, to: 1899, rank: 3 }, // Uruguay
   { subject: 'wheat', lon: -61.5, lat: -31.5, from: 1880, to: 1899, rank: 2 }, // Santa Fe colonies, Argentina
   { subject: 'railway', lon: -79.6, lat: 9.2, from: 1855, to: 1899, rank: 2 }, // Panama Railroad
-  { subject: 'explorer_camp', lon: -66.0, lat: 5.0, from: 1800, to: 1804, rank: 2 }, // Humboldt on the Orinoco
+  { subject: 'explorer_camp', lon: -66.0, lat: 5.0, from: 1800, to: 1800, rank: 2 }, // Humboldt on the Orinoco
   // Oceania
   { subject: 'mountains', lon: 150.0, lat: -27.0, from: 1800, to: 1899, rank: 2, scale: 1.25 }, // Great Dividing Range
   { subject: 'forest', lon: 146.5, lat: -42.0, from: 1800, to: 1899, rank: 2 }, // Van Diemen's Land
@@ -809,10 +814,10 @@ export const PLACEMENTS = [
   { subject: 'research_station', lon: 123.33, lat: -75.1, from: 2005, to: STILL, rank: 2 }, // Concordia Station
   { subject: 'research_station', lon: -26.2, lat: -75.6, from: 2012, to: STILL, rank: 2 }, // Halley VI
   { subject: 'research_station', lon: 11.93, lat: 78.92, from: 1968, to: STILL, rank: 2 }, // Ny-Alesund, Svalbard
-  { subject: 'rainforest', lon: -63.0, lat: -5.0, from: -2999, to: STILL, rank: 1 }, // Amazon
-  { subject: 'rainforest', lon: 23.0, lat: 0.5, from: -2999, to: STILL, rank: 1 }, // Congo Basin
-  { subject: 'rainforest', lon: 114.5, lat: 1.0, from: -2999, to: STILL, rank: 3 }, // Borneo
-  { subject: 'coral_reef', lon: 147.0, lat: -18.0, from: -2999, to: STILL, rank: 1 }, // Great Barrier Reef
-  { subject: 'coral_reef', lon: -87.8, lat: 17.3, from: -2999, to: STILL, rank: 2 }, // Mesoamerican Barrier Reef, Belize
+  { subject: 'rainforest', lon: -63.0, lat: -5.0, from: 2000, to: STILL, rank: 1 }, // Amazon
+  { subject: 'rainforest', lon: 23.0, lat: 0.5, from: 2000, to: STILL, rank: 1 }, // Congo Basin
+  { subject: 'rainforest', lon: 114.5, lat: 1.0, from: 2000, to: STILL, rank: 3 }, // Borneo
+  { subject: 'coral_reef', lon: 147.0, lat: -18.0, from: 2000, to: STILL, rank: 1 }, // Great Barrier Reef
+  { subject: 'coral_reef', lon: -87.8, lat: 17.3, from: 2000, to: STILL, rank: 2 }, // Mesoamerican Barrier Reef, Belize
   { subject: 'opera_house', lon: 151.21, lat: -33.86, from: 1973, to: STILL, rank: 1 }, // Sydney Opera House
 ];

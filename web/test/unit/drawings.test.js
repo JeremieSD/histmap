@@ -54,6 +54,12 @@ describe('placements', () => {
       milestone: { from: -311 },
       amphitheatre: { from: -70 },
       stupa: { from: -500 },
+      ziggurat: { to: -100 },
+      terracotta_warrior: { from: -246 },
+      nubian_pyramids: { from: -750 },
+      stele: { from: 200 },
+      geoglyph: { from: -500 },
+      rock_tomb: { from: -99 },
       longship: { from: 793, to: 1100 },
       mongol_rider: { from: 1206, to: 1368 },
       junk_treasure: { from: 1405, to: 1433 },
@@ -70,6 +76,7 @@ describe('placements', () => {
       container_port: { from: 1956 },
       offshore_wind: { from: 1991 },
       burj_khalifa: { from: 2010 },
+      hydro_dam: { from: 1882 },
     });
   });
 
@@ -189,6 +196,13 @@ describe('placementsFor', () => {
     const jerusalem = placementsFor('mappa', 1200).features.filter((f) => f.properties.icon === 'mappa:jerusalem');
     expect(jerusalem).toHaveLength(1);
     expect(jerusalem[0].properties.sort).toBe(0);
+  });
+
+  it('shows the Kaifeng Iron Pagoda in Mappa and Pictorial but not in Blaeu', () => {
+    const kaifeng = (era, year) => placementsFor(era, year).features.filter(({ geometry: { coordinates: [x, y] } }) => Math.abs(x - 114.36) < 0.1 && Math.abs(y - 34.8) < 0.1);
+    expect(kaifeng('mappa', 1300).map((f) => f.properties.icon)).toEqual(['mappa:pagoda']);
+    expect(kaifeng('blaeu', 1700)).toEqual([]);
+    expect(kaifeng('pictorial', 1950).map((f) => f.properties.icon)).toEqual(['pictorial:pagoda']);
   });
 
   it('shows no plane in 1300', () => {
