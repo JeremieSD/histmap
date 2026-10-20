@@ -1,9 +1,10 @@
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
+import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
 import { ERAS } from '../../src/eras.js';
-import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, withItems } from '../../src/items-layer.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
 import { TOKENS } from '../../src/tokens.js';
 
 const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf' };
@@ -131,5 +132,44 @@ describe('marker look default', () => {
   it('is the dark Celestial atlas look', () => {
     expect(DARK_LOOK).toEqual({ stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space });
     expect(ERA_DEFS.today.look).toEqual(DARK_LOOK);
+  });
+});
+
+describe('selection ring', () => {
+  const ring = (look) => withItems(buildEraStyle(ERA_DEFS.blaeu, CTX), 'http://x/e.pmtiles', GROUPS, true, look)
+    .layers.find((l) => l.id === SELECTED_LAYER).paint['circle-stroke-color'];
+
+  it('takes the colour of the look, or gilt', () => {
+    expect(ring(ERA_DEFS.blaeu.look)).toBe(ERA_DEFS.blaeu.look.ring);
+    expect(ring(DARK_LOOK)).toBe(TOKENS.gilt);
+  });
+});
+
+describe('Blaeu rhumb lines', () => {
+  const rose = { subject: 'compass_rose', lon: -38, lat: 30, from: 1500, to: 1799, rank: 1 };
+
+  it('draws 32 winds from each compass rose of the era', () => {
+    const fc = rhumbLines([rose, { ...rose, lon: 80 }, { ...rose, from: 1800, to: 1900 }, { ...rose, subject: 'galleon' }]);
+    expect(fc.features).toHaveLength(64);
+    for (const f of fc.features.slice(0, 32)) expect(f.geometry.coordinates[0]).toEqual([-38, 30]);
+    expect(fc.features.slice(0, 32).map((f) => f.properties.w).filter((w) => w === 0)).toHaveLength(8);
+    expect(fc.features.slice(0, 32).map((f) => f.properties.w).filter((w) => w === 1)).toHaveLength(8);
+  });
+
+  it('keeps the bearing of each wind and stops before the poles', () => {
+    const [north, , , , , , , , east] = rhumbLines([rose]).features;
+    const last = (f) => f.geometry.coordinates.at(-1);
+    expect(last(north)[0]).toBeCloseTo(-38, 6);
+    expect(last(north)[1]).toBeGreaterThan(55);
+    expect(last(east)[1]).toBeCloseTo(30, 6);
+    expect(last(east)[0]).toBeGreaterThan(0);
+    const far = rhumbLines([{ ...rose, lat: 70 }]).features[0];
+    expect(Math.max(...far.geometry.coordinates.map((c) => c[1]))).toBeLessThan(76);
+  });
+
+  it('is a line source with line metrics for the fading gradient', () => {
+    const s = buildEraStyle(ERA_DEFS.blaeu, CTX);
+    expect(s.sources['blaeu-rhumbs']).toMatchObject({ type: 'geojson', lineMetrics: true });
+    expect(s.layers.find((l) => l.id === 'blaeu-rhumbs').paint['line-gradient']).toBeTruthy();
   });
 });

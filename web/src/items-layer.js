@@ -18,7 +18,7 @@ export function colorExpression(groups) {
   return e;
 }
 
-/** `style` plus the marker source and layers on top; `look` sets the stroke and label colours. */
+/** `style` plus the marker source and layers on top; `look` sets the stroke and label colours (and `ring`, default gilt). */
 export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
   const circles = {
     id: CIRCLE_LAYER,
@@ -55,7 +55,7 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
     },
     paint: { 'text-color': look.label, 'text-halo-color': look.halo, 'text-halo-width': 1.2 },
   };
-  // Gilt ring around the place shown in the info panel.
+  // Ring around the place shown in the info panel (gilt unless the look names a colour).
   const ring = {
     id: SELECTED_LAYER,
     type: 'circle',
@@ -63,7 +63,7 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
     paint: {
       'circle-radius': 11,
       'circle-color': 'rgba(0, 0, 0, 0)',
-      'circle-stroke-color': TOKENS.gilt,
+      'circle-stroke-color': look.ring ?? TOKENS.gilt,
       'circle-stroke-width': 2,
     },
   };

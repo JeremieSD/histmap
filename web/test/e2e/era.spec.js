@@ -209,3 +209,18 @@ test('the Pictorial era shows drawings that take no clicks', async ({ page }) =>
   await expect(page.locator('#wheel')).toBeHidden();
   expect(missing).toEqual([]);
 });
+
+/** Review screenshots per era (era-styles spec 7), like screens.spec.js; each era task adds its row. */
+const ERA_SHOTS = [['blaeu', '#lat=30&lon=10&z=2&y=1500,1700']];
+
+for (const [id, hash] of ERA_SHOTS) {
+  test(`screens: the ${id} era`, async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await open(page, hash);
+    await expect.poll(() => era(page)).toBe(id);
+    await page.screenshot({ path: `test-results/screens/era-${id}.png` });
+    expect(errors).toEqual([]);
+  });
+}
