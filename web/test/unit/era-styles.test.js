@@ -134,6 +134,10 @@ describe('name ribbons', () => {
     expect(l.paint['text-halo-width']).toBe(0);
   });
 
+  it('lays the names of every era on the globe surface, so that none hangs past the edge', () => {
+    for (const def of DEFS) expect(names(def).layout['text-pitch-alignment'], def.id).toBe('map');
+  });
+
   it('gives the names of the other eras no image', () => {
     for (const def of DEFS.filter((d) => !d.nameImage)) {
       expect(names(def).layout['icon-image'], def.id).toBeUndefined();

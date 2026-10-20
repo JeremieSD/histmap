@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { perFrame, trailing } from '../../src/schedule.js';
+import { debounce, perFrame, trailing } from '../../src/schedule.js';
 
 afterEach(() => vi.useRealTimers());
 
@@ -32,5 +32,35 @@ describe('trailing', () => {
     expect(n).toBe(1);
     vi.advanceTimersByTime(1);
     expect(n).toBe(2);
+  });
+});
+
+describe('debounce', () => {
+  it('runs once, `ms` after the last call of a burst', () => {
+    vi.useFakeTimers();
+    let n = 0;
+    const f = debounce(() => n++, 250);
+    for (let i = 0; i < 20; i++) {
+      f();
+      vi.advanceTimersByTime(50); // calls every 50 ms keep restarting the timer
+    }
+    expect(n).toBe(0);
+    vi.advanceTimersByTime(199);
+    expect(n).toBe(0);
+    vi.advanceTimersByTime(1);
+    expect(n).toBe(1);
+    vi.advanceTimersByTime(1000);
+    expect(n).toBe(1);
+  });
+
+  it('flush runs at once and cancels the waiting call', () => {
+    vi.useFakeTimers();
+    let n = 0;
+    const f = debounce(() => n++, 250);
+    f();
+    f.flush();
+    expect(n).toBe(1);
+    vi.advanceTimersByTime(1000);
+    expect(n).toBe(1);
   });
 });

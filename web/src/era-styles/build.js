@@ -32,16 +32,13 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
-  const ribbon = def.namesStyle === 'ribbon';
-  // A ribbon image behind each name (icon-text-fit) replaces the wide halo of a plain ribbon. The
-  // ribbon names are a little smaller and lie on the globe, so that none hangs out past the edge.
-  const ribbonImage = ribbon && Boolean(def.nameImage);
+  // A ribbon image behind each name (icon-text-fit) replaces the halo; the ribbon names are a little smaller.
+  const ribbonImage = def.namesStyle === 'ribbon' && Boolean(def.nameImage);
   const ribbonLayout = ribbonImage ? {
     'icon-image': def.nameImage,
     'icon-text-fit': 'both',
     'icon-text-fit-padding': [0, 2, 0, 2],
     'icon-pitch-alignment': 'map',
-    'text-pitch-alignment': 'map',
   } : {};
   const base = [
     { id: 'background', type: 'background', paint: { 'background-color': p.land } },
@@ -87,14 +84,16 @@ export function buildEraStyle(def, ctx) {
         'text-max-width': 8,
         'text-variable-anchor': NAME_ANCHORS,
         'text-radial-offset': 0.6,
+        // The names lie on the globe, so that none hangs out in space past the edge.
+        'text-pitch-alignment': 'map',
         ...ribbonLayout,
       },
       paint: {
         'text-color': p.label,
         'text-halo-color': p.labelHalo,
-        // A ribbon is a wide hard halo in the ribbon colour; a plain name gets a soft paper halo.
-        'text-halo-width': ribbonImage ? 0 : ribbon ? 3 : 1.2,
-        'text-halo-blur': ribbon ? 0 : 0.5,
+        // A plain name gets a soft paper halo; a ribbon name has none.
+        'text-halo-width': ribbonImage ? 0 : 1.2,
+        'text-halo-blur': 0.5,
       },
     },
     {

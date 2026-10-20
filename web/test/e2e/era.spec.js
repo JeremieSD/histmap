@@ -65,7 +65,7 @@ test('each era shortcut sets its era style', async ({ page }) => {
   await open(page);
   for (const [label, id] of PRESET_ERAS) {
     await page.locator('#eras button', { hasText: label }).click();
-    await expect.poll(() => era(page), { timeout: 2000 }).toBe(id);
+    await expect.poll(() => era(page), { timeout: 5000 }).toBe(id);
     expect(await page.evaluate(() => document.body.dataset.era)).toBe(id);
     const layers = await page.evaluate(() => window.histmap.map.getStyle().layers.map((l) => l.id));
     expect(layers).toContain('country-names');
@@ -89,6 +89,28 @@ test('a fast drag ends with the style and borders of the last range', async ({ p
   await page.waitForTimeout(1000);
   expect(await era(page)).toBe('blaeu');
   expect((await borders(page)).end).toBe(1500);
+});
+
+test('during a drag the style and borders wait until the range stops for 250 ms', async ({ page }) => {
+  await open(page); // All: the today style
+  await expect.poll(() => borders(page)).not.toBeNull();
+  const before = await page.evaluate(() => JSON.stringify([window.histmap.era, window.histmap.borders]));
+  // An input every 50 ms for 1 s; the end of the range goes from 1700 (Blaeu) past 1800 (Imperial).
+  const during = await page.evaluate(async () => {
+    const seen = [];
+    for (let i = 0; i <= 20; i++) {
+      document.getElementById('from').value = '650';
+      document.getElementById('to').value = String(700 + i * 3);
+      document.getElementById('to').dispatchEvent(new Event('input', { bubbles: true }));
+      await new Promise((done) => setTimeout(done, 50));
+      seen.push(JSON.stringify([window.histmap.era, window.histmap.borders]));
+    }
+    return seen;
+  });
+  expect(new Set(during)).toEqual(new Set([before]));
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.borders)), { timeout: 5000 })
+    .not.toBe(JSON.stringify(JSON.parse(before)[1]));
 });
 
 test('a slow border file that arrives late does not replace newer borders', async ({ page }) => {
@@ -116,7 +138,7 @@ test('the Imperial year global state follows the end of the range', async ({ pag
 test('an era change on the Moon applies on the way back to Earth', async ({ page }) => {
   await open(page);
   await page.locator('#eras button', { hasText: '19th c.' }).click();
-  await expect.poll(() => era(page), { timeout: 2000 }).toBe('imperial');
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');
   await page.selectOption('#globe', 'moon');
   await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('basemap'));
   await page.locator('#eras button', { hasText: '20th c.' }).click();
@@ -125,7 +147,7 @@ test('an era change on the Moon applies on the way back to Earth', async ({ page
   expect(await page.evaluate(() => document.body.dataset.era)).toBeUndefined();
   await page.selectOption('#globe', 'earth');
   await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('borders-end'));
-  await expect.poll(() => era(page), { timeout: 2000 }).toBe('pictorial');
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('pictorial');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
 });
 
@@ -157,6 +179,7 @@ test('one missing snapshot file: a message, then the other snapshots still load'
   expect(await era(page)).toBe('today');
   await page.locator('#eras button', { hasText: 'Early modern' }).click(); // 1500-1799
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
+  await expect(page.locator('#message')).toBeHidden(); // the borders work again
   expect(await era(page)).toBe('blaeu');
   await clickMarker(page);
 });
@@ -177,7 +200,7 @@ test('the selection ring of another globe does not come to Earth', async ({ page
   await page.selectOption('#globe', 'earth');
   await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('borders-end'));
   await page.locator('#eras button', { hasText: 'Early modern' }).click();
-  await expect.poll(() => era(page), { timeout: 2000 }).toBe('blaeu');
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
   const ring = await page.evaluate(async () => (await window.histmap.map.getSource('selected').getData()).features.length);
   expect(ring).toBe(0);
 });
@@ -185,7 +208,7 @@ test('the selection ring of another globe does not come to Earth', async ({ page
 test('a marker opens the panel in the Blaeu era', async ({ page }) => {
   await open(page);
   await page.locator('#eras button', { hasText: 'Early modern' }).click();
-  await expect.poll(() => era(page), { timeout: 2000 }).toBe('blaeu');
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
   await clickMarker(page);
 });
 

@@ -43,8 +43,11 @@ export function bindUndated(value, onChange) {
   input.addEventListener('change', () => onChange(input.checked));
 }
 
-/** Two-handle slider. Returns setRange(from, to) for the era shortcuts. */
-export function bindSlider(from, to, onChange) {
+/**
+ * Two-handle slider: `onChange` at each move, `onRelease` when a handle is let go.
+ * Returns setRange(from, to) for the era shortcuts.
+ */
+export function bindSlider(from, to, onChange, onRelease) {
   const a = $('from');
   const b = $('to');
   a.max = b.max = String(SLIDER_MAX);
@@ -68,6 +71,8 @@ export function bindSlider(from, to, onChange) {
   };
   a.addEventListener('input', onInput);
   b.addEventListener('input', onInput);
+  a.addEventListener('change', onRelease);
+  b.addEventListener('change', onRelease);
   return {
     setRange(lo, hi) {
       place(lo, hi);
@@ -121,6 +126,11 @@ export function clearMessage() {
   const el = $('message');
   el.textContent = '';
   el.hidden = true;
+}
+
+/** Hides the message only if it still shows `text` (no other message has replaced it). */
+export function clearMessageIf(text) {
+  if (!$('message').hidden && $('message').textContent === text) clearMessage();
 }
 
 let returnFocus = null;

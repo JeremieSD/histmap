@@ -24,3 +24,27 @@ export function trailing(fn, ms) {
     }, ms);
   };
 }
+
+/**
+ * Runs `fn` once, `ms` after the last call of a burst: each call starts the wait again.
+ * `flush()` runs `fn` at once and cancels the waiting call.
+ */
+export function debounce(fn, ms) {
+  let timer = null;
+  const cancel = () => {
+    if (timer !== null) clearTimeout(timer);
+    timer = null;
+  };
+  const call = () => {
+    cancel();
+    timer = setTimeout(() => {
+      timer = null;
+      fn();
+    }, ms);
+  };
+  call.flush = () => {
+    cancel();
+    fn();
+  };
+  return call;
+}

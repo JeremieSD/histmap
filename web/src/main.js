@@ -26,11 +26,11 @@ import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, wi
 import { hoverText, panelModel } from './panel-model.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
-  buildGroupList, clearMessage, closePanel, closeWheel, hideHover, isWheelOpen, markPreset, openPanel, openWheel,
-  setEra, setLoading, showHover, showMessage, showSummary,
+  buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
+  openPanel, openWheel, setEra, setLoading, showHover, showMessage, showSummary,
 } from './ui.js';
 import { pickWheelItems, wheelLayout } from './wheel.js';
-import { perFrame, trailing } from './schedule.js';
+import { debounce, perFrame, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -39,6 +39,7 @@ const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
 
 const EMPTY = { type: 'FeatureCollection', features: [] };
+const BORDERS_MESSAGE = 'Historical borders are not available now.';
 
 /** Only the border lines; the start snapshot gives no fills and no names (era-styles spec 4.5). */
 const linesOnly = (fc) => ({ ...fc, features: fc.features.filter((f) => f.properties?.k === 'line') });
@@ -171,7 +172,8 @@ async function start() {
     writeHash();
   }
 
-  // Era style and borders follow the range after it stops for 250 ms (era-styles spec 2.1, 4.5).
+  // Era style and borders follow the range after it stops for 250 ms, or at once when a handle is
+  // let go (era-styles spec 2.1, 4.5).
   const borders = createBorderStore(getJson, ''); // getJson resolves paths against DATA_BASE
   let settleGeneration = 0;
   let bordersGeneration = 0;
@@ -196,7 +198,7 @@ async function start() {
     syncBorders();
     syncDrawings();
   }
-  const settleSoon = trailing(settle, 250);
+  const settleSoon = debounce(settle, 250);
 
   /** Resolves true when the border sources exist; false if a newer border load started first. */
   async function bordersReady(my) {
@@ -222,6 +224,11 @@ async function start() {
       bordersShown = key;
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
+      if (bordersMessage) {
+        // The borders work again: the next failure shows the message again.
+        bordersMessage = false;
+        clearMessageIf(BORDERS_MESSAGE);
+      }
     } catch {
       if (my !== bordersGeneration) return;
       bordersFailed = key; // null if the index failed: then each settle tries again
@@ -231,7 +238,7 @@ async function start() {
       for (const id of ['borders-start', 'borders-end']) map.getSource(id)?.setData(EMPTY);
       if (!bordersMessage) {
         bordersMessage = true;
-        showMessage('Historical borders are not available now.');
+        showMessage(BORDERS_MESSAGE);
       }
     }
   }
@@ -287,7 +294,7 @@ async function start() {
     markPreset(from, to);
     applyFilter();
     settleSoon();
-  });
+  }, () => settleSoon.flush());
   buildEraTicks();
   buildEraPresets((from, to) => slider.setRange(from, to));
   markPreset(state.from, state.to);

@@ -49,7 +49,9 @@ export function placementsFor(era, year) {
   return { type: 'FeatureCollection', features };
 }
 
-const images = new Map(); // image id -> { data: ImageData, pixelRatio, options }
+// image id -> { data: ImageData, pixelRatio, options }. By design the cache keeps the images of every era
+// that was shown (about 2 MB each), so a return to an era sets its style without new rasterising.
+const images = new Map();
 
 /** The images of `era` as [image id, SVG string, addImage options in view box units or undefined]. */
 function eraSvgs(era) {
