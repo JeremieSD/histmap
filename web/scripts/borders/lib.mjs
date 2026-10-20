@@ -429,3 +429,14 @@ export const indexEntry = (year) => ({ year, lines: `${year}.lines.json`, areas:
 export function splitEntry(entry) {
   return entry.file === undefined ? null : indexEntry(entry.year);
 }
+
+/**
+ * Like `splitEntry`, but for a run that stopped before the index was written: an old entry whose
+ * `.geojson` is gone while both new files exist is already split, so it needs no work (null).
+ * `exists(name)` tells whether a file of the folder exists.
+ */
+export function pendingSplit(entry, exists) {
+  const converted = splitEntry(entry);
+  if (!converted) return null;
+  return !exists(entry.file) && exists(converted.lines) && exists(converted.areas) ? null : converted;
+}

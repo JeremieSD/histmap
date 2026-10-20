@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-import { describe, expect, it } from 'vitest';
-import { MOTIFS, RIBBONS, SEAS, placementsFor } from '../../src/drawings/index.js';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { MOTIFS, RIBBONS, SEAS, placementsFor, preloadEraImages } from '../../src/drawings/index.js';
 import { PLACEMENTS, SUBJECT_YEARS } from '../../src/drawings/placements.js';
 import { ERAS } from '../../src/eras.js';
 
@@ -222,5 +222,26 @@ describe('placementsFor', () => {
 
   it('is empty for an era without a motif set', () => {
     expect(placementsFor('nope', 1940).features).toEqual([]);
+  });
+});
+
+describe('preloadEraImages', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('shares a run that is still going: two calls at once rasterise each SVG once', async () => {
+    let decoded = 0;
+    vi.stubGlobal('Image', class { decode() { decoded++; return Promise.resolve(); } });
+    const pixels = { data: new Uint8ClampedArray(4) };
+    vi.stubGlobal('document', {
+      createElement: () => ({ getContext: () => ({ drawImage() {}, getImageData: () => pixels }) }),
+    });
+    const first = preloadEraImages('imperial', 1);
+    const second = preloadEraImages('imperial', 1);
+    expect(second).toBe(first);
+    await Promise.all([first, second]);
+    const count = Object.keys(MOTIFS.imperial).length + (SEAS.imperial ? 1 : 0) + (RIBBONS.imperial ? 1 : 0);
+    expect(decoded).toBe(count);
+    await preloadEraImages('imperial', 1); // done: the image cache skips every SVG
+    expect(decoded).toBe(count);
   });
 });

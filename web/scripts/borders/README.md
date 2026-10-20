@@ -141,17 +141,16 @@ in 1870, when the Second French Empire ends and the detail test of the next poli
 The detail test gives one answer per polity name and historical-basemaps interval (any record of the
 name in the interval passes), so a new record of the same polity does not change the source.
 
-**Full build** (2026-10-20, after review fix round 4): 264 snapshots (103 from 1800), 298.8 MB, about 25 minutes. All files are at most 2.5 MB
-except `1492.geojson` (4.9 MB; it was 4.2 MB before Cliopatria) and `1497.geojson` (4.8 MB, on the same historical-basemaps snapshot): world_1492 alone has about 1,900
-units, and neither 2-decimal coordinates nor Douglas–Peucker at 0.02° bring it under 3 MB, so the
-build warns for files above 3 MB and stops only above the 400 MB total.
+**Full build** (2026-10-20, after review fix round 4): 264 snapshots (103 from 1800), 298.8 MB, about 25 minutes. The largest lines file is
+`1492.lines.json` (2.2 MB) and the largest areas file is `1492.areas.json` (2.7 MB), so both stay under the 3 MB
+warning; the build warns for files above 3 MB and stops only above the 400 MB total.
 
 Output in `<out>/borders/`: for each astronomical year (`world_bc1000` is `-999`) two files,
 `<year>.lines.json` (the `line` and `label` features, in source order) and `<year>.areas.json` (the `area`
 features), `index.json` (`[{ year, lines, areas }]`, ascending, the two values are file names),
 `LICENSE-borders.txt` (GPL-3.0) and `SOURCE.txt` (both sources; the derived files are GPL-3.0, which the
-CC BY 4.0 of Cliopatria allows). The map needs the small lines file first and loads the large areas file
-after it. The extension is `.json` and not `.geojson` on purpose: static hosts (Cloudflare for one)
+CC BY 4.0 of Cliopatria allows). Only styles with area layers (the fills, the Blaeu wash, the Imperial band) load the areas
+file, in parallel with the lines file. The extension is `.json` and not `.geojson` on purpose: static hosts (Cloudflare for one)
 compress `application/json` but not `.geojson`, and the vite dev server compresses it too.
 Both files are FeatureCollections (`splitSnapshot` in `lib.mjs`); the size warning (3 MB) applies to each
 file on its own. `scripts/borders/split.mjs <folder>` converts a folder that has the old

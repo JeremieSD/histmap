@@ -287,6 +287,18 @@ test('one missing snapshot file: a message, then the other snapshots still load'
   await clickMarker(page);
 });
 
+test('an areas file that fails: the message shows once and the border sources are empty', async ({ page }) => {
+  await open(page, '#y=1800,1880', { fail: '**/*.areas.json' }); // Imperial has the areas source
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  expect(await era(page)).toBe('imperial');
+  expect(await borders(page)).toBeNull();
+  const counts = await page.evaluate(() => Promise.all(['borders-start', 'borders-end', 'borders-areas']
+    .map(async (id) => (await window.histmap.map.getSource(id).getData()).features.length)));
+  expect(counts).toEqual([0, 0, 0]);
+  await expect(page.locator('#message')).toHaveCount(1);
+  await clickMarker(page);
+});
+
 test('the border message shows again after a globe change', async ({ page }) => {
   await open(page, '', { fail: '**/borders/**' });
   await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);

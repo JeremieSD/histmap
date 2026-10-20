@@ -2,7 +2,7 @@
 // Usage: node scripts/borders/split.mjs <folder>   (the folder has index.json; it can run twice)
 import { existsSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { splitEntry, splitSnapshot } from './lib.mjs';
+import { pendingSplit, splitEntry, splitSnapshot } from './lib.mjs';
 
 const dir = process.argv[2] && resolve(process.argv[2]);
 if (!dir || process.argv.length > 3 || !existsSync(join(dir, 'index.json'))) {
@@ -18,8 +18,9 @@ const write = (name, data) => {
 const index = JSON.parse(readFileSync(join(dir, 'index.json'), 'utf8'));
 let done = 0;
 const next = index.map((entry) => {
-  const converted = splitEntry(entry);
-  if (!converted) return entry;
+  const converted = pendingSplit(entry, (name) => existsSync(join(dir, name)));
+  // An earlier run can have stopped after it wrote the new files and deleted the old one.
+  if (!converted) return splitEntry(entry) ?? entry;
   const { lines, areas } = splitSnapshot(JSON.parse(readFileSync(join(dir, entry.file), 'utf8')));
   write(converted.lines, lines);
   write(converted.areas, areas);

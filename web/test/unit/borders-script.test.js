@@ -5,6 +5,7 @@ import {
   colourIndexes,
   labelPoints,
   landMask,
+  pendingSplit,
   snapVertices,
   splitEntry,
   splitSnapshot,
@@ -268,5 +269,26 @@ describe('splitEntry', () => {
 
   it('returns null for an entry that is already in the new form', () => {
     expect(splitEntry({ year: 1500, lines: '1500.lines.json', areas: '1500.areas.json' })).toBeNull();
+  });
+});
+
+describe('pendingSplit', () => {
+  const old = { year: 1500, file: '1500.geojson' };
+  const names = (list) => (name) => list.includes(name);
+
+  it('needs work for an old entry whose file is still there', () => {
+    expect(pendingSplit(old, names(['1500.geojson']))).toEqual({ year: 1500, lines: '1500.lines.json', areas: '1500.areas.json' });
+  });
+
+  it('treats an old entry as done when its file is gone and both new files exist', () => {
+    expect(pendingSplit(old, names(['1500.lines.json', '1500.areas.json']))).toBeNull();
+  });
+
+  it('still needs work when the old file is gone but a new file is missing', () => {
+    expect(pendingSplit(old, names(['1500.lines.json']))).not.toBeNull();
+  });
+
+  it('returns null for an entry in the new form', () => {
+    expect(pendingSplit({ year: 1500, lines: 'a', areas: 'b' }, () => false)).toBeNull();
   });
 });

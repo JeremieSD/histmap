@@ -91,16 +91,25 @@ function scaleOptions(options, pixelRatio) {
   ]));
 }
 
-/** Makes the bitmaps of `era` (motifs, sea pattern and name ribbon) and caches them; a motif that fails is left out. */
-export async function preloadEraImages(era, pixelRatio) {
-  await Promise.all(eraSvgs(era).map(async ([id, svg, options]) => {
+const running = new Map(); // `${era}:${pixelRatio}` -> the preload that runs now
+
+/**
+ * Makes the bitmaps of `era` (motifs, sea pattern and name ribbon) and caches them; a motif that fails is left out.
+ * A second call for the same era and pixel ratio shares the run that is still going.
+ */
+export function preloadEraImages(era, pixelRatio) {
+  const key = `${era}:${pixelRatio}`;
+  if (running.has(key)) return running.get(key);
+  const run = Promise.all(eraSvgs(era).map(async ([id, svg, options]) => {
     if (images.get(id)?.pixelRatio === pixelRatio) return;
     try {
       images.set(id, { data: await rasterise(svg, pixelRatio), pixelRatio, options: scaleOptions(options, pixelRatio) });
     } catch {
       // A broken motif only hides its drawings; the unit test checks that each SVG parses.
     }
-  }));
+  })).then(() => {}).finally(() => running.delete(key)); // the image cache skips what is done
+  running.set(key, run);
+  return run;
 }
 
 /** Adds image `id` from the cache to `map` (sync, for the missing image resolver); false if it is not cached. */

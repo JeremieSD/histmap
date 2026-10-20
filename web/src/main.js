@@ -171,13 +171,15 @@ async function start() {
       }
       preloadEraImages(queue.shift(), devicePixelRatio).catch(() => {}).finally(() => idle(step));
     };
-    idle(step);
+    map.once('idle', () => idle(step)); // the style on the map comes first
   }
 
   /** Call after each setStyle: the border and drawing sources are empty again. */
   function styleChanged(era, style) {
     shownEra = era;
     if (era) preloadNeighbours(era);
+    else preloadToken++; // no chain continues on a globe without eras
+    bordersFailed = null; // a style change tries a failed load again
     bordersAreas = Boolean(style.sources['borders-areas']);
     if (era) debug.era = era;
     setEra(era ? ERAS.find((e) => e.id === era) : null);
