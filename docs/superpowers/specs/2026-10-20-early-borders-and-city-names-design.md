@@ -97,7 +97,7 @@ Some thousands of cities (target 3,000–6,000, Claude's call):
 
 The target stays 3,000–6,000 cities.
 
-Each city gets: `qid` (if known), `lon`, `lat`, `from` (first year the city exists: Wikidata inception, else the first Reba year, else no limit), `to` (when abandoned, if known), `rank` (1–4, from population or importance; rank decides the minimum zoom of the label).
+Each city gets: `qid` (if known), `lon`, `lat`, `from` (first year the city exists: the item start year `s` or Wikidata inception, else the earliest Pleiades period, else no limit), `to` (when abandoned: item end year `e`, if known), `rank` (1–4, from importance `i`; rank decides the minimum zoom of the label).
 
 ### 4.2 Name for a year
 
