@@ -42,9 +42,6 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const BORDERS_MESSAGE = 'Historical borders are not available now.';
 
-/** Only the border lines; the start snapshot gives no fills and no names (era-styles spec 4.5). */
-const linesOnly = (fc) => ({ ...fc, features: fc.features.filter((f) => f.properties?.k === 'line') });
-
 async function getJson(path) {
   const res = await fetch(new URL(path, new URL(DATA_BASE, document.baseURI)));
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -139,7 +136,7 @@ async function start() {
   }
 
   let shownEra = null; // the era of the style on the map; null if the map has no era style
-  let bordersShown = null; // "start,end" of the data in the border sources
+  let bordersShown = { start: null, end: null, areas: null }; // the snapshot year in each border source; null = empty
   let drawingsShown = null; // "era:ids" of the data in the drawings source
   let drawingsYear = null; // the end year of the `year` global state
   let drawingsGeneration = 0;
@@ -150,7 +147,7 @@ async function start() {
     shownEra = era;
     if (era) debug.era = era;
     setEra(era ? ERAS.find((e) => e.id === era) : null);
-    bordersShown = null;
+    bordersShown = { start: null, end: null, areas: null };
     debug.borders = null;
     drawingsShown = null;
     drawingsYear = null; // a new style has no global state
@@ -235,12 +232,22 @@ async function start() {
       if (my !== bordersGeneration) return;
       const snap = bordersFor(years, state.from, state.to);
       key = `${snap.start},${snap.end}`;
-      if (key === bordersShown || key === bordersFailed) return;
-      const [start, end] = await Promise.all([snap.start === null ? EMPTY : borders.load(snap.start), borders.load(snap.end)]);
+      if (key === bordersFailed) return;
+      const upToDate = () => bordersShown.start === snap.start && bordersShown.end === snap.end
+        && (bordersShown.areas === snap.end || !map.getSource('borders-areas'));
+      if (upToDate()) return;
       if (!(await bordersReady(my))) return;
-      map.getSource('borders-start').setData(linesOnly(start));
-      map.getSource('borders-end').setData(end);
-      bordersShown = key;
+      // Only the sources whose snapshot changed are loaded and set; the start source shows lines only.
+      // A style without fills has no areas source.
+      const want = { start: snap.start, end: snap.end, areas: map.getSource('borders-areas') ? snap.end : null };
+      const todo = Object.keys(want).filter((id) => want[id] !== bordersShown[id]);
+      const part = (id) => (id === 'areas' ? 'areas' : 'lines');
+      const data = await Promise.all(todo.map((id) => (want[id] === null ? EMPTY : borders.load(want[id], part(id)))));
+      if (!(await bordersReady(my))) return;
+      todo.forEach((id, i) => {
+        map.getSource(`borders-${id}`).setData(data[i]);
+        bordersShown[id] = want[id];
+      });
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
       if (bordersMessage) {
@@ -251,10 +258,10 @@ async function start() {
     } catch {
       if (my !== bordersGeneration) return;
       bordersFailed = key; // null if the index failed: then each settle tries again
-      bordersShown = null;
+      bordersShown = { start: null, end: null, areas: null };
       debug.borders = null;
       // No borders and no names (spec 4.5); the markers still work.
-      for (const id of ['borders-start', 'borders-end']) map.getSource(id)?.setData(EMPTY);
+      for (const id of ['borders-start', 'borders-end', 'borders-areas']) map.getSource(id)?.setData(EMPTY);
       if (!bordersMessage) {
         bordersMessage = true;
         showMessage(BORDERS_MESSAGE);

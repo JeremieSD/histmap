@@ -25,7 +25,7 @@ const bodyEra = (page) => page.evaluate(() => document.body.dataset.era);
 /** Feature counts of the data in the `borders-end` source and of the sample file of `year`. */
 const endData = (page, year) => page.evaluate(async (y) => {
   const shown = await window.histmap.map.getSource('borders-end').getData();
-  const file = await (await fetch(`sample/borders/${y}.geojson`)).json();
+  const file = await (await fetch(`sample/borders/${y}.lines.json`)).json();
   return { shown: shown.features.length, file: file.features.length };
 }, year);
 
@@ -114,7 +114,7 @@ test('during a drag the style and borders wait until the range stops for 250 ms'
 });
 
 test('a slow border file that arrives late does not replace newer borders', async ({ page }) => {
-  await open(page, '#y=1500,1600', { slow: '**/borders/1900.geojson' });
+  await open(page, '#y=1500,1600', { slow: '**/borders/1900.lines.json' });
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
   await setPositions(page, 850, 910); // 1900-1950: its border file takes 1.5 s
   await page.waitForTimeout(400); // past the 250 ms settle: the 1900 load has started
@@ -124,6 +124,50 @@ test('a slow border file that arrives late does not replace newer borders', asyn
   expect(await borders(page)).toEqual({ start: null, end: 1500 });
   const { shown, file } = await endData(page, 1500);
   expect(shown).toBe(file);
+});
+
+test('changing only the start handle sets only the start source', async ({ page }) => {
+  const files = [];
+  page.on('request', (r) => { if (r.url().includes('/borders/')) files.push(r.url().split('/borders/')[1]); });
+  await open(page, '#y=1500,1783');
+  await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
+  await page.evaluate(() => {
+    const { map } = window.histmap;
+    window.setDataCalls = [];
+    for (const id of ['borders-start', 'borders-end', 'borders-areas']) {
+      const src = map.getSource(id);
+      if (!src) continue;
+      const orig = src.setData.bind(src);
+      src.setData = (d) => { window.setDataCalls.push(id); return orig(d); };
+    }
+  });
+  const before = files.length;
+  // The start handle moves to the end handle: both ends lie in the 1783 snapshot, the era stays.
+  const to = await page.evaluate(() => document.getElementById('to').value);
+  await setPositions(page, Number(to), Number(to));
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  expect(await page.evaluate(() => window.setDataCalls)).toEqual(['borders-start']);
+  expect(files.length).toBe(before); // no border file is requested again
+});
+
+test('an era with fills requests an areas file; an era without fills does not', async ({ page }) => {
+  const files = [];
+  page.on('request', (r) => { if (r.url().includes('/borders/')) files.push(r.url().split('/borders/')[1]); });
+  await open(page, '#y=1800,1880');
+  await expect.poll(() => era(page)).toBe('imperial');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  await expect.poll(() => files.some((f) => f.endsWith('.areas.json'))).toBe(true);
+  expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(true);
+
+  files.length = 0;
+  await page.goto('/#y=1600,1700');
+  await page.reload();
+  await page.waitForFunction(() => window.histmap?.ready === true);
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  expect(files.some((f) => f.endsWith('.lines.json'))).toBe(true);
+  expect(files.some((f) => f.endsWith('.areas.json'))).toBe(false);
+  expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(false);
 });
 
 test('the Imperial year global state follows the end of the range', async ({ page }) => {
@@ -173,7 +217,7 @@ test('missing border files: a message, the era style, and the markers still work
 });
 
 test('one missing snapshot file: a message, then the other snapshots still load', async ({ page }) => {
-  await open(page, '', { fail: '**/borders/1900.geojson' }); // "All" ends in the 1900 snapshot
+  await open(page, '', { fail: '**/borders/1900.lines.json' }); // "All" ends in the 1900 snapshot
   await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
   expect(await borders(page)).toBeNull();
   expect(await era(page)).toBe('today');

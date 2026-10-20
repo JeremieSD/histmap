@@ -19,7 +19,7 @@ describe('snapshots', () => {
 });
 
 describe('border store', () => {
-  const index = Y.map((year) => ({ year, file: `b${year}.json` }));
+  const index = Y.map((year) => ({ year, lines: `b${year}.lines.json`, areas: `b${year}.areas.json` }));
   function setup() {
     const fetchJson = vi.fn(async (path) => (path.endsWith('index.json') ? index : { path }));
     return { fetchJson, store: createBorderStore(fetchJson, 'data/') };
@@ -34,21 +34,33 @@ describe('border store', () => {
 
   it('shares one fetch for repeated and concurrent loads', async () => {
     const { store, fetchJson } = setup();
-    const [a, b] = await Promise.all([store.load(1650), store.load(1650)]);
-    await store.load(1650);
+    const [a, b] = await Promise.all([store.load(1650, 'lines'), store.load(1650, 'lines')]);
+    await store.load(1650, 'lines');
     expect(a).toBe(b);
-    expect(a).toEqual({ path: 'data/borders/b1650.json' });
+    expect(a).toEqual({ path: 'data/borders/b1650.lines.json' });
     expect(fileCalls(fetchJson)).toBe(1);
   });
 
+  it('loads the lines file and the areas file of a snapshot as separate files', async () => {
+    const { store, fetchJson } = setup();
+    expect(await store.load(1650, 'areas')).toEqual({ path: 'data/borders/b1650.areas.json' });
+    expect(await store.load(1650, 'lines')).toEqual({ path: 'data/borders/b1650.lines.json' });
+    expect(fileCalls(fetchJson)).toBe(2);
+  });
+
+  it('rejects an unknown part', async () => {
+    const { store } = setup();
+    await expect(store.load(1650, 'fills')).rejects.toThrow(/part/);
+  });
+
   it('evicts the least recently used file past the cache size', async () => {
-    const fetchJson = vi.fn(async (path) => (path.endsWith('index.json') ? Array.from({ length: 7 }, (_, i) => ({ year: i, file: `f${i}.json` })) : { path }));
+    const fetchJson = vi.fn(async (path) => (path.endsWith('index.json') ? Array.from({ length: 7 }, (_, i) => ({ year: i, lines: `f${i}.lines.json`, areas: `f${i}.areas.json` })) : { path }));
     const store = createBorderStore(fetchJson, '', 6);
-    for (let i = 0; i < 7; i++) await store.load(i);
+    for (let i = 0; i < 7; i++) await store.load(i, 'lines');
     expect(fileCalls(fetchJson)).toBe(7);
-    await store.load(0);
+    await store.load(0, 'lines');
     expect(fileCalls(fetchJson)).toBe(8);
-    await store.load(6);
+    await store.load(6, 'lines');
     expect(fileCalls(fetchJson)).toBe(8);
   });
 
@@ -60,9 +72,9 @@ describe('border store', () => {
       return { path };
     });
     const store = createBorderStore(fetchJson, '');
-    await expect(store.load(1650)).rejects.toThrow('boom');
+    await expect(store.load(1650, 'lines')).rejects.toThrow('boom');
     fail = false;
-    expect(await store.load(1650)).toEqual({ path: 'borders/b1650.json' });
+    expect(await store.load(1650, 'lines')).toEqual({ path: 'borders/b1650.lines.json' });
     expect(fileCalls(fetchJson)).toBe(2);
   });
 });

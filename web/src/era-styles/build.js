@@ -66,7 +66,7 @@ export function buildEraStyle(def, ctx) {
       },
     },
     ...(p.fills ? [{
-      id: 'fills', type: 'fill', source: 'borders-end',
+      id: 'fills', type: 'fill', source: 'borders-areas',
       filter: ['all', isKind('area'), ['!=', ['get', 'c'], null]],
       paint: { 'fill-color': ['to-color', ['at', ['get', 'c'], ['literal', p.fills]]], 'fill-opacity': 0.35 },
     }] : []),
@@ -141,8 +141,10 @@ export function buildEraStyle(def, ctx) {
     sky: SKY,
     sources: {
       [OMT]: { ...OPENMAPTILES },
-      'borders-start': { type: 'geojson', data: EMPTY },
-      'borders-end': { type: 'geojson', data: EMPTY },
+      // The border files are simplified for low zoom; above zoom 8 the tiles are overzoomed.
+      'borders-start': { type: 'geojson', data: EMPTY, maxzoom: 8 },
+      'borders-end': { type: 'geojson', data: EMPTY, maxzoom: 8 },
+      ...(p.fills ? { 'borders-areas': { type: 'geojson', data: EMPTY, maxzoom: 8 } } : {}),
       cities: { type: 'geojson', data: EMPTY },
       drawings: { type: 'geojson', data: EMPTY },
       ...(def.extraSources?.(ctx) ?? {}),

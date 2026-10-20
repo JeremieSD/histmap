@@ -62,7 +62,7 @@ describe('glyph PBFs', () => {
 
   it('has a glyph for each character of the sample border names', () => {
     const chars = new Set();
-    for (const file of readdirSync(SAMPLE_BORDERS).filter((f) => /.(lines|areas).json$/.test(f))) {
+    for (const file of readdirSync(SAMPLE_BORDERS).filter((f) => /\.(lines|areas)\.json$/.test(f))) {
       const { features } = JSON.parse(readFileSync(join(SAMPLE_BORDERS, file), 'utf8'));
       for (const f of features) for (const c of f.properties.name ?? '') chars.add(c.codePointAt(0));
     }

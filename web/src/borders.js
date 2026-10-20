@@ -18,7 +18,7 @@ export function bordersFor(years, from, to) {
 }
 
 /** Loads border files through `fetchJson`; keeps the last `cacheSize` files and shares in-flight loads. */
-export function createBorderStore(fetchJson, base, cacheSize = 6) {
+export function createBorderStore(fetchJson, base, cacheSize = 8) {
   const files = new Map(); // file -> Promise, least recently used first
   let indexPromise = null;
 
@@ -52,11 +52,12 @@ export function createBorderStore(fetchJson, base, cacheSize = 6) {
     async years() {
       return (await entries()).map((e) => e.year);
     },
-    /** The FeatureCollection of the snapshot at `year`. */
-    async load(year) {
+    /** The FeatureCollection of the snapshot at `year`; `part` is 'lines' (borders and names) or 'areas' (fills). */
+    async load(year, part) {
+      if (part !== 'lines' && part !== 'areas') throw new Error(`unknown border part ${part}`);
       const e = (await entries()).find((x) => x.year === year);
       if (!e) throw new Error(`no border snapshot for ${year}`);
-      return file(e.file);
+      return file(e[part]);
     },
   };
 }

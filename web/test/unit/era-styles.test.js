@@ -51,10 +51,15 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('has the sources and the layers in the common order', () => {
     expect(Object.keys(s.sources).sort()).toEqual(
-      ['borders-end', 'borders-start', 'cities', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
+      ['borders-end', 'borders-start', ...(def.palette.fills ? ['borders-areas'] : []), 'cities', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
     );
     for (const src of ['borders-start', 'borders-end', 'cities', 'drawings']) {
-      expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      const maxzoom = src.startsWith('borders') ? { maxzoom: 8 } : {};
+      expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, ...maxzoom });
+    }
+    if (def.palette.fills) {
+      expect(s.sources['borders-areas']).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, maxzoom: 8 });
+      expect(s.layers.find((l) => l.id === 'fills').source).toBe('borders-areas');
     }
     const expected = ORDER.filter((l) => l !== 'fills' || def.palette.fills);
     const found = ids.filter((l) => ORDER.includes(l));
