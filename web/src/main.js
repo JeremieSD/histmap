@@ -239,7 +239,9 @@ async function start() {
       return;
     }
     // With cities.json loaded, the names of the end year go into this settle's filter, so syncCities
-    // does not change the filter again.
+    // does not change the filter again. If a newer settle replaces this one before setStyle, the
+    // cached names can be ahead of the map; that is safe only because each newer settle comes after
+    // a slider change, whose applyFilter reads the newer names.
     const namesChanged = cities.length > 0 && updateCityNames();
     if (eraFor(state.to) !== shownEra) {
       const { style, era, filters } = await composeStyle(globe);
