@@ -6,19 +6,21 @@ import { SKY, TOKENS as T } from './tokens.js';
 const SRC = 'openmaptiles';
 const name = ['coalesce', ['get', 'name:en'], ['get', 'name']];
 
+/** The OpenFreeMap vector tile source; the era styles use it too (as source `openmaptiles`). */
+export const OPENMAPTILES = {
+  type: 'vector',
+  url: 'https://tiles.openfreemap.org/planet',
+  attribution: '© OpenStreetMap contributors, OpenFreeMap',
+};
+
+/** The "Celestial atlas" style with modern borders and names (other globes' look; kept for compatibility). */
 export function atlasEarthStyle() {
   return {
     version: 8,
     glyphs: GLYPHS_URL,
     projection: { type: 'globe' },
     sky: SKY,
-    sources: {
-      [SRC]: {
-        type: 'vector',
-        url: 'https://tiles.openfreemap.org/planet',
-        attribution: '© OpenStreetMap contributors, OpenFreeMap',
-      },
-    },
+    sources: { [SRC]: { ...OPENMAPTILES } },
     layers: [
       { id: 'background', type: 'background', paint: { 'background-color': T.land } },
       {

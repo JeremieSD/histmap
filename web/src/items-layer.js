@@ -8,6 +8,9 @@ export const SELECTED_SOURCE = 'selected';
 export const SELECTED_LAYER = 'selected-ring';
 export const NO_SELECTION = { type: 'FeatureCollection', features: [] };
 
+/** Marker stroke and label colours on the dark Celestial atlas (the default look). */
+export const DARK_LOOK = { stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space };
+
 export function colorExpression(groups) {
   const e = ['match', ['get', 'g']];
   for (const g of groups) e.push(g.index, g.color);
@@ -15,7 +18,8 @@ export function colorExpression(groups) {
   return e;
 }
 
-export function withItems(style, pmtilesUrl, groups, filter) {
+/** `style` plus the marker source and layers on top; `look` sets the stroke and label colours. */
+export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
   const circles = {
     id: CIRCLE_LAYER,
     type: 'circle',
@@ -30,8 +34,8 @@ export function withItems(style, pmtilesUrl, groups, filter) {
         6, ['interpolate', ['linear'], ['get', 'i'], 0, 2.5, 50, 5],
         12, ['interpolate', ['linear'], ['get', 'i'], 0, 4, 50, 9],
       ],
-      'circle-stroke-width': 0.8,
-      'circle-stroke-color': TOKENS.space,
+      'circle-stroke-width': look.strokeWidth,
+      'circle-stroke-color': look.stroke,
     },
   };
   const labels = {
@@ -49,7 +53,7 @@ export function withItems(style, pmtilesUrl, groups, filter) {
       'text-anchor': 'top',
       'text-optional': true,
     },
-    paint: { 'text-color': TOKENS.parchment, 'text-halo-color': TOKENS.space, 'text-halo-width': 1.2 },
+    paint: { 'text-color': look.label, 'text-halo-color': look.halo, 'text-halo-width': 1.2 },
   };
   // Gilt ring around the place shown in the info panel.
   const ring = {

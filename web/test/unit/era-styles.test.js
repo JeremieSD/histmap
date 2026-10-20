@@ -1,0 +1,118 @@
+import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
+import { describe, expect, it } from 'vitest';
+import { buildEraStyle } from '../../src/era-styles/build.js';
+import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
+import { ERAS } from '../../src/eras.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, withItems } from '../../src/items-layer.js';
+import { TOKENS } from '../../src/tokens.js';
+
+const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf' };
+const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'drawings', 'country-names', 'city-labels'];
+const FONTSTACKS = [
+  'EB Garamond Regular',
+  'EB Garamond Italic',
+  'Cormorant Garamond SemiBold',
+  'Cinzel Regular',
+  'UnifrakturMaguntia Regular',
+  'Oswald SemiBold',
+  'Noto Sans Italic',
+];
+const GROUPS = [{ index: 0, id: 'settlements', name: 'Settlements', color: '#E8DFC8' }];
+const DEFS = Object.values(ERA_DEFS);
+
+/** True when `expr` (any nested array) contains a `class == 'country'` test. */
+const filtersCountry = (expr) => Array.isArray(expr)
+  && ((expr[0] === '==' && JSON.stringify(expr).includes('"country"')) || expr.some(filtersCountry));
+
+describe('era style definitions', () => {
+  it('has one definition per era', () => {
+    expect(Object.keys(ERA_DEFS).sort()).toEqual(ERAS.map((e) => e.id).sort());
+    for (const [id, def] of Object.entries(ERA_DEFS)) expect(def.id).toBe(id);
+  });
+
+  it('eraStyleFor picks the style of the year', () => {
+    expect(eraStyleFor(1783, CTX)).toEqual(buildEraStyle(ERA_DEFS.blaeu, CTX));
+    expect(eraStyleFor(-500, CTX)).toEqual(buildEraStyle(ERA_DEFS.ptolemaic, CTX));
+    expect(eraStyleFor(2026, CTX)).toEqual(buildEraStyle(ERA_DEFS.today, CTX));
+  });
+});
+
+describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
+  const s = buildEraStyle(def, CTX);
+  const ids = s.layers.map((l) => l.id);
+
+  it('is a valid style with the local glyphs', () => {
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.glyphs).toBe(CTX.glyphs);
+  });
+
+  it('has the sources and the layers in the common order', () => {
+    expect(Object.keys(s.sources).sort()).toEqual(
+      ['borders-end', 'borders-start', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
+    );
+    for (const src of ['borders-start', 'borders-end', 'drawings']) {
+      expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    }
+    const expected = ORDER.filter((l) => l !== 'fills' || def.palette.fills);
+    const found = ids.filter((l) => ORDER.includes(l));
+    expect(found).toEqual(expected);
+    expect(ids[0]).toBe('background');
+  });
+
+  it('shows no modern borders or country labels', () => {
+    for (const l of s.layers) {
+      expect(l['source-layer'], l.id).not.toBe('boundary');
+      expect(filtersCountry(l.filter), l.id).toBe(false);
+    }
+  });
+
+  it('uses only the local fontstacks', () => {
+    const fonts = s.layers.flatMap((l) => l.layout?.['text-font'] ?? []);
+    expect(fonts.length).toBeGreaterThan(0);
+    for (const f of fonts) expect(FONTSTACKS).toContain(f);
+    expect(s.layers.find((l) => l.id === 'country-names').layout['text-font']).toEqual([def.fonts.names]);
+  });
+
+  it('shows modern city labels from zoom 6 only', () => {
+    expect(s.layers.find((l) => l.id === 'city-labels').minzoom).toBe(6);
+  });
+
+  it('keeps markers above the names and city labels', () => {
+    const w = withItems(s, 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 0], def.look);
+    expect(validateStyleMin(w)).toEqual([]);
+    const at = (l) => w.layers.findIndex((x) => x.id === l);
+    expect(at(CIRCLE_LAYER)).toBeGreaterThan(at('country-names'));
+    expect(at(CIRCLE_LAYER)).toBeGreaterThan(at('city-labels'));
+    expect(at(CIRCLE_LAYER)).toBeGreaterThan(at('drawings'));
+    const circles = w.layers[at(CIRCLE_LAYER)];
+    expect(circles.paint['circle-stroke-color']).toBe(def.look.stroke);
+    expect(circles.paint['circle-stroke-width']).toBe(def.look.strokeWidth);
+    expect(w.layers[at(LABEL_LAYER)].paint['text-color']).toBe(def.look.label);
+    expect(w.layers[at(LABEL_LAYER)].paint['text-halo-color']).toBe(def.look.halo);
+  });
+});
+
+describe('extra layers', () => {
+  const ids = (def) => buildEraStyle(def, CTX).layers.map((l) => l.id);
+  const after = (list, id) => list[list.indexOf(id) + 1];
+
+  it('go just above rivers, or above the layer they name', () => {
+    expect(after(ids(ERA_DEFS.blaeu), 'rivers')).toBe('blaeu-wash');
+    expect(after(ids(ERA_DEFS.today), 'background')).toBe('ice');
+    expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-coast-hachure');
+    expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
+    expect(buildEraStyle(ERA_DEFS.today, CTX).layers.some((l) => 'above' in l)).toBe(false);
+  });
+
+  it('must name a layer of the style', () => {
+    const def = { ...ERA_DEFS.ptolemaic, extraLayers: () => [{ id: 'x', type: 'background', above: 'fills' }] };
+    expect(() => buildEraStyle(def, CTX)).toThrow(/fills/);
+  });
+});
+
+describe('marker look default', () => {
+  it('is the dark Celestial atlas look', () => {
+    expect(DARK_LOOK).toEqual({ stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space });
+    expect(ERA_DEFS.today.look).toEqual(DARK_LOOK);
+  });
+});

@@ -2,6 +2,7 @@
 // colour-blind users (simulation: Machado et al. 2009, severity 1.0; distance: CIE76 ΔE).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { TOKENS } from '../../src/tokens.js';
 
 const MIN_CONTRAST_DARK = 3; // against space and water
@@ -69,6 +70,23 @@ describe('group palette', () => {
           expect(d, `${a.id} vs ${b.id} (${mode ?? 'normal'}): ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(min);
         }
       }
+    }
+  });
+});
+
+describe('era marker look', () => {
+  const LIGHT = 0.4; // relative luminance above which a land colour counts as light
+  const light = Object.values(ERA_DEFS).filter((d) => luminance(d.palette.land) > LIGHT);
+
+  it('the five old-map eras have a light land', () => {
+    expect(light.map((d) => d.id).sort()).toEqual(['blaeu', 'imperial', 'mappa', 'pictorial', 'ptolemaic']);
+  });
+
+  it('on light eras the ink stroke is 1.5 px and clear on land and sea', () => {
+    for (const d of light) {
+      expect(d.look.strokeWidth, d.id).toBe(1.5);
+      expect(contrast(d.look.stroke, d.palette.land), `${d.id} stroke on land`).toBeGreaterThanOrEqual(3);
+      expect(contrast(d.look.stroke, d.palette.sea), `${d.id} stroke on sea`).toBeGreaterThanOrEqual(3);
     }
   });
 });
