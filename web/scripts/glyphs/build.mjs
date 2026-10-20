@@ -102,7 +102,7 @@ try {
       console.log(`${stack}/${range.name}.pbf: ${glyphs.length} glyphs${notes.filter(Boolean).map((n) => `, ${n}`).join('')}`);
     }
     const ofl = url.replace(/[^/]+$/, 'OFL.txt');
-    if (!licences.has(ofl)) licences.set(ofl, { stacks: [], text: (await cached(ofl)).toString('utf8') });
+    if (!licences.has(ofl)) licences.set(ofl, { stacks: [], text: (await cached(ofl)).toString('utf8').replace(/\r\n/g, '\n') });
     licences.get(ofl).stacks.push(stack);
   }
 
