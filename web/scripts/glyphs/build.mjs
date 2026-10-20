@@ -14,17 +14,62 @@ const fonts = JSON.parse(readFileSync(join(here, 'fonts.json'), 'utf8'));
 const OUT = join(web, 'public/fonts');
 const ORIGIN = 'http://glyphs.invalid';
 
-// Latin-1 (printable) and Latin Extended-A; the ranges are the PBF files MapLibre asks for.
-const RANGES = [
-  { name: '0-255', codePoints: [...span(32, 126), ...span(160, 255)] },
-  { name: '256-511', codePoints: span(256, 383) },
-];
+// The PBF ranges MapLibre asks for when border and place names use them: Latin-1, Latin Extended-A/B,
+// IPA and modifier letters, combining marks and Greek, Latin Extended Additional (Vietnamese), punctuation.
+// Each range file is written for every fontstack, also when the font has few or no glyphs in it.
+const RANGE_STARTS = [0, 256, 512, 768, 7680, 8192];
+// Control, unassigned, surrogate and private-use code points never get a glyph.
+const NO_GLYPH = /^[\p{Cc}\p{Cn}\p{Cs}\p{Co}]$/u;
 
 const cacheArg = process.argv.indexOf('--cache');
 const cacheDir = cacheArg > 0 ? resolve(process.argv[cacheArg + 1]) : resolve(web, '../../histmap-glyphs-cache');
 
-function span(from, to) {
-  return Array.from({ length: to - from + 1 }, (_, i) => from + i);
+/** Code points of the font's cmap (formats 4 and 12), read from the TTF bytes. */
+function cmapOf(buf) {
+  const tables = buf.readUInt16BE(4);
+  let cmap;
+  for (let i = 0; i < tables; i++) if (buf.toString('latin1', 12 + 16 * i, 16 + 16 * i) === 'cmap') cmap = buf.readUInt32BE(20 + 16 * i);
+  const out = new Set();
+  for (let i = 0; i < buf.readUInt16BE(cmap + 2); i++) {
+    const sub = cmap + buf.readUInt32BE(cmap + 8 + 8 * i);
+    const format = buf.readUInt16BE(sub);
+    if (format === 4) {
+      const segX2 = buf.readUInt16BE(sub + 6);
+      const ends = sub + 14;
+      const starts = ends + segX2 + 2;
+      const deltas = starts + segX2;
+      const offsets = deltas + segX2;
+      for (let k = 0; k < segX2; k += 2) {
+        const start = buf.readUInt16BE(starts + k);
+        const delta = buf.readInt16BE(deltas + k);
+        const offset = buf.readUInt16BE(offsets + k);
+        for (let c = start; c <= buf.readUInt16BE(ends + k) && c < 0xffff; c++) {
+          const raw = offset === 0 ? c : buf.readUInt16BE(offsets + k + offset + 2 * (c - start));
+          if (raw !== 0 && ((raw + delta) & 0xffff) !== 0) out.add(c);
+        }
+      }
+    } else if (format === 12) {
+      for (let k = 0; k < buf.readUInt32BE(sub + 12); k++) {
+        const group = sub + 16 + 12 * k;
+        for (let c = buf.readUInt32BE(group); c <= buf.readUInt32BE(group + 4); c++) out.add(c);
+      }
+    }
+  }
+  return out;
+}
+
+/**
+ * Code points of a range that the font can draw by itself: the char, or each part of its canonical
+ * decomposition (base letter + combining marks, which the browser composes), is in the cmap.
+ * This keeps a system fallback font out where both probe fallbacks of glyph.html would use it.
+ */
+function drawable(start, cmap) {
+  const ids = Array.from({ length: 256 }, (_, i) => start + i);
+  return ids.filter((id) => {
+    const char = String.fromCodePoint(id);
+    if (NO_GLYPH.test(char)) return false;
+    return cmap.has(id) || [...char.normalize('NFD')].every((c) => cmap.has(c.codePointAt(0)));
+  });
 }
 
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
@@ -88,18 +133,21 @@ try {
 
   const licences = new Map();
   for (const [stack, { url, sha256: sum }] of Object.entries(fonts)) {
-    const base64 = (await cached(url, sum)).toString('base64');
+    const ttf = await cached(url, sum);
+    const base64 = ttf.toString('base64');
+    const cmap = cmapOf(ttf);
     const dir = join(OUT, stack);
     mkdirSync(dir, { recursive: true });
     for (const f of readdirSync(dir)) if (f.endsWith('.pbf')) rmSync(join(dir, f));
-    for (const range of RANGES) {
+    for (const start of RANGE_STARTS) {
+      const range = `${start}-${start + 255}`;
       const { glyphs, missing, clipped } = await page.evaluate(
         (arg) => window.drawGlyphs(arg),
-        { base64, ...faceOf(stack), codePoints: range.codePoints },
+        { base64, ...faceOf(stack), codePoints: drawable(start, cmap) },
       );
-      writeFileSync(join(dir, `${range.name}.pbf`), encode(stack, range.name, glyphs));
-      const notes = [missing.length && `${missing.length} not in font`, clipped.length && `clipped ${clipped.join(',')}`];
-      console.log(`${stack}/${range.name}.pbf: ${glyphs.length} glyphs${notes.filter(Boolean).map((n) => `, ${n}`).join('')}`);
+      writeFileSync(join(dir, `${range}.pbf`), encode(stack, range, glyphs));
+      const notes = [missing.length && `${missing.length} failed the probe`, clipped.length && `clipped ${clipped.join(',')}`];
+      console.log(`${stack}/${range}.pbf: ${glyphs.length} glyphs${notes.filter(Boolean).map((n) => `, ${n}`).join('')}`);
     }
     const ofl = url.replace(/[^/]+$/, 'OFL.txt');
     if (!licences.has(ofl)) licences.set(ofl, { stacks: [], text: (await cached(ofl)).toString('utf8').replace(/\r\n/g, '\n') });

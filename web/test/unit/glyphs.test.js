@@ -1,9 +1,11 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PbfReader } from 'pbf';
 import { describe, expect, it } from 'vitest';
 
 const FONTS = join(import.meta.dirname, '../../public/fonts');
+const SAMPLE_BORDERS = join(import.meta.dirname, '../../public/sample/borders');
+const RANGES = ['0-255', '256-511', '512-767', '768-1023', '7680-7935', '8192-8447'];
 const REFERENCE = join(import.meta.dirname, '../fixtures/ofm-noto-sans-italic-0-255.pbf');
 const FONTSTACKS = [
   'EB Garamond Regular',
@@ -15,6 +17,12 @@ const FONTSTACKS = [
   'Noto Sans Italic',
 ];
 const GLYPH_FIELDS = [undefined, 'id', 'bitmap', 'width', 'height', 'left', 'top', 'advance'];
+
+/** True when the code point belongs to the range file "a-b". */
+function inRange(id, range) {
+  const [a, b] = range.split('-').map(Number);
+  return id >= a && id <= b;
+}
 
 /** Decodes a MapLibre glyph PBF into { name, range, glyphs: Map<id, glyph> }. */
 function decode(file) {
@@ -38,14 +46,31 @@ function decode(file) {
 }
 
 describe('glyph PBFs', () => {
-  it('has both ranges for every fontstack, with the Latin-1 glyphs', () => {
+  it('has every range file for every fontstack, with the Latin-1 glyphs', () => {
     for (const stack of FONTSTACKS) {
-      for (const range of ['0-255', '256-511']) expect(existsSync(join(FONTS, stack, `${range}.pbf`)), `${stack} ${range}`).toBe(true);
-      const low = decode(join(FONTS, stack, '0-255.pbf'));
-      expect(low.name).toBe(stack);
-      expect(low.range).toBe('0-255');
-      expect(low.glyphs.size, stack).toBeGreaterThanOrEqual(180);
-      expect(decode(join(FONTS, stack, '256-511.pbf')).range).toBe('256-511');
+      for (const range of RANGES) {
+        const file = join(FONTS, stack, `${range}.pbf`);
+        expect(existsSync(file), `${stack} ${range}`).toBe(true);
+        const pbf = decode(file);
+        expect(pbf.name).toBe(stack);
+        expect(pbf.range).toBe(range);
+        expect([...pbf.glyphs.keys()].filter((id) => !inRange(id, range)), `${stack} ${range}`).toEqual([]);
+      }
+      expect(decode(join(FONTS, stack, '0-255.pbf')).glyphs.size, stack).toBeGreaterThanOrEqual(180);
+    }
+  });
+
+  it('has a glyph for each character of the sample border names', () => {
+    const chars = new Set();
+    for (const file of readdirSync(SAMPLE_BORDERS).filter((f) => f.endsWith('.geojson'))) {
+      const { features } = JSON.parse(readFileSync(join(SAMPLE_BORDERS, file), 'utf8'));
+      for (const f of features) for (const c of f.properties.name ?? '') chars.add(c.codePointAt(0));
+    }
+    expect(chars.size).toBeGreaterThan(40);
+    for (const stack of ['Noto Sans Italic', 'EB Garamond Regular']) {
+      const ids = new Set(RANGES.flatMap((range) => [...decode(join(FONTS, stack, `${range}.pbf`)).glyphs.keys()]));
+      const missing = [...chars].filter((id) => !ids.has(id)).map((id) => String.fromCodePoint(id));
+      expect(missing, stack).toEqual([]);
     }
   });
 

@@ -11,6 +11,24 @@
   // Server glyph "top" is relative to a line 26 px above the baseline (calibrated on OpenFreeMap's Noto Sans Italic).
   const BASELINE = 26;
 
+  // TinySDF cuts glyphs at fontSize + 3 * buffer (33 px), too small for em dashes, DŽ or stacked
+  // accents. Its canvas comes from the buffer only, so make it with a bigger buffer, set the real
+  // buffer back and size the work arrays for the largest glyph (as MapLibre does for clusters).
+  const ROOM_BUFFER = 6;
+
+  /** A TinySDF with a 48 px canvas (glyphs up to 45 px) that still pads with BUFFER. */
+  function roomyTinySDF(options) {
+    const sdf = new TinySDF({ ...options, buffer: ROOM_BUFFER });
+    sdf.buffer = options.buffer;
+    const side = sdf.size + sdf.buffer;
+    sdf.gridOuter = new Float64Array(side * side);
+    sdf.gridInner = new Float64Array(side * side);
+    sdf.f = new Float64Array(side);
+    sdf.z = new Float64Array(side + 1);
+    sdf.v = new Uint16Array(side);
+    return sdf;
+  }
+
   const probe = document.createElement('canvas').getContext('2d');
 
   /** True when the font draws the char itself: the measures do not change with the fallback font. */
@@ -29,7 +47,7 @@
     const family = `glyph-font-${Math.random().toString(36).slice(2)}`;
     const face = new FontFace(family, bytes, { weight: String(weight), style });
     document.fonts.add(await face.load());
-    const sdf = new TinySDF({ fontSize: FONT_SIZE, buffer: BUFFER, radius: 8, cutoff: 0.25, fontFamily: `'${family}'`, fontWeight: weight, fontStyle: style });
+    const sdf = roomyTinySDF({ fontSize: FONT_SIZE, buffer: BUFFER, radius: 8, cutoff: 0.25, fontFamily: `'${family}'`, fontWeight: weight, fontStyle: style });
     const font = `${style} ${weight} ${FONT_SIZE}px '${family}'`;
     const glyphs = [];
     const missing = [];
