@@ -16,7 +16,13 @@ export const SEAS = {
   ptolemaic: ptolemaicSea, mappa: mappaSea, blaeu: blaeuSea, imperial: imperialSea, pictorial: pictorialSea, today: todaySea,
 };
 
-/** The placements that show in `era` when the range ends in `year`; feature ids are PLACEMENTS indexes. */
+/** Subjects placed before all others (sort key 0): a compass rose must show while its rhumb lines do. */
+const FIRST_SUBJECTS = new Set(['compass_rose']);
+
+/**
+ * The placements that show in `era` when the range ends in `year`; feature ids are PLACEMENTS indexes.
+ * `sort` is the placement priority (lower first): 0 for FIRST_SUBJECTS, else the rank.
+ */
 export function placementsFor(era, year) {
   const motifs = MOTIFS[era] ?? {};
   const features = [];
@@ -25,7 +31,9 @@ export function placementsFor(era, year) {
     features.push({
       type: 'Feature',
       id: i,
-      properties: { icon: `${era}:${p.subject}`, rank: p.rank, scale: p.scale ?? 1 },
+      properties: {
+        icon: `${era}:${p.subject}`, rank: p.rank, scale: p.scale ?? 1, sort: FIRST_SUBJECTS.has(p.subject) ? 0 : p.rank,
+      },
       geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
     });
   });

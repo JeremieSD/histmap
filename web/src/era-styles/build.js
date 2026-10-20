@@ -1,6 +1,7 @@
 // Era style builder (era-styles spec 2.2): one MapLibre style from a small era definition.
 // Layer order, bottom to top: background, sea, fills, rivers, borders-start, borders-end,
-// drawings, country-names, city-labels; the markers go on top (items-layer.js).
+// country-names, city-labels, drawings; the markers go on top (items-layer.js). The drawings are
+// above the names so that they are placed first; the names move aside (text-variable-anchor).
 import { OPENMAPTILES } from '../earth-style.js';
 import { SKY } from '../tokens.js';
 
@@ -19,9 +20,11 @@ const NAME_SIZE = ['interpolate', ['linear'], ['get', 'area'], 0, 10, 50000, 11,
 
 /** Drawing ranks by zoom (era-styles spec 5.3): rank 1 from zoom 0, rank 2 from zoom 2, rank 3 from zoom 4. */
 const DRAWING_RANKS = ['step', ['zoom'], ['<=', ['get', 'rank'], 1], 2, ['<=', ['get', 'rank'], 2], 4, true];
-/** Drawing size: a 64-unit motif is about 24 px at zoom 0 and 56 px from zoom 6, times its `scale`. */
+/** Drawing size: a 64-unit motif is about 32 px at zoom 0, 44 px at zoom 1 and 64 px from zoom 4, times its `scale`. */
 const scaled = (k) => ['*', k, ['get', 'scale']];
-const DRAWING_SIZE = ['interpolate', ['linear'], ['zoom'], 0, scaled(0.375), 3, scaled(0.6), 6, scaled(0.875)];
+const DRAWING_SIZE = ['interpolate', ['linear'], ['zoom'], 0, scaled(0.5), 1, scaled(0.68), 4, scaled(1)];
+/** Country names move aside when a drawing (placed first) takes their place. */
+const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
 
 /**
  * The MapLibre style for one era definition (see `<era>.js`); `ctx.glyphs` is the glyphs URL.
@@ -64,15 +67,6 @@ export function buildEraStyle(def, ctx) {
       paint: { 'line-color': p.border, 'line-width': borderWidth(def.borderWidth + 0.5), 'line-opacity': BORDER_OPACITY },
     },
     {
-      id: 'drawings', type: 'symbol', source: 'drawings', filter: DRAWING_RANKS,
-      layout: {
-        'icon-image': ['get', 'icon'],
-        'icon-size': DRAWING_SIZE,
-        'icon-allow-overlap': false,
-        'symbol-sort-key': ['get', 'rank'],
-      },
-    },
-    {
       id: 'country-names', type: 'symbol', source: 'borders-end', filter: isKind('label'),
       layout: {
         'text-field': ['get', 'name'],
@@ -81,6 +75,8 @@ export function buildEraStyle(def, ctx) {
         'text-transform': def.nameCase === 'upper' ? 'uppercase' : 'none',
         'text-letter-spacing': def.nameCase === 'upper' ? 0.12 : 0.02,
         'text-max-width': 8,
+        'text-variable-anchor': NAME_ANCHORS,
+        'text-radial-offset': 0.6,
       },
       paint: {
         'text-color': p.label,
@@ -95,6 +91,18 @@ export function buildEraStyle(def, ctx) {
       filter: ['==', ['get', 'class'], 'city'],
       layout: { 'text-field': cityName, 'text-font': [def.fonts.cities], 'text-size': 10 },
       paint: { 'text-color': p.ink, 'text-halo-color': p.land, 'text-halo-width': 1 },
+    },
+    {
+      id: 'drawings', type: 'symbol', source: 'drawings', filter: DRAWING_RANKS,
+      layout: {
+        'icon-image': ['get', 'icon'],
+        'icon-size': DRAWING_SIZE,
+        'icon-allow-overlap': false,
+        'symbol-sort-key': ['get', 'sort'],
+        // Drawn on the globe surface, so that drawings near the horizon stay on the globe.
+        'icon-pitch-alignment': 'map',
+        'icon-rotation-alignment': 'map',
+      },
     },
   ];
   const layers = insertExtras(base, def.extraLayers?.(ctx) ?? []);

@@ -232,6 +232,18 @@ ${water(48)}`),
 <path d="M30.6 27 v3.6 M33.4 27 v3.6 M15.6 35 v3 M47.6 35 v3" stroke-width="0.9"/>
 <path d="M10 50 h8 M46 50 h8 M24 49 h16 M18 52.4 h28" stroke-width="0.4"/>`),
 
+  japanese_castle: svg(64, `<path d="M8 56 L14 40 H50 L56 56 Z" ${wash(GREY, 0.55)}/>
+<path d="M44 40 H50 L56 56 H47 Z" fill="url(#h)" stroke="none"/>
+<path d="M12 46 H52 M10 51 H54 M18 40 L16 46 M26 40 V46 M34 40 V46 M42 40 L44 46 M14 46 L13 51 M22 46 V51 M30 46 V51 M38 46 V51 M46 46 L47 51 M18 51 L17 56 M27 51 V56 M36 51 V56 M45 51 L46 56" stroke-width="0.4"/>
+<path d="M18 40 V32 H46 V40 Z M22 29 V22 H42 V29 Z M26 19 V13 H38 V19 Z" fill="${PAPER}"/>
+<path d="M41 32 H46 V40 H41 Z M38.5 22 H42 V29 H38.5 Z M35 13 H38 V19 H35 Z" fill="url(#h)" stroke="none"/>
+<path d="M11 33.6 Q16 32.6 18 30 H46 Q48 32.6 53 33.6 Q47 33.4 45 32 H19 Q17 33.4 11 33.6 Z M15 23.6 Q20 22.6 22 20 H42 Q44 22.6 49 23.6 Q43 23.4 41 22 H23 Q21 23.4 15 23.6 Z M19 14.6 Q24 13.6 26 11 H38 Q40 13.6 45 14.6 Q39 14.4 37 13 H27 Q25 14.4 19 14.6 Z" ${wash(BLUE, 0.7)} stroke-width="0.6"/>
+<path d="M28 30 L32 26 L36 30 Z M28.6 20 L32 16.6 L35.4 20 Z" ${wash(BLUE, 0.7)} stroke-width="0.5"/>
+<path d="M26 11 Q32 6 38 11" ${wash(BLUE, 0.7)} stroke-width="0.6"/>
+<path d="M27.4 9 l-1.6 -2.4 l2.2 0.6 M36.6 9 l1.6 -2.4 l-2.2 0.6" ${wash(GOLD, 0.95)} stroke-width="0.5"/>
+<path d="M21 35 h3 v2.4 h-3 z M28 35 h3 v2.4 h-3 z M35 35 h3 v2.4 h-3 z M25 24.6 h2.6 v2 h-2.6 z M31 24.6 h2.6 v2 h-2.6 z M29 15 h2.4 v2 h-2.4 z" fill="${INK}" stroke="none"/>
+<path d="M4 56 H60" stroke-width="0.6"/><path d="M8 59 h12 M28 59 h14 M46 59 h10" stroke-width="0.4"/>`),
+
   cathedral: svg(64, `<path d="M4 54 H60" stroke-width="0.6"/>
 <path d="M18 54 V32 H52 V54 Z" fill="${PAPER}"/>
 <path d="M18 32 L22 25 H48 L52 32 Z" ${wash(BLUE, 0.6)}/>

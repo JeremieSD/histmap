@@ -18,7 +18,7 @@
 - `snapshotFor(year)` = latest snapshot ≤ year; before the first → the first.
 - Border source pinned: aourednik/historical-basemaps commit `da7a4b735ecef70aebdc9c73e409d8a2500d50f3`. Derived files are GPL-3.0; attribution text: "Historical borders: historical-basemaps by A. Ourednik and contributors, GPL-3.0".
 - Style and border changes wait for the slider to stop for 250 ms. Marker filters change at once (as now).
-- Layer order (bottom → top): background → sea → fills → rivers → borders-start → borders-end → drawings → country-names → city-labels → markers → selection ring → marker labels.
+- Layer order (bottom → top): background → sea → fills → rivers → borders-start → borders-end → country-names → city-labels → drawings → markers → selection ring → marker labels. (Task 7 ruling: drawings above the names so they are placed first; names use text-variable-anchor.)
 - Light eras: marker stroke = era ink, 1.5 px; ink vs land and ink vs sea contrast ≥ 3:1.
 - Glyphs live in `web/public/fonts/{fontstack}/{range}.pbf` (in git), ranges `0-255` and `256-511`; era styles use them for every label, including `Noto Sans Italic`.
 - Modern OpenFreeMap country borders and country labels are not in era styles; modern city labels show from zoom 6 only.

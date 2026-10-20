@@ -8,7 +8,7 @@ import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from 
 import { TOKENS } from '../../src/tokens.js';
 
 const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf' };
-const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'drawings', 'country-names', 'city-labels'];
+const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'country-names', 'city-labels', 'drawings'];
 const FONTSTACKS = [
   'EB Garamond Regular',
   'EB Garamond Italic',
@@ -74,6 +74,15 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
     expect(s.layers.find((l) => l.id === 'country-names').layout['text-font']).toEqual([def.fonts.names]);
   });
 
+  it('places the drawings before the names, which move aside', () => {
+    const names = s.layers.find((l) => l.id === 'country-names');
+    expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('country-names'));
+    expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('city-labels'));
+    expect(names.layout['text-variable-anchor']).toContain('center');
+    expect(names.layout['text-variable-anchor'].length).toBeGreaterThan(1);
+    expect(names.layout['text-radial-offset']).toBeGreaterThan(0);
+  });
+
   it('shows modern city labels from zoom 6 only', () => {
     expect(s.layers.find((l) => l.id === 'city-labels').minzoom).toBe(6);
   });
@@ -82,7 +91,8 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
     const d = s.layers.find((l) => l.id === 'drawings');
     expect(d.layout['icon-image']).toEqual(['get', 'icon']);
     expect(d.layout['icon-allow-overlap']).toBe(false);
-    expect(d.layout['symbol-sort-key']).toEqual(['get', 'rank']);
+    expect(d.layout['symbol-sort-key']).toEqual(['get', 'sort']);
+    expect(d.layout['icon-pitch-alignment']).toBe('map');
     expect(d.filter).toEqual(['step', ['zoom'], ['<=', ['get', 'rank'], 1], 2, ['<=', ['get', 'rank'], 2], 4, true]);
     const size = d.layout['icon-size'];
     expect(size.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);

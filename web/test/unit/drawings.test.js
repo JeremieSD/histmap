@@ -83,7 +83,14 @@ describe('placementsFor', () => {
       expect(f.geometry).toEqual({ type: 'Point', coordinates: [p.lon, p.lat] });
       expect(f.properties.rank).toBe(p.rank);
       expect(f.properties.scale).toBe(p.scale ?? 1);
+      expect(f.properties.sort).toBe(p.rank);
     }
+  });
+
+  it('places compass roses before all other drawings', () => {
+    const roses = placementsFor('blaeu', 1700).features.filter((f) => f.properties.icon === 'blaeu:compass_rose');
+    expect(roses.length).toBeGreaterThan(0);
+    for (const f of roses) expect(f.properties.sort).toBe(0);
   });
 
   it('shows no plane in 1300', () => {
