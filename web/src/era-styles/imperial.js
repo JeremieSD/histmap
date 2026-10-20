@@ -75,7 +75,7 @@ export default {
     {
       // The stronger hand-colouring along the inner side of each border, as on Stieler's maps
       // (a positive offset is inside each country; see blaeu.js).
-      id: 'imperial-border-band', type: 'line', source: 'borders-end', above: 'fills',
+      id: 'imperial-border-band', type: 'line', source: 'borders-areas', above: 'fills',
       filter: ['all', ['==', ['get', 'k'], 'area'], ['!=', ['get', 'c'], null]],
       layout: { 'line-join': 'round' },
       paint: {

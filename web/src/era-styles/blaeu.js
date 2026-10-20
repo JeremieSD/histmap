@@ -64,7 +64,7 @@ export default {
     {
       // MapLibre's GeoJSON tiler winds outer rings clockwise on screen, so a positive offset
       // (to the right of the ring) puts the band inside each country (checked in a render).
-      id: 'blaeu-wash', type: 'line', source: 'borders-end',
+      id: 'blaeu-wash', type: 'line', source: 'borders-areas',
       filter: ['all', ['==', ['get', 'k'], 'area'], ['!=', ['get', 'c'], null]],
       layout: { 'line-join': 'round' },
       paint: {

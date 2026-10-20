@@ -144,7 +144,8 @@ export function buildEraStyle(def, ctx) {
       // The border files are simplified for low zoom; above zoom 8 the tiles are overzoomed.
       'borders-start': { type: 'geojson', data: EMPTY, maxzoom: 8 },
       'borders-end': { type: 'geojson', data: EMPTY, maxzoom: 8 },
-      ...(p.fills ? { 'borders-areas': { type: 'geojson', data: EMPTY, maxzoom: 8 } } : {}),
+      // Only a style with a layer on the area features (the fills, a wash, a band) has this source.
+      ...(layers.some((l) => l.source === 'borders-areas') ? { 'borders-areas': { type: 'geojson', data: EMPTY, maxzoom: 8 } } : {}),
       cities: { type: 'geojson', data: EMPTY },
       drawings: { type: 'geojson', data: EMPTY },
       ...(def.extraSources?.(ctx) ?? {}),

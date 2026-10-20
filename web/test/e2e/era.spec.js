@@ -165,6 +165,16 @@ test('an era with fills requests an areas file; an era without fills does not', 
   await page.waitForFunction(() => window.histmap?.ready === true);
   await expect.poll(() => era(page)).toBe('blaeu');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  expect(files.some((f) => f.endsWith('.areas.json'))).toBe(true); // the wash lies on the areas
+  const wash = await page.evaluate(() => window.histmap.map.getLayer('blaeu-wash').source);
+  expect(wash).toBe('borders-areas');
+
+  files.length = 0;
+  await page.goto('/#y=1950,2000');
+  await page.reload();
+  await page.waitForFunction(() => window.histmap?.ready === true);
+  await expect.poll(() => era(page)).toBe('today');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
   expect(files.some((f) => f.endsWith('.lines.json'))).toBe(true);
   expect(files.some((f) => f.endsWith('.areas.json'))).toBe(false);
   expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(false);

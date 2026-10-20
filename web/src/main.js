@@ -137,14 +137,16 @@ async function start() {
 
   let shownEra = null; // the era of the style on the map; null if the map has no era style
   let bordersShown = { start: null, end: null, areas: null }; // the snapshot year in each border source; null = empty
+  let bordersAreas = false; // whether the style on the map has the areas source
   let drawingsShown = null; // "era:ids" of the data in the drawings source
   let drawingsYear = null; // the end year of the `year` global state
   let drawingsGeneration = 0;
   let citiesShown = null; // the names in the cities source, joined
   let citiesGeneration = 0;
   /** Call after each setStyle: the border and drawing sources are empty again. */
-  function styleChanged(era) {
+  function styleChanged(era, style) {
     shownEra = era;
+    bordersAreas = Boolean(style.sources['borders-areas']);
     if (era) debug.era = era;
     setEra(era ? ERAS.find((e) => e.id === era) : null);
     bordersShown = { start: null, end: null, areas: null };
@@ -175,7 +177,7 @@ async function start() {
     bordersMessage = false;
     bordersFailed = null;
     map.setStyle(full, { diff: false });
-    styleChanged(era);
+    styleChanged(era, full);
     settle();
     if (animate) {
       const { end } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -206,7 +208,7 @@ async function start() {
       const { style, era } = await composeStyle(globe);
       if (my !== settleGeneration || globeLoading || state.globe !== globe.slug) return;
       map.setStyle(style, { diff: true });
-      styleChanged(era);
+      styleChanged(era, style);
       select(selected); // the diff empties the selection source
       applyFilter(); // the filter may have changed while the style was built
     }
@@ -233,14 +235,11 @@ async function start() {
       const snap = bordersFor(years, state.from, state.to);
       key = `${snap.start},${snap.end}`;
       if (key === bordersFailed) return;
-      const upToDate = () => bordersShown.start === snap.start && bordersShown.end === snap.end
-        && (bordersShown.areas === snap.end || !map.getSource('borders-areas'));
-      if (upToDate()) return;
-      if (!(await bordersReady(my))) return;
       // Only the sources whose snapshot changed are loaded and set; the start source shows lines only.
-      // A style without fills has no areas source.
-      const want = { start: snap.start, end: snap.end, areas: map.getSource('borders-areas') ? snap.end : null };
+      // A style without area layers has no areas source.
+      const want = { start: snap.start, end: snap.end, areas: bordersAreas ? snap.end : null };
       const todo = Object.keys(want).filter((id) => want[id] !== bordersShown[id]);
+      if (todo.length === 0) return;
       const part = (id) => (id === 'areas' ? 'areas' : 'lines');
       const data = await Promise.all(todo.map((id) => (want[id] === null ? EMPTY : borders.load(want[id], part(id)))));
       if (!(await bordersReady(my))) return;
