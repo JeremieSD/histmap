@@ -1,16 +1,33 @@
 // Era styles and historical borders on the atlas Earth (era-styles spec 2.1, 4.5); sample data.
 import { expect, test } from '@playwright/test';
 
-async function open(page, hash = '', { bordersFail = false } = {}) {
+const BORDERS_MESSAGE = 'Historical borders are not available now.';
+
+/** `fail`: a glob of border files that answer 404; `slow`: a glob of border files that answer after 1.5 s. */
+async function open(page, hash = '', { fail = null, slow = null } = {}) {
   await page.route('https://en.wikipedia.org/api/rest_v1/**', (r) => r.fulfill({ json: { extract: 'Summary.', thumbnail: null, content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/X' } } } }));
   await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
-  if (bordersFail) await page.route('**/borders/**', (r) => r.fulfill({ status: 404 }));
+  if (fail) await page.route(fail, (r) => r.fulfill({ status: 404 }));
+  if (slow) {
+    await page.route(slow, async (r) => {
+      await new Promise((done) => setTimeout(done, 1500));
+      await r.continue().catch(() => {}); // the page can be closed by then
+    });
+  }
   await page.goto(`/${hash}`);
   await page.waitForFunction(() => window.histmap?.ready === true);
 }
 
 const era = (page) => page.evaluate(() => window.histmap.era);
 const borders = (page) => page.evaluate(() => window.histmap.borders);
+const bodyEra = (page) => page.evaluate(() => document.body.dataset.era);
+
+/** Feature counts of the data in the `borders-end` source and of the sample file of `year`. */
+const endData = (page, year) => page.evaluate(async (y) => {
+  const shown = await window.histmap.map.getSource('borders-end').getData();
+  const file = await (await fetch(`sample/borders/${y}.geojson`)).json();
+  return { shown: shown.features.length, file: file.features.length };
+}, year);
 
 /** Moves both slider handles to positions (0..1000) in one input event, as a fast drag does. */
 async function setPositions(page, a, b) {
@@ -74,6 +91,19 @@ test('a fast drag ends with the style and borders of the last range', async ({ p
   expect((await borders(page)).end).toBe(1500);
 });
 
+test('a slow border file that arrives late does not replace newer borders', async ({ page }) => {
+  await open(page, '#y=1500,1600', { slow: '**/borders/1900.geojson' });
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  await setPositions(page, 850, 910); // 1900-1950: its border file takes 1.5 s
+  await page.waitForTimeout(400); // past the 250 ms settle: the 1900 load has started
+  await setPositions(page, 650, 700); // 1600-1700
+  await page.waitForTimeout(2000); // the 1900 file has arrived
+  expect(await era(page)).toBe('blaeu');
+  expect(await borders(page)).toEqual({ start: null, end: 1500 });
+  const { shown, file } = await endData(page, 1500);
+  expect(shown).toBe(file);
+});
+
 test('an era change on the Moon applies on the way back to Earth', async ({ page }) => {
   await open(page);
   await page.locator('#eras button', { hasText: '19th c.' }).click();
@@ -90,10 +120,57 @@ test('an era change on the Moon applies on the way back to Earth', async ({ page
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
 });
 
-test('missing border files: a message, and the markers still work', async ({ page }) => {
-  await open(page, '', { bordersFail: true });
-  await expect(page.locator('#message')).toHaveText('Historical borders are not available now.');
+test('missing border files: a message, the era style, and the markers still work', async ({ page }) => {
+  const errors = [];
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  await open(page, '', { fail: '**/borders/**' });
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  expect(await era(page)).toBe('today');
+  expect(await bodyEra(page)).toBe('today');
+  const before = errors.length;
+  for (const [label, id] of [['Early modern', 'blaeu'], ['20th c.', 'pictorial'], ['Middle Ages', 'mappa']]) {
+    await page.locator('#eras button', { hasText: label }).click();
+    await expect.poll(() => era(page), { timeout: 2000 }).toBe(id);
+    expect(await bodyEra(page)).toBe(id);
+  }
+  await page.waitForTimeout(500);
+  // At most one index request (and its error) per settled range change.
+  expect(errors.length - before).toBeLessThanOrEqual(3);
+  expect(await borders(page)).toBeNull();
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
   await clickMarker(page);
+});
+
+test('one missing snapshot file: a message, then the other snapshots still load', async ({ page }) => {
+  await open(page, '', { fail: '**/borders/1900.geojson' }); // "All" ends in the 1900 snapshot
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  expect(await borders(page)).toBeNull();
+  expect(await era(page)).toBe('today');
+  await page.locator('#eras button', { hasText: 'Early modern' }).click(); // 1500-1799
+  await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
+  expect(await era(page)).toBe('blaeu');
+  await clickMarker(page);
+});
+
+test('the border message shows again after a globe change', async ({ page }) => {
+  await open(page, '', { fail: '**/borders/**' });
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  await page.selectOption('#globe', 'mars');
+  await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('basemap'));
+  await expect(page.locator('#message')).toBeHidden();
+  await page.selectOption('#globe', 'earth');
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+});
+
+test('the selection ring of another globe does not come to Earth', async ({ page }) => {
+  await open(page, '#globe=moon');
+  await clickMarker(page);
+  await page.selectOption('#globe', 'earth');
+  await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('borders-end'));
+  await page.locator('#eras button', { hasText: 'Early modern' }).click();
+  await expect.poll(() => era(page), { timeout: 2000 }).toBe('blaeu');
+  const ring = await page.evaluate(async () => (await window.histmap.map.getSource('selected').getData()).features.length);
+  expect(ring).toBe(0);
 });
 
 test('a marker opens the panel in the Blaeu era', async ({ page }) => {

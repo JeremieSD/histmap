@@ -129,6 +129,7 @@ async function start() {
     debug.ready = false;
     globeLoading = true;
     bordersGeneration++; // drop border loads for the old style
+    selected = null; // the selection ring belongs to the old globe
     const globe = globes.find((g) => g.slug === slug) ?? globes[0];
     state.globe = globe.slug;
     const { style: full, era, message } = await composeStyle(globe);
@@ -136,6 +137,9 @@ async function start() {
     globeLoading = false;
     if (message) showMessage(message);
     else if (!dataFailed) clearMessage();
+    // The message area is new, so a border error can show again; failed files are tried again.
+    bordersMessage = false;
+    bordersFailed = null;
     map.setStyle(full, { diff: false });
     styleChanged(era);
     settle();
@@ -154,7 +158,7 @@ async function start() {
   let settleGeneration = 0;
   let bordersGeneration = 0;
   let bordersFailed = null; // "start,end" of the last failed load; retried at the next snapshot change
-  let bordersMessage = false; // the error shows once per page load
+  let bordersMessage = false; // the error shows once until the next globe change replaces the message
 
   async function settle() {
     const my = ++settleGeneration;
