@@ -149,6 +149,7 @@ describe('extra layers', () => {
     expect(after(ids(ERA_DEFS.today), 'background')).toBe('ice');
     expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-coast-hachure');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
+    expect(after(ids(ERA_DEFS.mappa), 'sea')).toBe('mappa-coast-band');
     expect(buildEraStyle(ERA_DEFS.today, CTX).layers.some((l) => 'above' in l)).toBe(false);
   });
 

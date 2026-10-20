@@ -46,6 +46,9 @@ describe('placements', () => {
       galleon: { from: 1530, to: 1750 },
       cog: { from: 1000, to: 1500 },
       trireme: { to: 400 },
+      longship: { from: 793, to: 1100 },
+      mongol_rider: { from: 1206, to: 1368 },
+      junk_treasure: { from: 1405, to: 1433 },
       car: { from: 1886 },
       skyscraper: { from: 1885 },
       eiffel_tower: { from: 1889 },
@@ -54,24 +57,27 @@ describe('placements', () => {
     });
   });
 
-  it('gives the Pictorial era drawings on each inhabited continent at zoom 2 (rank 1 and 2) in 1910 and 1950', () => {
-    // Rough boxes [west, south, east, north] of the continents.
-    const CONTINENTS = {
-      europe: [-12, 35, 40, 72],
-      africa: [-18, -36, 52, 35],
-      asia: [40, -10, 180, 78],
-      'north america': [-170, 7, -50, 80],
-      'south america': [-82, -56, -34, 13],
-      oceania: [110, -48, 180, -10],
-    };
-    for (const year of [1910, 1950]) {
-      const shown = placementsFor('pictorial', year).features.filter((f) => f.properties.rank <= 2);
-      for (const [name, [w, s, e, n]] of Object.entries(CONTINENTS)) {
-        const inside = shown.filter(({ geometry: { coordinates: [x, y] } }) => x >= w && x <= e && y >= s && y <= n);
-        expect(inside.length, `${name} ${year}`).toBeGreaterThanOrEqual(4);
+  it.each([['pictorial', [1910, 1950]], ['mappa', [600, 1000, 1400]]])(
+    'gives the %s era drawings on each inhabited continent at zoom 2 (rank 1 and 2) in %j',
+    (era, years) => {
+      // Rough boxes [west, south, east, north] of the continents.
+      const CONTINENTS = {
+        europe: [-12, 35, 40, 72],
+        africa: [-18, -36, 52, 35],
+        asia: [40, -10, 180, 78],
+        'north america': [-170, 7, -50, 80],
+        'south america': [-82, -56, -34, 13],
+        oceania: [110, -48, 180, -10],
+      };
+      for (const year of years) {
+        const shown = placementsFor(era, year).features.filter((f) => f.properties.rank <= 2);
+        for (const [name, [w, s, e, n]] of Object.entries(CONTINENTS)) {
+          const inside = shown.filter(({ geometry: { coordinates: [x, y] } }) => x >= w && x <= e && y >= s && y <= n);
+          expect(inside.length, `${name} ${year}`).toBeGreaterThanOrEqual(4);
+        }
       }
-    }
-  });
+    },
+  );
 });
 
 describe('motifs', () => {
@@ -125,6 +131,12 @@ describe('placementsFor', () => {
     const roses = placementsFor('blaeu', 1700).features.filter((f) => f.properties.icon === 'blaeu:compass_rose');
     expect(roses.length).toBeGreaterThan(0);
     for (const f of roses) expect(f.properties.sort).toBe(0);
+  });
+
+  it('places Jerusalem, the centre of the mappae mundi, before all other drawings', () => {
+    const jerusalem = placementsFor('mappa', 1200).features.filter((f) => f.properties.icon === 'mappa:jerusalem');
+    expect(jerusalem).toHaveLength(1);
+    expect(jerusalem[0].properties.sort).toBe(0);
   });
 
   it('shows no plane in 1300', () => {

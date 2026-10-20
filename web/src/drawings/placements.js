@@ -5,7 +5,10 @@
 /** First and last possible years of dated subjects; the unit test keeps each placement inside them. */
 export const SUBJECT_YEARS = {
   trireme: { to: 400 },
+  longship: { from: 793, to: 1100 },
   cog: { from: 1000, to: 1500 },
+  mongol_rider: { from: 1206, to: 1368 },
+  junk_treasure: { from: 1405, to: 1433 },
   caravel: { from: 1440, to: 1650 },
   galleon: { from: 1530, to: 1750 },
   fluyt: { from: 1595 },
@@ -282,4 +285,149 @@ export const PLACEMENTS = [
   { subject: 'steamship', lon: 100.0, lat: -35.0, from: 1900, to: STILL, rank: 2 }, // liners to Australia
   { subject: 'penguin', lon: -60.0, lat: -66.0, from: 1900, to: STILL, rank: 1 }, // Antarctic Peninsula
   { subject: 'penguin', lon: 140.0, lat: -67.0, from: 1900, to: STILL, rank: 2 }, // Adelie Land
+  // The Middle Ages (the Mappa mundi era, 500-1499): wind heads and sea monsters of the mappae mundi
+  { subject: 'wind_head', lon: -33.0, lat: 38.0, from: 500, to: 1499, rank: 1 }, // North Atlantic
+  { subject: 'wind_head', lon: -22.0, lat: -36.0, from: 500, to: 1499, rank: 1 }, // South Atlantic
+  { subject: 'wind_head', lon: 72.0, lat: -36.0, from: 500, to: 1499, rank: 1 }, // southern Indian Ocean
+  { subject: 'wind_head', lon: -165.0, lat: 30.0, from: 500, to: 1499, rank: 1 }, // North Pacific
+  { subject: 'wind_head', lon: -115.0, lat: -32.0, from: 500, to: 1499, rank: 2 }, // South Pacific
+  { subject: 'wind_head', lon: 112.0, lat: -38.0, from: 500, to: 1499, rank: 2 }, // south of New Holland
+  { subject: 'wind_head', lon: -45.0, lat: -44.0, from: 500, to: 1499, rank: 2 }, // south-west Atlantic
+  { subject: 'sea_monster', lon: -26.0, lat: 20.0, from: 500, to: 1499, rank: 1 }, // the Sea of Darkness, off Africa
+  { subject: 'sea_monster', lon: 62.0, lat: -12.0, from: 500, to: 1499, rank: 2 }, // Indian Ocean
+  { subject: 'sea_monster', lon: 163.0, lat: -40.0, from: 500, to: 1499, rank: 1 }, // Tasman Sea
+  { subject: 'sea_monster', lon: -140.0, lat: 5.0, from: 500, to: 1499, rank: 2 }, // central Pacific
+  { subject: 'sea_monster', lon: -62.0, lat: 30.0, from: 500, to: 1499, rank: 2 }, // Sargasso Sea
+  { subject: 'sea_monster', lon: -36.0, lat: -14.0, from: 500, to: 1499, rank: 2 }, // off Brazil
+  { subject: 'sea_monster', lon: 2.0, lat: 69.0, from: 500, to: 1499, rank: 3 }, // Norwegian Sea
+  // Medieval ships
+  { subject: 'longship', lon: 3.0, lat: 58.0, from: 793, to: 1066, rank: 1 }, // North Sea (Lindisfarne 793 to Stamford Bridge 1066)
+  { subject: 'longship', lon: -14.0, lat: 63.0, from: 870, to: 1100, rank: 2 }, // to Iceland
+  { subject: 'longship', lon: -42.0, lat: 58.5, from: 985, to: 1100, rank: 2 }, // to Greenland
+  { subject: 'longship', lon: -52.5, lat: 53.0, from: 1000, to: 1030, rank: 1 }, // Vinland, L'Anse aux Meadows
+  { subject: 'longship', lon: 20.0, lat: 57.5, from: 800, to: 1100, rank: 3 }, // Baltic, the Varangian route east
+  { subject: 'cog', lon: -8.0, lat: 46.0, from: 1250, to: 1499, rank: 2 }, // Bay of Biscay, the Gascon wine trade
+  { subject: 'cog', lon: 5.0, lat: 39.0, from: 1300, to: 1499, rank: 3 }, // western Mediterranean
+  { subject: 'dhow', lon: 64.0, lat: 15.0, from: 700, to: 1499, rank: 1 }, // Arabian Sea, the monsoon route
+  { subject: 'dhow', lon: 44.0, lat: -8.0, from: 800, to: 1499, rank: 2 }, // the Swahili coast
+  { subject: 'dhow', lon: 88.0, lat: 13.0, from: 800, to: 1499, rank: 2 }, // Bay of Bengal
+  { subject: 'dhow', lon: 38.5, lat: 20.5, from: 700, to: 1499, rank: 3 }, // Red Sea
+  { subject: 'dhow', lon: 52.0, lat: 26.5, from: 600, to: 1499, rank: 3 }, // Persian Gulf (Siraf, Hormuz)
+  { subject: 'junk', lon: 114.0, lat: 13.0, from: 960, to: 1499, rank: 1 }, // South China Sea (Song sea trade)
+  { subject: 'junk', lon: 125.0, lat: 29.0, from: 960, to: 1499, rank: 2 }, // East China Sea
+  { subject: 'junk', lon: 108.0, lat: -5.0, from: 1100, to: 1499, rank: 3 }, // Java Sea
+  { subject: 'junk_treasure', lon: 80.0, lat: 3.0, from: 1405, to: 1433, rank: 1, scale: 1.25 }, // Zheng He, Ceylon to Calicut
+  { subject: 'junk_treasure', lon: 56.0, lat: 10.0, from: 1413, to: 1433, rank: 2, scale: 1.25 }, // Zheng He, to Hormuz and Malindi
+  { subject: 'outrigger', lon: 178.5, lat: -18.0, from: 500, to: 1499, rank: 1 }, // Fiji
+  { subject: 'outrigger', lon: -174.0, lat: -18.5, from: 950, to: 1499, rank: 2 }, // Tonga, the Tu'i Tonga sea empire
+  { subject: 'outrigger', lon: -158.0, lat: 19.5, from: 1000, to: 1499, rank: 1 }, // Hawai'i
+  { subject: 'outrigger', lon: 176.5, lat: -36.0, from: 1280, to: 1499, rank: 1 }, // Aotearoa (New Zealand)
+  { subject: 'outrigger', lon: -150.0, lat: -16.5, from: 1000, to: 1499, rank: 2 }, // Society Islands
+  { subject: 'outrigger', lon: 142.4, lat: -10.2, from: 500, to: 1499, rank: 2 }, // Torres Strait
+  { subject: 'outrigger', lon: 167.5, lat: -16.0, from: 500, to: 1499, rank: 2 }, // Vanuatu
+  { subject: 'outrigger', lon: 47.0, lat: -25.5, from: 500, to: 1000, rank: 3 }, // Austronesians to Madagascar
+  // Medieval Europe
+  { subject: 'walled_city', lon: 28.97, lat: 41.01, from: 500, to: 1499, rank: 1 }, // Constantinople
+  { subject: 'walled_city', lon: 12.48, lat: 41.9, from: 500, to: 1499, rank: 1 }, // Rome
+  { subject: 'walled_city', lon: 2.35, lat: 48.86, from: 500, to: 1259, rank: 2 }, // Paris (Notre-Dame from 1260)
+  { subject: 'walled_city', lon: -4.02, lat: 39.86, from: 500, to: 1499, rank: 3 }, // Toledo
+  { subject: 'walled_city', lon: 19.94, lat: 50.06, from: 1038, to: 1499, rank: 3 }, // Krakow
+  { subject: 'walled_city', lon: 18.29, lat: 57.64, from: 1250, to: 1499, rank: 3 }, // Visby, Hanseatic walls
+  { subject: 'castle', lon: -3.59, lat: 37.18, from: 1238, to: 1492, rank: 2 }, // Alhambra, Granada
+  { subject: 'castle', lon: 2.36, lat: 43.21, from: 1130, to: 1499, rank: 3 }, // Carcassonne
+  { subject: 'castle', lon: 19.03, lat: 54.04, from: 1274, to: 1499, rank: 2 }, // Marienburg (Malbork), Teutonic Order
+  { subject: 'castle', lon: 31.27, lat: 58.52, from: 1044, to: 1499, rank: 2 }, // Novgorod Detinets
+  { subject: 'cathedral', lon: -8.54, lat: 42.88, from: 1211, to: 1499, rank: 2 }, // Santiago de Compostela
+  { subject: 'cathedral', lon: 1.08, lat: 51.28, from: 1070, to: 1499, rank: 3 }, // Canterbury
+  { subject: 'cathedral', lon: 6.96, lat: 50.94, from: 1322, to: 1499, rank: 3 }, // Cologne (the choir)
+  { subject: 'cathedral', lon: 1.49, lat: 48.45, from: 1220, to: 1499, rank: 3 }, // Chartres
+  { subject: 'cathedral', lon: 10.4, lat: 63.43, from: 1070, to: 1499, rank: 2 }, // Nidaros, Trondheim
+  { subject: 'church', lon: -6.41, lat: 56.33, from: 563, to: 1499, rank: 2 }, // Iona Abbey
+  { subject: 'church', lon: -7.99, lat: 53.33, from: 545, to: 1499, rank: 3 }, // Clonmacnoise
+  { subject: 'church', lon: 13.81, lat: 41.49, from: 529, to: 1499, rank: 3 }, // Monte Cassino
+  { subject: 'church', lon: 4.66, lat: 46.43, from: 910, to: 1499, rank: 2 }, // Cluny Abbey
+  { subject: 'church', lon: 6.08, lat: 50.78, from: 796, to: 1499, rank: 3 }, // Palatine Chapel, Aachen
+  { subject: 'church', lon: 24.33, lat: 40.16, from: 963, to: 1499, rank: 3 }, // Mount Athos (Great Lavra)
+  { subject: 'church', lon: 30.51, lat: 50.45, from: 1037, to: 1240, rank: 2 }, // St Sophia, Kyiv
+  { subject: 'church', lon: 43.57, lat: 40.51, from: 1001, to: 1236, rank: 3 }, // Cathedral of Ani, Armenia
+  { subject: 'church', lon: -45.5, lat: 61.1, from: 1000, to: 1450, rank: 2 }, // Norse Greenland (Brattahlid, Hvalsey)
+  // Medieval Middle East and the steppe
+  { subject: 'jerusalem', lon: 35.23, lat: 31.78, from: 500, to: 1499, rank: 1, scale: 1.1 }, // Jerusalem, the centre of the mappae mundi
+  { subject: 'walled_city', lon: 44.58, lat: 33.09, from: 500, to: 637, rank: 1 }, // Ctesiphon, Sasanian capital
+  { subject: 'domed_city', lon: 44.37, lat: 33.31, from: 762, to: 1258, rank: 1 }, // Baghdad, the Round City
+  { subject: 'domed_city', lon: 36.3, lat: 33.51, from: 715, to: 1499, rank: 3 }, // Damascus, Umayyad Mosque
+  { subject: 'domed_city', lon: 31.24, lat: 30.04, from: 969, to: 1499, rank: 1 }, // Cairo
+  { subject: 'domed_city', lon: 51.68, lat: 32.66, from: 1000, to: 1499, rank: 3 }, // Isfahan
+  { subject: 'domed_city', lon: 32.49, lat: 37.87, from: 1097, to: 1307, rank: 3 }, // Konya, Seljuks of Rum
+  { subject: 'domed_city', lon: 66.98, lat: 39.65, from: 750, to: 1499, rank: 2 }, // Samarkand
+  { subject: 'church', lon: 33.98, lat: 28.56, from: 565, to: 1499, rank: 2 }, // St Catherine's Monastery, Sinai
+  { subject: 'camel', lon: 45.0, lat: 22.0, from: 500, to: 1499, rank: 2 }, // Arabia, incense and pilgrim caravans
+  { subject: 'camel', lon: 78.0, lat: 40.5, from: 500, to: 1499, rank: 1 }, // Silk Road, Tarim Basin
+  { subject: 'camel', lon: 96.0, lat: 40.2, from: 500, to: 1499, rank: 2 }, // Silk Road, Dunhuang
+  { subject: 'camel', lon: 60.5, lat: 38.0, from: 500, to: 1499, rank: 3 }, // Silk Road, Merv
+  { subject: 'mongol_rider', lon: 103.0, lat: 46.5, from: 1206, to: 1368, rank: 1 }, // Mongolia, Karakorum
+  { subject: 'mongol_rider', lon: 55.0, lat: 48.0, from: 1237, to: 1368, rank: 2 }, // Golden Horde
+  { subject: 'mongol_rider', lon: 85.0, lat: 44.5, from: 1219, to: 1368, rank: 2 }, // Chagatai Khanate
+  { subject: 'mongol_rider', lon: 49.0, lat: 36.5, from: 1256, to: 1335, rank: 3 }, // Ilkhanate
+  // Medieval South Asia
+  { subject: 'domed_city', lon: 77.21, lat: 28.61, from: 1206, to: 1499, rank: 1 }, // Delhi Sultanate, Qutb Minar
+  { subject: 'hindu_temple', lon: 79.13, lat: 10.78, from: 1010, to: 1499, rank: 1 }, // Brihadisvara, Thanjavur
+  { subject: 'hindu_temple', lon: 79.92, lat: 24.85, from: 950, to: 1499, rank: 2 }, // Khajuraho
+  { subject: 'hindu_temple', lon: 86.09, lat: 19.89, from: 1250, to: 1499, rank: 2 }, // Konark
+  { subject: 'hindu_temple', lon: 75.18, lat: 20.02, from: 760, to: 1499, rank: 3 }, // Kailasa, Ellora
+  { subject: 'elephant', lon: 80.5, lat: 22.0, from: 500, to: 1499, rank: 1 }, // India
+  { subject: 'elephant', lon: 80.7, lat: 7.8, from: 500, to: 1499, rank: 3 }, // Sri Lanka
+  // Medieval East and Southeast Asia
+  { subject: 'chinese_city', lon: 112.45, lat: 34.62, from: 500, to: 581, rank: 1 }, // Luoyang
+  { subject: 'chinese_city', lon: 108.94, lat: 34.26, from: 582, to: 904, rank: 1 }, // Chang'an
+  { subject: 'pagoda', lon: 108.96, lat: 34.22, from: 905, to: 1499, rank: 3 }, // Giant Wild Goose Pagoda, Xi'an
+  { subject: 'chinese_city', lon: 114.31, lat: 34.8, from: 960, to: 1127, rank: 1 }, // Kaifeng, Song capital
+  { subject: 'chinese_city', lon: 120.16, lat: 30.27, from: 1132, to: 1499, rank: 1 }, // Hangzhou (Lin'an, Quinsai)
+  { subject: 'chinese_city', lon: 116.4, lat: 39.9, from: 1267, to: 1499, rank: 1 }, // Khanbaliq (Dadu), Beijing
+  { subject: 'chinese_city', lon: 118.78, lat: 32.06, from: 1368, to: 1430, rank: 3 }, // Nanjing, early Ming capital
+  { subject: 'pagoda', lon: 135.73, lat: 34.61, from: 607, to: 1499, rank: 1 }, // Horyu-ji, Nara
+  { subject: 'pagoda', lon: 129.33, lat: 35.79, from: 645, to: 1499, rank: 2 }, // Gyeongju (Hwangnyongsa, Bulguksa)
+  { subject: 'hindu_temple', lon: 103.87, lat: 13.41, from: 802, to: 1431, rank: 1 }, // Angkor
+  { subject: 'hindu_temple', lon: 110.49, lat: -7.75, from: 850, to: 1499, rank: 2 }, // Prambanan, Java
+  { subject: 'hindu_temple', lon: 108.12, lat: 15.76, from: 500, to: 1499, rank: 3 }, // My Son, Champa
+  { subject: 'elephant', lon: 100.0, lat: 17.5, from: 1238, to: 1499, rank: 3 }, // Sukhothai and Ayutthaya
+  // Medieval Africa
+  { subject: 'enthroned_king', lon: -7.98, lat: 15.77, from: 700, to: 1076, rank: 1 }, // king of Ghana, Koumbi Saleh
+  { subject: 'enthroned_king', lon: -6.5, lat: 13.0, from: 1235, to: 1499, rank: 1 }, // king of Mali (Mansa Musa in the Catalan Atlas)
+  { subject: 'walled_city', lon: -3.0, lat: 16.77, from: 1100, to: 1499, rank: 2 }, // Timbuktu
+  { subject: 'walled_city', lon: 5.62, lat: 6.34, from: 1180, to: 1499, rank: 2 }, // Benin City walls
+  { subject: 'walled_city', lon: 14.5, lat: 13.8, from: 700, to: 1380, rank: 3 }, // Njimi, Kanem
+  { subject: 'walled_city', lon: 14.24, lat: -6.27, from: 1390, to: 1499, rank: 3 }, // Mbanza Kongo
+  { subject: 'domed_city', lon: 39.51, lat: -8.96, from: 1000, to: 1499, rank: 1 }, // Kilwa, Great Mosque
+  { subject: 'domed_city', lon: 45.34, lat: 2.04, from: 1269, to: 1499, rank: 3 }, // Mogadishu
+  { subject: 'domed_city', lon: -7.99, lat: 31.63, from: 1070, to: 1499, rank: 2 }, // Marrakesh, Koutoubia
+  { subject: 'domed_city', lon: -4.98, lat: 34.06, from: 859, to: 1499, rank: 3 }, // Fez, al-Qarawiyyin
+  { subject: 'domed_city', lon: 10.1, lat: 35.68, from: 670, to: 1499, rank: 2 }, // Kairouan, Great Mosque
+  { subject: 'domed_city', lon: -4.78, lat: 37.88, from: 784, to: 1236, rank: 1 }, // Cordoba, the Mezquita
+  { subject: 'stone_enclosure', lon: 30.93, lat: -20.27, from: 1100, to: 1450, rank: 1 }, // Great Zimbabwe
+  { subject: 'stone_enclosure', lon: 29.39, lat: -22.2, from: 1075, to: 1220, rank: 3 }, // Mapungubwe
+  { subject: 'prester_john', lon: 39.04, lat: 12.03, from: 1181, to: 1499, rank: 1 }, // Lalibela, the land of Prester John
+  { subject: 'church', lon: 38.72, lat: 14.13, from: 500, to: 940, rank: 1 }, // Aksum, St Mary of Zion
+  { subject: 'church', lon: 30.47, lat: 18.22, from: 500, to: 1400, rank: 2 }, // Old Dongola, Makuria
+  { subject: 'camel', lon: -2.0, lat: 22.0, from: 500, to: 1499, rank: 1 }, // Saharan gold and salt caravans
+  { subject: 'camel', lon: 14.0, lat: 25.0, from: 700, to: 1499, rank: 2 }, // Fezzan to Kanem
+  { subject: 'elephant', lon: 24.0, lat: 2.0, from: 500, to: 1499, rank: 2 }, // Central Africa
+  // The medieval Americas and Oceania
+  { subject: 'mound_city', lon: -90.06, lat: 38.66, from: 1050, to: 1350, rank: 1 }, // Cahokia
+  { subject: 'mound_city', lon: -87.63, lat: 33.0, from: 1100, to: 1450, rank: 3 }, // Moundville
+  { subject: 'step_pyramid', lon: -99.13, lat: 19.43, from: 1325, to: 1521, rank: 1 }, // Tenochtitlan, Templo Mayor
+  { subject: 'step_pyramid', lon: -98.84, lat: 19.69, from: 500, to: 550, rank: 1 }, // Teotihuacan
+  { subject: 'step_pyramid', lon: -99.34, lat: 20.06, from: 950, to: 1150, rank: 2 }, // Tula, Toltecs
+  { subject: 'step_pyramid', lon: -96.77, lat: 17.04, from: 500, to: 750, rank: 3 }, // Monte Alban
+  { subject: 'step_pyramid', lon: -88.57, lat: 20.68, from: 600, to: 1200, rank: 1 }, // Chichen Itza
+  { subject: 'step_pyramid', lon: -89.46, lat: 20.63, from: 1220, to: 1450, rank: 2 }, // Mayapan
+  { subject: 'step_pyramid', lon: -89.62, lat: 17.22, from: 500, to: 900, rank: 2 }, // Tikal
+  { subject: 'step_pyramid', lon: -92.05, lat: 17.48, from: 500, to: 800, rank: 3 }, // Palenque
+  { subject: 'andean_city', lon: -71.97, lat: -13.53, from: 1200, to: 1499, rank: 1 }, // Cusco, Coricancha
+  { subject: 'andean_city', lon: -68.67, lat: -16.55, from: 500, to: 1100, rank: 1 }, // Tiwanaku
+  { subject: 'andean_city', lon: -79.07, lat: -8.1, from: 900, to: 1470, rank: 1 }, // Chan Chan, Chimu
+  { subject: 'andean_city', lon: -74.2, lat: -13.06, from: 600, to: 1000, rank: 2 }, // Wari
+  { subject: 'andean_city', lon: -78.99, lat: -8.15, from: 500, to: 750, rank: 2 }, // Moche, Huacas del Sol y de la Luna
+  { subject: 'andean_city', lon: -72.54, lat: -13.16, from: 1450, to: 1499, rank: 3 }, // Machu Picchu
+  { subject: 'moai', lon: -109.35, lat: -27.12, from: 1250, to: 1499, rank: 1 }, // Rapa Nui
 ];

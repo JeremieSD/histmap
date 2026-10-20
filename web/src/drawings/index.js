@@ -22,8 +22,11 @@ export const SEAS = {
  */
 export const RIBBONS = { pictorial: pictorialRibbon };
 
-/** Subjects placed before all others (sort key 0): a compass rose must show while its rhumb lines do. */
-const FIRST_SUBJECTS = new Set(['compass_rose']);
+/**
+ * Subjects placed before all others (sort key 0): a compass rose must show while its rhumb lines do,
+ * and Jerusalem is the centre of the mappae mundi.
+ */
+const FIRST_SUBJECTS = new Set(['compass_rose', 'jerusalem']);
 
 /**
  * The placements that show in `era` when the range ends in `year`; feature ids are PLACEMENTS indexes.
