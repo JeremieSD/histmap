@@ -30,6 +30,18 @@ body {
   background-size: 310px 310px, 270px 270px, 390px 390px, 350px 350px, 230px 230px, 520px 520px, 100% 100%;
 }
 #map { position: absolute; inset: 0; z-index: 1; }
+/* Era frame (era-styles spec 5.4): placeholders; the final frames come with each era's art. "Today" has none. */
+body[data-era]:not([data-era='today']) { --frame: 10px; }
+body[data-era]:not([data-era='today']) #map { box-sizing: border-box; border-style: solid; border-width: var(--frame); }
+body[data-era='ptolemaic'] #map { border-image: linear-gradient(#8a5a32, #5b3a1e) 1; }
+body[data-era='mappa'] #map { border-image: repeating-linear-gradient(45deg, #a3262a 0 8px, #c9a54a 8px 16px) 10; }
+body[data-era='blaeu'] #map {
+  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Crect width='30' height='30' fill='%23f3e9d2'/%3E%3Cpath d='M1 1h28v28H1zM8 8h14v14H8z' fill='none' stroke='%232b2118' stroke-width='2'/%3E%3C/svg%3E") 10;
+}
+body[data-era='imperial'] #map { border-image: linear-gradient(#26364f, #26364f) 1; }
+body[data-era='pictorial'] #map { border-image: repeating-linear-gradient(45deg, #b3261e 0 6px, #fdf6e3 6px 12px, #24405a 12px 18px) 10; }
+/* The halo is positioned in canvas pixels; the frame moves the canvas. */
+#halo { margin: var(--frame, 0) 0 0 var(--frame, 0); }
 #halo {
   position: absolute; z-index: 0; pointer-events: none;
   width: calc(var(--r, 200px) * 2.6); height: calc(var(--r, 200px) * 2.6);
@@ -69,6 +81,15 @@ input[type='checkbox'] { accent-color: var(--gilt); }
   width: min(720px, calc(100% - 180px));
   display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 10px 14px 8px;
 }
+/* Era cartouche (spec 5.4): decoration above the time slider; empty for "Today". */
+#cartouche {
+  position: absolute; z-index: 2; left: 50%; bottom: 136px; transform: translateX(-50%);
+  font-family: var(--display); font-weight: 600; font-size: 20px; font-style: italic; letter-spacing: 0.04em;
+  color: var(--parchment); text-shadow: 0 0 4px var(--space), 0 0 10px var(--space);
+  white-space: nowrap; pointer-events: none;
+}
+#cartouche:empty { display: none; }
+@media (max-width: 699px) { #cartouche { display: none; } }
 #time span { font-family: var(--mono); font-size: 12px; min-width: 70px; color: var(--parchment); }
 #to-label { text-align: right; }
 .ranges { position: relative; flex: 1; height: 26px; }

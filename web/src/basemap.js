@@ -1,6 +1,6 @@
-// Base maps: atlas Earth style, raster planet maps, a configured style, or the fallback grid (spec 5.2).
-import { GLYPHS_URL } from './config.js';
-import { atlasEarthStyle } from './earth-style.js';
+// Base maps: era styles for the atlas Earth, raster planet maps, a configured style, or the fallback grid (spec 5.2).
+import { CURRENT_YEAR, GLYPHS_URL } from './config.js';
+import { eraStyleFor } from './era-styles/index.js';
 import { SKY, TOKENS } from './tokens.js';
 
 export function graticule(step = 30) {
@@ -60,9 +60,17 @@ export function rasterStyle(url, attribution) {
   };
 }
 
-export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000, ensureArchive = async () => {}) {
+/** The self-hosted glyphs (public/fonts) as the absolute URL MapLibre needs; braces are added after `new URL`, which would encode them. */
+export function localGlyphsUrl(baseHref) {
+  return `${new URL('fonts/', baseHref).href}{fontstack}/{range}.pbf`;
+}
+
+/** The base style of a globe; the atlas Earth gets the era style of `endYear` (era-styles spec 2). */
+export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000, ensureArchive = async () => {}, {
+  endYear = CURRENT_YEAR, baseHref = globalThis.document?.baseURI ?? 'http://localhost/',
+} = {}) {
   const b = globe.basemap;
-  if (b.kind === 'atlas') return { style: atlasEarthStyle(), usedFallback: false };
+  if (b.kind === 'atlas') return { style: eraStyleFor(endYear, { glyphs: localGlyphsUrl(baseHref) }), usedFallback: false };
   if (b.kind === 'raster') {
     try {
       await ensureArchive(b.url);

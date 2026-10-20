@@ -6,6 +6,7 @@ node_modules/
 !web/public/sample/basemaps/*.pmtiles
 *.work/
 web/dist/
+web/dist-atlas/
 web/test-results/
 web/playwright-report/
 web/public/data/

@@ -138,6 +138,16 @@ describe('raster base maps', () => {
     expect(r.style.sources.openmaptiles).toBeDefined();
   });
 
+  it('atlas kind gets the era style of the end year with local glyphs', async () => {
+    const atlas = { slug: 'earth', basemap: { kind: 'atlas' } };
+    const r = await baseStyle(atlas, undefined, 10000, undefined, { endYear: 1600, baseHref: 'http://site.test/app/' });
+    expect(r.style.glyphs).toBe('http://site.test/app/fonts/{fontstack}/{range}.pbf');
+    expect(r.style.layers.find((l) => l.id === 'background').paint['background-color']).toBe('#f3e9d2'); // Blaeu paper
+    expect(r.style.sources['borders-end']).toBeDefined();
+    const today = await baseStyle(atlas, undefined, 10000, undefined, { baseHref: 'http://site.test/' });
+    expect(today.style.layers.map((l) => l.id)).toContain('ice'); // the "Today" era by default
+  });
+
   it('every base style has the sky', async () => {
     expect(fallbackStyle().sky).toEqual(SKY);
   });

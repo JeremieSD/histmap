@@ -9,18 +9,21 @@ import * as maplibregl from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { PMTiles, Protocol } from 'pmtiles';
 import { baseStyle, fallbackStyle } from './basemap.js';
+import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { DATA_BASE } from './config.js';
+import { ERA_DEFS } from './era-styles/index.js';
+import { ERAS, eraFor } from './eras.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
-import { CIRCLE_LAYER, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } from './items-layer.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
   buildGroupList, clearMessage, closePanel, closeWheel, hideHover, isWheelOpen, markPreset, openPanel, openWheel,
-  setLoading, showHover, showMessage, showSummary,
+  setEra, setLoading, showHover, showMessage, showSummary,
 } from './ui.js';
 import { pickWheelItems, wheelLayout } from './wheel.js';
 import { perFrame, trailing } from './schedule.js';
@@ -30,6 +33,11 @@ maplibregl.setWorkerUrl(workerUrl);
 
 const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
+
+const EMPTY = { type: 'FeatureCollection', features: [] };
+
+/** Only the border lines; the start snapshot gives no fills and no names (era-styles spec 4.5). */
+const linesOnly = (fc) => ({ ...fc, features: fc.features.filter((f) => f.properties?.k === 'line') });
 
 async function getJson(path) {
   const res = await fetch(new URL(path, new URL(DATA_BASE, document.baseURI)));
@@ -59,7 +67,8 @@ async function start() {
   });
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
   bindHalo(map, document.getElementById('halo'));
-  const debug = { map, state, globes, ready: false };
+  // era: the era of the Earth style (remembered while another globe shows); borders: its snapshot years.
+  const debug = { map, state, globes, ready: false, era: null, borders: null };
   window.histmap = debug;
 
   // Browsers limit replaceState calls (Safari: 100 in 30 s), so the hash is written at most every 200 ms.
@@ -84,27 +93,52 @@ async function start() {
     protocol.add(p);
   }
 
+  const hasEras = (globe) => globe.basemap.kind === 'atlas';
+  const currentGlobe = () => globes.find((g) => g.slug === state.globe) ?? globes[0];
+
+  /** The full style of `globe` (base map and markers) for the current state; `era` is null without era styles. */
+  async function composeStyle(globe) {
+    const year = state.to;
+    const era = hasEras(globe) ? eraFor(year) : null;
+    const { style } = await baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year });
+    if (!globe.url) return { style, era, message: null };
+    try {
+      await ensureArchive(globe.url);
+      const look = era ? ERA_DEFS[era].look : DARK_LOOK;
+      return { style: withItems(style, globe.url, groups, itemsFilter(state), look), era, message: null };
+    } catch {
+      return { style, era, message: `Markers for ${globe.name} are not available now.` };
+    }
+  }
+
+  let shownEra = null; // the era of the style on the map; null if the map has no era style
+  let bordersShown = null; // "start,end" of the data in the border sources
+  /** Call after each setStyle: the border sources are empty again. */
+  function styleChanged(era) {
+    shownEra = era;
+    if (era) debug.era = era;
+    setEra(era ? ERAS.find((e) => e.id === era) : null);
+    bordersShown = null;
+    debug.borders = null;
+  }
+
   let generation = 0;
+  let globeLoading = false;
   async function showGlobe(slug, animate = false) {
     const my = ++generation;
     debug.ready = false;
+    globeLoading = true;
+    bordersGeneration++; // drop border loads for the old style
     const globe = globes.find((g) => g.slug === slug) ?? globes[0];
     state.globe = globe.slug;
-    const { style } = await baseStyle(globe, fetch, 10000, ensureArchive);
-    let full = style;
-    let message = null;
-    if (globe.url) {
-      try {
-        await ensureArchive(globe.url);
-        full = withItems(style, globe.url, groups, itemsFilter(state));
-      } catch {
-        message = `Markers for ${globe.name} are not available now.`;
-      }
-    }
+    const { style: full, era, message } = await composeStyle(globe);
     if (my !== generation) return; // a newer globe change started
+    globeLoading = false;
     if (message) showMessage(message);
     else if (!dataFailed) clearMessage();
     map.setStyle(full, { diff: false });
+    styleChanged(era);
+    settle();
     if (animate) {
       const { end } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
       if (end) map.easeTo(end);
@@ -115,8 +149,74 @@ async function start() {
     writeHash();
   }
 
+  // Era style and borders follow the range after it stops for 250 ms (era-styles spec 2.1, 4.5).
+  const borders = createBorderStore(getJson, ''); // getJson resolves paths against DATA_BASE
+  let settleGeneration = 0;
+  let bordersGeneration = 0;
+  let bordersFailed = null; // "start,end" of the last failed load; retried at the next snapshot change
+  let bordersMessage = false; // the error shows once per page load
+
+  async function settle() {
+    const my = ++settleGeneration;
+    const globe = currentGlobe();
+    if (globeLoading || !hasEras(globe)) {
+      debug.era = eraFor(state.to); // showGlobe builds this era when Earth shows again
+      return;
+    }
+    if (eraFor(state.to) !== shownEra) {
+      const { style, era } = await composeStyle(globe);
+      if (my !== settleGeneration || globeLoading || state.globe !== globe.slug) return;
+      map.setStyle(style, { diff: true });
+      styleChanged(era);
+      select(selected); // the diff empties the selection source
+      applyFilter(); // the filter may have changed while the style was built
+    }
+    syncBorders();
+  }
+  const settleSoon = trailing(settle, 250);
+
+  /** Resolves true when the border sources exist; false if a newer border load started first. */
+  async function bordersReady(my) {
+    while (my === bordersGeneration && !(map.getSource('borders-start') && map.getSource('borders-end'))) {
+      await new Promise((r) => map.once('styledata', r));
+    }
+    return my === bordersGeneration;
+  }
+
+  async function syncBorders() {
+    const my = ++bordersGeneration;
+    let key = null;
+    try {
+      const years = await borders.years();
+      if (my !== bordersGeneration) return;
+      const snap = bordersFor(years, state.from, state.to);
+      key = `${snap.start},${snap.end}`;
+      if (key === bordersShown || key === bordersFailed) return;
+      const [start, end] = await Promise.all([snap.start === null ? EMPTY : borders.load(snap.start), borders.load(snap.end)]);
+      if (!(await bordersReady(my))) return;
+      map.getSource('borders-start').setData(linesOnly(start));
+      map.getSource('borders-end').setData(end);
+      bordersShown = key;
+      bordersFailed = null;
+      debug.borders = { start: snap.start, end: snap.end };
+    } catch {
+      if (my !== bordersGeneration) return;
+      bordersFailed = key; // null if the index failed: then each settle tries again
+      bordersShown = null;
+      debug.borders = null;
+      // No borders and no names (spec 4.5); the markers still work.
+      for (const id of ['borders-start', 'borders-end']) map.getSource(id)?.setData(EMPTY);
+      if (!bordersMessage) {
+        bordersMessage = true;
+        showMessage('Historical borders are not available now.');
+      }
+    }
+  }
+
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).
+  let selected = null;
   const select = (feature) => {
+    selected = feature;
     const data = feature
       ? { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: feature.geometry }] }
       : NO_SELECTION;
@@ -142,6 +242,7 @@ async function start() {
     state.to = to;
     markPreset(from, to);
     applyFilter();
+    settleSoon();
   });
   buildEraTicks();
   buildEraPresets((from, to) => slider.setRange(from, to));
