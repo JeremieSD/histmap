@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
+import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
 import { graticule } from '../../src/era-styles/ptolemaic.js';
 import { ERAS } from '../../src/eras.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
@@ -148,7 +149,8 @@ describe('extra layers', () => {
   it('go just above rivers, or above the layer they name', () => {
     expect(after(ids(ERA_DEFS.blaeu), 'rivers')).toBe('blaeu-wash');
     expect(after(ids(ERA_DEFS.today), 'background')).toBe('ice');
-    expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-coast-hachure');
+    expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-waterline-3');
+    expect(after(ids(ERA_DEFS.imperial), 'fills')).toBe('imperial-graticule');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
     expect(after(ids(ERA_DEFS.mappa), 'sea')).toBe('mappa-coast-band');
     expect(after(ids(ERA_DEFS.ptolemaic), 'sea')).toBe('ptolemaic-graticule');
@@ -225,5 +227,45 @@ describe('Ptolemaic graticule', () => {
     const s = buildEraStyle(ERA_DEFS.ptolemaic, CTX);
     expect(s.sources['ptolemaic-graticule'].type).toBe('geojson');
     expect(ERA_DEFS.ptolemaic.seaPattern).toBe('ptolemaic:sea');
+  });
+});
+
+describe('Imperial railways and cables', () => {
+  const s = buildEraStyle(ERA_DEFS.imperial, CTX);
+  const layer = (id) => s.layers.find((l) => l.id === id);
+
+  it.each([...RAILWAYS.map((r) => ['railway', ...r]), ...CABLES.map((c) => ['cable', ...c])])(
+    '%s %i %s… has a year in the era and valid points',
+    (kind, from, coords) => {
+      expect(from).toBeGreaterThanOrEqual(kind === 'railway' ? 1825 : 1850);
+      expect(from).toBeLessThanOrEqual(1899);
+      expect(coords.length).toBeGreaterThanOrEqual(2);
+      for (const [lon, lat] of coords) {
+        expect(Math.abs(lon)).toBeLessThanOrEqual(180);
+        expect(Math.abs(lat)).toBeLessThanOrEqual(85);
+      }
+    },
+  );
+
+  it('are line sources with the opening year', () => {
+    expect(lineFeatures(RAILWAYS).features[0]).toMatchObject({ properties: { from: 1830 }, geometry: { type: 'LineString' } });
+    expect(s.sources['imperial-railways'].data.features).toHaveLength(RAILWAYS.length);
+    expect(s.sources['imperial-cables'].data.features).toHaveLength(CABLES.length);
+  });
+
+  it('show only the lines open in the end year (the `year` global state)', () => {
+    for (const id of ['imperial-railways', 'imperial-railways-bars', 'imperial-cables']) {
+      expect(JSON.stringify(layer(id).filter)).toBe(JSON.stringify(['<=', ['get', 'from'], ['to-number', ['global-state', 'year'], 0]]));
+    }
+  });
+
+  it('draw the railways above the rivers and below the borders, and the cables on the sea', () => {
+    const ids = s.layers.map((l) => l.id);
+    expect(ids.indexOf('imperial-railways')).toBeGreaterThan(ids.indexOf('rivers'));
+    expect(ids.indexOf('imperial-railways-bars')).toBe(ids.indexOf('imperial-railways') + 1);
+    expect(ids.indexOf('imperial-railways-bars')).toBeLessThan(ids.indexOf('borders-start'));
+    expect(ids.indexOf('imperial-cables')).toBeGreaterThan(ids.indexOf('sea'));
+    expect(ids.indexOf('imperial-cables')).toBeLessThan(ids.indexOf('fills'));
+    expect(ERA_DEFS.imperial.seaPattern).toBe('imperial:sea');
   });
 });

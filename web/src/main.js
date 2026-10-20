@@ -126,6 +126,7 @@ async function start() {
   let shownEra = null; // the era of the style on the map; null if the map has no era style
   let bordersShown = null; // "start,end" of the data in the border sources
   let drawingsShown = null; // "era:ids" of the data in the drawings source
+  let drawingsYear = null; // the end year of the `year` global state
   let drawingsGeneration = 0;
   /** Call after each setStyle: the border and drawing sources are empty again. */
   function styleChanged(era) {
@@ -135,6 +136,7 @@ async function start() {
     bordersShown = null;
     debug.borders = null;
     drawingsShown = null;
+    drawingsYear = null; // a new style has no global state
     drawingsGeneration++; // drop a drawing update that waits for the old style
   }
 
@@ -239,13 +241,18 @@ async function start() {
     const my = ++drawingsGeneration;
     const era = shownEra;
     if (!era) return;
-    const data = placementsFor(era, state.to);
+    const year = state.to;
+    const data = placementsFor(era, year);
     const key = `${era}:${data.features.map((f) => f.id).join(',')}`;
-    if (key === drawingsShown) return;
+    if (key === drawingsShown && year === drawingsYear) return;
     while (my === drawingsGeneration && !map.getSource('drawings')) {
       await new Promise((r) => map.once('styledata', r));
     }
     if (my !== drawingsGeneration) return;
+    // Dated line layers of an era (the Imperial railways and cables) filter by this global state.
+    map.setGlobalStateProperty('year', year);
+    drawingsYear = year;
+    if (key === drawingsShown) return;
     map.getSource('drawings').setData(data);
     drawingsShown = key;
   }

@@ -62,10 +62,14 @@ describe('placements', () => {
       eiffel_tower: { from: 1889 },
       suez_canal: { from: 1869 },
       panama_canal: { from: 1914 },
+      telegraph_cable: { from: 1850 },
+      crystal_palace: { from: 1851, to: 1936 },
+      brooklyn_bridge: { from: 1883 },
+      statue_of_liberty: { from: 1886 },
     });
   });
 
-  it.each([['pictorial', [1910, 1950]], ['mappa', [600, 1000, 1400]], ['ptolemaic', [-2999, -1500, -500, 0, 300]]])(
+  it.each([['pictorial', [1910, 1950]], ['mappa', [600, 1000, 1400]], ['ptolemaic', [-2999, -1500, -500, 0, 300]], ['imperial', [1800, 1830, 1860, 1899]]])(
     'gives the %s era drawings on each inhabited continent at zoom 2 (rank 1 and 2) in %j',
     (era, years) => {
       // Rough boxes [west, south, east, north] of the continents.

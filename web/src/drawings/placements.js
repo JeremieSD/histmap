@@ -35,6 +35,10 @@ export const SUBJECT_YEARS = {
   eiffel_tower: { from: 1889 },
   suez_canal: { from: 1869 },
   panama_canal: { from: 1914 },
+  telegraph_cable: { from: 1850 },
+  crystal_palace: { from: 1851, to: 1936 },
+  brooklyn_bridge: { from: 1883 },
+  statue_of_liberty: { from: 1886 },
 };
 
 /** Last year of a placement that is still there. */
@@ -265,7 +269,7 @@ export const PLACEMENTS = [
   { subject: 'wheat', lon: -98.5, lat: 38.5, from: 1870, to: STILL, rank: 2 }, // Kansas
   { subject: 'wheat', lon: -104.0, lat: 51.0, from: 1890, to: STILL, rank: 1 }, // Canadian prairies
   { subject: 'railway', lon: -118.0, lat: 51.3, from: 1885, to: STILL, rank: 2 }, // Canadian Pacific, Rogers Pass
-  { subject: 'cotton', lon: -90.0, lat: 33.5, from: 1800, to: STILL, rank: 1 }, // Mississippi Delta
+  { subject: 'cotton', lon: -90.0, lat: 33.5, from: 1835, to: STILL, rank: 1 }, // Mississippi Delta (cleared for cotton from the 1830s)
   { subject: 'mine', lon: -139.4, lat: 64.06, from: 1896, to: 1910, rank: 2 }, // Klondike gold rush
   { subject: 'polar_bear', lon: -75.0, lat: 74.0, from: 1900, to: STILL, rank: 1 }, // Baffin Bay
   { subject: 'panama_canal', lon: -79.7, lat: 9.1, from: 1914, to: STILL, rank: 1 }, // Panama Canal
@@ -636,4 +640,119 @@ export const PLACEMENTS = [
   { subject: 'step_pyramid', lon: -68.67, lat: -16.55, from: 300, to: 499, rank: 2 }, // Tiwanaku
   { subject: 'geoglyph', lon: -75.13, lat: -14.69, from: -499, to: 499, rank: 1 }, // Nazca lines
   { subject: 'geoglyph', lon: -76.3, lat: -13.79, from: -199, to: 499, rank: 3 }, // Paracas Candelabra
+  // The 19th century (the Imperial atlas era, 1800-1899): steam, rail, telegraph, mines, mills and plantations
+  // Sea: steamships, cables, whaling grounds and lighthouses
+  { subject: 'steamship', lon: -73.95, lat: 41.75, from: 1807, to: 1899, rank: 3 }, // Fulton's Clermont, Hudson River
+  { subject: 'steamship', lon: -90.1, lat: 29.6, from: 1812, to: 1899, rank: 2 }, // Mississippi steamboats, New Orleans
+  { subject: 'steamship', lon: 0.5, lat: 50.3, from: 1821, to: 1899, rank: 3 }, // cross-Channel packets
+  { subject: 'steamship', lon: 18.0, lat: 35.0, from: 1840, to: 1899, rank: 2 }, // P&O, Mediterranean
+  { subject: 'steamship', lon: 88.0, lat: 14.0, from: 1842, to: 1899, rank: 2 }, // P&O, Bay of Bengal
+  { subject: 'steamship', lon: 113.0, lat: 15.0, from: 1845, to: 1899, rank: 2 }, // P&O, South China Sea
+  { subject: 'steamship', lon: -110.0, lat: 18.0, from: 1849, to: 1899, rank: 2 }, // Pacific Mail, Panama to San Francisco
+  { subject: 'steamship', lon: -32.0, lat: -12.0, from: 1851, to: 1899, rank: 2 }, // Royal Mail, to Brazil and the Plate
+  { subject: 'steamship', lon: 100.0, lat: -36.0, from: 1852, to: 1899, rank: 1 }, // to Australia
+  { subject: 'steamship', lon: -2.0, lat: -22.0, from: 1857, to: 1899, rank: 1 }, // Union Line, to the Cape
+  { subject: 'telegraph_cable', lon: -22.0, lat: 50.5, from: 1866, to: 1899, rank: 1 }, // Atlantic cable (Great Eastern)
+  { subject: 'telegraph_cable', lon: 62.0, lat: 16.5, from: 1870, to: 1899, rank: 2 }, // Suez, Aden and Bombay cable
+  { subject: 'telegraph_cable', lon: 120.0, lat: -11.5, from: 1871, to: 1899, rank: 2 }, // Java to Port Darwin
+  { subject: 'telegraph_cable', lon: -27.0, lat: 6.0, from: 1874, to: 1899, rank: 2 }, // Lisbon to Pernambuco
+  { subject: 'telegraph_cable', lon: 6.0, lat: -3.0, from: 1886, to: 1899, rank: 3 }, // West African cable
+  { subject: 'whale', lon: -69.0, lat: 40.3, from: 1800, to: 1880, rank: 2 }, // Nantucket and New Bedford whalers
+  { subject: 'whale', lon: -125.0, lat: -2.0, from: 1818, to: 1870, rank: 1 }, // the Offshore Ground, Pacific
+  { subject: 'whale', lon: 150.0, lat: 35.0, from: 1820, to: 1870, rank: 2 }, // the Japan Ground
+  { subject: 'whale', lon: 155.0, lat: -38.0, from: 1800, to: 1850, rank: 2 }, // sperm whaling off New South Wales
+  { subject: 'whale', lon: 176.0, lat: -42.5, from: 1830, to: 1860, rank: 3 }, // New Zealand shore whaling
+  { subject: 'whale', lon: -170.0, lat: 67.0, from: 1848, to: 1899, rank: 2 }, // Bering Strait and Arctic whaling
+  { subject: 'lighthouse', lon: -2.39, lat: 56.43, from: 1811, to: 1899, rank: 3 }, // Bell Rock
+  { subject: 'lighthouse', lon: -9.6, lat: 51.39, from: 1854, to: 1899, rank: 3 }, // Fastnet
+  { subject: 'lighthouse', lon: -75.53, lat: 35.25, from: 1870, to: 1899, rank: 3 }, // Cape Hatteras
+  { subject: 'lighthouse', lon: -70.21, lat: 43.62, from: 1800, to: 1899, rank: 3 }, // Portland Head
+  { subject: 'lighthouse', lon: 20.0, lat: -34.83, from: 1849, to: 1899, rank: 3 }, // Cape Agulhas
+  { subject: 'lighthouse', lon: 151.29, lat: -33.85, from: 1818, to: 1899, rank: 3 }, // Macquarie Lighthouse, Sydney
+  // Europe
+  { subject: 'factory', lon: -2.24, lat: 53.48, from: 1800, to: 1899, rank: 1 }, // Manchester, Cottonopolis
+  { subject: 'factory', lon: 4.83, lat: 45.76, from: 1800, to: 1899, rank: 2 }, // Lyon silk
+  { subject: 'factory', lon: 5.57, lat: 50.63, from: 1817, to: 1899, rank: 3 }, // Liege (Cockerill)
+  { subject: 'factory', lon: 19.46, lat: 51.76, from: 1850, to: 1899, rank: 3 }, // Lodz textile mills
+  { subject: 'mine', lon: -1.6, lat: 55.0, from: 1800, to: 1899, rank: 3 }, // Northumberland and Durham coal
+  { subject: 'mine', lon: 18.9, lat: 50.3, from: 1840, to: 1899, rank: 3 }, // Upper Silesian coal
+  { subject: 'railway', lon: -1.4, lat: 54.55, from: 1825, to: 1899, rank: 3 }, // Stockton and Darlington
+  { subject: 'railway', lon: 11.0, lat: 49.47, from: 1835, to: 1899, rank: 3 }, // Nuremberg and Furth
+  { subject: 'railway', lon: 33.5, lat: 57.5, from: 1851, to: 1899, rank: 2 }, // St Petersburg and Moscow
+  { subject: 'crystal_palace', lon: -0.07, lat: 51.42, from: 1851, to: 1936, rank: 1 }, // Hyde Park 1851, Sydenham from 1854
+  { subject: 'canal', lon: -4.7, lat: 57.1, from: 1822, to: 1899, rank: 3 }, // Caledonian Canal
+  { subject: 'canal', lon: 14.5, lat: 58.5, from: 1832, to: 1899, rank: 3 }, // Gota Canal
+  { subject: 'canal', lon: 9.6, lat: 54.2, from: 1895, to: 1899, rank: 3 }, // Kiel Canal
+  { subject: 'fort', lon: -5.35, lat: 36.14, from: 1800, to: 1899, rank: 2 }, // Gibraltar
+  { subject: 'fort', lon: 33.52, lat: 44.6, from: 1800, to: 1899, rank: 2 }, // Sevastopol
+  { subject: 'fort', lon: 29.77, lat: 59.99, from: 1800, to: 1899, rank: 3 }, // Kronstadt
+  { subject: 'mountains', lon: 9.5, lat: 46.4, from: 1800, to: 1899, rank: 2, scale: 1.25 }, // Alps
+  { subject: 'mountains', lon: 44.0, lat: 42.6, from: 1800, to: 1899, rank: 3, scale: 1.25 }, // Caucasus
+  { subject: 'mountains', lon: 59.5, lat: 60.0, from: 1800, to: 1899, rank: 3, scale: 1.25 }, // Urals
+  // Asia
+  { subject: 'mountains', lon: 85.0, lat: 29.5, from: 1800, to: 1899, rank: 1, scale: 1.25 }, // Himalaya
+  { subject: 'mountains', lon: 80.0, lat: 42.0, from: 1800, to: 1899, rank: 3, scale: 1.25 }, // Tian Shan
+  { subject: 'tea', lon: 88.26, lat: 27.04, from: 1856, to: 1899, rank: 3 }, // Darjeeling
+  { subject: 'elephant', lon: 78.0, lat: 13.0, from: 1800, to: 1899, rank: 2 }, // southern India
+  { subject: 'camel', lon: 45.0, lat: 23.5, from: 1800, to: 1899, rank: 2 }, // Arabia
+  { subject: 'camel', lon: 105.0, lat: 43.0, from: 1800, to: 1899, rank: 3 }, // Gobi caravans to Kiakhta
+  { subject: 'fort', lon: 88.34, lat: 22.56, from: 1800, to: 1899, rank: 2 }, // Fort William, Calcutta
+  { subject: 'fort', lon: 117.7, lat: 38.97, from: 1800, to: 1899, rank: 3 }, // Taku Forts
+  { subject: 'mine', lon: 60.0, lat: 57.0, from: 1800, to: 1899, rank: 3 }, // Ural iron and gold
+  { subject: 'railway', lon: 75.0, lat: 55.0, from: 1896, to: 1899, rank: 2 }, // Trans-Siberian, West Siberian line
+  { subject: 'railway', lon: 133.3, lat: 46.5, from: 1897, to: 1899, rank: 2 }, // Trans-Siberian, Ussuri line
+  { subject: 'railway', lon: 139.0, lat: 35.2, from: 1872, to: 1899, rank: 3 }, // Japan, Tokyo to Yokohama, Tokaido line
+  { subject: 'explorer_camp', lon: 92.0, lat: 38.0, from: 1870, to: 1888, rank: 2 }, // Przhevalsky in Central Asia
+  { subject: 'explorer_camp', lon: 83.0, lat: 39.0, from: 1895, to: 1899, rank: 3 }, // Hedin in the Taklamakan
+  { subject: 'sugar_cane', lon: 112.5, lat: -7.6, from: 1830, to: 1899, rank: 3 }, // Java (Cultivation System)
+  // Africa
+  { subject: 'explorer_camp', lon: -4.5, lat: 13.0, from: 1800, to: 1806, rank: 2 }, // Mungo Park on the Niger
+  { subject: 'explorer_camp', lon: 25.85, lat: -17.9, from: 1855, to: 1873, rank: 1 }, // Livingstone at Victoria Falls
+  { subject: 'explorer_camp', lon: 34.5, lat: -12.0, from: 1859, to: 1873, rank: 2 }, // Livingstone at Lake Nyasa
+  { subject: 'explorer_camp', lon: 29.6, lat: -4.9, from: 1869, to: 1873, rank: 2 }, // Livingstone and Stanley at Ujiji
+  { subject: 'explorer_camp', lon: 33.2, lat: 0.4, from: 1858, to: 1863, rank: 2 }, // Speke at the source of the Nile
+  { subject: 'explorer_camp', lon: 18.0, lat: -3.0, from: 1874, to: 1877, rank: 3 }, // Stanley down the Congo
+  { subject: 'mountains', lon: 39.0, lat: 11.0, from: 1800, to: 1899, rank: 2, scale: 1.25 }, // Abyssinian Highlands
+  { subject: 'mountains', lon: -5.0, lat: 31.5, from: 1800, to: 1899, rank: 3, scale: 1.25 }, // Atlas
+  { subject: 'sugar_cane', lon: 57.5, lat: -20.3, from: 1815, to: 1899, rank: 3 }, // Mauritius
+  { subject: 'sugar_cane', lon: 31.0, lat: -29.5, from: 1850, to: 1899, rank: 3 }, // Natal
+  { subject: 'railway', lon: 22.0, lat: -32.5, from: 1885, to: 1899, rank: 2 }, // Cape Town to Kimberley
+  // North America
+  { subject: 'statue_of_liberty', lon: -74.045, lat: 40.689, from: 1886, to: 1899, rank: 1 }, // Statue of Liberty
+  { subject: 'brooklyn_bridge', lon: -73.997, lat: 40.706, from: 1883, to: 1899, rank: 1 }, // Brooklyn Bridge
+  { subject: 'canal', lon: -75.5, lat: 43.1, from: 1825, to: 1899, rank: 1 }, // Erie Canal
+  { subject: 'factory', lon: -71.3, lat: 42.64, from: 1823, to: 1899, rank: 2 }, // Lowell mills
+  { subject: 'railway', lon: -77.0, lat: 39.3, from: 1830, to: 1899, rank: 2 }, // Baltimore and Ohio
+  { subject: 'mine', lon: -76.2, lat: 40.7, from: 1820, to: 1899, rank: 3 }, // Pennsylvania anthracite
+  { subject: 'mine', lon: -120.9, lat: 38.8, from: 1848, to: 1860, rank: 1 }, // California gold rush
+  { subject: 'mine', lon: -119.65, lat: 39.3, from: 1859, to: 1880, rank: 3 }, // Comstock Lode
+  { subject: 'cotton', lon: -83.0, lat: 33.0, from: 1800, to: 1899, rank: 2 }, // Georgia and South Carolina upland cotton
+  { subject: 'sugar_cane', lon: -91.0, lat: 30.0, from: 1800, to: 1899, rank: 3 }, // Louisiana sugar
+  { subject: 'sugar_cane', lon: -77.3, lat: 18.1, from: 1800, to: 1899, rank: 3 }, // Jamaica
+  { subject: 'wheat', lon: -88.0, lat: 40.5, from: 1840, to: 1899, rank: 3 }, // Illinois prairie wheat
+  { subject: 'explorer_camp', lon: -110.0, lat: 46.0, from: 1804, to: 1806, rank: 1 }, // Lewis and Clark
+  { subject: 'explorer_camp', lon: -98.0, lat: 69.0, from: 1845, to: 1848, rank: 2 }, // Franklin's last expedition
+  { subject: 'mountains', lon: -114.0, lat: 46.0, from: 1800, to: 1899, rank: 1, scale: 1.25 }, // Rocky Mountains
+  { subject: 'fort', lon: -79.87, lat: 32.75, from: 1829, to: 1899, rank: 3 }, // Fort Sumter
+  { subject: 'fort', lon: -122.66, lat: 45.62, from: 1825, to: 1860, rank: 3 }, // Fort Vancouver (Hudson's Bay Company)
+  { subject: 'fort', lon: -123.24, lat: 38.51, from: 1812, to: 1841, rank: 3 }, // Fort Ross (Russian America)
+  // South America
+  { subject: 'mountains', lon: -69.0, lat: -25.0, from: 1800, to: 1899, rank: 1, scale: 1.25 }, // Andes
+  { subject: 'mine', lon: -65.75, lat: -19.6, from: 1800, to: 1899, rank: 2 }, // Potosi silver
+  { subject: 'mine', lon: -69.8, lat: -20.3, from: 1880, to: 1899, rank: 3 }, // Atacama nitrates
+  { subject: 'sugar_cane', lon: -35.5, lat: -8.3, from: 1800, to: 1899, rank: 2 }, // Pernambuco
+  { subject: 'sheep', lon: -56.0, lat: -33.0, from: 1850, to: 1899, rank: 3 }, // Uruguay
+  { subject: 'wheat', lon: -61.5, lat: -31.5, from: 1880, to: 1899, rank: 2 }, // Santa Fe colonies, Argentina
+  { subject: 'railway', lon: -79.6, lat: 9.2, from: 1855, to: 1899, rank: 2 }, // Panama Railroad
+  { subject: 'explorer_camp', lon: -66.0, lat: 5.0, from: 1800, to: 1804, rank: 2 }, // Humboldt on the Orinoco
+  // Oceania
+  { subject: 'mountains', lon: 150.0, lat: -27.0, from: 1800, to: 1899, rank: 2, scale: 1.25 }, // Great Dividing Range
+  { subject: 'forest', lon: 146.5, lat: -42.0, from: 1800, to: 1899, rank: 2 }, // Van Diemen's Land
+  { subject: 'forest', lon: 174.0, lat: -36.0, from: 1800, to: 1899, rank: 2 }, // kauri forest, New Zealand
+  { subject: 'explorer_camp', lon: 150.3, lat: -33.6, from: 1813, to: 1815, rank: 2 }, // crossing the Blue Mountains
+  { subject: 'explorer_camp', lon: 141.5, lat: -24.0, from: 1860, to: 1861, rank: 2 }, // Burke and Wills
+  { subject: 'mine', lon: 143.85, lat: -37.55, from: 1851, to: 1890, rank: 1 }, // Victorian gold rush, Ballarat
+  { subject: 'mine', lon: 169.4, lat: -45.1, from: 1861, to: 1870, rank: 3 }, // Otago gold rush
+  { subject: 'wheat', lon: 138.6, lat: -34.0, from: 1850, to: 1899, rank: 2 }, // South Australian wheat
+  { subject: 'railway', lon: 147.4, lat: -35.1, from: 1883, to: 1899, rank: 3 }, // Sydney and Melbourne
 ];
