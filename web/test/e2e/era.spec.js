@@ -179,3 +179,33 @@ test('a marker opens the panel in the Blaeu era', async ({ page }) => {
   await expect.poll(() => era(page), { timeout: 2000 }).toBe('blaeu');
   await clickMarker(page);
 });
+
+test('the Pictorial era shows drawings that take no clicks', async ({ page }) => {
+  const missing = [];
+  page.on('console', (m) => {
+    if (/image/i.test(m.text()) && /could not be loaded|missing/i.test(m.text())) missing.push(m.text());
+  });
+  await open(page, '#y=1900,1999');
+  await expect.poll(() => era(page)).toBe('pictorial');
+  await expect.poll(() => page.evaluate(async () => (await window.histmap.map.getSource('drawings').getData()).features.length))
+    .toBeGreaterThan(0);
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['drawings'] }).length))
+    .toBeGreaterThan(0);
+  // A drawing in view with no marker within 40 px.
+  const target = await page.evaluate(() => {
+    const { map } = window.histmap;
+    for (const f of map.queryRenderedFeatures({ layers: ['drawings'] })) {
+      const p = map.project(f.geometry.coordinates);
+      const near = map.queryRenderedFeatures([[p.x - 40, p.y - 40], [p.x + 40, p.y + 40]], { layers: ['items-circles'] });
+      if (near.length === 0) return { x: p.x, y: p.y };
+    }
+    return null;
+  });
+  expect(target).not.toBeNull();
+  const box = await page.locator('#map canvas').boundingBox();
+  await page.mouse.click(box.x + target.x, box.y + target.y);
+  await page.waitForTimeout(300);
+  await expect(page.locator('#info')).toBeHidden();
+  await expect(page.locator('#wheel')).toBeHidden();
+  expect(missing).toEqual([]);
+});

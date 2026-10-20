@@ -1,0 +1,80 @@
+// Era drawings (era-styles spec 5): the motif sets, the placements for a year, and the image
+// cache that makes each SVG into a bitmap for map.addImage.
+import blaeu, { SEA as blaeuSea } from './blaeu.js';
+import imperial, { SEA as imperialSea } from './imperial.js';
+import mappa, { SEA as mappaSea } from './mappa.js';
+import pictorial, { SEA as pictorialSea } from './pictorial.js';
+import { PLACEMENTS } from './placements.js';
+import ptolemaic, { SEA as ptolemaicSea } from './ptolemaic.js';
+import today, { SEA as todaySea } from './today.js';
+
+/** Motif SVG strings by era id, then by subject. */
+export const MOTIFS = { ptolemaic, mappa, blaeu, imperial, pictorial, today };
+
+/** Sea pattern SVG string (or null) by era id; its image id is `${era}:sea`. */
+export const SEAS = {
+  ptolemaic: ptolemaicSea, mappa: mappaSea, blaeu: blaeuSea, imperial: imperialSea, pictorial: pictorialSea, today: todaySea,
+};
+
+/** The placements that show in `era` when the range ends in `year`; feature ids are PLACEMENTS indexes. */
+export function placementsFor(era, year) {
+  const motifs = MOTIFS[era] ?? {};
+  const features = [];
+  PLACEMENTS.forEach((p, i) => {
+    if (p.from > year || year > p.to || !motifs[p.subject]) return;
+    features.push({
+      type: 'Feature',
+      id: i,
+      properties: { icon: `${era}:${p.subject}`, rank: p.rank, scale: p.scale ?? 1 },
+      geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
+    });
+  });
+  return { type: 'FeatureCollection', features };
+}
+
+const images = new Map(); // image id -> { data: ImageData, pixelRatio }
+
+/** The SVG strings of `era` by image id. */
+function eraSvgs(era) {
+  const svgs = Object.entries(MOTIFS[era] ?? {}).map(([subject, svg]) => [`${era}:${subject}`, svg]);
+  if (SEAS[era]) svgs.push([`${era}:sea`, SEAS[era]]);
+  return svgs;
+}
+
+/** `svg` as ImageData at `pixelRatio` device pixels per view box unit. */
+async function rasterise(svg, pixelRatio) {
+  const box = Number(/viewBox="0 0 (\d+)/.exec(svg)[1]);
+  const size = Math.round(box * pixelRatio);
+  // Without a width and height an SVG image has no intrinsic size in some browsers.
+  const sized = svg.replace('<svg ', `<svg width="${size}" height="${size}" `);
+  const img = new Image();
+  img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(sized)}`;
+  await img.decode();
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  // A CPU canvas: the first read of a GPU canvas can take hundreds of milliseconds.
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0, size, size);
+  return ctx.getImageData(0, 0, size, size);
+}
+
+/** Makes the bitmaps of `era` (motifs and sea pattern) and caches them; a motif that fails is left out. */
+export async function preloadEraImages(era, pixelRatio) {
+  await Promise.all(eraSvgs(era).map(async ([id, svg]) => {
+    if (images.get(id)?.pixelRatio === pixelRatio) return;
+    try {
+      images.set(id, { data: await rasterise(svg, pixelRatio), pixelRatio });
+    } catch {
+      // A broken motif only hides its drawings; the unit test checks that each SVG parses.
+    }
+  }));
+}
+
+/** Adds image `id` from the cache to `map` (sync, for the missing image resolver); false if it is not cached. */
+export function addEraImage(map, id) {
+  const cached = images.get(id);
+  if (!cached) return false;
+  if (!map.hasImage(id)) map.addImage(id, cached.data, { pixelRatio: cached.pixelRatio });
+  return true;
+}

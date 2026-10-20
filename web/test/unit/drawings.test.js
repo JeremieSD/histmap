@@ -1,0 +1,107 @@
+// @vitest-environment jsdom
+import { describe, expect, it } from 'vitest';
+import { MOTIFS, SEAS, placementsFor } from '../../src/drawings/index.js';
+import { PLACEMENTS, SUBJECT_YEARS } from '../../src/drawings/placements.js';
+import { ERAS } from '../../src/eras.js';
+
+const VIEWBOX = /^<svg\b[^>]*\sviewBox="0 0 (64 64|128 128)"/;
+const ERA_IDS = ERAS.map((e) => e.id);
+const hasMotif = (subject) => ERA_IDS.some((era) => MOTIFS[era][subject]);
+
+/** The parse error of `svg` as XML, or null if it is a well-formed SVG document. */
+function parseError(svg) {
+  const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
+  const err = doc.getElementsByTagName('parsererror')[0];
+  if (err) return err.textContent;
+  return doc.documentElement.localName === 'svg' ? null : `root is <${doc.documentElement.localName}>`;
+}
+
+describe('placements', () => {
+  it('has placements and a motif set per era', () => {
+    expect(PLACEMENTS.length).toBeGreaterThan(0);
+    expect(Object.keys(MOTIFS).sort()).toEqual([...ERA_IDS].sort());
+  });
+
+  it.each(PLACEMENTS.map((p, i) => [i, p.subject, p]))('#%i %s is valid', (i, subject, p) => {
+    expect(p.lon).toBeGreaterThanOrEqual(-180);
+    expect(p.lon).toBeLessThanOrEqual(180);
+    expect(p.lat).toBeGreaterThanOrEqual(-85);
+    expect(p.lat).toBeLessThanOrEqual(85);
+    expect(p.from).toBeLessThanOrEqual(p.to);
+    expect([1, 2, 3]).toContain(p.rank);
+    if (p.scale !== undefined) expect(p.scale).toBeGreaterThan(0);
+    expect(hasMotif(subject), `no era draws "${subject}"`).toBe(true);
+    const rule = SUBJECT_YEARS[subject];
+    if (rule?.from !== undefined) expect(p.from).toBeGreaterThanOrEqual(rule.from);
+    if (rule?.to !== undefined) expect(p.to).toBeLessThanOrEqual(rule.to);
+  });
+
+  it('has the first and last years of the dated subjects', () => {
+    expect(SUBJECT_YEARS).toMatchObject({
+      plane: { from: 1903 },
+      steamship: { from: 1807 },
+      railway: { from: 1825 },
+      factory: { from: 1760 },
+      oil_derrick: { from: 1859 },
+      galleon: { from: 1530, to: 1750 },
+      cog: { from: 1000, to: 1500 },
+      trireme: { to: 400 },
+      car: { from: 1886 },
+      skyscraper: { from: 1885 },
+    });
+  });
+});
+
+describe('motifs', () => {
+  const all = ERA_IDS.flatMap((era) => [
+    ...Object.entries(MOTIFS[era]).map(([subject, svg]) => [era, subject, svg]),
+    ...(SEAS[era] ? [[era, 'sea', SEAS[era]]] : []),
+  ]);
+
+  it('each era draws at least two subjects', () => {
+    for (const era of ERA_IDS) expect(Object.keys(MOTIFS[era]).length, era).toBeGreaterThanOrEqual(2);
+  });
+
+  it.each(all)('%s:%s parses and has an allowed viewBox', (era, subject, svg) => {
+    expect(parseError(svg)).toBeNull();
+    expect(svg.trim()).toMatch(VIEWBOX);
+  });
+});
+
+describe('placementsFor', () => {
+  it('gives only placements of the year with a motif of the era', () => {
+    const fc = placementsFor('pictorial', 1940);
+    expect(fc.type).toBe('FeatureCollection');
+    expect(fc.features.length).toBeGreaterThan(0);
+    for (const f of fc.features) {
+      const [era, subject] = f.properties.icon.split(':');
+      expect(era).toBe('pictorial');
+      expect(MOTIFS.pictorial[subject], subject).toBeTruthy();
+      const p = PLACEMENTS[f.id];
+      expect(p.subject).toBe(subject);
+      expect(p.from <= 1940 && 1940 <= p.to).toBe(true);
+      expect(f.geometry).toEqual({ type: 'Point', coordinates: [p.lon, p.lat] });
+      expect(f.properties.rank).toBe(p.rank);
+      expect(f.properties.scale).toBe(p.scale ?? 1);
+    }
+  });
+
+  it('shows no plane in 1300', () => {
+    const icons = placementsFor('mappa', 1300).features.map((f) => f.properties.icon);
+    expect(icons.length).toBeGreaterThan(0);
+    expect(icons).not.toContain('mappa:plane');
+  });
+
+  it('includes the first and the last year of a placement', () => {
+    const i = PLACEMENTS.findIndex((p) => MOTIFS.pictorial[p.subject]);
+    const p = PLACEMENTS[i];
+    for (const year of [p.from, p.to]) {
+      expect(placementsFor('pictorial', year).features.map((f) => f.id)).toContain(i);
+    }
+    expect(placementsFor('pictorial', p.from - 1).features.map((f) => f.id)).not.toContain(i);
+  });
+
+  it('is empty for an era without a motif set', () => {
+    expect(placementsFor('nope', 1940).features).toEqual([]);
+  });
+});

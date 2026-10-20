@@ -12,6 +12,7 @@ import { baseStyle, fallbackStyle } from './basemap.js';
 import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { DATA_BASE } from './config.js';
+import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { ERA_DEFS } from './era-styles/index.js';
 import { ERAS, eraFor } from './eras.js';
 import { itemsFilter } from './filters.js';
@@ -66,6 +67,11 @@ async function start() {
     attributionControl: { compact: true },
   });
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
+  // The era images are in the cache before each era style is set (composeStyle). MapLibre 6 does not
+  // wait for a `styleimagemissing` listener, so the images come from a resolver.
+  map.setMissingStyleImageResolver((id) => {
+    addEraImage(map, id);
+  });
   bindHalo(map, document.getElementById('halo'));
   // era: the era of the Earth style (remembered while another globe shows); borders: its snapshot years.
   const debug = { map, state, globes, ready: false, era: null, borders: null };
@@ -100,7 +106,10 @@ async function start() {
   async function composeStyle(globe) {
     const year = state.to;
     const era = hasEras(globe) ? eraFor(year) : null;
-    const { style } = await baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year });
+    const [{ style }] = await Promise.all([
+      baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
+      era ? preloadEraImages(era, devicePixelRatio) : null,
+    ]);
     if (!globe.url) return { style, era, message: null };
     try {
       await ensureArchive(globe.url);
@@ -113,13 +122,17 @@ async function start() {
 
   let shownEra = null; // the era of the style on the map; null if the map has no era style
   let bordersShown = null; // "start,end" of the data in the border sources
-  /** Call after each setStyle: the border sources are empty again. */
+  let drawingsShown = null; // "era:ids" of the data in the drawings source
+  let drawingsGeneration = 0;
+  /** Call after each setStyle: the border and drawing sources are empty again. */
   function styleChanged(era) {
     shownEra = era;
     if (era) debug.era = era;
     setEra(era ? ERAS.find((e) => e.id === era) : null);
     bordersShown = null;
     debug.borders = null;
+    drawingsShown = null;
+    drawingsGeneration++; // drop a drawing update that waits for the old style
   }
 
   let generation = 0;
@@ -176,6 +189,7 @@ async function start() {
       applyFilter(); // the filter may have changed while the style was built
     }
     syncBorders();
+    syncDrawings();
   }
   const settleSoon = trailing(settle, 250);
 
@@ -215,6 +229,22 @@ async function start() {
         showMessage('Historical borders are not available now.');
       }
     }
+  }
+
+  /** Shows the drawings of the shown era for the end year (era-styles spec 5.3). */
+  async function syncDrawings() {
+    const my = ++drawingsGeneration;
+    const era = shownEra;
+    if (!era) return;
+    const data = placementsFor(era, state.to);
+    const key = `${era}:${data.features.map((f) => f.id).join(',')}`;
+    if (key === drawingsShown) return;
+    while (my === drawingsGeneration && !map.getSource('drawings')) {
+      await new Promise((r) => map.once('styledata', r));
+    }
+    if (my !== drawingsGeneration) return;
+    map.getSource('drawings').setData(data);
+    drawingsShown = key;
   }
 
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).

@@ -77,6 +77,23 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
     expect(s.layers.find((l) => l.id === 'city-labels').minzoom).toBe(6);
   });
 
+  it('draws the drawings by rank, without overlap, rank 2 from zoom 2 and rank 3 from zoom 4', () => {
+    const d = s.layers.find((l) => l.id === 'drawings');
+    expect(d.layout['icon-image']).toEqual(['get', 'icon']);
+    expect(d.layout['icon-allow-overlap']).toBe(false);
+    expect(d.layout['symbol-sort-key']).toEqual(['get', 'rank']);
+    expect(d.filter).toEqual(['step', ['zoom'], ['<=', ['get', 'rank'], 1], 2, ['<=', ['get', 'rank'], 2], 4, true]);
+    const size = d.layout['icon-size'];
+    expect(size.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);
+    expect(JSON.stringify(size)).toContain('["get","scale"]');
+  });
+
+  it('uses the sea pattern of the era image cache', () => {
+    const sea = s.layers.find((l) => l.id === 'sea');
+    if (def.seaPattern) expect(sea.paint['fill-pattern']).toBe(def.seaPattern);
+    else expect(sea.paint['fill-pattern']).toBeUndefined();
+  });
+
   it('keeps markers above the names and city labels', () => {
     const w = withItems(s, 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 0], def.look);
     expect(validateStyleMin(w)).toEqual([]);

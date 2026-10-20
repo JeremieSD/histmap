@@ -17,6 +17,12 @@ const BORDER_OPACITY = ['case', ['==', ['get', 'p'], 1], 0.45, 1];
 /** Country name size by the total area (km²) of the name: 10 px for small states, 18 px for empires. */
 const NAME_SIZE = ['interpolate', ['linear'], ['get', 'area'], 0, 10, 50000, 11, 500000, 14, 5000000, 18];
 
+/** Drawing ranks by zoom (era-styles spec 5.3): rank 1 from zoom 0, rank 2 from zoom 2, rank 3 from zoom 4. */
+const DRAWING_RANKS = ['step', ['zoom'], ['<=', ['get', 'rank'], 1], 2, ['<=', ['get', 'rank'], 2], 4, true];
+/** Drawing size: a 64-unit motif is about 24 px at zoom 0 and 56 px from zoom 6, times its `scale`. */
+const scaled = (k) => ['*', k, ['get', 'scale']];
+const DRAWING_SIZE = ['interpolate', ['linear'], ['zoom'], 0, scaled(0.375), 3, scaled(0.6), 6, scaled(0.875)];
+
 /**
  * The MapLibre style for one era definition (see `<era>.js`); `ctx.glyphs` is the glyphs URL.
  * Extra layers go just above `rivers`; a layer with `above: '<id>'` goes just above that layer.
@@ -58,8 +64,13 @@ export function buildEraStyle(def, ctx) {
       paint: { 'line-color': p.border, 'line-width': borderWidth(def.borderWidth + 0.5), 'line-opacity': BORDER_OPACITY },
     },
     {
-      id: 'drawings', type: 'symbol', source: 'drawings',
-      layout: { 'icon-image': ['get', 'icon'] },
+      id: 'drawings', type: 'symbol', source: 'drawings', filter: DRAWING_RANKS,
+      layout: {
+        'icon-image': ['get', 'icon'],
+        'icon-size': DRAWING_SIZE,
+        'icon-allow-overlap': false,
+        'symbol-sort-key': ['get', 'rank'],
+      },
     },
     {
       id: 'country-names', type: 'symbol', source: 'borders-end', filter: isKind('label'),
