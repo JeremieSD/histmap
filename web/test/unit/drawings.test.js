@@ -45,7 +45,15 @@ describe('placements', () => {
       oil_derrick: { from: 1859 },
       galleon: { from: 1530, to: 1750 },
       cog: { from: 1000, to: 1500 },
-      trireme: { to: 400 },
+      trireme: { from: -700, to: 400 },
+      olmec_head: { from: -1500, to: -300 },
+      phoenician_ship: { from: -1550, to: -145 },
+      outrigger: { from: -1500 },
+      apadana: { from: -559, to: -329 },
+      great_wall: { from: -700 },
+      milestone: { from: -311 },
+      amphitheatre: { from: -70 },
+      stupa: { from: -500 },
       longship: { from: 793, to: 1100 },
       mongol_rider: { from: 1206, to: 1368 },
       junk_treasure: { from: 1405, to: 1433 },
@@ -57,7 +65,7 @@ describe('placements', () => {
     });
   });
 
-  it.each([['pictorial', [1910, 1950]], ['mappa', [600, 1000, 1400]]])(
+  it.each([['pictorial', [1910, 1950]], ['mappa', [600, 1000, 1400]], ['ptolemaic', [-2999, -1500, -500, 0, 300]]])(
     'gives the %s era drawings on each inhabited continent at zoom 2 (rank 1 and 2) in %j',
     (era, years) => {
       // Rough boxes [west, south, east, north] of the continents.

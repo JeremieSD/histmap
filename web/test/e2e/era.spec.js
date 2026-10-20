@@ -212,6 +212,7 @@ test('the Pictorial era shows drawings that take no clicks', async ({ page }) =>
 
 /** Review screenshots per era (era-styles spec 7), like screens.spec.js; each era task adds its row. */
 const ERA_SHOTS = [
+  ['ptolemaic', '#lat=30&lon=25&z=2&y=-499,300'],
   ['mappa', '#lat=30&lon=20&z=2&y=500,1300'],
   ['blaeu', '#lat=30&lon=10&z=2&y=1500,1700'],
   ['pictorial', '#lat=20&lon=15&z=2&y=1900,1950'],

@@ -1,5 +1,6 @@
 // Wiring: data, map, controls, hash (spec 5).
 import 'maplibre-gl/dist/maplibre-gl.css';
+import '@fontsource/cinzel/400.css';
 import '@fontsource/cormorant-garamond/600.css';
 import '@fontsource/eb-garamond/400.css';
 import '@fontsource/eb-garamond/400-italic.css';

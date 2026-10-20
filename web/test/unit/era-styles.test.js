@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
+import { graticule } from '../../src/era-styles/ptolemaic.js';
 import { ERAS } from '../../src/eras.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
 import { TOKENS } from '../../src/tokens.js';
@@ -150,6 +151,7 @@ describe('extra layers', () => {
     expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-coast-hachure');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
     expect(after(ids(ERA_DEFS.mappa), 'sea')).toBe('mappa-coast-band');
+    expect(after(ids(ERA_DEFS.ptolemaic), 'sea')).toBe('ptolemaic-graticule');
     expect(buildEraStyle(ERA_DEFS.today, CTX).layers.some((l) => 'above' in l)).toBe(false);
   });
 
@@ -202,5 +204,26 @@ describe('Blaeu rhumb lines', () => {
     const s = buildEraStyle(ERA_DEFS.blaeu, CTX);
     expect(s.sources['blaeu-rhumbs']).toMatchObject({ type: 'geojson', lineMetrics: true });
     expect(s.layers.find((l) => l.id === 'blaeu-rhumbs').paint['line-gradient']).toBeTruthy();
+  });
+});
+
+describe('Ptolemaic graticule', () => {
+  it('has a meridian and a parallel every 10 degrees, from 80 S to 80 N', () => {
+    const { features } = graticule();
+    const meridians = features.filter((f) => f.properties.m === 1);
+    const parallels = features.filter((f) => f.properties.m === 0);
+    expect(meridians).toHaveLength(36);
+    expect(parallels).toHaveLength(17);
+    for (const f of meridians) {
+      const lats = f.geometry.coordinates.map((c) => c[1]);
+      expect([Math.min(...lats), Math.max(...lats)]).toEqual([-80, 80]);
+    }
+    expect(parallels.map((f) => f.geometry.coordinates[0][1])).toContain(0);
+  });
+
+  it('is a source of the Ptolemaic style', () => {
+    const s = buildEraStyle(ERA_DEFS.ptolemaic, CTX);
+    expect(s.sources['ptolemaic-graticule'].type).toBe('geojson');
+    expect(ERA_DEFS.ptolemaic.seaPattern).toBe('ptolemaic:sea');
   });
 });

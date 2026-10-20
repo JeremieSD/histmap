@@ -4,7 +4,20 @@
 
 /** First and last possible years of dated subjects; the unit test keeps each placement inside them. */
 export const SUBJECT_YEARS = {
-  trireme: { to: 400 },
+  ziggurat: { to: -100 },
+  olmec_head: { from: -1500, to: -300 },
+  phoenician_ship: { from: -1550, to: -145 },
+  outrigger: { from: -1500 },
+  stupa: { from: -500 },
+  geoglyph: { from: -500 },
+  apadana: { from: -559, to: -329 },
+  great_wall: { from: -700 },
+  trireme: { from: -700, to: 400 },
+  milestone: { from: -311 },
+  terracotta_warrior: { from: -246 },
+  amphitheatre: { from: -70 },
+  nubian_pyramids: { from: -750 },
+  stele: { from: 200 },
   longship: { from: 793, to: 1100 },
   cog: { from: 1000, to: 1500 },
   mongol_rider: { from: 1206, to: 1368 },
@@ -32,7 +45,7 @@ export const PLACEMENTS = [
   // Antiquity
   { subject: 'trireme', lon: 25.0, lat: 37.0, from: -700, to: 400, rank: 1 }, // Aegean Sea
   { subject: 'trireme', lon: 15.5, lat: 35.5, from: -500, to: 400, rank: 2 }, // central Mediterranean
-  { subject: 'temple', lon: 23.73, lat: 37.97, from: -447, to: STILL, rank: 1 }, // Parthenon, Athens
+  { subject: 'temple', lon: 23.73, lat: 37.97, from: -437, to: STILL, rank: 1 }, // Parthenon, Athens
   { subject: 'temple', lon: 12.48, lat: 41.9, from: 125, to: STILL, rank: 2 }, // Pantheon, Rome
   // Castles
   { subject: 'castle', lon: 36.29, lat: 34.76, from: 1142, to: STILL, rank: 1 }, // Krak des Chevaliers
@@ -430,4 +443,197 @@ export const PLACEMENTS = [
   { subject: 'andean_city', lon: -78.99, lat: -8.15, from: 500, to: 750, rank: 2 }, // Moche, Huacas del Sol y de la Luna
   { subject: 'andean_city', lon: -72.54, lat: -13.16, from: 1450, to: 1499, rank: 3 }, // Machu Picchu
   { subject: 'moai', lon: -109.35, lat: -27.12, from: 1250, to: 1499, rank: 1 }, // Rapa Nui
+  // Antiquity (the Ptolemaic era, to 499; astronomical years: 500 BCE = -499)
+  // Sea set pieces: wind heads round the world, as on the Renaissance Ptolemy maps
+  { subject: 'wind_head', lon: -35.0, lat: 42.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // North Atlantic
+  { subject: 'wind_head', lon: 2.0, lat: 67.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // Norwegian Sea
+  { subject: 'wind_head', lon: -55.0, lat: 28.0, from: -2999, to: 499, rank: 2, scale: 1.1 }, // Sargasso Sea
+  { subject: 'wind_head', lon: -15.0, lat: -30.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // South Atlantic
+  { subject: 'wind_head', lon: 75.0, lat: -22.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // Indian Ocean
+  { subject: 'wind_head', lon: 63.0, lat: 12.0, from: -2999, to: 499, rank: 2, scale: 1.1 }, // Erythraean Sea (Arabian Sea)
+  { subject: 'wind_head', lon: -145.0, lat: 28.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // North Pacific
+  { subject: 'wind_head', lon: -110.0, lat: -35.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // South Pacific
+  { subject: 'wind_head', lon: -80.0, lat: -42.0, from: -2999, to: 499, rank: 2, scale: 1.1 }, // off Chile
+  { subject: 'wind_head', lon: 155.0, lat: 25.0, from: -2999, to: 499, rank: 2, scale: 1.1 }, // West Pacific
+  { subject: 'wind_head', lon: 125.0, lat: -42.0, from: -2999, to: 499, rank: 1, scale: 1.1 }, // south of Australia
+  { subject: 'wind_head', lon: 160.0, lat: -38.0, from: -2999, to: 499, rank: 2, scale: 1.1 }, // Tasman Sea
+  // Ptolemy's mountains
+  { subject: 'mountains', lon: 9.5, lat: 46.5, from: -2999, to: 499, rank: 2 }, // Alpes
+  { subject: 'mountains', lon: -5.0, lat: 32.0, from: -2999, to: 499, rank: 2 }, // Atlas
+  { subject: 'mountains', lon: 44.0, lat: 42.6, from: -2999, to: 499, rank: 3 }, // Caucasus
+  { subject: 'mountains', lon: 85.0, lat: 29.5, from: -2999, to: 499, rank: 1 }, // Imaus (Himalaya)
+  { subject: 'mountains', lon: 80.0, lat: 42.0, from: -2999, to: 499, rank: 2 }, // Tian Shan
+  { subject: 'mountains', lon: 70.0, lat: 35.5, from: -2999, to: 499, rank: 3 }, // Paropamisus (Hindu Kush)
+  { subject: 'mountains', lon: 29.9, lat: 0.4, from: -2999, to: 499, rank: 2 }, // Lunae Montes (Rwenzori)
+  { subject: 'mountains', lon: 38.6, lat: 11.0, from: -2999, to: 499, rank: 3 }, // Ethiopian Highlands
+  { subject: 'mountains', lon: -69.0, lat: -25.0, from: -2999, to: 499, rank: 1 }, // Andes
+  { subject: 'mountains', lon: -110.0, lat: 42.0, from: -2999, to: 499, rank: 1 }, // Rocky Mountains
+  { subject: 'mountains', lon: 148.0, lat: -30.0, from: -2999, to: 499, rank: 2 }, // Great Dividing Range
+  // Rock art (painted and carved through the whole era)
+  { subject: 'rock_art', lon: 132.9, lat: -12.4, from: -2999, to: 499, rank: 1 }, // Ubirr, Kakadu
+  { subject: 'rock_art', lon: 116.8, lat: -20.6, from: -2999, to: 499, rank: 1 }, // Murujuga
+  { subject: 'rock_art', lon: 131.04, lat: -25.34, from: -2999, to: 499, rank: 1 }, // Uluru
+  { subject: 'rock_art', lon: 126.0, lat: -16.0, from: -2999, to: 499, rank: 3 }, // Kimberley
+  { subject: 'rock_art', lon: 142.5, lat: -37.2, from: -2999, to: 499, rank: 3 }, // Gariwerd (Grampians)
+  { subject: 'rock_art', lon: 8.0, lat: 25.5, from: -2999, to: 499, rank: 1 }, // Tassili n'Ajjer
+  { subject: 'rock_art', lon: 14.4, lat: -20.6, from: -2999, to: 499, rank: 2 }, // Twyfelfontein
+  { subject: 'rock_art', lon: 29.3, lat: -29.2, from: -2999, to: 499, rank: 2 }, // Drakensberg (San)
+  { subject: 'rock_art', lon: 21.7, lat: -18.75, from: -2999, to: 499, rank: 3 }, // Tsodilo Hills
+  { subject: 'rock_art', lon: 77.6, lat: 23.15, from: -2999, to: 499, rank: 2 }, // Bhimbetka
+  { subject: 'rock_art', lon: 49.4, lat: 40.1, from: -2999, to: 499, rank: 3 }, // Gobustan
+  { subject: 'rock_art', lon: 11.3, lat: 58.7, from: -1699, to: -499, rank: 2 }, // Tanum (Bronze Age)
+  { subject: 'rock_art', lon: 10.3, lat: 46.0, from: -2999, to: 0, rank: 2 }, // Valcamonica
+  { subject: 'rock_art', lon: -70.67, lat: -47.15, from: -2999, to: 499, rank: 1 }, // Cueva de las Manos
+  { subject: 'rock_art', lon: -70.6, lat: -17.3, from: -2999, to: 499, rank: 2 }, // Toquepala
+  { subject: 'rock_art', lon: -42.6, lat: -8.8, from: -2999, to: 499, rank: 2 }, // Serra da Capivara
+  { subject: 'rock_art', lon: -110.2, lat: 38.5, from: -2999, to: 499, rank: 2 }, // Horseshoe Canyon (Barrier Canyon style)
+  { subject: 'rock_art', lon: -101.5, lat: 29.8, from: -2999, to: 499, rank: 2 }, // Lower Pecos
+  // Ships
+  { subject: 'nile_boat', lon: 31.5, lat: 25.5, from: -2999, to: 499, rank: 2 }, // the Nile
+  { subject: 'nile_boat', lon: 33.0, lat: 33.4, from: -2599, to: -1550, rank: 2 }, // to Byblos for cedar
+  { subject: 'nile_boat', lon: 38.0, lat: 19.5, from: -1469, to: -1457, rank: 2 }, // Hatshepsut's voyage to Punt
+  { subject: 'phoenician_ship', lon: 34.2, lat: 34.2, from: -1199, to: -331, rank: 1 }, // Tyre and Sidon
+  { subject: 'phoenician_ship', lon: 10.8, lat: 37.6, from: -800, to: -145, rank: 1 }, // Carthage
+  { subject: 'phoenician_ship', lon: 3.0, lat: 37.6, from: -1100, to: -145, rank: 2 }, // western Mediterranean
+  { subject: 'phoenician_ship', lon: -8.0, lat: 35.5, from: -1100, to: -145, rank: 3 }, // to Gadir
+  { subject: 'phoenician_ship', lon: -17.5, lat: 15.0, from: -499, to: -450, rank: 2 }, // Hanno's voyage
+  { subject: 'phoenician_ship', lon: 42.0, lat: -12.0, from: -599, to: -597, rank: 3 }, // round Africa for Necho II
+  { subject: 'trireme', lon: 34.0, lat: 43.0, from: -600, to: 400, rank: 2 }, // Pontus Euxinus (Black Sea)
+  { subject: 'trireme', lon: 29.0, lat: 32.6, from: -300, to: -30, rank: 2 }, // Ptolemaic fleet, Alexandria
+  { subject: 'trireme', lon: 10.5, lat: 39.5, from: -260, to: 400, rank: 3 }, // Tyrrhenian Sea, Roman fleet
+  { subject: 'outrigger', lon: 145.0, lat: 14.5, from: -1500, to: 499, rank: 2 }, // Marianas
+  { subject: 'outrigger', lon: 151.0, lat: -4.0, from: -1350, to: 499, rank: 1 }, // Bismarck Archipelago (Lapita)
+  { subject: 'outrigger', lon: 165.5, lat: -21.5, from: -1100, to: 499, rank: 2 }, // New Caledonia (Lapita)
+  { subject: 'outrigger', lon: 167.5, lat: -16.0, from: -1000, to: 499, rank: 1 }, // Vanuatu
+  { subject: 'outrigger', lon: 178.0, lat: -18.0, from: -900, to: 499, rank: 1 }, // Fiji
+  { subject: 'outrigger', lon: -175.2, lat: -21.2, from: -850, to: 499, rank: 2 }, // Tonga
+  { subject: 'outrigger', lon: -172.0, lat: -13.8, from: -800, to: 499, rank: 2 }, // Samoa
+  { subject: 'outrigger', lon: 110.0, lat: -5.0, from: -500, to: 499, rank: 3 }, // Java Sea
+  // Europe
+  { subject: 'stone_circle', lon: -1.83, lat: 51.18, from: -2500, to: 499, rank: 1 }, // Stonehenge
+  { subject: 'stone_circle', lon: -3.23, lat: 59.0, from: -2500, to: 499, rank: 2 }, // Ring of Brodgar
+  { subject: 'stone_circle', lon: -6.75, lat: 58.2, from: -2900, to: 499, rank: 2 }, // Callanish
+  { subject: 'walled_city', lon: 26.24, lat: 39.96, from: -2999, to: -1180, rank: 1 }, // Troy
+  { subject: 'walled_city', lon: 25.16, lat: 35.3, from: -1899, to: -1350, rank: 1 }, // Knossos
+  { subject: 'walled_city', lon: 22.76, lat: 37.73, from: -1599, to: -1100, rank: 1 }, // Mycenae
+  { subject: 'walled_city', lon: 12.49, lat: 41.89, from: -752, to: 79, rank: 1 }, // Rome
+  { subject: 'amphitheatre', lon: 12.49, lat: 41.89, from: 80, to: 499, rank: 1 }, // Colosseum, Rome
+  { subject: 'walled_city', lon: 15.29, lat: 37.07, from: -733, to: 499, rank: 3 }, // Syracuse
+  { subject: 'walled_city', lon: 5.37, lat: 43.3, from: -599, to: 499, rank: 3 }, // Massalia
+  { subject: 'walled_city', lon: 28.97, lat: 41.01, from: -656, to: 329, rank: 3 }, // Byzantion
+  { subject: 'walled_city', lon: 28.97, lat: 41.01, from: 330, to: 499, rank: 1 }, // Constantinople
+  { subject: 'temple', lon: 27.36, lat: 37.95, from: -549, to: 262, rank: 3 }, // Temple of Artemis, Ephesus
+  { subject: 'temple', lon: 21.63, lat: 37.64, from: -455, to: 426, rank: 3 }, // Temple of Zeus, Olympia
+  { subject: 'temple', lon: 15.0, lat: 40.42, from: -549, to: 499, rank: 3 }, // Paestum
+  { subject: 'amphitheatre', lon: 4.36, lat: 43.83, from: 70, to: 499, rank: 3 }, // Nemausus (Nimes)
+  { subject: 'milestone', lon: 14.5, lat: 41.3, from: -311, to: 499, rank: 2 }, // Via Appia
+  { subject: 'milestone', lon: 4.5, lat: 46.0, from: -19, to: 499, rank: 2 }, // Via Agrippa, Gaul
+  { subject: 'milestone', lon: -1.5, lat: 52.6, from: 47, to: 410, rank: 2 }, // Watling Street, Britannia
+  { subject: 'milestone', lon: -1.0, lat: 39.0, from: -7, to: 499, rank: 3 }, // Via Augusta, Hispania
+  { subject: 'milestone', lon: 22.5, lat: 40.9, from: -145, to: 499, rank: 3 }, // Via Egnatia
+  { subject: 'milestone', lon: 32.0, lat: 39.0, from: -129, to: 499, rank: 3 }, // roads of Asia Minor
+  { subject: 'milestone', lon: 6.0, lat: 35.5, from: 14, to: 439, rank: 3 }, // roads of Africa Proconsularis
+  { subject: 'elephant', lon: 7.0, lat: 45.2, from: -217, to: -216, rank: 1 }, // Hannibal crosses the Alps
+  // Africa
+  { subject: 'walled_city', lon: 10.32, lat: 36.85, from: -813, to: -145, rank: 1 }, // Carthage
+  { subject: 'walled_city', lon: 10.32, lat: 36.85, from: -48, to: 499, rank: 1 }, // Roman Carthage
+  { subject: 'amphitheatre', lon: 10.71, lat: 35.3, from: 238, to: 499, rank: 2 }, // Thysdrus (El Djem)
+  { subject: 'elephant', lon: 9.0, lat: 34.6, from: -300, to: -145, rank: 2 }, // Carthaginian war elephants
+  { subject: 'walled_city', lon: 29.92, lat: 31.2, from: -330, to: 499, rank: 1 }, // Alexandria
+  { subject: 'walled_city', lon: 32.65, lat: 25.7, from: -1999, to: -1000, rank: 3 }, // Thebes
+  { subject: 'walled_city', lon: 30.4, lat: 19.6, from: -2399, to: -1500, rank: 2 }, // Kerma
+  { subject: 'nubian_pyramids', lon: 31.9, lat: 18.5, from: -750, to: -300, rank: 1 }, // El-Kurru and Nuri (Napata)
+  { subject: 'stele', lon: 38.72, lat: 14.13, from: 300, to: 499, rank: 1, scale: 0.85 }, // Aksum
+  { subject: 'nubian_pyramids', lon: 33.75, lat: 16.94, from: -299, to: 350, rank: 1, scale: 0.85 }, // Meroe
+  { subject: 'nok_head', lon: 8.0, lat: 9.6, from: -1499, to: 499, rank: 1 }, // Nok
+  { subject: 'walled_city', lon: 13.15, lat: 26.55, from: -499, to: 499, rank: 2 }, // Garama (Garamantes)
+  { subject: 'camel', lon: 2.0, lat: 22.0, from: 200, to: 499, rank: 1 }, // Sahara
+  { subject: 'camel', lon: 45.0, lat: 8.0, from: -1000, to: 499, rank: 3 }, // Horn of Africa
+  // Western Asia
+  { subject: 'ziggurat', lon: 45.64, lat: 31.32, from: -2999, to: -2100, rank: 1 }, // Uruk
+  { subject: 'ziggurat', lon: 46.1, lat: 30.96, from: -2099, to: -499, rank: 1 }, // Ur
+  { subject: 'ziggurat', lon: 48.52, lat: 32.01, from: -1249, to: -639, rank: 2 }, // Chogha Zanbil
+  { subject: 'ziggurat', lon: 43.26, lat: 35.46, from: -1800, to: -614, rank: 3 }, // Assur
+  { subject: 'walled_city', lon: 44.42, lat: 32.54, from: -1893, to: -605, rank: 1 }, // Babylon
+  { subject: 'ziggurat', lon: 44.42, lat: 32.54, from: -604, to: -274, rank: 1 }, // Etemenanki, Babylon
+  { subject: 'walled_city', lon: 43.15, lat: 36.36, from: -900, to: -611, rank: 1 }, // Nineveh
+  { subject: 'walled_city', lon: 34.62, lat: 40.02, from: -1649, to: -1180, rank: 1 }, // Hattusa
+  { subject: 'walled_city', lon: 40.89, lat: 34.55, from: -2899, to: -1759, rank: 2 }, // Mari
+  { subject: 'walled_city', lon: 36.8, lat: 35.8, from: -2999, to: -1600, rank: 3 }, // Ebla
+  { subject: 'walled_city', lon: 35.78, lat: 35.6, from: -1449, to: -1185, rank: 3 }, // Ugarit
+  { subject: 'walled_city', lon: 35.44, lat: 31.87, from: -2999, to: -1550, rank: 3 }, // Jericho
+  { subject: 'walled_city', lon: 35.23, lat: 31.78, from: -999, to: 499, rank: 2 }, // Jerusalem
+  { subject: 'walled_city', lon: 36.16, lat: 36.2, from: -299, to: 499, rank: 2 }, // Antioch
+  { subject: 'walled_city', lon: 50.52, lat: 26.23, from: -2199, to: -1600, rank: 3 }, // Dilmun
+  { subject: 'walled_city', lon: 45.33, lat: 15.42, from: -799, to: 499, rank: 2 }, // Marib (Saba)
+  { subject: 'walled_city', lon: 44.58, lat: 33.09, from: 226, to: 499, rank: 2 }, // Ctesiphon
+  { subject: 'temple', lon: 36.2, lat: 34.0, from: 60, to: 499, rank: 2 }, // Baalbek
+  { subject: 'temple', lon: 38.27, lat: 34.55, from: 32, to: 499, rank: 3 }, // Temple of Bel, Palmyra
+  { subject: 'rock_tomb', lon: 35.44, lat: 30.32, from: -300, to: 499, rank: 1 }, // Petra
+  { subject: 'rock_tomb', lon: 37.95, lat: 26.79, from: -100, to: 499, rank: 3 }, // Hegra
+  { subject: 'apadana', lon: 52.89, lat: 29.93, from: -517, to: -329, rank: 1 }, // Persepolis
+  { subject: 'apadana', lon: 48.25, lat: 32.19, from: -519, to: -329, rank: 2 }, // Susa
+  { subject: 'camel', lon: 45.0, lat: 22.0, from: -1000, to: 499, rank: 1 }, // Arabia
+  { subject: 'camel', lon: 37.5, lat: 27.0, from: -300, to: 106, rank: 3 }, // Nabataean incense road
+  { subject: 'camel', lon: 57.0, lat: 32.0, from: -900, to: 499, rank: 3 }, // Persia
+  { subject: 'camel', lon: 75.0, lat: 39.5, from: -129, to: 499, rank: 2 }, // Silk Road, Tarim Basin
+  { subject: 'elephant', lon: 38.0, lat: 35.5, from: -305, to: -63, rank: 3 }, // Seleucid war elephants (Apamea)
+  // Central and South Asia
+  { subject: 'walled_city', lon: 62.17, lat: 38.21, from: -2299, to: -1700, rank: 2 }, // Gonur Tepe
+  { subject: 'walled_city', lon: 61.33, lat: 30.6, from: -2999, to: -1800, rank: 3 }, // Shahr-i Sokhta
+  { subject: 'walled_city', lon: 59.57, lat: 52.65, from: -1999, to: -1700, rank: 2 }, // Arkaim
+  { subject: 'walled_city', lon: 66.9, lat: 36.76, from: -499, to: 499, rank: 2 }, // Bactra
+  { subject: 'walled_city', lon: 66.98, lat: 39.67, from: -499, to: 499, rank: 3 }, // Maracanda (Samarkand)
+  { subject: 'walled_city', lon: 68.14, lat: 27.33, from: -2499, to: -1900, rank: 1 }, // Mohenjo-daro
+  { subject: 'walled_city', lon: 72.86, lat: 30.63, from: -2599, to: -1900, rank: 2 }, // Harappa
+  { subject: 'walled_city', lon: 85.14, lat: 25.6, from: -489, to: 499, rank: 1 }, // Pataliputra
+  { subject: 'stupa', lon: 77.74, lat: 23.48, from: -249, to: 499, rank: 1 }, // Sanchi
+  { subject: 'stupa', lon: 80.82, lat: 24.45, from: -149, to: 499, rank: 3 }, // Bharhut
+  { subject: 'stupa', lon: 80.36, lat: 16.57, from: -199, to: 499, rank: 2 }, // Amaravati
+  { subject: 'stupa', lon: 80.39, lat: 8.35, from: -139, to: 499, rank: 1 }, // Ruwanwelisaya, Anuradhapura
+  { subject: 'stupa', lon: 72.83, lat: 33.75, from: -249, to: 499, rank: 2 }, // Dharmarajika, Taxila
+  { subject: 'elephant', lon: 80.0, lat: 21.0, from: -1500, to: 499, rank: 1 }, // India
+  { subject: 'elephant', lon: 80.7, lat: 7.6, from: -500, to: 499, rank: 3 }, // Taprobane (Sri Lanka)
+  { subject: 'elephant', lon: 100.0, lat: 15.0, from: -500, to: 499, rank: 3 }, // mainland Southeast Asia
+  { subject: 'walled_city', lon: 105.1, lat: 10.2, from: 100, to: 499, rank: 3 }, // Oc Eo (Funan)
+  // East Asia
+  { subject: 'chinese_city', lon: 119.99, lat: 30.4, from: -2999, to: -2300, rank: 1 }, // Liangzhu
+  { subject: 'chinese_city', lon: 111.5, lat: 35.88, from: -2299, to: -1900, rank: 2 }, // Taosi
+  { subject: 'chinese_city', lon: 112.69, lat: 34.7, from: -1899, to: -1500, rank: 1 }, // Erlitou
+  { subject: 'chinese_city', lon: 114.3, lat: 36.12, from: -1299, to: -1045, rank: 1 }, // Yin (Anyang), Shang
+  { subject: 'chinese_city', lon: 108.75, lat: 34.22, from: -1045, to: -770, rank: 1 }, // Haojing, Western Zhou
+  { subject: 'chinese_city', lon: 112.45, lat: 34.68, from: -769, to: -255, rank: 1 }, // Luoyi, Eastern Zhou
+  { subject: 'chinese_city', lon: 118.3, lat: 36.85, from: -850, to: -221, rank: 3 }, // Linzi (Qi)
+  { subject: 'terracotta_warrior', lon: 109.27, lat: 34.38, from: -209, to: 499, rank: 1 }, // Terracotta Army, Lintong
+  { subject: 'chinese_city', lon: 108.88, lat: 34.31, from: -201, to: 499, rank: 2 }, // Chang'an
+  { subject: 'chinese_city', lon: 112.45, lat: 34.68, from: 25, to: 499, rank: 1 }, // Luoyang, Eastern Han
+  { subject: 'chinese_city', lon: 118.78, lat: 32.06, from: 229, to: 499, rank: 2 }, // Jiankang
+  { subject: 'chinese_city', lon: 125.75, lat: 39.0, from: -107, to: 313, rank: 3 }, // Lelang
+  { subject: 'chinese_city', lon: 129.21, lat: 35.84, from: -56, to: 499, rank: 3 }, // Gyeongju (Silla)
+  { subject: 'great_wall', lon: 108.5, lat: 39.6, from: -220, to: 499, rank: 1 }, // Qin wall, Ordos
+  { subject: 'great_wall', lon: 114.5, lat: 40.8, from: -220, to: 499, rank: 2 }, // Qin wall, north of Dai
+  { subject: 'great_wall', lon: 121.0, lat: 41.9, from: -220, to: 499, rank: 3 }, // Qin wall, Liaodong
+  { subject: 'great_wall', lon: 94.5, lat: 40.3, from: -110, to: 499, rank: 2 }, // Han wall, Dunhuang
+  // The Americas
+  { subject: 'mound_city', lon: -91.9, lat: 32.37, from: -2999, to: -2799, rank: 2 }, // Watson Brake
+  { subject: 'mound_city', lon: -91.41, lat: 32.64, from: -1699, to: -1099, rank: 1 }, // Poverty Point
+  { subject: 'mound_city', lon: -80.74, lat: 39.92, from: -249, to: -149, rank: 2 }, // Grave Creek (Adena)
+  { subject: 'mound_city', lon: -83.0, lat: 39.38, from: -199, to: 499, rank: 1 }, // Mound City (Hopewell)
+  { subject: 'mound_city', lon: -82.43, lat: 40.05, from: 1, to: 499, rank: 3 }, // Newark Earthworks
+  { subject: 'olmec_head', lon: -94.76, lat: 17.75, from: -1199, to: -899, rank: 1 }, // San Lorenzo
+  { subject: 'olmec_head', lon: -94.04, lat: 18.1, from: -899, to: -399, rank: 1 }, // La Venta
+  { subject: 'olmec_head', lon: -95.43, lat: 18.47, from: -899, to: -399, rank: 3 }, // Tres Zapotes
+  { subject: 'step_pyramid', lon: -98.84, lat: 19.69, from: -100, to: 499, rank: 1 }, // Teotihuacan
+  { subject: 'step_pyramid', lon: -99.18, lat: 19.3, from: -799, to: -49, rank: 2 }, // Cuicuilco
+  { subject: 'step_pyramid', lon: -98.3, lat: 19.06, from: -299, to: 499, rank: 3 }, // Cholula
+  { subject: 'step_pyramid', lon: -96.77, lat: 17.04, from: -499, to: 499, rank: 2 }, // Monte Alban
+  { subject: 'step_pyramid', lon: -89.92, lat: 17.75, from: -599, to: 149, rank: 1 }, // El Mirador
+  { subject: 'step_pyramid', lon: -89.62, lat: 17.22, from: 150, to: 499, rank: 1 }, // Tikal
+  { subject: 'step_pyramid', lon: -90.55, lat: 14.63, from: -799, to: 499, rank: 3 }, // Kaminaljuyu
+  { subject: 'step_pyramid', lon: -77.52, lat: -10.89, from: -2599, to: -1999, rank: 1 }, // Caral
+  { subject: 'step_pyramid', lon: -77.18, lat: -9.59, from: -1199, to: -499, rank: 1 }, // Chavin de Huantar
+  { subject: 'step_pyramid', lon: -78.98, lat: -8.15, from: 100, to: 499, rank: 1 }, // Huaca del Sol (Moche)
+  { subject: 'step_pyramid', lon: -68.67, lat: -16.55, from: 300, to: 499, rank: 2 }, // Tiwanaku
+  { subject: 'geoglyph', lon: -75.13, lat: -14.69, from: -499, to: 499, rank: 1 }, // Nazca lines
+  { subject: 'geoglyph', lon: -76.3, lat: -13.79, from: -199, to: 499, rank: 3 }, // Paracas Candelabra
 ];

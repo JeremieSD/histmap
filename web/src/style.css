@@ -33,7 +33,10 @@ body {
 /* Era frame (era-styles spec 5.4): placeholders; the final frames come with each era's art. "Today" has none. */
 body[data-era]:not([data-era='today']) { --frame: 10px; }
 body[data-era]:not([data-era='today']) #map { box-sizing: border-box; border-style: solid; border-width: var(--frame); }
-body[data-era='ptolemaic'] #map { border-image: linear-gradient(#8a5a32, #5b3a1e) 1; }
+/* Ptolemaic: a single brown pen rule on papyrus. */
+body[data-era='ptolemaic'] #map {
+  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Crect width='30' height='30' fill='%23e8d3a2'/%3E%3Crect x='.25' y='.25' width='29.5' height='29.5' fill='none' stroke='%23b08a5a' stroke-width='.5'/%3E%3Crect x='4.6' y='4.6' width='20.8' height='20.8' fill='none' stroke='%235a3b1e' stroke-width='2.2'/%3E%3C/svg%3E") 10 stretch;
+}
 /* Mappa mundi: an illuminated border, a vermilion band with gilt lozenges between gold rules, and
    blue corner blocks with a gilt quatrefoil. */
 body[data-era='mappa'] #map {
@@ -115,6 +118,19 @@ body[data-era='pictorial'] #cartouche::before, body[data-era='pictorial'] #carto
 }
 body[data-era='pictorial'] #cartouche::before { left: -18px; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 40% 50%); }
 body[data-era='pictorial'] #cartouche::after { right: -18px; clip-path: polygon(0 0, 100% 0, 60% 50%, 100% 100%, 0 100%); }
+/* Ptolemaic: "Orbis Terrarum" in red-ink Roman capitals on a tabula ansata (a Roman inscription
+   tablet with dovetail handles), with a single brown rule. */
+body[data-era='ptolemaic'] #cartouche {
+  font-family: 'Cinzel', serif; font-style: normal; font-weight: 400; font-size: 17px; letter-spacing: 0.18em;
+  color: #9e2a1c; text-shadow: none; background: #e8d3a2; padding: 3px 14px 3px 17px;
+  border: 1px solid #5a3b1e; box-shadow: inset 0 0 0 2px #e8d3a2, inset 0 0 0 2.6px #8a6a44;
+}
+body[data-era='ptolemaic'] #cartouche::before, body[data-era='ptolemaic'] #cartouche::after {
+  content: ''; position: absolute; top: 50%; width: 14px; height: 22px; transform: translateY(-50%);
+  background: #5a3b1e;
+}
+body[data-era='ptolemaic'] #cartouche::before { left: -14px; clip-path: polygon(0 0, 100% 30%, 100% 70%, 0 100%, 45% 50%); }
+body[data-era='ptolemaic'] #cartouche::after { right: -14px; clip-path: polygon(0 30%, 100% 0, 55% 50%, 100% 100%, 0 70%); }
 /* Mappa mundi: a rubric title in blackletter on vellum, with a blue initial and red and gold rules. */
 body[data-era='mappa'] #cartouche {
   font-family: 'UnifrakturMaguntia', serif; font-style: normal; font-weight: 400; font-size: 22px; letter-spacing: 0.02em;
