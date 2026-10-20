@@ -6,7 +6,7 @@ describe('eras', () => {
   it('lists the eras in order with their cartouche titles', () => {
     expect(ERAS.map((e) => e.id)).toEqual(['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial', 'today']);
     expect(ERAS.map((e) => e.title)).toEqual([
-      'Orbis Terrarum', 'Mappa Mundi', 'Nova Totius Terrarum Orbis Tabula', 'Atlas of the World', 'The World Today', '',
+      'Orbis Terrarum', 'Mappa Mundi', 'Nova Totius Terrarum Orbis Tabula', 'Atlas of the World', 'A Pictorial Map of the World', '',
     ]);
   });
 

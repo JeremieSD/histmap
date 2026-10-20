@@ -4,7 +4,7 @@ import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
-import { graticule } from '../../src/era-styles/ptolemaic.js';
+import { graticule } from '../../src/era-styles/lines.js';
 import { ERAS } from '../../src/eras.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
 import { TOKENS } from '../../src/tokens.js';
@@ -209,7 +209,7 @@ describe('Blaeu rhumb lines', () => {
   });
 });
 
-describe('Ptolemaic graticule', () => {
+describe('graticule', () => {
   it('has a meridian and a parallel every 10 degrees, from 80 S to 80 N', () => {
     const { features } = graticule();
     const meridians = features.filter((f) => f.properties.m === 1);

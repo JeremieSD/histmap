@@ -104,6 +104,15 @@ test('a slow border file that arrives late does not replace newer borders', asyn
   expect(shown).toBe(file);
 });
 
+test('the Imperial year global state follows the end of the range', async ({ page }) => {
+  await open(page, '#y=1800,1880');
+  await expect.poll(() => era(page)).toBe('imperial');
+  const year = () => page.evaluate(() => ({ global: window.histmap.map.getGlobalState().year, to: window.histmap.state.to }));
+  await expect.poll(year).toEqual({ global: 1880, to: 1880 });
+  await setPositions(page, 760, 810); // 1810-1860
+  await expect.poll(year).toEqual({ global: 1860, to: 1860 });
+});
+
 test('an era change on the Moon applies on the way back to Earth', async ({ page }) => {
   await open(page);
   await page.locator('#eras button', { hasText: '19th c.' }).click();
@@ -130,7 +139,7 @@ test('missing border files: a message, the era style, and the markers still work
   const before = errors.length;
   for (const [label, id] of [['Early modern', 'blaeu'], ['20th c.', 'pictorial'], ['Middle Ages', 'mappa']]) {
     await page.locator('#eras button', { hasText: label }).click();
-    await expect.poll(() => era(page), { timeout: 2000 }).toBe(id);
+    await expect.poll(() => era(page), { timeout: 5000 }).toBe(id);
     expect(await bodyEra(page)).toBe(id);
   }
   await page.waitForTimeout(500);

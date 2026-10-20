@@ -3,7 +3,7 @@
 // blue machine-ruled sea with engraved water lines along the coasts, a fine blue graticule, and
 // the railways and submarine telegraph cables open in the end year of the range.
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
-import { graticule } from './ptolemaic.js';
+import { graticule } from './lines.js';
 
 const INK = '#1f2430';
 const PAPER = '#f4efe2';
