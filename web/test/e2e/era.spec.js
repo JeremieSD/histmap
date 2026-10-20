@@ -217,6 +217,7 @@ const ERA_SHOTS = [
   ['blaeu', '#lat=30&lon=10&z=2&y=1500,1700'],
   ['imperial', '#lat=25&lon=20&z=2&y=1800,1880'],
   ['pictorial', '#lat=20&lon=15&z=2&y=1900,1950'],
+  ['today', '#lat=25&lon=40&z=2&y=2000,2026'],
 ];
 
 for (const [id, hash] of ERA_SHOTS) {

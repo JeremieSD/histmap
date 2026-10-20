@@ -66,6 +66,10 @@ describe('placements', () => {
       crystal_palace: { from: 1851, to: 1936 },
       brooklyn_bridge: { from: 1883 },
       statue_of_liberty: { from: 1886 },
+      launch_site: { from: 1957 },
+      container_port: { from: 1956 },
+      offshore_wind: { from: 1991 },
+      burj_khalifa: { from: 2010 },
     });
   });
 
@@ -90,6 +94,42 @@ describe('placements', () => {
       }
     },
   );
+});
+
+describe('today placements', () => {
+  // Rough boxes [west, south, east, north] of the continents, as in the test above.
+  const CONTINENTS = {
+    europe: [-12, 35, 40, 72],
+    africa: [-18, -36, 52, 35],
+    asia: [40, -10, 180, 78],
+    'north america': [-170, 7, -50, 80],
+    'south america': [-82, -56, -34, 13],
+    oceania: [110, -48, 180, -10],
+  };
+
+  it.each([2000, 2010, 2026])('has few drawings in %i, on each inhabited continent at zoom 2', (year) => {
+    const shown = placementsFor('today', year).features;
+    expect(shown.length).toBeGreaterThanOrEqual(30);
+    expect(shown.length).toBeLessThanOrEqual(50);
+    const low = shown.filter((f) => f.properties.rank <= 2);
+    for (const [name, [w, s, e, n]] of Object.entries(CONTINENTS)) {
+      const inside = low.filter(({ geometry: { coordinates: [x, y] } }) => x >= w && x <= e && y >= s && y <= n);
+      expect(inside.length, `${name} ${year}`).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('shows no historic air route or old skyscraper in Today', () => {
+    const subjects = placementsFor('today', 2026).features.map((f) => PLACEMENTS[f.id].subject);
+    expect(subjects).not.toContain('plane');
+    expect(subjects).not.toContain('skyscraper');
+    for (const p of PLACEMENTS.filter((x) => x.subject === 'plane')) expect(p.to).toBeLessThanOrEqual(1999);
+  });
+
+  it('shows the Burj Khalifa only from 2010', () => {
+    const burj = (year) => placementsFor('today', year).features.filter((f) => f.properties.icon === 'today:burj_khalifa');
+    expect(burj(2009)).toHaveLength(0);
+    expect(burj(2010)).toHaveLength(1);
+  });
 });
 
 describe('motifs', () => {

@@ -39,6 +39,20 @@ export const SUBJECT_YEARS = {
   crystal_palace: { from: 1851, to: 1936 },
   brooklyn_bridge: { from: 1883 },
   statue_of_liberty: { from: 1886 },
+  // Today (2000 on)
+  research_station: { from: 1904 },
+  radio_telescope: { from: 1937 },
+  container_port: { from: 1956 },
+  container_ship: { from: 1956 },
+  cable_bridge: { from: 1956 },
+  launch_site: { from: 1957 },
+  bullet_train: { from: 1964 },
+  opera_house: { from: 1973 },
+  solar_park: { from: 1982 },
+  wind_farm: { from: 1980 },
+  offshore_wind: { from: 1991 },
+  pudong: { from: 2015 },
+  burj_khalifa: { from: 2010 },
 };
 
 /** Last year of a placement that is still there. */
@@ -68,12 +82,12 @@ export const PLACEMENTS = [
   { subject: 'railway', lon: -105.0, lat: 41.0, from: 1869, to: STILL, rank: 1 }, // First Transcontinental
   { subject: 'railway', lon: 90.0, lat: 55.0, from: 1904, to: STILL, rank: 1 }, // Trans-Siberian
   // Flight
-  { subject: 'plane', lon: -30.0, lat: 50.0, from: 1927, to: STILL, rank: 1 }, // North Atlantic route
-  { subject: 'plane', lon: 140.5, lat: -20.7, from: 1922, to: STILL, rank: 2 }, // Qantas, Charleville to Cloncurry
-  { subject: 'plane', lon: 20.0, lat: 5.0, from: 1931, to: STILL, rank: 2 }, // Imperial Airways, Africa
+  { subject: 'plane', lon: -30.0, lat: 50.0, from: 1927, to: 1999, rank: 1 }, // North Atlantic route
+  { subject: 'plane', lon: 140.5, lat: -20.7, from: 1922, to: 1999, rank: 2 }, // Qantas, Charleville to Cloncurry
+  { subject: 'plane', lon: 20.0, lat: 5.0, from: 1931, to: 1999, rank: 2 }, // Imperial Airways, Africa
   // Cities
   { subject: 'skyscraper', lon: -73.99, lat: 40.75, from: 1931, to: STILL, rank: 1 }, // Empire State Building
-  { subject: 'skyscraper', lon: 55.27, lat: 25.2, from: 2010, to: STILL, rank: 1 }, // Burj Khalifa
+  { subject: 'burj_khalifa', lon: 55.27, lat: 25.2, from: 2010, to: STILL, rank: 1 }, // Burj Khalifa, Dubai
   { subject: 'skyscraper', lon: 121.5, lat: 31.24, from: 1994, to: STILL, rank: 2 }, // Pudong, Shanghai
   // Early modern (the Blaeu era, 1500-1799): sea set pieces of the atlases
   { subject: 'compass_rose', lon: -25.0, lat: 36.0, from: 1500, to: 1799, rank: 1, scale: 0.75 }, // North Atlantic, by the Azores
@@ -194,7 +208,7 @@ export const PLACEMENTS = [
   { subject: 'car', lon: 7.68, lat: 45.07, from: 1899, to: STILL, rank: 3 }, // Fiat, Turin
   { subject: 'car', lon: 10.79, lat: 52.42, from: 1938, to: STILL, rank: 3 }, // Volkswagen, Wolfsburg
   { subject: 'steamship', lon: 18.0, lat: 34.0, from: 1900, to: STILL, rank: 3 }, // Mediterranean
-  { subject: 'plane', lon: -3.0, lat: 47.0, from: 1919, to: STILL, rank: 3 }, // first airlines, London to Paris
+  { subject: 'plane', lon: -3.0, lat: 47.0, from: 1919, to: 1999, rank: 3 }, // first airlines, London to Paris
   // Russia and Central Asia
   { subject: 'forest', lon: 100.0, lat: 62.0, from: 1800, to: STILL, rank: 1 }, // Siberian taiga
   { subject: 'oil_derrick', lon: 49.9, lat: 40.4, from: 1871, to: STILL, rank: 1 }, // Baku
@@ -210,7 +224,7 @@ export const PLACEMENTS = [
   { subject: 'camel', lon: 44.0, lat: 21.0, from: 1900, to: STILL, rank: 3 }, // Arabia
   { subject: 'suez_canal', lon: 32.35, lat: 30.6, from: 1869, to: STILL, rank: 1 }, // Suez Canal
   { subject: 'railway', lon: 37.0, lat: 37.0, from: 1940, to: STILL, rank: 3 }, // Berlin-Baghdad railway (done 1940)
-  { subject: 'plane', lon: 60.0, lat: 22.0, from: 1929, to: STILL, rank: 2 }, // Imperial Airways and KLM to India
+  { subject: 'plane', lon: 60.0, lat: 22.0, from: 1929, to: 1999, rank: 2 }, // Imperial Airways and KLM to India
   // South Asia
   { subject: 'tea', lon: 93.0, lat: 26.6, from: 1839, to: STILL, rank: 1 }, // Assam
   { subject: 'tea', lon: 80.75, lat: 7.0, from: 1867, to: STILL, rank: 2 }, // Ceylon
@@ -234,7 +248,7 @@ export const PLACEMENTS = [
   { subject: 'oil_derrick', lon: 116.8, lat: -1.2, from: 1897, to: STILL, rank: 2 }, // Balikpapan, Borneo
   { subject: 'coffee', lon: 110.0, lat: -7.3, from: 1800, to: STILL, rank: 3 }, // Java
   { subject: 'steamship', lon: 150.0, lat: 30.0, from: 1900, to: STILL, rank: 3 }, // NYK liners, Japan to America
-  { subject: 'plane', lon: 175.0, lat: 15.0, from: 1935, to: STILL, rank: 2 }, // Pan Am China Clipper
+  { subject: 'plane', lon: 175.0, lat: 15.0, from: 1935, to: 1999, rank: 2 }, // Pan Am China Clipper
   // Africa
   { subject: 'forest', lon: 24.0, lat: 1.5, from: 1800, to: STILL, rank: 1 }, // Congo rainforest
   { subject: 'camel', lon: 5.0, lat: 23.0, from: 1800, to: STILL, rank: 1 }, // Saharan caravans
@@ -288,8 +302,8 @@ export const PLACEMENTS = [
   { subject: 'mine', lon: -68.9, lat: -22.3, from: 1915, to: STILL, rank: 2 }, // Chuquicamata copper
   { subject: 'mine', lon: -66.0, lat: -18.5, from: 1900, to: STILL, rank: 3 }, // Bolivian tin
   { subject: 'steamship', lon: -30.0, lat: -25.0, from: 1900, to: STILL, rank: 2 }, // South Atlantic, to Buenos Aires
-  { subject: 'plane', lon: -28.0, lat: 0.0, from: 1930, to: STILL, rank: 1 }, // Aeropostale, Dakar to Natal
-  { subject: 'plane', lon: -76.0, lat: -18.0, from: 1929, to: STILL, rank: 3 }, // Panagra, the west coast
+  { subject: 'plane', lon: -28.0, lat: 0.0, from: 1930, to: 1999, rank: 1 }, // Aeropostale, Dakar to Natal
+  { subject: 'plane', lon: -76.0, lat: -18.0, from: 1929, to: 1999, rank: 3 }, // Panagra, the west coast
   // Oceania and Antarctica
   { subject: 'kangaroo', lon: 123.5, lat: -25.0, from: 1800, to: STILL, rank: 1 }, // the Outback
   { subject: 'kangaroo', lon: 143.0, lat: -26.0, from: 1800, to: STILL, rank: 3 }, // Queensland
@@ -755,4 +769,50 @@ export const PLACEMENTS = [
   { subject: 'mine', lon: 169.4, lat: -45.1, from: 1861, to: 1870, rank: 3 }, // Otago gold rush
   { subject: 'wheat', lon: 138.6, lat: -34.0, from: 1850, to: 1899, rank: 2 }, // South Australian wheat
   { subject: 'railway', lon: 147.4, lat: -35.1, from: 1883, to: 1899, rank: 3 }, // Sydney and Melbourne
+  // Today (2000 on): gilt line art, few drawings. The shared rows above add Giza and the Suez and Panama canals.
+  { subject: 'pudong', lon: 121.5, lat: 31.24, from: 2015, to: STILL, rank: 1 }, // Pudong, Shanghai (Shanghai Tower 2015)
+  { subject: 'hydro_dam', lon: 111.0, lat: 30.82, from: 2006, to: STILL, rank: 1 }, // Three Gorges Dam
+  { subject: 'hydro_dam', lon: -54.59, lat: -25.41, from: 1984, to: STILL, rank: 1 }, // Itaipu Dam
+  { subject: 'hydro_dam', lon: 35.09, lat: 11.21, from: 2022, to: STILL, rank: 2 }, // Grand Ethiopian Renaissance Dam
+  { subject: 'launch_site', lon: 63.34, lat: 45.96, from: 1957, to: STILL, rank: 1 }, // Baikonur Cosmodrome
+  { subject: 'launch_site', lon: -80.6, lat: 28.5, from: 1958, to: STILL, rank: 1 }, // Cape Canaveral
+  { subject: 'launch_site', lon: -52.77, lat: 5.24, from: 1968, to: STILL, rank: 1 }, // Kourou, Guiana Space Centre
+  { subject: 'launch_site', lon: 80.23, lat: 13.72, from: 1979, to: STILL, rank: 3 }, // Sriharikota
+  { subject: 'great_wall', lon: 116.02, lat: 40.36, from: 1505, to: STILL, rank: 1 }, // Ming wall at Badaling
+  { subject: 'container_port', lon: 103.75, lat: 1.27, from: 1972, to: STILL, rank: 1 }, // Singapore
+  { subject: 'container_port', lon: 4.05, lat: 51.95, from: 1967, to: STILL, rank: 1 }, // Rotterdam
+  { subject: 'container_port', lon: 122.07, lat: 30.62, from: 2005, to: STILL, rank: 2 }, // Yangshan, Shanghai
+  { subject: 'container_port', lon: -118.22, lat: 33.75, from: 1962, to: STILL, rank: 2 }, // Los Angeles and Long Beach
+  { subject: 'container_port', lon: 31.03, lat: -29.87, from: 1977, to: STILL, rank: 2 }, // Durban
+  { subject: 'container_port', lon: -46.3, lat: -23.97, from: 1981, to: STILL, rank: 2 }, // Santos
+  { subject: 'container_port', lon: 144.91, lat: -37.84, from: 1969, to: STILL, rank: 2 }, // Melbourne
+  { subject: 'container_port', lon: -5.5, lat: 35.88, from: 2007, to: STILL, rank: 3 }, // Tanger Med
+  { subject: 'container_ship', lon: 85.0, lat: 3.0, from: 1968, to: STILL, rank: 2 }, // Indian Ocean, Asia to Europe
+  { subject: 'container_ship', lon: -160.0, lat: 38.0, from: 1968, to: STILL, rank: 2 }, // North Pacific
+  { subject: 'container_ship', lon: -40.0, lat: 42.0, from: 1966, to: STILL, rank: 2 }, // North Atlantic
+  { subject: 'offshore_wind', lon: 7.85, lat: 55.5, from: 2002, to: STILL, rank: 1 }, // Horns Rev, North Sea
+  { subject: 'offshore_wind', lon: -2.98, lat: 58.2, from: 2019, to: STILL, rank: 2 }, // Beatrice, Moray Firth
+  { subject: 'wind_farm', lon: -100.54, lat: 32.45, from: 2009, to: STILL, rank: 2 }, // Roscoe, Texas
+  { subject: 'wind_farm', lon: 97.0, lat: 40.5, from: 2010, to: STILL, rank: 3 }, // Jiuquan wind base, Gansu
+  { subject: 'solar_park', lon: -6.86, lat: 31.02, from: 2016, to: STILL, rank: 1 }, // Noor Ouarzazate, Morocco
+  { subject: 'solar_park', lon: 71.92, lat: 27.54, from: 2018, to: STILL, rank: 2 }, // Bhadla, Rajasthan
+  { subject: 'bullet_train', lon: 136.9, lat: 35.17, from: 1964, to: STILL, rank: 2 }, // Tokaido Shinkansen
+  { subject: 'bullet_train', lon: -4.5, lat: 38.7, from: 1992, to: STILL, rank: 2 }, // AVE Madrid-Seville
+  { subject: 'cable_bridge', lon: 12.84, lat: 55.57, from: 2000, to: STILL, rank: 2 }, // Oresund Bridge
+  { subject: 'cable_bridge', lon: 113.75, lat: 22.25, from: 2018, to: STILL, rank: 3 }, // Hong Kong-Zhuhai-Macau Bridge
+  { subject: 'radio_telescope', lon: 106.86, lat: 25.65, from: 2016, to: STILL, rank: 2 }, // FAST, Guizhou
+  { subject: 'radio_telescope', lon: -67.75, lat: -23.03, from: 2013, to: STILL, rank: 2 }, // ALMA, Atacama
+  { subject: 'radio_telescope', lon: 21.44, lat: -30.71, from: 2018, to: STILL, rank: 2 }, // MeerKAT, Karoo
+  { subject: 'radio_telescope', lon: 116.64, lat: -26.7, from: 2012, to: STILL, rank: 2 }, // ASKAP, Murchison
+  { subject: 'radio_telescope', lon: -66.75, lat: 18.34, from: 1963, to: 2020, rank: 3 }, // Arecibo (collapsed 2020)
+  { subject: 'research_station', lon: 166.67, lat: -77.85, from: 1956, to: STILL, rank: 1 }, // McMurdo Station
+  { subject: 'research_station', lon: 123.33, lat: -75.1, from: 2005, to: STILL, rank: 2 }, // Concordia Station
+  { subject: 'research_station', lon: -26.2, lat: -75.6, from: 2012, to: STILL, rank: 2 }, // Halley VI
+  { subject: 'research_station', lon: 11.93, lat: 78.92, from: 1968, to: STILL, rank: 2 }, // Ny-Alesund, Svalbard
+  { subject: 'rainforest', lon: -63.0, lat: -5.0, from: -2999, to: STILL, rank: 1 }, // Amazon
+  { subject: 'rainforest', lon: 23.0, lat: 0.5, from: -2999, to: STILL, rank: 1 }, // Congo Basin
+  { subject: 'rainforest', lon: 114.5, lat: 1.0, from: -2999, to: STILL, rank: 3 }, // Borneo
+  { subject: 'coral_reef', lon: 147.0, lat: -18.0, from: -2999, to: STILL, rank: 1 }, // Great Barrier Reef
+  { subject: 'coral_reef', lon: -87.8, lat: 17.3, from: -2999, to: STILL, rank: 2 }, // Mesoamerican Barrier Reef, Belize
+  { subject: 'opera_house', lon: 151.21, lat: -33.86, from: 1973, to: STILL, rank: 1 }, // Sydney Opera House
 ];
