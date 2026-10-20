@@ -336,6 +336,8 @@ If the API request fails, the panel keeps the data from step 1 and the link.
 
 The site looks like an old astronomer's atlas, but it stays modern and clean. The style can change later.
 
+The atlas Earth now wears a map style per era (Ptolemaic to Today) with historical borders and drawings; see the era-styles spec, `docs/superpowers/specs/2026-10-19-era-styles-design.md`. This section stays valid for the "Today" era and for the other globes.
+
 - **Space background:** very dark lapis blue-black, with a fine and quiet star field.
 - **Earth base map:** seas deep indigo, land warm umber, coasts and borders thin gilt lines, labels in Noto Sans Italic (OpenFreeMap provides no serif glyphs). The base map is quiet so that the markers are easy to see.
 - **Other bodies:** MapLibre raster paint properties reduce the saturation and add a warm tint, so the images match the Earth style.

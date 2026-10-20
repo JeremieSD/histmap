@@ -79,7 +79,8 @@ Each era style must work when the OpenFreeMap tiles do not load: the background 
 - The base data for land, sea, ice and rivers stays the OpenFreeMap vector tiles (modern coasts). The modern country borders and modern country labels are **not** shown in the era styles.
 - Modern city labels: hidden below zoom 6; above zoom 6 they show small, in the era ink colour (Claude's call: they help the user to find places when zoomed in, and markers already show labels from zoom 5).
 - Markers keep their group fill colours from `builder/groups.toml` (the colour-blind test stays; the builder does not change). On the light era styles, the marker stroke becomes the era's dark ink colour and 1.5 px wide (now 0.8 px), so a light fill (for example Settlements `#EDE3C8`) is still clear on cream land. The pass rule of the unit test (Claude's call): the ink stroke has a contrast of at least 3:1 against each era's land colour and sea colour. The fill colours have no minimum against the land.
-- Layer order, bottom to top: background/land → sea pattern → country fills (if any) → rivers → dashed start borders → solid end borders → drawings → country names → city labels → markers → selection ring → marker labels. Markers are always above the drawings and the names.
+- Layer order, bottom to top: background/land → sea pattern → country fills (if any) → rivers → dashed start borders → solid end borders → country names → city labels → drawings → markers → selection ring → marker labels. The drawings are above the names so that MapLibre places them first and the names move aside (`text-variable-anchor`); markers are always above the drawings and the names.
+- The drawings use `icon-pitch-alignment: map` (and `icon-rotation-alignment: map`): they lie on the globe surface, so that a drawing near the horizon stays on the globe.
 
 ## 3. Fonts
 
