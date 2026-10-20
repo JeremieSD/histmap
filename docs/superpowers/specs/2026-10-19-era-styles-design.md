@@ -4,6 +4,7 @@
 - Status: Final (on 2026-10-19 the user told Claude to continue without explicit approval; builder check done)
 - Changes: the Earth base map of the web site (`web/`). It adds a data script for borders. The builder (`builder/`) does not change.
 - Base spec: `2026-09-28-histmap-design.md` (sections 5.2 and 7 change for Earth).
+- Later spec: `2026-10-20-early-borders-and-city-names-design.md` changes the border data (Cliopatria merge, more snapshots), the city labels (era names from `cities.json`) and the layer order (city labels above drawings).
 
 ## 1. Aim
 

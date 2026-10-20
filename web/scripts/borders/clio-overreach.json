@@ -1,0 +1,29 @@
+{
+  "about": "Cliopatria polities whose polygons draw other sovereign states inside them (years astronomical, inclusive). Inside these polygons, historical-basemaps units with BORDERPRECISION 3 win (merge.mjs). Found by the overreach scan in README.md; add only clear cases.",
+  "rows": [
+    {
+      "name": "Union of Soviet Socialist Republics",
+      "from": 1945,
+      "to": 1990,
+      "why": "Polygons contain Poland (1945-1952), East Germany (1945-1990), Czechoslovakia (1945-1946, 1969-1990), Hungary, Romania and Bulgaria (1945-1946)."
+    },
+    {
+      "name": "United States of America",
+      "from": 1953,
+      "to": 1966,
+      "why": "Polygon 1946-1966 contains Japan and South Korea; both sovereign from 1952 at the latest."
+    },
+    {
+      "name": "Kingdom of Great Britain",
+      "from": 1972,
+      "to": 2023,
+      "why": "Polygon 1969-2023 contains Qatar, the United Arab Emirates (independent 1971) and Oman."
+    },
+    {
+      "name": "French Fifth Republic",
+      "from": 1977,
+      "to": 2023,
+      "why": "Polygon 1961-2023 contains Djibouti (independent 1977)."
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 Historical borders: historical-basemaps by A. Ourednik and contributors, GPL-3.0
 Source: https://github.com/aourednik/historical-basemaps (commit da7a4b735ecef70aebdc9c73e409d8a2500d50f3)
-Changed: coordinates rounded to 4 decimals, rings re-oriented, border lines and label points
-derived, country colour indexes added. The derived files are GPL-3.0 (see LICENSE-borders.txt).
+Historical borders also from Cliopatria (Seshat Global History Databank), CC BY 4.0
+Source: https://github.com/Seshat-Global-History-Databank/cliopatria (release v0.2.1, commit 5f433377139a6eeaeacbdc894b70f8805b72c8b5), licence https://creativecommons.org/licenses/by/4.0/
+Changed: Cliopatria polities replace historical-basemaps polygons where they are newer or more detailed;
+coordinates rounded to 4 decimals and snapped, rings re-oriented, border lines and label points derived,
+country colour indexes added. The derived files are GPL-3.0 (see LICENSE-borders.txt).
 Coast mask: Natural Earth 1:50m land and 1:10m lakes (public domain), nvkelso/natural-earth-vector commit 693f11422f4e08d2da4566b854dda53eb7c39fb3.

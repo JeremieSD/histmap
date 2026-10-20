@@ -14,6 +14,7 @@ import { PMTiles, Protocol } from 'pmtiles';
 import { baseStyle, fallbackStyle } from './basemap.js';
 import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
+import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { ERA_DEFS } from './era-styles/index.js';
@@ -90,10 +91,23 @@ async function start() {
 
   // Each setFilter reloads all tiles of the source, so filters change at most once per frame.
   const applyFilter = perFrame(() => {
-    const f = itemsFilter(state);
-    for (const id of [CIRCLE_LAYER, LABEL_LAYER]) if (map.getLayer(id)) map.setFilter(id, f);
+    if (map.getLayer(CIRCLE_LAYER)) map.setFilter(CIRCLE_LAYER, itemsFilter(state));
+    if (map.getLayer(LABEL_LAYER)) map.setFilter(LABEL_LAYER, labelFilter(shownEra));
     writeHash();
   });
+
+  // The city names are decoration: if cities.json fails, the era styles show no city labels and no
+  // message (spec 4.5); a failed load is tried again at the next settle.
+  let cities = []; // the loaded cities; empty until cities.json loads
+  let citiesYear = null; // the end year of the city names on the map (set at each settle)
+  let citiesNamed = ''; // the QIDs of the cities named in `citiesYear`, joined
+  let citiesPromise = null;
+  const loadCities = () => (citiesPromise ??= getJson('cities.json').then(parseCities, () => {
+    citiesPromise = null;
+    return [];
+  }));
+  /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
+  const labelFilter = (era) => (era ? withoutCityLabels(itemsFilter(state), cities, citiesYear) : itemsFilter(state));
 
   // pmtiles caches a failed header request, so an archive is added only after it loads.
   async function ensureArchive(url) {
@@ -118,7 +132,7 @@ async function start() {
     try {
       await ensureArchive(globe.url);
       const look = era ? ERA_DEFS[era].look : DARK_LOOK;
-      return { style: withItems(style, globe.url, groups, itemsFilter(state), look), era, message: null };
+      return { style: withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era)), era, message: null };
     } catch {
       return { style, era, message: `Markers for ${globe.name} are not available now.` };
     }
@@ -129,6 +143,8 @@ async function start() {
   let drawingsShown = null; // "era:ids" of the data in the drawings source
   let drawingsYear = null; // the end year of the `year` global state
   let drawingsGeneration = 0;
+  let citiesShown = null; // the names in the cities source, joined
+  let citiesGeneration = 0;
   /** Call after each setStyle: the border and drawing sources are empty again. */
   function styleChanged(era) {
     shownEra = era;
@@ -139,6 +155,8 @@ async function start() {
     drawingsShown = null;
     drawingsYear = null; // a new style has no global state
     drawingsGeneration++; // drop a drawing update that waits for the old style
+    citiesShown = null;
+    citiesGeneration++; // drop a city update that waits for the old style
   }
 
   let generation = 0;
@@ -197,6 +215,7 @@ async function start() {
     }
     syncBorders();
     syncDrawings();
+    syncCities();
   }
   const settleSoon = debounce(settle, 250);
 
@@ -262,6 +281,31 @@ async function start() {
     if (key === drawingsShown) return;
     map.getSource('drawings').setData(data);
     drawingsShown = key;
+  }
+
+  /** Shows the city names of the end year in the era style (spec 4.5). */
+  async function syncCities() {
+    const my = ++citiesGeneration;
+    if (!shownEra) return;
+    const loaded = await loadCities();
+    if (my !== citiesGeneration) return;
+    cities = loaded;
+    citiesYear = state.to;
+    // The marker labels of the cities named in the end year give way to the era names.
+    const named = namedQids(cities, citiesYear).join(',');
+    if (named !== citiesNamed) {
+      citiesNamed = named;
+      applyFilter();
+    }
+    const data = citiesFor(cities, citiesYear);
+    const key = data.features.map((f) => f.properties.name).join('|');
+    if (key === citiesShown) return;
+    while (my === citiesGeneration && !map.getSource('cities')) {
+      await new Promise((r) => map.once('styledata', r));
+    }
+    if (my !== citiesGeneration) return;
+    map.getSource('cities').setData(data);
+    citiesShown = key;
   }
 
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).

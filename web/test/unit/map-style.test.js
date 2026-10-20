@@ -91,6 +91,15 @@ describe('withItems', () => {
     expect(base.sources[SOURCE_ID]).toBeUndefined(); // input not changed
   });
 
+  it('gives the label layer its own filter when one is given', () => {
+    const filter = ['==', ['get', 'g'], 0];
+    const labels = ['all', filter, ['!=', ['get', 'qid'], 406]];
+    const s = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, filter, undefined, labels);
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.layers.find((l) => l.id === CIRCLE_LAYER).filter).toEqual(filter);
+    expect(s.layers.find((l) => l.id === LABEL_LAYER).filter).toEqual(labels);
+  });
+
   it('colours by group index', () => {
     expect(colorExpression(GROUPS)).toEqual(['match', ['get', 'g'], 0, '#E8DFC8', 1, '#E34234', '#888888']);
   });

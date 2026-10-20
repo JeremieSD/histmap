@@ -5,6 +5,7 @@ import {
   colourIndexes,
   labelPoints,
   landMask,
+  snapVertices,
   yearFromFile,
 } from '../../scripts/borders/lib.mjs';
 
@@ -40,9 +41,9 @@ describe('yearFromFile', () => {
 });
 
 describe('borderLines', () => {
-  const a = square(0, 0, { NAME: 'A', BORDERPRECISION: 3 });
-  const b = square(1, 0, { NAME: 'B', BORDERPRECISION: 2 });
-  const lone = square(10, 10, { NAME: 'C', BORDERPRECISION: 3 });
+  const a = square(0, 0, { name: 'A', p: 3 });
+  const b = square(1, 0, { name: 'B', p: 2 });
+  const lone = square(10, 10, { name: 'C', p: 3 });
 
   it('keeps only the shared edge when there is no land mask', () => {
     const lines = borderLines([a, b, lone]);
@@ -65,7 +66,7 @@ describe('borderLines', () => {
   it('does not draw the shore of a lake hole', () => {
     const outer = [[0, 0], [9, 0], [9, 9], [0, 9], [0, 0]];
     const lake = [[3, 3], [3, 6], [6, 6], [6, 3], [3, 3]];
-    const withLake = { type: 'Feature', properties: { NAME: 'L' }, geometry: { type: 'Polygon', coordinates: [outer, lake] } };
+    const withLake = { type: 'Feature', properties: { name: 'L' }, geometry: { type: 'Polygon', coordinates: [outer, lake] } };
     const lines = borderLines([withLake], inland());
     const xs = lines.flatMap((l) => l.geometry.coordinates.map((c) => c[0]));
     expect(xs.length).toBeGreaterThan(0);
@@ -73,8 +74,8 @@ describe('borderLines', () => {
   });
 
   it('does not draw a coast that two overlapping polygons share', () => {
-    const big = square(0, 0, { NAME: 'Big' }, 2);
-    const part = square(0, 0, { NAME: 'Part' });
+    const big = square(0, 0, { name: 'Big' }, 2);
+    const part = square(0, 0, { name: 'Part' });
     const coast = landMask({ type: 'FeatureCollection', features: [square(0, 0, {}, 2)] });
     // The two squares share the edges (0,0)-(1,0) and (0,0)-(0,1), in the same direction (overlap).
     const lines = borderLines([big, part], coast);
@@ -88,21 +89,50 @@ describe('borderLines', () => {
   });
 
   it('gives missing precision the value 1', () => {
-    const c = square(0, 0, { NAME: 'C' });
+    const c = square(0, 0, { name: 'C' });
     expect(borderLines([c, b])[0].properties.p).toBe(1);
   });
 
   it('merges joined segments into one line', () => {
     const ring = [[0, 1], [1, 1], [2, 1], [2, 2], [0, 2], [0, 1]];
-    const top = { type: 'Feature', properties: { NAME: 'T', BORDERPRECISION: 3 }, geometry: { type: 'Polygon', coordinates: [ring] } };
-    const left = square(0, 0, { NAME: 'L', BORDERPRECISION: 3 });
-    const right = square(1, 0, { NAME: 'R', BORDERPRECISION: 3 });
+    const top = { type: 'Feature', properties: { name: 'T', p: 3 }, geometry: { type: 'Polygon', coordinates: [ring] } };
+    const left = square(0, 0, { name: 'L', p: 3 });
+    const right = square(1, 0, { name: 'R', p: 3 });
     // Edges L|T, R|T along y=1 meet L|R at (1,1): three lines meet there, so 3 lines.
     expect(borderLines([top, left, right])).toHaveLength(3);
     // Two squares next to a 2-wide one: the y=1 edge (0..2) is one line.
-    const lines = borderLines([top, multi([left, right], { NAME: 'LR', BORDERPRECISION: 3 })]);
+    const lines = borderLines([top, multi([left, right], { name: 'LR', p: 3 })]);
     expect(lines).toHaveLength(1);
     expect(lines[0].geometry.coordinates).toHaveLength(3);
+  });
+});
+
+describe('snapVertices', () => {
+  const poly = (ring, name) => ({ type: 'Feature', properties: { name }, geometry: { type: 'Polygon', coordinates: [ring] } });
+  const length = (lines) =>
+    lines.reduce((s, l) => s + l.geometry.coordinates.slice(1).reduce((t, c, i) => t + Math.hypot(c[0] - l.geometry.coordinates[i][0], c[1] - l.geometry.coordinates[i][1]), 0), 0);
+
+  it('makes an edge with a vertex in its middle on one side only two-sided', () => {
+    const a = poly([[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]], 'A');
+    const b = poly([[1, 0], [2, 0], [2, 1], [1, 1], [1, 0.5], [1, 0]], 'B');
+    expect(borderLines([a, b])).toHaveLength(0); // no segment is shared
+    expect(length(borderLines(snapVertices([a, b])))).toBeCloseTo(1, 6);
+  });
+
+  it('snaps vertices that lie within the tolerance', () => {
+    const a = poly([[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]], 'A');
+    const b = poly([[1.0004, 0], [2, 0], [2, 1], [1.0004, 1], [1.0004, 0]], 'B');
+    expect(borderLines([a, b])).toHaveLength(0);
+    expect(length(borderLines(snapVertices([a, b])))).toBeCloseTo(1, 6);
+    // Farther apart than the tolerance: no change.
+    const c = poly([[1.01, 0], [2, 0], [2, 1], [1.01, 1], [1.01, 0]], 'C');
+    expect(borderLines(snapVertices([a, c]))).toHaveLength(0);
+  });
+
+  it('draws no line between polygons of the same name', () => {
+    const a = poly([[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]], 'A');
+    const a2 = poly([[1, 0], [2, 0], [2, 1], [1, 1], [1, 0]], 'A');
+    expect(borderLines([a, a2])).toHaveLength(0);
   });
 });
 
@@ -118,7 +148,7 @@ describe('labelPoints', () => {
   }
 
   it('puts the point inside the polygon', () => {
-    const l = { type: 'Feature', properties: { NAME: 'L', SUBJECTO: 'R' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 2], [2, 2], [2, 10], [0, 10], [0, 0]]] } };
+    const l = { type: 'Feature', properties: { name: 'L', ruler: 'R' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 2], [2, 2], [2, 10], [0, 10], [0, 0]]] } };
     const [pt] = labelPoints([l]);
     expect(inside(pt.geometry.coordinates, l.geometry.coordinates[0])).toBe(true);
     expect(pt.properties).toMatchObject({ k: 'label', name: 'L', ruler: 'R' });
@@ -128,14 +158,14 @@ describe('labelPoints', () => {
   it('puts the point inside a small concave polygon', () => {
     // A 0.5° wide hook; its bbox corner and centre lie outside it.
     const ring = [[0, 8], [0, 10], [10, 10], [10, 0], [8, 0], [8, 8], [0, 8]].map(([x, y]) => [8 + x / 20, 50 + y / 20]);
-    const l = { type: 'Feature', properties: { NAME: 'S' }, geometry: { type: 'Polygon', coordinates: [ring] } };
+    const l = { type: 'Feature', properties: { name: 'S' }, geometry: { type: 'Polygon', coordinates: [ring] } };
     const [pt] = labelPoints([l]);
     expect(inside(pt.geometry.coordinates, ring)).toBe(true);
   });
 
   it('gives one label per name, on the larger polygon', () => {
-    const small = square(0, 0, { NAME: 'X' });
-    const big = square(20, 20, { NAME: 'X' }, 5);
+    const small = square(0, 0, { name: 'X' });
+    const big = square(20, 20, { name: 'X' }, 5);
     const pts = labelPoints([small, big]);
     expect(pts).toHaveLength(1);
     const [x, y] = pts[0].geometry.coordinates;
@@ -144,15 +174,15 @@ describe('labelPoints', () => {
   });
 
   it('gives no label to unnamed polygons', () => {
-    expect(labelPoints([square(0, 0, { NAME: null }), square(2, 0, { NAME: '   ' })])).toHaveLength(0);
+    expect(labelPoints([square(0, 0, { name: null }), square(2, 0, { name: '   ' })])).toHaveLength(0);
   });
 });
 
 describe('colourIndexes', () => {
   const row = () => [
-    square(0, 0, { NAME: 'A', SUBJECTO: 'A' }, 3),
-    square(3, 0, { NAME: 'B', SUBJECTO: 'B' }, 3),
-    square(6, 0, { NAME: 'C', SUBJECTO: 'C' }, 3),
+    square(0, 0, { name: 'A', ruler: 'A' }, 3),
+    square(3, 0, { name: 'B', ruler: 'B' }, 3),
+    square(6, 0, { name: 'C', ruler: 'C' }, 3),
   ];
 
   it('gives touching rulers different indexes', () => {
@@ -176,8 +206,8 @@ describe('colourIndexes', () => {
 
 describe('buildSnapshot', () => {
   it('gives area, line and label features with rounded coordinates', () => {
-    const a = square(0.123456, 0, { NAME: 'A', SUBJECTO: 'Q', BORDERPRECISION: 3 });
-    const b = square(1.123456, 0, { NAME: 'B', SUBJECTO: 'B', BORDERPRECISION: 3 });
+    const a = square(0.123456, 0, { name: 'A', ruler: 'Q', p: 3 });
+    const b = square(1.123456, 0, { name: 'B', ruler: 'B', p: 3 });
     const fc = buildSnapshot({ type: 'FeatureCollection', features: [a, b] }, inland());
     const kinds = fc.features.map((f) => f.properties.k);
     expect(kinds.filter((k) => k === 'area')).toHaveLength(2);
@@ -189,13 +219,13 @@ describe('buildSnapshot', () => {
   });
 
   it('drops empty and broken geometries', () => {
-    const bad = { type: 'Feature', properties: { NAME: 'Z' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [1, 1], [0, 0]]] } };
-    const none = { type: 'Feature', properties: { NAME: 'N' }, geometry: null };
+    const bad = { type: 'Feature', properties: { name: 'Z' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [1, 1], [0, 0]]] } };
+    const none = { type: 'Feature', properties: { name: 'N' }, geometry: null };
     expect(buildSnapshot({ type: 'FeatureCollection', features: [bad, none] }).features).toEqual([]);
   });
 
   it('turns outer rings counter-clockwise', () => {
-    const cw = { type: 'Feature', properties: { NAME: 'W' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [0, 1], [1, 1], [1, 0], [0, 0]]] } };
+    const cw = { type: 'Feature', properties: { name: 'W' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [0, 1], [1, 1], [1, 0], [0, 0]]] } };
     const fc = buildSnapshot({ type: 'FeatureCollection', features: [cw] });
     const ring = fc.features.find((f) => f.properties.k === 'area').geometry.coordinates[0][0];
     let s = 0;

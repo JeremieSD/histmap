@@ -1,4 +1,4 @@
-// Historical border snapshots: turn one historical-basemaps world file into area, line and label features.
+// Historical border snapshots: turn merged border polygons (`merge.mjs`) into area, line and label features.
 import polylabel from 'polylabel';
 
 const EARTH_RADIUS_KM = 6371.0088;
@@ -41,7 +41,7 @@ function orient(ring, clockwise) {
 }
 
 /** The cleaned polygons of a feature (outer ring counter-clockwise, holes clockwise). */
-function polygonsOf(feature) {
+export function polygonsOf(feature) {
   const g = feature?.geometry;
   const raw = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : [];
   const polys = [];
@@ -55,12 +55,14 @@ function polygonsOf(feature) {
 }
 
 function precision(feature) {
-  const p = Number(feature.properties?.BORDERPRECISION);
+  const p = Number(feature.properties?.p);
   return p >= 1 ? p : 1;
 }
 
+const nameOf = (feature) => (feature.properties?.name?.trim() ? feature.properties.name : null);
+
 function rulerOf(feature) {
-  return feature.properties?.SUBJECTO || feature.properties?.NAME || null;
+  return feature.properties?.ruler || nameOf(feature);
 }
 
 /** All ring segments, by direction-free key: `{ a, b, fwd: Set<feature>, back: Set<feature>, hole }`. */
@@ -87,9 +89,73 @@ function segmentIndex(features) {
   return segs;
 }
 
-/** True if different polygons lie on the two sides of the segment. */
-function twoSided(s) {
-  for (const f of s.fwd) for (const g of s.back) if (f !== g) return true;
+/**
+ * Features whose rings share vertices where they run within `tol` degrees of each other: a vertex
+ * snaps to an earlier vertex within `tol`, and each segment takes the vertices that lie within `tol`
+ * of it. Thus neighbours from different sources (or cut edges) give two-sided segments.
+ */
+export function snapVertices(features, tol = 0.001) {
+  const CELL = Math.max(tol * 4, 0.01);
+  const cellKey = (x, y) => `${Math.floor(x / CELL)}:${Math.floor(y / CELL)}`;
+  const grid = new Map(); // cell -> representative vertices
+  const near = (p, visit) => {
+    const cx = Math.floor(p[0] / CELL);
+    const cy = Math.floor(p[1] / CELL);
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) for (const v of grid.get(`${cx + dx}:${cy + dy}`) ?? []) visit(v);
+  };
+  const snapPoint = (p) => {
+    let best = null;
+    let bestD = tol;
+    near(p, (v) => {
+      const d = Math.hypot(v[0] - p[0], v[1] - p[1]);
+      if (d <= bestD) [best, bestD] = [v, d];
+    });
+    if (best) return best;
+    const k = cellKey(p[0], p[1]);
+    if (!grid.has(k)) grid.set(k, []);
+    grid.get(k).push(p);
+    return p;
+  };
+  const snapped = features.map((f) => polygonsOf(f).map((poly) => poly.map((ring) => ring.map(snapPoint))));
+  const splitSegment = (a, b) => {
+    const ex = b[0] - a[0];
+    const ey = b[1] - a[1];
+    const len2 = ex * ex + ey * ey;
+    if (!len2) return [];
+    const found = new Map();
+    const n = Math.max(1, Math.ceil(Math.sqrt(len2) / (CELL / 2)));
+    const seen = new Set();
+    for (let t = 0; t <= n; t++) {
+      const k = cellKey(a[0] + (ex * t) / n, a[1] + (ey * t) / n);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      near([a[0] + (ex * t) / n, a[1] + (ey * t) / n], (v) => {
+        if (v === a || v === b || found.has(v)) return;
+        const s = ((v[0] - a[0]) * ex + (v[1] - a[1]) * ey) / len2;
+        if (s <= 0 || s >= 1) return;
+        if (Math.hypot(v[0] - a[0] - s * ex, v[1] - a[1] - s * ey) <= tol) found.set(v, s);
+      });
+    }
+    return [...found].sort((x, y) => x[1] - y[1]).map(([v]) => v);
+  };
+  return features.map((f, i) => {
+    const polys = [];
+    for (const poly of snapped[i]) {
+      const rings = poly.map((ring) => {
+        const out = [ring[0]];
+        for (let j = 0; j + 1 < ring.length; j++) out.push(...splitSegment(ring[j], ring[j + 1]), ring[j + 1]);
+        return cleanRing(out);
+      });
+      if (rings[0]) polys.push([rings[0], ...rings.slice(1).filter(Boolean)]);
+    }
+    return { ...f, geometry: { type: 'MultiPolygon', coordinates: polys } };
+  });
+}
+
+/** True if different polities lie on the two sides of the segment (polygons of one name are one polity). */
+function twoSided(s, features) {
+  const key = (i) => nameOf(features[i]) ?? i;
+  for (const f of s.fwd) for (const g of s.back) if (key(f) !== key(g)) return true;
   return false;
 }
 
@@ -143,14 +209,14 @@ const onEdgeOfWorld = (a, b) =>
  * Border lines: ring segments with different polygons on the two sides, plus (with a land `mask`)
  * one-sided outer-ring segments far inland, which border unclaimed land. Coasts and lake shores
  * (holes, Natural Earth lakes) are dropped.
- * Each line has `p` = the lowest BORDERPRECISION of its polygons (missing -> 1).
+ * Each line has `p` = the lowest precision `p` of its polygons (missing -> 1).
  */
 export function borderLines(features, mask = null) {
   const kept = [];
   for (const s of segmentIndex(features).values()) {
     const owners = new Set([...s.fwd, ...s.back]);
     let keep;
-    if (twoSided(s)) keep = true;
+    if (twoSided(s, features)) keep = true;
     else if (s.fwd.size && s.back.size) keep = false; // seam inside one polygon set
     else keep = !!mask && !s.hole && !onEdgeOfWorld(s.a, s.b) && mask.inland([(s.a[0] + s.b[0]) / 2, (s.a[1] + s.b[1]) / 2]);
     if (!keep) continue;
@@ -235,22 +301,26 @@ function ringAreaKm2(ring) {
   return Math.abs((s * EARTH_RADIUS_KM * EARTH_RADIUS_KM) / 2);
 }
 
-function polygonAreaKm2(poly) {
+/** Area of a polygon (outer ring and holes), km². */
+export function polygonAreaKm2(poly) {
   return Math.max(0, poly.reduce((s, ring, i) => s + (i ? -1 : 1) * ringAreaKm2(ring), 0));
 }
 
-/** One label point per NAME, on the pole of inaccessibility of its largest polygon; `area` = all its polygons, km². */
+/**
+ * One label point per name, on the pole of inaccessibility of its largest polygon; `area` = all its
+ * polygons, km²; `qid` from that polygon's feature, when known.
+ */
 export function labelPoints(features) {
   const byName = new Map();
   for (const f of features) {
-    const name = f.properties?.NAME;
-    if (!name?.trim()) continue;
+    const name = nameOf(f);
+    if (name === null) continue;
     let e = byName.get(name);
-    if (!e) byName.set(name, (e = { area: 0, best: null, bestArea: -1, ruler: null }));
+    if (!e) byName.set(name, (e = { area: 0, best: null, bestArea: -1, ruler: null, qid: null }));
     for (const poly of polygonsOf(f)) {
       const a = polygonAreaKm2(poly);
       e.area += a;
-      if (a > e.bestArea) Object.assign(e, { best: poly, bestArea: a, ruler: rulerOf(f) });
+      if (a > e.bestArea) Object.assign(e, { best: poly, bestArea: a, ruler: rulerOf(f), qid: f.properties.qid ?? null });
     }
   }
   const out = [];
@@ -263,7 +333,7 @@ export function labelPoints(features) {
     const [x, y] = polylabel(e.best, Math.min(0.5, size / 20));
     out.push({
       type: 'Feature',
-      properties: { k: 'label', name, ruler: e.ruler, area: Math.round(e.area) },
+      properties: { k: 'label', name, ruler: e.ruler, area: Math.round(e.area), ...(e.qid ? { qid: e.qid } : {}) },
       geometry: { type: 'Point', coordinates: [round(x), round(y)] },
     });
   }
@@ -277,7 +347,7 @@ function hash(s) {
   return h >>> 0;
 }
 
-/** Colour index 0..k-1 per ruler (SUBJECTO, else NAME); rulers that share a border segment differ where possible. */
+/** Colour index 0..k-1 per ruler (`ruler`, else `name`); rulers that share a border segment differ where possible. */
 export function colourIndexes(features, k = 7) {
   const area = new Map();
   const near = new Map();
@@ -313,10 +383,13 @@ export function colourIndexes(features, k = 7) {
   return out;
 }
 
-/** One snapshot FeatureCollection: `area` polygons, border `line`s and country `label`s (property `k`). */
+/**
+ * One snapshot FeatureCollection: `area` polygons, border `line`s and country `label`s (property `k`),
+ * from merged polygons with `name`, `ruler`, `qid` and precision `p`; vertices are snapped first.
+ */
 export function buildSnapshot(geojson, mask = null) {
   const features = [];
-  for (const f of geojson.features ?? []) {
+  for (const f of snapVertices(geojson.features ?? [])) {
     const polys = polygonsOf(f);
     if (polys.length) features.push({ type: 'Feature', properties: f.properties ?? {}, geometry: { type: 'MultiPolygon', coordinates: polys } });
   }
@@ -325,7 +398,13 @@ export function buildSnapshot(geojson, mask = null) {
     const ruler = rulerOf(f);
     return {
       type: 'Feature',
-      properties: { k: 'area', name: f.properties.NAME ?? null, ruler, c: ruler === null ? null : colours.get(ruler) },
+      properties: {
+        k: 'area',
+        name: f.properties.name ?? null,
+        ruler,
+        c: ruler === null ? null : colours.get(ruler),
+        ...(f.properties.qid ? { qid: f.properties.qid } : {}),
+      },
       geometry: f.geometry,
     };
   });

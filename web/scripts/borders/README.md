@@ -5,28 +5,164 @@ Border snapshots for the era map styles, from
 (GPL-3.0, pinned commit in `build.mjs`). The coast mask is Natural Earth 1:50m land and 1:10m lakes
 (public domain, pinned commit in `build.mjs`). `files.json` has the sha256 of each downloaded file.
 
+Second source: [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (Seshat Global
+History Databank, CC BY 4.0), `cliopatria.geojson.zip` of release v0.2.1 (pinned commit in `build.mjs`;
+the polities-only GeoJSON, read from the zip by `cliopatria.mjs`). Each record is valid for an inclusive
+range of years; the years are made astronomical like the rest of the site (-N -> 1 - N, year 0 stays 0).
+Composite rows (names in parentheses such as "(British Empire)", or a `Components` list) are not drawn;
+they and `MemberOf` give the ruler of a polity (`rulerOf`). Alliances (`Type` RELATION) give no ruler.
+
 ```bash
 cd web
-npm run borders -- --out public/data --cache ../../histmap-borders-cache          # all 54 snapshots
+npm run borders -- --out public/data --cache ../../histmap-borders-cache          # all snapshots
 node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
 ```
 
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
-is downloaded again only when it is missing or its checksum is wrong.
+is downloaded again only when it is missing or its checksum is wrong. The build writes into
+`<out>/borders.new/` and replaces `<out>/borders/` only when all snapshots are written and inside the
+size budget (each file at most 3 MB, all files at most 400 MB); else it stops with an error and the old
+set stays.
+
+## Merge (`merge.mjs`)
+
+For a snapshot year Y the base is the historical-basemaps snapshot of the latest year at or before Y.
+Each Cliopatria polity valid in Y replaces the historical-basemaps polygons under it (they are cut with
+`polygon-clipping`), unless the **detail test** keeps historical-basemaps there: 3 or more named
+historical-basemaps units have 20 % or more of their area inside the polity **and** the
+historical-basemaps snapshot is at most 50 years older than Y (`DETAIL`). Historical-basemaps also stays
+when the snapshot is older but the next snapshot comes at most 100 years after it and passes the detail
+test too: so over a gap of 100 years the source does not change at the 51st year and back at the next
+snapshot (review fix: before, 17 snapshots at hb age 51-75 lost and regained 61 names). And when Y
+is nearer to the next snapshot than to the base snapshot and the polity still has a record after the
+next snapshot, it must pass the detail test against the next snapshot too, else Cliopatria wins: the detail of the base snapshot is then out of date (review
+fix round 3: in 1865 the Italian states of 1815 hid the Kingdom of Italy). Thus the source changes at
+most once between two snapshots.
+
+**One polity across the cut** (review fix): what the cut leaves of a historical-basemaps unit that lies
+50 % or more inside one replacing polity (`MOSTLY_INSIDE`) joins that polity, so the two sources do not
+give two names, two colours and a line inside one state ("Rome" / "Roman Republic", "Croatia" /
+"Kingdom of Croatia", "Persia" / "Qajar Dynasty"). Cut pieces below 500 km² (`SLIVER_KM2`) join the
+replacing polity that shares the most vertices with them (2 or more), else they are dropped; polygons
+that the cut does not touch stay, however small. Composite rows are not drawn. Lines of Cliopatria polygons have `p` = 2. Records that reach the last year of
+Cliopatria (2024) stay valid after it.
+
+**Overreaching polities** (`clio-overreach.json`, review fix round 3): some Cliopatria polygons draw
+other sovereign states inside the polity, for example Czechoslovakia inside "Union of Soviet Socialist
+Republics" in 1969-1990. Only for the rows of this table (name and years), historical-basemaps units
+with `BORDERPRECISION` 3 win inside the polygon: they stay whole and are cut out of it (pieces below
+500 km² that are left are dropped), and what is left of a polity that is 50 % or more one such unit
+(islands, coasts) joins that unit: it takes the unit's name and ruler but keeps the polity's `qid`, which
+gives the city names their language (cleanup batch). Everywhere else Cliopatria keeps its yearly changes (for example the
+Kingdom of Italy from 1861 and the German Empire from 1871 over the states of the 1815 snapshot).
+A first, general rule ("precision 3 wins from 1815") was removed: it hid all Cliopatria changes after
+1815 (Cliopatria features in the 64 snapshots from 1815: 6,796 without a rule, 606 with the general
+rule, 6,871 with the table and the nearer-snapshot rule).
+
+Rows (verdicts from the scan below):
+
+| Polity | Years | Why |
+|---|---|---|
+| Union of Soviet Socialist Republics | 1945-1990 | contains Poland (1945-52), East Germany (1945-90), Czechoslovakia (1945-46, 1969-90), Hungary, Romania, Bulgaria (1945-46) |
+| United States of America | 1953-1966 | contains Japan and South Korea |
+| Kingdom of Great Britain | 1972-2023 | contains Qatar, the United Arab Emirates and Oman |
+| French Fifth Republic | 1977-2023 | contains Djibouti |
+
+Scan (once, 2026-10-20; scratch script): Cliopatria polities whose polygon contains 50 % or more of a
+sovereign historical-basemaps precision-3 unit (no `SUBJECTO` other than itself, name not part of the
+polity's name) that is less than half of the polity, in years with a historical-basemaps snapshot at
+most 10 years old: 840 (record, snapshot) pairs. Top candidates and verdicts:
+
+| Candidate | Verdict |
+|---|---|
+| British Africa, British Colonial Empire, French Africa, German Africa, New France, Portuguese, Dutch and other colonial records (most of the 840) | not added: colonies and protectorates are part of the empire; historical-basemaps draws them as separate units |
+| Union of Soviet Socialist Republics 1945-1990 (Warsaw, East Berlin, Prague inside) | added |
+| United States of America 1946-1966 (Tokyo, Seoul inside) | added from 1953 (Japan occupied until 1952: not clear before) |
+| Kingdom of Great Britain 1940-2023 (Doha, Muscat, Kuwait, Aden inside) | added from 1972; earlier these were British protectorates or colonies |
+| French Fifth Republic 1958-2023 (Djibouti inside) | added from 1977 (independence); 1960 record with the new African states: one year, not added |
+| Nazi Germany 1940-1944, Austria-Hungary 1917-1918, Empire of Japan 1945, United States of America 1941-1945 (Iceland, Greenland) | not added: wartime occupation, which Cliopatria may fairly draw as rule |
+| Union of Soviet Socialist Republics 1940-1941, 1947-1948 (Estonia, Latvia, Lithuania) | not added: annexed in 1940 |
+| First French Empire 1805-1810, Kingdom of Westphalia, Kingdom of Prussia 1806, Habsburg Monarchy, Holy Roman Empire Minor States, German Confederation | not added: annexations, or blobs that the detail test handles |
+| Russian Empire 1914-1917 (Finland, Georgia, Armenia, Azerbaijan) | not added: part of the empire |
+| Durrani Empire 1772-1810 (Sind, Multan, Lahore) | not added: tributaries of the time |
+
+**Snapshot years** (`snapshotYears`): all historical-basemaps years, plus the years in which a
+Cliopatria record (composites with members too; not alliances) starts or ends. From 1800 every such
+year has its own snapshot (review fix round 4: before, the 5-year step showed the German Empire only
+from 1875). Before 1800 there is at most one per step: 100 years before -1000, 50 years from -1000, 25
+from 0, 10 from 1500 (`STEPS`; bins are multiples of the step). A bin takes its last change year, which
+shows all changes of the bin; a bin with a historical-basemaps year takes that year, plus the last
+change when it comes after it. Measured before 1800 (merged names, A-B-A drop-outs): first change of
+a bin 135 snapshots / 131 names, last change 161 snapshots / 119 names, so the last change is used
+(`pick` = 'first' is still available).
+
+**Vertex snapping** (`snapVertices` in `lib.mjs`, before the lines): a vertex snaps to an earlier
+vertex within 0.001°, and each segment takes the vertices within 0.001° of it. Cliopatria neighbours and
+cut edges then share their segments, so the cut edge is a two-sided border (and has no line when the
+same name is on both sides). Measured on the merged polygons of 1800, -500 and 1000: the one-sided
+inland Cliopatria segments (drawn as borders against unclaimed land) fell from 173°, 44° and 150° of
+length to 37°, 2° and 26°; of those that were left, 0–7 % lie within 0.001° of another boundary.
+0.01° gave almost the same result (36°, 2°, 23°), so 0.001° stays.
+
+**Measurement** (2026-10-20, Cliopatria v0.2.1; polities = distinct names; area = all polygons of the
+source, million km²; "before" = historical-basemaps alone, as in Plan D). The merged map never has fewer
+polities than before (after the review fixes, units that join a polity no longer count twice; the
+first measurement gave for example 631 in 1800 and 221 in 1950). No threshold was changed: the detail test keeps historical-basemaps where it has
+more detail and is recent (for example the 14 small Cliopatria records of 1800 and 1950), and early years
+gain the Cliopatria polities of Egypt, Mesopotamia, the Levant, the Indus and China.
+
+| Year | hb snapshot | Before: polities / area | After, hb: polities / area | After, Cliopatria: polities / area | After: all polities | Cliopatria valid / kept out by the detail test |
+|---|---|---|---|---|---|---|
+| -2500 | -2999 | 25 / 144.7 | 25 / 144.5 | 3 / 0.2 | 27 | 3 / 0 |
+| -1000 | -999 | 69 / 144.9 | 66 / 143.2 | 11 / 1.8 | 74 | 11 / 0 |
+| -500 | -499 | 74 / 144.9 | 69 / 136.1 | 44 / 9.1 | 112 | 45 / 1 |
+| -200 | -199 | 86 / 144.6 | 78 / 137.7 | 33 / 7.0 | 108 | 39 / 6 |
+| 500 | 500 | 87 / 144.8 | 64 / 129.0 | 48 / 16.0 | 109 | 54 / 6 |
+| 1000 | 1000 | 129 / 145.1 | 92 / 118.8 | 118 / 26.7 | 207 | 126 / 8 |
+| 1500 | 1500 | 139 / 144.8 | 98 / 106.4 | 123 / 39.1 | 217 | 130 / 7 |
+| 1800 | 1800 | 546 / 145.5 | 497 / 111.6 | 107 / 34.7 | 602 | 123 / 16 |
+| 1950 | 1945 | 183 / 144.9 | 108 / 81.1 | 76 / 66.2 | 184 | 92 / 16 |
+
+Years in the table are historical (-500 = 500 BCE = astronomical -499). "After: all polities" counts a
+name once when both sources have it.
+
+Spellings of one polity that differ only in dashes or case (for example "Polish–Lithuanian
+Commonwealth" in historical-basemaps) take the Cliopatria name. Other differences are handled by
+geometry (a unit mostly inside a polity joins it, see above).
+
+**Flicker check** (A-B-A: a name in snapshots i - 1 and i + 1 but not in i): over the 202 snapshots of
+that build, 226 names in 102 snapshots before the review fixes, 164 names in 79 snapshots after; over
+all 264 snapshots of the final full build (area names of `public/data/borders`, 2026-10-20), 155 names
+in 80 snapshots. Cliopatria alone
+gives 109 such names (gaps between its records, for example Gordyene, Adiabene and Osroene in 125) and
+historical-basemaps alone 17. The rest come with a change of Cliopatria records (for example "France"
+in 1870, when the Second French Empire ends and the detail test of the next polity differs).
+The detail test gives one answer per polity name and historical-basemaps interval (any record of the
+name in the interval passes), so a new record of the same polity does not change the source.
+
+**Full build** (2026-10-20, after review fix round 4): 264 snapshots (103 from 1800), 298.8 MB, about 25 minutes. All files are at most 2.5 MB
+except `1492.geojson` (4.9 MB; it was 4.2 MB before Cliopatria) and `1497.geojson` (4.8 MB, on the same historical-basemaps snapshot): world_1492 alone has about 1,900
+units, and neither 2-decimal coordinates nor Douglas–Peucker at 0.02° bring it under 3 MB, so the
+build warns for files above 3 MB and stops only above the 400 MB total.
 
 Output in `<out>/borders/`: `<year>.geojson` (astronomical year: `world_bc1000` is `-999`),
-`index.json` (`[{ year, file }]`, ascending), `LICENSE-borders.txt` (GPL-3.0) and `SOURCE.txt`.
+`index.json` (`[{ year, file }]`, ascending), `LICENSE-borders.txt` (GPL-3.0) and `SOURCE.txt` (both
+sources; the derived files are GPL-3.0, which the CC BY 4.0 of Cliopatria allows).
 Each snapshot is one FeatureCollection; property `k` gives the kind:
 
-- `area`: the polygons, with `name`, `ruler` (`SUBJECTO`, else `NAME`) and `c` (colour index 0–6;
-  neighbouring rulers differ where possible; `null` for unnamed land).
-- `line`: border lines with `p` (lowest `BORDERPRECISION` of the polygons, 1–3).
-  A ring segment is a border when different polygons lie on its two sides. A segment with a polygon
-  on one side only is a border against unclaimed land when it is on land and more than 0.3° from
-  any coast or lake shore, and it is not a hole of its polygon; else it is coast and is dropped.
-- `label`: one point per `NAME` (pole of inaccessibility of its largest polygon), with `name`, `ruler`
-  and `area` (km², all polygons of the name).
+- `area`: the polygons, with `name`, `ruler` (historical-basemaps: `SUBJECTO`, else `NAME`; Cliopatria:
+  `rulerOf`), `c` (colour index 0–6; neighbouring rulers differ where possible; `null` for unnamed
+  land) and `qid` (Wikidata QID of a Cliopatria polity; absent when not known).
+- `line`: border lines with `p` (lowest precision of the polygons, 1–3: `BORDERPRECISION` of
+  historical-basemaps, 2 for Cliopatria).
+  A ring segment is a border when polygons of different names (or unnamed polygons) lie on its two
+  sides. A segment with a polygon on one side only is a border against unclaimed land when it is on
+  land and more than 0.3° from any coast or lake shore, and it is not a hole of its polygon; else it is
+  coast and is dropped.
+- `label`: one point per name (pole of inaccessibility of its largest polygon), with `name`, `ruler`,
+  `area` (km², all polygons of the name) and `qid` (from the largest polygon, when known).
 
 `--bbox w,s,e,n` keeps only the features whose bounding box touches the box (for the sample).
+`--years` builds only the given years (any years from the first historical-basemaps snapshot).
 The full output goes to `web/public/data/borders/` (not in git) and later to the data host.

@@ -10,7 +10,7 @@ import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from 
 import { TOKENS } from '../../src/tokens.js';
 
 const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf' };
-const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'country-names', 'city-labels', 'drawings'];
+const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'country-names', 'drawings', 'city-labels'];
 const FONTSTACKS = [
   'EB Garamond Regular',
   'EB Garamond Italic',
@@ -51,9 +51,9 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('has the sources and the layers in the common order', () => {
     expect(Object.keys(s.sources).sort()).toEqual(
-      ['borders-end', 'borders-start', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
+      ['borders-end', 'borders-start', 'cities', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
     );
-    for (const src of ['borders-start', 'borders-end', 'drawings']) {
+    for (const src of ['borders-start', 'borders-end', 'cities', 'drawings']) {
       expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     }
     const expected = ORDER.filter((l) => l !== 'fills' || def.palette.fills);
@@ -76,17 +76,36 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
     expect(s.layers.find((l) => l.id === 'country-names').layout['text-font']).toEqual([def.fonts.names]);
   });
 
-  it('places the drawings before the names, which move aside', () => {
+  it('places the city names first, then the drawings, then the country names, which move aside', () => {
     const names = s.layers.find((l) => l.id === 'country-names');
     expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('country-names'));
-    expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('city-labels'));
+    expect(ids.indexOf('city-labels')).toBeGreaterThan(ids.indexOf('drawings'));
     expect(names.layout['text-variable-anchor']).toContain('center');
     expect(names.layout['text-variable-anchor'].length).toBeGreaterThan(1);
     expect(names.layout['text-radial-offset']).toBeGreaterThan(0);
   });
 
-  it('shows modern city labels from zoom 6 only', () => {
-    expect(s.layers.find((l) => l.id === 'city-labels').minzoom).toBe(6);
+  it('shows the era city names from the cities source, by rank (rank 1 from zoom 2 to rank 4 from 6)', () => {
+    const c = s.layers.find((l) => l.id === 'city-labels');
+    expect(c.source).toBe('cities');
+    expect(c['source-layer']).toBeUndefined();
+    expect(c.minzoom).toBeUndefined();
+    expect(c.filter).toEqual([
+      'step', ['zoom'], false,
+      2, ['<=', ['get', 'rank'], 1],
+      3.5, ['<=', ['get', 'rank'], 2],
+      5, ['<=', ['get', 'rank'], 3],
+      6, true,
+    ]);
+    expect(c.layout['text-field']).toEqual(['get', 'name']);
+    expect(c.layout['text-font']).toEqual([def.fonts.cities]);
+    expect(c.layout['symbol-sort-key']).toEqual(['get', 'rank']);
+    expect(c.layout['text-variable-anchor'].length).toBeGreaterThan(1); // a name moves aside for a marker label
+    expect(c.paint['text-color']).toBe(def.palette.ink);
+  });
+
+  it('takes no city labels from the OpenFreeMap place layer', () => {
+    for (const l of s.layers) expect(l['source-layer'], l.id).not.toBe('place');
   });
 
   it('draws the drawings by rank, without overlap, rank 2 from zoom 2 and rank 3 from zoom 4', () => {

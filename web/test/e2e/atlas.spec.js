@@ -87,7 +87,7 @@ test('About lists every data source', async ({ page }) => {
   await open(page);
   await page.locator('#about summary').click();
   const text = await page.locator('#about').innerText();
-  for (const source of ['Wikidata', 'Wikipedia', 'OpenStreetMap', 'OpenFreeMap', 'USGS Astrogeology', 'NASA']) {
+  for (const source of ['Wikidata', 'Wikipedia', 'OpenStreetMap', 'OpenFreeMap', 'USGS Astrogeology', 'NASA', 'historical-basemaps', 'Cliopatria', 'Pleiades']) {
     expect(text).toContain(source);
   }
 });

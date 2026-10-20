@@ -1,13 +1,14 @@
 // Era style builder (era-styles spec 2.2): one MapLibre style from a small era definition.
 // Layer order, bottom to top: background, sea, fills, rivers, borders-start, borders-end,
-// country-names, city-labels, drawings; the markers go on top (items-layer.js). The drawings are
-// above the names so that they are placed first; the names move aside (text-variable-anchor).
+// country-names, drawings, city-labels; the markers go on top (items-layer.js). Higher layers are
+// placed first: the city names, then the drawings, then the country names, which move aside
+// (text-variable-anchor).
+import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
 import { SKY } from '../tokens.js';
 
 const OMT = 'openmaptiles';
 const EMPTY = { type: 'FeatureCollection', features: [] };
-const cityName = ['coalesce', ['get', 'name:en'], ['get', 'name']];
 const isKind = (k) => ['==', ['get', 'k'], k];
 
 /** Border line width: minor lines (`p == 1`) are 0.7 times as wide. */
@@ -23,7 +24,20 @@ const DRAWING_RANKS = ['step', ['zoom'], ['<=', ['get', 'rank'], 1], 2, ['<=', [
 /** Drawing size: a 64-unit motif is about 32 px at zoom 0, 44 px at zoom 1 and 64 px from zoom 4, times its `scale`. */
 const scaled = (k) => ['*', k, ['get', 'scale']];
 const DRAWING_SIZE = ['interpolate', ['linear'], ['zoom'], 0, scaled(0.5), 1, scaled(0.68), 4, scaled(1)];
-/** Country names move aside when a drawing (placed first) takes their place. */
+/**
+ * City label ranks by zoom (city-names spec 4.5): rank 1 from zoom 2, 2 from 3.5, 3 from 5, 4 from 6.
+ * A filter sees the whole zoom of its tile, so a step at 6.5 showed rank 4 only from zoom 7.
+ */
+const CITY_RANKS = [
+  'step', ['zoom'], false,
+  2, ['<=', ['get', 'rank'], 1],
+  3.5, ['<=', ['get', 'rank'], 2],
+  5, ['<=', ['get', 'rank'], 3],
+  ALL_CITY_RANKS_ZOOM, true,
+];
+/** City names go below their place first, else above or to a side. */
+const CITY_ANCHORS = ['top', 'bottom', 'left', 'right'];
+/** Country names move aside when a city name or drawing (placed first) takes their place. */
 const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
 
 /**
@@ -97,12 +111,6 @@ export function buildEraStyle(def, ctx) {
       },
     },
     {
-      id: 'city-labels', type: 'symbol', source: OMT, 'source-layer': 'place', minzoom: 6,
-      filter: ['==', ['get', 'class'], 'city'],
-      layout: { 'text-field': cityName, 'text-font': [def.fonts.cities], 'text-size': 10 },
-      paint: { 'text-color': p.ink, 'text-halo-color': p.land, 'text-halo-width': 1 },
-    },
-    {
       id: 'drawings', type: 'symbol', source: 'drawings', filter: DRAWING_RANKS,
       layout: {
         'icon-image': ['get', 'icon'],
@@ -113,6 +121,16 @@ export function buildEraStyle(def, ctx) {
         'icon-pitch-alignment': 'map',
         'icon-rotation-alignment': 'map',
       },
+    },
+    {
+      // The era names of cities.json (main.js fills the source for the end year); the larger cities are placed first.
+      id: 'city-labels', type: 'symbol', source: 'cities', filter: CITY_RANKS,
+      layout: {
+        'text-field': ['get', 'name'], 'text-font': [def.fonts.cities], 'text-size': 10, 'symbol-sort-key': ['get', 'rank'],
+        // Beside the place (a marker is often on it); the name moves to another side when a marker label is there.
+        'text-variable-anchor': CITY_ANCHORS, 'text-radial-offset': 0.7,
+      },
+      paint: { 'text-color': p.ink, 'text-halo-color': p.land, 'text-halo-width': 1 },
     },
   ];
   const layers = insertExtras(base, def.extraLayers?.(ctx) ?? []);
@@ -125,6 +143,7 @@ export function buildEraStyle(def, ctx) {
       [OMT]: { ...OPENMAPTILES },
       'borders-start': { type: 'geojson', data: EMPTY },
       'borders-end': { type: 'geojson', data: EMPTY },
+      cities: { type: 'geojson', data: EMPTY },
       drawings: { type: 'geojson', data: EMPTY },
       ...(def.extraSources?.(ctx) ?? {}),
     },

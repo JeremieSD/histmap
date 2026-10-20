@@ -1,0 +1,5 @@
+City names (cities.json): Wikidata, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://www.wikidata.org (labels, P17, P37, P2936, P1584 and the items of items.parquet)
+City names also from Pleiades (https://pleiades.stoa.org), CC BY 3.0, licence https://creativecommons.org/licenses/by/3.0/
+Source: https://github.com/isawnyu/pleiades.datasets (commit 66309de6f9810ecd7c15bdec35ee8c122704cfde), files data/gis/names.csv and data/gis/places.csv
+Changed: romanized (plain Latin letters), merged into year ranges.

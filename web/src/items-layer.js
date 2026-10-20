@@ -18,8 +18,11 @@ export function colorExpression(groups) {
   return e;
 }
 
-/** `style` plus the marker source and layers on top; `look` sets the stroke and label colours (and `ring`, default gilt). */
-export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
+/**
+ * `style` plus the marker source and layers on top; `look` sets the stroke and label colours (and `ring`,
+ * default gilt); `labelFilter` (default `filter`) is the filter of the marker labels.
+ */
+export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, labelFilter = filter) {
   const circles = {
     id: CIRCLE_LAYER,
     type: 'circle',
@@ -44,7 +47,7 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK) {
     source: SOURCE_ID,
     'source-layer': 'items',
     minzoom: 5,
-    filter,
+    filter: labelFilter,
     layout: {
       'text-field': ['coalesce', ['get', 'label'], ['get', 'title']],
       'text-font': ['Noto Sans Italic'],

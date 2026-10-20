@@ -242,6 +242,111 @@ test('the Pictorial era shows drawings that take no clicks', async ({ page }) =>
   expect(missing).toEqual([]);
 });
 
+/** The names of the rendered city labels. */
+const cityLabels = (page) => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['city-labels'] })
+  .map((f) => f.properties.name).sort());
+
+test('the Early modern era shows the city names of the cities source, not the OpenFreeMap places', async ({ page }) => {
+  await open(page, '#lat=45&lon=15&z=3&y=1500,1700');
+  await expect.poll(() => era(page)).toBe('blaeu');
+  const layer = await page.evaluate(() => window.histmap.map.getStyle().layers.find((l) => l.id === 'city-labels'));
+  expect(layer.source).toBe('cities');
+  const sources = await page.evaluate(() => window.histmap.map.getStyle().layers.map((l) => l['source-layer']));
+  expect(sources).not.toContain('place');
+  await expect.poll(() => cityLabels(page)).toContain('Roma');
+  const names = await page.evaluate(async () => (await window.histmap.map.getSource('cities').getData()).features.map((f) => f.properties.name));
+  for (const n of await cityLabels(page)) expect(names).toContain(n);
+});
+
+test('a range change renames a city: Constantinople in 1400, Kostantiniyye in 1700', async ({ page }) => {
+  await open(page, '#lat=41&lon=29&z=4&y=1300,1400');
+  await expect.poll(() => cityLabels(page)).toContain('Constantinople');
+  await setPositions(page, 650, 700); // 1600-1700: the Blaeu style replaces the Mappa style
+  await expect.poll(() => cityLabels(page)).toContain('Kostantiniyye');
+  expect(await cityLabels(page)).not.toContain('Constantinople');
+});
+
+test('the city names follow the end year of the range', async ({ page }) => {
+  await open(page, '#lat=41&lon=29&z=4&y=1400,1500'); // starts before 1453, ends after it
+  await expect.poll(() => cityLabels(page)).toContain('Kostantiniyye');
+  expect(await cityLabels(page)).not.toContain('Constantinople');
+});
+
+test('the marker labels of cities give way to the era names; the markers stay', async ({ page }) => {
+  // The sample tiles have no city items, so this checks the layer filters (cities.test.js checks the expression).
+  await open(page, '#lat=48&lon=10&z=5&y=1500,1700');
+  const filters = () => page.evaluate(() => {
+    const { map } = window.histmap;
+    return { circles: JSON.stringify(map.getFilter('items-circles')), labels: JSON.stringify(map.getFilter('items-labels')) };
+  });
+  /** True when the filter (JSON) has a `match` on `qid` that lists Istanbul (Q406). */
+  const hidesIstanbul = (json) => {
+    const has = (e) => Array.isArray(e) && ((e[0] === 'match' && Array.isArray(e[2]) && e[2].includes(406)) || e.some(has));
+    return has(JSON.parse(json));
+  };
+  await expect.poll(async () => hidesIstanbul((await filters()).labels)).toBe(true);
+  expect(hidesIstanbul((await filters()).circles)).toBe(false);
+  // A filter change (a group off) keeps the rule.
+  const before = (await filters()).circles;
+  await page.locator('#groups input').first().click();
+  await expect.poll(async () => (await filters()).circles).not.toBe(before);
+  expect(hidesIstanbul((await filters()).labels)).toBe(true);
+  // No era style, no era names: the Moon keeps all marker labels.
+  await page.selectOption('#globe', 'moon');
+  await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getSource('basemap'));
+  expect(hidesIstanbul((await filters()).labels)).toBe(false);
+});
+
+test('a city without an era name in the end year keeps its marker label', async ({ page }) => {
+  // Istanbul (Q406) has no name before 667 BCE: its marker label stays; Byzantion from then.
+  const labels = () => page.evaluate(() => JSON.parse(JSON.stringify(window.histmap.map.getFilter('items-labels'))));
+  const listed = (e, qid) => Array.isArray(e) && ((e[0] === 'match' && Array.isArray(e[2]) && e[2].includes(qid)) || e.some((x) => listed(x, qid)));
+  const hasMatch = (e) => Array.isArray(e) && ((e[0] === 'match' && Array.isArray(e[2])) || e.some(hasMatch));
+  await open(page, '#lat=41&lon=29&z=4&y=-1100,-1000');
+  await expect.poll(async () => hasMatch(await labels())).toBe(true); // other cities are named then
+  expect(listed(await labels(), 406)).toBe(false);
+  await page.goto('about:blank'); // a new load, not a hash change
+  await open(page, '#lat=41&lon=29&z=4&y=-600,-500');
+  await expect.poll(async () => listed(await labels(), 406)).toBe(true);
+});
+
+/** Opens with cities.json answered by `answer` (a route handler); collects page errors. */
+async function openWithCities(page, answer) {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/cities.json', answer);
+  await open(page, '#lat=45&lon=15&z=3&y=1500,1700');
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await page.waitForTimeout(500);
+  return errors;
+}
+const citiesData = (page) => page.evaluate(async () => (await window.histmap.map.getSource('cities').getData()).features.length);
+
+test('missing cities.json: no city labels, no message, and the markers still work', async ({ page }) => {
+  const errors = await openWithCities(page, (r) => r.fulfill({ status: 404 }));
+  expect(await citiesData(page)).toBe(0);
+  expect(await cityLabels(page)).toEqual([]);
+  await expect(page.locator('#message')).toBeHidden();
+  await clickMarker(page);
+  expect(errors).toEqual([]);
+});
+
+test('a malformed cities.json: no city labels, no message, no errors', async ({ page }) => {
+  const errors = await openWithCities(page, (r) => r.fulfill({ json: { cities: [] } }));
+  expect(await citiesData(page)).toBe(0);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('a failed cities.json load is tried again at the next range change', async ({ page }) => {
+  let calls = 0;
+  await openWithCities(page, (r) => (++calls === 1 ? r.fulfill({ status: 404 }) : r.continue()));
+  expect(await citiesData(page)).toBe(0);
+  await setPositions(page, 650, 690); // a new range: settle loads cities.json again
+  await expect.poll(() => citiesData(page)).toBeGreaterThan(0);
+  expect(calls).toBe(2);
+});
+
 /** Review screenshots per era (era-styles spec 7), like screens.spec.js; each era task adds its row. */
 const ERA_SHOTS = [
   ['ptolemaic', '#lat=30&lon=25&z=2&y=-499,300'],
