@@ -8,7 +8,8 @@
     "preview": "vite preview --port 4173 --strictPort",
     "test": "vitest run",
     "e2e": "playwright test",
-    "borders": "node scripts/borders/build.mjs"
+    "borders": "node scripts/borders/build.mjs",
+    "glyphs": "node scripts/glyphs/build.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",
@@ -18,8 +19,10 @@
     "pmtiles": "^4.5.0"
   },
   "devDependencies": {
+    "@mapbox/tiny-sdf": "^2.3.0",
     "@maplibre/maplibre-gl-style-spec": "^26.4.4",
     "@playwright/test": "^1.63.0",
+    "pbf": "^5.1.2",
     "polylabel": "^2.1.0",
     "vite": "^8.3.1",
     "vitest": "^5.0.2"

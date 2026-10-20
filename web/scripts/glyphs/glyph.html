@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- Page that scripts/glyphs/build.mjs opens in headless Chromium: draws SDF glyphs with TinySDF. -->
+<meta charset="utf-8" />
+<title>glyphs</title>
+<script type="module">
+  import TinySDF from './tiny-sdf.js';
+
+  // MapLibre's glyph PBF convention: 24 px font, 3 px SDF buffer, 8 px radius.
+  const FONT_SIZE = 24;
+  const BUFFER = 3;
+  // Server glyph "top" is relative to a line 26 px above the baseline (calibrated on OpenFreeMap's Noto Sans Italic).
+  const BASELINE = 26;
+
+  const probe = document.createElement('canvas').getContext('2d');
+
+  /** True when the font draws the char itself: the measures do not change with the fallback font. */
+  function hasGlyph(font, char) {
+    const measure = (fallback) => {
+      probe.font = `${font}, ${fallback}`;
+      const m = probe.measureText(char);
+      return [m.width, m.actualBoundingBoxLeft, m.actualBoundingBoxRight, m.actualBoundingBoxAscent, m.actualBoundingBoxDescent].join();
+    };
+    return measure('serif') === measure('monospace');
+  }
+
+  /** Loads a font (bytes as base64) and draws the code points; returns glyphs in PBF form and the code points it does not have. */
+  window.drawGlyphs = async ({ base64, weight, style, codePoints }) => {
+    const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+    const family = `glyph-font-${Math.random().toString(36).slice(2)}`;
+    const face = new FontFace(family, bytes, { weight: String(weight), style });
+    document.fonts.add(await face.load());
+    const sdf = new TinySDF({ fontSize: FONT_SIZE, buffer: BUFFER, radius: 8, cutoff: 0.25, fontFamily: `'${family}'`, fontWeight: weight, fontStyle: style });
+    const font = `${style} ${weight} ${FONT_SIZE}px '${family}'`;
+    const glyphs = [];
+    const missing = [];
+    const clipped = [];
+    for (const id of codePoints) {
+      const char = String.fromCodePoint(id);
+      if (!hasGlyph(font, char)) {
+        missing.push(id);
+        continue;
+      }
+      const g = sdf.draw(char);
+      if (g.glyphWidth === sdf.size - BUFFER || g.glyphHeight === sdf.size - BUFFER) clipped.push(id);
+      const empty = g.glyphWidth === 0 || g.glyphHeight === 0;
+      glyphs.push({
+        id,
+        bitmap: empty ? null : Array.from(g.data),
+        width: empty ? 0 : g.glyphWidth,
+        height: empty ? 0 : g.glyphHeight,
+        left: empty ? 0 : g.glyphLeft,
+        top: (empty ? 0 : g.glyphTop) - BASELINE,
+        advance: Math.round(g.glyphAdvance),
+      });
+    }
+    document.fonts.delete(face);
+    return { glyphs, missing, clipped };
+  };
+  window.ready = true;
+</script>
