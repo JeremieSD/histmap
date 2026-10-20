@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync 
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCliopatria } from './cliopatria.mjs';
-import { buildSnapshot, landMask, yearFromFile } from './lib.mjs';
+import { buildSnapshot, indexEntry, landMask, splitSnapshot, yearFromFile } from './lib.mjs';
 import { mergeAt, snapshotYears } from './merge.mjs';
 
 const COMMIT = 'da7a4b735ecef70aebdc9c73e409d8a2500d50f3';
@@ -18,7 +18,7 @@ const CLIO_REPO = 'https://github.com/Seshat-Global-History-Databank/cliopatria'
 const CLIO_RAW = `https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/${CLIO_COMMIT}`;
 const ATTRIBUTION = 'Historical borders: historical-basemaps by A. Ourednik and contributors, GPL-3.0';
 const CLIO_ATTRIBUTION = 'Historical borders also from Cliopatria (Seshat Global History Databank), CC BY 4.0';
-const MAX_FILE = 3e6; // bytes per snapshot file (warning)
+const MAX_FILE = 3e6; // bytes per lines file and per areas file (warning)
 const MAX_TOTAL = 400e6; // bytes for all snapshot files
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -126,15 +126,22 @@ for (const year of [...years].sort((a, b) => a - b)) {
   hb.next = await hbSnapshot(hbYears.find((y) => y > hbYear));
   const snap = buildSnapshot({ type: 'FeatureCollection', features: mergeAt(year, hb, records, { dropped }) }, mask);
   if (box) snap.features = snap.features.filter(inBox);
-  const name = `${year}.geojson`;
-  const text = JSON.stringify(snap);
-  writeFileSync(join(tmpDir, name), text);
-  const bytes = Buffer.byteLength(text);
-  total += bytes;
-  if (bytes > MAX_FILE) tooBig.push(name);
-  index.push({ year, file: name });
+  const parts = splitSnapshot(snap);
+  const entry = indexEntry(year);
+  const sizes = {};
+  for (const part of ['lines', 'areas']) {
+    const text = JSON.stringify(parts[part]);
+    writeFileSync(join(tmpDir, entry[part]), text);
+    sizes[part] = Buffer.byteLength(text);
+    total += sizes[part];
+    if (sizes[part] > MAX_FILE) tooBig.push(entry[part]);
+  }
+  index.push(entry);
   const count = (k) => snap.features.filter((x) => x.properties.k === k).length;
-  console.log(`${name}: ${count('area')} areas, ${count('line')} lines, ${count('label')} labels, ${(bytes / 1e6).toFixed(2)} MB`);
+  console.log(
+    `${year}: ${count('area')} areas, ${count('line')} lines, ${count('label')} labels, ` +
+      `lines ${(sizes.lines / 1e6).toFixed(2)} MB, areas ${(sizes.areas / 1e6).toFixed(2)} MB`,
+  );
 }
 writeFileSync(join(tmpDir, 'index.json'), `${JSON.stringify(index)}\n`);
 writeFileSync(join(tmpDir, 'LICENSE-borders.txt'), readFileSync(await cached('LICENSE')));
@@ -152,7 +159,7 @@ writeFileSync(
     '',
   ].join('\n'),
 );
-console.log(`${index.length} snapshots, ${(total / 1e6).toFixed(1)} MB`);
+console.log(`${index.length} snapshots (${index.length * 2} files), ${(total / 1e6).toFixed(1)} MB`);
 if (dropped.size) {
   const names = [...new Set([...dropped].map((r) => r.name))];
   console.log(`same-name Cliopatria records valid at once (later one kept): ${dropped.size} records left out (${names.slice(0, 8).join(', ')})`);

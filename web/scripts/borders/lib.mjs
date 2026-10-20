@@ -410,3 +410,22 @@ export function buildSnapshot(geojson, mask = null) {
   });
   return { type: 'FeatureCollection', features: [...areas, ...borderLines(features, mask), ...labelPoints(features)] };
 }
+
+/** A snapshot split in two: `lines` has the border lines and labels (source order), `areas` the polygons. */
+export function splitSnapshot(fc) {
+  const lines = [];
+  const areas = [];
+  for (const f of fc.features) (f.properties?.k === 'area' ? areas : lines).push(f);
+  return {
+    lines: { type: 'FeatureCollection', features: lines },
+    areas: { type: 'FeatureCollection', features: areas },
+  };
+}
+
+/** The index entry for a year: file names of the two parts. */
+export const indexEntry = (year) => ({ year, lines: `${year}.lines.json`, areas: `${year}.areas.json` });
+
+/** New index entry for an old one `{ year, file }`; null when the entry is already in the new form. */
+export function splitEntry(entry) {
+  return entry.file === undefined ? null : indexEntry(entry.year);
+}

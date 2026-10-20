@@ -22,7 +22,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
 `<out>/borders.new/` and replaces `<out>/borders/` only when all snapshots are written and inside the
-size budget (each file at most 3 MB, all files at most 400 MB); else it stops with an error and the old
+size budget (each file at most 3 MB as a warning, all files at most 400 MB); else it stops with an error and the old
 set stays.
 
 ## Merge (`merge.mjs`)
@@ -146,10 +146,24 @@ except `1492.geojson` (4.9 MB; it was 4.2 MB before Cliopatria) and `1497.geojso
 units, and neither 2-decimal coordinates nor Douglas–Peucker at 0.02° bring it under 3 MB, so the
 build warns for files above 3 MB and stops only above the 400 MB total.
 
-Output in `<out>/borders/`: `<year>.geojson` (astronomical year: `world_bc1000` is `-999`),
-`index.json` (`[{ year, file }]`, ascending), `LICENSE-borders.txt` (GPL-3.0) and `SOURCE.txt` (both
-sources; the derived files are GPL-3.0, which the CC BY 4.0 of Cliopatria allows).
-Each snapshot is one FeatureCollection; property `k` gives the kind:
+Output in `<out>/borders/`: for each astronomical year (`world_bc1000` is `-999`) two files,
+`<year>.lines.json` (the `line` and `label` features, in source order) and `<year>.areas.json` (the `area`
+features), `index.json` (`[{ year, lines, areas }]`, ascending, the two values are file names),
+`LICENSE-borders.txt` (GPL-3.0) and `SOURCE.txt` (both sources; the derived files are GPL-3.0, which the
+CC BY 4.0 of Cliopatria allows). The map needs the small lines file first and loads the large areas file
+after it. The extension is `.json` and not `.geojson` on purpose: static hosts (Cloudflare for one)
+compress `application/json` but not `.geojson`, and the vite dev server compresses it too.
+Both files are FeatureCollections (`splitSnapshot` in `lib.mjs`); the size warning (3 MB) applies to each
+file on its own. `scripts/borders/split.mjs <folder>` converts a folder that has the old
+`<year>.geojson` files in place (it writes the two new files, deletes the old one and writes
+`index.json` last; entries already in the new form are skipped, so it can run twice):
+
+```bash
+node scripts/borders/split.mjs public/sample/borders
+node scripts/borders/split.mjs public/data/borders
+```
+
+The features of a snapshot (both files together) have the property `k` for the kind:
 
 - `area`: the polygons, with `name`, `ruler` (historical-basemaps: `SUBJECTO`, else `NAME`; Cliopatria:
   `rulerOf`), `c` (colour index 0–6; neighbouring rulers differ where possible; `null` for unnamed

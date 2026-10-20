@@ -6,6 +6,8 @@ import {
   labelPoints,
   landMask,
   snapVertices,
+  splitEntry,
+  splitSnapshot,
   yearFromFile,
 } from '../../scripts/borders/lib.mjs';
 
@@ -231,5 +233,40 @@ describe('buildSnapshot', () => {
     let s = 0;
     for (let i = 0; i + 1 < ring.length; i++) s += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
     expect(s).toBeGreaterThan(0);
+  });
+});
+
+describe('splitSnapshot', () => {
+  const feat = (k, name) => ({ type: 'Feature', properties: { k, name }, geometry: null });
+
+  it('puts areas in one collection and lines and labels, in order, in the other', () => {
+    const fc = {
+      type: 'FeatureCollection',
+      name: 'extra',
+      features: [feat('line', 'l1'), feat('area', 'a1'), feat('label', 'b1'), feat('area', 'a2'), feat('line', 'l2')],
+    };
+    const { lines, areas } = splitSnapshot(fc);
+    expect(lines).toEqual({ type: 'FeatureCollection', features: [fc.features[0], fc.features[2], fc.features[4]] });
+    expect(areas).toEqual({ type: 'FeatureCollection', features: [fc.features[1], fc.features[3]] });
+  });
+
+  it('gives two empty collections for an empty collection', () => {
+    const { lines, areas } = splitSnapshot({ type: 'FeatureCollection', features: [] });
+    expect(lines).toEqual({ type: 'FeatureCollection', features: [] });
+    expect(areas).toEqual({ type: 'FeatureCollection', features: [] });
+  });
+});
+
+describe('splitEntry', () => {
+  it('turns an old index entry into the new form', () => {
+    expect(splitEntry({ year: -499, file: '-499.geojson' })).toEqual({
+      year: -499,
+      lines: '-499.lines.json',
+      areas: '-499.areas.json',
+    });
+  });
+
+  it('returns null for an entry that is already in the new form', () => {
+    expect(splitEntry({ year: 1500, lines: '1500.lines.json', areas: '1500.areas.json' })).toBeNull();
   });
 });
