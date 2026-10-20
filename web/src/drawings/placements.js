@@ -16,6 +16,9 @@ export const SUBJECT_YEARS = {
   skyscraper: { from: 1885 },
   car: { from: 1886 },
   plane: { from: 1903 },
+  eiffel_tower: { from: 1889 },
+  suez_canal: { from: 1869 },
+  panama_canal: { from: 1914 },
 };
 
 /** Last year of a placement that is still there. */
@@ -46,7 +49,7 @@ export const PLACEMENTS = [
   { subject: 'railway', lon: 90.0, lat: 55.0, from: 1904, to: STILL, rank: 1 }, // Trans-Siberian
   // Flight
   { subject: 'plane', lon: -30.0, lat: 50.0, from: 1927, to: STILL, rank: 1 }, // North Atlantic route
-  { subject: 'plane', lon: 134.0, lat: -25.0, from: 1922, to: STILL, rank: 2 }, // Qantas, Australia
+  { subject: 'plane', lon: 140.5, lat: -20.7, from: 1922, to: STILL, rank: 2 }, // Qantas, Charleville to Cloncurry
   { subject: 'plane', lon: 20.0, lat: 5.0, from: 1931, to: STILL, rank: 2 }, // Imperial Airways, Africa
   // Cities
   { subject: 'skyscraper', lon: -73.99, lat: 40.75, from: 1931, to: STILL, rank: 1 }, // Empire State Building
@@ -160,4 +163,123 @@ export const PLACEMENTS = [
   { subject: 'palm', lon: 134.0, lat: -13.5, from: 1623, to: 1799, rank: 1 }, // Arnhem Land (Carstenszoon)
   { subject: 'forest', lon: 147.0, lat: -32.0, from: 1770, to: 1799, rank: 1 }, // eastern New Holland (Cook, 1770)
   { subject: 'palm', lon: -149.5, lat: -17.6, from: 1767, to: 1799, rank: 2 }, // Tahiti (Wallis, Cook)
+  // The 20th century (the Pictorial era, 1900-1999): products, industry, travel and animals
+  // Europe
+  { subject: 'eiffel_tower', lon: 2.29, lat: 48.86, from: 1889, to: STILL, rank: 1 }, // Paris
+  { subject: 'factory', lon: 7.0, lat: 51.45, from: 1850, to: STILL, rank: 1 }, // Ruhr coal and steel
+  { subject: 'factory', lon: -1.9, lat: 52.48, from: 1800, to: STILL, rank: 2 }, // Birmingham, the Black Country
+  { subject: 'factory', lon: 37.8, lat: 48.0, from: 1870, to: STILL, rank: 3 }, // Donbas
+  { subject: 'wheat', lon: 33.0, lat: 48.5, from: 1800, to: STILL, rank: 1 }, // Ukraine
+  { subject: 'oil_derrick', lon: 26.0, lat: 44.95, from: 1900, to: STILL, rank: 3 }, // Ploiesti
+  { subject: 'car', lon: 7.68, lat: 45.07, from: 1899, to: STILL, rank: 3 }, // Fiat, Turin
+  { subject: 'car', lon: 10.79, lat: 52.42, from: 1938, to: STILL, rank: 3 }, // Volkswagen, Wolfsburg
+  { subject: 'steamship', lon: 18.0, lat: 34.0, from: 1900, to: STILL, rank: 3 }, // Mediterranean
+  { subject: 'plane', lon: -3.0, lat: 47.0, from: 1919, to: STILL, rank: 3 }, // first airlines, London to Paris
+  // Russia and Central Asia
+  { subject: 'forest', lon: 100.0, lat: 62.0, from: 1800, to: STILL, rank: 1 }, // Siberian taiga
+  { subject: 'oil_derrick', lon: 49.9, lat: 40.4, from: 1871, to: STILL, rank: 1 }, // Baku
+  { subject: 'factory', lon: 59.0, lat: 53.4, from: 1932, to: STILL, rank: 2 }, // Magnitogorsk
+  { subject: 'cotton', lon: 71.5, lat: 40.6, from: 1880, to: STILL, rank: 2 }, // Fergana Valley
+  { subject: 'wheat', lon: 69.0, lat: 52.0, from: 1954, to: STILL, rank: 3 }, // Virgin Lands, Kazakhstan
+  { subject: 'polar_bear', lon: 20.0, lat: 78.5, from: 1900, to: STILL, rank: 2 }, // Svalbard
+  // Middle East
+  { subject: 'oil_derrick', lon: 49.3, lat: 31.9, from: 1908, to: STILL, rank: 1 }, // Masjed Soleyman and Abadan, Persia
+  { subject: 'oil_derrick', lon: 44.4, lat: 35.5, from: 1927, to: STILL, rank: 2 }, // Kirkuk
+  { subject: 'oil_derrick', lon: 50.1, lat: 26.3, from: 1938, to: STILL, rank: 1 }, // Dammam, Arabia
+  { subject: 'oil_derrick', lon: 47.9, lat: 28.9, from: 1938, to: STILL, rank: 3 }, // Burgan, Kuwait
+  { subject: 'camel', lon: 44.0, lat: 21.0, from: 1900, to: STILL, rank: 3 }, // Arabia
+  { subject: 'suez_canal', lon: 32.35, lat: 30.6, from: 1869, to: STILL, rank: 1 }, // Suez Canal
+  { subject: 'railway', lon: 37.0, lat: 37.0, from: 1940, to: STILL, rank: 3 }, // Berlin-Baghdad railway (done 1940)
+  { subject: 'plane', lon: 60.0, lat: 22.0, from: 1929, to: STILL, rank: 2 }, // Imperial Airways and KLM to India
+  // South Asia
+  { subject: 'tea', lon: 93.0, lat: 26.6, from: 1839, to: STILL, rank: 1 }, // Assam
+  { subject: 'tea', lon: 80.75, lat: 7.0, from: 1867, to: STILL, rank: 2 }, // Ceylon
+  { subject: 'railway', lon: 78.0, lat: 22.0, from: 1853, to: STILL, rank: 2 }, // Indian railways
+  { subject: 'elephant', lon: 76.0, lat: 15.0, from: 1900, to: STILL, rank: 2 }, // Mysore
+  { subject: 'cotton', lon: 73.0, lat: 21.0, from: 1860, to: STILL, rank: 3 }, // Gujarat and Bombay mills
+  { subject: 'factory', lon: 86.2, lat: 22.8, from: 1912, to: STILL, rank: 3 }, // Tata steel, Jamshedpur
+  // East and Southeast Asia
+  { subject: 'forest', lon: 114.5, lat: 1.0, from: 1800, to: STILL, rank: 3 }, // Borneo
+  { subject: 'factory', lon: 135.5, lat: 34.69, from: 1880, to: STILL, rank: 1 }, // Osaka, the Manchester of the East
+  { subject: 'car', lon: 137.15, lat: 35.08, from: 1937, to: STILL, rank: 3 }, // Toyota
+  { subject: 'tea', lon: 118.0, lat: 27.0, from: 1800, to: STILL, rank: 2 }, // Fujian
+  { subject: 'pagoda', lon: 114.36, lat: 34.8, from: 1049, to: STILL, rank: 2 }, // Iron Pagoda, Kaifeng
+  { subject: 'sheep', lon: 112.0, lat: 45.5, from: 1800, to: STILL, rank: 2 }, // Mongolian herds
+  { subject: 'elephant', lon: 98.5, lat: 18.8, from: 1800, to: STILL, rank: 3 }, // teak elephants, Burma and Siam
+  { subject: 'sugar_cane', lon: 123.0, lat: 10.4, from: 1850, to: STILL, rank: 2 }, // Negros, Philippines
+  { subject: 'factory', lon: 121.47, lat: 31.23, from: 1895, to: STILL, rank: 3 }, // Shanghai cotton mills
+  { subject: 'railway', lon: 123.0, lat: 41.0, from: 1906, to: STILL, rank: 2 }, // South Manchuria Railway
+  { subject: 'rubber', lon: 101.7, lat: 3.6, from: 1898, to: STILL, rank: 1 }, // Malaya
+  { subject: 'rubber', lon: 106.6, lat: 11.6, from: 1910, to: STILL, rank: 2 }, // Cochinchina
+  { subject: 'oil_derrick', lon: 116.8, lat: -1.2, from: 1897, to: STILL, rank: 2 }, // Balikpapan, Borneo
+  { subject: 'coffee', lon: 110.0, lat: -7.3, from: 1800, to: STILL, rank: 3 }, // Java
+  { subject: 'steamship', lon: 150.0, lat: 30.0, from: 1900, to: STILL, rank: 3 }, // NYK liners, Japan to America
+  { subject: 'plane', lon: 175.0, lat: 15.0, from: 1935, to: STILL, rank: 2 }, // Pan Am China Clipper
+  // Africa
+  { subject: 'forest', lon: 24.0, lat: 1.5, from: 1800, to: STILL, rank: 1 }, // Congo rainforest
+  { subject: 'camel', lon: 5.0, lat: 23.0, from: 1800, to: STILL, rank: 1 }, // Saharan caravans
+  { subject: 'cotton', lon: 31.0, lat: 30.9, from: 1820, to: STILL, rank: 3 }, // Nile Delta
+  { subject: 'cotton', lon: 33.3, lat: 14.4, from: 1925, to: STILL, rank: 2 }, // Gezira Scheme, Sudan
+  { subject: 'railway', lon: 32.5, lat: 18.5, from: 1898, to: STILL, rank: 3 }, // Sudan railway (Cape to Cairo)
+  { subject: 'coffee', lon: 37.5, lat: 7.0, from: 1800, to: STILL, rank: 3 }, // Ethiopia
+  { subject: 'elephant', lon: 38.5, lat: -3.0, from: 1800, to: STILL, rank: 1 }, // Tsavo, Kenya
+  { subject: 'tea', lon: 35.3, lat: -0.4, from: 1924, to: STILL, rank: 3 }, // Kericho, Kenya
+  { subject: 'rubber', lon: 22.0, lat: -1.0, from: 1890, to: 1910, rank: 2 }, // Congo Free State rubber
+  { subject: 'rubber', lon: -10.4, lat: 6.4, from: 1926, to: STILL, rank: 3 }, // Firestone, Liberia
+  { subject: 'oil_derrick', lon: 6.3, lat: 4.75, from: 1956, to: STILL, rank: 2 }, // Oloibiri, Nigeria
+  { subject: 'oil_derrick', lon: 19.8, lat: 28.9, from: 1959, to: STILL, rank: 2 }, // Zelten, Libya
+  { subject: 'mine', lon: 28.2, lat: -12.8, from: 1928, to: STILL, rank: 2 }, // Copperbelt
+  { subject: 'railway', lon: 28.5, lat: -17.5, from: 1905, to: STILL, rank: 2 }, // Victoria Falls Bridge (Cape to Cairo)
+  { subject: 'mine', lon: 28.0, lat: -26.2, from: 1886, to: STILL, rank: 1 }, // Witwatersrand gold
+  { subject: 'mine', lon: 24.77, lat: -28.74, from: 1871, to: STILL, rank: 3 }, // Kimberley diamonds
+  { subject: 'mine', lon: -6.9, lat: 32.9, from: 1921, to: STILL, rank: 3 }, // Khouribga phosphates
+  { subject: 'sheep', lon: 22.5, lat: -32.0, from: 1850, to: STILL, rank: 3 }, // Karoo wool
+  // North America
+  { subject: 'forest', lon: -92.0, lat: 56.0, from: 1800, to: STILL, rank: 1 }, // Canadian boreal forest
+  { subject: 'skyscraper', lon: -74.01, lat: 40.71, from: 1902, to: 1930, rank: 1 }, // Flatiron and Woolworth, New York
+  { subject: 'skyscraper', lon: -87.63, lat: 41.88, from: 1885, to: STILL, rank: 2 }, // Chicago
+  { subject: 'car', lon: -83.05, lat: 42.33, from: 1903, to: STILL, rank: 1 }, // Ford, Detroit
+  { subject: 'factory', lon: -80.0, lat: 40.44, from: 1875, to: STILL, rank: 2 }, // Pittsburgh steel
+  { subject: 'oil_derrick', lon: -94.1, lat: 30.0, from: 1901, to: STILL, rank: 1 }, // Spindletop, Texas
+  { subject: 'oil_derrick', lon: -96.0, lat: 36.1, from: 1901, to: STILL, rank: 3 }, // Tulsa, Oklahoma
+  { subject: 'oil_derrick', lon: -118.2, lat: 33.9, from: 1892, to: STILL, rank: 3 }, // Los Angeles
+  { subject: 'oil_derrick', lon: -113.6, lat: 53.3, from: 1947, to: STILL, rank: 3 }, // Leduc, Alberta
+  { subject: 'oil_derrick', lon: -97.9, lat: 22.2, from: 1901, to: STILL, rank: 2 }, // Tampico, Mexico
+  { subject: 'cattle', lon: -100.0, lat: 32.5, from: 1850, to: STILL, rank: 2 }, // Texas
+  { subject: 'wheat', lon: -98.5, lat: 38.5, from: 1870, to: STILL, rank: 2 }, // Kansas
+  { subject: 'wheat', lon: -104.0, lat: 51.0, from: 1890, to: STILL, rank: 1 }, // Canadian prairies
+  { subject: 'railway', lon: -118.0, lat: 51.3, from: 1885, to: STILL, rank: 2 }, // Canadian Pacific, Rogers Pass
+  { subject: 'cotton', lon: -90.0, lat: 33.5, from: 1800, to: STILL, rank: 1 }, // Mississippi Delta
+  { subject: 'mine', lon: -139.4, lat: 64.06, from: 1896, to: 1910, rank: 2 }, // Klondike gold rush
+  { subject: 'polar_bear', lon: -75.0, lat: 74.0, from: 1900, to: STILL, rank: 1 }, // Baffin Bay
+  { subject: 'panama_canal', lon: -79.7, lat: 9.1, from: 1914, to: STILL, rank: 1 }, // Panama Canal
+  { subject: 'sugar_cane', lon: -79.0, lat: 22.0, from: 1800, to: STILL, rank: 2 }, // Cuba
+  { subject: 'coffee', lon: -90.5, lat: 14.6, from: 1860, to: STILL, rank: 3 }, // Guatemala
+  { subject: 'sugar_cane', lon: -157.0, lat: 20.8, from: 1850, to: STILL, rank: 2 }, // Hawaii
+  // South America
+  { subject: 'forest', lon: -65.0, lat: -8.0, from: 1800, to: STILL, rank: 1 }, // Amazon rainforest
+  { subject: 'coffee', lon: -47.5, lat: -21.5, from: 1830, to: STILL, rank: 1 }, // Sao Paulo
+  { subject: 'coffee', lon: -75.6, lat: 5.0, from: 1870, to: STILL, rank: 2 }, // Antioquia, Colombia
+  { subject: 'skyscraper', lon: -46.63, lat: -23.55, from: 1929, to: STILL, rank: 3 }, // Martinelli Building, Sao Paulo
+  { subject: 'oil_derrick', lon: -71.2, lat: 10.2, from: 1914, to: STILL, rank: 2 }, // Lake Maracaibo, Venezuela
+  { subject: 'rubber', lon: -60.0, lat: -3.1, from: 1879, to: 1912, rank: 1 }, // Amazon rubber boom, Manaus
+  { subject: 'cattle', lon: -61.0, lat: -35.5, from: 1850, to: STILL, rank: 1 }, // Pampas
+  { subject: 'sheep', lon: -69.0, lat: -46.0, from: 1880, to: STILL, rank: 2 }, // Patagonia
+  { subject: 'mine', lon: -68.9, lat: -22.3, from: 1915, to: STILL, rank: 2 }, // Chuquicamata copper
+  { subject: 'mine', lon: -66.0, lat: -18.5, from: 1900, to: STILL, rank: 3 }, // Bolivian tin
+  { subject: 'steamship', lon: -30.0, lat: -25.0, from: 1900, to: STILL, rank: 2 }, // South Atlantic, to Buenos Aires
+  { subject: 'plane', lon: -28.0, lat: 0.0, from: 1930, to: STILL, rank: 1 }, // Aeropostale, Dakar to Natal
+  { subject: 'plane', lon: -76.0, lat: -18.0, from: 1929, to: STILL, rank: 3 }, // Panagra, the west coast
+  // Oceania and Antarctica
+  { subject: 'kangaroo', lon: 123.5, lat: -25.0, from: 1800, to: STILL, rank: 1 }, // the Outback
+  { subject: 'kangaroo', lon: 143.0, lat: -26.0, from: 1800, to: STILL, rank: 3 }, // Queensland
+  { subject: 'sheep', lon: 146.0, lat: -33.0, from: 1820, to: STILL, rank: 1 }, // New South Wales wool
+  { subject: 'sheep', lon: 171.5, lat: -43.8, from: 1850, to: STILL, rank: 1 }, // Canterbury, New Zealand
+  { subject: 'mine', lon: 121.47, lat: -30.75, from: 1893, to: STILL, rank: 2 }, // Kalgoorlie gold
+  { subject: 'railway', lon: 130.0, lat: -30.6, from: 1917, to: STILL, rank: 2 }, // Trans-Australian Railway
+  { subject: 'cattle', lon: 145.0, lat: -21.0, from: 1860, to: STILL, rank: 3 }, // Queensland
+  { subject: 'sugar_cane', lon: 146.5, lat: -19.0, from: 1870, to: STILL, rank: 3 }, // Queensland
+  { subject: 'steamship', lon: 100.0, lat: -35.0, from: 1900, to: STILL, rank: 2 }, // liners to Australia
+  { subject: 'penguin', lon: -60.0, lat: -66.0, from: 1900, to: STILL, rank: 1 }, // Antarctic Peninsula
+  { subject: 'penguin', lon: 140.0, lat: -67.0, from: 1900, to: STILL, rank: 2 }, // Adelie Land
 ];

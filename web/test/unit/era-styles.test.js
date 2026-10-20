@@ -120,6 +120,26 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
   });
 });
 
+describe('name ribbons', () => {
+  const names = (def) => buildEraStyle(def, CTX).layers.find((l) => l.id === 'country-names');
+
+  it('puts the ribbon image behind the Pictorial names, on the globe surface', () => {
+    const l = names(ERA_DEFS.pictorial);
+    expect(l.layout['icon-image']).toBe(ERA_DEFS.pictorial.nameImage);
+    expect(l.layout['icon-text-fit']).toBe('both');
+    expect(l.layout['text-pitch-alignment']).toBe('map');
+    expect(l.layout['icon-pitch-alignment']).toBe('map');
+    expect(l.paint['text-halo-width']).toBe(0);
+  });
+
+  it('gives the names of the other eras no image', () => {
+    for (const def of DEFS.filter((d) => !d.nameImage)) {
+      expect(names(def).layout['icon-image'], def.id).toBeUndefined();
+      expect(names(def).paint['text-halo-width'], def.id).toBeGreaterThan(0);
+    }
+  });
+});
+
 describe('extra layers', () => {
   const ids = (def) => buildEraStyle(def, CTX).layers.map((l) => l.id);
   const after = (list, id) => list[list.indexOf(id) + 1];

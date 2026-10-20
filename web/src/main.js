@@ -4,6 +4,7 @@ import '@fontsource/cormorant-garamond/600.css';
 import '@fontsource/eb-garamond/400.css';
 import '@fontsource/eb-garamond/400-italic.css';
 import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/oswald/600.css';
 import * as maplibregl from 'maplibre-gl';
 // Vite bundles MapLibre's worker (it imports a shared chunk), so the default worker URL does not work.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';

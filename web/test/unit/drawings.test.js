@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, expect, it } from 'vitest';
-import { MOTIFS, SEAS, placementsFor } from '../../src/drawings/index.js';
+import { MOTIFS, RIBBONS, SEAS, placementsFor } from '../../src/drawings/index.js';
 import { PLACEMENTS, SUBJECT_YEARS } from '../../src/drawings/placements.js';
 import { ERAS } from '../../src/eras.js';
 
@@ -48,7 +48,29 @@ describe('placements', () => {
       trireme: { to: 400 },
       car: { from: 1886 },
       skyscraper: { from: 1885 },
+      eiffel_tower: { from: 1889 },
+      suez_canal: { from: 1869 },
+      panama_canal: { from: 1914 },
     });
+  });
+
+  it('gives the Pictorial era drawings on each inhabited continent at zoom 2 (rank 1 and 2) in 1910 and 1950', () => {
+    // Rough boxes [west, south, east, north] of the continents.
+    const CONTINENTS = {
+      europe: [-12, 35, 40, 72],
+      africa: [-18, -36, 52, 35],
+      asia: [40, -10, 180, 78],
+      'north america': [-170, 7, -50, 80],
+      'south america': [-82, -56, -34, 13],
+      oceania: [110, -48, 180, -10],
+    };
+    for (const year of [1910, 1950]) {
+      const shown = placementsFor('pictorial', year).features.filter((f) => f.properties.rank <= 2);
+      for (const [name, [w, s, e, n]] of Object.entries(CONTINENTS)) {
+        const inside = shown.filter(({ geometry: { coordinates: [x, y] } }) => x >= w && x <= e && y >= s && y <= n);
+        expect(inside.length, `${name} ${year}`).toBeGreaterThanOrEqual(4);
+      }
+    }
   });
 });
 
@@ -65,6 +87,18 @@ describe('motifs', () => {
   it.each(all)('%s:%s parses and has an allowed viewBox', (era, subject, svg) => {
     expect(parseError(svg)).toBeNull();
     expect(svg.trim()).toMatch(VIEWBOX);
+  });
+});
+
+describe('name ribbons', () => {
+  it.each(Object.entries(RIBBONS))('%s ribbon parses, and its stretch and content boxes are inside the image', (era, ribbon) => {
+    expect(parseError(ribbon.svg)).toBeNull();
+    const [, w, h] = /viewBox="0 0 (\d+) (\d+)"/.exec(ribbon.svg).map(Number);
+    const [x1, y1, x2, y2] = ribbon.content;
+    expect(0 <= x1 && x1 < x2 && x2 <= w && 0 <= y1 && y1 < y2 && y2 <= h).toBe(true);
+    for (const [[a, b], size] of [...ribbon.stretchX.map((r) => [r, w]), ...ribbon.stretchY.map((r) => [r, h])]) {
+      expect(0 <= a && a < b && b <= size).toBe(true);
+    }
   });
 });
 
