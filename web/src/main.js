@@ -31,7 +31,7 @@ import {
   openPanel, openWheel, setEra, setLoading, showHover, showMessage, showSummary,
 } from './ui.js';
 import { pickWheelItems, wheelLayout } from './wheel.js';
-import { debounce, perFrame, trailing } from './schedule.js';
+import { debounce, perFrame, throttle, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -66,6 +66,7 @@ async function start() {
     style: fallbackStyle(),
     center: [state.lon, state.lat],
     zoom: state.z,
+    fadeDuration: 150, // labels fade in faster after a style change (default 300 ms)
     attributionControl: { compact: true },
   });
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
@@ -92,6 +93,8 @@ async function start() {
     if (map.getLayer(LABEL_LAYER)) map.setFilter(LABEL_LAYER, labelFilter(shownEra));
     writeHash();
   });
+  // During a slider drag the filter changes at most every 120 ms; a release or an era shortcut flushes it.
+  const dragFilter = throttle(applyFilter, 120);
 
   // The city names are decoration: if cities.json fails, the era styles show no city labels and no
   // message (spec 4.5); a failed load is tried again at the next settle.
@@ -105,6 +108,16 @@ async function start() {
   }));
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
   const labelFilter = (era) => (era ? withoutCityLabels(itemsFilter(state), cities, citiesYear) : itemsFilter(state));
+  /** Both marker filters for a style of `era`, as text: a style built with other filters needs applyFilter. */
+  const filterKey = (era) => JSON.stringify([itemsFilter(state), labelFilter(era)]);
+  /** Sets the city names to the end year; true if the set of named cities changed. */
+  function updateCityNames() {
+    citiesYear = state.to;
+    const named = namedQids(cities, citiesYear).join(',');
+    if (named === citiesNamed) return false;
+    citiesNamed = named;
+    return true;
+  }
 
   // pmtiles caches a failed header request, so an archive is added only after it loads.
   async function ensureArchive(url) {
@@ -125,13 +138,14 @@ async function start() {
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
       era ? preloadEraImages(era, devicePixelRatio) : null,
     ]);
-    if (!globe.url) return { style, era, message: null };
+    if (!globe.url) return { style, era, filters: null, message: null };
     try {
       await ensureArchive(globe.url);
       const look = era ? ERA_DEFS[era].look : DARK_LOOK;
-      return { style: withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era)), era, message: null };
+      const filters = filterKey(era);
+      return { style: withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era)), era, filters, message: null };
     } catch {
-      return { style, era, message: `Markers for ${globe.name} are not available now.` };
+      return { style, era, filters: null, message: `Markers for ${globe.name} are not available now.` };
     }
   }
 
@@ -160,9 +174,26 @@ async function start() {
 
   let generation = 0;
   let globeLoading = false;
+  // `debug.ready` waits for the first idle after a globe change and for its first border load.
+  let globeIdle = false;
+  let globeBordersDone = false;
+  function checkReady() {
+    if (debug.ready || !globeIdle || !globeBordersDone) return;
+    if (map.loaded() && !map.isMoving()) {
+      debug.ready = true;
+      return;
+    }
+    const my = generation;
+    map.once('idle', () => {
+      if (my === generation) debug.ready = true;
+    });
+  }
+
   async function showGlobe(slug, animate = false) {
     const my = ++generation;
     debug.ready = false;
+    globeIdle = false;
+    globeBordersDone = false;
     globeLoading = true;
     bordersGeneration++; // drop border loads for the old style
     selected = null; // the selection ring belongs to the old globe
@@ -176,6 +207,7 @@ async function start() {
     // The message area is new, so a border error can show again; failed files are tried again.
     bordersMessage = false;
     bordersFailed = null;
+    globeBordersDone = !hasEras(globe); // only the era styles have borders
     map.setStyle(full, { diff: false });
     styleChanged(era, full);
     settle();
@@ -184,13 +216,15 @@ async function start() {
       if (end) map.easeTo(end);
     }
     map.once('idle', () => {
-      if (my === generation) debug.ready = true;
+      if (my !== generation) return;
+      globeIdle = true;
+      checkReady();
     });
     writeHash();
   }
 
   // Era style and borders follow the range after it stops for 250 ms, or at once when a handle is
-  // let go (era-styles spec 2.1, 4.5).
+  // let go or an era shortcut is picked (era-styles spec 2.1, 4.5).
   const borders = createBorderStore(getJson, ''); // getJson resolves paths against DATA_BASE
   let settleGeneration = 0;
   let bordersGeneration = 0;
@@ -204,13 +238,18 @@ async function start() {
       debug.era = eraFor(state.to); // showGlobe builds this era when Earth shows again
       return;
     }
+    // With cities.json loaded, the names of the end year go into this settle's filter, so syncCities
+    // does not change the filter again.
+    const namesChanged = cities.length > 0 && updateCityNames();
     if (eraFor(state.to) !== shownEra) {
-      const { style, era } = await composeStyle(globe);
+      const { style, era, filters } = await composeStyle(globe);
       if (my !== settleGeneration || globeLoading || state.globe !== globe.slug) return;
       map.setStyle(style, { diff: true });
       styleChanged(era, style);
       select(selected); // the diff empties the selection source
-      applyFilter(); // the filter may have changed while the style was built
+      if (filters !== filterKey(era)) applyFilter(); // the filter changed while the style was built
+    } else if (namesChanged) {
+      applyFilter();
     }
     syncBorders();
     syncDrawings();
@@ -226,9 +265,16 @@ async function start() {
     return my === bordersGeneration;
   }
 
+  let bordersLoading = 0; // border loads that fetch files now
+  /** The loading bar shows while the map loads or a border file loads. */
+  function loadingEnded() {
+    if (bordersLoading === 0 && map.loaded()) setLoading(false);
+  }
+
   async function syncBorders() {
     const my = ++bordersGeneration;
     let key = null;
+    let fetching = false;
     try {
       const years = await borders.years();
       if (my !== bordersGeneration) return;
@@ -241,6 +287,11 @@ async function start() {
       const todo = Object.keys(want).filter((id) => want[id] !== bordersShown[id]);
       if (todo.length === 0) return;
       const part = (id) => (id === 'areas' ? 'areas' : 'lines');
+      if (todo.some((id) => want[id] !== null)) {
+        fetching = true;
+        bordersLoading++;
+        setLoading(true);
+      }
       const data = await Promise.all(todo.map((id) => (want[id] === null ? EMPTY : borders.load(want[id], part(id)))));
       if (!(await bordersReady(my))) return;
       todo.forEach((id, i) => {
@@ -264,6 +315,17 @@ async function start() {
       if (!bordersMessage) {
         bordersMessage = true;
         showMessage(BORDERS_MESSAGE);
+      }
+    } finally {
+      if (fetching) {
+        bordersLoading--;
+        loadingEnded();
+      }
+      // The first border load of a globe is done (or nothing had to change); a newer load that
+      // replaced it does this when it ends.
+      if (my === bordersGeneration && !globeBordersDone) {
+        globeBordersDone = true;
+        checkReady();
       }
     }
   }
@@ -296,13 +358,8 @@ async function start() {
     const loaded = await loadCities();
     if (my !== citiesGeneration) return;
     cities = loaded;
-    citiesYear = state.to;
     // The marker labels of the cities named in the end year give way to the era names.
-    const named = namedQids(cities, citiesYear).join(',');
-    if (named !== citiesNamed) {
-      citiesNamed = named;
-      applyFilter();
-    }
+    if (updateCityNames()) applyFilter();
     const data = citiesFor(cities, citiesYear);
     const key = data.features.map((f) => f.properties.name).join('|');
     if (key === citiesShown) return;
@@ -342,17 +399,25 @@ async function start() {
     state.from = from;
     state.to = to;
     markPreset(from, to);
-    applyFilter();
+    dragFilter();
     settleSoon();
-  }, () => settleSoon.flush());
+  }, () => {
+    dragFilter.flush();
+    settleSoon.flush();
+  });
   buildEraTicks();
-  buildEraPresets((from, to) => slider.setRange(from, to));
+  // An era shortcut changes the style and borders at once, without the 250 ms wait of a drag.
+  buildEraPresets((from, to) => {
+    slider.setRange(from, to);
+    dragFilter.flush();
+    settleSoon.flush();
+  });
   markPreset(state.from, state.to);
   bindPanelToggle();
   bindPanelClose(() => select(null));
 
   map.on('dataloading', () => setLoading(true));
-  map.on('idle', () => setLoading(false));
+  map.on('idle', loadingEnded);
 
   map.on('moveend', writeHash);
   map.on('mouseenter', CIRCLE_LAYER, (e) => {

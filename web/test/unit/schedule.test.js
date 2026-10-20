@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { debounce, perFrame, trailing } from '../../src/schedule.js';
+import { debounce, perFrame, throttle, trailing } from '../../src/schedule.js';
 
 afterEach(() => vi.useRealTimers());
 
@@ -62,5 +62,51 @@ describe('debounce', () => {
     expect(n).toBe(1);
     vi.advanceTimersByTime(1000);
     expect(n).toBe(1);
+  });
+});
+
+describe('throttle', () => {
+  it('runs the first call at once', () => {
+    vi.useFakeTimers();
+    const calls = [];
+    const f = throttle((x) => calls.push(x), 120);
+    f(1);
+    expect(calls).toEqual([1]);
+  });
+
+  it('runs at most once per interval, the trailing call with the last arguments', () => {
+    vi.useFakeTimers();
+    const calls = [];
+    const f = throttle((x) => calls.push(x), 120);
+    f(1);
+    f(2);
+    f(3);
+    expect(calls).toEqual([1]);
+    vi.advanceTimersByTime(119);
+    expect(calls).toEqual([1]);
+    vi.advanceTimersByTime(1);
+    expect(calls).toEqual([1, 3]);
+    f(4); // the interval of the trailing call is still running
+    expect(calls).toEqual([1, 3]);
+    vi.advanceTimersByTime(120);
+    expect(calls).toEqual([1, 3, 4]);
+    vi.advanceTimersByTime(1000);
+    expect(calls).toEqual([1, 3, 4]);
+    f(5); // a new burst starts at once
+    expect(calls).toEqual([1, 3, 4, 5]);
+  });
+
+  it('flush runs a waiting call at once and nothing more without new calls', () => {
+    vi.useFakeTimers();
+    const calls = [];
+    const f = throttle((x) => calls.push(x), 120);
+    f(1);
+    f(2);
+    f.flush();
+    expect(calls).toEqual([1, 2]);
+    vi.advanceTimersByTime(1000);
+    expect(calls).toEqual([1, 2]);
+    f.flush(); // nothing waits
+    expect(calls).toEqual([1, 2]);
   });
 });

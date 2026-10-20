@@ -48,3 +48,32 @@ export function debounce(fn, ms) {
   };
   return call;
 }
+
+/**
+ * Runs `fn` at once on the first call, then at most once per `ms`: a call inside the interval waits
+ * for its end, and only the last waiting call runs (with its arguments).
+ * `flush()` runs a waiting call at once.
+ */
+export function throttle(fn, ms) {
+  let timer = null;
+  let waiting = null; // the arguments of the waiting call; null if no call waits
+  const run = (args) => {
+    fn(...args);
+    timer = setTimeout(() => {
+      timer = null;
+      if (waiting) call.flush();
+    }, ms);
+  };
+  const call = (...args) => {
+    if (timer === null) run(args);
+    else waiting = args;
+  };
+  call.flush = () => {
+    if (!waiting) return;
+    const args = waiting;
+    waiting = null;
+    if (timer !== null) clearTimeout(timer);
+    run(args);
+  };
+  return call;
+}

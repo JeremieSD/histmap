@@ -86,9 +86,9 @@ test('a fast drag ends with the style and borders of the last range', async ({ p
   await setPositions(page, 850, 910); // 1900-1950
   await page.waitForTimeout(30);
   await setPositions(page, 650, 700); // 1600-1700
-  await page.waitForTimeout(1000);
-  expect(await era(page)).toBe('blaeu');
-  expect((await borders(page)).end).toBe(1500);
+  // Polled, not a fixed wait: under load the border load can take more than 1 s.
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
+  await expect.poll(async () => (await borders(page))?.end, { timeout: 5000 }).toBe(1500);
 });
 
 test('during a drag the style and borders wait until the range stops for 250 ms', async ({ page }) => {
@@ -124,6 +124,55 @@ test('a slow border file that arrives late does not replace newer borders', asyn
   expect(await borders(page)).toEqual({ start: null, end: 1500 });
   const { shown, file } = await endData(page, 1500);
   expect(shown).toBe(file);
+});
+
+test('an era shortcut sets its style without the 250 ms wait of a drag', async ({ page }) => {
+  await open(page); // All: the today style
+  // Timers of 250 ms (the drag wait) never run from now on; the shortcut must not need one.
+  await page.evaluate(() => {
+    const orig = window.setTimeout;
+    window.setTimeout = (fn, ms, ...args) => (ms === 250 ? 0 : orig(fn, ms, ...args));
+  });
+  await page.locator('#eras button', { hasText: 'Middle Ages' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('mappa');
+  expect(await bodyEra(page)).toBe('mappa');
+});
+
+test('an era change sets the marker filters once', async ({ page }) => {
+  await open(page);
+  // cities.json is in: the city names show.
+  await expect.poll(() => page.evaluate(async () => (await window.histmap.map.getSource('cities').getData()).features.length))
+    .toBeGreaterThan(0);
+  await page.evaluate(() => {
+    const { map } = window.histmap;
+    window.setFilterCalls = 0;
+    const orig = map.setFilter.bind(map);
+    map.setFilter = (...args) => {
+      window.setFilterCalls++;
+      return orig(...args);
+    };
+  });
+  await page.locator('#eras button', { hasText: 'Early modern' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
+  await page.waitForTimeout(1000); // syncCities and any late filter update have run
+  expect(await page.evaluate(() => window.setFilterCalls)).toBe(2); // circles + labels
+});
+
+test('ready waits for the first border load, and the loading bar shows during it', async ({ page }) => {
+  await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
+  await page.route('**/borders/1783.lines.json', async (r) => {
+    await new Promise((done) => setTimeout(done, 1500));
+    await r.continue().catch(() => {}); // the page can be closed by then
+  });
+  const held = page.waitForRequest('**/borders/1783.lines.json');
+  await page.goto('/#y=1600,1790');
+  await held;
+  await page.waitForTimeout(500); // still held for about 1 s
+  expect(await page.evaluate(() => window.histmap.ready)).toBe(false);
+  await expect(page.locator('#loading')).toBeVisible();
+  await page.waitForFunction(() => window.histmap.ready === true);
+  expect(await borders(page)).toEqual({ start: 1500, end: 1783 });
+  await expect(page.locator('#loading')).toBeHidden();
 });
 
 test('changing only the start handle sets only the start source', async ({ page }) => {
