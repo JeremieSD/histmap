@@ -14,3 +14,10 @@ export const ERAS = [
 export function eraFor(year) {
   return ERAS.find((e) => e.until === null || year < e.until).id;
 }
+
+/** The ids of the eras just before and after `id` (those that exist), in that order. */
+export function neighbourEras(id) {
+  const i = ERAS.findIndex((e) => e.id === id);
+  if (i < 0) return [];
+  return [ERAS[i - 1], ERAS[i + 1]].filter(Boolean).map((e) => e.id);
+}

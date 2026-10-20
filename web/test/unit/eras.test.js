@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ERAS, eraFor } from '../../src/eras.js';
+import { ERAS, eraFor, neighbourEras } from '../../src/eras.js';
 import { eraPresets } from '../../src/timescale.js';
 
 describe('eras', () => {
@@ -19,5 +19,12 @@ describe('eras', () => {
   it('maps the end of every era preset to the era named for it', () => {
     const expected = { antiquity: 'ptolemaic', 'middle-ages': 'mappa', 'early-modern': 'blaeu', '19th': 'imperial', '20th': 'pictorial', today: 'today', all: 'today' };
     for (const p of eraPresets(2026)) expect(eraFor(p.to)).toBe(expected[p.id]);
+  });
+
+  it('names the eras before and after an era', () => {
+    expect(neighbourEras('ptolemaic')).toEqual(['mappa']);
+    expect(neighbourEras('blaeu')).toEqual(['mappa', 'imperial']);
+    expect(neighbourEras('today')).toEqual(['pictorial']);
+    expect(neighbourEras('nope')).toEqual([]);
   });
 });

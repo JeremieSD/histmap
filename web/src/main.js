@@ -18,7 +18,7 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { ERA_DEFS } from './era-styles/index.js';
-import { ERAS, eraFor } from './eras.js';
+import { ERAS, eraFor, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
@@ -157,9 +157,27 @@ async function start() {
   let drawingsGeneration = 0;
   let citiesShown = null; // the names in the cities source, joined
   let citiesGeneration = 0;
+  let preloadToken = 0;
+  /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
+  function preloadNeighbours(era) {
+    const token = ++preloadToken; // a newer style replaces this chain
+    const queue = neighbourEras(era);
+    const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
+    const step = () => {
+      if (token !== preloadToken || !queue.length) return;
+      if (document.hidden) { // wait until the page is visible again
+        document.addEventListener('visibilitychange', step, { once: true });
+        return;
+      }
+      preloadEraImages(queue.shift(), devicePixelRatio).catch(() => {}).finally(() => idle(step));
+    };
+    idle(step);
+  }
+
   /** Call after each setStyle: the border and drawing sources are empty again. */
   function styleChanged(era, style) {
     shownEra = era;
+    if (era) preloadNeighbours(era);
     bordersAreas = Boolean(style.sources['borders-areas']);
     if (era) debug.era = era;
     setEra(era ? ERAS.find((e) => e.id === era) : null);
