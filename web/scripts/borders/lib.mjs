@@ -244,7 +244,7 @@ export function labelPoints(features) {
   const byName = new Map();
   for (const f of features) {
     const name = f.properties?.NAME;
-    if (!name) continue;
+    if (!name?.trim()) continue;
     let e = byName.get(name);
     if (!e) byName.set(name, (e = { area: 0, best: null, bestArea: -1, ruler: null }));
     for (const poly of polygonsOf(f)) {
@@ -256,7 +256,11 @@ export function labelPoints(features) {
   const out = [];
   for (const [name, e] of byName) {
     if (!e.best) continue;
-    const [x, y] = polylabel(e.best, 0.5);
+    // Precision scales with the polygon: polylabel does not split cells larger than the precision.
+    const xs = e.best[0].map((c) => c[0]);
+    const ys = e.best[0].map((c) => c[1]);
+    const size = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+    const [x, y] = polylabel(e.best, Math.min(0.5, size / 20));
     out.push({
       type: 'Feature',
       properties: { k: 'label', name, ruler: e.ruler, area: Math.round(e.area) },

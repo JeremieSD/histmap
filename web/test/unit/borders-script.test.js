@@ -125,6 +125,14 @@ describe('labelPoints', () => {
     expect(pt.properties.area).toBeGreaterThan(0);
   });
 
+  it('puts the point inside a small concave polygon', () => {
+    // A 0.5° wide hook; its bbox corner and centre lie outside it.
+    const ring = [[0, 8], [0, 10], [10, 10], [10, 0], [8, 0], [8, 8], [0, 8]].map(([x, y]) => [8 + x / 20, 50 + y / 20]);
+    const l = { type: 'Feature', properties: { NAME: 'S' }, geometry: { type: 'Polygon', coordinates: [ring] } };
+    const [pt] = labelPoints([l]);
+    expect(inside(pt.geometry.coordinates, ring)).toBe(true);
+  });
+
   it('gives one label per name, on the larger polygon', () => {
     const small = square(0, 0, { NAME: 'X' });
     const big = square(20, 20, { NAME: 'X' }, 5);
@@ -136,7 +144,7 @@ describe('labelPoints', () => {
   });
 
   it('gives no label to unnamed polygons', () => {
-    expect(labelPoints([square(0, 0, { NAME: null })])).toHaveLength(0);
+    expect(labelPoints([square(0, 0, { NAME: null }), square(2, 0, { NAME: '   ' })])).toHaveLength(0);
   });
 });
 
