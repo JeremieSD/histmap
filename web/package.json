@@ -10,6 +10,7 @@
     "e2e": "playwright test",
     "borders": "node scripts/borders/build.mjs",
     "cities": "node scripts/cities/build.mjs",
+    "provinces": "node scripts/provinces/build.mjs",
     "glyphs": "node scripts/glyphs/build.mjs"
   },
   "dependencies": {

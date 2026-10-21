@@ -1,0 +1,205 @@
+{
+  "merge": {
+    "GBR": {
+      "field": "geonunit",
+      "qids": { "England": "Q21", "Scotland": "Q22", "Wales": "Q25", "Northern Ireland": "Q26" }
+    },
+    "FRA": {
+      "field": "region",
+      "map": {
+        "Alsace": "Grand Est",
+        "Champagne-Ardenne": "Grand Est",
+        "Lorraine": "Grand Est",
+        "Nord-Pas-de-Calais": "Hauts-de-France",
+        "Picardie": "Hauts-de-France",
+        "Basse-Normandie": "Normandie",
+        "Haute-Normandie": "Normandie",
+        "Aquitaine": "Nouvelle-Aquitaine",
+        "Limousin": "Nouvelle-Aquitaine",
+        "Poitou-Charentes": "Nouvelle-Aquitaine",
+        "Languedoc-Roussillon": "Occitanie",
+        "Midi-Pyrénées": "Occitanie",
+        "Auvergne": "Auvergne-Rhône-Alpes",
+        "Rhône-Alpes": "Auvergne-Rhône-Alpes",
+        "Bourgogne": "Bourgogne-Franche-Comté",
+        "Franche-Comté": "Bourgogne-Franche-Comté",
+        "Île-de-France": "Île-de-France",
+        "Centre": "Centre-Val de Loire",
+        "Pays de la Loire": "Pays de la Loire",
+        "Bretagne": "Bretagne",
+        "Provence-Alpes-Côte-d'Azur": "Provence-Alpes-Côte d'Azur",
+        "Corse": "Corse",
+        "Guyane française": "Guyane",
+        "Martinique": "Martinique",
+        "Guadeloupe": "Guadeloupe",
+        "Réunion": "La Réunion",
+        "Mayotte": "Mayotte"
+      },
+      "qids": {
+        "Grand Est": "Q18677983",
+        "Hauts-de-France": "Q18677767",
+        "Normandie": "Q18677875",
+        "Nouvelle-Aquitaine": "Q18678082",
+        "Occitanie": "Q18678265",
+        "Auvergne-Rhône-Alpes": "Q18338206",
+        "Bourgogne-Franche-Comté": "Q18578267",
+        "Île-de-France": "Q13917",
+        "Centre-Val de Loire": "Q13947",
+        "Pays de la Loire": "Q16994",
+        "Bretagne": "Q12130",
+        "Provence-Alpes-Côte d'Azur": "Q15104",
+        "Corse": "Q14112",
+        "Guyane": "Q3769",
+        "Martinique": "Q17054",
+        "Guadeloupe": "Q17012",
+        "La Réunion": "Q17070",
+        "Mayotte": "Q17063"
+      }
+    },
+    "ITA": {
+      "field": "region",
+      "qids": {
+        "Valle d'Aosta": "Q1222",
+        "Piemonte": "Q1216",
+        "Lombardia": "Q1210",
+        "Trentino-Alto Adige": "Q1237",
+        "Veneto": "Q1243",
+        "Friuli-Venezia Giulia": "Q1250",
+        "Liguria": "Q1256",
+        "Emilia-Romagna": "Q1263",
+        "Toscana": "Q1273",
+        "Umbria": "Q1280",
+        "Marche": "Q1279",
+        "Lazio": "Q1282",
+        "Abruzzo": "Q1284",
+        "Molise": "Q1443",
+        "Campania": "Q1438",
+        "Apulia": "Q1447",
+        "Basilicata": "Q1452",
+        "Calabria": "Q1458",
+        "Sicily": "Q1460",
+        "Sardegna": "Q1462"
+      }
+    },
+    "ESP": {
+      "field": "region",
+      "qids": {
+        "Andalucía": "Q5783",
+        "Aragón": "Q4040",
+        "Asturias": "Q3934",
+        "Islas Baleares": "Q5765",
+        "Canary Is.": "Q5813",
+        "Cantabria": "Q3946",
+        "Castilla y León": "Q5739",
+        "Castilla-La Mancha": "Q5748",
+        "Cataluña": "Q5705",
+        "Valenciana": "Q5720",
+        "Extremadura": "Q5777",
+        "Galicia": "Q3908",
+        "Madrid": "Q5756",
+        "Murcia": "Q5772",
+        "Foral de Navarra": "Q4018",
+        "País Vasco": "Q3995",
+        "La Rioja": "Q5727",
+        "Ceuta": "Q5823",
+        "Melilla": "Q5831"
+      }
+    },
+    "BEL": {
+      "field": "geonunit",
+      "qids": { "Flemish Region": "Q9337", "Walloon Region": "Q231", "Brussels Capital Region": "Q240" }
+    },
+    "BIH": {
+      "field": "geonunit",
+      "byName": { "Brčko Distrikt": "Brčko" },
+      "qids": { "Bosnia and Herzegovina": "Q11198", "Republic Srpska": "Q11196", "Brčko": "Q194483" }
+    },
+    "HUN": {
+      "field": "region_sub",
+      "byName": { "Budapest": "Budapest", "Csongrád": "Csongrád", "Baranya": "Baranya" },
+      "qids": {
+        "Budapest": "Q1781",
+        "Bács-Kiskun": "Q181018",
+        "Baranya": "Q186195",
+        "Békés": "Q191616",
+        "Borsod-Abaúj-Zemplén": "Q188895",
+        "Csongrád": "Q193031",
+        "Fejér": "Q187693",
+        "Gyor-Moson-Sopron": "Q187753",
+        "Hajdú-Bihar": "Q185368",
+        "Heves": "Q191604",
+        "Jász-Nagykun-Szolnok": "Q189655",
+        "Komárom-Esztergom": "Q190018",
+        "Nógrád": "Q194273",
+        "Pest": "Q188612",
+        "Somogy": "Q190522",
+        "Szabolcs-Szatmár-Bereg": "Q190518",
+        "Tolna": "Q191625",
+        "Vas": "Q187677",
+        "Veszprém": "Q188890",
+        "Zala": "Q185374"
+      }
+    },
+    "BFA": {
+      "field": "region",
+      "qids": {
+        "Boucle du Mouhoun": "Q527093",
+        "Cascades": "Q850043",
+        "Centre": "Q515655",
+        "Centre-Est": "Q543006",
+        "Centre-Nord": "Q850064",
+        "Centre-Ouest": "Q850075",
+        "Centre-Sud": "Q853405",
+        "Est": "Q850088",
+        "Hauts-Bassins": "Q845303",
+        "Nord": "Q502320",
+        "Plateau-Central": "Q862606",
+        "Sahel": "Q665514",
+        "Sud-Ouest": "Q429149"
+      }
+    },
+    "LVA": {
+      "field": "region",
+      "qids": {
+        "Kurzeme": "Q6447622",
+        "Latgale": "Q16361110",
+        "Riga": "Q2600641",
+        "Vidzeme": "Q16355759",
+        "Zemgale": "Q16356777"
+      }
+    }
+  },
+  "stateLanguages": {
+    "Q30": ["en"],
+    "Q27": ["en"],
+    "Q145": ["en"]
+  },
+  "unitQids": {
+    "UKR-321": "Q170036",
+    "GUY-679": "Q1368802",
+    "PHL-5527": "Q726993",
+    "YEM-3496": "Q388291",
+    "MDG-5860": "Q1352996",
+    "MDG-5861": "Q474134",
+    "MDG-5862": "Q484625",
+    "MDG-5863": "Q178449",
+    "MDG-5864": "Q218981",
+    "MDG-5865": "Q16045730",
+    "MDG-5866": "Q757781",
+    "MDG-5867": "Q757782",
+    "MDG-5868": "Q757783",
+    "MDG-5869": "Q832223",
+    "MDG-5870": "Q740164",
+    "MDG-5871": "Q679739",
+    "MDG-5872": "Q1143947",
+    "MDG-5873": "Q1440747",
+    "MDG-5874": "Q1513970",
+    "MDG-5875": "Q573931",
+    "MDG-5876": "Q1514040",
+    "MDG-5878": "Q1344087",
+    "MDG-5879": "Q1143915",
+    "MDG-5880": "Q1165783",
+    "MDG-5881": "Q1463029",
+    "MDG-5882": "Q1462671"
+  }
+}

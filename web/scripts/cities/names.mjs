@@ -169,7 +169,7 @@ export function languagesOf(qid, ctx) {
 }
 
 /** The city's label for a language code (Chinese: the first of the usual Chinese label codes). */
-function labelIn(labels, code) {
+export function labelIn(labels, code) {
   if (CHINESE.has(code)) return CHINESE_LABELS.map((c) => labels[c]).find(Boolean);
   return labels[code];
 }

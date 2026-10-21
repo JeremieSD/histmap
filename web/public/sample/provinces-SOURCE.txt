@@ -1,0 +1,5 @@
+Province shapes (provinces.json label points and areas, provinces-lines.json): Natural Earth 1:10m admin-1 states and provinces, public domain, https://www.naturalearthdata.com
+Source: https://github.com/nvkelso/natural-earth-vector (commit 693f11422f4e08d2da4566b854dda53eb7c39fb3), geojson/ne_10m_admin_1_states_provinces.geojson
+Province names: Wikidata, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ (labels, P17, P37, P2936, P1705)
+Changed: units merged into first-level provinces (merge.json), label points and lines derived, lines simplified;
+names romanized (plain Latin letters), generic words removed, merged into year ranges by the state that holds each province.
