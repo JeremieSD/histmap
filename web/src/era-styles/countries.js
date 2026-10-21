@@ -6,13 +6,17 @@
 // Colours: famous associations (flag, national team, strategy-game convention) win; when two touching
 // states are too close (CIEDE2000 below MIN_NEIGHBOUR_DELTA_E, checked in test/unit/countries.test.js
 // on the 2024 neighbours), the less famous one moves, and its comment says so.
+// A `disputed` entry is an area whose source name does not identify one state: it gets no name on the
+// map and no hover text, and the muted DISPUTED_COLOUR; the neighbour check leaves it out.
 
 /** Colour of a border name that is not in the table. */
 export const DEFAULT_COLOUR = '#a89f8a';
 /** Least CIEDE2000 colour difference between two touching states. */
 export const MIN_NEIGHBOUR_DELTA_E = 12;
+/** Colour of a disputed area: a muted grey that reads as contested ground. */
+export const DISPUTED_COLOUR = '#9a9690';
 
-/** @type {Record<string, { local?: string, en?: string, colour?: string, parent?: string }>} */
+/** @type {Record<string, { local?: string, en?: string, colour?: string, parent?: string, disputed?: boolean }>} */
 export const COUNTRIES = {
   // Europe
   France: { local: 'France', en: 'France', colour: '#2a5db0' }, // why: bleu de France, Les Bleus, strategy-game blue
@@ -61,7 +65,8 @@ export const COUNTRIES = {
   'Republic of Bulgaria': { local: 'Balgariya', en: 'Bulgaria', colour: '#2a8a4a' }, // why: flag green
   Romania: { local: 'Romania', en: 'Romania', colour: '#fcd116' }, // why: team yellow
   'Republic of Moldova': { local: 'Moldova', en: 'Moldova', colour: '#2b8c8c' }, // why: teal (flag blue and yellow are Ukraine's and Romania's)
-  'Russian-occupied territories': { local: 'Pridnestrovie', en: 'Transnistria', colour: '#8c4a3c' }, // why: flag dark red with green
+  // The source name covers Transnistria and South Ossetia, two different areas.
+  'Russian-occupied territories': { disputed: true },
   Ukraine: { local: 'Ukraina', en: 'Ukraine', colour: '#2f6fc2' }, // why: flag blue
   'Republic of Belarus': { local: 'Belarus', en: 'Belarus', colour: '#4aa657' }, // why: flag green (red is Poland's and Latvia's)
   'Russian Federation': { local: 'Rossiya', en: 'Russia', colour: '#3e6b48' }, // why: strategy-game Russian green
@@ -74,7 +79,8 @@ export const COUNTRIES = {
   'Republic of Azerbaijan': { local: 'Azarbaycan', en: 'Azerbaijan', colour: '#00b5e2' }, // why: flag blue
   'Republic of Turkey': { local: 'Turkiye', en: 'Turkey', colour: '#e30a17' }, // why: Turkish red
   Syria: { local: 'Suriya', en: 'Syria', colour: '#8c6f4e' }, // why: no famous colour; earth brown
-  Mujahideen: { local: "Al-Mu'arada", en: 'Syrian opposition', colour: '#3a3a3a' }, // why: black band of the opposition flag (green is Lebanon's)
+  // A wrong source label over north and east Syria (several different holders).
+  Mujahideen: { disputed: true },
   Lebanon: { local: 'Lubnan', en: 'Lebanon', colour: '#00a651' }, // why: cedar green
   'State of Israel': { local: 'Yisrael', en: 'Israel', colour: '#0038b8' }, // why: flag blue
   'Gaza/Hamas': { local: 'Filastin', en: 'Palestine', colour: '#4c9a2a' }, // why: flag green
@@ -92,7 +98,7 @@ export const COUNTRIES = {
   'Islamic Republic of Iran': { local: 'Iran', en: 'Iran', colour: '#239f40' }, // why: flag green, Persian green
   // Central and South Asia
   Afghanistan: { local: 'Afghanistan', en: 'Afghanistan', colour: '#8a3324' }, // why: flag red and black
-  Taliban: { local: 'Taliban', en: 'Taliban', colour: '#ece8dc' }, // why: white flag
+  Taliban: { parent: 'Afghanistan' }, // the state is Afghanistan, whoever rules it
   Turkmenistan: { local: 'Turkmenistan', en: 'Turkmenistan', colour: '#e0d4b8' }, // why: white crescent of the flag (green is Iran's)
   'Republic of Uzbekistan': { local: "O'zbekiston", en: 'Uzbekistan', colour: '#1eb53a' }, // why: flag green (blue is Kazakhstan's)
   Kazakhstan: { local: 'Qazaqstan', en: 'Kazakhstan', colour: '#00afca' }, // why: flag sky blue
@@ -241,29 +247,40 @@ export const COUNTRIES = {
   'São Tomé and Príncipe': { local: 'Sao Tome e Principe', en: 'Sao Tome and Principe', colour: '#12ad2b' }, // why: flag green
 };
 
+// Letters that are not a base letter with an accent, as any-ascii writes them.
+const OWN_LETTERS = {
+  'ə': 'e', 'Ə': 'E', 'ø': 'o', 'Ø': 'O', 'æ': 'ae', 'Æ': 'Ae', 'œ': 'oe', 'Œ': 'Oe', 'ß': 'ss',
+  'đ': 'd', 'Đ': 'D', 'ł': 'l', 'Ł': 'L', 'ı': 'i', 'þ': 'th', 'Þ': 'Th', 'ð': 'd', 'Ð': 'D',
+  '‘': "'", '’': "'", 'ʼ': "'", 'ʻ': '',
+};
+
 /** Plain Latin letters (a small runtime form of the city pipeline's rule): accents dropped, then only
  *  ASCII letters, spaces, hyphens and apostrophes. */
-function plain(s) {
+export function plainName(s) {
   return String(s ?? '')
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/\p{M}/gu, '')
+    .replace(/[^\x00-\x7f]/g, (ch) => OWN_LETTERS[ch] ?? ch)
     .replace(/[^A-Za-z '-]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
-/** Local name, English name and colour of a border name (resolves `parent`; unknown -> default). */
+/** Local name, English name and colour of a border name (resolves `parent`; unknown -> default;
+ *  disputed -> null names). */
 export function countryOf(name) {
   const own = COUNTRIES[name];
-  if (!own) return { local: plain(name), en: name, colour: DEFAULT_COLOUR };
+  if (!own) return { local: plainName(name), en: name, colour: DEFAULT_COLOUR };
+  if (own.disputed) return { local: null, en: null, colour: DISPUTED_COLOUR };
   if (!own.parent) return { local: own.local, en: own.en, colour: own.colour };
   const up = countryOf(own.parent);
   return own.local ? { local: own.local, en: own.en, colour: up.colour } : up;
 }
 
-/** Hover text: "Local (English)", or one name when both are the same. */
+/** Hover text: "Local (English)", or one name when both are the same; null for a disputed area. */
 export function countryHoverText(name) {
   const { local, en } = countryOf(name);
+  if (local === null) return null;
   return local === en ? local : `${local} (${en})`;
 }
 
@@ -278,8 +295,9 @@ function matchExpr(pick, fallback) {
 /** Fill colour of a border area by its `name`. */
 export const countryColourExpr = () => matchExpr((c) => c.colour, DEFAULT_COLOUR);
 
-/** Map name (local) of a border feature by its `name`; unknown names show as they are. */
-export const countryNameExpr = () => matchExpr((c) => c.local, ['get', 'name']);
+/** Map name (local) of a border feature by its `name`; unknown names show as they are, disputed
+ *  areas show nothing (empty string). */
+export const countryNameExpr = () => matchExpr((c) => c.local ?? '', ['get', 'name']);
 
 // Colour difference: sRGB hex -> CIE Lab (D65) -> CIEDE2000 (Sharma, Wu & Dalal 2005).
 function hexToLab(hex) {

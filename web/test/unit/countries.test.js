@@ -5,12 +5,14 @@ import { plainLetters } from '../../scripts/cities/names.mjs';
 import {
   COUNTRIES,
   DEFAULT_COLOUR,
+  DISPUTED_COLOUR,
   MIN_NEIGHBOUR_DELTA_E,
   countryColourExpr,
   countryHoverText,
   countryNameExpr,
   countryOf,
   deltaE2000,
+  plainName,
 } from '../../src/era-styles/countries.js';
 
 const fixture = (f) => JSON.parse(readFileSync(new URL(`../fixtures/countries/${f}`, import.meta.url), 'utf8'));
@@ -27,7 +29,9 @@ describe('country table', () => {
 
   it('has parents that exist and colours only on states', () => {
     for (const [name, c] of Object.entries(COUNTRIES)) {
-      if (c.parent) {
+      if (c.disputed) {
+        expect(Object.keys(c), name).toEqual(['disputed']);
+      } else if (c.parent) {
         expect(COUNTRIES[c.parent], name).toBeTruthy();
         expect(c.colour, name).toBeUndefined();
       } else {
@@ -42,7 +46,8 @@ describe('country table', () => {
     const close = [];
     for (const [a, b] of PAIRS) {
       const [sa, sb] = [stateOf(a), stateOf(b)];
-      if (sa === sb) continue;
+      // Disputed areas have no state colour of their own and are left out.
+      if (sa === sb || COUNTRIES[sa].disputed || COUNTRIES[sb].disputed) continue;
       const d = deltaE2000(countryOf(a).colour, countryOf(b).colour);
       if (d < MIN_NEIGHBOUR_DELTA_E) close.push(`${a} / ${b}: ${d.toFixed(1)}`);
     }
@@ -62,6 +67,8 @@ describe('country table', () => {
     expect(countryOf('French Guiana').colour).toBe(countryOf('France').colour);
     expect(countryOf('Third Hellenic Republic')).toMatchObject({ local: 'Ellada', en: 'Greece' });
     expect(countryOf('Éire')).toMatchObject({ local: 'Eire', en: 'Ireland' });
+    expect(countryOf('Taliban')).toEqual(countryOf('Afghanistan'));
+    expect(countryOf('Afghanistan')).toMatchObject({ local: 'Afghanistan', en: 'Afghanistan' });
     expect(countryOf('Atlantis Núa')).toEqual({ local: 'Atlantis Nua', en: 'Atlantis Núa', colour: DEFAULT_COLOUR });
   });
 
@@ -69,6 +76,23 @@ describe('country table', () => {
     expect(countryHoverText('Federated Republic of Germany')).toBe('Deutschland (Germany)');
     expect(countryHoverText('Netherlands')).toBe('Nederland (Netherlands)');
     expect(countryHoverText('Mali Federation')).toBe('Mali');
+  });
+
+  it('gives disputed areas no name, no hover text and the disputed colour', () => {
+    for (const name of ['Russian-occupied territories', 'Mujahideen']) {
+      expect(countryOf(name)).toEqual({ local: null, en: null, colour: DISPUTED_COLOUR });
+      expect(countryHoverText(name)).toBeNull();
+      const expr = countryNameExpr();
+      expect(expr[expr.indexOf(name) + 1]).toBe('');
+    }
+    expect(countryColourExpr()[countryColourExpr().indexOf('Mujahideen') + 1]).toBe(DISPUTED_COLOUR);
+  });
+
+  it('strips accents in app code as the city pipeline does', () => {
+    const sample = ['Éire', "Côte d'Ivoire", 'São Tomé and Príncipe', 'Österreich', 'España', 'Moçambique',
+      'Türkiye', 'Česko', 'Magyarország', 'Ísland', 'Shqipëria', 'Lëtzebuerg', 'Hrvatska', 'Slovenská republika',
+      'Azərbaycan', "O‘zbekiston", 'Việt Nam', 'Guinée-Bissau', 'Al-Imārāt', 'Rapa Nui', 'Føroyar', 'Ísafjörður', 'Łódź', 'Đà Nẵng', 'Straße', 'Ağrı', 'Ærø', 'Hawaiʻi'];
+    for (const s of sample) expect(plainName(s), s).toBe(plainLetters(s));
   });
 
   it('has a colour difference that is zero for one colour and large for red and green', () => {
