@@ -17,6 +17,7 @@ import { globeChangeCamera } from './camera.js';
 import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
+import { nameHoverText } from './era-styles/countries.js';
 import { ERA_DEFS } from './era-styles/index.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
@@ -25,6 +26,7 @@ import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
+import { parseProvinces, provincesFor } from './provinces.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
   buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
@@ -40,6 +42,8 @@ const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
 
 const EMPTY = { type: 'FeatureCollection', features: [] };
+/** The layers that give a hover text, top first: the markers, then the map names of the era styles. */
+const HOVER_LAYERS = [CIRCLE_LAYER, 'city-labels', 'province-names', 'country-names'];
 const BORDERS_MESSAGE = 'Historical borders are not available now.';
 
 async function getJson(path) {
@@ -106,6 +110,12 @@ async function start() {
     citiesPromise = null;
     return [];
   }));
+  // The province names are decoration too (today style only): no names and no message if provinces.json fails.
+  let provincesPromise = null;
+  const loadProvinces = () => (provincesPromise ??= getJson('provinces.json').then(parseProvinces, () => {
+    provincesPromise = null;
+    return [];
+  }));
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
   const labelFilter = (era) => (era ? withoutCityLabels(itemsFilter(state), cities, citiesYear) : itemsFilter(state));
   /** Both marker filters for a style of `era`, as text: a style built with other filters needs applyFilter. */
@@ -157,6 +167,8 @@ async function start() {
   let drawingsGeneration = 0;
   let citiesShown = null; // the names in the cities source, joined
   let citiesGeneration = 0;
+  let provincesShown = null; // the names in the provinces source, joined
+  let provincesGeneration = 0;
   let preloadToken = 0;
   /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
   function preloadNeighbours(era) {
@@ -190,6 +202,8 @@ async function start() {
     drawingsGeneration++; // drop a drawing update that waits for the old style
     citiesShown = null;
     citiesGeneration++; // drop a city update that waits for the old style
+    provincesShown = null;
+    provincesGeneration++; // drop a province update that waits for the old style
   }
 
   let generation = 0;
@@ -276,6 +290,7 @@ async function start() {
     syncBorders();
     syncDrawings();
     syncCities();
+    syncProvinces();
   }
   const settleSoon = debounce(settle, 250);
 
@@ -393,6 +408,23 @@ async function start() {
     citiesShown = key;
   }
 
+  /** Shows the province names of the end year in the today style (the only style with a provinces source). */
+  async function syncProvinces() {
+    const my = ++provincesGeneration;
+    if (shownEra !== 'today') return;
+    const loaded = await loadProvinces();
+    if (my !== provincesGeneration) return;
+    const data = provincesFor(loaded, state.to);
+    const key = data.features.map((f) => f.properties.name).join('|');
+    if (key === provincesShown) return;
+    while (my === provincesGeneration && !map.getSource('provinces')) {
+      await new Promise((r) => map.once('styledata', r));
+    }
+    if (my !== provincesGeneration) return;
+    map.getSource('provinces').setData(data);
+    provincesShown = key;
+  }
+
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).
   let selected = null;
   const select = (feature) => {
@@ -450,15 +482,22 @@ async function start() {
     hideHover();
   });
   if (matchMedia('(hover: hover)').matches) {
-    map.on('mousemove', CIRCLE_LAYER, (e) => {
-      const props = e.features?.[0]?.properties;
-      if (!props || !pointOnGlobe(map, e.point)) {
-        hideHover();
-        map.getCanvas().style.cursor = '';
+    // A marker under the pointer gives its hover text; else the topmost map name (a city, province or
+    // country name of the era style) gives "Local (English)". The country names have it only in the today
+    // era: the older eras write the border name itself on the map.
+    map.on('mousemove', (e) => {
+      const layers = HOVER_LAYERS.filter((id) => map.getLayer(id) && (id !== 'country-names' || shownEra === 'today'));
+      const onGlobe = pointOnGlobe(map, e.point);
+      const hits = layers.length && onGlobe ? map.queryRenderedFeatures(e.point, { layers }) : [];
+      const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
+      map.getCanvas().style.cursor = marker ? 'pointer' : '';
+      if (marker) {
+        showHover(hoverText(marker.properties), e.point.x, e.point.y);
         return;
       }
-      map.getCanvas().style.cursor = 'pointer';
-      showHover(hoverText(props), e.point.x, e.point.y);
+      const name = hits.map((f) => nameHoverText(f.layer.id, f.properties)).find(Boolean);
+      if (name) showHover(name, e.point.x, e.point.y);
+      else hideHover();
     });
     // Leaving the canvas onto a panel gives no layer mouseleave.
     map.on('mouseout', hideHover);
@@ -518,6 +557,7 @@ async function start() {
       for (const year of [snap.start, snap.end]) if (year !== null) borders.load(year, 'lines').catch(() => {});
     }, () => {});
     loadCities();
+    if (eraFor(state.to) === 'today') loadProvinces();
   }
   await showGlobe(state.globe);
 }

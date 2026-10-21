@@ -7,7 +7,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { ERAS, eraFor } from '../../src/eras.js';
 import { curatedTwins, loadCitySet } from './cityset.mjs';
-import { controlLookup, controllersIn, resolveName, shadowed, timeline } from './names.mjs';
+import { cityEnglish, controlLookup, controllersIn, resolveName, shadowed, timeline } from './names.mjs';
 import { COMMIT as PLEIADES_COMMIT, SOURCES as PLEIADES_SOURCES, ensurePleiades, loadPleiades } from './pleiades.mjs';
 import { createWikidata } from './wikidata.mjs';
 
@@ -65,8 +65,9 @@ console.log(`${cities.length} cities`);
 
 // The state that holds each city in each snapshot (one snapshot file in memory at a time).
 const table = new Map(cities.map((c) => [c.id, []]));
-for (const { file } of snapshots) {
-  const { features } = JSON.parse(readFileSync(join(args.borders, file), 'utf8'));
+// Since Plan G a snapshot is split into `lines` and `areas` files; the areas give control.
+for (const s of snapshots) {
+  const { features } = JSON.parse(readFileSync(join(args.borders, s.areas ?? s.file), 'utf8'));
   controllersIn(features, cities, hbQids).forEach((q, k) => table.get(cities[k].id).push(q));
 }
 if (readFileSync(indexPath, 'utf8') !== indexText) {
@@ -110,7 +111,9 @@ for (const city of cities) {
       if (step <= 3) early[0]++;
     }
   }
-  out.push({ id: city.id, lon: round(city.lon), lat: round(city.lat), rank: city.rank, names });
+  // `en`: the English name for the hover text "Local (English)" (Plan H, spec goal 6).
+  const en = cityEnglish(entities.get(city.qid)?.labels) ?? cityEnglish({ en: city.label });
+  out.push({ id: city.id, lon: round(city.lon), lat: round(city.lat), rank: city.rank, en, names });
 }
 
 console.log('share of shown cities per step, per era (city-snapshot pairs from 3000 BCE, cities with a label in some year):');

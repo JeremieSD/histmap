@@ -103,6 +103,23 @@ export function plainLetters(s) {
     .replace(/^[\s'-]+|[\s'-]+$/g, '');
 }
 
+/** Generic words around an English city label (Wikidata labels some cities by their municipality). */
+const CITY_PREFIX = /^(?:(?:city|municipality|town|borough|commune|metropolitan city|canton) of )+/i;
+const CITY_SUFFIX = /(?: (?:metropolitan |urban |city )?municipality| municipal district| district| province)$/i;
+
+/**
+ * English name of a city for the hover text (Plan H, spec goal 6): the English label of its Wikidata
+ * `labels` (else the "mul" label) in plain letters, without a part after a comma or in brackets and without
+ * generic words ("Municipality of Ljubljana" → "Ljubljana"); an English name that holds "City" keeps it
+ * ("Mexico City"). Null when there is no label.
+ */
+export function cityEnglish(labels) {
+  const label = labels?.en ?? labels?.mul;
+  if (!label) return null;
+  const text = plainLetters(String(label).split(',')[0]).replace(CITY_PREFIX, '').replace(CITY_SUFFIX, '').trim();
+  return text || null;
+}
+
 /** The script of all letters of `text` (one of the accepted scripts or Han), else null. */
 function scriptOf(text) {
   const letters = text.match(/\p{L}/gu);

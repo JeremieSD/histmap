@@ -4,9 +4,11 @@
 // land (partly transparent, so the terrain shows), thin dark-brown borders, and the local country
 // names in spaced Roman capitals. No roads and no base-map place names.
 import { DARK_LOOK } from '../items-layer.js';
+import { PROVINCE_FONT } from '../provinces.js';
 import { COUNTRIES, countryColourExpr, countryNameExpr, countryOf } from './countries.js';
 
 const OMT = 'openmaptiles';
+const EMPTY = { type: 'FeatureCollection', features: [] };
 /** The sea in the OpenMapTiles water layer (its other classes are lake, river, pond, dock, swimming_pool). */
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 
@@ -29,6 +31,7 @@ export const PAINT = {
   wetland: '#8b9c78',
   border: '#3a2a1c',
   ink: '#22180e',
+  provinceInk: 'rgba(48, 33, 20, 0.85)', // province names: softer than the country and city names
 };
 
 /** OpenMapTiles land cover class -> colour. */
@@ -48,6 +51,13 @@ const COVER = [
 const BY_AREA = ['interpolate', ['linear'], ['get', 'area'], 0, 12, 50000, 13, 300000, 16, 1500000, 21, 8000000, 28];
 /** The names grow a little as the map zooms in, as names painted on the land would. */
 const NAME_SIZE = ['interpolate', ['linear'], ['zoom'], 2, ['*', 0.85, BY_AREA], 5, BY_AREA, 8, ['*', 1.6, BY_AREA]];
+
+/** Province name size by area (km²) at zoom 5: 11 px (a little above the 10 px city names) for small
+ *  provinces, 15.5 px for the largest, so below most country names; larger closer in, as the country names. */
+const PROVINCE_BY_AREA = ['interpolate', ['linear'], ['get', 'area'], 0, 11, 20000, 11.5, 100000, 13, 500000, 14.5, 1500000, 15.5];
+const PROVINCE_SIZE = ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.9, PROVINCE_BY_AREA], 5, PROVINCE_BY_AREA, 8, ['*', 1.4, PROVINCE_BY_AREA]];
+/** Large provinces (from 40,000 km²) show from zoom 4, all from zoom 5. */
+const PROVINCE_FROM = ['step', ['zoom'], false, 4, ['>=', ['get', 'area'], 40000], 5, true];
 
 /** Shallow band width (px) by zoom; it lies inside the water (offset by half its width). */
 const SHALLOW_WIDTH = ['interpolate', ['linear'], ['zoom'], 0, 3, 3, 8, 5, 12, 7, 14];
@@ -111,6 +121,10 @@ export default {
       type: 'raster-dem', tiles: [TERRARIUM_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: 12,
       attribution: 'Terrain Tiles: AWS Open Data, Mapzen and sources',
     },
+    // The province labels of the end year (main.js fills them from provinces.json).
+    provinces: { type: 'geojson', data: EMPTY },
+    // The lines between provinces do not change with the year: MapLibre loads the file itself.
+    'province-lines': { type: 'geojson', data: `${ctx.dataBase}provinces-lines.json`, maxzoom: 8 },
   }),
   landLayers: () => [
     {
@@ -146,6 +160,16 @@ export default {
       },
     },
     {
+      // Faint lines between the provinces of a state, over the fills and the relief, below the borders.
+      id: 'province-lines', type: 'line', source: 'province-lines', minzoom: 3,
+      layout: { 'line-join': 'round' },
+      paint: {
+        'line-color': PAINT.border,
+        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.4, 5, 0.7, 8, 1],
+        'line-opacity': ['interpolate', ['linear'], ['zoom'], 3, 0.25, 5, 0.45],
+      },
+    },
+    {
       // The sea again over the fills, the relief and the borders: the coarse border areas end at the coast.
       // Only the sea: borders along rivers and through lakes stay visible.
       id: 'sea-cover', above: 'borders-end', type: 'fill', source: OMT, 'source-layer': 'water', filter: OCEAN,
@@ -162,6 +186,27 @@ export default {
         'line-offset': SHALLOW_OFFSET,
         'line-blur': SHALLOW_WIDTH,
         'line-opacity': 0.6,
+      },
+    },
+    {
+      // Province names: italic serif in soft brown ink with a light halo. Placed after the country names
+      // and before the city names (higher layers are placed first), the largest provinces first.
+      id: 'province-names', above: 'city-labels', type: 'symbol', source: 'provinces', minzoom: 4, filter: PROVINCE_FROM,
+      layout: {
+        'text-field': ['get', 'name'],
+        'text-font': [PROVINCE_FONT],
+        'text-size': PROVINCE_SIZE,
+        'text-letter-spacing': 0.08,
+        'text-max-width': 7,
+        'text-padding': 4,
+        'symbol-sort-key': ['-', ['get', 'area']],
+        'text-pitch-alignment': 'map',
+      },
+      paint: {
+        'text-color': PAINT.provinceInk,
+        'text-halo-color': 'rgba(240, 230, 205, 0.6)',
+        'text-halo-width': 1.3,
+        'text-halo-blur': 0.6,
       },
     },
   ],

@@ -13,15 +13,18 @@ npm run cities -- --out public/sample --bbox -12,34,42,62         # sample (in g
 
 Options: `--borders <dir>` (border snapshots, default `public/data/borders`; the sample uses the full
 borders too), `--cache <dir>` (default `../../histmap-cities-cache`). Build the borders first: the build
-reads `index.json` and every snapshot, and stops with an error when `index.json` changes during the run
+reads `index.json` and the areas file of every snapshot, and stops with an error when `index.json` changes during the run
 (run it again then). The output is written to `cities.json.part` and then renamed. A file above 3 MB is
 not written. The build prints, per era, the share of the shown cities that got their name from each
-step of spec 4.2, and the share of steps 1–3 before 1800 (target 60 %; full build 2026-10-20 after the final review fixes: 76.3 %, 4,978 named cities, 1.33 MB; sample: 76.5 %, 3,220 cities, 1.05 MB). Shown cities = the cities in
+step of spec 4.2, and the share of steps 1–3 before 1800 (target 60 %; full build 2026-10-20 after the final review fixes: 76.3 %, 4,978 named cities, 1.33 MB; sample: 76.5 %, 3,220 cities, 1.05 MB; 2026-10-21 with `en`: 1.41 MB and 1.11 MB, no name changed). Shown cities = the cities in
 `cities.json` (a label in some year), counted once per snapshot year from 3000 BCE in which they exist;
 a city with no known start year counts from its first named year (cleanup ruling: before, it counted
 from 3000 BCE), and a city does not count in the years a checked city near it names the place.
 
-`cities.json` = `[{ id, lon, lat, rank, names: [{ from, to, name }] }]`: `id` is the QID, `names` are
+`cities.json` = `[{ id, lon, lat, rank, en, names: [{ from, to, name }] }]`: `id` is the QID, `en` the English
+name for the hover text "Local (English)" (plan H; `cityEnglish` in `names.mjs`: the Wikidata English label,
+else the "mul" label, in plain letters, without a part after a comma or in brackets and without generic words
+such as "Municipality of" or "Province"; "Mexico City" keeps "City"), `names` are
 merged year ranges (astronomical years, inclusive; `from: null` = open start for a city without a known
 start year, `to: null` = open end) over the years the city exists, and `name: null` means no label. A city with no name in any year is left out.
 

@@ -1,0 +1,144 @@
+// The province labels of the today map, the hover texts of the map names, and the English city names.
+import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
+import { describe, expect, it } from 'vitest';
+import { cityEnglish } from '../../scripts/cities/names.mjs';
+import { buildEraStyle } from '../../src/era-styles/build.js';
+import { localEnglish, nameHoverText } from '../../src/era-styles/countries.js';
+import { ERA_DEFS } from '../../src/era-styles/index.js';
+import { citiesFor } from '../../src/cities.js';
+import { PROVINCE_FONT, parseProvinces, provincesFor } from '../../src/provinces.js';
+
+const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' };
+
+const BAYERN = { id: 'Q980', lon: 11.65, lat: 48.71, area: 69804, en: 'Bavaria', names: [{ from: 2000, to: null, name: 'Bayern' }] };
+const EQUATORIA = {
+  id: 'Q488519', lon: 33.28, lat: 4.84, area: 68023, en: 'Eastern Equatoria',
+  names: [{ from: 2000, to: 2010, name: 'Sharq al-Istiwaiya' }, { from: 2011, to: null, name: 'Eastern Equatoria' }],
+};
+const LATE = { id: 'Q1', lon: 1, lat: 2, area: 10, en: 'Late', names: [{ from: 2014, to: null, name: 'Late' }] };
+
+describe('provincesFor', () => {
+  const names = (year) => provincesFor([BAYERN, EQUATORIA, LATE], year).features.map((f) => f.properties.name);
+
+  it('picks the name of the range that contains the year (ends included)', () => {
+    expect(names(2000)).toEqual(['Bayern', 'Sharq al-Istiwaiya']);
+    expect(names(2010)).toEqual(['Bayern', 'Sharq al-Istiwaiya']);
+    expect(names(2011)).toEqual(['Bayern', 'Eastern Equatoria']);
+    expect(names(2024)).toEqual(['Bayern', 'Eastern Equatoria', 'Late']);
+  });
+
+  it('gives no provinces before 2000', () => {
+    expect(provincesFor([BAYERN], 1999).features).toEqual([]);
+  });
+
+  it('gives point features with the name, the English name and the area', () => {
+    expect(provincesFor([BAYERN], 2020).features[0]).toEqual({
+      type: 'Feature',
+      properties: { name: 'Bayern', en: 'Bavaria', area: 69804 },
+      geometry: { type: 'Point', coordinates: [11.65, 48.71] },
+    });
+  });
+});
+
+describe('parseProvinces', () => {
+  it('keeps the provinces with a names list; anything else gives none', () => {
+    expect(parseProvinces([BAYERN, { id: 'Q2' }, null])).toEqual([BAYERN]);
+    expect(parseProvinces({ provinces: [] })).toEqual([]);
+    expect(parseProvinces(null)).toEqual([]);
+  });
+});
+
+describe('hover texts of the map names', () => {
+  it('gives "Local (English)", or one name when both are the same', () => {
+    expect(localEnglish('Al-Quds', 'Jerusalem')).toBe('Al-Quds (Jerusalem)');
+    expect(localEnglish('Istanbul', 'Istanbul')).toBe('Istanbul');
+    expect(localEnglish('Bayern', null)).toBe('Bayern');
+    expect(localEnglish('', 'X')).toBeNull();
+  });
+
+  it('reads the country, province and city name layers', () => {
+    expect(nameHoverText('country-names', { name: 'Kingdom of Spain' })).toBe('Espana (Spain)');
+    expect(nameHoverText('province-names', { name: 'Bayern', en: 'Bavaria' })).toBe('Bayern (Bavaria)');
+    expect(nameHoverText('city-labels', { name: 'Roma', en: 'Rome' })).toBe('Roma (Rome)');
+    expect(nameHoverText('items-circles', { name: 'X' })).toBeNull();
+  });
+});
+
+describe('English city names', () => {
+  it('takes the English label in plain letters without generic words', () => {
+    expect(cityEnglish({ en: 'Kraków' })).toBe('Krakow');
+    expect(cityEnglish({ en: 'Municipality of Ljubljana' })).toBe('Ljubljana');
+    expect(cityEnglish({ en: 'City of Brussels' })).toBe('Brussels');
+    expect(cityEnglish({ en: 'Kemi Municipality' })).toBe('Kemi');
+    expect(cityEnglish({ en: 'Konya Province' })).toBe('Konya');
+    expect(cityEnglish({ en: 'Canton of Basel-Stadt' })).toBe('Basel-Stadt');
+    expect(cityEnglish({ en: 'Paris (France)' })).toBe('Paris');
+    expect(cityEnglish({ en: 'Mexico City' })).toBe('Mexico City'); // its English name
+    expect(cityEnglish({ mul: 'Tokyo' })).toBe('Tokyo');
+    expect(cityEnglish({})).toBeNull();
+  });
+
+  it('puts the English name on the city labels', () => {
+    const city = { id: 'Q220', lon: 12.48, lat: 41.89, rank: 1, en: 'Rome', names: [{ from: null, to: null, name: 'Roma' }] };
+    expect(citiesFor([city], 2000).features[0].properties).toEqual({ name: 'Roma', rank: 1, en: 'Rome' });
+  });
+});
+
+describe('province layers of the today style', () => {
+  const s = buildEraStyle(ERA_DEFS.today, CTX);
+  const ids = s.layers.map((l) => l.id);
+  const at = (id) => ids.indexOf(id);
+  const layer = (id) => s.layers.find((l) => l.id === id);
+
+  it('has the province sources: the labels (filled by main.js) and the lines file', () => {
+    expect(s.sources.provinces).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    expect(s.sources['province-lines']).toMatchObject({ type: 'geojson', data: 'http://x/data/provinces-lines.json' });
+    expect(validateStyleMin(s)).toEqual([]);
+  });
+
+  it('draws thin faint province lines above the fills and below the country borders, from zoom 3', () => {
+    const l = layer('province-lines');
+    expect(l).toMatchObject({ type: 'line', source: 'province-lines', minzoom: 3 });
+    expect(at('province-lines')).toBeGreaterThan(at('hillshade'));
+    expect(at('province-lines')).toBeLessThan(at('borders-start'));
+    const op = l.paint['line-opacity'];
+    expect(Math.max(...op.slice(3).filter((_, i) => i % 2 === 1))).toBeLessThanOrEqual(0.5);
+  });
+
+  it('writes the province names in an italic serif, placed after the country names and before the city names', () => {
+    const n = layer('province-names');
+    expect(n).toMatchObject({ type: 'symbol', source: 'provinces' });
+    expect(n.layout['text-font']).toEqual([PROVINCE_FONT]);
+    expect(PROVINCE_FONT).toMatch(/Italic/);
+    expect(at('province-names')).toBeGreaterThan(at('sea-shallows'));
+    // Higher layers are placed first: country names, then provinces, then cities.
+    expect(at('province-names')).toBeGreaterThan(at('city-labels'));
+    expect(at('province-names')).toBeLessThan(at('country-names'));
+  });
+
+  it('sizes the province names by area between the city size (10 px) and the country size at zoom 5', () => {
+    const size = layer('province-names').layout['text-size'];
+    expect(size.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);
+    const byArea = size[size.indexOf(5) + 1];
+    const sizes = byArea.slice(3).filter((_, i) => i % 2 === 1);
+    expect(Math.min(...sizes)).toBeGreaterThanOrEqual(10);
+    expect(Math.max(...sizes)).toBeLessThan(16); // a large country name is 16-28 px at zoom 5
+  });
+
+  it('shows large provinces from zoom 4 and all from zoom 5', () => {
+    const f = layer('province-names').filter;
+    expect(f.slice(0, 2)).toEqual(['step', ['zoom']]);
+    expect(f).toContain(4);
+    expect(f).toContain(5);
+    expect(layer('province-names').minzoom).toBe(4);
+  });
+
+  it('only the today era has provinces', () => {
+    for (const [id, def] of Object.entries(ERA_DEFS)) {
+      if (id === 'today') continue;
+      const style = buildEraStyle(def, CTX);
+      expect(style.sources.provinces, id).toBeUndefined();
+      expect(style.layers.some((l) => l.id.startsWith('province')), id).toBe(false);
+    }
+  });
+});

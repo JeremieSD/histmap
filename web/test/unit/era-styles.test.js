@@ -74,7 +74,8 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
   it('has the areas source exactly when a layer uses it', () => {
     expect(Boolean(s.sources['borders-areas'])).toBe(s.layers.some((l) => l.source === 'borders-areas'));
     expect(Boolean(s.sources['borders-areas'])).toBe(['blaeu', 'imperial'].includes(id) || Boolean(def.palette.fills || def.fillColour));
-    for (const l of s.layers.filter((x) => JSON.stringify(x.filter ?? '').includes('"area"'))) expect(l.source).toBe('borders-areas');
+    // Layers on the area features (kind "area"; the provinces' `area` property is their size, not a kind).
+    for (const l of s.layers.filter((x) => JSON.stringify(x.filter ?? '').includes('"k"],"area"'))) expect(l.source).toBe('borders-areas');
   });
 
   it('shows no modern borders or country labels', () => {

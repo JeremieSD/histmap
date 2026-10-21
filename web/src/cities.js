@@ -4,7 +4,7 @@
 const covers = (r, year) => (r.from === null || r.from <= year) && (r.to === null || year <= r.to);
 
 /**
- * The city labels for `year`: a point feature with `name` and `rank` for each city whose name
+ * The city labels for `year`: a point feature with `name`, `rank` (and `en`) for each city whose name
  * range contains `year`. Cities with a null name or with no range for `year` are left out.
  */
 export function citiesFor(cities, year) {
@@ -14,7 +14,8 @@ export function citiesFor(cities, year) {
     if (!name) continue;
     features.push({
       type: 'Feature',
-      properties: { name, rank: c.rank },
+      // `en`: the English name for the hover text, when cities.json has one.
+      properties: c.en ? { name, rank: c.rank, en: c.en } : { name, rank: c.rank },
       geometry: { type: 'Point', coordinates: [c.lon, c.lat] },
     });
   }

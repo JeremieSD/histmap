@@ -283,8 +283,22 @@ export function countryOf(name) {
 export function countryHoverText(name) {
   if (!name) return null;
   const { local, en } = countryOf(name);
+  return localEnglish(local, en);
+}
+
+/** "Local (English)", for example "Al-Quds (Jerusalem)"; one name when both are the same or there is
+ *  no English name; null without a local name. */
+export function localEnglish(local, en) {
   if (!local) return null;
-  return local === en ? local : `${local} (${en})`;
+  return !en || local === en ? local : `${local} (${en})`;
+}
+
+/** Hover text of a map name under the pointer, by its layer: the country names (by border name), the
+ *  province names and the city names (local `name`, English `en`); null for other layers. */
+export function nameHoverText(layer, props) {
+  if (layer === 'country-names') return countryHoverText(props.name);
+  if (layer === 'province-names' || layer === 'city-labels') return localEnglish(props.name, props.en);
+  return null;
 }
 
 /** MapLibre `match` on the feature's `name` from each table name to `pick(countryOf(name))`. */

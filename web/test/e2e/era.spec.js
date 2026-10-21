@@ -505,3 +505,107 @@ for (const [id, hash] of ERA_SHOTS) {
     expect(errors).toEqual([]);
   });
 }
+
+/** A point of the map canvas (CSS px) where the topmost marker or map name is a feature of `layer`,
+ *  not under a panel; searched around each rendered feature. `name`: only that name; `bilingual`: only
+ *  a name that differs from its English name. */
+async function topPoint(page, layer, { name = null, bilingual = false } = {}) {
+  return page.evaluate(([layer, name, bilingual]) => {
+    const pass = (p) => (name === null || p.name === name) && (!bilingual || (p.en && p.name !== p.en));
+    const { map } = window.histmap;
+    const canvas = map.getCanvas();
+    const box = canvas.getBoundingClientRect();
+    const free = (x, y) => document.elementFromPoint(box.left + x, box.top + y) === canvas;
+    const layers = ['items-circles', 'city-labels', 'province-names', 'country-names'].filter((id) => map.getLayer(id));
+    for (const f of map.queryRenderedFeatures({ layers: [layer] })) {
+      if (!pass(f.properties)) continue;
+      const p = map.project(f.geometry.coordinates);
+      for (let dy = 0; dy <= 40; dy += 2) {
+        for (let dx = -60; dx <= 60; dx += 3) {
+          for (const y of [p.y + dy, p.y - dy]) {
+            const x = p.x + dx;
+            const top = map.queryRenderedFeatures([x, y], { layers })[0];
+            if (top?.layer.id === layer && pass(top.properties) && free(x, y)) return { x, y, props: top.properties };
+          }
+        }
+      }
+    }
+    return null;
+  }, [layer, name, bilingual]);
+}
+
+/** Moves the mouse to a map point (CSS px of the canvas) in small steps, as a real mouse does. */
+async function hoverAt(page, pt) {
+  const box = await page.locator('#map canvas').boundingBox();
+  await page.mouse.move(box.x + pt.x, box.y + pt.y, { steps: 4 });
+}
+
+test('the today era shows the province names and lines of the sample', async ({ page }) => {
+  await open(page, '#lat=48.5&lon=11&z=6&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  const provinces = () => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['province-names'] })
+    .map((f) => f.properties.name));
+  await expect.poll(async () => (await provinces()).length).toBeGreaterThan(3);
+  // Local names of the sample, not the English ones (Tirol, Wallonie, Luzern, Bayern, ...).
+  const local = ['Tirol', 'Wallonie', 'Luzern', 'Bayern', 'Jihocesky', 'Bourgogne-Franche-Comte'];
+  expect((await provinces()).some((n) => local.includes(n))).toBe(true);
+  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('province-lines').length)).toBeGreaterThan(0);
+  // Hover on a province name: the local name with the English name in brackets.
+  const pt = await topPoint(page, 'province-names', { bilingual: true });
+  expect(pt).not.toBeNull();
+  await hoverAt(page, pt);
+  await expect(page.locator('#hover')).toHaveText(`${pt.props.name} (${pt.props.en})`);
+  // Another era has no provinces.
+  await page.locator('#eras button', { hasText: '19th c.' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');
+  expect(await page.evaluate(() => !!window.histmap.map.getSource('provinces'))).toBe(false);
+});
+
+test('missing provinces.json: no province names, no message, no errors', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/provinces.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, '#lat=48.5&lon=11&z=6&y=2000,2024');
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(async () => (await window.histmap.map.getSource('provinces').getData()).features.length)).toBe(0);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('hover on a country name gives the local and the English name; a marker under the pointer wins', async ({ page }) => {
+  await open(page, '#lat=40&lon=-3.5&z=5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['country-names'] })
+    .map((f) => f.properties.name))).toContain('Kingdom of Spain');
+  const country = await topPoint(page, 'country-names', { name: 'Kingdom of Spain' });
+  expect(country).not.toBeNull();
+  await hoverAt(page, country);
+  await expect(page.locator('#hover')).toHaveText('Espana (Spain)');
+
+  // A marker: its own hover text, also where a map name lies under it.
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['items-circles'] }).length)).toBeGreaterThan(0);
+  const marker = await page.evaluate(() => {
+    const { map } = window.histmap;
+    const canvas = map.getCanvas();
+    const box = canvas.getBoundingClientRect();
+    const names = ['city-labels', 'province-names', 'country-names'];
+    let any = null;
+    for (const f of map.queryRenderedFeatures({ layers: ['items-circles'] })) {
+      const c = map.project(f.geometry.coordinates);
+      for (const [dx, dy] of [[0, 0], [2, 0], [-2, 0], [0, 2], [0, -2]]) {
+        const [x, y] = [c.x + dx, c.y + dy];
+        if (document.elementFromPoint(box.left + x, box.top + y) !== canvas) continue;
+        const hits = map.queryRenderedFeatures([x, y], { layers: ['items-circles', ...names] });
+        if (hits[0]?.layer.id !== 'items-circles') continue;
+        const pt = { x, y, props: hits[0].properties, onName: hits.some((h) => names.includes(h.layer.id)) };
+        if (pt.onName) return pt;
+        any ??= pt;
+      }
+    }
+    return any;
+  });
+  expect(marker).not.toBeNull();
+  expect(marker.onName).toBe(true); // the sample has a marker on a name in this view
+  await hoverAt(page, marker);
+  await expect(page.locator('#hover')).toContainText(marker.props.label ?? marker.props.title);
+});
