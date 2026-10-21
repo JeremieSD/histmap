@@ -112,7 +112,8 @@ for (const city of cities) {
     }
   }
   // `en`: the English name for the hover text "Local (English)" (Plan H, spec goal 6).
-  const en = cityEnglish(entities.get(city.qid)?.labels) ?? cityEnglish({ en: city.label });
+  const local = names.map((n) => n.name);
+  const en = cityEnglish(entities.get(city.qid)?.labels, local) ?? cityEnglish({ en: city.label }, local);
   out.push({ id: city.id, lon: round(city.lon), lat: round(city.lat), rank: city.rank, en, names });
 }
 

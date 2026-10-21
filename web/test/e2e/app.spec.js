@@ -56,8 +56,8 @@ test('time slider changes the filter and the hash', async ({ page }) => {
   await expect(page.locator('#from-label')).toHaveText('1500');
   await expect(page.locator('#to-label')).toHaveText('1800');
   await expect.poll(() => page.evaluate(() => location.hash)).toContain('y=1500,1800');
-  const filter = await page.evaluate(() => JSON.stringify(window.histmap.map.getFilter('items-circles')));
-  expect(filter).toContain('1800');
+  // The filter follows the slider at most every 120 ms (Plan G), so it is polled, not read once.
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getFilter('items-circles')))).toContain('1800');
   await expect(page.locator('#undated')).toBeChecked();
 });
 

@@ -485,22 +485,38 @@ async function start() {
     // A marker under the pointer gives its hover text; else the topmost map name (a city, province or
     // country name of the era style) gives "Local (English)". The country names have it only in the today
     // era: the older eras write the border name itself on the map.
-    map.on('mousemove', (e) => {
+    // The query runs at most once per frame, on the last pointer position; not while the map moves or a
+    // mouse button is down (a drag pans the map).
+    let hoverPoint = null;
+    const updateHover = perFrame(() => {
+      const point = hoverPoint;
+      if (!point) return;
       const layers = HOVER_LAYERS.filter((id) => map.getLayer(id) && (id !== 'country-names' || shownEra === 'today'));
-      const onGlobe = pointOnGlobe(map, e.point);
-      const hits = layers.length && onGlobe ? map.queryRenderedFeatures(e.point, { layers }) : [];
+      const hits = layers.length && pointOnGlobe(map, point) ? map.queryRenderedFeatures(point, { layers }) : [];
       const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
       map.getCanvas().style.cursor = marker ? 'pointer' : '';
       if (marker) {
-        showHover(hoverText(marker.properties), e.point.x, e.point.y);
+        showHover(hoverText(marker.properties), point.x, point.y);
         return;
       }
       const name = hits.map((f) => nameHoverText(f.layer.id, f.properties)).find(Boolean);
-      if (name) showHover(name, e.point.x, e.point.y);
+      if (name) showHover(name, point.x, point.y);
       else hideHover();
     });
+    map.on('mousemove', (e) => {
+      if (map.isMoving() || e.originalEvent.buttons !== 0) {
+        hoverPoint = null;
+        hideHover();
+        return;
+      }
+      hoverPoint = e.point;
+      updateHover();
+    });
     // Leaving the canvas onto a panel gives no layer mouseleave.
-    map.on('mouseout', hideHover);
+    map.on('mouseout', () => {
+      hoverPoint = null;
+      hideHover();
+    });
   }
   async function openItem(feature) {
     const props = feature.properties;

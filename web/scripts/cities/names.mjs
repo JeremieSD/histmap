@@ -111,12 +111,20 @@ const CITY_SUFFIX = /(?: (?:metropolitan |urban |city )?municipality| municipal 
  * English name of a city for the hover text (Plan H, spec goal 6): the English label of its Wikidata
  * `labels` (else the "mul" label) in plain letters, without a part after a comma or in brackets and without
  * generic words ("Municipality of Ljubljana" → "Ljubljana"); an English name that holds "City" keeps it
- * ("Mexico City"). Null when there is no label.
+ * ("Mexico City"), and so does a generic phrase that one of `localNames` (the city's map names) holds
+ * ("City of London"). Null when there is no label.
  */
-export function cityEnglish(labels) {
+export function cityEnglish(labels, localNames = []) {
   const label = labels?.en ?? labels?.mul;
   if (!label) return null;
-  const text = plainLetters(String(label).split(',')[0]).replace(CITY_PREFIX, '').replace(CITY_SUFFIX, '').trim();
+  const plain = plainLetters(String(label).split(',')[0]);
+  // A generic phrase that a local name holds too is part of the name ("City of London"): it stays.
+  const local = localNames.filter(Boolean).map((n) => n.toLowerCase());
+  const strip = (text, re) => {
+    const m = re.exec(text);
+    return m && !local.some((n) => n.includes(m[0].trim().toLowerCase())) ? text.replace(re, '') : text;
+  };
+  const text = strip(strip(plain, CITY_PREFIX), CITY_SUFFIX).trim();
   return text || null;
 }
 

@@ -69,6 +69,9 @@ describe('English city names', () => {
     expect(cityEnglish({ en: 'Kraków' })).toBe('Krakow');
     expect(cityEnglish({ en: 'Municipality of Ljubljana' })).toBe('Ljubljana');
     expect(cityEnglish({ en: 'City of Brussels' })).toBe('Brussels');
+    // A phrase that the local name holds too stays: one name in the hover text.
+    expect(cityEnglish({ en: 'City of London' }, ['City of London'])).toBe('City of London');
+    expect(cityEnglish({ en: 'Kocaeli Province' }, ['Kocaeli'])).toBe('Kocaeli');
     expect(cityEnglish({ en: 'Kemi Municipality' })).toBe('Kemi');
     expect(cityEnglish({ en: 'Konya Province' })).toBe('Konya');
     expect(cityEnglish({ en: 'Canton of Basel-Stadt' })).toBe('Basel-Stadt');

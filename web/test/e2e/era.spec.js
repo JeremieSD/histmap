@@ -519,7 +519,9 @@ async function topPoint(page, layer, { name = null, bilingual = false } = {}) {
     const layers = ['items-circles', 'city-labels', 'province-names', 'country-names'].filter((id) => map.getLayer(id));
     for (const f of map.queryRenderedFeatures({ layers: [layer] })) {
       if (!pass(f.properties)) continue;
-      const p = map.project(f.geometry.coordinates);
+      // Whole pixels: the mouse moves to whole pixels too.
+      const q = map.project(f.geometry.coordinates);
+      const p = { x: Math.round(q.x), y: Math.round(q.y) };
       for (let dy = 0; dy <= 40; dy += 2) {
         for (let dx = -60; dx <= 60; dx += 3) {
           for (const y of [p.y + dy, p.y - dy]) {
@@ -608,4 +610,16 @@ test('hover on a country name gives the local and the English name; a marker und
   expect(marker.onName).toBe(true); // the sample has a marker on a name in this view
   await hoverAt(page, marker);
   await expect(page.locator('#hover')).toContainText(marker.props.label ?? marker.props.title);
+});
+
+test('missing provinces-lines.json: no province lines, no message, no page errors', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/provinces-lines.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, '#lat=48.5&lon=11&z=6&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(() => window.histmap.map.querySourceFeatures('province-lines').length)).toBe(0);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
 });

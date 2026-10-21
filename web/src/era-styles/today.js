@@ -31,7 +31,7 @@ export const PAINT = {
   wetland: '#8b9c78',
   border: '#3a2a1c',
   ink: '#22180e',
-  provinceInk: 'rgba(48, 33, 20, 0.85)', // province names: softer than the country and city names
+  provinceInk: 'rgba(48, 33, 20, 0.75)', // province names: softer than the country and city names
 };
 
 /** OpenMapTiles land cover class -> colour. */
@@ -102,7 +102,8 @@ export default {
     labelHalo: 'rgba(240, 230, 205, 0.3)',
     fills: null,
   },
-  fonts: { names: 'Cinzel Regular', cities: 'Noto Sans Italic' },
+  // Upright serif city names: unlike the italic province names and the italic sans marker labels.
+  fonts: { names: 'Cinzel Regular', cities: 'EB Garamond Regular' },
   nameCase: 'upper',
   nameField: countryNameExpr(),
   nameSize: NAME_SIZE,
@@ -123,7 +124,8 @@ export default {
     },
     // The province labels of the end year (main.js fills them from provinces.json).
     provinces: { type: 'geojson', data: EMPTY },
-    // The lines between provinces do not change with the year: MapLibre loads the file itself.
+    // The lines between provinces do not change with the year, so MapLibre loads the file itself, in its
+    // worker (full set 2.4 MB, sample 0.5 MB). A failed load leaves the lines out, with no message.
     'province-lines': { type: 'geojson', data: `${ctx.dataBase}provinces-lines.json`, maxzoom: 8 },
   }),
   landLayers: () => [
@@ -196,7 +198,7 @@ export default {
         'text-field': ['get', 'name'],
         'text-font': [PROVINCE_FONT],
         'text-size': PROVINCE_SIZE,
-        'text-letter-spacing': 0.08,
+        'text-letter-spacing': 0.1,
         'text-max-width': 7,
         'text-padding': 4,
         'symbol-sort-key': ['-', ['get', 'area']],
