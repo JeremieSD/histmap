@@ -51,7 +51,7 @@ export const GENERIC_WORDS = [
   'land', 'republic', 'krai', 'okrug', 'canton', 'emirate', 'municipality',
   // Slavic and other Cyrillic labels (after romanization)
   'oblast', 'oblasti', 'oblys', 'kray', 'avtonomnyy okrug', 'avtonomnaya oblast', 'avtonomna respublika',
-  'respublika', 'respublikasi', 'kraj', 'wojewodztwo', 'zupanija', 'hlavni mesto', 'samosprava',
+  'respublika', 'respublikasi', 'respublikasy', 'respublikahy', 'kraj', 'wojewodztwo', 'zupanija', 'hlavni mesto', 'samosprava',
   // Turkish and Arabic
   'il', 'ili', 'vilayeti', 'vilayet', 'muhafazat', 'muhafazah', 'wilayat', 'wilaya',
   // Romance
@@ -64,14 +64,17 @@ export const GENERIC_WORDS = [
   'district', 'distrikt', 'okres', 'obcina', 'opshtina', 'gouvernorat', 'mohafazat', 'mestna obcina', 'opcina', 'opstina', 'glavni grad', 'comune',
   'komuna e', 'qarku i', 'savivaldybe', 'rajono savivaldybe', 'miesto savivaldybe', 'rayon', 'rayonu', 'raion',
   'parish', 'division', 'kommune', 'lungsod ng', 'municipio', 'estado', 'thanh pho',
-  // Central Asia
-  'viloyati', 'viloyat', 'oblysy',
+  'upravni okrug', 'regional corporation', 'eparchia', 'regjun', 'statisticna regija', 'statistical region',
+  // Central Asia, Belarus, Kyrgyzstan, Turkmenistan
+  'viloyati', 'viloyat', 'oblysy', 'oblusu', 'welayaty', 'voblasts',
+  // Africa (Swahili, Moldova, Zulu/Xhosa, Hausa, Kinyarwanda, Malagasy) and Kurdish
+  'mkoa', 'raionul', 'provense', 'iprovense', 'yankin', 'intara', 'faritra', 'parezgeha',
 ];
 
 /** Words that are generic only before a connector ("Comunidad de Madrid", but "Comunidad Valenciana";
  *  "Distrito de Lisboa", but "Distrito Federal"). */
 const BEFORE_CONNECTOR = ['comunidad', 'comunitat', 'principado', 'distrito', 'district', 'territory', 'territorio'];
-const CONNECTORS = new Set(['de', 'del', 'di', 'della', 'delle', 'dei', 'du', 'des', 'of', 'do', 'da', 'dos', 'das', 'la', 'the']);
+const CONNECTORS = new Set(['de', 'del', 'di', 'della', 'delle', 'dei', 'du', 'des', 'of', 'do', 'da', 'dos', 'das', 'la', 'the', 'ya', 'wa']);
 /** Proper names that only look generic. */
 const KEEP = new Set(['free state', 'republika srpska', 'republic srpska', 'distrito federal', 'federal district', 'capital district', 'distrito nacional', 'distrito capital']);
 
@@ -81,7 +84,13 @@ const sameWords = (words, at, phrase) => phrase.every((w, i) => words[at + i] ==
 /** A plain-letter name without generic words at its start or end; never empty (a name that is only a
  *  generic word is kept). The first letter is capitalised ("wojewodztwo mazowieckie" → "Mazowieckie"). */
 export function stripGeneric(name) {
+  return stripWords(name).text;
+}
+
+/** `stripGeneric` with `removed` = whether a generic word was dropped. */
+function stripWords(name) {
   let words = String(name ?? '').trim().split(/\s+/).filter(Boolean);
+  const before = words.length;
   for (let changed = true; changed; ) {
     changed = false;
     const lower = words.map((w) => w.toLowerCase());
@@ -108,15 +117,18 @@ export function stripGeneric(name) {
       changed = true;
     }
   }
-  const text = words.join(' ').replace(/^d'(?=\p{L})/u, '');
-  return text.charAt(0).toUpperCase() + text.slice(1);
+  const text = words.join(' ').replace(/^[dy]'(?=\p{L})/u, '');
+  return { text: capitalise(text), removed: words.length < before };
 }
+
+const capitalise = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 
 // Chinese and Korean suffixes for province, region and city, cut from the label before romanization
 // (romanization writes Chinese and Korean as one word). Longest first.
 const CJK_SUFFIXES = [
   '特别行政区', '特別行政區', '维吾尔自治区', '維吾爾自治區', '壮族自治区', '壯族自治區', '回族自治区', '回族自治區',
-  '自治区', '自治區', '省', '市', '특별자치도', '특별자치시', '특별시', '광역시', '도',
+  '特别市', '特別市', '广域市', '廣域市', '自治区', '自治區', '省', '市', '县', '縣',
+  '특별자치도', '특별자치시', '특별시', '광역시', '직할시', '도',
 ];
 
 function stripCjk(label) {
@@ -137,36 +149,132 @@ const sameLanguage = (a, b) => a === b || (a.startsWith('zh') && b.startsWith('z
 /** Label codes of state `qid`: `ctx.stateLanguages` (a checked override: the United States list Hawaiian
  *  and Spanish as official languages but not English) or the city pipeline's `languagesOf`. */
 export function stateCodes(qid, ctx) {
-  return ctx.stateLanguages?.[qid] ?? languagesOf(qid, ctx);
+  return aliased(ctx.stateLanguages?.[qid] ?? languagesOf(qid, ctx));
+}
+
+/** Label codes that Wikidata keeps for an older script form of a language: Moldovan "mo" labels are
+ *  Cyrillic ("Кишинэу"); the language is Romanian ("ro": "Chisinau"). */
+const CODE_ALIAS = { mo: 'ro' };
+const aliased = (codes) => [...new Set(codes.map((c) => CODE_ALIAS[c] ?? c))];
+
+/** Latin forms of a language that Wikidata keeps under their own label codes; tried before romanizing
+ *  the main (Cyrillic) label (Serbian: the sr-el label, not a romanized Cyrillic one). */
+const LATIN_LABELS = { sr: ['sr-el', 'sr-latn', 'sh'] };
+
+/** Languages whose province names are adjectives before the generic word ("Moskovskaya oblast", "Lvivska
+ *  oblast"): the adjective alone is not a name, so the full label is kept (the oblast and its capital
+ *  city are different places). Suffixes of the last word, in plain letters. */
+const ADJECTIVAL = {
+  ru: ['skaya', 'skiy', 'skii', 'skoy', 'ckaya', 'ckiy'],
+  uk: ['ska', 'skyi', 'zka'],
+  be: ['skaya', 'skaja', 'ckaya', 'ski'],
+  bg: ['ska', 'ski'],
+  mk: ['ski', 'ska', 'cki'],
+  sr: ['ski', 'cki', 'ska'],
+};
+/** Languages whose province names are genitives before the generic word ("Stockholms lan", "Vilniaus
+ *  apskritis", "Perifereia Attikis"): the nominative is the region's usual name. Genitive endings,
+ *  longest first. */
+const GENITIVE = {
+  sv: ['s'],
+  fi: ['en', 'n'],
+  lt: ['aus', 'ios', 'io', 'os', 'iu', 'es', 'o'],
+  lv: ['es', 's'],
+  el: ['ias', 'is', 'ou', 'as'],
+  sq: ['es', 'it', 's'],
+};
+
+const endsWithAny = (text, suffixes) => suffixes.find((x) => text.toLowerCase().endsWith(x)) ?? null;
+
+/** Whether `text` (a name after its generic words were dropped) is an adjective or a genitive in `code`. */
+export function isOblique(text, code) {
+  const list = ADJECTIVAL[code] ?? GENITIVE[code];
+  return Boolean(list && endsWithAny(text.split(' ').at(-1), list));
+}
+
+/** The nominative of a one-word genitive region name from its capital city (P36): the capital's name in
+ *  the same language when it starts with the name's stem ("Vilniaus" → "Vilnius", "Stockholms" →
+ *  "Stockholm", "Elbasanit" → "Elbasan"); else null. */
+function capitalNominative(entity, text, code, ctx) {
+  const suffix = endsWithAny(text, GENITIVE[code] ?? []);
+  if (!suffix || text.includes(' ')) return null;
+  const stem = text.slice(0, -suffix.length).toLowerCase();
+  if (stem.length < 3) return null;
+  for (const qid of entity.claims?.P36 ?? []) {
+    const capital = ctx.entities.get(qid);
+    const label = capital && (labelIn(capital.labels ?? {}, code) ?? capital.labels?.mul);
+    const name = label && acceptedName(firstPart(label), code);
+    if (name && !name.includes(' ') && name.toLowerCase().startsWith(stem) && name.length - stem.length <= 3) return name;
+  }
+  return null;
+}
+
+/** The labels of `entity` in `code`: its Latin variants first (Serbian), then the label; a language
+ *  without its own label uses Wikidata's "mul" (all languages) label. */
+function labelsIn(entity, code) {
+  const labels = entity.labels ?? {};
+  return [...(LATIN_LABELS[code] ?? []).map((c) => labels[c]), labelIn(labels, code) ?? labels.mul].filter(Boolean);
+}
+
+/** Notes which rule gave the name of `entity`, when `ctx.stats` is an object (build log: rule → Set of QIDs). */
+function tally(ctx, key, entity) {
+  if (ctx.stats) (ctx.stats[key] ??= new Set()).add(entity.id, entity);
 }
 
 /**
- * The province's name in a language of state `stateQid` (spec goal 3): the first label (or native
- * label, P1705) in the state's languages whose script romanizes well, in plain letters and without
- * generic words; null when there is none (a curated name is needed). Among the state's languages, the
- * province's own official languages (its P37, in its order) go first (Wallonia: French, not Belgium's
- * first language Dutch; Catalonia: Catalan), then the languages of its native labels (Ticino: Italian),
- * then the state's order. A language without its own label uses the "mul" (all languages) label.
+ * The province's name in a language of state `stateQid` (spec goal 3), in plain letters and without
+ * generic words; null when there is none (a curated name is needed).
+ * - When the state's first language is in a script that does not romanize well (Arabic, Persian,
+ *   Devanagari, Thai …; seen on the province's label in it, else on the state's own label), the name is
+ *   null: no fallback to a minority language with a Latin label (Uzbek in Afghanistan, Kurdish in Iraq).
+ * - Order of languages: the province's own official languages (its P37 only) that the state has
+ *   (Wallonia: French; Catalonia: Catalan), then the languages of its native labels (P1705; Ticino:
+ *   Italian), then the state's order. Per language: the Latin variant labels, the label (or "mul"),
+ *   then the native labels; the first that is accepted gives the name.
+ * - An adjective or genitive left after dropping the generic word (`isOblique`) is not used alone: a
+ *   later label of the same language that is not one wins (a nominative native label); else, for a
+ *   genitive, the capital city's name when the stems match ("Vilnius"); else the full label with its
+ *   generic word ("Moskovskaya oblast").
  */
 export function localName(entity, stateQid, ctx) {
   if (!entity || !stateQid) return null;
   const native = (entity.claims?.P1705 ?? []).filter((v) => v && typeof v === 'object');
   const codes = stateCodes(stateQid, ctx);
-  const own = entity.id && (entity.claims?.P37?.length || entity.claims?.P2936?.length) ? languagesOf(entity.id, ctx) : [];
+  if (codes.length) {
+    const first = codes[0];
+    const sample = labelsIn(entity, first)[0] ?? ctx.entities.get(stateQid)?.labels?.[first];
+    if (sample && !acceptedName(stripCjk(firstPart(sample)), first)) {
+      tally(ctx, 'null: first language not accepted', entity);
+      return null;
+    }
+  }
+  const own = entity.claims?.P37?.length ? aliased(languagesOf(entity.id, ctx)) : [];
   const order = [
     ...own.filter((c) => codes.includes(c)),
     ...codes.filter((c) => native.some((v) => sameLanguage(v.language, c))),
     ...codes,
   ];
   for (const code of new Set(order)) {
-    // Wikidata's "mul" label holds for every language without its own label.
-    const candidates = [labelIn(entity.labels ?? {}, code) ?? entity.labels?.mul, ...native.filter((v) => sameLanguage(v.language, code)).map((v) => v.text)];
+    const candidates = [...labelsIn(entity, code), ...native.filter((v) => sameLanguage(v.language, code)).map((v) => v.text)];
+    let oblique = null; // the first adjective or genitive form: { text, full }
     for (const label of candidates) {
-      if (!label) continue;
-      const name = acceptedName(stripCjk(firstPart(label)), code);
-      if (name) return stripGeneric(name);
+      const plain = acceptedName(stripCjk(firstPart(label)), code);
+      if (!plain) continue;
+      const { text, removed } = stripWords(plain);
+      if (removed && isOblique(text, code)) {
+        oblique ??= { text, full: capitalise(plain) };
+        continue;
+      }
+      tally(ctx, oblique ? 'oblique (a): nominative native label' : removed ? 'generic word dropped' : 'label as is', entity);
+      return text;
+    }
+    if (oblique) {
+      const capital = GENITIVE[code] ? capitalNominative(entity, oblique.text, code, ctx) : null;
+      tally(ctx, capital ? 'oblique (b): capital city' : 'oblique (c): full label', entity);
+      return capital ?? oblique.full;
     }
   }
+  tally(ctx, 'null: no accepted label', entity);
   return null;
 }
 

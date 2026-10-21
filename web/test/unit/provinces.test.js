@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   GENERIC_WORDS,
+  labelPoint,
   firstPart,
   groupUnits,
   localName,
@@ -229,6 +230,188 @@ describe('curated table', () => {
     for (const [qid, names] of Object.entries(CURATED_PROVINCES)) {
       expect(qid).toMatch(/^Q\d+$/);
       for (const n of names) expect(n.name).toMatch(/^[A-Za-z' -]+$/);
+    }
+  });
+});
+
+describe('fix round 1: name rules', () => {
+  const lang = (id, code) => ({ id, claims: { P424: [code] } });
+  const fx = new Map(
+    [
+      lang('L-ru', 'ru'), lang('L-ba', 'ba'), lang('L-uk', 'uk'), lang('L-be', 'be'), lang('L-bg', 'bg'),
+      lang('L-sv', 'sv'), lang('L-fi', 'fi'), lang('L-lt', 'lt'), lang('L-lv', 'lv'), lang('L-el', 'el'),
+      lang('L-sq', 'sq'), lang('L-ps', 'ps'), lang('L-uz', 'uz'), lang('L-ar', 'ar'), lang('L-ku', 'ku'),
+      lang('L-sr', 'sr'), lang('L-zh', 'zh'), lang('L-ko', 'ko'), lang('L-ro', 'ro'), lang('L-mo', 'mo'),
+      { id: 'S-ru', claims: { P37: ['L-ru', 'L-ba'] } },
+      { id: 'S-uk', claims: { P37: ['L-uk'] } },
+      { id: 'S-be', claims: { P37: ['L-be', 'L-ru'] } },
+      { id: 'S-bg', claims: { P37: ['L-bg'] } },
+      { id: 'S-sv', claims: { P37: ['L-sv'] } },
+      { id: 'S-fi', claims: { P37: ['L-fi', 'L-sv'] } },
+      { id: 'S-lt', claims: { P37: ['L-lt'] } },
+      { id: 'S-lv', claims: { P37: ['L-lv'] } },
+      { id: 'S-el', claims: { P37: ['L-el'] } },
+      { id: 'S-sq', claims: { P37: ['L-sq'] } },
+      { id: 'S-af', labels: { ps: 'افغانستان' }, claims: { P37: ['L-ps', 'L-uz'] } },
+      { id: 'S-iq', labels: { ar: 'العراق' }, claims: { P37: ['L-ar', 'L-ku'] } },
+      { id: 'S-sr', claims: { P37: ['L-sr'] } },
+      { id: 'S-zh', claims: { P37: ['L-zh'] } },
+      { id: 'S-ko', claims: { P37: ['L-ko'] } },
+      { id: 'S-md', claims: { P37: ['L-ro', 'L-mo'] } },
+      { id: 'C-stockholm', labels: { sv: 'Stockholm' } },
+      { id: 'C-goteborg', labels: { sv: 'Göteborg' } },
+      { id: 'C-vilnius', labels: { lt: 'Vilnius' } },
+      { id: 'C-riga', labels: { lv: 'Rīga' } },
+      { id: 'C-athina', labels: { el: 'Αθήνα' } },
+      { id: 'C-lefkosia', labels: { el: 'Λευκωσία' } },
+      { id: 'C-elbasan', labels: { sq: 'Elbasan' } },
+    ].map((e) => [e.id, { labels: {}, ...e }]),
+  );
+  const fctx = { entities: fx };
+  let n = 0;
+  const name = (labels, state, claims = {}) => {
+    const entity = { id: `P-${++n}`, labels, claims };
+    fx.set(entity.id, entity);
+    return localName(entity, state, fctx);
+  };
+
+  it('uses only official languages (P37) of the province, not languages used (P2936)', () => {
+    // Chelyabinsk-like: Bashkir is a language used there, not an official one; Russian wins.
+    expect(name({ ru: 'Челябинская область', ba: 'Силәбе өлкәһе' }, 'S-ru', { P2936: ['L-ba'] })).toBe('Chelyabinskaya oblast');
+    // With Bashkir as an official language of the province it goes first.
+    expect(name({ ru: 'Республика Башкортостан', ba: 'Башҡортостан Республикаһы' }, 'S-ru', { P37: ['L-ba', 'L-ru'] })).toBe('Bashqortostan');
+  });
+
+  it('gives null when the state first language does not romanize well (no minority-language fallback)', () => {
+    expect(name({ ps: 'تخار ولايت', uz: 'Taxor viloyati' }, 'S-af')).toBeNull();
+    expect(name({ ar: 'محافظة أربيل', ku: 'Parêzgeha Hewlêr' }, 'S-iq')).toBeNull();
+    // Without a province label in the first language, the state's own label shows the script.
+    expect(name({ uz: 'Hirot viloyati' }, 'S-af')).toBeNull();
+  });
+
+  it('prefers the Serbian Latin label', () => {
+    expect(name({ sr: 'Нишавски управни округ', 'sr-el': 'Nišavski upravni okrug' }, 'S-sr')).toBe('Nisavski upravni okrug');
+    expect(name({ sr: 'Београд', 'sr-el': 'Beograd' }, 'S-sr')).toBe('Beograd');
+    expect(name({ sr: 'Београд', sh: 'Beograd' }, 'S-sr')).toBe('Beograd');
+  });
+
+  it('cuts Chinese county and Korean metropolitan suffixes', () => {
+    expect(name({ zh: '新北县' }, 'S-zh')).toBe('Xinbei');
+    expect(name({ zh: '臺北縣' }, 'S-zh')).toBe('Taibei');
+    expect(name({ ko: '부산직할시' }, 'S-ko')).toBe('Busan');
+    expect(name({ ko: '서울특별시' }, 'S-ko')).toBe('Seoul');
+  });
+
+  it('reads Moldovan (Cyrillic "mo" labels) as Romanian', () => {
+    expect(name({ ro: 'Chișinău', mo: 'Кишинэу' }, 'S-md', { P37: ['L-mo'] })).toBe('Chisinau');
+  });
+
+  it('keeps the full label for adjectival names (ru, uk, be, bg)', () => {
+    expect(name({ ru: 'Московская область' }, 'S-ru')).toBe('Moskovskaya oblast');
+    expect(name({ ru: 'Краснодарский край' }, 'S-ru')).toBe('Krasnodarskiy kray');
+    expect(name({ ru: 'Республика Татарстан' }, 'S-ru')).toBe('Tatarstan');
+    expect(name({ uk: 'Львівська область' }, 'S-uk')).toBe('Lvivska oblast');
+    expect(name({ be: 'Мінская вобласць' }, 'S-be')).toBe('Minskaya voblasts');
+    expect(name({ bg: 'Софийска област' }, 'S-bg')).toBe('Sofiyska oblast');
+    expect(name({ bg: 'Област Пловдив' }, 'S-bg')).toBe('Plovdiv');
+  });
+
+  it('gives a genitive name in its nominative: native label, capital city, else the full label', () => {
+    // (a) a nominative native label
+    expect(name({ fi: 'Uudenmaan maakunta' }, 'S-fi', { P1705: [{ text: 'Uusimaa', language: 'fi' }] })).toBe('Uusimaa');
+    // (b) the capital city when the stems match
+    expect(name({ sv: 'Stockholms län' }, 'S-sv', { P36: ['C-stockholm'] })).toBe('Stockholm');
+    expect(name({ lt: 'Vilniaus apskritis' }, 'S-lt', { P36: ['C-vilnius'] })).toBe('Vilnius');
+    expect(name({ lv: 'Rīgas reģions' }, 'S-lv', { P36: ['C-riga'] })).toBe('Riga');
+    expect(name({ el: 'Επαρχία Λευκωσίας' }, 'S-el', { P36: ['C-lefkosia'] })).toBe('Lefkosia');
+    expect(name({ sq: 'Qarku i Elbasanit' }, 'S-sq', { P36: ['C-elbasan'] })).toBe('Elbasan');
+    // (c) else the full label
+    expect(name({ sv: 'Västra Götalands län' }, 'S-sv', { P36: ['C-goteborg'] })).toBe('Vastra Gotalands lan');
+    expect(name({ el: 'Περιφέρεια Αττικής' }, 'S-el', { P36: ['C-athina'] })).toBe('Perifereia Attikis');
+    // A name that only ends like a genitive but had no generic word stays.
+    expect(name({ sv: 'Västernorrlands' }, 'S-sv')).toBe('Vasternorrlands');
+  });
+});
+
+describe('fix round 1: generic words', () => {
+  it('drops the African, Kurdish, Cypriot, Belarusian, Central Asian and other generic words', () => {
+    expect(stripGeneric('Mkoa wa Dodoma')).toBe('Dodoma');
+    expect(stripGeneric('Wilaya ya Dodoma')).toBe('Dodoma');
+    expect(stripGeneric('Raionul Cahul')).toBe('Cahul');
+    expect(stripGeneric('Provense ya Gauteng')).toBe('Gauteng');
+    expect(stripGeneric('IProvense ya Gauteng')).toBe('Gauteng');
+    expect(stripGeneric('Yankin Kano')).toBe('Kano');
+    expect(stripGeneric("Intara y'Amajyepfo")).toBe('Amajyepfo');
+    expect(stripGeneric('Eparchia Lefkosias')).toBe('Lefkosias');
+    expect(stripGeneric('Minskaya voblasts')).toBe('Minskaya');
+    expect(stripGeneric('Chuy oblusu')).toBe('Chuy');
+    expect(stripGeneric('Ahal welayaty')).toBe('Ahal');
+    expect(stripGeneric('Faritra Analamanga')).toBe('Analamanga');
+    expect(stripGeneric('Parezgeha Hewler')).toBe('Hewler');
+    expect(stripGeneric('Couva-Tabaquite-Talparo Regional Corporation')).toBe('Couva-Tabaquite-Talparo');
+    expect(stripGeneric('Nisavski upravni okrug')).toBe('Nisavski');
+    expect(stripGeneric('Pomurska statisticna regija')).toBe('Pomurska');
+    expect(stripGeneric('Polog Statistical Region')).toBe('Polog');
+  });
+});
+
+describe('fix round 1: data rules', () => {
+  it('links the modern areas with wrong Cliopatria QIDs to the right states', () => {
+    const hb = JSON.parse(readFileSync(new URL('../../scripts/borders/hb-qids.json', import.meta.url), 'utf8'));
+    expect(hb).toMatchObject({ Guinea: 'Q1006', 'Republic of China': 'Q865', 'Republic of Korea': 'Q884', 'Republic of the Congo': 'Q971' });
+  });
+
+  it('names New Zealand and South Africa provinces in English', () => {
+    expect(rules.stateLanguages).toMatchObject({ Q664: ['en'], Q258: ['en'], Q30: ['en'] });
+  });
+
+  it('merges Slovenia into 12 statistical regions, Malta into 6, North Macedonia into 8', () => {
+    const svn = ['Pomurska', 'Podravska', 'Savinjska', 'Spodnjeposavska', 'Jugovzhodna Slovenija', 'Notranjsko-kraška', 'Obalno-kraška', 'Gorenjska', 'Goriška', 'Koroška', 'Osrednjeslovenska', 'Zasavska'];
+    expect(new Set(svn.map((region, i) => unitGroup(unit({ adm0_a3: 'SVN', region }, i), rules).key)).size).toBe(12);
+    const mlt = ['Southern Harbour', 'Northern Harbour', 'Northern', 'Western', 'South Eastern', 'Gozo and Comino'];
+    expect(new Set(mlt.map((region_sub, i) => unitGroup(unit({ adm0_a3: 'MLT', region_sub }, i), rules).key)).size).toBe(6);
+    const mkd = [
+      ...['Southwestern', 'Polog', 'Southeastern', 'Vardar', 'Pelagonia', 'Skopje', 'Greater Skopje', 'Northeastern', 'Eastern'].map((region) => ({ region })),
+      ...['Skopje', 'Tetovo', 'Strumitsa', 'Mogila', 'Rosoman', 'Zrnovci', 'Staro Nagoričane', 'Oslomej'].map((name) => ({ name, region: null })),
+    ];
+    const groups = mkd.map((p, i) => unitGroup(unit({ adm0_a3: 'MKD', ...p }, i), rules));
+    expect(groups.every((g) => g.merged)).toBe(true);
+    expect(new Set(groups.map((g) => g.key)).size).toBe(8);
+    expect(unitGroup(unit({ adm0_a3: 'MKD', region: 'Greater Skopje' }), rules).key).toBe('MKD:Skopje');
+  });
+});
+
+describe('fix round 1: geometry', () => {
+  const square = (x) => [[[x, 0], [x + 1, 0], [x + 1, 1], [x, 1], [x, 0]]];
+  it('drops the seams between the units of one merged province', () => {
+    const groups = new Map([
+      ['AAA:Q1', { key: 'AAA:Q1', adm0: 'AAA', polygons: [square(0), square(1)] }], // two units, seam at x = 1
+      ['AAA:Q2', { key: 'AAA:Q2', adm0: 'AAA', polygons: [square(2)] }],
+    ]);
+    const fc = provinceLines(groups, 0);
+    const xs = fc.features.flatMap((f) => f.geometry.coordinates.flat().map((c) => c[0]));
+    expect(xs.length).toBeGreaterThan(0);
+    expect(xs.every((x) => x === 2)).toBe(true);
+  });
+
+  it('puts the label point inside a polygon with a hole, not in the hole', () => {
+    const outer = [[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]];
+    const hole = [[2, 2], [2, 8], [8, 8], [8, 2], [2, 2]];
+    const p = labelPoint([[outer, hole]]);
+    expect(p.lon > 2 && p.lon < 8 && p.lat > 2 && p.lat < 8).toBe(false);
+    expect(p.lon > 0 && p.lon < 10 && p.lat > 0 && p.lat < 10).toBe(true);
+    expect(p.area).toBeGreaterThan(0);
+  });
+});
+
+describe('sample output', () => {
+  const sample = JSON.parse(readFileSync(new URL('../../public/sample/provinces.json', import.meta.url), 'utf8'));
+  it('has only plain-letter names', () => {
+    expect(sample.length).toBeGreaterThan(500);
+    for (const p of sample) {
+      expect(p.id).toMatch(/^Q\d+$/);
+      if (p.en !== null) expect(p.en, p.id).toMatch(/^[A-Za-z' -]+$/);
+      for (const n of p.names) if (n.name !== null) expect(n.name, p.id).toMatch(/^[A-Z][A-Za-z' -]*$/);
     }
   });
 });

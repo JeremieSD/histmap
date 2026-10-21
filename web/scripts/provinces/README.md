@@ -31,9 +31,9 @@ Outputs:
   0.7 and 0.2 px at zoom 8). The sample keeps the lines that reach into its box.
 - `provinces-SOURCE.txt`: sources, licences and changes.
 
-Sizes and counts (2026-10-21): full — 3,126 provinces with a name, 0.40 MB; 7,458 lines, 2.43 MB.
-Sample — 1,012 provinces, 0.13 MB; 2,523 lines, 0.59 MB. Natural Earth: 4,594 admin-1 units → 3,954
-provinces (3,715 with a QID). Build time with a warm cache: under 30 s.
+Sizes and counts (2026-10-21, fix round 1): full — 2,691 provinces with a name, 0.34 MB; 6,635 lines,
+2.38 MB. Sample — 695 provinces, 0.09 MB; 1,700 lines, 0.54 MB. Natural Earth: 4,594 admin-1 units →
+3,635 provinces (3,398 with a QID). Build time with a warm cache: under 1 min.
 
 ## Sources
 
@@ -59,7 +59,11 @@ A QID on units of two countries (a Natural Earth error) stays with a merged prov
 larger one. `stateLanguages` (state QID → label codes) overrides the state's languages where Wikidata
 gives a wrong first language for province names.
 
-Decisions (the build prints units before/after per country and flags more than 40):
+Decisions (the build prints units before/after per country and flags more than 40). Rule: the true first
+level where the NE fields have it; where the first level is municipalities (Latvia, Slovenia, North
+Macedonia, Malta), the statistical or planning regions of the NE fields, so that a province has a size
+that the map can show. Azerbaijan, Uganda and the Philippines keep their first level (rayons, districts,
+provinces), which is of a usable size.
 
 | Country | NE units | Rule | Provinces | Reason |
 |---|---|---|---|---|
@@ -72,9 +76,9 @@ Decisions (the build prints units before/after per country and flags more than 4
 | Latvia | 119 | `region` | 5 | NE has the 119 municipalities of before 2021, 21 of them with one wrong QID; the 5 planning regions instead |
 | Belgium | 11 | `geonunit` | 3 | regions (Flanders, Wallonia, Brussels) are the first level; provinces the second |
 | Bosnia and Herzegovina | 18 | `geonunit` (+ Brčko by name) | 3 | entities: Federation, Republika Srpska, Brčko District |
-| Slovenia | 193 | none | 193 | municipalities are the first level; the statistical regions are not administrative |
-| North Macedonia | 84 | none | 84 | municipalities are the first level (statistical regions not administrative; 15 units without a region) |
-| Malta | 68 | none | 68 | local councils; the regions of the NE fields are out of date |
+| Slovenia | 193 | `region` | 12 | statistical regions (the municipalities are too small for the map; as Latvia) |
+| North Macedonia | 84 | `region` + map (Greater Skopje → Skopje) + byName for the 15 units without a region | 8 | statistical regions (as Slovenia) |
+| Malta | 68 | `region_sub` + map | 6 | the 6 statistical districts, named by the region of 2022 that covers each (Southern Harbour → Port, Northern Harbour → Eastern, South Eastern → Southern; Northern, Western, Gozo); the districts have no QID in Wikipedia |
 | Azerbaijan | 78 | none | 77 | rayons (+ Nakhchivan's) are the first level; economic regions are not administrative |
 | Uganda | 112 | none | 111 | districts are the first level; the 4 regions are not administrative |
 | Philippines | 118 | none | 118 | provinces and independent cities are the first-level local governments |
@@ -84,7 +88,12 @@ Decisions (the build prints units before/after per country and flags more than 4
 City, Sanaa Governorate, and the 22 regions of Madagascar (NE has none or the QIDs of the old provinces).
 `stateLanguages`: United States → English (Wikidata lists Hawaiian and Spanish as official languages, not
 English: "Kekeka" for Texas), Ireland → English (county labels in Irish are genitive forms after
-"Contae": "Bhaile Atha Cliath"), United Kingdom → English (Scotland's own languages are Gaelic and Scots).
+"Contae": "Bhaile Atha Cliath"), United Kingdom → English (Scotland's own languages are Gaelic and Scots),
+New Zealand → English, South Africa → English.
+
+`../borders/hb-qids.json` (shared with the city build) also links four modern areas whose Cliopatria `qid`
+is wrong: Guinea → Q1006 (was Equatorial Guinea), Republic of China → Q865 (was the PRC), Republic of
+Korea → Q884 (was North Korea), Republic of the Congo → Q971 (was the DR Congo).
 
 ## Names (`lib.mjs`)
 
@@ -93,25 +102,48 @@ For each snapshot year from 2000 (and where the curated table changes):
 1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5).
 2. **Controlling state**: the state that holds the label point (else the province's country, P17, when no
    state with languages holds it). Its label codes are `stateLanguages[qid]` or `languagesOf` of the city
-   build. Order: the province's own official languages (its P37) that the state has (Wallonia: French;
-   Catalonia: Catalan), then the languages of its native labels (P1705; Ticino: Italian), then the state's
-   order. Per language: the label (or the "mul" label, which Wikidata uses for all languages without their
-   own), then the native labels. The first form of a label with several ("Trentino-Alto Adige/Südtirol")
-   is used; Chinese and Korean suffixes (省, 自治区, 市, 도, 특별시 …) are cut before romanization; the label
-   must be in an accepted script (`acceptedName`, `plainLetters` of the city build: Latin, Greek,
-   Cyrillic, Hangul, Han for Chinese).
-3. Else no name (`null`): the build prints these provinces ("need a curated name", 591 on 2026-10-21:
-   Thailand 77, Algeria 48, Japan 45, Iran 31, Egypt 27, Sri Lanka 24, Cambodia 24, Tunisia 23, …).
+   build; Moldovan "mo" (Cyrillic labels) counts as Romanian.
+3. **First language**: when the state's first language is in a script that does not romanize well
+   (Arabic, Persian, Pashto, Devanagari, Thai, Japanese …; seen on the province's label in that language,
+   else on the state's own label), the name is null. There is no fallback to a minority language with a
+   Latin label (Uzbek in Afghanistan, Kurdish in Iraq) or to English (India).
+4. **Language order**: the province's own official languages (its P37 only, not P2936) that the state has
+   (Wallonia: French; Catalonia: Catalan), then the languages of its native labels (P1705; Ticino:
+   Italian), then the state's order. Per language: the Latin variant labels (Serbian: sr-el, sr-latn, sh),
+   the label (or the "mul" label, which Wikidata uses for all languages without their own), then the
+   native labels. The first form of a label with several ("Trentino-Alto Adige/Südtirol") is used; Chinese
+   and Korean suffixes (省, 自治区, 县/縣, 市, 特別市, 도, 특별시, 광역시, 직할시 …) are cut before
+   romanization; the label must be in an accepted script (`acceptedName`, `plainLetters` of the city
+   build).
+5. **Generic words** are dropped (`GENERIC_WORDS`, below). When what is left is an adjective (ru, uk, be,
+   bg, mk, sr: "-skaya", "-ska", "-ski" …) or a genitive (sv "-s", fi "-n", lt "-aus/-io/-os", lv "-s/-es",
+   el "-is/-ou/-as", sq "-es/-it"):
+   (a) a later label of the same language that is not one (a nominative native label: "Uusimaa");
+   (b) for a genitive, the capital city's (P36) name in the same language when the stems match
+   ("Stockholms lan" → "Stockholm", "Vilniaus apskritis" → "Vilnius", "Qarku i Elbasanit" → "Elbasani");
+   (c) else the full label with its generic word ("Moskovskaya oblast", "Lvivska oblast", "Minskaya
+   voblasts", "Vastra Gotalands lan", "Perifereia Attikis"). Adjectives never take the capital: an oblast
+   and its capital city are different places. The check runs only when a generic word was dropped.
+6. Else no name (`null`).
+
+The build prints the provinces per rule (2026-10-21, provinces with the rule in any year): label as is
+1,430; generic word dropped 1,080; adjective/genitive (a) native label 25, (b) capital city 23, (c) full
+label 143; null because of the first language 714, null without any accepted label 5. It then lists
+the provinces that need a curated name (719 on 2026-10-21: Thailand 77, Algeria 48, Japan 47, India 35,
+Afghanistan 32, Iran 31, Egypt 27, Sri Lanka 24, Cambodia 24, Tunisia 23, Maldives 21, Yemen 20, Bhutan
+19, Iraq 18, Sudan 17, Libya 17, Laos 17, Morocco 16, …; and South Lebanon, Nabatieh, null in 2006–2013,
+where the border data has no Lebanese control).
 
 Generic words (`GENERIC_WORDS` in `lib.mjs`, with tests) are dropped at the start or the end of a name,
-with a connector after or before them ("Region de Murcia" → "Murcia"); some only before a connector
-("Comunidad de Madrid" → "Madrid", but "Comunidad Valenciana"); a few proper names are kept ("Free
-State", "Republika Srpska", "Distrito Federal"); a name is never emptied.
+with a connector after or before them ("Region de Murcia" → "Murcia", "Mkoa wa Dodoma" → "Dodoma");
+some only before a connector ("Comunidad de Madrid" → "Madrid", but "Comunidad Valenciana"); a few
+proper names are kept ("Free State", "Republika Srpska", "Distrito Federal"); a name is never emptied.
 
-Known limits: Latvian region labels are genitive forms ("Vidzemes"), Greek and Albanian ones too
-("Attikis", "Dibres"); Belgium's regions give "Vlaams Gewest", "Wallonne" and "Brussels Hoofdstedelijk
-Gewest"; Tibet romanizes as "Xicang" (the city romanizer reads 藏 as "cang"); Afghanistan's provinces
-take Uzbek labels where Pashto and Dari are not accepted ("Hirot"). The curated table can override all
-of these.
+Known limits: some labels are adjectives without a generic word in Wikidata ("Sofiyska" for Sofia
+Province, "Poloshki"); Latvian planning regions and Cypriot districts have no matching capital and keep
+their full labels ("Vidzemes regions", "Eparchia Lefkosias"); Belgium's regions give "Vlaams Gewest",
+"Wallonne" and "Brussels Hoofdstedelijk Gewest"; Malta's are Maltese ("Ghawdex", "Tal-Port Malta"); Tibet
+romanizes as "Xicang" (the city romanizer reads 藏 as "cang"); Taiwan's cities romanize in pinyin
+("Taibei", "Gaoxiong"). The curated table can override all of these.
 
 Attribution: "Province shapes: Natural Earth (public domain); province names: Wikidata (CC0)."

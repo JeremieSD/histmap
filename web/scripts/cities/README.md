@@ -129,7 +129,9 @@ the changes (romanized, merged into year ranges); the sample has it in git.
    `start`; antiquity uses only the checked table and Pleiades): the `area` of the border snapshot (latest
    at or before the year) that contains the city gives the state; a city in no area takes the nearest
    area within 15 km (ports outside the coarse coast mask). `../borders/hb-qids.json` maps area names to
-   QIDs (124 names: the historical-basemaps units that hold the most city-snapshot pairs; cultures and
+   QIDs (128 names: the historical-basemaps units that hold the most city-snapshot pairs, and four modern
+   areas whose Cliopatria `qid` is wrong (plan H: Guinea, Republic of China, Republic of Korea, Republic
+   of the Congo); cultures and
    peoples are left out; each QID was checked against its English label); a name in this table wins over
    a Cliopatria `qid`, as Cliopatria links some polities to a wrong item (Byzantine Empire → Q112039853
    "Foreign relations of the Byzantine Empire"). Else the Cliopatria `qid` is used. The state's

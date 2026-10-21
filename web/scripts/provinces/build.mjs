@@ -146,9 +146,12 @@ const languages = await wikidata.entities(
 );
 const codeless = [...languages.values()].filter((e) => !e.claims.P424 && !e.claims.P218);
 const parents = await wikidata.entities(codeless.flatMap((e) => e.claims.P279 ?? []));
-const entities = new Map([...stateEntities, ...languages, ...parents, ...provinceEntities]);
+// Capital cities (P36): a genitive region name takes its capital's name when the stems match.
+const capitals = await wikidata.entities([...provinceEntities.values()].flatMap((e) => e.claims.P36 ?? []));
+const entities = new Map([...capitals, ...stateEntities, ...languages, ...parents, ...provinceEntities]);
 
-const ctx = { entities, languageStates, stateLanguages: rules.stateLanguages, curated, controlAt: controlLookup(years, table) };
+const stats = {};
+const ctx = { entities, languageStates, stateLanguages: rules.stateLanguages, curated, stats, controlAt: controlLookup(years, table) };
 const label = (qid) => entities.get(qid)?.labels?.en ?? entities.get(qid)?.labels?.mul ?? qid;
 
 // The merged provinces with their QID labels, to check merge.json by eye.
@@ -170,6 +173,7 @@ for (const p of provinces) {
   const en = stripGeneric(plainLetters(labels.en ?? labels.mul)) || null;
   out.push({ id: p.id, lon: p.lon, lat: p.lat, area: p.area, en, names });
 }
+console.log(`name rules (provinces per rule, in any year; curated names not counted): ${Object.entries(stats).map(([k, v]) => `${k} ${v.size}`).join(', ')}`);
 console.log(`provinces that need a curated name (no accepted label in a year; Task 5): ${needCurated.length}`);
 for (const line of needCurated) console.log(`  ${line}`);
 

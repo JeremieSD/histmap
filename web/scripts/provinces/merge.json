@@ -2,7 +2,12 @@
   "merge": {
     "GBR": {
       "field": "geonunit",
-      "qids": { "England": "Q21", "Scotland": "Q22", "Wales": "Q25", "Northern Ireland": "Q26" }
+      "qids": {
+        "England": "Q21",
+        "Scotland": "Q22",
+        "Wales": "Q25",
+        "Northern Ireland": "Q26"
+      }
     },
     "FRA": {
       "field": "region",
@@ -107,16 +112,30 @@
     },
     "BEL": {
       "field": "geonunit",
-      "qids": { "Flemish Region": "Q9337", "Walloon Region": "Q231", "Brussels Capital Region": "Q240" }
+      "qids": {
+        "Flemish Region": "Q9337",
+        "Walloon Region": "Q231",
+        "Brussels Capital Region": "Q240"
+      }
     },
     "BIH": {
       "field": "geonunit",
-      "byName": { "Brčko Distrikt": "Brčko" },
-      "qids": { "Bosnia and Herzegovina": "Q11198", "Republic Srpska": "Q11196", "Brčko": "Q194483" }
+      "byName": {
+        "Brčko Distrikt": "Brčko"
+      },
+      "qids": {
+        "Bosnia and Herzegovina": "Q11198",
+        "Republic Srpska": "Q11196",
+        "Brčko": "Q194483"
+      }
     },
     "HUN": {
       "field": "region_sub",
-      "byName": { "Budapest": "Budapest", "Csongrád": "Csongrád", "Baranya": "Baranya" },
+      "byName": {
+        "Budapest": "Budapest",
+        "Csongrád": "Csongrád",
+        "Baranya": "Baranya"
+      },
       "qids": {
         "Budapest": "Q1781",
         "Bács-Kiskun": "Q181018",
@@ -167,12 +186,101 @@
         "Vidzeme": "Q16355759",
         "Zemgale": "Q16356777"
       }
+    },
+    "SVN": {
+      "field": "region",
+      "qids": {
+        "Pomurska": "Q846162",
+        "Podravska": "Q856328",
+        "Savinjska": "Q549369",
+        "Spodnjeposavska": "Q913773",
+        "Jugovzhodna Slovenija": "Q856299",
+        "Notranjsko-kraška": "Q375299",
+        "Obalno-kraška": "Q833534",
+        "Gorenjska": "Q659845",
+        "Goriška": "Q858792",
+        "Koroška": "Q673562",
+        "Osrednjeslovenska": "Q205926",
+        "Zasavska": "Q148188"
+      }
+    },
+    "MLT": {
+      "field": "region_sub",
+      "map": {
+        "Southern Harbour": "Port",
+        "Northern Harbour": "Eastern",
+        "Northern": "Northern",
+        "Western": "Western",
+        "South Eastern": "Southern",
+        "Gozo and Comino": "Gozo"
+      },
+      "qids": {
+        "Port": "Q120512566",
+        "Eastern": "Q120512582",
+        "Northern": "Q20199334",
+        "Western": "Q120512576",
+        "Southern": "Q20199405",
+        "Gozo": "Q2054290"
+      }
+    },
+    "MKD": {
+      "field": "region",
+      "map": {
+        "Southwestern": "Southwestern",
+        "Polog": "Polog",
+        "Southeastern": "Southeastern",
+        "Vardar": "Vardar",
+        "Pelagonia": "Pelagonia",
+        "Skopje": "Skopje",
+        "Greater Skopje": "Skopje",
+        "Northeastern": "Northeastern",
+        "Eastern": "Eastern"
+      },
+      "byName": {
+        "Skopje": "Skopje",
+        "Strumitsa": "Southeastern",
+        "Gevgelija": "Southeastern",
+        "Bosilovo": "Southeastern",
+        "Jegunovce": "Polog",
+        "Tearce": "Polog",
+        "Tetovo": "Polog",
+        "Vrapcište": "Polog",
+        "Staro Nagoričane": "Northeastern",
+        "Oslomej": "Southwestern",
+        "Drugovo": "Southwestern",
+        "Plasnica": "Southwestern",
+        "Mogila": "Pelagonia",
+        "Rosoman": "Vardar",
+        "Zrnovci": "Eastern"
+      },
+      "qids": {
+        "Southwestern": "Q1415305",
+        "Polog": "Q1587956",
+        "Southeastern": "Q2077037",
+        "Vardar": "Q743691",
+        "Pelagonia": "Q1461478",
+        "Skopje": "Q21115",
+        "Northeastern": "Q2077026",
+        "Eastern": "Q1465731"
+      }
     }
   },
   "stateLanguages": {
-    "Q30": ["en"],
-    "Q27": ["en"],
-    "Q145": ["en"]
+    "Q30": [
+      "en"
+    ],
+    "Q27": [
+      "en"
+    ],
+    "Q145": [
+      "en"
+    ],
+    "Q664": [
+      "en"
+    ],
+    "Q258": [
+      "en"
+    ]
   },
   "unitQids": {
     "UKR-321": "Q170036",
