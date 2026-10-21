@@ -384,11 +384,13 @@ describe('today strategy-map style', () => {
     expect(layer('terrain').source).toBe('ne2');
   });
 
-  it('fades the raster out by zoom 7 and the hillshade in from zoom 4', () => {
+  it('fades the raster out by zoom 7 and the hillshade in from zoom 4.5, loading no tiles where they are invisible', () => {
     const op = layer('terrain').paint['raster-opacity'];
     expect(op.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);
     expect(op.slice(3)).toEqual(expect.arrayContaining([5, 1, 7, 0]));
-    expect(layer('hillshade').minzoom).toBe(4);
+    expect(layer('terrain').maxzoom).toBe(7);
+    expect(layer('hillshade').minzoom).toBe(4.5);
+    expect(layer('hillshade').paint['hillshade-exaggeration'].slice(3, 5)).toEqual([4.5, 0.15]);
     expect(layer('land-cover').minzoom).toBe(5);
   });
 
@@ -407,9 +409,10 @@ describe('today strategy-map style', () => {
 
   it('puts the relief over the fills and the sea over both, so the colours stop at the coast', () => {
     const at = (id) => ids.indexOf(id);
-    expect(layer('hillshade')).toMatchObject({ type: 'hillshade', source: 'relief', minzoom: 4 });
+    expect(layer('hillshade')).toMatchObject({ type: 'hillshade', source: 'relief' });
     expect(at('hillshade')).toBe(at('fills') + 1);
-    expect(layer('sea-cover')).toMatchObject({ type: 'fill', 'source-layer': 'water' });
+    // Only the sea: borders along rivers and through lakes stay visible.
+    expect(layer('sea-cover')).toMatchObject({ type: 'fill', 'source-layer': 'water', filter: ['==', ['get', 'class'], 'ocean'] });
     expect(at('sea-cover')).toBeGreaterThan(at('borders-end'));
     expect(at('sea-cover')).toBeLessThan(at('country-names'));
     // The lighter shallows lie along the sea coasts only, not around lakes and rivers.

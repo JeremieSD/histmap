@@ -7,6 +7,8 @@ import { DARK_LOOK } from '../items-layer.js';
 import { COUNTRIES, countryColourExpr, countryNameExpr, countryOf } from './countries.js';
 
 const OMT = 'openmaptiles';
+/** The sea in the OpenMapTiles water layer (its other classes are lake, river, pond, dock, swimming_pool). */
+const OCEAN = ['==', ['get', 'class'], 'ocean'];
 
 /** AWS Terrain Tiles (public open data, no key), terrarium encoding. */
 export const TERRARIUM_TILES = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
@@ -113,7 +115,8 @@ export default {
   landLayers: () => [
     {
       // The painted world with its own baked relief, until it gets too coarse.
-      id: 'terrain', type: 'raster', source: 'ne2',
+      // Fully faded at zoom 7; maxzoom stops its tile loads there too.
+      id: 'terrain', type: 'raster', source: 'ne2', maxzoom: 7,
       paint: {
         'raster-opacity': ['interpolate', ['linear'], ['zoom'], 5, 1, 7, 0],
         'raster-saturation': -0.1,
@@ -133,10 +136,10 @@ export default {
   extraLayers: () => [
     {
       // Relief shading over the country colours (as in the game), so the hills show through them; it
-      // fades in from zoom 4, where the raster's own baked relief gets too soft.
-      id: 'hillshade', above: 'fills', type: 'hillshade', source: 'relief', minzoom: 4,
+      // fades in from zoom 4.5, where the raster's own baked relief gets too soft (no relief tiles load below).
+      id: 'hillshade', above: 'fills', type: 'hillshade', source: 'relief', minzoom: 4.5,
       paint: {
-        'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4, 0, 5, 0.35, 7, 0.55],
+        'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4.5, 0.15, 5, 0.35, 7, 0.55],
         'hillshade-shadow-color': 'rgba(52, 36, 20, 0.85)',
         'hillshade-highlight-color': 'rgba(255, 244, 220, 0.5)',
         'hillshade-accent-color': 'rgba(70, 52, 32, 0.6)',
@@ -144,13 +147,14 @@ export default {
     },
     {
       // The sea again over the fills, the relief and the borders: the coarse border areas end at the coast.
-      id: 'sea-cover', above: 'borders-end', type: 'fill', source: OMT, 'source-layer': 'water',
+      // Only the sea: borders along rivers and through lakes stay visible.
+      id: 'sea-cover', above: 'borders-end', type: 'fill', source: OMT, 'source-layer': 'water', filter: OCEAN,
       paint: { 'fill-color': PAINT.sea, 'fill-outline-color': PAINT.coast },
     },
     {
       // Lighter shallows: a soft band along the coasts, on the water side.
       id: 'sea-shallows', above: 'borders-end', type: 'line', source: OMT, 'source-layer': 'water',
-      filter: ['==', ['get', 'class'], 'ocean'],
+      filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': PAINT.shallows,
