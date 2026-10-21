@@ -1,12 +1,16 @@
 // Era styles and historical borders on the atlas Earth (era-styles spec 2.1, 4.5); sample data.
+import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
 const BORDERS_MESSAGE = 'Historical borders are not available now.';
+/** The today relief tiles (AWS Terrain Tiles) are answered with one local tile, so the suite stays offline. */
+const TERRARIUM_TILE = readFileSync(new URL('../fixtures/terrarium.png', import.meta.url));
 
 /** `fail`: a glob of border files that answer 404; `slow`: a glob of border files that answer after 1.5 s. */
 async function open(page, hash = '', { fail = null, slow = null } = {}) {
   await page.route('https://en.wikipedia.org/api/rest_v1/**', (r) => r.fulfill({ json: { extract: 'Summary.', thumbnail: null, content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/X' } } } }));
   await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
+  await page.route('https://s3.amazonaws.com/elevation-tiles-prod/**', (r) => r.fulfill({ contentType: 'image/png', body: TERRARIUM_TILE }));
   if (fail) await page.route(fail, (r) => r.fulfill({ status: 404 }));
   if (slow) {
     await page.route(slow, async (r) => {
@@ -199,7 +203,7 @@ test('changing only the start handle sets only the start source', async ({ page 
   expect(files.length).toBe(before); // no border file is requested again
 });
 
-test('an era with fills requests an areas file; an era without fills does not', async ({ page }) => {
+test('an era with fills requests an areas file; an era without area layers does not', async ({ page }) => {
   const files = [];
   page.on('request', (r) => { if (r.url().includes('/borders/')) files.push(r.url().split('/borders/')[1]); });
   await open(page, '#y=1800,1880');
@@ -219,14 +223,32 @@ test('an era with fills requests an areas file; an era without fills does not', 
   expect(wash).toBe('borders-areas');
 
   files.length = 0;
-  await page.goto('/#y=1950,2000');
+  await page.goto('/#y=1000,1200');
   await page.reload();
   await page.waitForFunction(() => window.histmap?.ready === true);
-  await expect.poll(() => era(page)).toBe('today');
-  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
+  await expect.poll(() => era(page)).toBe('mappa');
+  await expect.poll(() => borders(page)).not.toBeNull();
   expect(files.some((f) => f.endsWith('.lines.json'))).toBe(true);
   expect(files.some((f) => f.endsWith('.areas.json'))).toBe(false);
   expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(false);
+});
+
+test('the today strategy map loads the areas, the terrain raster and the relief tiles', async ({ page }) => {
+  const urls = [];
+  page.on('request', (r) => urls.push(r.url()));
+  await open(page, '#lat=42&lon=24&z=5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
+  await expect.poll(() => urls.some((u) => u.endsWith('/borders/1900.areas.json'))).toBe(true);
+  await expect.poll(() => urls.some((u) => u.includes('/terrain/ne2.pmtiles'))).toBe(true);
+  await expect.poll(() => urls.some((u) => u.startsWith('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/'))).toBe(true);
+  const style = await page.evaluate(() => {
+    const { map } = window.histmap;
+    return { fills: map.getLayer('fills')?.source, hillshade: map.getLayer('hillshade')?.type, font: map.getLayoutProperty('country-names', 'text-font') };
+  });
+  expect(style).toEqual({ fills: 'borders-areas', hillshade: 'hillshade', font: ['Cinzel Regular'] });
+  // The fills are drawn: the area features reach the tiles.
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['fills'] }).length)).toBeGreaterThan(0);
 });
 
 test('the Imperial year global state follows the end of the range', async ({ page }) => {

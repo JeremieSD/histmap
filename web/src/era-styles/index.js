@@ -11,7 +11,7 @@ import today from './today.js';
 /** Era definitions by era id (the ids of `ERAS` in eras.js). */
 export const ERA_DEFS = { ptolemaic, mappa, blaeu, imperial, pictorial, today };
 
-/** The MapLibre style of the era that contains `year`; `ctx.glyphs` is the glyphs URL. */
+/** The MapLibre style of the era that contains `year`; `ctx.glyphs` is the glyphs URL, `ctx.dataBase` the data URL. */
 export function eraStyleFor(year, ctx) {
   return buildEraStyle(ERA_DEFS[eraFor(year)], ctx);
 }

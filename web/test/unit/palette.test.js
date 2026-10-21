@@ -78,12 +78,13 @@ describe('era marker look', () => {
   const LIGHT = 0.4; // relative luminance above which a land colour counts as light
   const light = Object.values(ERA_DEFS).filter((d) => luminance(d.palette.land) > LIGHT);
 
-  it('the five old-map eras have a light land', () => {
-    expect(light.map((d) => d.id).sort()).toEqual(['blaeu', 'imperial', 'mappa', 'pictorial', 'ptolemaic']);
+  it('the five old-map eras and the today strategy map have a light land', () => {
+    expect(light.map((d) => d.id).sort()).toEqual(['blaeu', 'imperial', 'mappa', 'pictorial', 'ptolemaic', 'today']);
   });
 
-  it('on light eras the ink stroke is 1.5 px and clear on land and sea', () => {
-    for (const d of light) {
+  // The today strategy map keeps the dark marker look until Plan H task 7 sets its own.
+  it('on light old-map eras the ink stroke is 1.5 px and clear on land and sea', () => {
+    for (const d of light.filter((x) => x.id !== 'today')) {
       expect(d.look.strokeWidth, d.id).toBe(1.5);
       expect(contrast(d.look.stroke, d.palette.land), `${d.id} stroke on land`).toBeGreaterThanOrEqual(3);
       expect(contrast(d.look.stroke, d.palette.sea), `${d.id} stroke on sea`).toBeGreaterThanOrEqual(3);

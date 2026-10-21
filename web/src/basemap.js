@@ -1,5 +1,5 @@
 // Base maps: era styles for the atlas Earth, raster planet maps, a configured style, or the fallback grid (spec 5.2).
-import { CURRENT_YEAR, GLYPHS_URL } from './config.js';
+import { CURRENT_YEAR, DATA_BASE, GLYPHS_URL } from './config.js';
 import { eraStyleFor } from './era-styles/index.js';
 import { SKY, TOKENS } from './tokens.js';
 
@@ -70,7 +70,10 @@ export async function baseStyle(globe, fetchFn = fetch, timeoutMs = 10000, ensur
   endYear = CURRENT_YEAR, baseHref = globalThis.document?.baseURI ?? 'http://localhost/',
 } = {}) {
   const b = globe.basemap;
-  if (b.kind === 'atlas') return { style: eraStyleFor(endYear, { glyphs: localGlyphsUrl(baseHref) }), usedFallback: false };
+  if (b.kind === 'atlas') {
+    const ctx = { glyphs: localGlyphsUrl(baseHref), dataBase: new URL(DATA_BASE, baseHref).href };
+    return { style: eraStyleFor(endYear, ctx), usedFallback: false };
+  }
   if (b.kind === 'raster') {
     try {
       await ensureArchive(b.url);

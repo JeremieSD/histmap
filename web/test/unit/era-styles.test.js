@@ -1,7 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
+import { countryColourExpr, countryNameExpr } from '../../src/era-styles/countries.js';
 import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
 import { graticule } from '../../src/era-styles/lines.js';
@@ -9,7 +11,7 @@ import { ERAS } from '../../src/eras.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
 import { TOKENS } from '../../src/tokens.js';
 
-const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf' };
+const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' };
 const ORDER = ['background', 'sea', 'fills', 'rivers', 'borders-start', 'borders-end', 'country-names', 'drawings', 'city-labels'];
 const FONTSTACKS = [
   'EB Garamond Regular',
@@ -62,7 +64,8 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
       expect(s.sources['borders-areas']).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, maxzoom: 8 });
       if (def.palette.fills) expect(s.layers.find((l) => l.id === 'fills').source).toBe('borders-areas');
     }
-    const expected = ORDER.filter((l) => l !== 'fills' || def.palette.fills);
+    const kept = ORDER.filter((l) => l !== 'fills' || def.palette.fills || def.fillColour);
+    const expected = def.namesFirst ? [...kept.filter((l) => l !== 'country-names'), 'country-names'] : kept;
     const found = ids.filter((l) => ORDER.includes(l));
     expect(found).toEqual(expected);
     expect(ids[0]).toBe('background');
@@ -70,7 +73,7 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('has the areas source exactly when a layer uses it', () => {
     expect(Boolean(s.sources['borders-areas'])).toBe(s.layers.some((l) => l.source === 'borders-areas'));
-    expect(Boolean(s.sources['borders-areas'])).toBe(['blaeu', 'imperial'].includes(id) || Boolean(def.palette.fills));
+    expect(Boolean(s.sources['borders-areas'])).toBe(['blaeu', 'imperial'].includes(id) || Boolean(def.palette.fills || def.fillColour));
     for (const l of s.layers.filter((x) => JSON.stringify(x.filter ?? '').includes('"area"'))) expect(l.source).toBe('borders-areas');
   });
 
@@ -90,7 +93,9 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('places the city names first, then the drawings, then the country names, which move aside', () => {
     const names = s.layers.find((l) => l.id === 'country-names');
-    expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('country-names'));
+    // The today strategy map places its large country names before the city names (namesFirst).
+    if (def.namesFirst) expect(ids.at(-1)).toBe('country-names');
+    else expect(ids.indexOf('drawings')).toBeGreaterThan(ids.indexOf('country-names'));
     expect(ids.indexOf('city-labels')).toBeGreaterThan(ids.indexOf('drawings'));
     expect(names.layout['text-variable-anchor']).toContain('center');
     expect(names.layout['text-variable-anchor'].length).toBeGreaterThan(1);
@@ -183,7 +188,6 @@ describe('extra layers', () => {
 
   it('go just above rivers, or above the layer they name', () => {
     expect(after(ids(ERA_DEFS.blaeu), 'rivers')).toBe('blaeu-wash');
-    expect(after(ids(ERA_DEFS.today), 'background')).toBe('ice');
     expect(after(ids(ERA_DEFS.imperial), 'sea')).toBe('imperial-waterline-3');
     expect(after(ids(ERA_DEFS.imperial), 'fills')).toBe('imperial-graticule');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
@@ -302,5 +306,132 @@ describe('Imperial railways and cables', () => {
     expect(ids.indexOf('imperial-cables')).toBeGreaterThan(ids.indexOf('sea'));
     expect(ids.indexOf('imperial-cables')).toBeLessThan(ids.indexOf('fills'));
     expect(ERA_DEFS.imperial.seaPattern).toBe('imperial:sea');
+  });
+});
+
+describe('the other eras', () => {
+  // Written from the builder before the today hooks (Plan H task 3): the hooks change nothing for them.
+  it.each(['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial'])('%s builds the same style JSON as before the hooks', (id) => {
+    const before = readFileSync(new URL(`./fixtures/era-styles/${id}.json`, import.meta.url), 'utf8');
+    expect(`${JSON.stringify(buildEraStyle(ERA_DEFS[id], CTX))}\n`).toBe(before);
+  });
+});
+
+describe('optional era hooks', () => {
+  const plain = ERA_DEFS.mappa; // no fills of its own
+  const layer = (s, id) => s.layers.find((l) => l.id === id);
+
+  it('fillColour and fillOpacity give fills on all areas, with the areas source', () => {
+    const s = buildEraStyle({ ...plain, fillColour: ['literal', '#ff0000'], fillOpacity: 0.5 }, CTX);
+    const fills = layer(s, 'fills');
+    expect(fills.source).toBe('borders-areas');
+    expect(fills.filter).toEqual(['==', ['get', 'k'], 'area']);
+    expect(fills.paint).toEqual({ 'fill-color': ['literal', '#ff0000'], 'fill-opacity': 0.5 });
+    expect(s.sources['borders-areas']).toBeDefined();
+    const ids = s.layers.map((l) => l.id);
+    expect(ids.indexOf('fills')).toBeGreaterThan(ids.indexOf('sea'));
+    expect(ids.indexOf('fills')).toBeLessThan(ids.indexOf('rivers'));
+    expect(validateStyleMin(s)).toEqual([]);
+  });
+
+  it('nameField and nameSize replace the name text and size', () => {
+    const s = buildEraStyle({ ...plain, nameField: ['get', 'x'], nameSize: 20 }, CTX);
+    expect(layer(s, 'country-names').layout['text-field']).toEqual(['get', 'x']);
+    expect(layer(s, 'country-names').layout['text-size']).toBe(20);
+    expect(layer(buildEraStyle(plain, CTX), 'country-names').layout['text-field']).toEqual(['get', 'name']);
+  });
+
+  it('namesFirst puts the country names on top, so they are placed before the city names', () => {
+    const ids = buildEraStyle({ ...plain, namesFirst: true }, CTX).layers.map((l) => l.id);
+    expect(ids.slice(-2)).toEqual(['city-labels', 'country-names']);
+    expect(buildEraStyle(plain, CTX).layers.at(-1).id).toBe('city-labels');
+  });
+
+  it('landLayers go just above the background, below the sea, and get the context', () => {
+    let seen = null;
+    const land = (ctx) => {
+      seen = ctx;
+      return [{ id: 'l1', type: 'background', paint: {} }, { id: 'l2', type: 'background', paint: {} }];
+    };
+    const ids = buildEraStyle({ ...plain, landLayers: land }, CTX).layers.map((l) => l.id);
+    expect(ids.slice(0, 4)).toEqual(['background', 'l1', 'l2', 'sea']);
+    expect(seen).toBe(CTX);
+  });
+});
+
+describe('today strategy-map style', () => {
+  const s = buildEraStyle(ERA_DEFS.today, CTX);
+  const ids = s.layers.map((l) => l.id);
+  const layer = (id) => s.layers.find((l) => l.id === id);
+  const land = ERA_DEFS.today.landLayers(CTX).map((l) => l.id);
+
+  it('has the terrain raster, the relief and the areas sources', () => {
+    expect(s.sources.ne2).toMatchObject({ type: 'raster', url: 'pmtiles://http://x/data/terrain/ne2.pmtiles' });
+    expect(s.sources.relief).toMatchObject({ type: 'raster-dem', encoding: 'terrarium' });
+    expect(s.sources.relief.tiles[0]).toBe('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png');
+    expect(s.sources['borders-areas']).toBeDefined();
+    expect(validateStyleMin(s)).toEqual([]);
+  });
+
+  it('orders background < land layers < sea < fills < borders < names', () => {
+    expect(land).toEqual(['terrain', 'land-cover']);
+    const at = (id) => ids.indexOf(id);
+    expect(ids.slice(0, land.length + 1)).toEqual(['background', ...land]);
+    expect(at('sea')).toBe(land.length + 1);
+    expect(at('fills')).toBeGreaterThan(at('sea'));
+    expect(at('borders-start')).toBeGreaterThan(at('fills'));
+    expect(at('country-names')).toBeGreaterThan(at('borders-end'));
+    expect(layer('terrain').source).toBe('ne2');
+  });
+
+  it('fades the raster out by zoom 7 and the hillshade in from zoom 4', () => {
+    const op = layer('terrain').paint['raster-opacity'];
+    expect(op.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);
+    expect(op.slice(3)).toEqual(expect.arrayContaining([5, 1, 7, 0]));
+    expect(layer('hillshade').minzoom).toBe(4);
+    expect(layer('land-cover').minzoom).toBe(5);
+  });
+
+  it('fills every area with the country colours, partly transparent', () => {
+    expect(layer('fills').paint['fill-color']).toEqual(countryColourExpr());
+    const o = layer('fills').paint['fill-opacity'];
+    expect(o.slice(0, 2)).toEqual(['match', ['get', 'name']]);
+    expect(o.at(-1)).toBeGreaterThanOrEqual(0.45);
+    expect(o.at(-1)).toBeLessThanOrEqual(0.55);
+    // Near-white states are filled more (they read as white, not as pale land), near-black ones less.
+    expect(o[2]).toEqual(expect.arrayContaining(['Second Republic of Austria', 'Republic of Finland']));
+    expect(o[3]).toBeGreaterThan(o.at(-1));
+    expect(o[4]).toContain('Papua New Guinea');
+    expect(o[5]).toBeLessThan(o.at(-1));
+  });
+
+  it('puts the relief over the fills and the sea over both, so the colours stop at the coast', () => {
+    const at = (id) => ids.indexOf(id);
+    expect(layer('hillshade')).toMatchObject({ type: 'hillshade', source: 'relief', minzoom: 4 });
+    expect(at('hillshade')).toBe(at('fills') + 1);
+    expect(layer('sea-cover')).toMatchObject({ type: 'fill', 'source-layer': 'water' });
+    expect(at('sea-cover')).toBeGreaterThan(at('borders-end'));
+    expect(at('sea-cover')).toBeLessThan(at('country-names'));
+    // The lighter shallows lie along the sea coasts only, not around lakes and rivers.
+    expect(at('sea-shallows')).toBe(at('sea-cover') + 1);
+    expect(layer('sea-shallows').filter).toEqual(['==', ['get', 'class'], 'ocean']);
+  });
+
+  it('writes the local country names in Cinzel capitals, 12 to 28 px by area at zoom 5, larger closer in', () => {
+    const n = layer('country-names');
+    expect(n.layout['text-field']).toEqual(countryNameExpr());
+    expect(n.layout['text-font']).toEqual(['Cinzel Regular']);
+    expect(n.layout['text-transform']).toBe('uppercase');
+    expect(n.layout['text-letter-spacing']).toBeGreaterThanOrEqual(0.15);
+    const size = n.layout['text-size'];
+    expect(size.slice(0, 3)).toEqual(['interpolate', ['linear'], ['zoom']]);
+    const byArea = size[size.indexOf(5) + 1];
+    const sizes = byArea.slice(3).filter((_, i) => i % 2 === 1);
+    expect([Math.min(...sizes), Math.max(...sizes)]).toEqual([12, 28]);
+    expect(ERA_DEFS.today.namesFirst).toBe(true);
+  });
+
+  it('shows no roads and no base-map place names', () => {
+    for (const l of s.layers) expect(['transportation', 'transportation_name', 'place'], l.id).not.toContain(l['source-layer']);
   });
 });

@@ -154,7 +154,8 @@ describe('raster base maps', () => {
     expect(r.style.layers.find((l) => l.id === 'background').paint['background-color']).toBe('#f3e9d2'); // Blaeu paper
     expect(r.style.sources['borders-end']).toBeDefined();
     const today = await baseStyle(atlas, undefined, 10000, undefined, { baseHref: 'http://site.test/' });
-    expect(today.style.layers.map((l) => l.id)).toContain('ice'); // the "Today" era by default
+    expect(today.style.layers.map((l) => l.id)).toContain('hillshade'); // the "Today" era by default
+    expect(today.style.sources.ne2.url).toBe('pmtiles://http://site.test/sample/terrain/ne2.pmtiles');
   });
 
   it('every base style has the sky', async () => {

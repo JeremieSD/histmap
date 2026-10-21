@@ -41,8 +41,13 @@ const CITY_ANCHORS = ['top', 'bottom', 'left', 'right'];
 const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
 
 /**
- * The MapLibre style for one era definition (see `<era>.js`); `ctx.glyphs` is the glyphs URL.
+ * The MapLibre style for one era definition (see `<era>.js`); `ctx.glyphs` is the glyphs URL and
+ * `ctx.dataBase` the absolute URL of the data folder.
  * Extra layers go just above `rivers`; a layer with `above: '<id>'` goes just above that layer.
+ * Optional hooks (the today strategy map): `landLayers(ctx)` go just above `background`, below `sea`;
+ * `fillColour` (an expression on the area features) and `fillOpacity` give fills on all areas in place
+ * of the `palette.fills` index; `nameField`, `nameSize` and `nameSpacing` replace the country name text, size and letter spacing;
+ * `namesFirst` puts the country names on top (placed before the city names and drawings).
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
@@ -56,6 +61,7 @@ export function buildEraStyle(def, ctx) {
   } : {};
   const base = [
     { id: 'background', type: 'background', paint: { 'background-color': p.land } },
+    ...(def.landLayers?.(ctx) ?? []),
     {
       // fill-outline draws the coasts; edges clipped at tile borders lie in the tile buffer, so no seams.
       id: 'sea', type: 'fill', source: OMT, 'source-layer': 'water',
@@ -65,7 +71,10 @@ export function buildEraStyle(def, ctx) {
         ...(def.seaPattern ? { 'fill-pattern': def.seaPattern } : {}),
       },
     },
-    ...(p.fills ? [{
+    ...(def.fillColour ? [{
+      id: 'fills', type: 'fill', source: 'borders-areas', filter: isKind('area'),
+      paint: { 'fill-color': def.fillColour, 'fill-opacity': def.fillOpacity ?? 0.35 },
+    }] : p.fills ? [{
       id: 'fills', type: 'fill', source: 'borders-areas',
       filter: ['all', isKind('area'), ['!=', ['get', 'c'], null]],
       paint: { 'fill-color': ['to-color', ['at', ['get', 'c'], ['literal', p.fills]]], 'fill-opacity': 0.35 },
@@ -90,11 +99,11 @@ export function buildEraStyle(def, ctx) {
     {
       id: 'country-names', type: 'symbol', source: 'borders-end', filter: isKind('label'),
       layout: {
-        'text-field': ['get', 'name'],
+        'text-field': def.nameField ?? ['get', 'name'],
         'text-font': [def.fonts.names],
-        'text-size': ribbonImage ? ['*', 0.85, NAME_SIZE] : NAME_SIZE,
+        'text-size': def.nameSize ?? (ribbonImage ? ['*', 0.85, NAME_SIZE] : NAME_SIZE),
         'text-transform': def.nameCase === 'upper' ? 'uppercase' : 'none',
-        'text-letter-spacing': def.nameCase === 'upper' ? 0.12 : 0.02,
+        'text-letter-spacing': def.nameSpacing ?? (def.nameCase === 'upper' ? 0.12 : 0.02),
         'text-max-width': 8,
         'text-variable-anchor': NAME_ANCHORS,
         'text-radial-offset': 0.6,
@@ -133,7 +142,11 @@ export function buildEraStyle(def, ctx) {
       paint: { 'text-color': p.ink, 'text-halo-color': p.land, 'text-halo-width': 1 },
     },
   ];
-  const layers = insertExtras(base, def.extraLayers?.(ctx) ?? []);
+  const placed = insertExtras(base, def.extraLayers?.(ctx) ?? []);
+  // With `namesFirst` the country names go on top, so they are placed before the city names and drawings.
+  const layers = def.namesFirst
+    ? [...placed.filter((l) => l.id !== 'country-names'), placed.find((l) => l.id === 'country-names')]
+    : placed;
   return {
     version: 8,
     glyphs: ctx.glyphs,
