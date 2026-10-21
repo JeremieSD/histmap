@@ -17,9 +17,10 @@ import {
 
 const fixture = (f) => JSON.parse(readFileSync(new URL(`../fixtures/countries/${f}`, import.meta.url), 'utf8'));
 const NAMES = fixture('names-2000.json').names;
-const PAIRS = fixture('neighbours-2024.json').pairs;
+const PAIRS = fixture('neighbours-2000.json').pairs;
 /** The entry a name resolves to (its parent's, when it has one). */
 const stateOf = (name) => (COUNTRIES[name]?.parent ? stateOf(COUNTRIES[name].parent) : name);
+const isDisputed = (name) => Boolean(COUNTRIES[name]?.disputed);
 
 describe('country table', () => {
   it('has an entry for every name of the 2000+ snapshots over 1,000 km²', () => {
@@ -42,14 +43,18 @@ describe('country table', () => {
     }
   });
 
-  it(`gives touching states colours at least ΔE00 ${MIN_NEIGHBOUR_DELTA_E} apart`, () => {
+  it(`gives states that touch in any 2000+ snapshot colours at least ΔE00 ${MIN_NEIGHBOUR_DELTA_E} apart`, () => {
     const close = [];
-    for (const [a, b] of PAIRS) {
+    for (const [a, b, years] of PAIRS) {
       const [sa, sb] = [stateOf(a), stateOf(b)];
       // Disputed areas have no state colour of their own and are left out.
-      if (sa === sb || COUNTRIES[sa].disputed || COUNTRIES[sb].disputed) continue;
+      if (sa === sb || isDisputed(sa) || isDisputed(sb)) continue;
+      if (!COUNTRIES[sa] || !COUNTRIES[sb]) {
+        close.push(`${a} / ${b}: no table entry`);
+        continue;
+      }
       const d = deltaE2000(countryOf(a).colour, countryOf(b).colour);
-      if (d < MIN_NEIGHBOUR_DELTA_E) close.push(`${a} / ${b}: ${d.toFixed(1)}`);
+      if (d < MIN_NEIGHBOUR_DELTA_E) close.push(`${a} / ${b} (${years.join(', ')}): ${d.toFixed(1)}`);
     }
     expect(close).toEqual([]);
   });
@@ -69,6 +74,9 @@ describe('country table', () => {
     expect(countryOf('Éire')).toMatchObject({ local: 'Eire', en: 'Ireland' });
     expect(countryOf('Taliban')).toEqual(countryOf('Afghanistan'));
     expect(countryOf('Afghanistan')).toMatchObject({ local: 'Afghanistan', en: 'Afghanistan' });
+    expect(countryOf('constructor')).toEqual({ local: 'constructor', en: 'constructor', colour: DEFAULT_COLOUR });
+    expect(countryOf('Serbia-Montenegro')).toMatchObject({ local: 'Jugoslavija', en: 'Yugoslavia' });
+    expect(countryOf('Netherlands Antilles')).toEqual(countryOf('Netherlands'));
     expect(countryOf('Atlantis Núa')).toEqual({ local: 'Atlantis Nua', en: 'Atlantis Núa', colour: DEFAULT_COLOUR });
   });
 
@@ -76,6 +84,15 @@ describe('country table', () => {
     expect(countryHoverText('Federated Republic of Germany')).toBe('Deutschland (Germany)');
     expect(countryHoverText('Netherlands')).toBe('Nederland (Netherlands)');
     expect(countryHoverText('Mali Federation')).toBe('Mali');
+    expect(countryHoverText('Atlantis Núa')).toBe('Atlantis Nua (Atlantis Núa)');
+  });
+
+  it('gives no hover text for a missing name or one with no plain letters', () => {
+    for (const name of [undefined, null, '', 'Ἀτλαντίς', 'アトランティス']) expect(countryHoverText(name), String(name)).toBeNull();
+  });
+
+  it('shows no map name for names not in the table', () => {
+    expect(countryNameExpr().at(-1)).toBe('');
   });
 
   it('gives disputed areas no name, no hover text and the disputed colour', () => {

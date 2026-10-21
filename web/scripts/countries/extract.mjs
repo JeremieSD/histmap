@@ -1,7 +1,8 @@
 // Country table fixtures (Plan H, task 1): read the full border snapshots and write
 //  - test/fixtures/countries/names-2000.json: every distinct area/label `name` and `ruler` in the snapshots
 //    from the year 2000 on, with its feature count and total area (km², the area features it names or rules);
-//  - test/fixtures/countries/neighbours-2024.json: the pairs of names whose areas touch in the 2024 snapshot.
+//  - test/fixtures/countries/neighbours-2000.json: the pairs of names whose areas touch in any snapshot
+//    from the year 2000 on (the union over the snapshots, with the years of each pair).
 // Touching: a vertex of one area is within 2 km of a boundary segment of the other (vertex-to-segment
 // distance on a local flat projection). The line features carry no names, so they are not used.
 // Usage: node scripts/countries/extract.mjs [bordersDir]
@@ -13,7 +14,6 @@ import { polygonAreaKm2, polygonsOf } from '../borders/lib.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const WEB = join(HERE, '..', '..');
 const FROM_YEAR = 2000;
-const NEIGHBOUR_YEAR = 2024;
 /** Two areas touch when a vertex of one is this close to the other's boundary, km. */
 export const TOUCH_KM = 2;
 const KM_PER_DEG = 111.195;
@@ -121,10 +121,17 @@ function main() {
   mkdirSync(out, { recursive: true });
   const names = namesOf(snapshots);
   writeFileSync(join(out, 'names-2000.json'), `${JSON.stringify({ years: index.map((e) => e.year), names }, null, 1)}\n`);
-  const last = snapshots.find((s) => s.year === NEIGHBOUR_YEAR);
-  if (!last) throw new Error(`no ${NEIGHBOUR_YEAR} snapshot in ${dir}`);
-  const pairs = neighbourPairs(last.areas);
-  writeFileSync(join(out, 'neighbours-2024.json'), `${JSON.stringify({ year: NEIGHBOUR_YEAR, touchKm: TOUCH_KM, pairs })}\n`);
+  // Union of the touching pairs of every snapshot, with the years in which they touch.
+  const union = new Map();
+  for (const s of snapshots) {
+    for (const [a, b] of neighbourPairs(s.areas)) {
+      const key = `${a}\u0000${b}`;
+      if (!union.has(key)) union.set(key, [a, b, []]);
+      union.get(key)[2].push(s.year);
+    }
+  }
+  const pairs = [...union.values()].sort((x, y) => x[0].localeCompare(y[0]) || x[1].localeCompare(y[1]));
+  writeFileSync(join(out, 'neighbours-2000.json'), `${JSON.stringify({ years: index.map((e) => e.year), touchKm: TOUCH_KM, pairs })}\n`);
   console.log(`${names.length} names (years ${index.map((e) => e.year).join(', ')}), ${pairs.length} neighbour pairs`);
 }
 

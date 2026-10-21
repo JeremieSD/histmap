@@ -28,8 +28,8 @@ export const COUNTRIES = {
   Montserrat: { local: 'Montserrat', en: 'Montserrat', parent: 'United Kingdom' },
   'Éire': { local: 'Eire', en: 'Ireland', colour: '#169b62' }, // why: Irish green
   Netherlands: { local: 'Nederland', en: 'Netherlands', colour: '#f47b20' }, // why: Oranje
-  'Netherlands Antilles': { local: 'Nederlandse Antillen', en: 'Netherlands Antilles', parent: 'Netherlands' },
-  'Kingdom of Belgium': { local: 'Belgique', en: 'Belgium', colour: '#e8c547' }, // why: flag yellow, reads apart from Oranje and German grey
+  'Netherlands Antilles': { parent: 'Netherlands' }, // small islands; the names and colour of the Netherlands
+  'Kingdom of Belgium': { local: 'Belgique', en: 'Belgium', colour: '#e30613' }, // why: Red Devils
   Luxembourg: { local: 'Letzebuerg', en: 'Luxembourg', colour: '#6cb4e4' }, // why: flag light blue
   'Federated Republic of Germany': { local: 'Deutschland', en: 'Germany', colour: '#5d6670' }, // why: Prussian grey, black of the flag and the team shirt trim
   'Swiss Confederation': { local: 'Schweiz', en: 'Switzerland', colour: '#d52b1e' }, // why: Swiss red
@@ -56,7 +56,8 @@ export const COUNTRIES = {
   'Republic of Croatia': { local: 'Hrvatska', en: 'Croatia', colour: '#e05050' }, // why: checker red
   'Bosnia and Herzegovina': { local: 'Bosna i Hercegovina', en: 'Bosnia and Herzegovina', colour: '#f4c430' }, // why: flag yellow
   'Republic of Serbia': { local: 'Srbija', en: 'Serbia', colour: '#3b5aa0' }, // why: flag blue (red is Croatia's)
-  'Serbia-Montenegro': { local: 'Srbija i Crna Gora', en: 'Serbia and Montenegro', colour: '#3b5aa0' }, // why: same as Serbia
+  // Only in the 2000 snapshot, when the state was still FR Yugoslavia (renamed in 2003).
+  'Serbia-Montenegro': { local: 'Jugoslavija', en: 'Yugoslavia', colour: '#3b5aa0' }, // why: same as Serbia
   Montenegro: { local: 'Crna Gora', en: 'Montenegro', colour: '#a02020' }, // why: flag red
   Kosovo: { local: 'Kosova', en: 'Kosovo', colour: '#d0a020' }, // why: flag gold map
   'Republic of Albania': { local: 'Shqiperia', en: 'Albania', colour: '#3c3c3c' }, // why: black eagle (red is Montenegro's)
@@ -76,7 +77,7 @@ export const COUNTRIES = {
   // Caucasus and Middle East
   Georgia: { local: 'Sakartvelo', en: 'Georgia', colour: '#e8e0e0' }, // why: white flag with red cross
   'Republic of Armenia': { local: 'Hayastan', en: 'Armenia', colour: '#f2a800' }, // why: flag apricot
-  'Republic of Azerbaijan': { local: 'Azarbaycan', en: 'Azerbaijan', colour: '#00b5e2' }, // why: flag blue
+  'Republic of Azerbaijan': { local: 'Azerbaycan', en: 'Azerbaijan', colour: '#00b5e2' }, // why: flag blue
   'Republic of Turkey': { local: 'Turkiye', en: 'Turkey', colour: '#e30a17' }, // why: Turkish red
   Syria: { local: 'Suriya', en: 'Syria', colour: '#8c6f4e' }, // why: no famous colour; earth brown
   // A wrong source label over north and east Syria (several different holders).
@@ -132,7 +133,7 @@ export const COUNTRIES = {
   'Commonwealth of Australia': { local: 'Australia', en: 'Australia', colour: '#f2b632' }, // why: green and gold, gold shirts
   'New Zealand': { local: 'New Zealand', en: 'New Zealand', colour: '#33363b' }, // why: All Blacks
   Niue: { local: 'Niue', en: 'Niue', parent: 'New Zealand' },
-  'Papua New Guinea': { local: 'Papua Niugini', en: 'Papua New Guinea', colour: '#fcd116' }, // why: bird-of-paradise gold (red is Indonesia's)
+  'Papua New Guinea': { local: 'Papua Niugini', en: 'Papua New Guinea', colour: '#2e2e2e' }, // why: flag black (red is Indonesia's, gold is Australia's)
   'Solomon Islands': { local: 'Solomon Islands', en: 'Solomon Islands', colour: '#0051ba' }, // why: flag blue
   Vanuatu: { local: 'Vanuatu', en: 'Vanuatu', colour: '#009543' }, // why: flag green
   'Republic of Fiji': { local: 'Fiji', en: 'Fiji', colour: '#68bfe5' }, // why: flag light blue
@@ -196,7 +197,7 @@ export const COUNTRIES = {
   'State of Libya': { local: 'Libiya', en: 'Libya', colour: '#3a3a3a' }, // why: flag black band
   'Libyan Arab Republic': { parent: 'State of Libya' },
   'Arab Republic of Egypt': { local: 'Misr', en: 'Egypt', colour: '#c09a4a' }, // why: sand gold of the pharaohs
-  'Republic of Sudan': { local: 'As-Sudan', en: 'Sudan', colour: '#d21034' }, // why: flag red
+  'Republic of Sudan': { local: 'As-Sudan', en: 'Sudan', colour: '#f0ece4' }, // why: flag white band (red is Kenya's; green is Ethiopia's, black is Libya's)
   'South Sudan': { local: 'South Sudan', en: 'South Sudan', colour: '#0f47af' }, // why: flag blue
   'State of Eritrea': { local: 'Ertra', en: 'Eritrea', colour: '#4189dd' }, // why: flag blue
   Ethiopia: { local: 'Ityopya', en: 'Ethiopia', colour: '#078930' }, // why: flag green
@@ -269,7 +270,7 @@ export function plainName(s) {
 /** Local name, English name and colour of a border name (resolves `parent`; unknown -> default;
  *  disputed -> null names). */
 export function countryOf(name) {
-  const own = COUNTRIES[name];
+  const own = Object.hasOwn(COUNTRIES, name) ? COUNTRIES[name] : undefined;
   if (!own) return { local: plainName(name), en: name, colour: DEFAULT_COLOUR };
   if (own.disputed) return { local: null, en: null, colour: DISPUTED_COLOUR };
   if (!own.parent) return { local: own.local, en: own.en, colour: own.colour };
@@ -277,10 +278,12 @@ export function countryOf(name) {
   return own.local ? { local: own.local, en: own.en, colour: up.colour } : up;
 }
 
-/** Hover text: "Local (English)", or one name when both are the same; null for a disputed area. */
+/** Hover text: "Local (English)", or one name when both are the same; null for a disputed area, a
+ *  missing name, or a name with no plain letters (for example an unknown name in another script). */
 export function countryHoverText(name) {
+  if (!name) return null;
   const { local, en } = countryOf(name);
-  if (local === null) return null;
+  if (!local) return null;
   return local === en ? local : `${local} (${en})`;
 }
 
@@ -295,9 +298,9 @@ function matchExpr(pick, fallback) {
 /** Fill colour of a border area by its `name`. */
 export const countryColourExpr = () => matchExpr((c) => c.colour, DEFAULT_COLOUR);
 
-/** Map name (local) of a border feature by its `name`; unknown names show as they are, disputed
- *  areas show nothing (empty string). */
-export const countryNameExpr = () => matchExpr((c) => c.local ?? '', ['get', 'name']);
+/** Map name (local) of a border feature by its `name`. Disputed areas and names not in the table show
+ *  nothing (empty string): an expression cannot strip accents, so a raw source name never shows. */
+export const countryNameExpr = () => matchExpr((c) => c.local ?? '', '');
 
 // Colour difference: sRGB hex -> CIE Lab (D65) -> CIEDE2000 (Sharma, Wu & Dalal 2005).
 function hexToLab(hex) {
