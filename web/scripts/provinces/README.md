@@ -30,9 +30,12 @@ Outputs:
   border data; coasts are not drawn). Douglas–Peucker with 0.004° and coordinates rounded to 0.001° (about
   0.7 and 0.2 px at zoom 8). The sample keeps the lines that reach into its box.
 - `provinces-SOURCE.txt`: sources, licences and changes.
+- `scripts/provinces/capitals.json` (full build only, in git): every province whose capital (P36), or the
+  province itself, is in the city table, with its names; the test checks that a province named after its
+  capital (same QID or same English name) has the city's checked name.
 
-Sizes and counts (2026-10-21, Task 5): full — 3,399 provinces with a name, 0.43 MB; 6,635 lines,
-2.38 MB. Sample — 765 provinces, 0.10 MB; 1,700 lines, 0.54 MB. Natural Earth: 4,594 admin-1 units →
+Sizes and counts (2026-10-21, Task 5 fix round 1): full — 3,400 provinces with a name, 0.43 MB; 6,635 lines,
+2.38 MB. Sample — 766 provinces, 0.10 MB; 1,700 lines, 0.54 MB. Natural Earth: 4,594 admin-1 units →
 3,635 provinces (3,398 with a QID). Build time with a warm cache: under 1 min.
 
 ## Sources
@@ -85,7 +88,9 @@ provinces), which is of a usable size.
 | Russia, Turkey, Thailand, Vietnam, USA, Algeria, Japan, Romania | 42–86 | none | same | already the first level |
 
 `unitQids` corrects: Kyiv Oblast (NE gives the city's QID), Lachin District (NE gives it the QID of
-Lankaran, so the two were one province), Essequibo Islands-West Demerara, Cotabato
+Lankaran, so the two were one province), Pomoravlje District (NE has no QID for it, and gives the QID of
+Rasina to the Rasina unit that it names "Pomoravski"), Bac Kan (NE calls it "Dong Bac" with the QID of the
+Northeast region), Essequibo Islands-West Demerara, Cotabato
 City, Sanaa Governorate, and the 22 regions of Madagascar (NE has none or the QIDs of the old provinces).
 `stateLanguages`: United States → English (Wikidata lists Hawaiian and Spanish as official languages, not
 English: "Kekeka" for Texas), Ireland → English (county labels in Irish are genitive forms after
@@ -101,10 +106,12 @@ Korea → Q884 (was North Korea), Republic of the Congo → Q971 (was the DR Con
 
 For each snapshot year from 2000 (and where the curated table changes):
 
-1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5): 726
-   checked names in `curated/` (region files with their romanization conventions at the top), for the
-   684 provinces that the build listed (`curated/needed.json`) and for labels in a wrong form (Belgian,
-   Latvian and Cypriot regions, Sofia, Tibet, Taiwan pinyin, the Lebanese governorates in French).
+1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5): 822
+   provinces in `curated/` (region files with their romanization conventions at the top): the 684 that
+   the build listed (`curated/needed.json`), and labels in a wrong form (Belgian, Latvian, Cypriot,
+   Serbian, Macedonian, Albanian, Belarusian, Mongolian and North Korean names, Sofia, Tibet, Shaanxi,
+   Macau, Taiwan, the Lebanese governorates in French, Burkina Faso before 2025, capital provinces that
+   must agree with the city table).
 2. **Controlling state**: the state that holds the label point (else the province's country, P17, when no
    state with languages holds it). Its label codes are `stateLanguages[qid]` or `languagesOf` of the city
    build; Moldovan "mo" (Cyrillic labels) counts as Romanian.
@@ -141,10 +148,16 @@ the border data has no Lebanese control), 0 with the curated table.
 Generic words (`GENERIC_WORDS` in `lib.mjs`, with tests) are dropped at the start or the end of a name,
 with a connector after or before them ("Region de Murcia" → "Murcia", "Mkoa wa Dodoma" → "Dodoma");
 some only before a connector ("Comunidad de Madrid" → "Madrid", but "Comunidad Valenciana"); a few
-proper names are kept ("Free State", "Republika Srpska", "Distrito Federal"); a name is never emptied.
+proper names are kept ("Free State", "Republika Srpska", "Distrito Federal"); a name is never emptied. A
+capitalised article after the dropped word starts the name ("Departamento de La Paz" → "La Paz"); a
+lower-case one is a connector ("Region de la Araucania" → "Araucania").
 
-Known limits: some labels are adjectives without a generic word in Wikidata ("Poloshki"); Malta's names
-are Maltese ("Ghawdex", "Tal-Port Malta"). The curated table overrides the Belgian regions
+Known limits: Malta's names are Maltese ("Ghawdex", "Tal-Port Malta"). Natural Earth has shapes from before
+some reforms, and the names follow the shapes, not today's units: Nepal's 14 zones (provinces since 2015),
+Morocco's 16 regions of 1997-2015, Oman's Ash Sharqiyah and Al Batinah before the 2011 split (South keeps
+the old region's QID: "Ash-Sharqiya" to 2010), Ethiopia's Southern Nations region (divided from 2020),
+Nouakchott (three wilayas from 2014), Burkina Faso's 13 regions (17 from 2025), Vietnam's provinces before
+the 2025 merger. The curated table overrides the Belgian regions
 ("Vlaams Gewest" → "Vlaanderen"), the Latvian and Cypriot genitives ("Vidzemes regions" → "Vidzeme",
 "Eparchia Lefkosias" → "Lefkosia"), "Sofiyska" → "Sofiyska oblast", Tibet ("Xicang" → "Xizang": the
 city romanizer reads 藏 as "cang") and Taiwan's pinyin ("Taibei", "Gaoxiong" → "Taipei", "Kaohsiung").

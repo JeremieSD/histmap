@@ -75,6 +75,10 @@ export const GENERIC_WORDS = [
  *  "Distrito de Lisboa", but "Distrito Federal"). */
 const BEFORE_CONNECTOR = ['comunidad', 'comunitat', 'principado', 'distrito', 'district', 'territory', 'territorio'];
 const CONNECTORS = new Set(['de', 'del', 'di', 'della', 'delle', 'dei', 'du', 'des', 'of', 'do', 'da', 'dos', 'das', 'la', 'the', 'ya', 'wa']);
+/** Articles: a capitalised article after a dropped generic word starts the name ("Departamento de La Paz"
+ *  → "La Paz"); a lower-case one is a connector ("Region de la Araucania" → "Araucania"). */
+const ARTICLES = new Set(['la', 'el', 'le', 'les', 'los', 'las', 'il', 'lo']);
+const dropsAsConnector = (word) => CONNECTORS.has(word.toLowerCase()) && !(ARTICLES.has(word.toLowerCase()) && word[0] !== word[0].toLowerCase());
 /** Proper names that only look generic. */
 const KEEP = new Set(['free state', 'republika srpska', 'republic srpska', 'distrito federal', 'federal district', 'capital district', 'distrito nacional', 'distrito capital']);
 
@@ -99,7 +103,7 @@ function stripWords(name) {
       const n = phrase.length;
       if (words.length > n && sameWords(lower, 0, phrase)) {
         words = words.slice(n);
-        while (words.length > 1 && CONNECTORS.has(words[0].toLowerCase())) words = words.slice(1);
+        while (words.length > 1 && dropsAsConnector(words[0])) words = words.slice(1);
         changed = true;
         break;
       }
@@ -113,7 +117,7 @@ function stripWords(name) {
     if (changed) continue;
     if (words.length > 2 && BEFORE_CONNECTOR.includes(lower[0]) && CONNECTORS.has(lower[1])) {
       words = words.slice(2);
-      while (words.length > 1 && CONNECTORS.has(words[0].toLowerCase())) words = words.slice(1);
+      while (words.length > 1 && dropsAsConnector(words[0])) words = words.slice(1);
       changed = true;
     }
   }

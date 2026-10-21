@@ -449,7 +449,8 @@ describe('Task 5: curated province names', () => {
     const cities = new Map(CURATED.map((c) => [c.qid, c.names]));
     const pairs = [
       ...Object.entries(CAPITAL_CITIES),
-      ...Object.keys(CURATED_PROVINCES).filter((qid) => cities.has(qid)).map((qid) => [qid, qid]),
+      // Mexico City is the federal entity with its own name (see the fix-round test below)
+      ...Object.keys(CURATED_PROVINCES).filter((qid) => cities.has(qid) && qid !== 'Q1489').map((qid) => [qid, qid]),
     ];
     expect(pairs.length).toBeGreaterThan(80);
     let compared = 0;
@@ -485,3 +486,87 @@ describe('Task 5: curated province names', () => {
     expect(rules.unitQids['AZE-1735']).toBe('Q301832');
   });
 });
+
+describe('Task 5 fix round 1', () => {
+  const YEARS = Array.from({ length: 27 }, (_, i) => 2000 + i);
+  const covers = (n, year) => (n.from ?? -Infinity) <= year && year <= (n.to ?? Infinity);
+  const at = (names, year) => names.find((n) => covers(n, year))?.name ?? null;
+
+  it('keeps a capitalised article that starts the name after a generic word', () => {
+    expect(stripGeneric('Departamento de La Paz')).toBe('La Paz');
+    expect(stripGeneric('Provincia de La Rioja')).toBe('La Rioja');
+    expect(stripGeneric('Provincia de La Pampa')).toBe('La Pampa');
+    expect(stripGeneric('Departamento de La Libertad')).toBe('La Libertad');
+    expect(stripGeneric('Estado La Guaira')).toBe('La Guaira');
+    // a lower-case article is a connector; a name without an article stays as it is
+    expect(stripGeneric('Region de la Araucania')).toBe('Araucania');
+    expect(stripGeneric('Departamento del Guaira')).toBe('Guaira');
+  });
+
+  // capitals.json: every province of the full build whose capital (P36), or the province itself, is in the
+  // city table, with its names (written by the full build). A province named after its capital (the same
+  // QID, or the same English name) has the city's checked name in every year where both have one.
+  const capitals = JSON.parse(readFileSync(new URL('../../scripts/provinces/capitals.json', import.meta.url), 'utf8'));
+  // Kept on purpose: an adjectival or genitive full label with its generic word ("Lvivska oblast", "Opolskie",
+  // "Vastmanlands lan"; an oblast and its capital are different places), and these own names.
+  const ADJECTIVAL = /( oblast| voblasts| kray| okrug| region| lan|-grad|skie|kie|cky|ky|ska|cka|ski)$/;
+  const OWN_NAMES = {
+    Q61: 'District of Columbia: "Washington DC"; Washington is also the state',
+    Q192811: 'Tel Aviv District: its own name is Tel Aviv; the city is Tel Aviv-Yafo',
+    Q128186: 'Saitama Prefecture: named before Saitama city existed (Urawa to 2000)',
+    Q1489: 'Mexico City: the federal entity (Distrito Federal, Ciudad de Mexico); Mexico is also the state',
+  };
+  const norm = (s) => (s ?? '').toLowerCase().replace(/[^a-z]/g, '');
+
+  it('agrees with the city table for every province named after its capital in the full build', () => {
+    const cities = new Map(CURATED.map((c) => [c.qid, c.names]));
+    expect(Object.keys(capitals).length).toBeGreaterThan(700);
+    let compared = 0;
+    for (const [qid, v] of Object.entries(capitals)) {
+      if (qid !== v.city && norm(v.en) !== norm(v.cityEn)) continue;
+      if (OWN_NAMES[qid]) continue;
+      expect(cities.has(v.city), qid).toBe(true);
+      for (const year of YEARS) {
+        const city = at(cities.get(v.city), year);
+        const name = at(v.names, year);
+        if (!city || !name || ADJECTIVAL.test(name)) continue;
+        expect(`${qid} ${year} ${name}`).toBe(`${qid} ${year} ${city}`);
+        compared += 1;
+      }
+    }
+    expect(compared).toBeGreaterThan(5000);
+  });
+
+  it('names the provinces of the review', () => {
+    const name = (qid) => CURATED_PROVINCES[qid].map((n) => (n.from ? `${n.from}:` : '') + n.name).join('/');
+    expect(name('Q109348')).toBe('Pyongan-bukto');
+    expect(name('Q41416')).toBe('Kangwon');
+    expect(name('Q41157')).toBe('Jeollabuk/2024:Jeonbuk');
+    expect(name('Q47974')).toBe('Shaanxi');
+    expect(name('Q14773')).toBe('Macau');
+    expect(name('Q213272')).toBe('Dornogovi');
+    expect(name('Q201647')).toBe('Akna/2020:Agdam');
+    expect(name('Q665514')).toBe('Sahel/2025:Liptako');
+    expect(name('Q487089')).toBe("Farg'ona");
+    expect(name('Q484245')).toBe("Qoraqalpog'iston");
+    expect(name('Q1106416')).toBe('Ash-Sharqiya/2011:Janub ash-Sharqiya');
+    expect(name('Q244898')).toBe('Taipei/2010:Xinbei');
+    expect(name('Q48233')).toBe('Wadi al-Haya');
+    expect(name('Q478278')).toBe('Zlatiborski okrug');
+    expect(name('Q743691')).toBe('Vardarski region');
+    expect(name('Q191061')).toBe('Hrodzenskaya voblasts');
+    expect(rules.unitQids['VNM-451']).toBe('Q36404');
+    expect(rules.unitQids['SRB-832']).toBe('Q867816');
+  });
+
+  it('gives Burkina Faso the old region names before 2025 and the new ones from 2025', () => {
+    const regions = ['Q515655', 'Q527093', 'Q850043', 'Q543006', 'Q850064', 'Q850075', 'Q853405', 'Q850088', 'Q845303', 'Q502320', 'Q862606', 'Q665514', 'Q429149'];
+    for (const q of regions) {
+      const names = CURATED_PROVINCES[q];
+      expect(names, q).toHaveLength(2);
+      expect(names[1].from, q).toBe(2025);
+      expect(at(names, 2024), q).not.toBe(at(names, 2025));
+    }
+  });
+});
+

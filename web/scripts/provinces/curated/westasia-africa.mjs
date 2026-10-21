@@ -100,7 +100,7 @@ export default [
   p('Q48200', 'Al-Kufra'),
   p('Q48247', 'Al-Jufra'),
   p('Q26132', 'Sabha'),
-  p('Q48233', 'Wadi al-Hayat'),
+  p('Q48233', 'Wadi al-Haya'),
   p('Q48236', 'Ghat'),
   p('Q48239', 'Murzuq'),
 
@@ -213,9 +213,21 @@ export default [
   p('Q850022', 'Inchiri'),
   p('Q859567', 'Tiris Zemmour'),
 
-  // Burkina Faso (the 2025 region names, as the build gives for the other regions in all years)
-  p('Q665514', 'Liptako'),
-  p('Q853405', 'Nazinon'),
+  // Burkina Faso: the 13 regions of 2001 under their French names, then the names of 2025 (Wikidata has
+  // only the new names, so the build gave them for all years)
+  p('Q515655', periods([2000, 'Centre'], [2025, 'Kadiogo'])),
+  p('Q527093', periods([2000, 'Boucle du Mouhoun'], [2025, 'Bankui'])),
+  p('Q850043', periods([2000, 'Cascades'], [2025, 'Tannounyan'])),
+  p('Q543006', periods([2000, 'Centre-Est'], [2025, 'Nakambe'])),
+  p('Q850064', periods([2000, 'Centre-Nord'], [2025, 'Kuilse'])),
+  p('Q850075', periods([2000, 'Centre-Ouest'], [2025, 'Nando'])),
+  p('Q853405', periods([2000, 'Centre-Sud'], [2025, 'Nazinon'])),
+  p('Q850088', periods([2000, 'Est'], [2025, 'Goulmou'])),
+  p('Q845303', periods([2000, 'Hauts-Bassins'], [2025, 'Guiriko'])),
+  p('Q502320', periods([2000, 'Nord'], [2025, 'Yaadga'])),
+  p('Q862606', periods([2000, 'Plateau-Central'], [2025, 'Oubri'])),
+  p('Q665514', periods([2000, 'Sahel'], [2025, 'Liptako'])),
+  p('Q429149', periods([2000, 'Sud-Ouest'], [2025, 'Djoro'])),
 
   // Ethiopia (the Southern Nations region as "Debub", the short Amharic name)
   p('Q3624', 'Addis Ababa'),
@@ -275,7 +287,8 @@ export default [
   p('Q388280', 'Al-Mahwit'),
   p('Q328193', 'Dhamar'),
 
-  // Oman (Natural Earth draws Ash Sharqiyah South with the QID of the old undivided region)
+  // Oman (Natural Earth draws Ash Sharqiyah South with the QID of the old undivided region, which was
+  // divided in 2011)
   p('Q544762', 'Masqat', 'Q3826'),
   p('Q372144', 'Musandam'),
   p('Q852039', 'Al-Buraymi'),
@@ -283,7 +296,7 @@ export default [
   p('Q792550', 'Ad-Dakhiliya'),
   p('Q4703565', 'Janub al-Batina'),
   p('Q4501876', 'Shamal ash-Sharqiya'),
-  p('Q1106416', 'Janub ash-Sharqiya'),
+  p('Q1106416', periods([2000, 'Ash-Sharqiya'], [2011, 'Janub ash-Sharqiya'])),
   p('Q958518', 'Al-Wusta'),
   p('Q1207752', 'Zufar'),
 
@@ -462,6 +475,7 @@ export default [
   p('Q330790', periods([2000, 'Ivanyan'], [2023, 'Xocali'])),
   p('Q330813', periods([2000, 'Martuni'], [2023, 'Xocavend'])),
   p('Q477168', periods([2000, 'Martakert'], [2023, 'Terter'])),
+  p('Q201647', periods([2000, 'Akna'], [2020, 'Agdam'])),
   p('Q641468', 'Sederek'),
   p('Q269680', 'Astara'),
   p('Q21979624', 'Naftalan'),

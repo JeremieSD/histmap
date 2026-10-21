@@ -1,4 +1,5 @@
-// Checked province names for South, East and Southeast Asia, Afghanistan, Central Asia and Oceania.
+// Checked province names for South, East and Southeast Asia, Afghanistan, Central Asia and Oceania, and
+// a few capital provinces elsewhere that must agree with the city table.
 //
 // Conventions (the user's rule: the name the controlling state uses, in its established Latin-letter form,
 // plain letters, no generic words), the same as the city table (`../../cities/curated/`):
@@ -10,7 +11,8 @@
 //   states use (Battambang, Luang Prabang, Ayeyarwady, Trashigang, Kurunegala), as for their cities.
 // - Maldives: the Dhivehi names of the atolls without "Atholhu" (atoll), except Male Atholhu, which would
 //   otherwise have the same name as the city of Male.
-// - Taiwan: the official romanizations of the Republic of China (Kaohsiung, Hsinchu, Keelung), not pinyin.
+// - Taiwan: the established official romanizations of the Republic of China (Kaohsiung, Hsinchu, Keelung),
+//   not the pinyin of the romanizer; New Taipei, which has no older form, in its pinyin "Xinbei".
 // - Afghanistan: the usual romanization of the Pashto and Dari names (Herat, Kandahar, Nangarhar).
 import { periods, province as p } from './helpers.mjs';
 
@@ -307,7 +309,9 @@ export default [
 
   // Taiwan (official romanization; Taichung has no QID in Natural Earth and so no label)
   p('Q1867', 'Taipei'),
-  p('Q244898', 'New Taipei'),
+  // Taipei County to 2009 (romanized like the city: county and city share a name, as Hsinchu and Chiayi);
+  // from 2010 the special municipality, in the official romanization "Xinbei" (not the English "New Taipei")
+  p('Q244898', periods([2000, 'Taipei'], [2010, 'Xinbei'])),
   p('Q115256', 'Taoyuan'),
   p('Q140631', 'Tainan'),
   p('Q181557', 'Kaohsiung'),
@@ -364,12 +368,63 @@ export default [
   p('Q186392', 'Ghor'),
   p('Q171382', 'Bamyan'),
 
-  // Uzbekistan (the Uzbek and Karakalpak labels have an apostrophe-like letter that the build refuses)
-  p('Q487089', 'Fargona'),
-  p('Q484245', 'Qaraqalpaqstan'),
+  // Kazakhstan: Astana, with the city's names (Nur-Sultan 2019-2022)
+  p('Q1520', periods([2000, 'Astana'], [2019, 'Nur-Sultan'], [2022, 'Astana'])),
 
-  // Tonga (the labels have the okina)
-  p('Q859666', 'Vavau'),
+  // Mexico: the capital's federal entity, Distrito Federal to 2015, then Ciudad de Mexico (its own name;
+  // the city table names the city "Mexico", which is also the name of the neighbouring state)
+  p('Q1489', periods([2000, 'Distrito Federal'], [2016, 'Ciudad de Mexico'])),
+
+  // Capital provinces whose label has a generic word or an old name: Puducherry (Pondicherry to 2005, as
+  // the city), Islamabad (Capital Territory), Castries (Quarter), Bujumbura (Mairie)
+  p('Q66743', periods([2000, 'Pondicherry'], [2006, 'Puducherry']), 'Q639421'),
+  p('Q848613', 'Islamabad', 'Q1362'),
+  p('Q1049867', 'Castries', 'Q41699'),
+  p('Q1816580', 'Bujumbura', 'Q3854'),
+
+  // Uzbekistan (the labels have the letter g' and o' with a turned comma, which the build refuses; written
+  // with an apostrophe as in the city table)
+  p('Q487089', "Farg'ona"),
+  p('Q484245', "Qoraqalpog'iston"),
+
+  // Tonga (the okina as an apostrophe inside a name; dropped at the start)
+  p('Q859666', "Vava'u"),
   p('Q423528', 'Eua'),
-  p('Q612098', 'Haapai'),
+  p('Q612098', "Ha'apai"),
+
+  // North Korea: the North's official romanization (McCune-Reischauer without diacritics); "-bukto" and
+  // "-namdo" (north and south province) stay, because they tell the halves apart
+  p('Q18808', 'Pyongyang'),
+  p('Q109348', 'Pyongan-bukto'),
+  p('Q109380', 'Pyongan-namdo'),
+  p('Q109342', 'Hwanghae-bukto'),
+  p('Q626052', 'Hwanghae-namdo'),
+  p('Q41416', 'Kangwon'),
+  p('Q272406', 'Chagang'),
+  p('Q109368', 'Hamgyong-namdo'),
+  p('Q109361', 'Hamgyong-bukto'),
+  p('Q110171', 'Ryanggang'),
+  p('Q221734', 'Rason'),
+
+  // South Korea: North Jeolla became Jeonbuk State in 2024 (Gangwon kept its name in its 2023 change)
+  p('Q41157', periods([2000, 'Jeollabuk'], [2024, 'Jeonbuk'])),
+
+  // China: Shaanxi (the romanizer gives "Shanxi", the name of the neighbour province); Macau keeps its
+  // Portuguese official name, as in the city table (the border data puts it under China, which gave "Aomen")
+  p('Q47974', 'Shaanxi'),
+  p('Q14773', 'Macau'),
+
+  // Mongolia: the official romanized names of the aimags (the build drops the soft sign: "Dornogov")
+  p('Q213272', 'Dornogovi'),
+  p('Q235579', 'Omnogovi'),
+  p('Q211835', 'Dundgovi'),
+  p('Q236333', 'Govisumber'),
+  p('Q192945', 'Govi-Altai'),
+  p('Q207809', 'Arkhangai'),
+  p('Q234713', 'Ovorkhangai'),
+  p('Q239040', 'Khentii'),
+  p('Q191792', 'Bayan-Olgii'),
+
+  // Vietnam: the label "Ba Ria - Vung Tau" loses its second half where the build takes the first form
+  p('Q36874', 'Ba Ria-Vung Tau'),
 ];

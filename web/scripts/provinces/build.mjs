@@ -10,6 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import polygonClipping from 'polygon-clipping';
 import { polygonsOf } from '../borders/lib.mjs';
 import { controlLookup, controllersIn, plainLetters } from '../cities/names.mjs';
+import { CURATED as CURATED_CITIES } from '../cities/curated.mjs';
 import { createWikidata } from '../cities/wikidata.mjs';
 import { groupUnits, labelPoint, provinceLines, provinceTimeline, stripGeneric } from './lib.mjs';
 
@@ -176,6 +177,24 @@ for (const p of provinces) {
 console.log(`name rules (provinces per rule, in any year; curated names not counted): ${Object.entries(stats).map(([k, v]) => `${k} ${v.size}`).join(', ')}`);
 console.log(`provinces that need a curated name (no accepted label in a year; Task 5): ${needCurated.length}`);
 for (const line of needCurated) console.log(`  ${line}`);
+
+// Provinces whose capital (P36), or the province itself, is in the city table: written with the full set
+// (no box) to capitals.json, where the test checks that a province named after its capital agrees with the
+// city's checked name.
+if (!box) {
+  const cityQids = new Set(CURATED_CITIES.map((c) => c.qid));
+  const pairs = {};
+  for (const p of out) {
+    const city = cityQids.has(p.id) ? p.id : entities.get(p.id)?.claims?.P36?.find((q) => cityQids.has(q));
+    if (!city) continue;
+    const cityLabels = entities.get(city)?.labels ?? {};
+    pairs[p.id] = { city, cityEn: stripGeneric(plainLetters(cityLabels.en ?? cityLabels.mul ?? '')) || null, en: p.en, names: p.names };
+  }
+  const rows = Object.entries(pairs).map(([q, v]) => `  ${JSON.stringify(q)}: ${JSON.stringify(v)}`);
+  const text = ['{', rows.join(',\n'), '}', ''].join('\n');
+  writeFileSync(join(here, 'capitals.json'), text);
+  console.log(`capitals.json: ${Object.keys(pairs).length} provinces with a capital (or themselves) in the city table`);
+}
 
 // Lines between provinces of one country; the sample keeps the lines that reach into its box.
 const lines = provinceLines(groups, LINE_TOLERANCE, LINE_DIGITS);
