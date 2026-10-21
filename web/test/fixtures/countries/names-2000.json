@@ -1,0 +1,3439 @@
+{
+ "years": [
+  2000,
+  2006,
+  2010,
+  2014,
+  2024
+ ],
+ "names": [
+  {
+   "name": "Russian Federation",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 10,
+   "areaKm2": 85281485,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Canada",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 50723455,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "People's Republic of China",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 47030125,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "United States",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 15,
+   "areaKm2": 46011912,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Brazil",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 42905990,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Commonwealth of Australia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 39262764,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of India",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 15980896,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Argentine Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 14008469,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kazakhstan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 13548007,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 11696215,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "People's Democratic Republic of Algeria",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 11643836,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Denmark",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 11372052,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Sudan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 11195758,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Indonesia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 10338119,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mexico",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 10064584,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Saudi Arabia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 9685445,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Islamic Republic of Iran",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 8174416,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mongolia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 7827023,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Peru",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6567250,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Chad",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6387706,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "People's Republic of Angola",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6304128,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mali Federation",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6253817,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "South Africa",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6208498,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of the Niger",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5913400,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Colombia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5777748,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Ethiopia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5663865,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Bolivia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5452440,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mauritania",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5289093,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Arab Republic of Egypt",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5070646,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Libyan Arab Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 3,
+   "areaKm2": 4855197,
+   "years": [
+    2000,
+    2006,
+    2010
+   ]
+  },
+  {
+   "name": "Tanzania",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4787497,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4716011,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Federal Republic of Nigeria",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4579225,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Islamic Republic of Pakistan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4398593,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Chile",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4199203,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Namibia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4172819,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4017084,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Turkey",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3964008,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Zambia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3762258,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Union of Myanmar",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3420141,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Federal Republic of Somalia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3295756,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "State of Libya",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 3236798,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3129757,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Central African Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3112902,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Kenya",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3017321,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2946036,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Botswana",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2894977,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "France",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2725164,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Afghanistan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2659769,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Thailand",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2622890,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Spain",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2584363,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Papua New Guinea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2494327,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Turkmenistan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2355846,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Cameroon",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2338546,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Yemen",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2324323,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Sweden",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2292813,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Uzbekistan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2239747,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Japan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2138450,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Norway",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2107313,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Morocco",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2068898,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Paraguay",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2017071,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Zimbabwe",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1970103,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Federated Republic of Germany",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1805075,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of the Philippines",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1783282,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1757132,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of the Congo",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1737151,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Socialist Republic of Vietnam",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1702289,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Finland",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1694987,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Côte d'Ivoire",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1615914,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Sultanate of Oman",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1577162,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Poland",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1565540,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "New Zealand",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1536179,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Italy",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1519415,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Burkina Faso",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1376125,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Gabon",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1330638,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Ecuador",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1320283,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Western Sahara",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1276342,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 1237638,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Guinea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1234919,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Uganda",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1214112,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Ghana",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1210302,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Romania",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1191239,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Communist Laos",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1149812,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "United Kingdom",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1094415,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Guyana",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1067966,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Belarus",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1038272,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Senegal",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1009527,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kyrgyzstan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1006865,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Cambodia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 932277,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Oriental Republic of Uruguay",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 913915,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Iraq",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 877888,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Iraq",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 852448,
+   "years": [
+    2006,
+    2010
+   ]
+  },
+  {
+   "name": "Syria",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 817628,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Suriname",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 771602,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Tunisia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 769302,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Nepal",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 743980,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "People's Republic of Bangladesh",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 730079,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Tajikistan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 710121,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Third Hellenic Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 685305,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Nicaragua",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 667462,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Democratic People's Republic of Korea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 647718,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "State of Eritrea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 637157,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Communist Cuba",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 629928,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Iceland",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 592004,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Benin",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 590727,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Honduras",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 580148,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Malawi",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 574694,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Taliban",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 1,
+   "areaKm2": 560547,
+   "years": [
+    2000
+   ]
+  },
+  {
+   "name": "Republic of Bulgaria",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 550750,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Guatemala",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 548033,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Korea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 532326,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Liberia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 499957,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Portugal",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 487801,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Hungary",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 459368,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Jordan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 451902,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Iraqi Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 1,
+   "areaKm2": 439317,
+   "years": [
+    2000
+   ]
+  },
+  {
+   "name": "Second Republic of Austria",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 424548,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Panama",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 423420,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Czech Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 400025,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "United Arab Emirates",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 389116,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "French Guiana",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 385552,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Azerbaijan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 382226,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Éire",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 381866,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 372926,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Sri Lanka",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 371824,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of China",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 366790,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Georgia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 347531,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Latvia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 338023,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Lithuania",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 324396,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Serbia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 4,
+   "areaKm2": 305616,
+   "years": [
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Togo",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 284663,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Costa Rica",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 282985,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Croatia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 277021,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Dominican Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 265519,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 255690,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Estonia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 245648,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Slovakia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 245452,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Armenia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 206688,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Swiss Confederation",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 204678,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Bhutan",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 203941,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 192059,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Solomon Islands",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 189386,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Guinea-Bissau",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 165010,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Belgium",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 160355,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Haiti",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 159831,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Lesotho",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 157990,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "State of Israel",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 151702,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Equatorial Guinea",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 145664,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Albania",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 144537,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mujahideen",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 137759,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Moldova",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 136087,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Burundi",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 132633,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Rwanda",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 127658,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Fiji",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 126831,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Former Yugoslav Republic of Macedonia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 125444,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Belize",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 114789,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Djibouti",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 111120,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Commonwealth of The Bahamas",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 111083,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of El Salvador",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 109103,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "British Overseas Territories",
+   "roles": [
+    "name"
+   ],
+   "features": 5,
+   "areaKm2": 102400,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Commonwealth of Nations",
+   "roles": [
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 102400,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Slovenia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 97646,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Serbia-Montenegro",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 1,
+   "areaKm2": 91338,
+   "years": [
+    2000
+   ]
+  },
+  {
+   "name": "Kuwait",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 87414,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Eswatini",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 85796,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Vanuatu",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 84718,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "East Timor",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 4,
+   "areaKm2": 74576,
+   "years": [
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Jamaica",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 67013,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "State of Qatar",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 64019,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Montenegro",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 4,
+   "areaKm2": 58886,
+   "years": [
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kosovo",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 56337,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of The Gambia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 56296,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Lebanon",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 52184,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Cabo Verde",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 47309,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Puerto Rico",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 39786,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Cyprus",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 39206,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Trinidad and Tobago",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 39172,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Sultanate of Brunei",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 36519,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Russian-occupied territories",
+   "roles": [
+    "name"
+   ],
+   "features": 5,
+   "areaKm2": 34911,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Estado Novo",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 34622,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Turkish Republic of Northern Cyprus",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 22175,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Chechen Republic",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 1,
+   "areaKm2": 17402,
+   "years": [
+    2000
+   ]
+  },
+  {
+   "name": "Samoa",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 14767,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Luxembourg",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 12450,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Mauritius",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 12437,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Guadeloupe",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 8597,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 7461,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Commonwealth of Dominica",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 6422,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Martinique",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5772,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Lucia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 5146,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Kingdom of Bahrain",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4415,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Netherlands Antilles",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 4115,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Barbados",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3977,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 10,
+   "areaKm2": 3946,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Tonga",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3892,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Republic of Singapore",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3470,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Vincent",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3470,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Palau",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3308,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Kitts",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 3279,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Grenada",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2970,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Malta",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2778,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Micronesia",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2303,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Principality of Andorra",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 2172,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Turks and Caicos Islands",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1807,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1477,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Seychelles",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1299,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Niue",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1267,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "American Samoa",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 1152,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Chile",
+   "roles": [
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 939,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Rapa Nui",
+   "roles": [
+    "name"
+   ],
+   "features": 5,
+   "areaKm2": 939,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Wallis and Futuna Islands",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 835,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Montserrat",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 577,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Anguilla",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 475,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Principality of Monaco",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 470,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Gaza/Hamas",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 2,
+   "areaKm2": 310,
+   "years": [
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Martin",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 286,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  },
+  {
+   "name": "Saint Barthelemy",
+   "roles": [
+    "name",
+    "ruler"
+   ],
+   "features": 5,
+   "areaKm2": 276,
+   "years": [
+    2000,
+    2006,
+    2010,
+    2014,
+    2024
+   ]
+  }
+ ]
+}
