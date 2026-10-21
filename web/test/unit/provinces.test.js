@@ -12,7 +12,8 @@ import {
   stripGeneric,
   unitGroup,
 } from '../../scripts/provinces/lib.mjs';
-import { CURATED_PROVINCES } from '../../scripts/provinces/curated.mjs';
+import { CURATED } from '../../scripts/cities/curated.mjs';
+import { CAPITAL_CITIES, CURATED_PROVINCES } from '../../scripts/provinces/curated.mjs';
 
 const rules = JSON.parse(readFileSync(new URL('../../scripts/provinces/merge.json', import.meta.url), 'utf8'));
 
@@ -413,5 +414,74 @@ describe('sample output', () => {
       if (p.en !== null) expect(p.en, p.id).toMatch(/^[A-Za-z' -]+$/);
       for (const n of p.names) if (n.name !== null) expect(n.name, p.id).toMatch(/^[A-Z][A-Za-z' -]*$/);
     }
+  });
+});
+
+describe('Task 5: curated province names', () => {
+  const needed = JSON.parse(readFileSync(new URL('../../scripts/provinces/curated/needed.json', import.meta.url), 'utf8'));
+  const YEARS = Array.from({ length: 27 }, (_, i) => 2000 + i); // the today era: 2000-2026
+  const covers = (n, year) => (n.from ?? -Infinity) <= year && year <= (n.to ?? Infinity);
+  const nameIn = (names, year) => names.filter((n) => covers(n, year));
+
+  it('names every province that the build listed, in every year from 2000 to 2026', () => {
+    const qids = Object.values(needed).flat();
+    expect(qids.length).toBe(684);
+    for (const qid of qids) {
+      const names = CURATED_PROVINCES[qid];
+      expect(names, qid).toBeDefined();
+      for (const year of YEARS) expect(nameIn(names, year), `${qid} ${year}`).toHaveLength(1);
+    }
+  });
+
+  it('has plain-letter names in ranges that do not overlap, within 2000-2026', () => {
+    for (const [qid, names] of Object.entries(CURATED_PROVINCES)) {
+      for (const n of names) {
+        expect(n.name, qid).toMatch(/^[A-Z][A-Za-z' -]*$/);
+        if (n.from !== null) expect(n.from, qid).toBeGreaterThanOrEqual(2000);
+        if (n.to !== null) expect(n.to, qid).toBeLessThanOrEqual(2026);
+        if (n.from !== null && n.to !== null) expect(n.from, qid).toBeLessThanOrEqual(n.to);
+      }
+      for (const year of YEARS) expect(nameIn(names, year).length, `${qid} ${year}`).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('agrees with the city table for a province named after its capital, and for a city province', () => {
+    const cities = new Map(CURATED.map((c) => [c.qid, c.names]));
+    const pairs = [
+      ...Object.entries(CAPITAL_CITIES),
+      ...Object.keys(CURATED_PROVINCES).filter((qid) => cities.has(qid)).map((qid) => [qid, qid]),
+    ];
+    expect(pairs.length).toBeGreaterThan(80);
+    let compared = 0;
+    for (const [qid, city] of pairs) {
+      expect(cities.has(city), `${qid}: city ${city} is not in the city table`).toBe(true);
+      for (const year of YEARS) {
+        const c = nameIn(cities.get(city), year)[0];
+        const p = nameIn(CURATED_PROVINCES[qid], year)[0];
+        if (!c?.name || !p) continue;
+        expect(p.name, `${qid} ${year}`).toBe(c.name);
+        compared += 1;
+      }
+    }
+    expect(compared).toBeGreaterThan(2000);
+  });
+
+  it('follows the rulings for the leftover Latin-script names', () => {
+    const name = (qid) => CURATED_PROVINCES[qid].map((n) => n.name).join('/');
+    expect(name('Q9337')).toBe('Vlaanderen');
+    expect(name('Q231')).toBe('Wallonie');
+    expect(name('Q202904')).toBe('Sofiyska oblast');
+    expect(name('Q16355759')).toBe('Vidzeme');
+    expect(name('Q59147')).toBe('Lefkosia');
+    expect(name('Q17269')).toBe('Xizang');
+    expect(name('Q181557')).toBe('Kaohsiung');
+    expect(name('Q223643')).toBe('Al-Janub');
+    expect(name('Q388960')).toBe('Shushi/Susa');
+  });
+
+  it('names India and Pakistan in English, and fixes the Lachin unit that has the QID of Lankaran', () => {
+    expect(rules.stateLanguages.Q668).toEqual(['en']);
+    expect(rules.stateLanguages.Q843).toEqual(['en']);
+    expect(rules.unitQids['AZE-1735']).toBe('Q301832');
   });
 });
