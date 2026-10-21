@@ -454,12 +454,12 @@ test('a malformed cities.json: no city labels, no message, no errors', async ({ 
 });
 
 test('a failed cities.json load is tried again at the next range change', async ({ page }) => {
-  let calls = 0;
-  await openWithCities(page, (r) => (++calls === 1 ? r.fulfill({ status: 404 }) : r.continue()));
+  let failing = true;
+  await openWithCities(page, (r) => (failing ? r.fulfill({ status: 404 }) : r.continue()));
   expect(await citiesData(page)).toBe(0);
+  failing = false;
   await setPositions(page, 650, 690); // a new range: settle loads cities.json again
   await expect.poll(() => citiesData(page)).toBeGreaterThan(0);
-  expect(calls).toBe(2);
 });
 
 /** Review screenshots per era (era-styles spec 7), like screens.spec.js; each era task adds its row. */

@@ -510,6 +510,15 @@ async function start() {
     if (isWheelOpen() && !e.target.closest('#wheel') && !e.target.closest('#map')) closeWheel();
   });
 
+  // The border lines and city names of the first range download while the style is built; the
+  // stores keep the loads, so syncBorders and syncCities use them. A failed load is tried again there.
+  if (hasEras(currentGlobe())) {
+    borders.years().then((years) => {
+      const snap = bordersFor(years, state.from, state.to);
+      for (const year of [snap.start, snap.end]) if (year !== null) borders.load(year, 'lines').catch(() => {});
+    }, () => {});
+    loadCities();
+  }
   await showGlobe(state.globe);
 }
 
