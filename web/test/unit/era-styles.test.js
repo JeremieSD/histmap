@@ -369,6 +369,14 @@ describe('optional era hooks', () => {
 });
 
 describe('today strategy-map style', () => {
+  it('stays exactly as after Plan H (spec 5a: the today style does not change)', () => {
+    // why: the fixture was captured with this context, not the file's CTX (its glyphs URL differs)
+    const ctx = { glyphs: 'http://x/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' };
+    const want = JSON.parse(readFileSync(new URL('../fixtures/era-styles/today-style.json', import.meta.url), 'utf8'));
+    expect(JSON.parse(JSON.stringify(eraStyleFor(2024, ctx)))).toEqual(want.ok);
+    expect(JSON.parse(JSON.stringify(eraStyleFor(2024, { ...ctx, archiveFailed: true })))).toEqual(want.archiveFailed);
+  });
+
   const s = buildEraStyle(ERA_DEFS.today, CTX);
   const ids = s.layers.map((l) => l.id);
   const layer = (id) => s.layers.find((l) => l.id === id);

@@ -1,0 +1,3364 @@
+{
+ "ok": {
+  "version": 8,
+  "glyphs": "http://x/{fontstack}/{range}.pbf",
+  "projection": {
+   "type": "globe"
+  },
+  "sky": {
+   "sky-color": "#070b1a",
+   "horizon-color": "#c9a54a",
+   "fog-color": "#101a3a",
+   "sky-horizon-blend": 0.6,
+   "horizon-fog-blend": 0.8,
+   "atmosphere-blend": [
+    "interpolate",
+    [
+     "linear"
+    ],
+    [
+     "zoom"
+    ],
+    0,
+    0.25,
+    5,
+    0.15,
+    7,
+    0
+   ]
+  },
+  "sources": {
+   "openmaptiles": {
+    "type": "vector",
+    "url": "https://tiles.openfreemap.org/planet",
+    "attribution": "© OpenStreetMap contributors, OpenFreeMap"
+   },
+   "borders-start": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "borders-end": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "borders-areas": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "cities": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "drawings": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "ne2": {
+    "type": "raster",
+    "url": "pmtiles://http://x/data/terrain/ne2.pmtiles",
+    "tileSize": 512,
+    "attribution": "Natural Earth II"
+   },
+   "relief": {
+    "type": "raster-dem",
+    "tiles": [
+     "relief://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
+    ],
+    "encoding": "terrarium",
+    "tileSize": 256,
+    "maxzoom": 12,
+    "attribution": "Terrain Tiles: AWS Open Data, Mapzen and sources"
+   },
+   "provinces": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "province-lines": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   }
+  },
+  "layers": [
+   {
+    "id": "background",
+    "type": "background",
+    "paint": {
+     "background-color": "#c4b98f"
+    }
+   },
+   {
+    "id": "terrain",
+    "type": "raster",
+    "source": "ne2",
+    "maxzoom": 7,
+    "paint": {
+     "raster-opacity": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      5,
+      1,
+      7,
+      0
+     ],
+     "raster-saturation": -0.1,
+     "raster-contrast": 0.12,
+     "raster-fade-duration": 0
+    }
+   },
+   {
+    "id": "land-cover",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "landcover",
+    "minzoom": 5,
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "get",
+       "class"
+      ],
+      "wood",
+      "#6f8455",
+      "grass",
+      "#a9ad7a",
+      "farmland",
+      "#c2bb86",
+      "sand",
+      "#ddcda0",
+      "rock",
+      "#a59c88",
+      "ice",
+      "#eef0ec",
+      "wetland",
+      "#8b9c78",
+      "#c4b98f"
+     ],
+     "fill-opacity": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      5,
+      0,
+      7,
+      0.9
+     ],
+     "fill-antialias": false
+    }
+   },
+   {
+    "id": "sea",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "paint": {
+     "fill-color": "#2e4a5f",
+     "fill-outline-color": "#3d5a6b"
+    }
+   },
+   {
+    "id": "fills",
+    "type": "fill",
+    "source": "borders-areas",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "area"
+    ],
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      "France",
+      "#2a5db0",
+      "United Kingdom",
+      "#c8102e",
+      "British Overseas Territories",
+      "#c8102e",
+      "Commonwealth of Nations",
+      "#c8102e",
+      "Turks and Caicos Islands",
+      "#c8102e",
+      "Anguilla",
+      "#c8102e",
+      "Montserrat",
+      "#c8102e",
+      "Éire",
+      "#169b62",
+      "Netherlands",
+      "#f47b20",
+      "Netherlands Antilles",
+      "#f47b20",
+      "Kingdom of Belgium",
+      "#e30613",
+      "Luxembourg",
+      "#6cb4e4",
+      "Federated Republic of Germany",
+      "#5d6670",
+      "Swiss Confederation",
+      "#d52b1e",
+      "Second Republic of Austria",
+      "#ece6da",
+      "Republic of Italy",
+      "#2e8b57",
+      "Kingdom of Spain",
+      "#e3b505",
+      "Portugal",
+      "#a6192e",
+      "Principality of Andorra",
+      "#d50032",
+      "Principality of Monaco",
+      "#ce1126",
+      "Malta",
+      "#cf142b",
+      "Denmark",
+      "#c60c30",
+      "Kingdom of Sweden",
+      "#006aa7",
+      "Kingdom of Norway",
+      "#ba0c2f",
+      "Republic of Finland",
+      "#e8eef6",
+      "Republic of Iceland",
+      "#02529c",
+      "Republic of Estonia",
+      "#0072ce",
+      "Republic of Latvia",
+      "#9e3039",
+      "Republic of Lithuania",
+      "#fdb913",
+      "Republic of Poland",
+      "#dc143c",
+      "Czech Republic",
+      "#11457e",
+      "Slovakia",
+      "#7fb2e5",
+      "Hungary",
+      "#477050",
+      "Republic of Slovenia",
+      "#9ccb5a",
+      "Republic of Croatia",
+      "#e05050",
+      "Bosnia and Herzegovina",
+      "#f4c430",
+      "Republic of Serbia",
+      "#3b5aa0",
+      "Serbia-Montenegro",
+      "#3b5aa0",
+      "Montenegro",
+      "#a02020",
+      "Kosovo",
+      "#d0a020",
+      "Republic of Albania",
+      "#3c3c3c",
+      "Former Yugoslav Republic of Macedonia",
+      "#f8e000",
+      "Third Hellenic Republic",
+      "#4fa3e0",
+      "Republic of Bulgaria",
+      "#2a8a4a",
+      "Romania",
+      "#fcd116",
+      "Republic of Moldova",
+      "#2b8c8c",
+      "Russian-occupied territories",
+      "#9a9690",
+      "Ukraine",
+      "#2f6fc2",
+      "Republic of Belarus",
+      "#4aa657",
+      "Russian Federation",
+      "#3e6b48",
+      "Chechen Republic",
+      "#6a8f3a",
+      "Republic of Cyprus",
+      "#d57800",
+      "Turkish Republic of Northern Cyprus",
+      "#e8b8b8",
+      "Georgia",
+      "#e8e0e0",
+      "Republic of Armenia",
+      "#f2a800",
+      "Republic of Azerbaijan",
+      "#00b5e2",
+      "Republic of Turkey",
+      "#e30a17",
+      "Syria",
+      "#8c6f4e",
+      "Mujahideen",
+      "#9a9690",
+      "Lebanon",
+      "#00a651",
+      "State of Israel",
+      "#0038b8",
+      "Gaza/Hamas",
+      "#4c9a2a",
+      "Kingdom of Jordan",
+      "#c8102e",
+      "Republic of Iraq",
+      "#b28c40",
+      "Iraq",
+      "#b28c40",
+      "Iraqi Republic",
+      "#b28c40",
+      "Kingdom of Saudi Arabia",
+      "#006c35",
+      "Kuwait",
+      "#1f6fbf",
+      "Kingdom of Bahrain",
+      "#ce1126",
+      "State of Qatar",
+      "#8a1538",
+      "United Arab Emirates",
+      "#c8a050",
+      "Sultanate of Oman",
+      "#db161b",
+      "Republic of Yemen",
+      "#4a4a4a",
+      "Islamic Republic of Iran",
+      "#239f40",
+      "Afghanistan",
+      "#8a3324",
+      "Taliban",
+      "#8a3324",
+      "Turkmenistan",
+      "#e0d4b8",
+      "Republic of Uzbekistan",
+      "#1eb53a",
+      "Kazakhstan",
+      "#00afca",
+      "Kyrgyzstan",
+      "#ffbf00",
+      "Republic of Tajikistan",
+      "#f2efe6",
+      "Islamic Republic of Pakistan",
+      "#115740",
+      "Republic of India",
+      "#ff9933",
+      "Nepal",
+      "#003893",
+      "Kingdom of Bhutan",
+      "#ffd520",
+      "People's Republic of Bangladesh",
+      "#f42a41",
+      "Sri Lanka",
+      "#8d153a",
+      "People's Republic of China",
+      "#de2910",
+      "Republic of China",
+      "#000095",
+      "Mongolia",
+      "#0066b3",
+      "Democratic People's Republic of Korea",
+      "#024fa2",
+      "Republic of Korea",
+      "#e8e8f0",
+      "Japan",
+      "#bc002d",
+      "Union of Myanmar",
+      "#fecb00",
+      "Kingdom of Thailand",
+      "#2d2a4a",
+      "Communist Laos",
+      "#4a9a6a",
+      "Kingdom of Cambodia",
+      "#032ea1",
+      "Socialist Republic of Vietnam",
+      "#ffcd00",
+      "Malaysia",
+      "#010066",
+      "Republic of Singapore",
+      "#ef3340",
+      "Sultanate of Brunei",
+      "#f7e017",
+      "Republic of Indonesia",
+      "#ce1126",
+      "East Timor",
+      "#ffc726",
+      "Republic of the Philippines",
+      "#0038a8",
+      "Commonwealth of Australia",
+      "#f2b632",
+      "New Zealand",
+      "#33363b",
+      "Niue",
+      "#33363b",
+      "Papua New Guinea",
+      "#2e2e2e",
+      "Solomon Islands",
+      "#0051ba",
+      "Vanuatu",
+      "#009543",
+      "Republic of Fiji",
+      "#68bfe5",
+      "Samoa",
+      "#ce1126",
+      "American Samoa",
+      "#3c5aa6",
+      "Tonga",
+      "#c10000",
+      "Palau",
+      "#4aadd6",
+      "Micronesia",
+      "#75b2dd",
+      "Wallis and Futuna Islands",
+      "#2a5db0",
+      "United States",
+      "#3c5aa6",
+      "Puerto Rico",
+      "#3c5aa6",
+      "Canada",
+      "#d52b1e",
+      "Mexico",
+      "#006847",
+      "Guatemala",
+      "#4997d0",
+      "Belize",
+      "#ce1126",
+      "Honduras",
+      "#18c3df",
+      "Republic of El Salvador",
+      "#0f47af",
+      "Republic of Nicaragua",
+      "#3a8fd8",
+      "Republic of Costa Rica",
+      "#ce1126",
+      "Republic of Panama",
+      "#e8e8e8",
+      "Communist Cuba",
+      "#cf142b",
+      "Republic of Haiti",
+      "#00209f",
+      "Dominican Republic",
+      "#ce1126",
+      "Jamaica",
+      "#009b3a",
+      "Commonwealth of The Bahamas",
+      "#00abc9",
+      "Republic of Trinidad and Tobago",
+      "#ce1126",
+      "Barbados",
+      "#00267f",
+      "Antigua and Barbuda",
+      "#ce1126",
+      "Commonwealth of Dominica",
+      "#006b3f",
+      "Saint Lucia",
+      "#65cfff",
+      "Saint Vincent",
+      "#009e60",
+      "Saint Kitts",
+      "#009e49",
+      "Saint Kitts and Nevis",
+      "#009e49",
+      "Grenada",
+      "#ce1126",
+      "Guadeloupe",
+      "#2a5db0",
+      "Martinique",
+      "#2a5db0",
+      "Saint Martin",
+      "#2a5db0",
+      "Saint Barthelemy",
+      "#2a5db0",
+      "Republic of Brazil",
+      "#f7d117",
+      "Argentine Republic",
+      "#75aadb",
+      "Oriental Republic of Uruguay",
+      "#ece6d6",
+      "Paraguay",
+      "#d52b1e",
+      "Bolivia",
+      "#3f9a4c",
+      "Republic of Chile",
+      "#d52b1e",
+      "Chile",
+      "#d52b1e",
+      "Rapa Nui",
+      "#d52b1e",
+      "Republic of Peru",
+      "#f0e8e0",
+      "Republic of Ecuador",
+      "#ffdd00",
+      "Republic of Colombia",
+      "#003893",
+      "Venezuela",
+      "#7b1e3a",
+      "Guyana",
+      "#009e49",
+      "Republic of Suriname",
+      "#b40a2d",
+      "French Guiana",
+      "#2a5db0",
+      "Morocco",
+      "#a8323a",
+      "Western Sahara",
+      "#8f9a5b",
+      "People's Democratic Republic of Algeria",
+      "#2f8f4e",
+      "Republic of Tunisia",
+      "#e70013",
+      "State of Libya",
+      "#3a3a3a",
+      "Libyan Arab Republic",
+      "#3a3a3a",
+      "Arab Republic of Egypt",
+      "#c09a4a",
+      "Republic of Sudan",
+      "#f0ece4",
+      "South Sudan",
+      "#0f47af",
+      "State of Eritrea",
+      "#4189dd",
+      "Ethiopia",
+      "#078930",
+      "Republic of Djibouti",
+      "#6ab2e7",
+      "Federal Republic of Somalia",
+      "#4189dd",
+      "Republic of Kenya",
+      "#bb0000",
+      "Republic of Uganda",
+      "#fcdc04",
+      "Republic of Rwanda",
+      "#00a1de",
+      "Republic of Burundi",
+      "#ce1126",
+      "Tanzania",
+      "#1eb53a",
+      "Democratic Republic of the Congo",
+      "#007fff",
+      "Republic of the Congo",
+      "#009543",
+      "Central African Republic",
+      "#ffce00",
+      "Republic of Chad",
+      "#002664",
+      "Republic of Cameroon",
+      "#ce1126",
+      "Gabon",
+      "#3a75c4",
+      "Equatorial Guinea",
+      "#3e9a00",
+      "People's Republic of Angola",
+      "#cc092f",
+      "Estado Novo",
+      "#cc092f",
+      "Zambia",
+      "#198a00",
+      "Malawi",
+      "#ce1126",
+      "Mozambique",
+      "#fce100",
+      "Republic of Zimbabwe",
+      "#d40000",
+      "Republic of Botswana",
+      "#75aadb",
+      "Namibia",
+      "#003580",
+      "South Africa",
+      "#007a4d",
+      "Lesotho",
+      "#00209f",
+      "Eswatini",
+      "#3e5eb9",
+      "Madagascar",
+      "#fc3d32",
+      "Mauritius",
+      "#ea2839",
+      "Seychelles",
+      "#003f87",
+      "Federal Republic of Nigeria",
+      "#008751",
+      "Republic of the Niger",
+      "#e05206",
+      "Republic of Benin",
+      "#fcd116",
+      "Togo",
+      "#006a4e",
+      "Ghana",
+      "#ce1126",
+      "Burkina Faso",
+      "#009e49",
+      "Mali Federation",
+      "#fcd116",
+      "Republic of Côte d'Ivoire",
+      "#f77f00",
+      "Republic of Liberia",
+      "#002868",
+      "Sierra Leone",
+      "#1eb53a",
+      "Guinea",
+      "#ce1126",
+      "Republic of Guinea-Bissau",
+      "#fcd116",
+      "Republic of Senegal",
+      "#00853f",
+      "Republic of The Gambia",
+      "#3a7dce",
+      "Mauritania",
+      "#d01c1f",
+      "Republic of Cabo Verde",
+      "#003893",
+      "São Tomé and Príncipe",
+      "#12ad2b",
+      "#a89f8a"
+     ],
+     "fill-opacity": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      [
+       "Second Republic of Austria",
+       "Republic of Finland",
+       "Georgia",
+       "Republic of Tajikistan",
+       "Republic of Korea",
+       "Republic of Panama",
+       "Oriental Republic of Uruguay",
+       "Republic of Peru",
+       "Republic of Sudan"
+      ],
+      0.72,
+      [
+       "Republic of Albania",
+       "New Zealand",
+       "Niue",
+       "Papua New Guinea",
+       "State of Libya",
+       "Libyan Arab Republic"
+      ],
+      0.35,
+      0.5
+     ]
+    }
+   },
+   {
+    "id": "hillshade",
+    "type": "hillshade",
+    "source": "relief",
+    "minzoom": 4.5,
+    "paint": {
+     "hillshade-exaggeration": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      4.5,
+      0.15,
+      5,
+      0.35,
+      7,
+      0.55
+     ],
+     "hillshade-shadow-color": "rgba(52, 36, 20, 0.85)",
+     "hillshade-highlight-color": "rgba(255, 244, 220, 0.5)",
+     "hillshade-accent-color": "rgba(70, 52, 32, 0.6)"
+    }
+   },
+   {
+    "id": "rivers",
+    "type": "line",
+    "source": "openmaptiles",
+    "source-layer": "waterway",
+    "minzoom": 4,
+    "paint": {
+     "line-color": "#46697c",
+     "line-width": 0.8
+    }
+   },
+   {
+    "id": "province-lines",
+    "type": "line",
+    "source": "province-lines",
+    "minzoom": 3,
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      3,
+      0.4,
+      5,
+      0.7,
+      8,
+      1
+     ],
+     "line-opacity": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      3,
+      0.25,
+      5,
+      0.45
+     ]
+    }
+   },
+   {
+    "id": "borders-start",
+    "type": "line",
+    "source": "borders-start",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "line"
+    ],
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.35,
+      0.5
+     ],
+     "line-opacity": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.45,
+      1
+     ],
+     "line-dasharray": [
+      3,
+      2
+     ]
+    }
+   },
+   {
+    "id": "borders-end",
+    "type": "line",
+    "source": "borders-end",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "line"
+    ],
+    "layout": {
+     "line-join": "round",
+     "line-cap": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.7,
+      1
+     ],
+     "line-opacity": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.45,
+      1
+     ]
+    }
+   },
+   {
+    "id": "sea-cover",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "filter": [
+     "==",
+     [
+      "get",
+      "class"
+     ],
+     "ocean"
+    ],
+    "paint": {
+     "fill-color": "#2e4a5f",
+     "fill-outline-color": "#3d5a6b"
+    }
+   },
+   {
+    "id": "sea-shallows",
+    "type": "line",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "filter": [
+     "==",
+     [
+      "get",
+      "class"
+     ],
+     "ocean"
+    ],
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#5b8796",
+     "line-width": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      3,
+      3,
+      8,
+      5,
+      12,
+      7,
+      14
+     ],
+     "line-offset": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      1.5,
+      3,
+      4,
+      5,
+      6,
+      7,
+      7
+     ],
+     "line-blur": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      3,
+      3,
+      8,
+      5,
+      12,
+      7,
+      14
+     ],
+     "line-opacity": 0.6
+    }
+   },
+   {
+    "id": "city-labels",
+    "type": "symbol",
+    "source": "cities",
+    "filter": [
+     "step",
+     [
+      "zoom"
+     ],
+     false,
+     2,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      1
+     ],
+     3.5,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      2
+     ],
+     5,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      3
+     ],
+     6,
+     true
+    ],
+    "layout": {
+     "text-field": [
+      "get",
+      "name"
+     ],
+     "text-font": [
+      "EB Garamond Regular"
+     ],
+     "text-size": 10,
+     "symbol-sort-key": [
+      "get",
+      "rank"
+     ],
+     "text-variable-anchor": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "text-radial-offset": 0.7
+    },
+    "paint": {
+     "text-color": "#22180e",
+     "text-halo-color": "#c4b98f",
+     "text-halo-width": 1
+    }
+   },
+   {
+    "id": "province-names",
+    "type": "symbol",
+    "source": "provinces",
+    "minzoom": 4,
+    "filter": [
+     "step",
+     [
+      "zoom"
+     ],
+     false,
+     4,
+     [
+      ">=",
+      [
+       "get",
+       "area"
+      ],
+      40000
+     ],
+     5,
+     true
+    ],
+    "layout": {
+     "text-field": [
+      "get",
+      "name"
+     ],
+     "text-font": [
+      "EB Garamond Italic"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      4,
+      [
+       "*",
+       0.9,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        11,
+        20000,
+        11.5,
+        100000,
+        13,
+        500000,
+        14.5,
+        1500000,
+        15.5
+       ]
+      ],
+      5,
+      [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "get",
+        "area"
+       ],
+       0,
+       11,
+       20000,
+       11.5,
+       100000,
+       13,
+       500000,
+       14.5,
+       1500000,
+       15.5
+      ],
+      8,
+      [
+       "*",
+       1.4,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        11,
+        20000,
+        11.5,
+        100000,
+        13,
+        500000,
+        14.5,
+        1500000,
+        15.5
+       ]
+      ]
+     ],
+     "text-letter-spacing": 0.1,
+     "text-max-width": 7,
+     "text-padding": 4,
+     "symbol-sort-key": [
+      "-",
+      [
+       "get",
+       "area"
+      ]
+     ],
+     "text-pitch-alignment": "map"
+    },
+    "paint": {
+     "text-color": "rgba(48, 33, 20, 0.75)",
+     "text-halo-color": "rgba(240, 230, 205, 0.6)",
+     "text-halo-width": 1.3,
+     "text-halo-blur": 0.6
+    }
+   },
+   {
+    "id": "country-names",
+    "type": "symbol",
+    "source": "borders-end",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "label"
+    ],
+    "layout": {
+     "text-field": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      "France",
+      "France",
+      "United Kingdom",
+      "United Kingdom",
+      "British Overseas Territories",
+      "",
+      "Commonwealth of Nations",
+      "United Kingdom",
+      "Turks and Caicos Islands",
+      "Turks and Caicos",
+      "Anguilla",
+      "Anguilla",
+      "Montserrat",
+      "Montserrat",
+      "Éire",
+      "Eire",
+      "Netherlands",
+      "Nederland",
+      "Netherlands Antilles",
+      "",
+      "Kingdom of Belgium",
+      "Belgique",
+      "Luxembourg",
+      "Letzebuerg",
+      "Federated Republic of Germany",
+      "Deutschland",
+      "Swiss Confederation",
+      "Schweiz",
+      "Second Republic of Austria",
+      "Osterreich",
+      "Republic of Italy",
+      "Italia",
+      "Kingdom of Spain",
+      "Espana",
+      "Portugal",
+      "Portugal",
+      "Principality of Andorra",
+      "Andorra",
+      "Principality of Monaco",
+      "Monaco",
+      "Malta",
+      "Malta",
+      "Denmark",
+      "Danmark",
+      "Kingdom of Sweden",
+      "Sverige",
+      "Kingdom of Norway",
+      "Norge",
+      "Republic of Finland",
+      "Suomi",
+      "Republic of Iceland",
+      "Island",
+      "Republic of Estonia",
+      "Eesti",
+      "Republic of Latvia",
+      "Latvija",
+      "Republic of Lithuania",
+      "Lietuva",
+      "Republic of Poland",
+      "Polska",
+      "Czech Republic",
+      "Cesko",
+      "Slovakia",
+      "Slovensko",
+      "Hungary",
+      "Magyarorszag",
+      "Republic of Slovenia",
+      "Slovenija",
+      "Republic of Croatia",
+      "Hrvatska",
+      "Bosnia and Herzegovina",
+      "Bosna i Hercegovina",
+      "Republic of Serbia",
+      "Srbija",
+      "Serbia-Montenegro",
+      "Jugoslavija",
+      "Montenegro",
+      "Crna Gora",
+      "Kosovo",
+      "Kosova",
+      "Republic of Albania",
+      "Shqiperia",
+      "Former Yugoslav Republic of Macedonia",
+      "Severna Makedonija",
+      "Third Hellenic Republic",
+      "Ellada",
+      "Republic of Bulgaria",
+      "Balgariya",
+      "Romania",
+      "Romania",
+      "Republic of Moldova",
+      "Moldova",
+      "Russian-occupied territories",
+      "",
+      "Ukraine",
+      "Ukraina",
+      "Republic of Belarus",
+      "Belarus",
+      "Russian Federation",
+      "Rossiya",
+      "Chechen Republic",
+      "Ichkeria",
+      "Republic of Cyprus",
+      "Kypros",
+      "Turkish Republic of Northern Cyprus",
+      "Kuzey Kibris",
+      "Georgia",
+      "Sakartvelo",
+      "Republic of Armenia",
+      "Hayastan",
+      "Republic of Azerbaijan",
+      "Azerbaycan",
+      "Republic of Turkey",
+      "Turkiye",
+      "Syria",
+      "Suriya",
+      "Mujahideen",
+      "",
+      "Lebanon",
+      "Lubnan",
+      "State of Israel",
+      "Yisrael",
+      "Gaza/Hamas",
+      "Filastin",
+      "Kingdom of Jordan",
+      "Al-Urdun",
+      "Republic of Iraq",
+      "Al-Iraq",
+      "Iraq",
+      "Al-Iraq",
+      "Iraqi Republic",
+      "Al-Iraq",
+      "Kingdom of Saudi Arabia",
+      "As-Saudiyya",
+      "Kuwait",
+      "Al-Kuwayt",
+      "Kingdom of Bahrain",
+      "Al-Bahrayn",
+      "State of Qatar",
+      "Qatar",
+      "United Arab Emirates",
+      "Al-Imarat",
+      "Sultanate of Oman",
+      "Uman",
+      "Republic of Yemen",
+      "Al-Yaman",
+      "Islamic Republic of Iran",
+      "Iran",
+      "Afghanistan",
+      "Afghanistan",
+      "Taliban",
+      "Afghanistan",
+      "Turkmenistan",
+      "Turkmenistan",
+      "Republic of Uzbekistan",
+      "O'zbekiston",
+      "Kazakhstan",
+      "Qazaqstan",
+      "Kyrgyzstan",
+      "Kyrgyzstan",
+      "Republic of Tajikistan",
+      "Tojikiston",
+      "Islamic Republic of Pakistan",
+      "Pakistan",
+      "Republic of India",
+      "Bharat",
+      "Nepal",
+      "Nepal",
+      "Kingdom of Bhutan",
+      "Druk Yul",
+      "People's Republic of Bangladesh",
+      "Bangladesh",
+      "Sri Lanka",
+      "Sri Lanka",
+      "People's Republic of China",
+      "Zhongguo",
+      "Republic of China",
+      "Taiwan",
+      "Mongolia",
+      "Mongol Uls",
+      "Democratic People's Republic of Korea",
+      "Choson",
+      "Republic of Korea",
+      "Hanguk",
+      "Japan",
+      "Nihon",
+      "Union of Myanmar",
+      "Myanma",
+      "Kingdom of Thailand",
+      "Prathet Thai",
+      "Communist Laos",
+      "Lao",
+      "Kingdom of Cambodia",
+      "Kampuchea",
+      "Socialist Republic of Vietnam",
+      "Viet Nam",
+      "Malaysia",
+      "Malaysia",
+      "Republic of Singapore",
+      "Singapura",
+      "Sultanate of Brunei",
+      "Brunei",
+      "Republic of Indonesia",
+      "Indonesia",
+      "East Timor",
+      "Timor-Leste",
+      "Republic of the Philippines",
+      "Pilipinas",
+      "Commonwealth of Australia",
+      "Australia",
+      "New Zealand",
+      "New Zealand",
+      "Niue",
+      "Niue",
+      "Papua New Guinea",
+      "Papua Niugini",
+      "Solomon Islands",
+      "Solomon Islands",
+      "Vanuatu",
+      "Vanuatu",
+      "Republic of Fiji",
+      "Fiji",
+      "Samoa",
+      "Samoa",
+      "American Samoa",
+      "Amerika Samoa",
+      "Tonga",
+      "Tonga",
+      "Palau",
+      "Belau",
+      "Micronesia",
+      "Micronesia",
+      "Wallis and Futuna Islands",
+      "Wallis-et-Futuna",
+      "United States",
+      "United States",
+      "Puerto Rico",
+      "Puerto Rico",
+      "Canada",
+      "Canada",
+      "Mexico",
+      "Mexico",
+      "Guatemala",
+      "Guatemala",
+      "Belize",
+      "Belize",
+      "Honduras",
+      "Honduras",
+      "Republic of El Salvador",
+      "El Salvador",
+      "Republic of Nicaragua",
+      "Nicaragua",
+      "Republic of Costa Rica",
+      "Costa Rica",
+      "Republic of Panama",
+      "Panama",
+      "Communist Cuba",
+      "Cuba",
+      "Republic of Haiti",
+      "Ayiti",
+      "Dominican Republic",
+      "Republica Dominicana",
+      "Jamaica",
+      "Jamaica",
+      "Commonwealth of The Bahamas",
+      "The Bahamas",
+      "Republic of Trinidad and Tobago",
+      "Trinidad and Tobago",
+      "Barbados",
+      "Barbados",
+      "Antigua and Barbuda",
+      "Antigua and Barbuda",
+      "Commonwealth of Dominica",
+      "Dominica",
+      "Saint Lucia",
+      "Saint Lucia",
+      "Saint Vincent",
+      "Saint Vincent",
+      "Saint Kitts",
+      "",
+      "Saint Kitts and Nevis",
+      "Saint Kitts and Nevis",
+      "Grenada",
+      "Grenada",
+      "Guadeloupe",
+      "Guadeloupe",
+      "Martinique",
+      "Martinique",
+      "Saint Martin",
+      "Saint-Martin",
+      "Saint Barthelemy",
+      "Saint-Barthelemy",
+      "Republic of Brazil",
+      "Brasil",
+      "Argentine Republic",
+      "Argentina",
+      "Oriental Republic of Uruguay",
+      "Uruguay",
+      "Paraguay",
+      "Paraguay",
+      "Bolivia",
+      "Bolivia",
+      "Republic of Chile",
+      "Chile",
+      "Chile",
+      "Chile",
+      "Rapa Nui",
+      "Rapa Nui",
+      "Republic of Peru",
+      "Peru",
+      "Republic of Ecuador",
+      "Ecuador",
+      "Republic of Colombia",
+      "Colombia",
+      "Venezuela",
+      "Venezuela",
+      "Guyana",
+      "Guyana",
+      "Republic of Suriname",
+      "Suriname",
+      "French Guiana",
+      "Guyane",
+      "Morocco",
+      "Al-Maghrib",
+      "Western Sahara",
+      "As-Sahra al-Gharbiyya",
+      "People's Democratic Republic of Algeria",
+      "Al-Jazair",
+      "Republic of Tunisia",
+      "Tunis",
+      "State of Libya",
+      "Libiya",
+      "Libyan Arab Republic",
+      "Libiya",
+      "Arab Republic of Egypt",
+      "Misr",
+      "Republic of Sudan",
+      "As-Sudan",
+      "South Sudan",
+      "South Sudan",
+      "State of Eritrea",
+      "Ertra",
+      "Ethiopia",
+      "Ityopya",
+      "Republic of Djibouti",
+      "Djibouti",
+      "Federal Republic of Somalia",
+      "Soomaaliya",
+      "Republic of Kenya",
+      "Kenya",
+      "Republic of Uganda",
+      "Uganda",
+      "Republic of Rwanda",
+      "Rwanda",
+      "Republic of Burundi",
+      "Burundi",
+      "Tanzania",
+      "Tanzania",
+      "Democratic Republic of the Congo",
+      "RD Congo",
+      "Republic of the Congo",
+      "Congo",
+      "Central African Republic",
+      "Centrafrique",
+      "Republic of Chad",
+      "Tchad",
+      "Republic of Cameroon",
+      "Cameroun",
+      "Gabon",
+      "Gabon",
+      "Equatorial Guinea",
+      "Guinea Ecuatorial",
+      "People's Republic of Angola",
+      "Angola",
+      "Estado Novo",
+      "",
+      "Zambia",
+      "Zambia",
+      "Malawi",
+      "Malawi",
+      "Mozambique",
+      "Mocambique",
+      "Republic of Zimbabwe",
+      "Zimbabwe",
+      "Republic of Botswana",
+      "Botswana",
+      "Namibia",
+      "Namibia",
+      "South Africa",
+      "South Africa",
+      "Lesotho",
+      "Lesotho",
+      "Eswatini",
+      "eSwatini",
+      "Madagascar",
+      "Madagasikara",
+      "Mauritius",
+      "Mauritius",
+      "Seychelles",
+      "Seychelles",
+      "Federal Republic of Nigeria",
+      "Nigeria",
+      "Republic of the Niger",
+      "Niger",
+      "Republic of Benin",
+      "Benin",
+      "Togo",
+      "Togo",
+      "Ghana",
+      "Ghana",
+      "Burkina Faso",
+      "Burkina Faso",
+      "Mali Federation",
+      "Mali",
+      "Republic of Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "Republic of Liberia",
+      "Liberia",
+      "Sierra Leone",
+      "Sierra Leone",
+      "Guinea",
+      "Guinee",
+      "Republic of Guinea-Bissau",
+      "Guine-Bissau",
+      "Republic of Senegal",
+      "Senegal",
+      "Republic of The Gambia",
+      "The Gambia",
+      "Mauritania",
+      "Muritaniya",
+      "Republic of Cabo Verde",
+      "Cabo Verde",
+      "São Tomé and Príncipe",
+      "Sao Tome e Principe",
+      ""
+     ],
+     "text-font": [
+      "Cinzel Regular"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      2,
+      [
+       "*",
+       0.85,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        12,
+        50000,
+        13,
+        300000,
+        16,
+        1500000,
+        21,
+        8000000,
+        28
+       ]
+      ],
+      5,
+      [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "get",
+        "area"
+       ],
+       0,
+       12,
+       50000,
+       13,
+       300000,
+       16,
+       1500000,
+       21,
+       8000000,
+       28
+      ],
+      8,
+      [
+       "*",
+       1.6,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        12,
+        50000,
+        13,
+        300000,
+        16,
+        1500000,
+        21,
+        8000000,
+        28
+       ]
+      ]
+     ],
+     "text-transform": "uppercase",
+     "text-letter-spacing": 0.2,
+     "text-max-width": 8,
+     "text-variable-anchor": [
+      "center",
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "text-radial-offset": 0.6,
+     "text-pitch-alignment": "map"
+    },
+    "paint": {
+     "text-color": "#22180e",
+     "text-halo-color": "rgba(240, 230, 205, 0.3)",
+     "text-halo-width": 1.2,
+     "text-halo-blur": 0.5
+    }
+   }
+  ]
+ },
+ "archiveFailed": {
+  "version": 8,
+  "glyphs": "http://x/{fontstack}/{range}.pbf",
+  "projection": {
+   "type": "globe"
+  },
+  "sky": {
+   "sky-color": "#070b1a",
+   "horizon-color": "#c9a54a",
+   "fog-color": "#101a3a",
+   "sky-horizon-blend": 0.6,
+   "horizon-fog-blend": 0.8,
+   "atmosphere-blend": [
+    "interpolate",
+    [
+     "linear"
+    ],
+    [
+     "zoom"
+    ],
+    0,
+    0.25,
+    5,
+    0.15,
+    7,
+    0
+   ]
+  },
+  "sources": {
+   "openmaptiles": {
+    "type": "vector",
+    "url": "https://tiles.openfreemap.org/planet",
+    "attribution": "© OpenStreetMap contributors, OpenFreeMap"
+   },
+   "borders-start": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "borders-end": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "borders-areas": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   },
+   "cities": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "drawings": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "relief": {
+    "type": "raster-dem",
+    "tiles": [
+     "relief://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
+    ],
+    "encoding": "terrarium",
+    "tileSize": 256,
+    "maxzoom": 12,
+    "attribution": "Terrain Tiles: AWS Open Data, Mapzen and sources"
+   },
+   "provinces": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    }
+   },
+   "province-lines": {
+    "type": "geojson",
+    "data": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "maxzoom": 8
+   }
+  },
+  "layers": [
+   {
+    "id": "background",
+    "type": "background",
+    "paint": {
+     "background-color": "#c4b98f"
+    }
+   },
+   {
+    "id": "land-cover",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "landcover",
+    "minzoom": 5,
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "get",
+       "class"
+      ],
+      "wood",
+      "#6f8455",
+      "grass",
+      "#a9ad7a",
+      "farmland",
+      "#c2bb86",
+      "sand",
+      "#ddcda0",
+      "rock",
+      "#a59c88",
+      "ice",
+      "#eef0ec",
+      "wetland",
+      "#8b9c78",
+      "#c4b98f"
+     ],
+     "fill-opacity": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      5,
+      0,
+      7,
+      0.9
+     ],
+     "fill-antialias": false
+    }
+   },
+   {
+    "id": "sea",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "paint": {
+     "fill-color": "#2e4a5f",
+     "fill-outline-color": "#3d5a6b"
+    }
+   },
+   {
+    "id": "fills",
+    "type": "fill",
+    "source": "borders-areas",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "area"
+    ],
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      "France",
+      "#2a5db0",
+      "United Kingdom",
+      "#c8102e",
+      "British Overseas Territories",
+      "#c8102e",
+      "Commonwealth of Nations",
+      "#c8102e",
+      "Turks and Caicos Islands",
+      "#c8102e",
+      "Anguilla",
+      "#c8102e",
+      "Montserrat",
+      "#c8102e",
+      "Éire",
+      "#169b62",
+      "Netherlands",
+      "#f47b20",
+      "Netherlands Antilles",
+      "#f47b20",
+      "Kingdom of Belgium",
+      "#e30613",
+      "Luxembourg",
+      "#6cb4e4",
+      "Federated Republic of Germany",
+      "#5d6670",
+      "Swiss Confederation",
+      "#d52b1e",
+      "Second Republic of Austria",
+      "#ece6da",
+      "Republic of Italy",
+      "#2e8b57",
+      "Kingdom of Spain",
+      "#e3b505",
+      "Portugal",
+      "#a6192e",
+      "Principality of Andorra",
+      "#d50032",
+      "Principality of Monaco",
+      "#ce1126",
+      "Malta",
+      "#cf142b",
+      "Denmark",
+      "#c60c30",
+      "Kingdom of Sweden",
+      "#006aa7",
+      "Kingdom of Norway",
+      "#ba0c2f",
+      "Republic of Finland",
+      "#e8eef6",
+      "Republic of Iceland",
+      "#02529c",
+      "Republic of Estonia",
+      "#0072ce",
+      "Republic of Latvia",
+      "#9e3039",
+      "Republic of Lithuania",
+      "#fdb913",
+      "Republic of Poland",
+      "#dc143c",
+      "Czech Republic",
+      "#11457e",
+      "Slovakia",
+      "#7fb2e5",
+      "Hungary",
+      "#477050",
+      "Republic of Slovenia",
+      "#9ccb5a",
+      "Republic of Croatia",
+      "#e05050",
+      "Bosnia and Herzegovina",
+      "#f4c430",
+      "Republic of Serbia",
+      "#3b5aa0",
+      "Serbia-Montenegro",
+      "#3b5aa0",
+      "Montenegro",
+      "#a02020",
+      "Kosovo",
+      "#d0a020",
+      "Republic of Albania",
+      "#3c3c3c",
+      "Former Yugoslav Republic of Macedonia",
+      "#f8e000",
+      "Third Hellenic Republic",
+      "#4fa3e0",
+      "Republic of Bulgaria",
+      "#2a8a4a",
+      "Romania",
+      "#fcd116",
+      "Republic of Moldova",
+      "#2b8c8c",
+      "Russian-occupied territories",
+      "#9a9690",
+      "Ukraine",
+      "#2f6fc2",
+      "Republic of Belarus",
+      "#4aa657",
+      "Russian Federation",
+      "#3e6b48",
+      "Chechen Republic",
+      "#6a8f3a",
+      "Republic of Cyprus",
+      "#d57800",
+      "Turkish Republic of Northern Cyprus",
+      "#e8b8b8",
+      "Georgia",
+      "#e8e0e0",
+      "Republic of Armenia",
+      "#f2a800",
+      "Republic of Azerbaijan",
+      "#00b5e2",
+      "Republic of Turkey",
+      "#e30a17",
+      "Syria",
+      "#8c6f4e",
+      "Mujahideen",
+      "#9a9690",
+      "Lebanon",
+      "#00a651",
+      "State of Israel",
+      "#0038b8",
+      "Gaza/Hamas",
+      "#4c9a2a",
+      "Kingdom of Jordan",
+      "#c8102e",
+      "Republic of Iraq",
+      "#b28c40",
+      "Iraq",
+      "#b28c40",
+      "Iraqi Republic",
+      "#b28c40",
+      "Kingdom of Saudi Arabia",
+      "#006c35",
+      "Kuwait",
+      "#1f6fbf",
+      "Kingdom of Bahrain",
+      "#ce1126",
+      "State of Qatar",
+      "#8a1538",
+      "United Arab Emirates",
+      "#c8a050",
+      "Sultanate of Oman",
+      "#db161b",
+      "Republic of Yemen",
+      "#4a4a4a",
+      "Islamic Republic of Iran",
+      "#239f40",
+      "Afghanistan",
+      "#8a3324",
+      "Taliban",
+      "#8a3324",
+      "Turkmenistan",
+      "#e0d4b8",
+      "Republic of Uzbekistan",
+      "#1eb53a",
+      "Kazakhstan",
+      "#00afca",
+      "Kyrgyzstan",
+      "#ffbf00",
+      "Republic of Tajikistan",
+      "#f2efe6",
+      "Islamic Republic of Pakistan",
+      "#115740",
+      "Republic of India",
+      "#ff9933",
+      "Nepal",
+      "#003893",
+      "Kingdom of Bhutan",
+      "#ffd520",
+      "People's Republic of Bangladesh",
+      "#f42a41",
+      "Sri Lanka",
+      "#8d153a",
+      "People's Republic of China",
+      "#de2910",
+      "Republic of China",
+      "#000095",
+      "Mongolia",
+      "#0066b3",
+      "Democratic People's Republic of Korea",
+      "#024fa2",
+      "Republic of Korea",
+      "#e8e8f0",
+      "Japan",
+      "#bc002d",
+      "Union of Myanmar",
+      "#fecb00",
+      "Kingdom of Thailand",
+      "#2d2a4a",
+      "Communist Laos",
+      "#4a9a6a",
+      "Kingdom of Cambodia",
+      "#032ea1",
+      "Socialist Republic of Vietnam",
+      "#ffcd00",
+      "Malaysia",
+      "#010066",
+      "Republic of Singapore",
+      "#ef3340",
+      "Sultanate of Brunei",
+      "#f7e017",
+      "Republic of Indonesia",
+      "#ce1126",
+      "East Timor",
+      "#ffc726",
+      "Republic of the Philippines",
+      "#0038a8",
+      "Commonwealth of Australia",
+      "#f2b632",
+      "New Zealand",
+      "#33363b",
+      "Niue",
+      "#33363b",
+      "Papua New Guinea",
+      "#2e2e2e",
+      "Solomon Islands",
+      "#0051ba",
+      "Vanuatu",
+      "#009543",
+      "Republic of Fiji",
+      "#68bfe5",
+      "Samoa",
+      "#ce1126",
+      "American Samoa",
+      "#3c5aa6",
+      "Tonga",
+      "#c10000",
+      "Palau",
+      "#4aadd6",
+      "Micronesia",
+      "#75b2dd",
+      "Wallis and Futuna Islands",
+      "#2a5db0",
+      "United States",
+      "#3c5aa6",
+      "Puerto Rico",
+      "#3c5aa6",
+      "Canada",
+      "#d52b1e",
+      "Mexico",
+      "#006847",
+      "Guatemala",
+      "#4997d0",
+      "Belize",
+      "#ce1126",
+      "Honduras",
+      "#18c3df",
+      "Republic of El Salvador",
+      "#0f47af",
+      "Republic of Nicaragua",
+      "#3a8fd8",
+      "Republic of Costa Rica",
+      "#ce1126",
+      "Republic of Panama",
+      "#e8e8e8",
+      "Communist Cuba",
+      "#cf142b",
+      "Republic of Haiti",
+      "#00209f",
+      "Dominican Republic",
+      "#ce1126",
+      "Jamaica",
+      "#009b3a",
+      "Commonwealth of The Bahamas",
+      "#00abc9",
+      "Republic of Trinidad and Tobago",
+      "#ce1126",
+      "Barbados",
+      "#00267f",
+      "Antigua and Barbuda",
+      "#ce1126",
+      "Commonwealth of Dominica",
+      "#006b3f",
+      "Saint Lucia",
+      "#65cfff",
+      "Saint Vincent",
+      "#009e60",
+      "Saint Kitts",
+      "#009e49",
+      "Saint Kitts and Nevis",
+      "#009e49",
+      "Grenada",
+      "#ce1126",
+      "Guadeloupe",
+      "#2a5db0",
+      "Martinique",
+      "#2a5db0",
+      "Saint Martin",
+      "#2a5db0",
+      "Saint Barthelemy",
+      "#2a5db0",
+      "Republic of Brazil",
+      "#f7d117",
+      "Argentine Republic",
+      "#75aadb",
+      "Oriental Republic of Uruguay",
+      "#ece6d6",
+      "Paraguay",
+      "#d52b1e",
+      "Bolivia",
+      "#3f9a4c",
+      "Republic of Chile",
+      "#d52b1e",
+      "Chile",
+      "#d52b1e",
+      "Rapa Nui",
+      "#d52b1e",
+      "Republic of Peru",
+      "#f0e8e0",
+      "Republic of Ecuador",
+      "#ffdd00",
+      "Republic of Colombia",
+      "#003893",
+      "Venezuela",
+      "#7b1e3a",
+      "Guyana",
+      "#009e49",
+      "Republic of Suriname",
+      "#b40a2d",
+      "French Guiana",
+      "#2a5db0",
+      "Morocco",
+      "#a8323a",
+      "Western Sahara",
+      "#8f9a5b",
+      "People's Democratic Republic of Algeria",
+      "#2f8f4e",
+      "Republic of Tunisia",
+      "#e70013",
+      "State of Libya",
+      "#3a3a3a",
+      "Libyan Arab Republic",
+      "#3a3a3a",
+      "Arab Republic of Egypt",
+      "#c09a4a",
+      "Republic of Sudan",
+      "#f0ece4",
+      "South Sudan",
+      "#0f47af",
+      "State of Eritrea",
+      "#4189dd",
+      "Ethiopia",
+      "#078930",
+      "Republic of Djibouti",
+      "#6ab2e7",
+      "Federal Republic of Somalia",
+      "#4189dd",
+      "Republic of Kenya",
+      "#bb0000",
+      "Republic of Uganda",
+      "#fcdc04",
+      "Republic of Rwanda",
+      "#00a1de",
+      "Republic of Burundi",
+      "#ce1126",
+      "Tanzania",
+      "#1eb53a",
+      "Democratic Republic of the Congo",
+      "#007fff",
+      "Republic of the Congo",
+      "#009543",
+      "Central African Republic",
+      "#ffce00",
+      "Republic of Chad",
+      "#002664",
+      "Republic of Cameroon",
+      "#ce1126",
+      "Gabon",
+      "#3a75c4",
+      "Equatorial Guinea",
+      "#3e9a00",
+      "People's Republic of Angola",
+      "#cc092f",
+      "Estado Novo",
+      "#cc092f",
+      "Zambia",
+      "#198a00",
+      "Malawi",
+      "#ce1126",
+      "Mozambique",
+      "#fce100",
+      "Republic of Zimbabwe",
+      "#d40000",
+      "Republic of Botswana",
+      "#75aadb",
+      "Namibia",
+      "#003580",
+      "South Africa",
+      "#007a4d",
+      "Lesotho",
+      "#00209f",
+      "Eswatini",
+      "#3e5eb9",
+      "Madagascar",
+      "#fc3d32",
+      "Mauritius",
+      "#ea2839",
+      "Seychelles",
+      "#003f87",
+      "Federal Republic of Nigeria",
+      "#008751",
+      "Republic of the Niger",
+      "#e05206",
+      "Republic of Benin",
+      "#fcd116",
+      "Togo",
+      "#006a4e",
+      "Ghana",
+      "#ce1126",
+      "Burkina Faso",
+      "#009e49",
+      "Mali Federation",
+      "#fcd116",
+      "Republic of Côte d'Ivoire",
+      "#f77f00",
+      "Republic of Liberia",
+      "#002868",
+      "Sierra Leone",
+      "#1eb53a",
+      "Guinea",
+      "#ce1126",
+      "Republic of Guinea-Bissau",
+      "#fcd116",
+      "Republic of Senegal",
+      "#00853f",
+      "Republic of The Gambia",
+      "#3a7dce",
+      "Mauritania",
+      "#d01c1f",
+      "Republic of Cabo Verde",
+      "#003893",
+      "São Tomé and Príncipe",
+      "#12ad2b",
+      "#a89f8a"
+     ],
+     "fill-opacity": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      [
+       "Second Republic of Austria",
+       "Republic of Finland",
+       "Georgia",
+       "Republic of Tajikistan",
+       "Republic of Korea",
+       "Republic of Panama",
+       "Oriental Republic of Uruguay",
+       "Republic of Peru",
+       "Republic of Sudan"
+      ],
+      0.72,
+      [
+       "Republic of Albania",
+       "New Zealand",
+       "Niue",
+       "Papua New Guinea",
+       "State of Libya",
+       "Libyan Arab Republic"
+      ],
+      0.35,
+      0.5
+     ]
+    }
+   },
+   {
+    "id": "hillshade",
+    "type": "hillshade",
+    "source": "relief",
+    "minzoom": 4.5,
+    "paint": {
+     "hillshade-exaggeration": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      4.5,
+      0.15,
+      5,
+      0.35,
+      7,
+      0.55
+     ],
+     "hillshade-shadow-color": "rgba(52, 36, 20, 0.85)",
+     "hillshade-highlight-color": "rgba(255, 244, 220, 0.5)",
+     "hillshade-accent-color": "rgba(70, 52, 32, 0.6)"
+    }
+   },
+   {
+    "id": "rivers",
+    "type": "line",
+    "source": "openmaptiles",
+    "source-layer": "waterway",
+    "minzoom": 4,
+    "paint": {
+     "line-color": "#46697c",
+     "line-width": 0.8
+    }
+   },
+   {
+    "id": "province-lines",
+    "type": "line",
+    "source": "province-lines",
+    "minzoom": 3,
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      3,
+      0.4,
+      5,
+      0.7,
+      8,
+      1
+     ],
+     "line-opacity": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      3,
+      0.25,
+      5,
+      0.45
+     ]
+    }
+   },
+   {
+    "id": "borders-start",
+    "type": "line",
+    "source": "borders-start",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "line"
+    ],
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.35,
+      0.5
+     ],
+     "line-opacity": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.45,
+      1
+     ],
+     "line-dasharray": [
+      3,
+      2
+     ]
+    }
+   },
+   {
+    "id": "borders-end",
+    "type": "line",
+    "source": "borders-end",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "line"
+    ],
+    "layout": {
+     "line-join": "round",
+     "line-cap": "round"
+    },
+    "paint": {
+     "line-color": "#3a2a1c",
+     "line-width": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.7,
+      1
+     ],
+     "line-opacity": [
+      "case",
+      [
+       "==",
+       [
+        "get",
+        "p"
+       ],
+       1
+      ],
+      0.45,
+      1
+     ]
+    }
+   },
+   {
+    "id": "sea-cover",
+    "type": "fill",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "filter": [
+     "==",
+     [
+      "get",
+      "class"
+     ],
+     "ocean"
+    ],
+    "paint": {
+     "fill-color": "#2e4a5f",
+     "fill-outline-color": "#3d5a6b"
+    }
+   },
+   {
+    "id": "sea-shallows",
+    "type": "line",
+    "source": "openmaptiles",
+    "source-layer": "water",
+    "filter": [
+     "==",
+     [
+      "get",
+      "class"
+     ],
+     "ocean"
+    ],
+    "layout": {
+     "line-join": "round"
+    },
+    "paint": {
+     "line-color": "#5b8796",
+     "line-width": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      3,
+      3,
+      8,
+      5,
+      12,
+      7,
+      14
+     ],
+     "line-offset": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      1.5,
+      3,
+      4,
+      5,
+      6,
+      7,
+      7
+     ],
+     "line-blur": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      0,
+      3,
+      3,
+      8,
+      5,
+      12,
+      7,
+      14
+     ],
+     "line-opacity": 0.6
+    }
+   },
+   {
+    "id": "city-labels",
+    "type": "symbol",
+    "source": "cities",
+    "filter": [
+     "step",
+     [
+      "zoom"
+     ],
+     false,
+     2,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      1
+     ],
+     3.5,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      2
+     ],
+     5,
+     [
+      "<=",
+      [
+       "get",
+       "rank"
+      ],
+      3
+     ],
+     6,
+     true
+    ],
+    "layout": {
+     "text-field": [
+      "get",
+      "name"
+     ],
+     "text-font": [
+      "EB Garamond Regular"
+     ],
+     "text-size": 10,
+     "symbol-sort-key": [
+      "get",
+      "rank"
+     ],
+     "text-variable-anchor": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "text-radial-offset": 0.7
+    },
+    "paint": {
+     "text-color": "#22180e",
+     "text-halo-color": "#c4b98f",
+     "text-halo-width": 1
+    }
+   },
+   {
+    "id": "province-names",
+    "type": "symbol",
+    "source": "provinces",
+    "minzoom": 4,
+    "filter": [
+     "step",
+     [
+      "zoom"
+     ],
+     false,
+     4,
+     [
+      ">=",
+      [
+       "get",
+       "area"
+      ],
+      40000
+     ],
+     5,
+     true
+    ],
+    "layout": {
+     "text-field": [
+      "get",
+      "name"
+     ],
+     "text-font": [
+      "EB Garamond Italic"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      4,
+      [
+       "*",
+       0.9,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        11,
+        20000,
+        11.5,
+        100000,
+        13,
+        500000,
+        14.5,
+        1500000,
+        15.5
+       ]
+      ],
+      5,
+      [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "get",
+        "area"
+       ],
+       0,
+       11,
+       20000,
+       11.5,
+       100000,
+       13,
+       500000,
+       14.5,
+       1500000,
+       15.5
+      ],
+      8,
+      [
+       "*",
+       1.4,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        11,
+        20000,
+        11.5,
+        100000,
+        13,
+        500000,
+        14.5,
+        1500000,
+        15.5
+       ]
+      ]
+     ],
+     "text-letter-spacing": 0.1,
+     "text-max-width": 7,
+     "text-padding": 4,
+     "symbol-sort-key": [
+      "-",
+      [
+       "get",
+       "area"
+      ]
+     ],
+     "text-pitch-alignment": "map"
+    },
+    "paint": {
+     "text-color": "rgba(48, 33, 20, 0.75)",
+     "text-halo-color": "rgba(240, 230, 205, 0.6)",
+     "text-halo-width": 1.3,
+     "text-halo-blur": 0.6
+    }
+   },
+   {
+    "id": "country-names",
+    "type": "symbol",
+    "source": "borders-end",
+    "filter": [
+     "==",
+     [
+      "get",
+      "k"
+     ],
+     "label"
+    ],
+    "layout": {
+     "text-field": [
+      "match",
+      [
+       "get",
+       "name"
+      ],
+      "France",
+      "France",
+      "United Kingdom",
+      "United Kingdom",
+      "British Overseas Territories",
+      "",
+      "Commonwealth of Nations",
+      "United Kingdom",
+      "Turks and Caicos Islands",
+      "Turks and Caicos",
+      "Anguilla",
+      "Anguilla",
+      "Montserrat",
+      "Montserrat",
+      "Éire",
+      "Eire",
+      "Netherlands",
+      "Nederland",
+      "Netherlands Antilles",
+      "",
+      "Kingdom of Belgium",
+      "Belgique",
+      "Luxembourg",
+      "Letzebuerg",
+      "Federated Republic of Germany",
+      "Deutschland",
+      "Swiss Confederation",
+      "Schweiz",
+      "Second Republic of Austria",
+      "Osterreich",
+      "Republic of Italy",
+      "Italia",
+      "Kingdom of Spain",
+      "Espana",
+      "Portugal",
+      "Portugal",
+      "Principality of Andorra",
+      "Andorra",
+      "Principality of Monaco",
+      "Monaco",
+      "Malta",
+      "Malta",
+      "Denmark",
+      "Danmark",
+      "Kingdom of Sweden",
+      "Sverige",
+      "Kingdom of Norway",
+      "Norge",
+      "Republic of Finland",
+      "Suomi",
+      "Republic of Iceland",
+      "Island",
+      "Republic of Estonia",
+      "Eesti",
+      "Republic of Latvia",
+      "Latvija",
+      "Republic of Lithuania",
+      "Lietuva",
+      "Republic of Poland",
+      "Polska",
+      "Czech Republic",
+      "Cesko",
+      "Slovakia",
+      "Slovensko",
+      "Hungary",
+      "Magyarorszag",
+      "Republic of Slovenia",
+      "Slovenija",
+      "Republic of Croatia",
+      "Hrvatska",
+      "Bosnia and Herzegovina",
+      "Bosna i Hercegovina",
+      "Republic of Serbia",
+      "Srbija",
+      "Serbia-Montenegro",
+      "Jugoslavija",
+      "Montenegro",
+      "Crna Gora",
+      "Kosovo",
+      "Kosova",
+      "Republic of Albania",
+      "Shqiperia",
+      "Former Yugoslav Republic of Macedonia",
+      "Severna Makedonija",
+      "Third Hellenic Republic",
+      "Ellada",
+      "Republic of Bulgaria",
+      "Balgariya",
+      "Romania",
+      "Romania",
+      "Republic of Moldova",
+      "Moldova",
+      "Russian-occupied territories",
+      "",
+      "Ukraine",
+      "Ukraina",
+      "Republic of Belarus",
+      "Belarus",
+      "Russian Federation",
+      "Rossiya",
+      "Chechen Republic",
+      "Ichkeria",
+      "Republic of Cyprus",
+      "Kypros",
+      "Turkish Republic of Northern Cyprus",
+      "Kuzey Kibris",
+      "Georgia",
+      "Sakartvelo",
+      "Republic of Armenia",
+      "Hayastan",
+      "Republic of Azerbaijan",
+      "Azerbaycan",
+      "Republic of Turkey",
+      "Turkiye",
+      "Syria",
+      "Suriya",
+      "Mujahideen",
+      "",
+      "Lebanon",
+      "Lubnan",
+      "State of Israel",
+      "Yisrael",
+      "Gaza/Hamas",
+      "Filastin",
+      "Kingdom of Jordan",
+      "Al-Urdun",
+      "Republic of Iraq",
+      "Al-Iraq",
+      "Iraq",
+      "Al-Iraq",
+      "Iraqi Republic",
+      "Al-Iraq",
+      "Kingdom of Saudi Arabia",
+      "As-Saudiyya",
+      "Kuwait",
+      "Al-Kuwayt",
+      "Kingdom of Bahrain",
+      "Al-Bahrayn",
+      "State of Qatar",
+      "Qatar",
+      "United Arab Emirates",
+      "Al-Imarat",
+      "Sultanate of Oman",
+      "Uman",
+      "Republic of Yemen",
+      "Al-Yaman",
+      "Islamic Republic of Iran",
+      "Iran",
+      "Afghanistan",
+      "Afghanistan",
+      "Taliban",
+      "Afghanistan",
+      "Turkmenistan",
+      "Turkmenistan",
+      "Republic of Uzbekistan",
+      "O'zbekiston",
+      "Kazakhstan",
+      "Qazaqstan",
+      "Kyrgyzstan",
+      "Kyrgyzstan",
+      "Republic of Tajikistan",
+      "Tojikiston",
+      "Islamic Republic of Pakistan",
+      "Pakistan",
+      "Republic of India",
+      "Bharat",
+      "Nepal",
+      "Nepal",
+      "Kingdom of Bhutan",
+      "Druk Yul",
+      "People's Republic of Bangladesh",
+      "Bangladesh",
+      "Sri Lanka",
+      "Sri Lanka",
+      "People's Republic of China",
+      "Zhongguo",
+      "Republic of China",
+      "Taiwan",
+      "Mongolia",
+      "Mongol Uls",
+      "Democratic People's Republic of Korea",
+      "Choson",
+      "Republic of Korea",
+      "Hanguk",
+      "Japan",
+      "Nihon",
+      "Union of Myanmar",
+      "Myanma",
+      "Kingdom of Thailand",
+      "Prathet Thai",
+      "Communist Laos",
+      "Lao",
+      "Kingdom of Cambodia",
+      "Kampuchea",
+      "Socialist Republic of Vietnam",
+      "Viet Nam",
+      "Malaysia",
+      "Malaysia",
+      "Republic of Singapore",
+      "Singapura",
+      "Sultanate of Brunei",
+      "Brunei",
+      "Republic of Indonesia",
+      "Indonesia",
+      "East Timor",
+      "Timor-Leste",
+      "Republic of the Philippines",
+      "Pilipinas",
+      "Commonwealth of Australia",
+      "Australia",
+      "New Zealand",
+      "New Zealand",
+      "Niue",
+      "Niue",
+      "Papua New Guinea",
+      "Papua Niugini",
+      "Solomon Islands",
+      "Solomon Islands",
+      "Vanuatu",
+      "Vanuatu",
+      "Republic of Fiji",
+      "Fiji",
+      "Samoa",
+      "Samoa",
+      "American Samoa",
+      "Amerika Samoa",
+      "Tonga",
+      "Tonga",
+      "Palau",
+      "Belau",
+      "Micronesia",
+      "Micronesia",
+      "Wallis and Futuna Islands",
+      "Wallis-et-Futuna",
+      "United States",
+      "United States",
+      "Puerto Rico",
+      "Puerto Rico",
+      "Canada",
+      "Canada",
+      "Mexico",
+      "Mexico",
+      "Guatemala",
+      "Guatemala",
+      "Belize",
+      "Belize",
+      "Honduras",
+      "Honduras",
+      "Republic of El Salvador",
+      "El Salvador",
+      "Republic of Nicaragua",
+      "Nicaragua",
+      "Republic of Costa Rica",
+      "Costa Rica",
+      "Republic of Panama",
+      "Panama",
+      "Communist Cuba",
+      "Cuba",
+      "Republic of Haiti",
+      "Ayiti",
+      "Dominican Republic",
+      "Republica Dominicana",
+      "Jamaica",
+      "Jamaica",
+      "Commonwealth of The Bahamas",
+      "The Bahamas",
+      "Republic of Trinidad and Tobago",
+      "Trinidad and Tobago",
+      "Barbados",
+      "Barbados",
+      "Antigua and Barbuda",
+      "Antigua and Barbuda",
+      "Commonwealth of Dominica",
+      "Dominica",
+      "Saint Lucia",
+      "Saint Lucia",
+      "Saint Vincent",
+      "Saint Vincent",
+      "Saint Kitts",
+      "",
+      "Saint Kitts and Nevis",
+      "Saint Kitts and Nevis",
+      "Grenada",
+      "Grenada",
+      "Guadeloupe",
+      "Guadeloupe",
+      "Martinique",
+      "Martinique",
+      "Saint Martin",
+      "Saint-Martin",
+      "Saint Barthelemy",
+      "Saint-Barthelemy",
+      "Republic of Brazil",
+      "Brasil",
+      "Argentine Republic",
+      "Argentina",
+      "Oriental Republic of Uruguay",
+      "Uruguay",
+      "Paraguay",
+      "Paraguay",
+      "Bolivia",
+      "Bolivia",
+      "Republic of Chile",
+      "Chile",
+      "Chile",
+      "Chile",
+      "Rapa Nui",
+      "Rapa Nui",
+      "Republic of Peru",
+      "Peru",
+      "Republic of Ecuador",
+      "Ecuador",
+      "Republic of Colombia",
+      "Colombia",
+      "Venezuela",
+      "Venezuela",
+      "Guyana",
+      "Guyana",
+      "Republic of Suriname",
+      "Suriname",
+      "French Guiana",
+      "Guyane",
+      "Morocco",
+      "Al-Maghrib",
+      "Western Sahara",
+      "As-Sahra al-Gharbiyya",
+      "People's Democratic Republic of Algeria",
+      "Al-Jazair",
+      "Republic of Tunisia",
+      "Tunis",
+      "State of Libya",
+      "Libiya",
+      "Libyan Arab Republic",
+      "Libiya",
+      "Arab Republic of Egypt",
+      "Misr",
+      "Republic of Sudan",
+      "As-Sudan",
+      "South Sudan",
+      "South Sudan",
+      "State of Eritrea",
+      "Ertra",
+      "Ethiopia",
+      "Ityopya",
+      "Republic of Djibouti",
+      "Djibouti",
+      "Federal Republic of Somalia",
+      "Soomaaliya",
+      "Republic of Kenya",
+      "Kenya",
+      "Republic of Uganda",
+      "Uganda",
+      "Republic of Rwanda",
+      "Rwanda",
+      "Republic of Burundi",
+      "Burundi",
+      "Tanzania",
+      "Tanzania",
+      "Democratic Republic of the Congo",
+      "RD Congo",
+      "Republic of the Congo",
+      "Congo",
+      "Central African Republic",
+      "Centrafrique",
+      "Republic of Chad",
+      "Tchad",
+      "Republic of Cameroon",
+      "Cameroun",
+      "Gabon",
+      "Gabon",
+      "Equatorial Guinea",
+      "Guinea Ecuatorial",
+      "People's Republic of Angola",
+      "Angola",
+      "Estado Novo",
+      "",
+      "Zambia",
+      "Zambia",
+      "Malawi",
+      "Malawi",
+      "Mozambique",
+      "Mocambique",
+      "Republic of Zimbabwe",
+      "Zimbabwe",
+      "Republic of Botswana",
+      "Botswana",
+      "Namibia",
+      "Namibia",
+      "South Africa",
+      "South Africa",
+      "Lesotho",
+      "Lesotho",
+      "Eswatini",
+      "eSwatini",
+      "Madagascar",
+      "Madagasikara",
+      "Mauritius",
+      "Mauritius",
+      "Seychelles",
+      "Seychelles",
+      "Federal Republic of Nigeria",
+      "Nigeria",
+      "Republic of the Niger",
+      "Niger",
+      "Republic of Benin",
+      "Benin",
+      "Togo",
+      "Togo",
+      "Ghana",
+      "Ghana",
+      "Burkina Faso",
+      "Burkina Faso",
+      "Mali Federation",
+      "Mali",
+      "Republic of Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "Republic of Liberia",
+      "Liberia",
+      "Sierra Leone",
+      "Sierra Leone",
+      "Guinea",
+      "Guinee",
+      "Republic of Guinea-Bissau",
+      "Guine-Bissau",
+      "Republic of Senegal",
+      "Senegal",
+      "Republic of The Gambia",
+      "The Gambia",
+      "Mauritania",
+      "Muritaniya",
+      "Republic of Cabo Verde",
+      "Cabo Verde",
+      "São Tomé and Príncipe",
+      "Sao Tome e Principe",
+      ""
+     ],
+     "text-font": [
+      "Cinzel Regular"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      2,
+      [
+       "*",
+       0.85,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        12,
+        50000,
+        13,
+        300000,
+        16,
+        1500000,
+        21,
+        8000000,
+        28
+       ]
+      ],
+      5,
+      [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "get",
+        "area"
+       ],
+       0,
+       12,
+       50000,
+       13,
+       300000,
+       16,
+       1500000,
+       21,
+       8000000,
+       28
+      ],
+      8,
+      [
+       "*",
+       1.6,
+       [
+        "interpolate",
+        [
+         "linear"
+        ],
+        [
+         "get",
+         "area"
+        ],
+        0,
+        12,
+        50000,
+        13,
+        300000,
+        16,
+        1500000,
+        21,
+        8000000,
+        28
+       ]
+      ]
+     ],
+     "text-transform": "uppercase",
+     "text-letter-spacing": 0.2,
+     "text-max-width": 8,
+     "text-variable-anchor": [
+      "center",
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "text-radial-offset": 0.6,
+     "text-pitch-alignment": "map"
+    },
+    "paint": {
+     "text-color": "#22180e",
+     "text-halo-color": "rgba(240, 230, 205, 0.3)",
+     "text-halo-width": 1.2,
+     "text-halo-blur": 0.5
+    }
+   }
+  ]
+ }
+}

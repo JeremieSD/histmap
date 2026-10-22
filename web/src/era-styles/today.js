@@ -5,8 +5,8 @@
 // names in spaced Roman capitals. No roads and no base-map place names.
 import { DARK_LOOK } from '../items-layer.js';
 import { PROVINCE_FONT } from '../provinces.js';
-import { RELIEF_TILES } from '../relief.js';
 import { COUNTRIES, countryColourExpr, countryNameExpr, countryOf } from './countries.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const OMT = 'openmaptiles';
 const EMPTY = { type: 'FeatureCollection', features: [] };
@@ -20,9 +20,6 @@ export const PROVINCE_LINES_FROM = 3;
 
 /** The zoom where the province names start (their layer's minzoom); main.js fills their source only from there. */
 export const PROVINCE_NAMES_FROM = 4;
-
-/** The URL of the Natural Earth II raster archive. */
-const terrainArchive = (ctx) => `${ctx.dataBase}terrain/ne2.pmtiles`;
 
 /** Land and sea colours, matched by eye to the Natural Earth II raster. */
 export const PAINT = {
@@ -128,15 +125,7 @@ export default {
   // `ctx.archiveFailed` is true and the style has no raster: the land tone of the background shows.
   archive: terrainArchive,
   extraSources: (ctx) => ({
-    ...(ctx.archiveFailed ? {} : {
-      // 512 px tiles: a third of the requests of 256 px tiles (scripts/terrain/build.sh).
-      ne2: { type: 'raster', url: `pmtiles://${terrainArchive(ctx)}`, tileSize: 512, attribution: 'Natural Earth II' },
-    }),
-    // Through the relief protocol of relief.js: flat tiles, not one error per tile, when AWS cannot be reached.
-    relief: {
-      type: 'raster-dem', tiles: [RELIEF_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: 12,
-      attribution: 'Terrain Tiles: AWS Open Data, Mapzen and sources',
-    },
+    ...terrainSources(ctx),
     // The province labels of the end year (main.js fills them from provinces.json, from zoom PROVINCE_NAMES_FROM).
     provinces: { type: 'geojson', data: EMPTY },
     // The lines between provinces do not change with the year. main.js gives the source the file URL
@@ -146,17 +135,13 @@ export default {
     'province-lines': { type: 'geojson', data: EMPTY, maxzoom: 8 },
   }),
   landLayers: (ctx) => [
-    ...(ctx.archiveFailed ? [] : [{
-      // The painted world with its own baked relief, until it gets too coarse.
-      // Fully faded at zoom 7; maxzoom stops its tile loads there too.
-      id: 'terrain', type: 'raster', source: 'ne2', maxzoom: 7,
-      paint: {
-        'raster-opacity': ['interpolate', ['linear'], ['zoom'], 5, 1, 7, 0],
-        'raster-saturation': -0.1,
-        'raster-contrast': 0.12,
-        'raster-fade-duration': 0,
-      },
-    }]),
+    // The painted world with its own baked relief, until it gets too coarse.
+    // Fully faded at zoom 7; maxzoom stops its tile loads there too.
+    ...terrainRaster(ctx, {
+      'raster-opacity': ['interpolate', ['linear'], ['zoom'], 5, 1, 7, 0],
+      'raster-saturation': -0.1,
+      'raster-contrast': 0.12,
+    }),
     {
       id: 'land-cover', type: 'fill', source: OMT, 'source-layer': 'landcover', minzoom: 5,
       paint: {
@@ -167,17 +152,14 @@ export default {
     },
   ],
   extraLayers: () => [
-    {
-      // Relief shading over the country colours (as in the game), so the hills show through them; it
-      // fades in from zoom 4.5, where the raster's own baked relief gets too soft (no relief tiles load below).
-      id: 'hillshade', above: 'fills', type: 'hillshade', source: 'relief', minzoom: 4.5,
-      paint: {
-        'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4.5, 0.15, 5, 0.35, 7, 0.55],
-        'hillshade-shadow-color': 'rgba(52, 36, 20, 0.85)',
-        'hillshade-highlight-color': 'rgba(255, 244, 220, 0.5)',
-        'hillshade-accent-color': 'rgba(70, 52, 32, 0.6)',
-      },
-    },
+    // Relief shading over the country colours (as in the game), so the hills show through them; it
+    // fades in from zoom 4.5, where the raster's own baked relief gets too soft (no relief tiles load below).
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4.5, 0.15, 5, 0.35, 7, 0.55],
+      'hillshade-shadow-color': 'rgba(52, 36, 20, 0.85)',
+      'hillshade-highlight-color': 'rgba(255, 244, 220, 0.5)',
+      'hillshade-accent-color': 'rgba(70, 52, 32, 0.6)',
+    }, 4.5),
     {
       // Faint lines between the provinces of a state, over the fills and the relief, below the borders.
       id: 'province-lines', type: 'line', source: 'province-lines', minzoom: PROVINCE_LINES_FROM,
