@@ -41,7 +41,7 @@ export const LINEAGES = {
   swiss: { modern: 'Swiss Confederation' }, // why: Swiss red
   // Europe: the north
   denmark: { modern: 'Denmark' }, // why: Dannebrog red (the modern Danish state)
-  denmark_norway: { colour: '#a05d5a' }, // why: Danish crown red at the Dannebrog hue, muted: the less famous neighbour of British, Polish and Norwegian reds
+  denmark_norway: { colour: '#a95162' }, // why: Danish crown red: the Dannebrog hue of modern Denmark (#c60c30) with lower saturation and lightness only, as Malawi: the less famous neighbour of British, Polish and Norwegian reds
   norway: { modern: 'Kingdom of Norway' }, // why: Norwegian flag red
   sweden: { modern: 'Kingdom of Sweden' }, // why: Swedish blue from the kingdom to the Swedish Empire
   finland: { modern: 'Republic of Finland' }, // why: Finnish snow white
@@ -244,7 +244,7 @@ export const LINEAGES = {
   maya: { colour: '#5a9a6a' }, // why: Maya jade green, the city-states and kingdoms of Yucatán
   chimu: { colour: '#7a4a8a' }, // why: Chimú violet
   inca: { colour: '#d98c1f' }, // why: Inca sun gold-orange (Inti); the Inca Empire and the lands of its realm in 1492
-  wari: { colour: '#62658a' }, // why: Wari slate blue, apart from ChimÃº violet
+  wari: { colour: '#62658a' }, // why: Wari slate blue, apart from Chimú violet
   tiwanaku: { colour: '#9a5a3a' }, // why: Tiwanaku stone red
   iroquois: { colour: '#5b3f8c' }, // why: Hiawatha-belt purple: the Haudenosaunee confederacy and its five nations
   // Late additions
@@ -261,7 +261,8 @@ export const LINEAGE_NAMES = {
     'Second French Empire', 'French Third Republic', 'France Antarctique', 'French India', 'French Algeria',
     'French Africa', 'French West Africa', 'French Equatorial Africa', 'French Indochina', 'French Indo-China',
     'French Cameroons', 'French Somaliland', 'French Mandate for Syria and Lebanon', 'Algeria (France)',
-    'Madagascar (France)', 'Morocco (France)', 'Congo (France)', 'Martinique (France)', 'Germany (France)'],
+    'Madagascar (France)', 'Morocco (France)', 'Congo (France)', 'Martinique (France)', 'Germany (France)',
+    'First French colonial empire', 'French Louisiana'],
   england: ['Anglo-Saxon England', 'Kingdom of England', 'England', 'Norman England', 'Angevin Empire',
     'Commonwealth of England', 'Kingdom of Great Britain', 'Great Britain',
     'United Kingdom of Great Britain and Ireland', 'United Kingdom', 'British Empire', 'British East India Company',
@@ -269,7 +270,7 @@ export const LINEAGE_NAMES = {
     'British East Africa', 'British Somaliland', 'British Protectorate', "Rupert's Land", 'New South Wales',
     'New South Wales (UK)', 'Western Australia (UK)', 'Queensland (UK)', 'South Australia (UK)',
     'Northern Territory (UK)', 'Anglo-Egyptian Sudan', 'Germany (UK)', 'Yemen (UK)', 'Tripolitana (UK Lybia)',
-    'Oman (British Raj)'],
+    'Oman (British Raj)', 'English territory', 'English Colonial Empire'],
   scotland: ['Kingdom of Scotland', 'Scotland'],
   ireland: ['Irish Catholic Confederation', 'Irish Free State'],
   brittany: ['Kingdom of Brittany', 'Duchy of Brittany', 'Britany'],
@@ -569,6 +570,8 @@ export const ACCEPTED_CLOSE = {
   'Denmark / Germany (UK)': 'Dannebrog red and British red (British zone of Germany, 1945-1949): both famous', // why: the zone takes its ruler's colour
   "Hong Kong / People's Republic of China": 'British red (colony) and Chinese red: both famous; ΔE00 10.9, near the limit',
   'Hungary / USSR': 'Hungarian green and Russian green, both modern colours of the today map; they touch in the Soviet years only',
+  'First French colonial empire / United States of America': 'bleu de France (the French colonial empire of 1805-1814, Louisiana) and American blue: both famous',
+  'French Louisiana / United States of America': 'bleu de France (French Louisiana, 1800-1803) and American blue: both famous',
   'Luisiana / United States of America': 'bleu de France (Louisiana under France in the data) and American blue: both famous',
   'New France / United States of America': 'bleu de France (New France under the Kingdom of France) and American blue: both famous',
   'Quebec / United States of America': 'bleu de France (Quebec under France in the data) and American blue: both famous',

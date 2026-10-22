@@ -61,8 +61,10 @@ describe('identity colours', () => {
   });
 
   it('takes the ruler first: its modern colour wins over the name lineage and the name entry', () => {
+    // A ruler without a lineage and without a modern entry ('Kingdom of Morocco' is not a COUNTRIES key): the
+    // name lineage gives the colour.
+    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Morocco' }).colour).toBe(countryOf('France').colour);
     // A ruler with a modern entry but no lineage: its modern colour.
-    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Morocco' }).colour).toBe(countryOf('France').colour); // not a modern key
     expect(identityOf({ name: 'Zzz', ruler: 'Republic of Kenya' })).toEqual({ colour: countryOf('Republic of Kenya').colour, lineage: null });
     expect(identityOf({ name: 'Malawi', ruler: 'Republic of Kenya' })).toEqual({ colour: countryOf('Republic of Kenya').colour, lineage: null });
     // A ruler lineage wins over the name lineage.
@@ -275,6 +277,19 @@ describe('identity table', () => {
     expect(identityOf({ name: 'Kingdom of England', ruler: 'Kingdom of England' }).colour).toBe(countryOf('United Kingdom').colour);
     expect(identityOf({ name: 'Tsardom of Muscovy', ruler: 'Tsardom of Muscovy' }).colour).toBe(countryOf('Russian Federation').colour);
     expect(identityOf({ name: 'Byzantine Empire', ruler: 'Byzantine Empire' }).lineage).toBe('rome');
+    for (const n of ['English territory', 'English Colonial Empire']) expect(identityOf({ name: n, ruler: n }).lineage, n).toBe('england');
+    for (const n of ['First French colonial empire', 'French Louisiana']) expect(identityOf({ name: n, ruler: n }).lineage, n).toBe('france');
+  });
+
+  it('keeps the Dannebrog hue for the Danish crown before 1815 (only saturation and lightness change)', () => {
+    const hue = (hex) => {
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+      const max = Math.max(r, g, b), d = max - Math.min(r, g, b);
+      const h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      return (h * 60 + 360) % 360;
+    };
+    expect(identityOf({ name: 'Denmark-Norway', ruler: 'Denmark-Norway' }).lineage).toBe('denmark_norway');
+    expect(Math.abs(hue(lineageColour('denmark_norway')) - hue(countryOf('Denmark').colour))).toBeLessThan(1);
   });
 
   it('joins the Aztec and Inca realms and the Iroquois nations to their lineages', () => {
