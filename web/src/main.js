@@ -24,7 +24,7 @@ import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
-import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, withItems } from './items-layer.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
 import { parseProvinces, provincesFor } from './provinces.js';
 import {
@@ -116,6 +116,16 @@ async function start() {
     provincesPromise = null;
     return [];
   }));
+  // The states and former states get no marker label in a quiet look (the today era): the country names
+  // name them. Decoration too: if states.json fails, their labels show; a failed load is tried again at the next settle.
+  let states = []; // the QIDs of states.json; empty until it loads
+  let statesPromise = null;
+  const loadStates = () => (statesPromise ??= getJson('states.json').then(parseQids, () => {
+    statesPromise = null;
+    return [];
+  }));
+  /** The marker look of `era` (the dark look without an era style). */
+  const lookOf = (era) => (era ? ERA_DEFS[era].look : DARK_LOOK);
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
   const labelFilter = (era) => (era ? withoutCityLabels(itemsFilter(state), cities, citiesYear) : itemsFilter(state));
   /** Both marker filters for a style of `era`, as text: a style built with other filters needs applyFilter. */
@@ -151,9 +161,11 @@ async function start() {
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       await ensureArchive(globe.url);
-      const look = era ? ERA_DEFS[era].look : DARK_LOOK;
+      const look = lookOf(era);
       const filters = filterKey(era);
-      return { style: withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era)), era, filters, message: null };
+      const noLabel = look.quiet ? states : [];
+      const full = withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era), noLabel);
+      return { style: full, era, filters, noLabel, message: null };
     } catch {
       return { style, era, filters: null, message: `Markers for ${globe.name} are not available now.` };
     }
@@ -169,6 +181,8 @@ async function start() {
   let citiesGeneration = 0;
   let provincesShown = null; // the names in the provinces source, joined
   let provincesGeneration = 0;
+  let statesShown = false; // whether the marker labels of the style on the map leave out the states
+  let statesGeneration = 0;
   let preloadToken = 0;
   /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
   function preloadNeighbours(era) {
@@ -186,8 +200,9 @@ async function start() {
     map.once('idle', () => idle(step)); // the style on the map comes first
   }
 
-  /** Call after each setStyle: the border and drawing sources are empty again. */
-  function styleChanged(era, style) {
+  /** Call after each setStyle: the border and drawing sources are empty again. `noLabel`: the QIDs
+   *  without a marker label in the style (composeStyle). */
+  function styleChanged(era, style, noLabel = []) {
     shownEra = era;
     if (era) preloadNeighbours(era);
     else preloadToken++; // no chain continues on a globe without eras
@@ -204,6 +219,8 @@ async function start() {
     citiesGeneration++; // drop a city update that waits for the old style
     provincesShown = null;
     provincesGeneration++; // drop a province update that waits for the old style
+    statesShown = noLabel.length > 0;
+    statesGeneration++; // drop a label update that waits for the old style
   }
 
   let generation = 0;
@@ -233,7 +250,7 @@ async function start() {
     selected = null; // the selection ring belongs to the old globe
     const globe = globes.find((g) => g.slug === slug) ?? globes[0];
     state.globe = globe.slug;
-    const { style: full, era, message } = await composeStyle(globe);
+    const { style: full, era, noLabel, message } = await composeStyle(globe);
     if (my !== generation) return; // a newer globe change started
     globeLoading = false;
     if (message) showMessage(message);
@@ -243,7 +260,7 @@ async function start() {
     bordersFailed = null;
     globeBordersDone = !hasEras(globe); // only the era styles have borders
     map.setStyle(full, { diff: false });
-    styleChanged(era, full);
+    styleChanged(era, full, noLabel);
     settle();
     if (animate) {
       const { end } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -278,10 +295,10 @@ async function start() {
     // a slider change, whose applyFilter reads the newer names.
     const namesChanged = cities.length > 0 && updateCityNames();
     if (eraFor(state.to) !== shownEra) {
-      const { style, era, filters } = await composeStyle(globe);
+      const { style, era, filters, noLabel } = await composeStyle(globe);
       if (my !== settleGeneration || globeLoading || state.globe !== globe.slug) return;
       map.setStyle(style, { diff: true });
-      styleChanged(era, style);
+      styleChanged(era, style, noLabel);
       select(selected); // the diff empties the selection source
       if (filters !== filterKey(era)) applyFilter(); // the filter changed while the style was built
     } else if (namesChanged) {
@@ -291,6 +308,7 @@ async function start() {
     syncDrawings();
     syncCities();
     syncProvinces();
+    syncStates();
   }
   const settleSoon = debounce(settle, 250);
 
@@ -423,6 +441,22 @@ async function start() {
     if (my !== provincesGeneration) return;
     map.getSource('provinces').setData(data);
     provincesShown = key;
+  }
+
+  /** In a quiet look, the states get no marker label once states.json loads (a style built before that has all labels). */
+  async function syncStates() {
+    const my = ++statesGeneration;
+    const look = lookOf(shownEra);
+    if (!shownEra || !look.quiet || statesShown) return;
+    const loaded = await loadStates();
+    if (my !== statesGeneration || loaded.length === 0) return;
+    states = loaded;
+    while (my === statesGeneration && !map.getLayer(LABEL_LAYER)) {
+      await new Promise((r) => map.once('styledata', r));
+    }
+    if (my !== statesGeneration) return;
+    map.setLayoutProperty(LABEL_LAYER, 'text-field', labelText(look, states));
+    statesShown = true;
   }
 
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).

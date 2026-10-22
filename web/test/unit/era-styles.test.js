@@ -206,7 +206,11 @@ describe('extra layers', () => {
 describe('marker look default', () => {
   it('is the dark Celestial atlas look', () => {
     expect(DARK_LOOK).toEqual({ stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space });
-    expect(ERA_DEFS.today.look).toEqual(DARK_LOOK);
+  });
+
+  it('is quiet (map first, markers second) only in the today era', () => {
+    expect(ERA_DEFS.today.look).toEqual({ ...DARK_LOOK, quiet: true });
+    for (const def of DEFS.filter((d) => d.id !== 'today')) expect(def.look.quiet, def.id).toBeUndefined();
   });
 });
 

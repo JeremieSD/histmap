@@ -28,6 +28,20 @@ such as "Municipality of" or "Province"; "Mexico City" keeps "City"), `names` ar
 merged year ranges (astronomical years, inclusive; `from: null` = open start for a city without a known
 start year, `to: null` = open end) over the years the city exists, and `name: null` means no label. A city with no name in any year is left out.
 
+## States (`states.mjs`)
+
+```
+npm run states -- --out public/data                               # full set (ignored by git)
+npm run states -- --out public/sample --bbox -12,34,42,62         # sample (in git)
+```
+
+`states.json` = the QIDs (numbers) of the Earth marker items (`items.parquet`) that are states or former
+states: the today era shows their markers without a label (plan H, "map first, markers second"). Two
+Wikidata Query Service queries give the candidates (all subclasses of `COUNTRY_CLASSES`, then their
+instances with coordinates; kept in `<cache>/states-candidates.json`, delete it to ask again); a candidate
+is kept when it is in `items.parquet` and its P31 passes `createClassTest` for `COUNTRY_CLASSES`.
+2026-10-21: 2,221 candidates, 1,991 states (14 KB); sample 769 (5 KB).
+
 ## Sources
 
 - **Items:** `items.parquet` from the Rust builder (`builder/`, WSL `~/histmap-data/items.parquet`).

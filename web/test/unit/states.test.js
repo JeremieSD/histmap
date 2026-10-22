@@ -1,0 +1,49 @@
+import { describe, expect, it } from 'vitest';
+import { instancesQuery, parseSparqlQids, selectStates, subclassesQuery } from '../../scripts/cities/states.mjs';
+
+/** A fake Wikidata client over `db` (qid → { P31, P279 }). */
+const fakeWikidata = (db) => ({
+  async entities(ids) {
+    const m = new Map();
+    for (const id of ids) if (db[id]) m.set(id, { id, labels: {}, claims: db[id] });
+    return m;
+  },
+});
+
+const DB = {
+  Q159: { P31: ['Q3624078'] }, // Russia: sovereign state
+  Q12544: { P31: ['Q1250464'] }, // Byzantine Empire: realm → historical country
+  Q1250464: { P279: ['Q3024240'] },
+  Q90: { P31: ['Q515'] }, // Paris: a city (the query was wrong about it)
+  Q1: { P31: ['Q6256'] }, // a country that is not in the marker data
+};
+const row = (qid, extra = {}) => ({ qid, globe: 2, lat: 45, lon: 10, ...extra });
+
+describe('selectStates', () => {
+  it('keeps the candidates that are in the marker data and pass the class test, as sorted numbers', async () => {
+    const items = [row(12544), row(159), row(90), row(5)];
+    const got = await selectStates({ items, candidates: ['Q159', 'Q12544', 'Q90', 'Q1'], wikidata: fakeWikidata(DB) });
+    expect(got).toEqual([159, 12544]);
+  });
+
+  it('leaves out items on other globes and outside the bbox', async () => {
+    const items = [row(159, { lon: 60 }), row(12544, { globe: 405 })];
+    expect(await selectStates({ items, candidates: ['Q159', 'Q12544'], wikidata: fakeWikidata(DB) })).toEqual([159]);
+    expect(await selectStates({ items, candidates: ['Q159'], wikidata: fakeWikidata(DB), bbox: [-12, 34, 42, 62] })).toEqual([]);
+  });
+});
+
+describe('queries', () => {
+  it('ask for the subclasses and for the instances with coordinates', () => {
+    expect(subclassesQuery(['Q6256', 'Q3024240'])).toContain('VALUES ?c { wd:Q6256 wd:Q3024240 }');
+    expect(subclassesQuery(['Q6256'])).toContain('wdt:P279*');
+    const q = instancesQuery(['Q1', 'Q2']);
+    expect(q).toContain('VALUES ?cls { wd:Q1 wd:Q2 }');
+    expect(q).toContain('wdt:P625');
+  });
+
+  it('reads the QIDs of a SPARQL answer', () => {
+    const answer = { results: { bindings: [{ x: { value: 'http://www.wikidata.org/entity/Q159' } }, { x: { value: 'http://www.wikidata.org/entity/Q90' } }] } };
+    expect(parseSparqlQids(answer, 'x')).toEqual(['Q159', 'Q90']);
+  });
+});

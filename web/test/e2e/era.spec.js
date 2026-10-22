@@ -584,7 +584,13 @@ test('hover on a country name gives the local and the English name; a marker und
   await hoverAt(page, country);
   await expect(page.locator('#hover')).toHaveText('Espana (Spain)');
 
-  // A marker: its own hover text, also where a map name lies under it.
+  // A marker: its own hover text, also where a map name lies under it (around Paris, where the sample
+  // has markers on names also with the smaller markers of the quiet look).
+  await page.evaluate(() => new Promise((r) => {
+    const { map } = window.histmap;
+    map.once('idle', r);
+    map.jumpTo({ center: [2.35, 48.86], zoom: 5 });
+  }));
   await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['items-circles'] }).length)).toBeGreaterThan(0);
   const marker = await page.evaluate(() => {
     const { map } = window.histmap;
@@ -622,4 +628,52 @@ test('missing provinces-lines.json: no province lines, no message, no page error
   expect(await page.evaluate(() => window.histmap.map.querySourceFeatures('province-lines').length)).toBe(0);
   await expect(page.locator('#message')).toBeHidden();
   expect(errors).toEqual([]);
+});
+
+test('today: the marker labels show by importance, and the state list loads', async ({ page }) => {
+  await open(page, '#lat=48.5&lon=11&z=5.5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  /** The rendered labels and circles at `z` (after the map is idle), as { i, qid } lists. */
+  const shown = (z) => page.evaluate(async (zoom) => {
+    const { map } = window.histmap;
+    map.jumpTo({ zoom });
+    await new Promise((r) => map.once('idle', r));
+    const props = (layer) => map.queryRenderedFeatures({ layers: [layer] }).map((f) => ({ i: f.properties.i, qid: f.properties.qid }));
+    return { labels: props('items-labels'), circles: props('items-circles') };
+  }, z);
+  // The sample has no item of importance 100 or more: its markers show at zoom 5 and 6, their labels from 7.
+  const z5 = await shown(5.5);
+  expect(z5.circles.length).toBeGreaterThan(0);
+  expect(Math.min(...z5.labels.map((l) => l.i))).toBeGreaterThanOrEqual(150);
+  const z6 = await shown(6.5);
+  expect(Math.min(...z6.labels.map((l) => l.i))).toBeGreaterThanOrEqual(100);
+  // From zoom 7 every importance has a label, but no state (the country names name them).
+  const states = new Set(await page.evaluate(async () => (await fetch('sample/states.json')).json()));
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"match"'))).toBe(true);
+  const z7 = await shown(7.5);
+  expect(z7.labels.some((l) => l.i < 100)).toBe(true);
+  // Another era keeps the plain labels.
+  await page.locator('#eras button', { hasText: '19th c.' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');
+  expect(await page.evaluate(() => window.histmap.map.getLayoutProperty('items-labels', 'text-field'))).toEqual(['coalesce', ['get', 'label'], ['get', 'title']]);
+});
+
+test('today: an item listed in states.json keeps its marker but has no label', async ({ page }) => {
+  // The sample tiles near Munich have no state items, so a labelled item of the view stands in for one.
+  const view = '#lat=48.14&lon=11.58&z=8&y=2000,2024';
+  const shown = () => page.evaluate(async () => {
+    const { map } = window.histmap;
+    if (!map.loaded()) await new Promise((r) => map.once('idle', r));
+    const props = (layer) => map.queryRenderedFeatures({ layers: [layer] }).map((f) => f.properties.qid);
+    return { labels: props('items-labels'), circles: props('items-circles') };
+  });
+  await open(page, view);
+  await expect.poll(async () => (await shown()).labels.length).toBeGreaterThan(0);
+  const qid = (await shown()).labels[0];
+  await page.route('**/states.json', (r) => r.fulfill({ json: [qid] }));
+  await page.goto('about:blank'); // a new load, not a hash change
+  await open(page, view);
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"match"'))).toBe(true);
+  await expect.poll(async () => (await shown()).circles).toContain(qid);
+  expect((await shown()).labels).not.toContain(qid); // the same view gave it a label above
 });

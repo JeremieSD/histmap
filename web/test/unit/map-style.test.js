@@ -1,8 +1,8 @@
-import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
+import { createPropertyExpression, latest, validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { baseStyle, fallbackStyle, graticule, rasterStyle } from '../../src/basemap.js';
 import { mergeGlobes } from '../../src/globes.js';
-import { CIRCLE_LAYER, LABEL_LAYER, SELECTED_LAYER, SELECTED_SOURCE, SOURCE_ID, colorExpression, withItems } from '../../src/items-layer.js';
+import { CIRCLE_LAYER, LABEL_LAYER, SELECTED_LAYER, SELECTED_SOURCE, SOURCE_ID, colorExpression, labelText, parseQids, withItems } from '../../src/items-layer.js';
 import { SKY, TOKENS } from '../../src/tokens.js';
 
 const ENTRIES = [
@@ -203,5 +203,87 @@ describe('selection ring', () => {
     expect(s.sources[SELECTED_SOURCE]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     expect(s.layers.slice(-3).map((l) => l.id)).toEqual([CIRCLE_LAYER, SELECTED_LAYER, LABEL_LAYER]);
     expect(s.layers.at(-2).paint['circle-stroke-color']).toBe(TOKENS.gilt);
+  });
+});
+
+describe('quiet marker look (map first, markers second)', () => {
+  const QUIET = { stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space, quiet: true };
+  const layer = (s, id) => s.layers.find((l) => l.id === id);
+  /** Evaluates the style property `name` of `l` at `zoom` for a feature with `props`. */
+  const at = (l, part, name, zoom, props = {}) => {
+    const spec = latest[`${part}_${l.type}`][name];
+    const e = createPropertyExpression(l[part][name], name, spec);
+    if (e.result !== 'success') throw new Error(JSON.stringify(e.value));
+    return e.value.evaluate({ zoom }, { type: 1, properties: props });
+  };
+  const quiet = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 1], QUIET, ['==', ['get', 'g'], 1], [7, 159]);
+  const plain = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1]);
+
+  it('stays valid', () => {
+    expect(validateStyleMin(quiet)).toEqual([]);
+  });
+
+  it('makes the markers smaller and fainter at low zoom, as now from zoom 7', () => {
+    const c = layer(quiet, CIRCLE_LAYER);
+    const p = layer(plain, CIRCLE_LAYER);
+    for (const i of [0, 25, 50]) {
+      expect(at(c, 'paint', 'circle-radius', 2, { i })).toBeCloseTo(0.6 * at(p, 'paint', 'circle-radius', 2, { i }), 1);
+      expect(at(c, 'paint', 'circle-radius', 7, { i })).toBeCloseTo(at(p, 'paint', 'circle-radius', 7, { i }), 1);
+      expect(at(c, 'paint', 'circle-radius', 10, { i })).toBeCloseTo(at(p, 'paint', 'circle-radius', 10, { i }), 1);
+    }
+    expect(at(c, 'paint', 'circle-opacity', 2)).toBeCloseTo(0.6);
+    expect(at(c, 'paint', 'circle-opacity', 7)).toBe(1);
+    expect(at(c, 'paint', 'circle-stroke-opacity', 2)).toBeLessThan(1);
+  });
+
+  it('shows the labels by importance: from zoom 5 i >= 150, from 6 i >= 100, from 7 all', () => {
+    const l = layer(quiet, LABEL_LAYER);
+    const text = (zoom, i) => String(at(l, 'layout', 'text-field', zoom, { i, qid: 1, title: 'T' }));
+    expect(text(5, 150)).toBe('T');
+    expect(text(5, 149)).toBe('');
+    expect(text(6, 100)).toBe('T');
+    expect(text(6, 99)).toBe('');
+    expect(text(7, 0)).toBe('T');
+    expect(String(at(l, 'layout', 'text-field', 7, { i: 0, qid: 1, title: 'T', label: 'L' }))).toBe('L');
+  });
+
+  it('gives no label to the listed items (states); their markers stay', () => {
+    const l = layer(quiet, LABEL_LAYER);
+    expect(String(at(l, 'layout', 'text-field', 9, { i: 50, qid: 159, title: 'Russia' }))).toBe('');
+    expect(String(at(l, 'layout', 'text-field', 9, { i: 50, qid: 160, title: 'X' }))).toBe('X');
+    expect(layer(quiet, CIRCLE_LAYER).filter).toEqual(['==', ['get', 'g'], 1]);
+  });
+
+  it('draws the labels smaller than the province names until zoom 7, the important ones first', () => {
+    const l = layer(quiet, LABEL_LAYER);
+    expect(at(l, 'layout', 'text-size', 5)).toBeLessThan(10);
+    expect(at(l, 'layout', 'text-size', 7)).toBe(11);
+    expect(at(l, 'layout', 'symbol-sort-key', 7, { i: 40 })).toBeLessThan(at(l, 'layout', 'symbol-sort-key', 7, { i: 10 }));
+    expect(at(l, 'paint', 'text-opacity', 5)).toBeLessThan(1);
+    expect(at(l, 'paint', 'text-opacity', 7)).toBe(1);
+  });
+
+  it('labelText matches the label layer of the style', () => {
+    expect(labelText(QUIET, [7, 159])).toEqual(layer(quiet, LABEL_LAYER).layout['text-field']);
+  });
+
+  it('leaves the plain look as it was', () => {
+    const l = layer(plain, LABEL_LAYER);
+    expect(l.layout['text-field']).toEqual(['coalesce', ['get', 'label'], ['get', 'title']]);
+    expect(l.layout['text-size']).toBe(11);
+    expect(l.layout['symbol-sort-key']).toBeUndefined();
+    expect(l.paint['text-opacity']).toBeUndefined();
+    expect(layer(plain, CIRCLE_LAYER).paint['circle-opacity']).toBeUndefined();
+    // A list without the quiet look changes nothing either.
+    const listed = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', 1, 1], undefined, undefined, [159]);
+    expect(listed).toEqual(plain);
+  });
+});
+
+describe('parseQids', () => {
+  it('keeps the whole numbers of a list; anything else gives none', () => {
+    expect(parseQids([159, 7, 'Q1', 2.5, null])).toEqual([159, 7]);
+    expect(parseQids({ a: 1 })).toEqual([]);
+    expect(parseQids(null)).toEqual([]);
   });
 });

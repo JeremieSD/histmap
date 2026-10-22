@@ -212,5 +212,6 @@ export default {
       },
     },
   ],
-  look: DARK_LOOK,
+  // The quiet marker look: the map reads first at low zoom ("map first, markers second").
+  look: { ...DARK_LOOK, quiet: true },
 };
