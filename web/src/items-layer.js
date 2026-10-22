@@ -44,7 +44,7 @@ const radiusStop = (zoom, scale) => {
 const QUIET_MARKERS = [[2, 0.6, 0.6], [5, 0.65, 0.65], [7, 1, 1]];
 /** Quiet look: the lowest importance whose label shows, by zoom (from zoom 7 all labels show). The
  *  importance `i` is the number of Wikipedia language editions (up to about 340; the radius stops at 50). */
-export const QUIET_LABELS_FROM = [[5, 150], [6, 100], [7, 0]];
+export const QUIET_LABELS_FROM = [[5, 150], [6, 65], [7, 0]];
 /** Quiet look: label size by zoom (smaller than the province names until zoom 7, as in the plain look from 7). */
 const QUIET_LABEL_SIZE = ['interpolate', ['linear'], ['zoom'], 5, 9.5, 7, 11];
 
@@ -64,9 +64,9 @@ export function labelText(look, noLabel = []) {
   return ['let', 'name', name, ['step', ['zoom'], from(first), ...rest.flatMap(([z, min]) => [z, from(min)])]];
 }
 
-/** The QIDs (whole numbers) of a loaded QID list such as `states.json`; anything that is not a list gives none. */
+/** The QIDs (whole numbers, each once) of a loaded QID list such as `states.json`; anything that is not a list gives none. */
 export function parseQids(json) {
-  return Array.isArray(json) ? json.filter(Number.isInteger) : [];
+  return Array.isArray(json) ? [...new Set(json.filter(Number.isInteger))] : [];
 }
 
 /**

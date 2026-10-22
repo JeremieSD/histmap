@@ -5,13 +5,16 @@
 import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { COUNTRY_CLASSES, createClassTest, readItems } from './cityset.mjs';
+import { CITY_CLASSES, COUNTRY_CLASSES, createClassTest, readItems } from './cityset.mjs';
 import { createWikidata, defaultUserAgent } from './wikidata.mjs';
 
 const SPARQL = 'https://query.wikidata.org/sparql';
 const EARTH = 2;
 /** The SPARQL answers are kept in the cache folder, so a second run makes no query. */
 const CANDIDATES_FILE = 'states-candidates.json';
+/** Settlement classes: human settlement (Q486972) and the classes of the city set. A state item that is
+ *  also a settlement (Milan, Venice, Hamburg, Singapore: former or city-states) keeps its marker label. */
+export const SETTLEMENT_CLASSES = ['Q486972', ...CITY_CLASSES];
 
 const values = (name, qids) => `VALUES ?${name} { ${qids.map((q) => `wd:${q}`).join(' ')} }`;
 
@@ -30,11 +33,25 @@ export function parseSparqlQids(answer, name) {
   return answer.results.bindings.map((b) => b[name].value.split('/').pop());
 }
 
-async function sparql(query, { fetch = globalThis.fetch, userAgent = defaultUserAgent() } = {}) {
+const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
+
+/**
+ * The JSON answer of a SPARQL query. Each request stops after `timeoutMs`; after a 429 or 5xx answer it
+ * is tried once more, after the server's `Retry-After` seconds (else `retryMs`).
+ */
+export async function sparql(query, { fetch = globalThis.fetch, userAgent = defaultUserAgent(), timeoutMs = 90000, retryMs = 10000 } = {}) {
   const url = `${SPARQL}?query=${encodeURIComponent(query)}`;
-  const res = await fetch(url, { headers: { Accept: 'application/sparql-results+json', 'User-Agent': userAgent } });
-  if (!res.ok) throw new Error(`SPARQL: HTTP ${res.status}`);
-  return res.json();
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url, {
+      headers: { Accept: 'application/sparql-results+json', 'User-Agent': userAgent },
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    if (res.ok) return res.json();
+    const busy = res.status === 429 || res.status >= 500;
+    if (!busy || attempt === 2) throw new Error(`SPARQL: HTTP ${res.status}`);
+    const after = res.headers.has('Retry-After') ? Number(res.headers.get('Retry-After')) : NaN;
+    await sleep(Number.isFinite(after) ? after * 1000 : retryMs);
+  }
 }
 
 /**
@@ -53,19 +70,27 @@ export async function stateCandidates(cacheDir, options) {
 /**
  * The states among the marker items: the Earth rows of `items` (in `bbox` [w, s, e, n] when given) that
  * are in `candidates` and whose P31 passes the class test for COUNTRY_CLASSES (`createClassTest`, as the
- * capitals of the city set). Returns the QIDs as numbers, sorted.
+ * capitals of the city set), but not the one for SETTLEMENT_CLASSES, and that are not in `cities` (the
+ * QIDs of cities.json). Returns the QIDs as numbers, sorted.
  */
-export async function selectStates({ items, candidates, wikidata, bbox = null }) {
-  const wanted = new Set(candidates);
+export async function selectStates({ items, candidates, wikidata, bbox = null, cities = [] }) {
+  const city = new Set(cities);
+  const wanted = new Set(candidates.filter((q) => !city.has(q)));
   const inBox = (r) => !bbox || (r.lon >= bbox[0] && r.lat >= bbox[1] && r.lon <= bbox[2] && r.lat <= bbox[3]);
   const qids = items
     .filter((r) => (r.globe ?? EARTH) === EARTH && wanted.has(`Q${r.qid}`) && inBox(r))
     .map((r) => `Q${r.qid}`);
   const entities = await wikidata.entities([...new Set(qids)]);
   const isState = createClassTest(wikidata, { targets: COUNTRY_CLASSES });
-  await isState.prepare([...entities.values()].flatMap((e) => e.claims.P31 ?? []));
+  const isSettlement = createClassTest(wikidata, { targets: SETTLEMENT_CLASSES });
+  const classes = [...entities.values()].flatMap((e) => e.claims.P31 ?? []);
+  await isState.prepare(classes);
+  await isSettlement.prepare(classes);
   const states = [];
-  for (const e of entities.values()) if (await isState(e.claims.P31 ?? [])) states.push(Number(e.id.slice(1)));
+  for (const e of entities.values()) {
+    const p31 = e.claims.P31 ?? [];
+    if ((await isState(p31)) && !(await isSettlement(p31))) states.push(Number(e.id.slice(1)));
+  }
   return states.sort((a, b) => a - b);
 }
 
@@ -93,7 +118,11 @@ async function main() {
   const items = await readItems(itemsPath);
   const candidates = await stateCandidates(args.cache);
   const bbox = args.bbox ? args.bbox.split(',').map(Number) : null;
-  const states = await selectStates({ items, candidates, wikidata: createWikidata({ cacheDir: args.cache }), bbox });
+  // The cities of the era city names (cities.json next to the output) keep their marker labels.
+  const citiesPath = join(args.out, 'cities.json');
+  const cities = existsSync(citiesPath) ? JSON.parse(readFileSync(citiesPath, 'utf8')).map((c) => c.id) : [];
+  if (!cities.length) console.warn(`${citiesPath} is missing: the cities are not left out (build the cities first)`);
+  const states = await selectStates({ items, candidates, wikidata: createWikidata({ cacheDir: args.cache }), bbox, cities });
   const text = JSON.stringify(states);
   const out = join(args.out, 'states.json');
   writeFileSync(`${out}.part`, text);
@@ -103,7 +132,7 @@ async function main() {
     'Source: https://www.wikidata.org (P31, P279, P625; the items of items.parquet)',
     '',
   ].join('\n'));
-  console.log(`${candidates.length} candidates, ${states.length} states in the marker data, ${text.length} bytes → ${out}`);
+  console.log(`${candidates.length} candidates, ${cities.length} cities left out, ${states.length} states in the marker data, ${text.length} bytes → ${out}`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) await main();

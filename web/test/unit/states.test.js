@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { instancesQuery, parseSparqlQids, selectStates, subclassesQuery } from '../../scripts/cities/states.mjs';
+import { instancesQuery, parseSparqlQids, selectStates, sparql, subclassesQuery } from '../../scripts/cities/states.mjs';
 
 /** A fake Wikidata client over `db` (qid → { P31, P279 }). */
 const fakeWikidata = (db) => ({
@@ -16,6 +16,9 @@ const DB = {
   Q1250464: { P279: ['Q3024240'] },
   Q90: { P31: ['Q515'] }, // Paris: a city (the query was wrong about it)
   Q1: { P31: ['Q6256'] }, // a country that is not in the marker data
+  Q490: { P31: ['Q515', 'Q4115680'] }, // Milan: a city and a former state
+  Q4115680: { P279: ['Q3024240'] },
+  Q656: { P31: ['Q3024240'] }, // a former state that is also in the city set
 };
 const row = (qid, extra = {}) => ({ qid, globe: 2, lat: 45, lon: 10, ...extra });
 
@@ -30,6 +33,32 @@ describe('selectStates', () => {
     const items = [row(159, { lon: 60 }), row(12544, { globe: 405 })];
     expect(await selectStates({ items, candidates: ['Q159', 'Q12544'], wikidata: fakeWikidata(DB) })).toEqual([159]);
     expect(await selectStates({ items, candidates: ['Q159'], wikidata: fakeWikidata(DB), bbox: [-12, 34, 42, 62] })).toEqual([]);
+  });
+
+  it('leaves out settlements and the items of the city set', async () => {
+    const items = [row(490), row(656), row(159)];
+    const got = await selectStates({ items, candidates: ['Q490', 'Q656', 'Q159'], wikidata: fakeWikidata(DB), cities: ['Q656'] });
+    expect(got).toEqual([159]);
+  });
+});
+
+describe('sparql', () => {
+  it('tries again once after a 429, after the Retry-After seconds', async () => {
+    const calls = [];
+    const fetch = async (url, init) => {
+      calls.push(init.signal);
+      return calls.length === 1
+        ? new Response('busy', { status: 429, headers: { 'Retry-After': '0' } })
+        : new Response(JSON.stringify({ results: { bindings: [] } }), { status: 200 });
+    };
+    expect(await sparql('SELECT', { fetch })).toEqual({ results: { bindings: [] } });
+    expect(calls.length).toBe(2);
+    expect(calls[0]).toBeInstanceOf(AbortSignal);
+  });
+
+  it('fails after the second error', async () => {
+    const fetch = async () => new Response('down', { status: 503 });
+    await expect(sparql('SELECT', { fetch, retryMs: 0 })).rejects.toThrow(/503/);
   });
 });
 

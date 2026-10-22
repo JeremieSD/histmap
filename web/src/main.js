@@ -24,7 +24,7 @@ import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
-import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, labelText, parseQids, withItems } from './items-layer.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
 import { parseProvinces, provincesFor } from './provinces.js';
 import {
@@ -154,10 +154,13 @@ async function start() {
   async function composeStyle(globe) {
     const year = state.to;
     const era = hasEras(globe) ? eraFor(year) : null;
-    const [{ style }] = await Promise.all([
+    // A quiet look waits for states.json too (small; a failed load gives none at once).
+    const [{ style }, , loaded] = await Promise.all([
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
       era ? preloadEraImages(era, devicePixelRatio) : null,
+      lookOf(era).quiet ? loadStates() : null,
     ]);
+    if (loaded?.length) states = loaded;
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       await ensureArchive(globe.url);
@@ -452,6 +455,7 @@ async function start() {
     if (my !== statesGeneration || loaded.length === 0) return;
     states = loaded;
     while (my === statesGeneration && !map.getLayer(LABEL_LAYER)) {
+      if (map.isStyleLoaded() && !map.getSource(SOURCE_ID)) return; // a style without markers
       await new Promise((r) => map.once('styledata', r));
     }
     if (my !== statesGeneration) return;
@@ -608,6 +612,7 @@ async function start() {
     }, () => {});
     loadCities();
     if (eraFor(state.to) === 'today') loadProvinces();
+    if (lookOf(eraFor(state.to)).quiet) loadStates();
   }
   await showGlobe(state.globe);
 }

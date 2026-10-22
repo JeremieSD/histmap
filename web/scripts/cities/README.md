@@ -39,8 +39,12 @@ npm run states -- --out public/sample --bbox -12,34,42,62         # sample (in g
 states: the today era shows their markers without a label (plan H, "map first, markers second"). Two
 Wikidata Query Service queries give the candidates (all subclasses of `COUNTRY_CLASSES`, then their
 instances with coordinates; kept in `<cache>/states-candidates.json`, delete it to ask again); a candidate
-is kept when it is in `items.parquet` and its P31 passes `createClassTest` for `COUNTRY_CLASSES`.
-2026-10-21: 2,221 candidates, 1,991 states (14 KB); sample 769 (5 KB).
+is kept when it is in `items.parquet` and its P31 passes `createClassTest` for `COUNTRY_CLASSES` but not
+for the settlement classes (human settlement Q486972 and `CITY_CLASSES`), and when it is not in the
+`cities.json` of the output folder (build the cities first): former and present city-states such as Milan,
+Venice, Hamburg or Singapore keep their marker label. Wikidata Query Service requests stop after 90 s and are
+tried once more after a 429 or 5xx answer (after `Retry-After`, else 10 s).
+2026-10-22: 2,221 candidates, 1,914 states (13.7 KB); sample 711 (5.0 KB).
 
 ## Sources
 

@@ -641,17 +641,20 @@ test('today: the marker labels show by importance, and the state list loads', as
     const props = (layer) => map.queryRenderedFeatures({ layers: [layer] }).map((f) => ({ i: f.properties.i, qid: f.properties.qid }));
     return { labels: props('items-labels'), circles: props('items-circles') };
   }, z);
-  // The sample has no item of importance 100 or more: its markers show at zoom 5 and 6, their labels from 7.
+  // The sample has no item of importance 65 or more near Munich: its markers show at zoom 5 and 6 with
+  // no label, and their labels show from zoom 7.
   const z5 = await shown(5.5);
   expect(z5.circles.length).toBeGreaterThan(0);
-  expect(Math.min(...z5.labels.map((l) => l.i))).toBeGreaterThanOrEqual(150);
+  expect(z5.labels).toEqual([]);
   const z6 = await shown(6.5);
-  expect(Math.min(...z6.labels.map((l) => l.i))).toBeGreaterThanOrEqual(100);
+  expect(z6.circles.length).toBeGreaterThan(0);
+  expect(z6.labels).toEqual([]);
   // From zoom 7 every importance has a label, but no state (the country names name them).
   const states = new Set(await page.evaluate(async () => (await fetch('sample/states.json')).json()));
   await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"match"'))).toBe(true);
   const z7 = await shown(7.5);
-  expect(z7.labels.some((l) => l.i < 100)).toBe(true);
+  expect(z7.labels.length).toBeGreaterThan(0);
+  expect(z7.labels.filter((l) => states.has(l.qid))).toEqual([]);
   // Another era keeps the plain labels.
   await page.locator('#eras button', { hasText: '19th c.' }).click();
   await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');

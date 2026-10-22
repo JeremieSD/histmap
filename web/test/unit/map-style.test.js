@@ -236,13 +236,13 @@ describe('quiet marker look (map first, markers second)', () => {
     expect(at(c, 'paint', 'circle-stroke-opacity', 2)).toBeLessThan(1);
   });
 
-  it('shows the labels by importance: from zoom 5 i >= 150, from 6 i >= 100, from 7 all', () => {
+  it('shows the labels by importance: from zoom 5 i >= 150, from 6 i >= 65, from 7 all', () => {
     const l = layer(quiet, LABEL_LAYER);
     const text = (zoom, i) => String(at(l, 'layout', 'text-field', zoom, { i, qid: 1, title: 'T' }));
     expect(text(5, 150)).toBe('T');
     expect(text(5, 149)).toBe('');
-    expect(text(6, 100)).toBe('T');
-    expect(text(6, 99)).toBe('');
+    expect(text(6, 65)).toBe('T');
+    expect(text(6, 64)).toBe('');
     expect(text(7, 0)).toBe('T');
     expect(String(at(l, 'layout', 'text-field', 7, { i: 0, qid: 1, title: 'T', label: 'L' }))).toBe('L');
   });
@@ -281,8 +281,8 @@ describe('quiet marker look (map first, markers second)', () => {
 });
 
 describe('parseQids', () => {
-  it('keeps the whole numbers of a list; anything else gives none', () => {
-    expect(parseQids([159, 7, 'Q1', 2.5, null])).toEqual([159, 7]);
+  it('keeps the whole numbers of a list, each once; anything else gives none', () => {
+    expect(parseQids([159, 7, 'Q1', 2.5, null, 159])).toEqual([159, 7]);
     expect(parseQids({ a: 1 })).toEqual([]);
     expect(parseQids(null)).toEqual([]);
   });
