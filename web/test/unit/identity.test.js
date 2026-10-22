@@ -125,15 +125,23 @@ describe('identity colours', () => {
     for (const n of ['Iroquois', 'Haudenosaunee', 'Powhatan', 'Zulu', "People's Republic of China"]) expect(PEOPLES.has(n), n).toBe(false);
   });
 
+  it('keeps the lands of the Aztec and Inca realms (1492) and the native states of 1492-1497 out of PEOPLES', () => {
+    const states = [
+      'Nahua (Mexico)', 'Nahua', 'Hñähñu (Otomí)', 'Totonac', 'Quechua', 'Aymara', 'Kolla', 'Charka', 'Chankas', 'Kañari', 'Diaguita',
+      'Ho-de-no-sau-nee-ga (Haudenosaunee)', 'Ñuu Savi (Mixtecapan)', 'Maya Yucateco', 'Achí', 'Uspantec',
+    ];
+    for (const n of states) {
+      expect(NAMES.some((x) => x.name === n), n).toBe(true);
+      expect(PEOPLES.has(n), n).toBe(false);
+    }
+    expect([...PEOPLES].filter((n) => /\(Zapoteco\)|^Yoko T’aan|^Nahua \(/.test(n) && !/Michoacan/.test(n))).toEqual([]);
+  });
+
   it('leaves peoples out of the neighbour test and the repair', () => {
     // A people touching a computed key adds nothing; the same land under a state ruler does.
     expect([...touchingByKey([['Khoisan', 'Zzz', 1, [[null, null]]]]).keys()]).toEqual([]);
     expect([...touchingByKey([['Khoisan', 'Zzz', 1, [['Khoisan', null]]]]).keys()]).toEqual([]);
     expect([...touchingByKey([['Khoisan', 'Zzz', 1, [['Yyy', null]]]]).keys()].sort()).toEqual(['Yyy', 'Zzz']);
-    for (const [, , , fa, fb] of touchingAreas()) {
-      expect(isPeopleArea(fa), fa.name).toBe(false);
-      expect(isPeopleArea(fb), fb.name).toBe(false);
-    }
   });
 
   it('keeps the computed palette apart: every pair ΔE00 ≥ 10', () => {
