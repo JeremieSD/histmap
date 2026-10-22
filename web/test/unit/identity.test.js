@@ -93,6 +93,11 @@ describe('identity colours', () => {
     expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of France' }).lineage).toBe('france');
   });
 
+  it('gives an area with no name and no ruler (unclaimed land) no identity', () => {
+    expect(identityOf({ name: null, ruler: null })).toBeNull();
+    expect(paintAreas({ type: 'FeatureCollection', features: [area(null)] }, STUB_A).features[0].properties.fc).toBeUndefined();
+  });
+
   it('gives peoples no identity', () => {
     expect(isPeople('Zzz')).toBe(false);
     expect(isPeople('Khoisan')).toBe(true);

@@ -1,18 +1,26 @@
 // "Blaeu" era style (1500-1799): Dutch and French atlases (Blaeu, Visscher, Danckerts).
-// Cream paper, a light stippled sea with an engraved coast, a hand-coloured watercolour band
-// along the inner side of each border instead of a flat fill, and rhumb lines from the compass roses.
+// A strategy map in the atlas look (Plan I): the painted world as a brown ink-and-wash drawing on the
+// cream paper, relief shading, each state in its identity colour (toned to the paper) with a stronger
+// watercolour band along the inner side of its border, and over all of that the light stippled sea with
+// an engraved coast and the rhumb lines from the compass roses.
 import { PLACEMENTS } from '../drawings/placements.js';
+import { eraTone } from './identity.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2b2118';
 const PAPER = '#f3e9d2';
 const SEA = '#dfe4d6';
-/** Hand-colouring washes (rose, gold, green, blue, orange, violet, olive), one per colour index `c`. */
-const WASH = ['#d77f7f', '#e0b84a', '#86ad6c', '#7fa6c4', '#e0955a', '#ad86b5', '#adad5c'];
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 
 /** Rhumb lines run this far (degrees of arc) from each compass rose. */
 const RHUMB_LENGTH = 34;
+
+/** Fill opacity of most states: the brown terrain shows through the watercolour. */
+const AREA_OPACITY = 0.45;
+/** Near-white colours (all channels from 200) are filled more, so that they read as a colour, not as paper. */
+const LIGHT_AREA_OPACITY = 0.6;
+const isLight = (hex) => [1, 3, 5].every((i) => parseInt(hex.slice(i, i + 2), 16) >= 200);
 
 /**
  * The 32 rhumb lines (loxodromes) of each Blaeu-era compass rose, as GeoJSON. Property `w` is 0 for
@@ -56,25 +64,51 @@ export default {
     fills: null,
   },
   fonts: { names: 'Cormorant Garamond SemiBold', cities: 'EB Garamond Italic' },
+  // The identity colours (main.js paintAreas): `fc` the fill, `fb` the band, `fo` the opacity; peoples have none.
+  fillColour: ['get', 'fc'],
+  fillOpacity: ['get', 'fo'],
+  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
+  // why: 0.15 toward the paper keeps the colours strong, as the hand-coloured atlases were
+  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.15 }),
+  areaOpacity: (fc) => (isLight(fc) ? LIGHT_AREA_OPACITY : AREA_OPACITY),
+  // The sea again over the fills: no colour reaches into the sea.
+  seaCover: true,
   nameCase: 'upper',
   seaPattern: 'blaeu:sea',
   borderWidth: 0.6,
-  extraSources: () => ({ 'blaeu-rhumbs': { type: 'geojson', data: rhumbLines(), lineMetrics: true } }),
+  archive: terrainArchive,
+  landLayers: (ctx) => terrainRaster(ctx, {
+    // The painted world as a brown ink-and-wash drawing on the paper; it fades out before it gets coarse.
+    // why: brightness-max 0.85 and opacity 0.65 (not the spike's 1 and 0.85): the deserts were white on the cream paper
+    'raster-saturation': -0.5,
+    'raster-contrast': 0.35,
+    'raster-brightness-min': 0.2,
+    'raster-brightness-max': 0.85,
+    'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.65, 7, 0],
+  }),
+  extraSources: (ctx) => ({
+    ...terrainSources(ctx),
+    'blaeu-rhumbs': { type: 'geojson', data: rhumbLines(), lineMetrics: true },
+  }),
   extraLayers: () => [
+    // Relief in brown ink over the fills, so the hills show through the colours.
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 2, 0.35, 5, 0.5],
+      'hillshade-shadow-color': 'rgba(60, 42, 24, 0.8)',
+      'hillshade-highlight-color': 'rgba(250, 240, 215, 0.4)',
+      'hillshade-accent-color': 'rgba(60, 42, 24, 0.5)',
+    }, 2),
     {
       // MapLibre's GeoJSON tiler winds outer rings clockwise on screen, so a positive offset
       // (to the right of the ring) puts the band inside each country (checked in a render).
       id: 'blaeu-wash', type: 'line', source: 'borders-areas',
-      filter: ['all', ['==', ['get', 'k'], 'area'], ['!=', ['get', 'c'], null]],
+      filter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
       layout: { 'line-join': 'round' },
-      paint: {
-        'line-color': ['to-color', ['at', ['get', 'c'], ['literal', WASH]]],
-        'line-width': 6, 'line-offset': 3, 'line-opacity': 0.5, 'line-blur': 1.5,
-      },
+      paint: { 'line-color': ['get', 'fb'], 'line-width': 6, 'line-offset': 3, 'line-opacity': 0.75, 'line-blur': 1.5 },
     },
     {
       // Rhumb lines fade out from the rose, like the faint ruled lines of a sea chart.
-      id: 'blaeu-rhumbs', type: 'line', source: 'blaeu-rhumbs', above: 'sea',
+      id: 'blaeu-rhumbs', type: 'line', source: 'blaeu-rhumbs', above: 'sea-cover',
       paint: {
         'line-width': ['match', ['get', 'w'], 0, 0.8, 0.5],
         'line-gradient': ['interpolate', ['linear'], ['line-progress'], 0, 'rgba(43, 33, 24, 0.55)', 1, 'rgba(43, 33, 24, 0)'],
@@ -84,21 +118,21 @@ export default {
       // A hand-coloured green-blue band on the sea side of each coast (vector tile rings are
       // clockwise too, so a positive offset is inside the water polygon). Only the sea: on small
       // lakes the band is a dark smudge.
-      id: 'blaeu-coast-wash', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'blaeu-coast-wash', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#7fa39a', 'line-width': 7, 'line-offset': 3.5, 'line-opacity': 0.45, 'line-blur': 3 },
     },
     {
       // Engraved water lines that follow the coast (the plain coast outline is lost with fill-pattern).
-      id: 'blaeu-coast-ripple', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 2,
+      id: 'blaeu-coast-ripple', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 2,
       filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': INK, 'line-width': 0.4, 'line-offset': 3.5, 'line-opacity': 0.35 },
     },
     {
       // From zoom 1: a line on the zoom 0 water tile needs more vertices than one bucket segment holds.
-      id: 'blaeu-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'blaeu-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#3d3022', 'line-width': ['interpolate', ['linear'], ['zoom'], 0, 0.6, 5, 1.1] },
     },

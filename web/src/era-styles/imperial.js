@@ -1,19 +1,20 @@
 // "Imperial atlas" era style (1800-1899): Victorian and German school atlases (Stieler, Johnston,
-// Philips). Pale pastel fills per ruler with a stronger colour band inside each border, a pale
-// blue machine-ruled sea with engraved water lines along the coasts, a fine blue graticule, and
-// the railways and submarine telegraph cables open in the end year of the range.
+// Philips), as a strategy map (Plan I): the painted world in a cool engraved tone with relief
+// shading, each state in a pastel tint of its identity colour with a stronger colour band inside
+// its border, and over them a pale blue machine-ruled sea with engraved water lines along the coasts,
+// a fine blue graticule, and the railways and submarine telegraph cables open in the end year of the range.
+import { eraTone } from './identity.js';
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
 import { graticule } from './lines.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#1f2430';
 const PAPER = '#f4efe2';
 const COAST = '#2f4a5a';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
-/** Pink, yellow, green, apricot, lilac, blue, buff: the fills, one per colour index `c`. */
-const FILLS = ['#f0a8a0', '#f3d27a', '#b4d69a', '#f2b98a', '#c9b0dc', '#a9c8e8', '#dcc79a'];
-/** The same colours, stronger: the hand-coloured band inside each border. */
-const BANDS = ['#d9695c', '#d9a52c', '#6fa452', '#de8640', '#9a72bd', '#5f93c8', '#b39a5a'];
+/** The areas with an identity colour (main.js paintAreas); peoples have none. */
+const PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
 /** The end year of the range (main.js sets the `year` global state); 0 before it is set. */
 const YEAR = ['to-number', ['global-state', 'year'], 0];
 /** Lines open in the end year. */
@@ -22,7 +23,7 @@ const OPEN = ['<=', ['get', 'from'], YEAR];
 /** A water line at `offset` px on the sea side of each coast (water rings are clockwise, so + is in the water). */
 const waterLine = (n, offset, width, opacity) => ({
   // From zoom 1: a line on the zoom 0 water tile needs more vertices than one bucket segment holds.
-  id: `imperial-waterline-${n}`, type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+  id: `imperial-waterline-${n}`, type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
   filter: OCEAN,
   layout: { 'line-join': 'round' },
   paint: { 'line-color': COAST, 'line-width': width, 'line-offset': offset, 'line-opacity': opacity },
@@ -40,46 +41,73 @@ export default {
     border: '#3a3530',
     label: INK,
     labelHalo: PAPER,
-    fills: FILLS,
+    fills: null,
   },
   fonts: { names: 'Cormorant Garamond SemiBold', cities: 'EB Garamond Regular' },
+  // The identity colours (main.js paintAreas): `fc` the fill, `fb` the band, `fo` the opacity.
+  fillColour: ['get', 'fc'],
+  fillOpacity: ['get', 'fo'],
+  fillFilter: PAINTED,
+  // why: 0.3 toward the paper gives the pastel tints of the school atlases
+  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.3 }),
+  areaOpacity: () => 0.5,
+  // The sea again over the fills: no colour reaches into the sea.
+  seaCover: true,
   nameCase: 'upper',
   seaPattern: 'imperial:sea',
   borderWidth: 0.4,
-  extraSources: () => ({
+  archive: terrainArchive,
+  landLayers: (ctx) => terrainRaster(ctx, {
+    // The painted world in a cool, engraved grey; it fades out before it gets coarse.
+    'raster-saturation': -0.75,
+    'raster-contrast': 0.25,
+    'raster-brightness-min': 0.25,
+    // why: brightness-max 0.88: the deserts were white on the paper
+    'raster-brightness-max': 0.88,
+    'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.7, 7, 0],
+  }),
+  extraSources: (ctx) => ({
+    ...terrainSources(ctx),
     'imperial-graticule': { type: 'geojson', data: graticule() },
     'imperial-railways': { type: 'geojson', data: lineFeatures(RAILWAYS) },
     'imperial-cables': { type: 'geojson', data: lineFeatures(CABLES) },
   }),
   extraLayers: () => [
+    // Relief in grey-blue ink over the fills, as the hachures of the atlas plates.
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 2, 0.3, 5, 0.45],
+      'hillshade-shadow-color': 'rgba(40, 46, 58, 0.75)',
+      'hillshade-highlight-color': 'rgba(250, 246, 235, 0.4)',
+      'hillshade-accent-color': 'rgba(40, 46, 58, 0.45)',
+    }, 2),
     // Engraved water lines (waterlining): thin lines that follow each coast out to sea.
     // The outer lines fade out as the coasts get more detailed: in narrow waters they pile up.
     waterLine(3, 8, 0.4, ['interpolate', ['linear'], ['zoom'], 3, 0.18, 4.5, 0]),
     waterLine(2, 5, 0.45, ['interpolate', ['linear'], ['zoom'], 4, 0.3, 5.5, 0]),
     waterLine(1, 2.5, 0.5, ['interpolate', ['linear'], ['zoom'], 4, 0.5, 7, 0.3]),
     {
-      id: 'imperial-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'imperial-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': COAST, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.7, 5, 1.1] },
     },
     {
       // Submarine telegraph cables: fine dashed lines across the sea.
-      id: 'imperial-cables', type: 'line', source: 'imperial-cables', above: 'sea', filter: OPEN,
+      id: 'imperial-cables', type: 'line', source: 'imperial-cables', above: 'sea-cover', filter: OPEN,
       paint: { 'line-color': INK, 'line-width': 0.7, 'line-opacity': 0.6, 'line-dasharray': [4, 2.5] },
     },
     {
       // Meridians and parallels every 10 degrees, in fine blue lines over land and sea.
-      id: 'imperial-graticule', type: 'line', source: 'imperial-graticule', above: 'fills',
+      id: 'imperial-graticule', type: 'line', source: 'imperial-graticule', above: 'sea-cover',
       paint: { 'line-color': '#4f7590', 'line-width': 0.5, 'line-opacity': 0.4 },
     },
     {
       // The stronger hand-colouring along the inner side of each border, as on Stieler's maps
       // (a positive offset is inside each country; see blaeu.js).
       id: 'imperial-border-band', type: 'line', source: 'borders-areas', above: 'fills',
-      filter: ['all', ['==', ['get', 'k'], 'area'], ['!=', ['get', 'c'], null]],
+      filter: PAINTED,
       layout: { 'line-join': 'round' },
       paint: {
-        'line-color': ['to-color', ['at', ['get', 'c'], ['literal', BANDS]]],
+        'line-color': ['get', 'fb'],
         'line-width': ['interpolate', ['linear'], ['zoom'], 1, 1.6, 5, 3.2],
         'line-offset': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 5, 1.6],
         'line-opacity': 0.7,

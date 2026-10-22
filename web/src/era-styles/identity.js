@@ -624,11 +624,13 @@ function lineage(id) {
 /** Colour and colour source of a modern-table name (not disputed). */
 const modern = (key) => ({ colour: countryOf(key).colour, lineage: null, source: `country:${modernStateOf(key)}` });
 
-/** { colour, lineage, source } of an area, or null for a people. `source` names where the colour comes
+/** { colour, lineage, source } of an area, or null for a people or unclaimed land. `source` names where the colour comes
  *  from (one lineage, one modern state or one computed key): areas with one source share one colour. */
 function resolve({ name, ruler }) {
   if (isPeopleArea({ name, ruler })) return null;
   const r = ruler || null;
+  // why: unclaimed land in the border files has neither name nor ruler (`c` null): no state, no colour
+  if (!name && !r) return null;
   if (r && Object.hasOwn(RULER_LINEAGE, r)) return lineage(RULER_LINEAGE[r]);
   if (r && r !== name && modernStateOf(r)) return modern(r);
   if (Object.hasOwn(NAME_LINEAGE, name)) return lineage(NAME_LINEAGE[name]);
