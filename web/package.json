@@ -11,6 +11,7 @@
     "borders": "node scripts/borders/build.mjs",
     "cities": "node scripts/cities/build.mjs",
     "states": "node scripts/cities/states.mjs",
+    "languages": "node scripts/cities/languages.mjs",
     "provinces": "node scripts/provinces/build.mjs",
     "glyphs": "node scripts/glyphs/build.mjs"
   },

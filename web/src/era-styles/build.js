@@ -47,7 +47,8 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * Optional hooks (the today strategy map): `landLayers(ctx)` go just above `background`, below `sea`;
  * `fillColour` (an expression on the area features) and `fillOpacity` give fills on all areas in place
  * of the `palette.fills` index; `nameField`, `nameSize` and `nameSpacing` replace the country name text, size and letter spacing;
- * `namesFirst` puts the country names on top (placed before the city names and drawings).
+ * `namesFirst` puts the country names on top (placed before the city names and drawings);
+ * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era).
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
@@ -142,7 +143,8 @@ export function buildEraStyle(def, ctx) {
       paint: { 'text-color': p.ink, 'text-halo-color': p.land, 'text-halo-width': 1 },
     },
   ];
-  const placed = insertExtras(base, def.extraLayers?.(ctx) ?? []);
+  const drawn = def.drawings === false ? base.filter((l) => l.id !== 'drawings') : base;
+  const placed = insertExtras(drawn, def.extraLayers?.(ctx) ?? []);
   // With `namesFirst` the country names go on top, so they are placed before the city names and drawings.
   const layers = def.namesFirst
     ? [...placed.filter((l) => l.id !== 'country-names'), placed.find((l) => l.id === 'country-names')]

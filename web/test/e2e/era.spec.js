@@ -652,6 +652,15 @@ test('today: the marker labels show by importance, and the state list loads', as
   // From zoom 7 every importance has a label, but no state (the country names name them).
   const states = new Set(await page.evaluate(async () => (await fetch('sample/states.json')).json()));
   await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"match"'))).toBe(true);
+  // The language list loads too: below zoom 7 the `low` name leaves the languages out.
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"low"'))).toBe(true);
+  // The marker labels lie below the map names (placed after them); the circles stay on top.
+  const order = await page.evaluate(() => window.histmap.map.getStyle().layers.map((l) => l.id));
+  expect(order.indexOf('items-labels')).toBeLessThan(order.indexOf('city-labels'));
+  expect(order.indexOf('items-labels')).toBeLessThan(order.indexOf('province-names'));
+  expect(order.indexOf('items-labels')).toBeLessThan(order.indexOf('country-names'));
+  expect(order.indexOf('items-circles')).toBeGreaterThan(order.indexOf('country-names'));
+  expect(order).not.toContain('drawings'); // no drawings in the today era
   const z7 = await shown(7.5);
   expect(z7.labels.length).toBeGreaterThan(0);
   expect(z7.labels.filter((l) => states.has(l.qid))).toEqual([]);

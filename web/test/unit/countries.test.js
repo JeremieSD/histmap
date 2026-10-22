@@ -95,6 +95,21 @@ describe('country table', () => {
     expect(countryNameExpr().at(-1)).toBe('');
   });
 
+  it('gives overseas parts no map name but the colour of their state; other names of a state keep the name', () => {
+    const expr = countryNameExpr();
+    const colours = countryColourExpr();
+    const at = (e, name) => e[e.indexOf(name) + 1];
+    for (const name of ['Netherlands Antilles', 'British Overseas Territories', 'Estado Novo', 'Saint Kitts']) {
+      expect(COUNTRIES[name].parent, name).toBeTruthy();
+      expect(at(expr, name), name).toBe('');
+      expect(at(colours, name), name).toBe(countryOf(COUNTRIES[name].parent).colour);
+    }
+    expect(at(expr, 'Taliban')).toBe('Afghanistan');
+    expect(at(expr, 'Iraq')).toBe(countryOf('Republic of Iraq').local);
+    expect(at(expr, 'Puerto Rico')).toBe('Puerto Rico'); // a part with its own name keeps it
+    for (const [name, c] of Object.entries(COUNTRIES)) if (c.part) expect(c.parent, name).toBeTruthy();
+  });
+
   it('gives disputed areas no name, no hover text and the disputed colour', () => {
     for (const name of ['Russian-occupied territories', 'Mujahideen']) {
       expect(countryOf(name)).toEqual({ local: null, en: null, colour: DISPUTED_COLOUR });

@@ -124,6 +124,16 @@ async function start() {
     statesPromise = null;
     return [];
   }));
+  // The languages get no marker label below zoom 7 in a quiet look: they sit near the middle of their
+  // country and repeat its name. Decoration too, loaded like states.json.
+  let languages = []; // the QIDs of languages.json; empty until it loads
+  let languagesPromise = null;
+  const loadLanguages = () => (languagesPromise ??= getJson('languages.json').then(parseQids, () => {
+    languagesPromise = null;
+    return [];
+  }));
+  /** The QIDs without a marker label below zoom 7 in a style of `era`: the languages in a quiet look. */
+  const lowNoLabelFor = (era) => (lookOf(era).quiet ? languages : []);
   // The items that are provinces get no marker label in the today era either: the province names name them.
   let provinceQids = []; // the QIDs (numbers) of provinces.json; empty until it loads
   /** The QIDs without a marker label in a style of `era`: the states in a quiet look, and the provinces in the today era. */
@@ -163,13 +173,15 @@ async function start() {
     const era = hasEras(globe) ? eraFor(year) : null;
     // A quiet look waits for states.json too (small; a failed load gives none at once), and the today
     // era for provinces.json (its province names load with the style anyway).
-    const [{ style }, , loaded, provinces] = await Promise.all([
+    const [{ style }, , loaded, provinces, langs] = await Promise.all([
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
       era ? preloadEraImages(era, devicePixelRatio) : null,
       lookOf(era).quiet ? loadStates() : null,
       era === 'today' ? loadProvinces() : null,
+      lookOf(era).quiet ? loadLanguages() : null,
     ]);
     if (loaded?.length) states = loaded;
+    if (langs?.length) languages = langs;
     if (provinces?.length) provinceQids = qidNumbers(provinces);
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
@@ -177,8 +189,10 @@ async function start() {
       const look = lookOf(era);
       const filters = filterKey(era);
       const noLabel = noLabelFor(era);
-      const full = withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era), noLabel);
-      return { style: full, era, filters, noLabel, message: null };
+      const lowNoLabel = lowNoLabelFor(era);
+      const full = withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era), noLabel, lowNoLabel);
+      // `noLabel`: how many QIDs the marker labels leave out (syncStates sets more when a list loads later).
+      return { style: full, era, filters, noLabel: noLabel.length + lowNoLabel.length, message: null };
     } catch {
       return { style, era, filters: null, message: `Markers for ${globe.name} are not available now.` };
     }
@@ -194,7 +208,7 @@ async function start() {
   let citiesGeneration = 0;
   let provincesShown = null; // the names in the provinces source, joined
   let provincesGeneration = 0;
-  let noLabelShown = 0; // how many QIDs the marker labels of the style on the map leave out (states, provinces)
+  let noLabelShown = 0; // how many QIDs the marker labels of the style on the map leave out (states, provinces, languages)
   let statesGeneration = 0;
   let preloadToken = 0;
   /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
@@ -213,9 +227,9 @@ async function start() {
     map.once('idle', () => idle(step)); // the style on the map comes first
   }
 
-  /** Call after each setStyle: the border and drawing sources are empty again. `noLabel`: the QIDs
-   *  without a marker label in the style (composeStyle). */
-  function styleChanged(era, style, noLabel = []) {
+  /** Call after each setStyle: the border and drawing sources are empty again. `noLabel`: how many
+   *  QIDs the marker labels of the style leave out (composeStyle). */
+  function styleChanged(era, style, noLabel = 0) {
     shownEra = era;
     if (era) preloadNeighbours(era);
     else preloadToken++; // no chain continues on a globe without eras
@@ -232,7 +246,7 @@ async function start() {
     citiesGeneration++; // drop a city update that waits for the old style
     provincesShown = null;
     provincesGeneration++; // drop a province update that waits for the old style
-    noLabelShown = noLabel.length;
+    noLabelShown = noLabel;
     statesGeneration++; // drop a label update that waits for the old style
   }
 
@@ -462,19 +476,24 @@ async function start() {
     const my = ++statesGeneration;
     const look = lookOf(shownEra);
     if (!shownEra || !look.quiet) return;
-    const [loaded, provinces] = await Promise.all([loadStates(), shownEra === 'today' ? loadProvinces() : null]);
+    const [loaded, provinces, langs] = await Promise.all([
+      loadStates(), shownEra === 'today' ? loadProvinces() : null, loadLanguages(),
+    ]);
     if (my !== statesGeneration) return;
     if (loaded.length) states = loaded;
     if (provinces?.length) provinceQids = qidNumbers(provinces);
+    if (langs.length) languages = langs;
     const noLabel = noLabelFor(shownEra);
-    if (noLabel.length <= noLabelShown) return; // the lists only grow: nothing new to leave out
+    const lowNoLabel = lowNoLabelFor(shownEra);
+    const count = noLabel.length + lowNoLabel.length;
+    if (count <= noLabelShown) return; // the lists only grow: nothing new to leave out
     while (my === statesGeneration && !map.getLayer(LABEL_LAYER)) {
       if (map.isStyleLoaded() && !map.getSource(SOURCE_ID)) return; // a style without markers
       await new Promise((r) => map.once('styledata', r));
     }
     if (my !== statesGeneration) return;
-    map.setLayoutProperty(LABEL_LAYER, 'text-field', labelText(look, noLabel));
-    noLabelShown = noLabel.length;
+    map.setLayoutProperty(LABEL_LAYER, 'text-field', labelText(look, noLabel, lowNoLabel));
+    noLabelShown = count;
   }
 
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).
@@ -626,7 +645,10 @@ async function start() {
     }, () => {});
     loadCities();
     if (eraFor(state.to) === 'today') loadProvinces();
-    if (lookOf(eraFor(state.to)).quiet) loadStates();
+    if (lookOf(eraFor(state.to)).quiet) {
+      loadStates();
+      loadLanguages();
+    }
   }
   await showGlobe(state.globe);
 }

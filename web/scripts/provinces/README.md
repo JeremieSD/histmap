@@ -25,7 +25,8 @@ Outputs:
   the label point (pole of inaccessibility of the province's largest polygon; for a province of several
   Natural Earth units, of their union), `area` km² (all polygons), `en` the English name for the
   hover text (`englishName`: the English label, else the "mul" label, without generic words, but whole
-  when what is left is an adjective: "Silesian Voivodeship", "Jewish Autonomous Oblast"; first the
+  when what is left is an adjective: "Silesian Voivodeship", "Jewish Autonomous Oblast", or only direction
+  words that end in an adjective: "Southern Province", "North Western Province"; first the
   `CURATED_EN` of the curated table: "Flanders", "Wallonia", "Brussels"), `names` merged year ranges from
   2000 (`to: null` = open end). A province with no name in any year is left out.
 - `provinces-lines.json` = a FeatureCollection with one MultiLineString per country (`c` = Natural Earth
@@ -139,8 +140,11 @@ For each snapshot year from 2000 (and where the curated table changes):
    (a) a later label of the same language that is not one (a nominative native label: "Uusimaa");
    (b) for a genitive, the capital city's (P36) name in the same language when the stems match
    ("Stockholms lan" → "Stockholm", "Vilniaus apskritis" → "Vilnius", "Qarku i Elbasanit" → "Elbasani");
+   (b2) for a Swedish genitive, the name without its -s ("Norrbottens lan" → "Norrbotten", "Vastra
+   Gotalands lan" → "Vastra Gotaland"; `GENITIVE_ENDING`; Task 8 fix round 1: these 14 län kept their
+   full label before, because their capitals have other names);
    (c) else the full label with its generic word ("Moskovskaya oblast", "Lvivska oblast", "Minskaya
-   voblasts", "Vastra Gotalands lan"; the Greek regions are in the curated table). Adjectives never
+   voblasts"; the Greek regions are in the curated table). Adjectives never
    take the capital: an oblast and its capital city are different places. The check runs only when a generic word was dropped.
 6. Else no name (`null`).
 
@@ -151,7 +155,7 @@ the provinces that need a curated name: 684 before Task 5 (`curated/needed.json`
 48, Japan 47, Afghanistan 32, Iran 31, Egypt 27, …; South Lebanon and Nabatieh, null in 2006–2013, where
 the border data has no Lebanese control), 0 with the curated table. 2026-10-22 (Task 8; as the build
 prints them, curated names not counted): label as is 1,362; generic word dropped 1,082; (a) 19, (b)
-12, (c) 99.
+12, (b2) 14, (c) 85.
 
 Generic words (`GENERIC_WORDS` in `lib.mjs`, with tests) are dropped at the start or the end of a name,
 with a connector after or before them ("Region de Murcia" → "Murcia", "Mkoa wa Dodoma" → "Dodoma");

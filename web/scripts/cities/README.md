@@ -50,6 +50,24 @@ Venice, Hamburg or Singapore keep their marker label. Wikidata Query Service req
 tried once more after a 429 or 5xx answer (after `Retry-After`, else 10 s).
 2026-10-22: 2,221 candidates, 1,914 states (13.7 KB); sample 711 (5.0 KB).
 
+## Languages (`languages.mjs`)
+
+```
+npm run languages -- --out public/data                            # full set (ignored by git)
+npm run languages -- --out public/sample --bbox -12,34,42,62      # sample (in git)
+```
+
+Step 4 of the data build order in `../../README.md`, with the states (it reads no other output).
+
+`languages.json` = the QIDs (numbers) of the Earth marker items that are languages (P31 within language
+Q34770 and its subclasses): below zoom 7 the today era shows their markers without a label, since a
+language marker sits near the middle of its country and repeats its name ("Romanian", "Serbian"). Built
+like `states.json`: one Wikidata Query Service query gives the about 16,000 subclasses of Q34770, then
+queries of 400 classes each give their instances with coordinates (one query is too long for a request
+URL; kept in `<cache>/languages-candidates.json`, delete it to ask again); a candidate is kept when it is
+in `items.parquet` and its P31 passes `createClassTest` for Q34770 (10 steps).
+2026-10-22: 879 candidates, 713 languages (4.8 KB); sample 130 (0.8 KB).
+
 ## Sources
 
 - **Items:** `items.parquet` from the Rust builder (`builder/`, WSL `~/histmap-data/items.parquet`).

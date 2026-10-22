@@ -129,15 +129,26 @@ function stripWords(name) {
 
 const capitalise = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 
+/** Direction words of English province names; a name of these only that ends in an adjective
+ *  ("Southern", "North Western", "Central") keeps its generic word: "Southern Province". */
+const DIRECTION_WORDS = new Set([
+  'north', 'south', 'east', 'west', 'northern', 'southern', 'eastern', 'western', 'central',
+  'northeastern', 'northwestern', 'southeastern', 'southwestern',
+]);
+const isDirectionAdjective = (words) => words.every((w) => DIRECTION_WORDS.has(w.toLowerCase()))
+  && /(ern|central)$/i.test(words.at(-1));
+
 /** The English name of the hover text from a plain-letter English label: without generic words, unless
  *  what is left is an adjective ("Silesian Voivodeship", "South Bohemian Region", "Jewish Autonomous
- *  Oblast" stay whole: "Silesian" alone is not a name). An adjective ends in -ish, or in -ian with at
- *  least 7 letters (not the pinyin of "Fujian Province"). Null for no label. */
+ *  Oblast" stay whole: "Silesian" alone is not a name) or only direction words ending in an adjective
+ *  ("Southern Province", "North Western Province"). An adjective ends in -ish, or in -ian with at least
+ *  7 letters (not the pinyin of "Fujian Province"). Null for no label. */
 export function englishName(label) {
   if (!label) return null;
   const { text, removed } = stripWords(label);
-  const last = text.split(/[\s-]/).at(-1);
-  const adjective = /ish$/i.test(last) || (/ian$/i.test(last) && last.length >= 7);
+  const words = text.split(/[\s-]+/).filter(Boolean);
+  const last = words.at(-1) ?? '';
+  const adjective = /ish$/i.test(last) || (/ian$/i.test(last) && last.length >= 7) || isDirectionAdjective(words);
   return removed && adjective ? capitalise(label.trim()) : text || null;
 }
 
@@ -210,6 +221,18 @@ export function isOblique(text, code) {
   return Boolean(list && endsWithAny(text.split(' ').at(-1), list));
 }
 
+/** Languages whose genitive is the nominative plus an ending, so the nominative is the name without it
+ *  (Swedish: "Norrbottens lan" → "Norrbotten", "Vastra Gotalands lan" → "Vastra Gotaland"). */
+const GENITIVE_ENDING = { sv: 's' };
+
+/** The nominative of a genitive name in a GENITIVE_ENDING language (the ending of its last word
+ *  dropped); else null. */
+function nominativeBySuffix(text, code) {
+  const ending = GENITIVE_ENDING[code];
+  if (!ending || !text.toLowerCase().endsWith(ending) || text.length - ending.length < 3) return null;
+  return text.slice(0, -ending.length);
+}
+
 /** The nominative of a one-word genitive region name from its capital city (P36): the capital's name in
  *  the same language when it starts with the name's stem ("Vilniaus" → "Vilnius", "Stockholms" →
  *  "Stockholm", "Elbasanit" → "Elbasan"); else null. */
@@ -251,8 +274,8 @@ function tally(ctx, key, entity) {
  *   then the native labels; the first that is accepted gives the name.
  * - An adjective or genitive left after dropping the generic word (`isOblique`) is not used alone: a
  *   later label of the same language that is not one wins (a nominative native label); else, for a
- *   genitive, the capital city's name when the stems match ("Vilnius"); else the full label with its
- *   generic word ("Moskovskaya oblast").
+ *   genitive, the capital city's name when the stems match ("Vilnius"); else, in Swedish, the name
+ *   without its genitive -s ("Norrbotten"); else the full label with its generic word ("Moskovskaya oblast").
  */
 export function localName(entity, stateQid, ctx) {
   if (!entity || !stateQid) return null;
@@ -288,8 +311,9 @@ export function localName(entity, stateQid, ctx) {
     }
     if (oblique) {
       const capital = GENITIVE[code] ? capitalNominative(entity, oblique.text, code, ctx) : null;
-      tally(ctx, capital ? 'oblique (b): capital city' : 'oblique (c): full label', entity);
-      return capital ?? oblique.full;
+      const plainGenitive = capital ? null : nominativeBySuffix(oblique.text, code);
+      tally(ctx, capital ? 'oblique (b): capital city' : plainGenitive ? 'oblique (b2): genitive ending dropped' : 'oblique (c): full label', entity);
+      return capital ?? plainGenitive ?? oblique.full;
     }
   }
   tally(ctx, 'null: no accepted label', entity);

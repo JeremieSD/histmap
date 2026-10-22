@@ -327,8 +327,10 @@ describe('fix round 1: name rules', () => {
     expect(name({ lv: 'Rīgas reģions' }, 'S-lv', { P36: ['C-riga'] })).toBe('Riga');
     expect(name({ el: 'Επαρχία Λευκωσίας' }, 'S-el', { P36: ['C-lefkosia'] })).toBe('Lefkosia');
     expect(name({ sq: 'Qarku i Elbasanit' }, 'S-sq', { P36: ['C-elbasan'] })).toBe('Elbasan');
+    // (b2) Swedish: the name without its genitive -s (fix round 1 of Task 8)
+    expect(name({ sv: 'Västra Götalands län' }, 'S-sv', { P36: ['C-goteborg'] })).toBe('Vastra Gotaland');
+    expect(name({ sv: 'Norrbottens län' }, 'S-sv', { P36: ['C-goteborg'] })).toBe('Norrbotten');
     // (c) else the full label
-    expect(name({ sv: 'Västra Götalands län' }, 'S-sv', { P36: ['C-goteborg'] })).toBe('Vastra Gotalands lan');
     expect(name({ el: 'Περιφέρεια Αττικής' }, 'S-el', { P36: ['C-athina'] })).toBe('Perifereia Attikis');
     // A name that only ends like a genitive but had no generic word stays.
     expect(name({ sv: 'Västernorrlands' }, 'S-sv')).toBe('Vasternorrlands');
@@ -619,6 +621,14 @@ describe('Task 8: name polish', () => {
     expect(englishName('Bolu Province')).toBe('Bolu');
     expect(englishName('Bavaria')).toBe('Bavaria');
     expect(englishName('')).toBe(null);
+    // Direction words only, ending in an adjective: the generic word stays (fix round 1 of Task 8)
+    expect(englishName('Southern Province')).toBe('Southern Province');
+    expect(englishName('North-Western Province')).toBe('North-Western Province');
+    expect(englishName('Central Province')).toBe('Central Province');
+    expect(englishName('Southern District')).toBe('Southern District');
+    expect(englishName('North East Community Development Council')).toBe('North East');
+    expect(englishName('Eastern Cape')).toBe('Eastern Cape');
+    expect(englishName('Upper East Region')).toBe('Upper East');
   });
 
   it('has no bare adjective as an English name in the sample', () => {

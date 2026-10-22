@@ -64,7 +64,7 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
       expect(s.sources['borders-areas']).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, maxzoom: 8 });
       if (def.palette.fills) expect(s.layers.find((l) => l.id === 'fills').source).toBe('borders-areas');
     }
-    const kept = ORDER.filter((l) => l !== 'fills' || def.palette.fills || def.fillColour);
+    const kept = ORDER.filter((l) => (l !== 'fills' || def.palette.fills || def.fillColour) && (l !== 'drawings' || def.drawings !== false));
     const expected = def.namesFirst ? [...kept.filter((l) => l !== 'country-names'), 'country-names'] : kept;
     const found = ids.filter((l) => ORDER.includes(l));
     expect(found).toEqual(expected);
@@ -128,6 +128,10 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('draws the drawings by rank, without overlap, rank 2 from zoom 2 and rank 3 from zoom 4', () => {
     const d = s.layers.find((l) => l.id === 'drawings');
+    if (def.drawings === false) {
+      expect(d).toBeUndefined(); // the today era has no drawings (fix round 1 of Plan H task 8)
+      return;
+    }
     expect(d.layout['icon-image']).toEqual(['get', 'icon']);
     expect(d.layout['icon-allow-overlap']).toBe(false);
     expect(d.layout['symbol-sort-key']).toEqual(['get', 'sort']);
@@ -209,7 +213,7 @@ describe('marker look default', () => {
   });
 
   it('is quiet (map first, markers second) only in the today era', () => {
-    expect(ERA_DEFS.today.look).toEqual({ ...DARK_LOOK, quiet: true });
+    expect(ERA_DEFS.today.look).toEqual({ ...DARK_LOOK, quiet: true, labelsBelow: 'city-labels' });
     for (const def of DEFS.filter((d) => d.id !== 'today')) expect(def.look.quiet, def.id).toBeUndefined();
   });
 });

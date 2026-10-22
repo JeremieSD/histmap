@@ -6,6 +6,10 @@
 // Colours: famous associations (flag, national team, strategy-game convention) win; when two touching
 // states are too close (CIEDE2000 below MIN_NEIGHBOUR_DELTA_E, checked in test/unit/countries.test.js
 // on the 2024 neighbours), the less famous one moves, and its comment says so.
+// A `part` entry (with `parent`) is an overseas part or exclave of its parent: it takes the parent's
+// colour, but no name on the map (the parent's name would show far from the state, "Nederland" on the
+// coast of Venezuela); other `parent` entries are other names of the whole state (Iraq, Taliban) and
+// keep their name.
 // A `disputed` entry is an area whose source name does not identify one state: it gets no name on the
 // map and no hover text, and the muted DISPUTED_COLOUR; the neighbour check leaves it out.
 
@@ -16,19 +20,19 @@ export const MIN_NEIGHBOUR_DELTA_E = 12;
 /** Colour of a disputed area: a muted grey that reads as contested ground. */
 export const DISPUTED_COLOUR = '#9a9690';
 
-/** @type {Record<string, { local?: string, en?: string, colour?: string, parent?: string, disputed?: boolean }>} */
+/** @type {Record<string, { local?: string, en?: string, colour?: string, parent?: string, part?: boolean, disputed?: boolean }>} */
 export const COUNTRIES = {
   // Europe
   France: { local: 'France', en: 'France', colour: '#2a5db0' }, // why: bleu de France, Les Bleus, strategy-game blue
   'United Kingdom': { local: 'United Kingdom', en: 'United Kingdom', colour: '#c8102e' }, // why: British red (redcoats, strategy-game red)
-  'British Overseas Territories': { parent: 'United Kingdom' },
+  'British Overseas Territories': { parent: 'United Kingdom', part: true },
   'Commonwealth of Nations': { parent: 'United Kingdom' }, // ruler of the overseas territories
   'Turks and Caicos Islands': { local: 'Turks and Caicos', en: 'Turks and Caicos', parent: 'United Kingdom' },
   Anguilla: { local: 'Anguilla', en: 'Anguilla', parent: 'United Kingdom' },
   Montserrat: { local: 'Montserrat', en: 'Montserrat', parent: 'United Kingdom' },
   'Éire': { local: 'Eire', en: 'Ireland', colour: '#169b62' }, // why: Irish green
   Netherlands: { local: 'Nederland', en: 'Netherlands', colour: '#f47b20' }, // why: Oranje
-  'Netherlands Antilles': { parent: 'Netherlands' }, // small islands; the names and colour of the Netherlands
+  'Netherlands Antilles': { parent: 'Netherlands', part: true }, // small islands; the colour of the Netherlands
   'Kingdom of Belgium': { local: 'Belgique', en: 'Belgium', colour: '#e30613' }, // why: Red Devils
   Luxembourg: { local: 'Letzebuerg', en: 'Luxembourg', colour: '#6cb4e4' }, // why: flag light blue
   'Federated Republic of Germany': { local: 'Deutschland', en: 'Germany', colour: '#5d6670' }, // why: Prussian grey, black of the flag and the team shirt trim
@@ -166,7 +170,7 @@ export const COUNTRIES = {
   'Commonwealth of Dominica': { local: 'Dominica', en: 'Dominica', colour: '#006b3f' }, // why: flag green
   'Saint Lucia': { local: 'Saint Lucia', en: 'Saint Lucia', colour: '#65cfff' }, // why: flag blue
   'Saint Vincent': { local: 'Saint Vincent', en: 'Saint Vincent', colour: '#009e60' }, // why: flag green
-  'Saint Kitts': { parent: 'Saint Kitts and Nevis' },
+  'Saint Kitts': { parent: 'Saint Kitts and Nevis', part: true },
   'Saint Kitts and Nevis': { local: 'Saint Kitts and Nevis', en: 'Saint Kitts and Nevis', colour: '#009e49' }, // why: flag green
   Grenada: { local: 'Grenada', en: 'Grenada', colour: '#ce1126' }, // why: flag red
   Guadeloupe: { local: 'Guadeloupe', en: 'Guadeloupe', parent: 'France' },
@@ -216,7 +220,7 @@ export const COUNTRIES = {
   Gabon: { local: 'Gabon', en: 'Gabon', colour: '#3a75c4' }, // why: flag blue
   'Equatorial Guinea': { local: 'Guinea Ecuatorial', en: 'Equatorial Guinea', colour: '#3e9a00' }, // why: flag green (red is Cameroon's, blue is Gabon's)
   "People's Republic of Angola": { local: 'Angola', en: 'Angola', colour: '#cc092f' }, // why: flag red
-  'Estado Novo': { parent: "People's Republic of Angola" }, // Cabinda, part of Angola
+  'Estado Novo': { parent: "People's Republic of Angola", part: true }, // Cabinda, part of Angola
   Zambia: { local: 'Zambia', en: 'Zambia', colour: '#198a00' }, // why: flag green
   Malawi: { local: 'Malawi', en: 'Malawi', colour: '#ce1126' }, // why: flag red
   Mozambique: { local: 'Mocambique', en: 'Mozambique', colour: '#fce100' }, // why: flag yellow
@@ -301,10 +305,10 @@ export function nameHoverText(layer, props) {
   return null;
 }
 
-/** MapLibre `match` on the feature's `name` from each table name to `pick(countryOf(name))`. */
+/** MapLibre `match` on the feature's `name` from each table name to `pick(countryOf(name), name)`. */
 function matchExpr(pick, fallback) {
   const expr = ['match', ['get', 'name']];
-  for (const name of Object.keys(COUNTRIES)) expr.push(name, pick(countryOf(name)));
+  for (const name of Object.keys(COUNTRIES)) expr.push(name, pick(countryOf(name), name));
   expr.push(fallback);
   return expr;
 }
@@ -312,9 +316,10 @@ function matchExpr(pick, fallback) {
 /** Fill colour of a border area by its `name`. */
 export const countryColourExpr = () => matchExpr((c) => c.colour, DEFAULT_COLOUR);
 
-/** Map name (local) of a border feature by its `name`. Disputed areas and names not in the table show
- *  nothing (empty string): an expression cannot strip accents, so a raw source name never shows. */
-export const countryNameExpr = () => matchExpr((c) => c.local ?? '', '');
+/** Map name (local) of a border feature by its `name`. Disputed areas, overseas parts (`part`) and names
+ *  not in the table show nothing (empty string): an expression cannot strip accents, so a raw source name
+ *  never shows. */
+export const countryNameExpr = () => matchExpr((c, name) => (COUNTRIES[name].part ? '' : c.local ?? ''), '');
 
 // Colour difference: sRGB hex -> CIE Lab (D65) -> CIEDE2000 (Sharma, Wu & Dalal 2005).
 function hexToLab(hex) {

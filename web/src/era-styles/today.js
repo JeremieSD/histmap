@@ -109,6 +109,8 @@ export default {
   nameSize: NAME_SIZE,
   nameSpacing: 0.2,
   namesFirst: true,
+  // No drawings: the gilt line art of the old today style does not fit the painted map.
+  drawings: false,
   fillColour: countryColourExpr(),
   fillOpacity: fillOpacityExpr(),
   seaPattern: null,
@@ -212,6 +214,8 @@ export default {
       },
     },
   ],
-  // The quiet marker look: the map reads first at low zoom ("map first, markers second").
-  look: { ...DARK_LOOK, quiet: true },
+  // The quiet marker look: the map reads first at low zoom ("map first, markers second"). The marker
+  // labels go below the city, province and country names, so those names are placed first; the marker
+  // circles stay on top.
+  look: { ...DARK_LOOK, quiet: true, labelsBelow: 'city-labels' },
 };

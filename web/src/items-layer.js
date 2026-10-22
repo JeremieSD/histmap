@@ -50,18 +50,27 @@ const QUIET_LABEL_SIZE = ['interpolate', ['linear'], ['zoom'], 5, 9.5, 7, 11];
 
 const MARKER_NAME = ['coalesce', ['get', 'label'], ['get', 'title']];
 
+/** Quiet look: the items of the `lowNoLabel` list (languages) get a label only from this zoom. */
+export const QUIET_LOW_UNTIL = 7;
+
 /**
  * The marker label text of `look`. Plain look: the label, else the title. Quiet look: empty (no label)
- * below the importance of QUIET_LABELS_FROM for the zoom, and for the items whose QID (a number) is in
- * `noLabel` (states and former states); their markers stay. The zoom step is the result of a `let`,
- * so the name expression is written once.
+ * below the importance of QUIET_LABELS_FROM for the zoom, for the items whose QID (a number) is in
+ * `noLabel` (states, former states, provinces), and below zoom QUIET_LOW_UNTIL for the items in
+ * `lowNoLabel` (languages: the country names name them at low zoom); their markers stay. The zoom step
+ * is the result of a `let`, so the name expression is written once.
  */
-export function labelText(look, noLabel = []) {
+export function labelText(look, noLabel = [], lowNoLabel = []) {
   if (!look.quiet) return MARKER_NAME;
   const name = noLabel.length ? ['match', ['get', 'qid'], noLabel, '', MARKER_NAME] : MARKER_NAME;
-  const from = (min) => (min > 0 ? ['case', ['>=', ['get', 'i'], min], ['var', 'name'], ''] : ['var', 'name']);
-  const [[, first], ...rest] = QUIET_LABELS_FROM;
-  return ['let', 'name', name, ['step', ['zoom'], from(first), ...rest.flatMap(([z, min]) => [z, from(min)])]];
+  // Below QUIET_LOW_UNTIL the `low` name (without the lowNoLabel items) is used, when there is a list.
+  const low = lowNoLabel.length > 0;
+  const nameAt = (z) => ['var', low && z < QUIET_LOW_UNTIL ? 'low' : 'name'];
+  const from = (min, z) => (min > 0 ? ['case', ['>=', ['get', 'i'], min], nameAt(z), ''] : nameAt(z));
+  const [[firstZoom, first], ...rest] = QUIET_LABELS_FROM;
+  const step = ['step', ['zoom'], from(first, firstZoom), ...rest.flatMap(([z, min]) => [z, from(min, z)])];
+  const body = low ? ['let', 'low', ['match', ['get', 'qid'], lowNoLabel, '', ['var', 'name']], step] : step;
+  return ['let', 'name', name, body];
 }
 
 /** The QIDs (whole numbers, each once) of a loaded QID list such as `states.json`; anything that is not a list gives none. */
@@ -71,10 +80,12 @@ export function parseQids(json) {
 
 /**
  * `style` plus the marker source and layers on top; `look` sets the stroke and label colours (and `ring`,
- * default gilt; `quiet`: the quiet look, see QUIET_MARKERS); `labelFilter` (default `filter`) is the
- * filter of the marker labels; `noLabel` (quiet look only): the QIDs of the items that get no label.
+ * default gilt; `quiet`: the quiet look, see QUIET_MARKERS; `labelsBelow`: the id of a style layer that
+ * the marker labels go just below, so the map names above it are placed first); `labelFilter` (default
+ * `filter`) is the filter of the marker labels; `noLabel` and `lowNoLabel` (quiet look only): the QIDs of
+ * the items that get no label, and no label below zoom QUIET_LOW_UNTIL (see labelText).
  */
-export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, labelFilter = filter, noLabel = []) {
+export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, labelFilter = filter, noLabel = [], lowNoLabel = []) {
   const circles = {
     id: CIRCLE_LAYER,
     type: 'circle',
@@ -100,7 +111,7 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, l
     minzoom: 5,
     filter: labelFilter,
     layout: {
-      'text-field': labelText(look, noLabel),
+      'text-field': labelText(look, noLabel, lowNoLabel),
       'text-font': ['Noto Sans Italic'],
       'text-size': 11,
       'text-offset': [0, 1],
@@ -136,6 +147,12 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, l
       [SOURCE_ID]: { type: 'vector', url: `pmtiles://${pmtilesUrl}` },
       [SELECTED_SOURCE]: { type: 'geojson', data: NO_SELECTION },
     },
-    layers: [...style.layers, circles, ring, labels],
+    layers: placeLabels([...style.layers, circles, ring], labels, look.labelsBelow),
   };
+}
+
+/** `layers` with `labels` at the end, or just below the layer `below` when the style has it. */
+function placeLabels(layers, labels, below) {
+  const at = below ? layers.findIndex((l) => l.id === below) : -1;
+  return at < 0 ? [...layers, labels] : [...layers.slice(0, at), labels, ...layers.slice(at)];
 }

@@ -42,7 +42,7 @@ MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
 ## Map data of the era styles
 
 The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots, city names,
-province names and lines, the state list and the terrain raster. The full set goes to `public/data/`
+province names and lines, the state and language lists and the terrain raster. The full set goes to `public/data/`
 (ignored by git); the sample in `public/sample/` is in git. Each step reads the output of the steps
 before it, so build them in this order (details and options in each script's README):
 
@@ -54,8 +54,10 @@ npm run borders -- --out public/data --cache ../../histmap-borders-cache
 npm run cities -- --out public/data
 # 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)
 npm run provinces -- --out public/data
-# 4. States: the items without a marker label in the today era; reads the cities (scripts/cities/README.md)
+# 4. States and languages: the items without a marker label in the today era; the states read the
+#    cities (scripts/cities/README.md)
 npm run states -- --out public/data
+npm run languages -- --out public/data
 # 5. Terrain: the painted world raster of the today era, in WSL (scripts/terrain/README.md)
 wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/build.sh'
 ```

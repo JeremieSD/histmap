@@ -263,6 +263,34 @@ describe('quiet marker look (map first, markers second)', () => {
     expect(at(l, 'paint', 'text-opacity', 7)).toBe(1);
   });
 
+  it('gives no label below zoom 7 to the low list (languages); from zoom 7 they have one', () => {
+    const s2 = withItems(fallbackStyle(), 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 1], QUIET, ['==', ['get', 'g'], 1], [159], [7913]);
+    expect(validateStyleMin(s2)).toEqual([]);
+    const l = layer(s2, LABEL_LAYER);
+    const text = (zoom, qid) => String(at(l, 'layout', 'text-field', zoom, { i: 300, qid, title: 'T' }));
+    expect(text(5, 7913)).toBe('');
+    expect(text(6.5, 7913)).toBe('');
+    expect(text(7, 7913)).toBe('T');
+    expect(text(5, 1)).toBe('T');
+    expect(text(5, 159)).toBe('');
+    expect(text(9, 159)).toBe('');
+    expect(labelText(QUIET, [159], [7913])).toEqual(l.layout['text-field']);
+    // Without a low list the expression is as before.
+    expect(labelText(QUIET, [7, 159], [])).toEqual(labelText(QUIET, [7, 159]));
+  });
+
+  it('puts the labels just below the layer of `labelsBelow`; the circles stay on top', () => {
+    const base = fallbackStyle();
+    const below = base.layers[1].id;
+    const s2 = withItems(base, 'http://x/e.pmtiles', GROUPS, ['==', 1, 1], { ...QUIET, labelsBelow: below });
+    const ids = s2.layers.map((l) => l.id);
+    expect(ids.indexOf(LABEL_LAYER)).toBe(ids.indexOf(below) - 1);
+    expect(ids.at(-2)).toBe(CIRCLE_LAYER);
+    // A missing layer puts them on top, as without the option.
+    const s3 = withItems(base, 'http://x/e.pmtiles', GROUPS, ['==', 1, 1], { ...QUIET, labelsBelow: 'no-such-layer' });
+    expect(s3.layers.at(-1).id).toBe(LABEL_LAYER);
+  });
+
   it('labelText matches the label layer of the style', () => {
     expect(labelText(QUIET, [7, 159])).toEqual(layer(quiet, LABEL_LAYER).layout['text-field']);
   });

@@ -1,4 +1,6 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { selectLanguages } from '../../scripts/cities/languages.mjs';
 import { instancesQuery, parseSparqlQids, selectStates, sparql, subclassesQuery } from '../../scripts/cities/states.mjs';
 
 /** A fake Wikidata client over `db` (qid → { P31, P279 }). */
@@ -39,6 +41,30 @@ describe('selectStates', () => {
     const items = [row(490), row(656), row(159)];
     const got = await selectStates({ items, candidates: ['Q490', 'Q656', 'Q159'], wikidata: fakeWikidata(DB), cities: ['Q656'] });
     expect(got).toEqual([159]);
+  });
+});
+
+describe('selectLanguages', () => {
+  const LANG = {
+    Q7913: { P31: ['Q1288568'] }, // Romanian: modern language → language
+    Q1288568: { P279: ['Q34770'] },
+    Q9299: { P31: ['Q34770'] }, // Serbian: language
+    Q90: { P31: ['Q515'] }, // Paris: not a language (the query was wrong about it)
+    Q2: { P31: ['Q34770'] }, // a language that is not in the marker data
+  };
+
+  it('keeps the candidates in the marker data that pass the class test for language, as sorted numbers', async () => {
+    const items = [row(9299), row(7913), row(90), row(5), row(7913, { globe: 405 })];
+    const got = await selectLanguages({ items, candidates: ['Q7913', 'Q9299', 'Q90', 'Q2'], wikidata: fakeWikidata(LANG) });
+    expect(got).toEqual([7913, 9299]);
+    expect(await selectLanguages({ items, candidates: ['Q9299'], wikidata: fakeWikidata(LANG), bbox: [20, 0, 30, 10] })).toEqual([]);
+  });
+
+  it('has a small list in the sample', () => {
+    const json = JSON.parse(readFileSync(new URL('../../public/sample/languages.json', import.meta.url), 'utf8'));
+    expect(json.length).toBeGreaterThan(50);
+    expect(json.every(Number.isInteger)).toBe(true);
+    expect(json).toContain(7913); // Romanian
   });
 });
 
