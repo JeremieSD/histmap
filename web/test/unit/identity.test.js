@@ -1,19 +1,25 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { MIN_NEIGHBOUR_DELTA_E, countryOf, deltaE2000 } from '../../src/era-styles/countries.js';
+import { COUNTRIES, MIN_NEIGHBOUR_DELTA_E, countryOf, deltaE2000 } from '../../src/era-styles/countries.js';
 import {
   ACCEPTED_CLOSE,
   COMPUTED,
   LINEAGES,
+  LINEAGE_NAMES,
   NAME_LINEAGE,
   RULER_LINEAGE,
   computedColour,
+  eraTone,
   fnv1a,
   identityOf,
   identitySourceOf,
   isPeople,
   isPeopleArea,
+  lineageColour,
+  mixHex,
+  paintAreas,
 } from '../../src/era-styles/identity.js';
+import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { NOT_PEOPLES, PEOPLES, PEOPLE_PATTERN } from '../../src/era-styles/peoples.js';
 import { touchingByKey } from '../../scripts/colours/repair.mjs';
 
@@ -55,10 +61,15 @@ describe('identity colours', () => {
   });
 
   it('takes the ruler first: its modern colour wins over the name lineage and the name entry', () => {
-    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Spain' })).toEqual({ colour: countryOf('Kingdom of Spain').colour, lineage: null });
-    expect(identityOf({ name: 'Malawi', ruler: 'United Kingdom' })).toEqual({ colour: countryOf('United Kingdom').colour, lineage: null });
-    expect(identityOf({ name: 'Gabon', ruler: 'Gabon' }).colour).toBe(countryOf('Gabon').colour);
-    expect(identityOf({ name: 'Gabon', ruler: 'Mujahideen' }).colour).toBe(countryOf('Gabon').colour); // disputed ruler
+    // A ruler with a modern entry but no lineage: its modern colour.
+    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Morocco' }).colour).toBe(countryOf('France').colour); // not a modern key
+    expect(identityOf({ name: 'Zzz', ruler: 'Republic of Kenya' })).toEqual({ colour: countryOf('Republic of Kenya').colour, lineage: null });
+    expect(identityOf({ name: 'Malawi', ruler: 'Republic of Kenya' })).toEqual({ colour: countryOf('Republic of Kenya').colour, lineage: null });
+    // A ruler lineage wins over the name lineage.
+    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Spain' })).toEqual({ colour: countryOf('Kingdom of Spain').colour, lineage: 'spain' });
+    expect(identityOf({ name: 'Malawi', ruler: 'United Kingdom' })).toEqual({ colour: countryOf('United Kingdom').colour, lineage: 'england' });
+    expect(identityOf({ name: 'Republic of Kenya', ruler: 'Republic of Kenya' }).colour).toBe(countryOf('Republic of Kenya').colour);
+    expect(identityOf({ name: 'Republic of Kenya', ruler: 'Mujahideen' }).colour).toBe(countryOf('Republic of Kenya').colour); // disputed ruler
     expect(identityOf({ name: 'Malawi', ruler: 'Malawi' })).toEqual({ colour: LINEAGES.malawi.colour, lineage: 'malawi' });
   });
 
@@ -108,7 +119,8 @@ describe('identity colours', () => {
   it('colours a people area whose ruler is a state (a colony), but not one whose ruler is a people', () => {
     // A people under a state ruler is that state's land.
     expect(isPeopleArea({ name: 'Slavs', ruler: 'Eastern Roman Empire' })).toBe(false);
-    expect(identityOf({ name: 'Slavs', ruler: 'Eastern Roman Empire' }).colour).toBe(computedColour('Eastern Roman Empire'));
+    expect(identityOf({ name: 'Slavs', ruler: 'Eastern Roman Empire' }).colour).toBe(lineageColour('rome'));
+    expect(identityOf({ name: 'Slavs', ruler: 'Yyy' }).colour).toBe(computedColour('Yyy'));
     expect(identityOf({ name: 'Khoisan', ruler: 'United Kingdom' }).colour).toBe(countryOf('United Kingdom').colour);
     // A people under a people, or with no ruler, has no state.
     expect(isPeopleArea({ name: 'Czechs', ruler: 'Slavic tribes' })).toBe(true);
@@ -208,4 +220,110 @@ describe('identity colours', () => {
       expect(clash, key).toBe(true);
     }
   });
+});
+
+/** A border area feature with `name` (and `ruler`). */
+const area = (name, ruler = name) => ({ type: 'Feature', properties: { name, ruler }, geometry: null });
+/** Two stub era defs with different papers (the real older eras get `tone` in tasks 6 and 7). */
+const stub = (id, paper, ink) => ({ id, palette: { land: paper, ink }, tone: eraTone({ paper, ink, mix: 0.25 }), areaOpacity: () => 0.6 });
+const STUB_A = stub('stub-a', '#efe2c0', '#3a2a18');
+const STUB_B = stub('stub-b', '#dfe6ea', '#1c2430');
+
+describe('identity table', () => {
+  it('gives the Habsburg lands cream', () => {
+    expect(identityOf({ name: 'Habsburg Monarchy', ruler: 'Habsburg Monarchy' }).colour).toBe('#e6d29a');
+  });
+
+  it('keeps one colour per lineage across eras', () => {
+    const same = (lin) => new Set(Object.entries({ ...NAME_LINEAGE, ...RULER_LINEAGE }).filter(([, l]) => l === lin).map(([n]) => identityOf({ name: n, ruler: n }).colour));
+    expect(same('france').size).toBe(1);
+    expect([...same('france')][0]).toBe(countryOf('France').colour);
+    for (const id of Object.keys(LINEAGES)) expect([...same(id)], id).toEqual([lineageColour(id)]);
+  });
+
+  it('takes modern colours from COUNTRIES, never a copy', () => {
+    for (const [id, l] of Object.entries(LINEAGES)) expect(Boolean(l.colour) !== Boolean(l.modern), id).toBe(true);
+    const modern = new Set(Object.values(COUNTRIES).map((c) => c.colour).filter(Boolean));
+    for (const [id, l] of Object.entries(LINEAGES)) if (l.colour) expect(modern.has(l.colour), id).toBe(false);
+  });
+
+  it('has about 200-300 lineages, each used by a border name', () => {
+    const used = new Set([...Object.values(NAME_LINEAGE), ...Object.values(RULER_LINEAGE)]);
+    expect(Object.keys(LINEAGES).length).toBeGreaterThanOrEqual(200);
+    expect(Object.keys(LINEAGES).length).toBeLessThanOrEqual(300);
+    expect(Object.keys(LINEAGES).filter((id) => !used.has(id))).toEqual([]);
+  });
+
+  it('names only lineages that exist and border names that exist, each name in one lineage', () => {
+    const fixtureNames = new Set(NAMES.map((n) => n.name));
+    for (const [key, id] of [...Object.entries(NAME_LINEAGE), ...Object.entries(RULER_LINEAGE)]) {
+      expect(LINEAGES[id], key).toBeTruthy();
+      expect(fixtureNames.has(key), key).toBe(true);
+    }
+    const all = Object.values(LINEAGE_NAMES).flat();
+    expect(all.filter((n, i) => all.indexOf(n) !== i)).toEqual([]);
+    expect(Object.keys(LINEAGE_NAMES).sort()).toEqual(Object.keys(LINEAGES).sort());
+  });
+
+  it('gives no lineage to a people', () => {
+    expect(Object.values(LINEAGE_NAMES).flat().filter((n) => isPeopleArea({ name: n, ruler: n }))).toEqual([]);
+  });
+
+  it('famous colours win', () => {
+    expect(identityOf({ name: 'Ottoman Empire', ruler: 'Ottoman Empire' }).lineage).toBe('ottoman');
+    expect(identityOf({ name: 'Cuba (Spain)', ruler: 'Spanish Habsburg' }).colour).toBe(countryOf('Kingdom of Spain').colour);
+    expect(identityOf({ name: 'Kingdom of England', ruler: 'Kingdom of England' }).colour).toBe(countryOf('United Kingdom').colour);
+    expect(identityOf({ name: 'Tsardom of Muscovy', ruler: 'Tsardom of Muscovy' }).colour).toBe(countryOf('Russian Federation').colour);
+    expect(identityOf({ name: 'Byzantine Empire', ruler: 'Byzantine Empire' }).lineage).toBe('rome');
+  });
+
+  it('joins the Aztec and Inca realms and the Iroquois nations to their lineages', () => {
+    expect(identityOf({ name: 'Nahua (Mexico)', ruler: 'Nahua (Mexico)' }).lineage).toBe('aztec');
+    expect(identityOf({ name: 'Aztec Empire', ruler: 'Aztec Empire' }).lineage).toBe('aztec');
+    expect(identityOf({ name: 'Quechua', ruler: 'Quechua' }).lineage).toBe('inca');
+    expect(identityOf({ name: 'Inca Empire', ruler: 'Inca Empire' }).lineage).toBe('inca');
+    for (const n of ['Haudenosaunee', 'Iroquois', 'Ho-de-no-sau-nee-ga (Haudenosaunee)', 'Kanienʼkehá꞉ka (Mohawk)']) expect(identityOf({ name: n, ruler: n }).lineage, n).toBe('iroquois');
+  });
+});
+
+describe('era tone and paintAreas', () => {
+  it('mixes two colours channel by channel', () => {
+    expect(mixHex('#000000', '#ffffff', 0.5)).toBe('#808080');
+    expect(mixHex('#2a5db0', '#2a5db0', 0.3)).toBe('#2a5db0');
+    expect(mixHex('#ff0000', '#0000ff', 0)).toBe('#ff0000');
+    expect(mixHex('#ff0000', '#0000ff', 1)).toBe('#0000ff');
+  });
+
+  it('tones a colour toward the paper, then toward the ink until it stands off the paper', () => {
+    const tone = eraTone({ paper: '#efe2c0', ink: '#3a2a18', mix: 0.25 });
+    expect(tone('#2a5db0')).toBe(mixHex('#2a5db0', '#efe2c0', 0.25));
+    const cream = tone('#e6d29a');
+    expect(deltaE2000(cream, '#efe2c0')).toBeGreaterThanOrEqual(10);
+    expect(cream).not.toBe(mixHex('#e6d29a', '#efe2c0', 0.25));
+    // At most 6 steps toward the ink, even when the ink is too pale to lift the colour off the paper.
+    const faint = eraTone({ paper: '#efe2c0', ink: '#e4d6b2', mix: 0.25 });
+    expect(faint('#efe2c0')).toBe([1, 2, 3, 4, 5, 6].reduce((c) => mixHex(c, '#e4d6b2', 0.1), '#efe2c0'));
+  });
+
+  it('paintAreas tones per era, leaves peoples bare, and never changes the cached file', () => {
+    const file = { type: 'FeatureCollection', features: [area('Habsburg Monarchy'), area('Khoisan')] };
+    const before = JSON.stringify(file);
+    const a = paintAreas(file, STUB_A), b = paintAreas(file, STUB_B);
+    expect(JSON.stringify(file)).toBe(before);
+    expect(a.features[0].properties.fc).not.toBe(b.features[0].properties.fc);
+    expect(a.features[0].properties).toMatchObject({
+      name: 'Habsburg Monarchy',
+      fc: STUB_A.tone('#e6d29a'),
+      fb: mixHex(STUB_A.tone('#e6d29a'), '#3a2a18', 0.3),
+      fo: 0.6,
+    });
+    expect(a.features[1].properties.fc).toBeUndefined();
+    expect(a.features[1].properties.fo).toBeUndefined();
+    expect(paintAreas(file, STUB_A)).toBe(a); // cached
+    expect(paintAreas(file, ERA_DEFS.today)).toBe(file);
+    expect(paintAreas(file, undefined)).toBe(file);
+  });
+
+  // Task 7 turns this on, when the older era defs have `tone`.
+  it.todo('keeps every toned lineage colour at least ΔE00 10 from the paper of each older era');
 });
