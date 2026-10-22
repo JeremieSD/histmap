@@ -9,7 +9,8 @@
 //  4. the modern table entry of the name, when it is not disputed;
 //  5. else a computed colour from COMPUTED, stable for the key (ruler, else name) in all years.
 // A lineage has its own colour or takes the colour of a modern state (`modern`, no copy of the hex).
-// Peoples (peoples.js) get no identity: only the terrain shows.
+// Peoples (peoples.js) get no identity: only the terrain shows (isPeopleArea; a people under a state ruler
+// takes the ruler's colour).
 // Neighbours: areas that touch in any snapshot before 2000 must differ by MIN_NEIGHBOUR_DELTA_E (CIEDE2000,
 // checked in test/unit/identity.test.js). Famous colours win: a computed colour that is too close to a
 // neighbour takes another palette slot (colour-repairs.json, written by scripts/colours/repair.mjs).
@@ -70,8 +71,16 @@ const computedIndex = (key) => (Object.hasOwn(REPAIRS, key) ? REPAIRS[key] : fnv
 /** Computed colour of a key (ruler, else name). */
 export const computedColour = (key) => COMPUTED[computedIndex(key)];
 
-/** True for a border name that is a people, not a state. */
+/** True for a border name (or ruler) that is a people, not a state. */
 export const isPeople = (name) => PEOPLES.has(name);
+
+/** True for an area without a state, which gets no identity colour: its ruler is a people, or its name is a
+ *  people and it has no other ruler. A people under a state ruler (a colony) is that state's land. */
+export function isPeopleArea({ name, ruler }) {
+  const r = ruler || null;
+  if (r && isPeople(r)) return true;
+  return isPeople(name) && (!r || r === name);
+}
 
 /** The top COUNTRIES key of a name (through `parent`), or null when the name has no usable entry. */
 function modernStateOf(name) {
@@ -92,7 +101,7 @@ const modern = (key) => ({ colour: countryOf(key).colour, lineage: null, source:
 /** { colour, lineage, source } of an area, or null for a people. `source` names where the colour comes
  *  from (one lineage, one modern state or one computed key): areas with one source share one colour. */
 function resolve({ name, ruler }) {
-  if (isPeople(name)) return null;
+  if (isPeopleArea({ name, ruler })) return null;
   const r = ruler || null;
   if (r && Object.hasOwn(RULER_LINEAGE, r)) return lineage(RULER_LINEAGE[r]);
   if (r && r !== name && modernStateOf(r)) return modern(r);

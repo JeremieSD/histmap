@@ -12,7 +12,10 @@ import {
   identityOf,
   identitySourceOf,
   isPeople,
+  isPeopleArea,
 } from '../../src/era-styles/identity.js';
+import { NOT_PEOPLES, PEOPLES, PEOPLE_PATTERN } from '../../src/era-styles/peoples.js';
+import { touchingByKey } from '../../scripts/colours/repair.mjs';
 
 const fixture = (f) => JSON.parse(readFileSync(new URL(`../fixtures/colours/${f}`, import.meta.url), 'utf8'));
 const NAMES = fixture('names-all.json').names;
@@ -79,6 +82,58 @@ describe('identity colours', () => {
 
   it('gives peoples no identity', () => {
     expect(isPeople('Zzz')).toBe(false);
+    expect(isPeople('Khoisan')).toBe(true);
+  });
+
+  it('puts every name that matches the people pattern in PEOPLES or NOT_PEOPLES', () => {
+    const left = NAMES.filter((n) => PEOPLE_PATTERN.test(n.name) && !PEOPLES.has(n.name) && !Object.hasOwn(NOT_PEOPLES, n.name));
+    expect(left.map((n) => n.name)).toEqual([]);
+  });
+
+  it('lists only names of the snapshots, each once, with a reason for every state', () => {
+    const fixtureNames = new Set(NAMES.map((n) => n.name));
+    expect([...PEOPLES].filter((n) => !fixtureNames.has(n))).toEqual([]);
+    expect(Object.keys(NOT_PEOPLES).filter((n) => !fixtureNames.has(n))).toEqual([]);
+    expect(Object.keys(NOT_PEOPLES).filter((n) => PEOPLES.has(n))).toEqual([]);
+    for (const [n, why] of Object.entries(NOT_PEOPLES)) expect(why.length, n).toBeGreaterThan(10);
+  });
+
+  it('gives peoples no colour', () => {
+    expect(identityOf({ name: 'Australian aboriginal hunter-gatherers', ruler: null })).toBeNull();
+    expect(identityOf({ name: 'Khoisan', ruler: null })).toBeNull();
+    expect(identityOf({ name: 'Khoisan', ruler: 'Khoisan' })).toBeNull();
+    expect(identitySourceOf({ name: 'Khoisan', ruler: null })).toBeNull();
+  });
+
+  it('colours a people area whose ruler is a state (a colony), but not one whose ruler is a people', () => {
+    // A people under a state ruler is that state's land.
+    expect(isPeopleArea({ name: 'Slavs', ruler: 'Eastern Roman Empire' })).toBe(false);
+    expect(identityOf({ name: 'Slavs', ruler: 'Eastern Roman Empire' }).colour).toBe(computedColour('Eastern Roman Empire'));
+    expect(identityOf({ name: 'Khoisan', ruler: 'United Kingdom' }).colour).toBe(countryOf('United Kingdom').colour);
+    // A people under a people, or with no ruler, has no state.
+    expect(isPeopleArea({ name: 'Czechs', ruler: 'Slavic tribes' })).toBe(true);
+    expect(identityOf({ name: 'Czechs', ruler: 'Slavic tribes' })).toBeNull();
+    expect(identityOf({ name: 'Papuans', ruler: 'Papu' })).toBeNull();
+    // An area without a people name under a people ruler is that people's land.
+    expect(identityOf({ name: '      ', ruler: 'Cardial Ware culture' })).toBeNull();
+    // A state named after its ruler stays coloured.
+    expect(isPeopleArea({ name: 'Zzz', ruler: null })).toBe(false);
+  });
+
+  it('keeps the famous states out of PEOPLES', () => {
+    for (const n of ['Roman Empire', 'Ottoman Empire', 'Mughal Empire', 'Aztec Empire', 'Inca Empire', 'Kingdom of France']) expect(PEOPLES.has(n), n).toBe(false);
+    for (const n of ['Iroquois', 'Haudenosaunee', 'Powhatan', 'Zulu', "People's Republic of China"]) expect(PEOPLES.has(n), n).toBe(false);
+  });
+
+  it('leaves peoples out of the neighbour test and the repair', () => {
+    // A people touching a computed key adds nothing; the same land under a state ruler does.
+    expect([...touchingByKey([['Khoisan', 'Zzz', 1, [[null, null]]]]).keys()]).toEqual([]);
+    expect([...touchingByKey([['Khoisan', 'Zzz', 1, [['Khoisan', null]]]]).keys()]).toEqual([]);
+    expect([...touchingByKey([['Khoisan', 'Zzz', 1, [['Yyy', null]]]]).keys()].sort()).toEqual(['Yyy', 'Zzz']);
+    for (const [, , , fa, fb] of touchingAreas()) {
+      expect(isPeopleArea(fa), fa.name).toBe(false);
+      expect(isPeopleArea(fb), fb.name).toBe(false);
+    }
   });
 
   it('keeps the computed palette apart: every pair ΔE00 ≥ 10', () => {
