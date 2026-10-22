@@ -193,7 +193,7 @@ body[data-era='imperial'] #cartouche {
 #wheel { position: absolute; z-index: 4; width: 0; height: 0; }
 #wheel .wheel-backdrop {
   position: absolute; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
-  background: radial-gradient(circle, rgba(7, 11, 26, 0.92) 0%, rgba(7, 11, 26, 0.85) 70%, rgba(7, 11, 26, 0.6) 100%);
+  background: radial-gradient(circle, rgb(7, 11, 26) 0%, rgb(7, 11, 26) 85%, rgba(7, 11, 26, 0.9) 100%);
   border: 1px solid rgba(201, 165, 74, 0.55); box-shadow: 0 0 0 4px rgba(7, 11, 26, 0.4);
 }
 #wheel .wheel-lines { position: absolute; transform: translate(-50%, -50%); overflow: visible; pointer-events: none; }
@@ -202,12 +202,44 @@ body[data-era='imperial'] #cartouche {
   position: absolute; width: 6px; height: 6px; transform: translate(-50%, -50%) rotate(45deg); background: var(--gilt);
 }
 #wheel .wheel-item {
-  position: absolute; width: 16px; height: 16px; padding: 0; border-radius: 50%; cursor: pointer;
+  position: absolute; width: 16px; height: 16px; padding: 0; border-radius: 50%; cursor: pointer; font: inherit;
   border: 2px solid var(--space); box-shadow: 0 0 0 1px var(--gilt);
   transform: translate(-50%, -50%); transition: transform 200ms ease-out;
 }
 #wheel.open .wheel-item { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))); }
 #wheel .wheel-item:hover, #wheel .wheel-item:focus-visible { box-shadow: 0 0 0 2px var(--parchment); outline: none; }
+#wheel .wheel-item:hover, #wheel .wheel-item.hot { z-index: 1; }
+/* The name of an item, on the outer side of its dot, above the map names. */
+#wheel .wheel-name {
+  position: absolute; white-space: nowrap; pointer-events: none; max-width: 180px; overflow: hidden; text-overflow: ellipsis;
+  font-size: 13px; line-height: 18px; color: var(--parchment); background: rgb(9, 13, 30);
+  border: 1px solid rgba(201, 165, 74, 0.55); padding: 0 6px; opacity: 0; transition: opacity 150ms 100ms;
+}
+#wheel.open .wheel-name { opacity: 1; }
+#wheel .wheel-name[data-side='right'] { left: calc(100% + 6px); top: 50%; transform: translateY(-50%); }
+#wheel .wheel-name[data-side='left'] { right: calc(100% + 6px); top: 50%; transform: translateY(-50%); }
+#wheel .wheel-name[data-side='top'] { bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); }
+#wheel .wheel-name[data-side='bottom'] { top: calc(100% + 6px); left: 50%; transform: translateX(-50%); }
+#wheel .wheel-dates { display: none; color: var(--ink); }
+#wheel .wheel-item:hover .wheel-name, #wheel .wheel-item:focus-visible .wheel-name, #wheel .wheel-row.hot .wheel-name,
+#wheel .wheel-row:focus-visible .wheel-name { max-width: none; border-color: var(--parchment); }
+#wheel .wheel-item:hover .wheel-dates, #wheel .wheel-item:focus-visible .wheel-dates, #wheel .wheel-row.hot .wheel-dates,
+#wheel .wheel-row:focus-visible .wheel-dates { display: inline; }
+#wheel .wheel-item.hot { box-shadow: 0 0 0 2px var(--parchment); }
+/* With two rings the names are a list beside the wheel. */
+#wheel .wheel-list {
+  position: absolute; top: 0; transform: translateY(-50%); display: flex; flex-direction: column; gap: 1px;
+  max-height: 70vh; overflow-y: auto; background: rgb(9, 13, 30); border: 1px solid rgba(201, 165, 74, 0.55); padding: 4px;
+}
+#wheel .wheel-list[data-side='right'] { left: calc(var(--reach) + 8px); }
+#wheel .wheel-list[data-side='left'] { right: calc(var(--reach) + 8px); }
+#wheel .wheel-row {
+  display: flex; align-items: center; gap: 6px; background: none; border: 0; padding: 1px 4px; cursor: pointer;
+  font: inherit; text-align: left; color: var(--parchment);
+}
+#wheel .wheel-row.hot, #wheel .wheel-row:focus-visible { background: rgba(201, 165, 74, 0.2); outline: none; }
+#wheel .wheel-row .wheel-name { position: static; opacity: 1; border: 0; background: none; padding: 0; max-width: 240px; }
+#wheel .wheel-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px var(--gilt); }
 #wheel .wheel-more {
   position: absolute; transform: translate(-50%, 14px); white-space: nowrap; font-size: 12px; font-style: italic;
   color: var(--parchment); background: var(--panel); padding: 1px 6px; border: 1px solid rgba(201, 165, 74, 0.55);

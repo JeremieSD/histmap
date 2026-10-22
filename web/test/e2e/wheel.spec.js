@@ -38,6 +38,9 @@ test('a click on stacked markers opens the spider wheel', async ({ page }) => {
   await expect(items.first()).toBeFocused();
   await expect(items.first()).toHaveAttribute('aria-label', /.+/);
   await expect(page.locator('#info')).toBeHidden();
+  // Each item writes its name in front of the map.
+  if (p.n <= 12) await expect(page.locator('#wheel .wheel-item .wheel-name').first()).toBeVisible();
+  else await expect(page.locator('#wheel .wheel-list .wheel-row').first()).toBeVisible();
 });
 
 test('a wheel item opens the info panel and closes the wheel', async ({ page }) => {

@@ -26,7 +26,7 @@ import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
-import { hoverText, panelModel } from './panel-model.js';
+import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
 import {
@@ -677,11 +677,9 @@ async function start() {
     const layout = wheelLayout(items.length);
     openWheel(
       e.point,
-      items.map((f, k) => ({ label: hoverText(f.properties), color: colorOf(f.properties.g), at: layout[k] })),
+      items.map((f, k) => ({ ...wheelName(f.properties), color: colorOf(f.properties.g), at: layout[k] })),
       more,
       (k) => openItem(items[k]),
-      (k, px, py) => showHover(hoverText(items[k].properties), px, py),
-      hideHover,
     );
   });
   map.on('movestart', () => closeWheel());

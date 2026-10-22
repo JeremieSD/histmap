@@ -13,6 +13,12 @@ export function panelModel(props, groups) {
 }
 
 /** One-line text for the hover label: name and dates ("Undated" is left out). */
+/** The name and dates of a wheel item (dates null for an undated item). */
+export function wheelName(props) {
+  const dates = formatDates(props.s, props.e);
+  return { name: props.label ?? props.title, dates: dates === 'Undated' ? null : dates };
+}
+
 export function hoverText(props) {
   const name = props.label ?? props.title;
   const dates = formatDates(props.s, props.e);

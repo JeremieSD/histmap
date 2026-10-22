@@ -211,11 +211,32 @@ export function buildEraTicks() {
 
 const SVG = 'http://www.w3.org/2000/svg';
 
+/** Side of its dot on which a wheel item writes its name: outwards from the click point. */
+export function nameSide(at) {
+  if (Math.abs(at.x) < 4) return at.y < 0 ? 'top' : 'bottom';
+  return at.x > 0 ? 'right' : 'left';
+}
+
+/** A name with its dates; the dates show only while the item is under the pointer or has the focus. */
+function nameText(it) {
+  const name = document.createElement('span');
+  name.className = 'wheel-name';
+  name.textContent = it.name;
+  if (it.dates) {
+    const dates = document.createElement('span');
+    dates.className = 'wheel-dates';
+    dates.textContent = ` · ${it.dates}`;
+    name.append(dates);
+  }
+  return name;
+}
+
 /**
- * Opens the spider wheel at a screen point. `items` are { label, color } with `at` = { x, y }
- * relative to the point. `onPick(index)` runs on click; `onHover(index, x, y)` on mouse enter.
+ * Opens the spider wheel at a screen point. `items` are { name, dates, color } with `at` = { x, y, ring }
+ * relative to the point. `onPick(index)` runs on click. With one ring each item writes its name next to
+ * its dot; with two rings the names do not fit around the wheel, so a list beside the wheel gives them.
  */
-export function openWheel(point, items, more, onPick, onHover, onLeave) {
+export function openWheel(point, items, more, onPick) {
   const wheel = $('wheel');
   wheel.style.left = `${point.x}px`;
   wheel.style.top = `${point.y}px`;
@@ -225,6 +246,12 @@ export function openWheel(point, items, more, onPick, onHover, onLeave) {
   const reach = Math.max(...items.map((it) => Math.hypot(it.at.x, it.at.y))) + 20;
   lines.setAttribute('viewBox', `${-reach} ${-reach} ${2 * reach} ${2 * reach}`);
   lines.style.width = lines.style.height = `${2 * reach}px`;
+  const listed = items.some((it) => it.at.ring > 0);
+  const label = (it) => (it.dates ? `${it.name} · ${it.dates}` : it.name);
+  const pick = (k) => (e) => {
+    e.stopPropagation();
+    onPick(k);
+  };
   const buttons = items.map((it, k) => {
     const line = document.createElementNS(SVG, 'line');
     line.setAttribute('x1', '0');
@@ -235,25 +262,51 @@ export function openWheel(point, items, more, onPick, onHover, onLeave) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'wheel-item';
-    b.setAttribute('aria-label', it.label);
+    b.setAttribute('aria-label', label(it));
     b.style.setProperty('--dx', `${it.at.x}px`);
     b.style.setProperty('--dy', `${it.at.y}px`);
     b.style.background = it.color;
-    b.addEventListener('click', (e) => {
-      e.stopPropagation();
-      onPick(k);
-    });
-    b.addEventListener('mouseenter', () => onHover(k, point.x + it.at.x, point.y + it.at.y));
-    b.addEventListener('mouseleave', onLeave);
+    if (!listed) {
+      const name = nameText(it);
+      name.dataset.side = nameSide(it.at);
+      b.append(name);
+    }
+    b.addEventListener('click', pick(k));
     return b;
   });
-  // A dark disc behind the wheel separates it from the markers and labels of the map.
+  // A dark disc behind the wheel hides the markers and labels of the map under it.
   const backdrop = document.createElement('span');
   backdrop.className = 'wheel-backdrop';
   backdrop.style.width = backdrop.style.height = `${2 * reach}px`;
   const hub = document.createElement('span');
   hub.className = 'wheel-hub';
   const extra = [];
+  if (listed) {
+    // The list goes on the side of the wheel with more room.
+    const list = document.createElement('div');
+    list.className = 'wheel-list';
+    const room = (wheel.parentElement?.clientWidth ?? window.innerWidth) - point.x;
+    list.dataset.side = room > point.x ? 'right' : 'left';
+    list.style.setProperty('--reach', `${reach}px`);
+    items.forEach((it, k) => {
+      const row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'wheel-row';
+      row.setAttribute('aria-label', label(it));
+      const dot = document.createElement('span');
+      dot.className = 'wheel-dot';
+      dot.style.background = it.color;
+      row.append(dot, nameText(it));
+      row.addEventListener('click', pick(k));
+      // The row and its dot on the wheel light up together.
+      for (const el of [row, buttons[k]]) {
+        el.addEventListener('mouseenter', () => { row.classList.add('hot'); buttons[k].classList.add('hot'); });
+        el.addEventListener('mouseleave', () => { row.classList.remove('hot'); buttons[k].classList.remove('hot'); });
+      }
+      list.append(row);
+    });
+    extra.push(list);
+  }
   if (more > 0) {
     const note = document.createElement('span');
     note.className = 'wheel-more';
