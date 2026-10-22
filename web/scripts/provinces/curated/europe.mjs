@@ -84,6 +84,7 @@ export default [
   p('Q231896', 'Kukes'),
   p('Q193436', 'Lezhe'),
   p('Q193438', 'Shkoder'),
+  p('Q229892', 'Tirana', 'Q19689'),
   p('Q192849', 'Vlore'),
 
   // Montenegro: Ulcinj (the build gave the Cyrillic form "Ultsinj" from 2006) and Cetinje (without

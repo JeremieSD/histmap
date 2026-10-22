@@ -597,6 +597,12 @@ describe('Task 8: name polish', () => {
     expect(bad).toEqual([]);
   });
 
+  it('gives Tirana its own province: Natural Earth names both units "Durres"', () => {
+    expect(rules.unitQids['ALB-1529']).toBe('Q229892');
+    expect(rules.unitQids['ALB-1494']).toBe('Q192853');
+    expect(name('Q229892')).toBe('Tirana');
+  });
+
   it('drops the quarters, community development councils and economic prefectures', () => {
     expect(stripGeneric('Gros Islet Quarter')).toBe('Gros Islet');
     expect(stripGeneric('South West Community Development Council')).toBe('South West');

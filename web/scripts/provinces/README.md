@@ -37,9 +37,9 @@ Outputs:
   province itself, is in the city table, with its names; the test checks that a province named after its
   capital (same QID or same English name) has the city's checked name.
 
-Sizes and counts (2026-10-21, Task 5 fix round 1): full — 3,400 provinces with a name, 0.43 MB; 6,635 lines,
-2.38 MB. Sample — 766 provinces, 0.10 MB; 1,700 lines, 0.54 MB. Natural Earth: 4,594 admin-1 units →
-3,635 provinces (3,398 with a QID). Build time with a warm cache: under 1 min.
+Sizes and counts (2026-10-22, Task 8): full — 3,401 provinces with a name, 0.43 MB; 6,635 lines,
+2.38 MB. Sample — 767 provinces, 0.10 MB; 1,700 lines, 0.54 MB. Natural Earth: 4,594 admin-1 units →
+3,636 provinces (3,401 with a QID). Build time with a warm cache: under 1 min.
 
 ## Sources
 
@@ -93,7 +93,8 @@ provinces), which is of a usable size.
 `unitQids` corrects: Kyiv Oblast (NE gives the city's QID), Lachin District (NE gives it the QID of
 Lankaran, so the two were one province), Pomoravlje District (NE has no QID for it, and gives the QID of
 Rasina to the Rasina unit that it names "Pomoravski"), Bac Kan (NE calls it "Dong Bac" with the QID of the
-Northeast region), Essequibo Islands-West Demerara, Cotabato
+Northeast region), Tirana and Durres (NE names both units "Durres": it gives the Durres QID to the
+unit of Tirana, "Qarku i Tiranes", and none to Durres), Essequibo Islands-West Demerara, Cotabato
 City, Sanaa Governorate, and the 22 regions of Madagascar (NE has none or the QIDs of the old provinces).
 `stateLanguages`: United States → English (Wikidata lists Hawaiian and Spanish as official languages, not
 English: "Kekeka" for Texas), Ireland → English (county labels in Irish are genitive forms after
@@ -110,11 +111,11 @@ Korea → Q884 (was North Korea), Republic of the Congo → Q971 (was the DR Con
 For each snapshot year from 2000 (and where the curated table changes):
 
 1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5, Task 8
-   for Greece): 835 provinces in `curated/` (region files with their romanization conventions at the
+   for Greece): 836 provinces in `curated/` (region files with their romanization conventions at the
    top): the 684 that the build listed (`curated/needed.json`), and labels in a wrong form (Belgian, Latvian, Cypriot,
    Serbian, Macedonian, Albanian, Belarusian, Mongolian and North Korean names, Sofia, Tibet, Shaanxi,
    Macau, Taiwan, the Lebanese governorates in French, Burkina Faso before 2025, capital provinces that
-   must agree with the city table, the 13 Greek regions in the nominative without "Perifereia": "Kentriki
+   must agree with the city table: Tirana; the 13 Greek regions in the nominative without "Perifereia": "Kentriki
    Makedonia", "Attiki"). A row can also give the English name of the hover text (`CURATED_EN`: the
    Belgian regions, the four North Macedonian regions named after a direction: "Southwest").
 2. **Controlling state**: the state that holds the label point (else the province's country, P17, when no
