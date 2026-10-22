@@ -113,6 +113,15 @@ describe('identity colours', () => {
     }
   });
 
+  it('has no stale accepted pair: each still touches in the fixture with close colours', () => {
+    const stillClose = new Set();
+    for (const [a, b, , fa, fb] of touchingAreas()) {
+      if (deltaE2000(identityOf(fa).colour, identityOf(fb).colour) < MIN_NEIGHBOUR_DELTA_E) stillClose.add(`${a} / ${b}`);
+    }
+    const stale = Object.keys(ACCEPTED_CLOSE).filter((key) => !stillClose.has(key));
+    expect(stale).toEqual([]);
+  });
+
   it('repairs only names that need it', () => {
     const fixtureNames = new Set(NAMES.map((n) => n.name));
     // The colours that touch each computed key in the snapshots.

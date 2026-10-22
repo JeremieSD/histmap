@@ -50,8 +50,10 @@ function* snapshotsOf(dir, index, union) {
   }
 }
 
+/** Code-unit order of two strings (not localeCompare, so the output does not depend on the locale). */
+const byCodeUnits = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
 /** Order of two rulers (null first). */
-const byRulerName = (x, y) => (x === y ? 0 : x === null ? -1 : y === null ? 1 : x.localeCompare(y));
+const byRulerName = (x, y) => (x === y ? 0 : x === null ? -1 : y === null ? 1 : byCodeUnits(x, y));
 
 function main() {
   const dir = process.argv[2] ?? join(WEB, 'public', 'data', 'borders');
@@ -65,7 +67,7 @@ function main() {
   writeFileSync(join(out, 'names-all.json'), namesText);
   let pairs = [...union.values()]
     .map(([a, b, count, rulers]) => [a, b, count, [...rulers.values()].sort((x, y) => byRulerName(x[0], y[0]) || byRulerName(x[1], y[1]))])
-    .sort((x, y) => x[0].localeCompare(y[0]) || x[1].localeCompare(y[1]));
+    .sort((x, y) => byCodeUnits(x[0], y[0]) || byCodeUnits(x[1], y[1]));
   let text = `${JSON.stringify({ touchKm: TOUCH_KM, pairs })}\n`;
   const allPairs = pairs.length;
   if (Buffer.byteLength(text) > MAX_BYTES) {

@@ -18,6 +18,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const WEB = join(HERE, '..', '..');
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const COMPUTED_PREFIX = 'computed:';
+const byCodeUnits = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
 
 /** Computed key -> the areas that touch it (each { name, ruler }), from the fixture pairs
  *  [a, b, count, [[ruler of a, ruler of b], ...]]. */
@@ -46,19 +47,25 @@ export function touchingByKey(pairs) {
 /** Palette index of every computed key, by the repair rule; returns { index, unsolved }. */
 export function repair(names, pairs) {
   const touching = touchingByKey(pairs);
-  const order = [...names].sort((x, y) => y.areaKm2 - x.areaKm2 || x.name.localeCompare(y.name)).map((n) => n.name);
+  // Code-unit order (not localeCompare), so the output does not depend on the machine's locale.
+  const order = [...names].sort((x, y) => y.areaKm2 - x.areaKm2 || byCodeUnits(x.name, y.name)).map((n) => n.name);
   const inOrder = new Set(order);
   for (const key of [...touching.keys()].sort()) if (!inOrder.has(key)) order.push(key);
   const index = new Map();
   const unsolved = [];
+  // Every key is once in `order` (fixture names are distinct; the others are added only when missing).
   for (const key of order) {
-    if (!touching.has(key) || index.has(key)) continue;
+    if (!touching.has(key)) continue;
     // The colours of the neighbours known so far: identity colours, and computed keys already placed.
     const colours = [];
     for (const f of touching.get(key)) {
       const source = identitySourceOf(f);
-      if (!source.startsWith(COMPUTED_PREFIX)) colours.push(identityOf(f).colour);
-      else if (index.has(source.slice(COMPUTED_PREFIX.length))) colours.push(COMPUTED[index.get(source.slice(COMPUTED_PREFIX.length))]);
+      if (!source.startsWith(COMPUTED_PREFIX)) {
+        colours.push(identityOf(f).colour);
+        continue;
+      }
+      const other = source.slice(COMPUTED_PREFIX.length);
+      if (index.has(other)) colours.push(COMPUTED[index.get(other)]);
     }
     const slot = fnv1a(key) % COMPUTED.length;
     let best = slot, bestLeast = -1;

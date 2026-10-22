@@ -21,7 +21,7 @@ import REPAIRS from './colour-repairs.json' with { type: 'json' };
  *  @type {Record<string, { colour?: string, modern?: string }>} */
 export const LINEAGES = {
   france: { modern: 'France' }, // why: bleu de France from the Capetians on (spec 2.2 example)
-  malawi: { colour: '#5a5550' }, // why: flag black, softened; Malawi red (modern) is too close to British red and Portuguese crimson of its colonial neighbours (1964-1999)
+  malawi: { colour: '#ea5d53' }, // why: Malawi red (modern #ce1126) at the same hue, lighter and less saturated: the full red is too close to the British red and Portuguese crimson of its colonial neighbours (1964-1999)
 };
 
 /** Border `ruler` -> lineage id. @type {Record<string, string>} */
