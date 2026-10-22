@@ -45,7 +45,8 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 maplibregl.addProtocol(RELIEF_PROTOCOL, createReliefProtocol());
 
 const EMPTY = { type: 'FeatureCollection', features: [] };
-/** The layers that give a hover text, top first: the markers, then the map names of the era styles. */
+/** The layers that give a hover text, top first: the markers, then the map names of the era styles (the
+ *  names only in the today era). */
 const HOVER_LAYERS = [CIRCLE_LAYER, 'city-labels', 'province-names', 'country-names'];
 const BORDERS_MESSAGE = 'Historical borders are not available now.';
 
@@ -442,7 +443,7 @@ async function start() {
   async function syncDrawings() {
     const my = ++drawingsGeneration;
     const era = shownEra;
-    if (!era) return;
+    if (!era || !hasImages(era)) return; // the today era draws no images
     const year = state.to;
     const data = placementsFor(era, year);
     const key = `${era}:${data.features.map((f) => f.id).join(',')}`;
@@ -523,7 +524,8 @@ async function start() {
   });
 
   /** In a quiet look, the states (and in the today era the provinces) get no marker label once states.json
-   *  and provinces.json load (a style built before that has more labels). */
+   *  and provinces.json load (a style built before that has more labels); languages.json hides the labels
+   *  of language items below zoom 7. */
   async function syncStates() {
     const my = ++statesGeneration;
     const look = lookOf(shownEra);
@@ -606,15 +608,15 @@ async function start() {
   });
   if (matchMedia('(hover: hover)').matches) {
     // A marker under the pointer gives its hover text; else the topmost map name (a city, province or
-    // country name of the era style) gives "Local (English)". The country names have it only in the today
-    // era: the older eras write the border name itself on the map.
+    // country name of the era style) gives "Local (English)". The map names have it only in the today
+    // era: the older eras write the names in their own style, and a second text would not match the map.
     // The query runs at most once per frame, on the last pointer position; not while the map moves or a
     // mouse button is down (a drag pans the map).
     let hoverPoint = null;
     const updateHover = perFrame(() => {
       const point = hoverPoint;
       if (!point) return;
-      const layers = HOVER_LAYERS.filter((id) => map.getLayer(id) && (id !== 'country-names' || shownEra === 'today'));
+      const layers = HOVER_LAYERS.filter((id) => map.getLayer(id) && (id === CIRCLE_LAYER || shownEra === 'today'));
       const hits = layers.length && pointOnGlobe(map, point) ? map.queryRenderedFeatures(point, { layers }) : [];
       const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
       map.getCanvas().style.cursor = marker ? 'pointer' : '';

@@ -19,7 +19,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
 ```
 
-Step 1 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain).
+Step 1 of the data build order in `../../README.md` (borders → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
 `<out>/borders.new/` and replaces `<out>/borders/` only when all snapshots are written and inside the

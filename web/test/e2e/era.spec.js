@@ -784,3 +784,26 @@ test('today: an item that is a province (its QID in provinces.json) keeps its ma
   await expect.poll(async () => (await shown()).circles).toContain(qid);
   expect((await shown()).labels).not.toContain(qid);
 });
+
+test('hover on a city name gives no text outside the today era', async ({ page }) => {
+  await open(page, '#lat=48.5&lon=11&z=6&y=1900,1950');
+  await expect.poll(() => era(page)).toBe('pictorial');
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['city-labels'] }).length)).toBeGreaterThan(0);
+  const city = await topPoint(page, 'city-labels');
+  expect(city).not.toBeNull();
+  await hoverAt(page, city);
+  await page.waitForTimeout(300);
+  await expect(page.locator('#hover')).toBeHidden();
+});
+
+test('missing states.json and languages.json: ready, no message, the marker labels stay', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/states.json', (r) => r.fulfill({ status: 404 }));
+  await page.route('**/languages.json', (r) => r.fulfill({ status: 404 }));
+  await open(page, '#lat=48.14&lon=11.58&z=8&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['items-labels'] }).length)).toBeGreaterThan(0);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
+});

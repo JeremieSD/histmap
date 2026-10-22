@@ -7,7 +7,7 @@ relief and water (`NE2_HR_LC_SR_W_DR`, 10 m, public domain). Run it in WSL (need
     bash web/scripts/terrain/build.sh                       # full: z0-5 -> web/public/data/terrain/ne2.pmtiles (ignored)
     bash web/scripts/terrain/build.sh --maxzoom 2 --out web/public/sample/terrain/ne2.pmtiles   # sample, in git
 
-Step 5 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain;
+Step 5 of the data build order in `../../README.md` (borders → cities → provinces → states → languages → terrain;
 the raster does not read the other steps, so it can also run first).
 Options: `--maxzoom N` (default 5), `--out FILE`, `--cache DIR` (default `../histmap-cities-cache/terrain`,
 next to the repository, outside git).
