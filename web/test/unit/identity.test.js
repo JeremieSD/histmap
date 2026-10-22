@@ -51,13 +51,21 @@ describe('identity colours', () => {
     expect(identityOf({ name: 'Cuba (Spain)', ruler: 'Kingdom of Spain' }).colour).toBe(countryOf('Kingdom of Spain').colour);
   });
 
+  it('takes the ruler first: its modern colour wins over the name lineage and the name entry', () => {
+    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Spain' })).toEqual({ colour: countryOf('Kingdom of Spain').colour, lineage: null });
+    expect(identityOf({ name: 'Malawi', ruler: 'United Kingdom' })).toEqual({ colour: countryOf('United Kingdom').colour, lineage: null });
+    expect(identityOf({ name: 'Gabon', ruler: 'Gabon' }).colour).toBe(countryOf('Gabon').colour);
+    expect(identityOf({ name: 'Gabon', ruler: 'Mujahideen' }).colour).toBe(countryOf('Gabon').colour); // disputed ruler
+    expect(identityOf({ name: 'Malawi', ruler: 'Malawi' })).toEqual({ colour: LINEAGES.malawi.colour, lineage: 'malawi' });
+  });
+
   it('takes a modern state colour by its name, through its parent, but not for a disputed area', () => {
     expect(identityOf({ name: 'French Guiana', ruler: null })).toEqual({ colour: countryOf('France').colour, lineage: null });
     expect(identityOf({ name: 'Mujahideen', ruler: null }).colour).toBe(computedColour('Mujahideen'));
     expect(identityOf({ name: 'constructor', ruler: null }).colour).toBe(computedColour('constructor'));
   });
 
-  it('takes a lineage colour, the modern colour for a `modern` lineage, the ruler lineage first', () => {
+  it('takes a lineage colour, and the modern colour for a `modern` lineage', () => {
     for (const [id, l] of Object.entries(LINEAGES)) {
       expect(Boolean(l.colour) !== Boolean(l.modern), id).toBe(true);
       if (l.colour) expect(l.colour, id).toMatch(/^#[0-9a-f]{6}$/);
@@ -65,7 +73,8 @@ describe('identity colours', () => {
     }
     for (const [key, id] of [...Object.entries(NAME_LINEAGE), ...Object.entries(RULER_LINEAGE)]) expect(LINEAGES[id], key).toBeTruthy();
     expect(identityOf({ name: 'Kingdom of France', ruler: null })).toEqual({ colour: countryOf('France').colour, lineage: 'france' });
-    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of Spain' }).lineage).toBe('france');
+    // A ruler that is the area itself does not hide the name lineage.
+    expect(identityOf({ name: 'Kingdom of France', ruler: 'Kingdom of France' }).lineage).toBe('france');
   });
 
   it('gives peoples no identity', () => {
