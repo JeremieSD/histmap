@@ -356,6 +356,28 @@ describe('optional era hooks', () => {
     expect(buildEraStyle(plain, CTX).layers.at(-1).id).toBe('city-labels');
   });
 
+  it('seaCover draws the era sea (with its pattern) again just above borders-end, ocean only', () => {
+    const s = buildEraStyle({ ...plain, extraLayers: undefined, seaPattern: 'x:sea', seaCover: true }, CTX);
+    const ids = s.layers.map((l) => l.id);
+    expect(ids.indexOf('sea-cover')).toBe(ids.indexOf('borders-end') + 1);
+    const cover = layer(s, 'sea-cover');
+    expect(cover.filter).toEqual(['==', ['get', 'class'], 'ocean']);
+    expect(cover.paint).toEqual(layer(s, 'sea').paint);
+    expect(cover.paint['fill-pattern']).toBe('x:sea');
+    expect(buildEraStyle(plain, CTX).layers.some((l) => l.id === 'sea-cover')).toBe(false);
+  });
+
+  it('extra layers can go above sea-cover', () => {
+    const extra = () => [{ id: 'x1', above: 'sea-cover', type: 'background', paint: {} }];
+    const ids = buildEraStyle({ ...plain, seaCover: true, extraLayers: extra }, CTX).layers.map((l) => l.id);
+    expect(ids.indexOf('x1')).toBe(ids.indexOf('sea-cover') + 1);
+  });
+
+  it('fillFilter replaces the filter of the fills', () => {
+    const s = buildEraStyle({ ...plain, fillColour: ['get', 'fc'], fillFilter: ['has', 'fc'] }, CTX);
+    expect(layer(s, 'fills').filter).toEqual(['has', 'fc']);
+  });
+
   it('landLayers go just above the background, below the sea, and get the context', () => {
     let seen = null;
     const land = (ctx) => {

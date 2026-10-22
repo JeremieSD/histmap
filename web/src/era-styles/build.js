@@ -48,6 +48,9 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * `fillColour` (an expression on the area features) and `fillOpacity` give fills on all areas in place
  * of the `palette.fills` index; `nameField`, `nameSize` and `nameSpacing` replace the country name text, size and letter spacing;
  * `namesFirst` puts the country names on top (placed before the city names and drawings);
+ * `fillFilter` replaces the filter of the fills when `fillColour` is set (default: all areas);
+ * `seaCover: true` draws the era sea (same paint, ocean only) again just above `borders-end`, as layer `sea-cover`
+ * (extra layers may go above it);
  * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era).
  */
 export function buildEraStyle(def, ctx) {
@@ -60,20 +63,21 @@ export function buildEraStyle(def, ctx) {
     'icon-text-fit-padding': [0, 2, 0, 2],
     'icon-pitch-alignment': 'map',
   } : {};
+  const seaPaint = {
+    'fill-color': p.sea,
+    'fill-outline-color': p.coast,
+    ...(def.seaPattern ? { 'fill-pattern': def.seaPattern } : {}),
+  };
   const base = [
     { id: 'background', type: 'background', paint: { 'background-color': p.land } },
     ...(def.landLayers?.(ctx) ?? []),
     {
       // fill-outline draws the coasts; edges clipped at tile borders lie in the tile buffer, so no seams.
       id: 'sea', type: 'fill', source: OMT, 'source-layer': 'water',
-      paint: {
-        'fill-color': p.sea,
-        'fill-outline-color': p.coast,
-        ...(def.seaPattern ? { 'fill-pattern': def.seaPattern } : {}),
-      },
+      paint: seaPaint,
     },
     ...(def.fillColour ? [{
-      id: 'fills', type: 'fill', source: 'borders-areas', filter: isKind('area'),
+      id: 'fills', type: 'fill', source: 'borders-areas', filter: def.fillFilter ?? isKind('area'),
       paint: { 'fill-color': def.fillColour, 'fill-opacity': def.fillOpacity ?? 0.35 },
     }] : p.fills ? [{
       id: 'fills', type: 'fill', source: 'borders-areas',
@@ -97,6 +101,11 @@ export function buildEraStyle(def, ctx) {
       layout: { 'line-join': 'round', 'line-cap': 'round' },
       paint: { 'line-color': p.border, 'line-width': borderWidth(def.borderWidth + 0.5), 'line-opacity': BORDER_OPACITY },
     },
+    ...(def.seaCover ? [{
+      // The sea over the colour fills again, so that no colour reaches into the sea.
+      id: 'sea-cover', type: 'fill', source: OMT, 'source-layer': 'water',
+      filter: ['==', ['get', 'class'], 'ocean'], paint: seaPaint,
+    }] : []),
     {
       id: 'country-names', type: 'symbol', source: 'borders-end', filter: isKind('label'),
       layout: {
