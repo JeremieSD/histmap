@@ -18,7 +18,8 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
-import { ERA_DEFS } from './era-styles/index.js';
+import { ERA_DEFS, eraHasAreas } from './era-styles/index.js';
+import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
@@ -27,6 +28,7 @@ import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
+import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
   buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
@@ -40,14 +42,18 @@ maplibregl.setWorkerUrl(workerUrl);
 
 const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
+maplibregl.addProtocol(RELIEF_PROTOCOL, createReliefProtocol());
 
 const EMPTY = { type: 'FeatureCollection', features: [] };
 /** The layers that give a hover text, top first: the markers, then the map names of the era styles. */
 const HOVER_LAYERS = [CIRCLE_LAYER, 'city-labels', 'province-names', 'country-names'];
 const BORDERS_MESSAGE = 'Historical borders are not available now.';
 
+/** The absolute URL of `path` in the data folder. */
+const dataUrl = (path) => new URL(path, new URL(DATA_BASE, document.baseURI)).href;
+
 async function getJson(path) {
-  const res = await fetch(new URL(path, new URL(DATA_BASE, document.baseURI)));
+  const res = await fetch(dataUrl(path));
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
@@ -143,6 +149,8 @@ async function start() {
   };
   /** The marker look of `era` (the dark look without an era style). */
   const lookOf = (era) => (era ? ERA_DEFS[era].look : DARK_LOOK);
+  /** Whether the style of `era` draws images (drawings, sea pattern, name ribbons) that must be rasterised first. */
+  const hasImages = (era) => ERA_DEFS[era].drawings !== false;
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
   const labelFilter = (era) => (era ? withoutCityLabels(itemsFilter(state), cities, citiesYear) : itemsFilter(state));
   /** Both marker filters for a style of `era`, as text: a style built with other filters needs applyFilter. */
@@ -171,18 +179,18 @@ async function start() {
   async function composeStyle(globe) {
     const year = state.to;
     const era = hasEras(globe) ? eraFor(year) : null;
-    // A quiet look waits for states.json too (small; a failed load gives none at once), and the today
-    // era for provinces.json (its province names load with the style anyway).
-    const [{ style }, , loaded, provinces, langs] = await Promise.all([
+    // A quiet look leaves out the labels of the states, languages and (today) provinces loaded so far.
+    // The style does not wait for those lists: at the first load that cost about 180 ms (their JSON
+    // parse came first). syncStates sets the labels again when a list arrives; the loads start here.
+    if (lookOf(era).quiet) {
+      loadStates();
+      loadLanguages();
+    }
+    if (era === 'today') loadProvinces();
+    const [{ style }] = await Promise.all([
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
-      era ? preloadEraImages(era, devicePixelRatio) : null,
-      lookOf(era).quiet ? loadStates() : null,
-      era === 'today' ? loadProvinces() : null,
-      lookOf(era).quiet ? loadLanguages() : null,
+      era && hasImages(era) ? preloadEraImages(era, devicePixelRatio) : null,
     ]);
-    if (loaded?.length) states = loaded;
-    if (langs?.length) languages = langs;
-    if (provinces?.length) provinceQids = qidNumbers(provinces);
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       await ensureArchive(globe.url);
@@ -214,7 +222,7 @@ async function start() {
   /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
   function preloadNeighbours(era) {
     const token = ++preloadToken; // a newer style replaces this chain
-    const queue = neighbourEras(era);
+    const queue = neighbourEras(era).filter(hasImages); // the today era draws no images
     const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
     const step = () => {
       if (token !== preloadToken || !queue.length) return;
@@ -453,10 +461,16 @@ async function start() {
     citiesShown = key;
   }
 
-  /** Shows the province names of the end year in the today style (the only style with a provinces source). */
+  /** Shows the province names of the end year in the today style (the only style with a provinces source).
+   *  Below zoom PROVINCE_NAMES_FROM the names do not show, so their data is not set (it cost about 25 ms of
+   *  worker time per era or range change at CPU 4x); zooming in sets it. */
   async function syncProvinces() {
     const my = ++provincesGeneration;
     if (shownEra !== 'today') return;
+    if (map.getZoom() < PROVINCE_NAMES_FROM) {
+      provincesShown = null; // the source may hold the names of an older range: set them when zoomed in
+      return;
+    }
     const loaded = await loadProvinces();
     if (my !== provincesGeneration) return;
     const data = provincesFor(loaded, state.to);
@@ -469,6 +483,22 @@ async function start() {
     map.getSource('provinces').setData(data);
     provincesShown = key;
   }
+
+  // The province lines file (today style) gets into its source only from zoom PROVINCE_LINES_FROM, where its
+  // layer starts: the globe view does not load and parse it. Once per style: a new style has a new, empty source.
+  let provinceLinesSource = null; // the source that was given the file URL
+  function syncProvinceLines() {
+    if (map.getZoom() < PROVINCE_LINES_FROM) return;
+    const source = map.getSource('province-lines');
+    if (!source || source === provinceLinesSource) return; // no today style (yet), or done
+    source.setData(dataUrl(PROVINCE_LINES_FILE));
+    provinceLinesSource = source;
+  }
+  map.on('zoomend', syncProvinceLines);
+  map.on('zoomend', () => {
+    if (shownEra === 'today' && provincesShown === null && map.getZoom() >= PROVINCE_NAMES_FROM) syncProvinces();
+  });
+  map.on('styledata', syncProvinceLines);
 
   /** In a quiet look, the states (and in the today era the provinces) get no marker label once states.json
    *  and provinces.json load (a style built before that has more labels). */
@@ -636,12 +666,14 @@ async function start() {
     if (isWheelOpen() && !e.target.closest('#wheel') && !e.target.closest('#map')) closeWheel();
   });
 
-  // The border lines and city names of the first range download while the style is built; the
-  // stores keep the loads, so syncBorders and syncCities use them. A failed load is tried again there.
+  // The border lines (and areas, for a style with fills) and city names of the first range download while
+  // the style is built; the stores keep the loads, so syncBorders and syncCities use them. A failed load
+  // is tried again there.
   if (hasEras(currentGlobe())) {
     borders.years().then((years) => {
       const snap = bordersFor(years, state.from, state.to);
       for (const year of [snap.start, snap.end]) if (year !== null) borders.load(year, 'lines').catch(() => {});
+      if (snap.end !== null && eraHasAreas(state.to)) borders.load(snap.end, 'areas').catch(() => {});
     }, () => {});
     loadCities();
     if (eraFor(state.to) === 'today') loadProvinces();

@@ -5,6 +5,7 @@
 // names in spaced Roman capitals. No roads and no base-map place names.
 import { DARK_LOOK } from '../items-layer.js';
 import { PROVINCE_FONT } from '../provinces.js';
+import { RELIEF_TILES } from '../relief.js';
 import { COUNTRIES, countryColourExpr, countryNameExpr, countryOf } from './countries.js';
 
 const OMT = 'openmaptiles';
@@ -12,8 +13,16 @@ const EMPTY = { type: 'FeatureCollection', features: [] };
 /** The sea in the OpenMapTiles water layer (its other classes are lake, river, pond, dock, swimming_pool). */
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 
-/** AWS Terrain Tiles (public open data, no key), terrarium encoding. */
-export const TERRARIUM_TILES = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
+/** The province lines file in the data folder; main.js loads it into `province-lines` from zoom PROVINCE_LINES_FROM. */
+export const PROVINCE_LINES_FILE = 'provinces-lines.json';
+/** The zoom where the province lines start (their layer's minzoom). */
+export const PROVINCE_LINES_FROM = 3;
+
+/** The zoom where the province names start (their layer's minzoom); main.js fills their source only from there. */
+export const PROVINCE_NAMES_FROM = 4;
+
+/** The URL of the Natural Earth II raster archive. */
+const terrainArchive = (ctx) => `${ctx.dataBase}terrain/ne2.pmtiles`;
 
 /** Land and sea colours, matched by eye to the Natural Earth II raster. */
 export const PAINT = {
@@ -115,23 +124,29 @@ export default {
   fillOpacity: fillOpacityExpr(),
   seaPattern: null,
   borderWidth: 0.5,
+  // The raster archive is loaded (main.js ensureArchive) before the style is built; when it fails,
+  // `ctx.archiveFailed` is true and the style has no raster: the land tone of the background shows.
+  archive: terrainArchive,
   extraSources: (ctx) => ({
-    ne2: {
-      type: 'raster', url: `pmtiles://${ctx.dataBase}terrain/ne2.pmtiles`, tileSize: 256,
-      attribution: 'Natural Earth II',
-    },
+    ...(ctx.archiveFailed ? {} : {
+      // 512 px tiles: a third of the requests of 256 px tiles (scripts/terrain/build.sh).
+      ne2: { type: 'raster', url: `pmtiles://${terrainArchive(ctx)}`, tileSize: 512, attribution: 'Natural Earth II' },
+    }),
+    // Through the relief protocol of relief.js: flat tiles, not one error per tile, when AWS cannot be reached.
     relief: {
-      type: 'raster-dem', tiles: [TERRARIUM_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: 12,
+      type: 'raster-dem', tiles: [RELIEF_TILES], encoding: 'terrarium', tileSize: 256, maxzoom: 12,
       attribution: 'Terrain Tiles: AWS Open Data, Mapzen and sources',
     },
-    // The province labels of the end year (main.js fills them from provinces.json).
+    // The province labels of the end year (main.js fills them from provinces.json, from zoom PROVINCE_NAMES_FROM).
     provinces: { type: 'geojson', data: EMPTY },
-    // The lines between provinces do not change with the year, so MapLibre loads the file itself, in its
-    // worker (full set 2.4 MB, sample 0.5 MB). A failed load leaves the lines out, with no message.
-    'province-lines': { type: 'geojson', data: `${ctx.dataBase}provinces-lines.json`, maxzoom: 8 },
+    // The lines between provinces do not change with the year. main.js gives the source the file URL
+    // (MapLibre then loads it in its worker; full set 2.4 MB, sample 0.5 MB) only from zoom
+    // PROVINCE_LINES_FROM, where the lines show, so the globe view does not parse it. A failed load
+    // leaves the lines out, with no message.
+    'province-lines': { type: 'geojson', data: EMPTY, maxzoom: 8 },
   }),
-  landLayers: () => [
-    {
+  landLayers: (ctx) => [
+    ...(ctx.archiveFailed ? [] : [{
       // The painted world with its own baked relief, until it gets too coarse.
       // Fully faded at zoom 7; maxzoom stops its tile loads there too.
       id: 'terrain', type: 'raster', source: 'ne2', maxzoom: 7,
@@ -141,7 +156,7 @@ export default {
         'raster-contrast': 0.12,
         'raster-fade-duration': 0,
       },
-    },
+    }]),
     {
       id: 'land-cover', type: 'fill', source: OMT, 'source-layer': 'landcover', minzoom: 5,
       paint: {
@@ -165,7 +180,7 @@ export default {
     },
     {
       // Faint lines between the provinces of a state, over the fills and the relief, below the borders.
-      id: 'province-lines', type: 'line', source: 'province-lines', minzoom: 3,
+      id: 'province-lines', type: 'line', source: 'province-lines', minzoom: PROVINCE_LINES_FROM,
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': PAINT.border,
@@ -195,7 +210,7 @@ export default {
     {
       // Province names: italic serif in soft brown ink with a light halo. Placed after the country names
       // and before the city names (higher layers are placed first), the largest provinces first.
-      id: 'province-names', above: 'city-labels', type: 'symbol', source: 'provinces', minzoom: 4, filter: PROVINCE_FROM,
+      id: 'province-names', above: 'city-labels', type: 'symbol', source: 'provinces', minzoom: PROVINCE_NAMES_FROM, filter: PROVINCE_FROM,
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [PROVINCE_FONT],

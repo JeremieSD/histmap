@@ -5,6 +5,7 @@ import { cityEnglish } from '../../scripts/cities/names.mjs';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { localEnglish, nameHoverText } from '../../src/era-styles/countries.js';
 import { ERA_DEFS } from '../../src/era-styles/index.js';
+import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from '../../src/era-styles/today.js';
 import { citiesFor } from '../../src/cities.js';
 import { PROVINCE_FONT, parseProvinces, provincesFor, qidNumbers } from '../../src/provinces.js';
 
@@ -99,9 +100,13 @@ describe('province layers of the today style', () => {
   const at = (id) => ids.indexOf(id);
   const layer = (id) => s.layers.find((l) => l.id === id);
 
-  it('has the province sources: the labels (filled by main.js) and the lines file', () => {
+  it('has the province sources, both empty: main.js fills the labels and gives the lines the file URL from zoom 3', () => {
     expect(s.sources.provinces).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-    expect(s.sources['province-lines']).toMatchObject({ type: 'geojson', data: 'http://x/data/provinces-lines.json' });
+    expect(s.sources['province-lines']).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, maxzoom: 8 });
+    expect(PROVINCE_LINES_FILE).toBe('provinces-lines.json');
+    expect(PROVINCE_LINES_FROM).toBe(3);
+    expect(s.layers.find((l) => l.id === 'province-names').minzoom).toBe(PROVINCE_NAMES_FROM);
+    expect(PROVINCE_NAMES_FROM).toBe(4);
     expect(validateStyleMin(s)).toEqual([]);
   });
 

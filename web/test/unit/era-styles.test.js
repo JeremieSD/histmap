@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import { countryColourExpr, countryNameExpr } from '../../src/era-styles/countries.js';
-import { ERA_DEFS, eraStyleFor } from '../../src/era-styles/index.js';
+import { ERA_DEFS, eraHasAreas, eraStyleFor } from '../../src/era-styles/index.js';
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
 import { graticule } from '../../src/era-styles/lines.js';
 import { ERAS } from '../../src/eras.js';
@@ -375,11 +375,33 @@ describe('today strategy-map style', () => {
   const land = ERA_DEFS.today.landLayers(CTX).map((l) => l.id);
 
   it('has the terrain raster, the relief and the areas sources', () => {
-    expect(s.sources.ne2).toMatchObject({ type: 'raster', url: 'pmtiles://http://x/data/terrain/ne2.pmtiles' });
+    expect(s.sources.ne2).toMatchObject({ type: 'raster', url: 'pmtiles://http://x/data/terrain/ne2.pmtiles', tileSize: 512 });
     expect(s.sources.relief).toMatchObject({ type: 'raster-dem', encoding: 'terrarium' });
-    expect(s.sources.relief.tiles[0]).toBe('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png');
+    // Through the relief protocol (relief.js), which fetches the AWS Terrain Tiles.
+    expect(s.sources.relief.tiles[0]).toBe('relief://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png');
     expect(s.sources['borders-areas']).toBeDefined();
     expect(validateStyleMin(s)).toEqual([]);
+  });
+
+  it('names its raster archive, and leaves the raster out when the archive failed', () => {
+    expect(ERA_DEFS.today.archive(CTX)).toBe('http://x/data/terrain/ne2.pmtiles');
+    const without = buildEraStyle(ERA_DEFS.today, { ...CTX, archiveFailed: true });
+    expect(without.sources.ne2).toBeUndefined();
+    expect(without.layers.map((l) => l.id)).not.toContain('terrain');
+    expect(without.layers[0]).toMatchObject({ id: 'background', paint: { 'background-color': '#c4b98f' } }); // the land tone
+    expect(validateStyleMin(without)).toEqual([]);
+  });
+
+  it('eraHasAreas: the eras whose style has the areas source', () => {
+    for (const e of ERAS) {
+      const year = e.until === null ? 2024 : e.until - 1;
+      expect(eraHasAreas(year)).toBe('borders-areas' in eraStyleFor(year, CTX).sources);
+    }
+    expect(eraHasAreas(2024)).toBe(true);
+  });
+
+  it('no other era names an archive', () => {
+    for (const [id, def] of Object.entries(ERA_DEFS)) if (id !== 'today') expect(def.archive).toBeUndefined();
   });
 
   it('orders background < land layers < sea < fills < borders < names', () => {

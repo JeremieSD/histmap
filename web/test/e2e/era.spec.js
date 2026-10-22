@@ -6,11 +6,14 @@ const BORDERS_MESSAGE = 'Historical borders are not available now.';
 /** The today relief tiles (AWS Terrain Tiles) are answered with one local tile, so the suite stays offline. */
 const TERRARIUM_TILE = readFileSync(new URL('../fixtures/terrarium.png', import.meta.url));
 
-/** `fail`: a glob of border files that answer 404; `slow`: a glob of border files that answer after 1.5 s. */
-async function open(page, hash = '', { fail = null, slow = null } = {}) {
+/** `fail`: a glob of border files that answer 404; `slow`: a glob of border files that answer after 1.5 s;
+ *  `reliefDown`: the relief tile host cannot be reached. */
+async function open(page, hash = '', { fail = null, slow = null, reliefDown = false } = {}) {
   await page.route('https://en.wikipedia.org/api/rest_v1/**', (r) => r.fulfill({ json: { extract: 'Summary.', thumbnail: null, content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/X' } } } }));
   await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
-  await page.route('https://s3.amazonaws.com/elevation-tiles-prod/**', (r) => r.fulfill({ contentType: 'image/png', body: TERRARIUM_TILE }));
+  await page.route('https://s3.amazonaws.com/elevation-tiles-prod/**', (r) => (reliefDown
+    ? r.abort('internetdisconnected')
+    : r.fulfill({ contentType: 'image/png', body: TERRARIUM_TILE })));
   if (fail) await page.route(fail, (r) => r.fulfill({ status: 404 }));
   if (slow) {
     await page.route(slow, async (r) => {
@@ -249,6 +252,54 @@ test('the today strategy map loads the areas, the terrain raster and the relief 
   expect(style).toEqual({ fills: 'borders-areas', hillshade: 'hillshade', font: ['Cinzel Regular'] });
   // The fills are drawn: the area features reach the tiles.
   await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['fills'] }).length)).toBeGreaterThan(0);
+});
+
+test('missing terrain raster: ready, no message, the today style without the raster on the land tone', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/terrain/ne2.pmtiles', (r) => r.fulfill({ status: 404 }));
+  await open(page, '#lat=42&lon=24&z=4&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  const style = await page.evaluate(() => {
+    const { map } = window.histmap;
+    return { ne2: Boolean(map.getSource('ne2')), terrain: Boolean(map.getLayer('terrain')), background: map.getPaintProperty('background', 'background-color'), fills: Boolean(map.getLayer('fills')) };
+  });
+  expect(style).toEqual({ ne2: false, terrain: false, background: '#c4b98f', fills: true });
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('relief tiles that cannot be reached: one request, flat relief, no message', async ({ page }) => {
+  const relief = [];
+  page.on('request', (r) => { if (r.url().includes('elevation-tiles-prod')) relief.push(r.url()); });
+  await open(page, '#lat=42&lon=24&z=6&y=2000,2024', { reliefDown: true });
+  await expect.poll(() => era(page)).toBe('today');
+  await page.evaluate(() => new Promise((r) => (window.histmap.map.loaded() ? r() : window.histmap.map.once('idle', r))));
+  expect(await page.evaluate(() => Boolean(window.histmap.map.getLayer('hillshade')))).toBe(true);
+  expect(relief.length).toBe(1); // the other tiles waited for the first and got flat tiles
+  await expect(page.locator('#message')).toBeHidden();
+});
+
+test('the province lines file loads only from zoom 3, the province names only from zoom 4', async ({ page }) => {
+  const lines = [];
+  page.on('request', (r) => { if (r.url().endsWith('/provinces-lines.json')) lines.push(r.url()); });
+  await open(page, '#lat=42&lon=24&z=1.5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await page.waitForTimeout(300);
+  expect(lines).toEqual([]);
+  const names = () => page.evaluate(async () => (await window.histmap.map.getSource('provinces').getData()).features.length);
+  expect(await names()).toBe(0);
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 3.5 }));
+  await expect.poll(() => lines.length).toBe(1);
+  expect(await names()).toBe(0);
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 4 }));
+  await expect.poll(names).toBeGreaterThan(0);
+  await expect.poll(() => lines.length).toBe(1);
+  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('province-lines').length)).toBeGreaterThan(0);
+  // Once per style: more zoom changes load nothing more.
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 5 }));
+  await page.waitForTimeout(300);
+  expect(lines.length).toBe(1);
 });
 
 test('the Imperial year global state follows the end of the range', async ({ page }) => {

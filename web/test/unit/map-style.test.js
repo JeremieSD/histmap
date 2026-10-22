@@ -158,6 +158,23 @@ describe('raster base maps', () => {
     expect(today.style.sources.ne2.url).toBe('pmtiles://http://site.test/sample/terrain/ne2.pmtiles');
   });
 
+  it('atlas kind adds the today raster archive first, and leaves the raster out if it fails', async () => {
+    const atlas = { slug: 'earth', basemap: { kind: 'atlas' } };
+    const asked = [];
+    const ok = await baseStyle(atlas, undefined, 10000, async (url) => { asked.push(url); }, { baseHref: 'http://site.test/' });
+    expect(asked).toEqual(['http://site.test/sample/terrain/ne2.pmtiles']);
+    expect(ok.style.sources.ne2).toBeDefined();
+    const failed = await baseStyle(atlas, undefined, 10000, async () => { throw new Error('HTTP 404'); }, { baseHref: 'http://site.test/' });
+    expect(failed.usedFallback).toBe(false);
+    expect(failed.style.sources.ne2).toBeUndefined();
+    expect(failed.style.layers.map((l) => l.id)).not.toContain('terrain');
+    expect(failed.style.layers.map((l) => l.id)).toContain('hillshade');
+    // Other eras need no archive.
+    asked.length = 0;
+    await baseStyle(atlas, undefined, 10000, async (url) => { asked.push(url); }, { endYear: 1600, baseHref: 'http://site.test/' });
+    expect(asked).toEqual([]);
+  });
+
   it('every base style has the sky', async () => {
     expect(fallbackStyle().sky).toEqual(SKY);
   });

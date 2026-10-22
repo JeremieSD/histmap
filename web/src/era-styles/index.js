@@ -15,3 +15,13 @@ export const ERA_DEFS = { ptolemaic, mappa, blaeu, imperial, pictorial, today };
 export function eraStyleFor(year, ctx) {
   return buildEraStyle(ERA_DEFS[eraFor(year)], ctx);
 }
+
+/** Whether the era style of `year` has the border areas source (a layer on the area features). */
+export function eraHasAreas(year) {
+  return 'borders-areas' in eraStyleFor(year, { glyphs: '', dataBase: '' }).sources;
+}
+
+/** The URL of the PMTiles archive that the era style of `year` reads (the today terrain raster), or null. */
+export function eraArchiveFor(year, ctx) {
+  return ERA_DEFS[eraFor(year)].archive?.(ctx) ?? null;
+}
