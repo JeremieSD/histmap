@@ -29,3 +29,13 @@ export function provincesFor(provinces, year) {
 export function parseProvinces(json) {
   return Array.isArray(json) ? json.filter((p) => Array.isArray(p?.names)) : [];
 }
+
+/** The QIDs of the provinces as whole numbers ("Q219" → 219), each once: the marker items have number QIDs. */
+export function qidNumbers(provinces) {
+  const out = new Set();
+  for (const p of provinces) {
+    const m = /^Q(\d+)$/.exec(p?.id ?? '');
+    if (m) out.add(Number(m[1]));
+  }
+  return [...out];
+}

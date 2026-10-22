@@ -36,5 +36,31 @@ MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
 ## Base maps and Earth style
 
 - `VITE_BASEMAP_BASE`: the URL of the directory with the planet base maps `<slug>.pmtiles`
-  (default `./sample/basemaps/`, which has only Moon and Mars at zoom 0–2). See `scripts/basemaps/README.md`.
+  (default `./sample/basemaps/`, which has only Moon and Mars at zoom 0–2). See `../scripts/basemaps/README.md`.
 - `VITE_EARTH_STYLE`: `atlas` (default, the site's own style on OpenFreeMap tiles), `none`, or a style URL.
+
+## Map data of the era styles
+
+The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots, city names,
+province names and lines, the state list and the terrain raster. The full set goes to `public/data/`
+(ignored by git); the sample in `public/sample/` is in git. Each step reads the output of the steps
+before it, so build them in this order (details and options in each script's README):
+
+```bash
+cd web
+# 1. Borders: the snapshots of all years (scripts/borders/README.md)
+npm run borders -- --out public/data --cache ../../histmap-borders-cache
+# 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
+npm run cities -- --out public/data
+# 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)
+npm run provinces -- --out public/data
+# 4. States: the items without a marker label in the today era; reads the cities (scripts/cities/README.md)
+npm run states -- --out public/data
+# 5. Terrain: the painted world raster of the today era, in WSL (scripts/terrain/README.md)
+wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/build.sh'
+```
+
+For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
+have their own sample commands in their READMEs). The relief of the today era is not built: the style reads
+the Terrain Tiles of AWS Open Data at run time. To run the dev server on the full set:
+`VITE_DATA_BASE=./data/ VITE_BASEMAP_BASE=./data/basemaps/ npm run dev`.

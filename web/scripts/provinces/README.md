@@ -12,6 +12,7 @@ npm run provinces -- --out public/data                               # full set 
 npm run provinces -- --out public/sample --bbox -12,34,42,62         # sample (in git)
 ```
 
+Step 3 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain).
 Options: `--borders <dir>` (border snapshots, default `public/data/borders`; the sample uses the full
 borders too), `--cache <dir>` (Wikidata cache, default `../../histmap-cities-cache`, the cache of the city
 build), `--ne-cache <dir>` (Natural Earth file, default `../../histmap-borders-cache`, the cache of the
@@ -22,8 +23,10 @@ Outputs:
 
 - `provinces.json` = `[{ id, lon, lat, area, en, names: [{ from, to, name }] }]`: `id` is the QID, `lon`/`lat`
   the label point (pole of inaccessibility of the province's largest polygon; for a province of several
-  Natural Earth units, of their union), `area` km² (all polygons), `en` the English label without generic
-  words (for the hover text; the "mul" label when there is no English one), `names` merged year ranges from
+  Natural Earth units, of their union), `area` km² (all polygons), `en` the English name for the
+  hover text (`englishName`: the English label, else the "mul" label, without generic words, but whole
+  when what is left is an adjective: "Silesian Voivodeship", "Jewish Autonomous Oblast"; first the
+  `CURATED_EN` of the curated table: "Flanders", "Wallonia", "Brussels"), `names` merged year ranges from
   2000 (`to: null` = open end). A province with no name in any year is left out.
 - `provinces-lines.json` = a FeatureCollection with one MultiLineString per country (`c` = Natural Earth
   `adm0_a3`): the boundary lines between two provinces of that country only (country borders come from the
@@ -106,12 +109,14 @@ Korea → Q884 (was North Korea), Republic of the Congo → Q971 (was the DR Con
 
 For each snapshot year from 2000 (and where the curated table changes):
 
-1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5): 822
-   provinces in `curated/` (region files with their romanization conventions at the top): the 684 that
-   the build listed (`curated/needed.json`), and labels in a wrong form (Belgian, Latvian, Cypriot,
+1. **Curated table** (`curated.mjs`, `CURATED_PROVINCES[qid] = [{ from, to, name }]`; Task 5, Task 8
+   for Greece): 835 provinces in `curated/` (region files with their romanization conventions at the
+   top): the 684 that the build listed (`curated/needed.json`), and labels in a wrong form (Belgian, Latvian, Cypriot,
    Serbian, Macedonian, Albanian, Belarusian, Mongolian and North Korean names, Sofia, Tibet, Shaanxi,
    Macau, Taiwan, the Lebanese governorates in French, Burkina Faso before 2025, capital provinces that
-   must agree with the city table).
+   must agree with the city table, the 13 Greek regions in the nominative without "Perifereia": "Kentriki
+   Makedonia", "Attiki"). A row can also give the English name of the hover text (`CURATED_EN`: the
+   Belgian regions, the four North Macedonian regions named after a direction: "Southwest").
 2. **Controlling state**: the state that holds the label point (else the province's country, P17, when no
    state with languages holds it). Its label codes are `stateLanguages[qid]` or `languagesOf` of the city
    build; Moldovan "mo" (Cyrillic labels) counts as Romanian.
@@ -134,8 +139,8 @@ For each snapshot year from 2000 (and where the curated table changes):
    (b) for a genitive, the capital city's (P36) name in the same language when the stems match
    ("Stockholms lan" → "Stockholm", "Vilniaus apskritis" → "Vilnius", "Qarku i Elbasanit" → "Elbasani");
    (c) else the full label with its generic word ("Moskovskaya oblast", "Lvivska oblast", "Minskaya
-   voblasts", "Vastra Gotalands lan", "Perifereia Attikis"). Adjectives never take the capital: an oblast
-   and its capital city are different places. The check runs only when a generic word was dropped.
+   voblasts", "Vastra Gotalands lan"; the Greek regions are in the curated table). Adjectives never
+   take the capital: an oblast and its capital city are different places. The check runs only when a generic word was dropped.
 6. Else no name (`null`).
 
 The build prints the provinces per rule (2026-10-21, provinces with the rule in any year): label as is
@@ -143,14 +148,17 @@ The build prints the provinces per rule (2026-10-21, provinces with the rule in 
 label 143; null because of the first language 714, null without any accepted label 5. It then lists
 the provinces that need a curated name: 684 before Task 5 (`curated/needed.json`: Thailand 77, Algeria
 48, Japan 47, Afghanistan 32, Iran 31, Egypt 27, …; South Lebanon and Nabatieh, null in 2006–2013, where
-the border data has no Lebanese control), 0 with the curated table.
+the border data has no Lebanese control), 0 with the curated table. 2026-10-22 (Task 8; as the build
+prints them, curated names not counted): label as is 1,362; generic word dropped 1,082; (a) 19, (b)
+12, (c) 99.
 
 Generic words (`GENERIC_WORDS` in `lib.mjs`, with tests) are dropped at the start or the end of a name,
 with a connector after or before them ("Region de Murcia" → "Murcia", "Mkoa wa Dodoma" → "Dodoma");
 some only before a connector ("Comunidad de Madrid" → "Madrid", but "Comunidad Valenciana"); a few
 proper names are kept ("Free State", "Republika Srpska", "Distrito Federal"); a name is never emptied. A
 capitalised article after the dropped word starts the name ("Departamento de La Paz" → "La Paz"); a
-lower-case one is a connector ("Region de la Araucania" → "Araucania").
+lower-case one is a connector ("Region de la Araucania" → "Araucania"). Task 8 added Saint Lucia's
+"Quarter", Singapore's "Community Development Council" and the Central African "Economic Prefecture".
 
 Known limits: Malta's names are Maltese ("Ghawdex", "Tal-Port Malta"). Natural Earth has shapes from before
 some reforms, and the names follow the shapes, not today's units: Nepal's 14 zones (provinces since 2015),

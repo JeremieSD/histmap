@@ -5,10 +5,11 @@ import { province as p } from './helpers.mjs';
 export default [
   // Belgium: the regions in their own language (Dutch for Flanders, French for Wallonia). Brussels is
   // Dutch and French; the city table names the city "Bruxelles" (Belgium, from 1830), and the region
-  // follows the city.
-  p('Q9337', 'Vlaanderen'),
-  p('Q231', 'Wallonie'),
-  p('Q240', 'Bruxelles', 'Q239'),
+  // follows the city. English names: Flanders, Wallonia, Brussels (the labels give "Flemish Region",
+  // "Brussels-Capital Region").
+  p('Q9337', 'Vlaanderen', null, 'Flanders'),
+  p('Q231', 'Wallonie', null, 'Wallonia'),
+  p('Q240', 'Bruxelles', 'Q239', 'Brussels'),
 
   // Bulgaria (the official Bulgarian transliteration, as "Sofia" in the city table): the oblast of Sofia
   // has only an adjectival name, so it keeps "oblast" (as the other adjectival names of the build:
@@ -55,15 +56,16 @@ export default [
   p('Q2017517', 'Kosovskomitrovacki okrug'),
 
   // North Macedonia: the statistical regions as "<adjective> region", lower case, in the official
-  // Macedonian romanization (sh, ch)
+  // Macedonian romanization (sh, ch). English names of the four regions named after a direction: the
+  // noun, not the bare adjective of the label ("Southwestern Statistical Region" → "Southwest").
   p('Q21115', 'Skopski region'),
   p('Q743691', 'Vardarski region'),
   p('Q1461478', 'Pelagoniski region'),
   p('Q1587956', 'Poloshki region'),
-  p('Q1415305', 'Jugozapaden region'),
-  p('Q2077037', 'Jugoistochen region'),
-  p('Q2077026', 'Severoistochen region'),
-  p('Q1465731', 'Istochen region'),
+  p('Q1415305', 'Jugozapaden region', null, 'Southwest'),
+  p('Q2077037', 'Jugoistochen region', null, 'Southeast'),
+  p('Q2077026', 'Severoistochen region', null, 'Northeast'),
+  p('Q1465731', 'Istochen region', null, 'East'),
 
   // Belarus: Belarusian with h for the Belarusian g (Hrodna had the Russian label "Grodnenskaya oblast")
   p('Q191061', 'Hrodzenskaya voblasts'),
@@ -105,4 +107,20 @@ export default [
   p('Q59153', 'Larnaka'),
   p('Q59148', 'Ammochostos'),
   p('Q59133', 'Pafos'),
+
+  // Greece: the regions in the nominative, without "Perifereia" (the labels are genitives after it:
+  // "Perifereia Kentrikis Makedonias"); the official romanization (ELOT 743), plain letters
+  p('Q17152', 'Kentriki Makedonia'),
+  p('Q165408', 'Dytiki Makedonia'),
+  p('Q171314', 'Anatoliki Makedonia kai Thraki'),
+  p('Q166919', 'Thessalia'),
+  p('Q180484', 'Ipeiros'),
+  p('Q1147674', 'Ionia Nisia'),
+  p('Q170291', 'Dytiki Ellada'),
+  p('Q199580', 'Sterea Ellada'),
+  p('Q758056', 'Attiki'),
+  p('Q202484', 'Peloponnisos'),
+  p('Q173620', 'Voreio Aigaio'),
+  p('Q173616', 'Notio Aigaio'),
+  p('Q34374', 'Kriti'),
 ];

@@ -26,7 +26,7 @@ import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel } from './panel-model.js';
-import { parseProvinces, provincesFor } from './provinces.js';
+import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
   buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
@@ -124,6 +124,13 @@ async function start() {
     statesPromise = null;
     return [];
   }));
+  // The items that are provinces get no marker label in the today era either: the province names name them.
+  let provinceQids = []; // the QIDs (numbers) of provinces.json; empty until it loads
+  /** The QIDs without a marker label in a style of `era`: the states in a quiet look, and the provinces in the today era. */
+  const noLabelFor = (era) => {
+    if (!lookOf(era).quiet) return [];
+    return era === 'today' && provinceQids.length ? [...new Set([...states, ...provinceQids])] : states;
+  };
   /** The marker look of `era` (the dark look without an era style). */
   const lookOf = (era) => (era ? ERA_DEFS[era].look : DARK_LOOK);
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
@@ -154,19 +161,22 @@ async function start() {
   async function composeStyle(globe) {
     const year = state.to;
     const era = hasEras(globe) ? eraFor(year) : null;
-    // A quiet look waits for states.json too (small; a failed load gives none at once).
-    const [{ style }, , loaded] = await Promise.all([
+    // A quiet look waits for states.json too (small; a failed load gives none at once), and the today
+    // era for provinces.json (its province names load with the style anyway).
+    const [{ style }, , loaded, provinces] = await Promise.all([
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
       era ? preloadEraImages(era, devicePixelRatio) : null,
       lookOf(era).quiet ? loadStates() : null,
+      era === 'today' ? loadProvinces() : null,
     ]);
     if (loaded?.length) states = loaded;
+    if (provinces?.length) provinceQids = qidNumbers(provinces);
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       await ensureArchive(globe.url);
       const look = lookOf(era);
       const filters = filterKey(era);
-      const noLabel = look.quiet ? states : [];
+      const noLabel = noLabelFor(era);
       const full = withItems(style, globe.url, groups, itemsFilter(state), look, labelFilter(era), noLabel);
       return { style: full, era, filters, noLabel, message: null };
     } catch {
@@ -184,7 +194,7 @@ async function start() {
   let citiesGeneration = 0;
   let provincesShown = null; // the names in the provinces source, joined
   let provincesGeneration = 0;
-  let statesShown = false; // whether the marker labels of the style on the map leave out the states
+  let noLabelShown = 0; // how many QIDs the marker labels of the style on the map leave out (states, provinces)
   let statesGeneration = 0;
   let preloadToken = 0;
   /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
@@ -222,7 +232,7 @@ async function start() {
     citiesGeneration++; // drop a city update that waits for the old style
     provincesShown = null;
     provincesGeneration++; // drop a province update that waits for the old style
-    statesShown = noLabel.length > 0;
+    noLabelShown = noLabel.length;
     statesGeneration++; // drop a label update that waits for the old style
   }
 
@@ -446,21 +456,25 @@ async function start() {
     provincesShown = key;
   }
 
-  /** In a quiet look, the states get no marker label once states.json loads (a style built before that has all labels). */
+  /** In a quiet look, the states (and in the today era the provinces) get no marker label once states.json
+   *  and provinces.json load (a style built before that has more labels). */
   async function syncStates() {
     const my = ++statesGeneration;
     const look = lookOf(shownEra);
-    if (!shownEra || !look.quiet || statesShown) return;
-    const loaded = await loadStates();
-    if (my !== statesGeneration || loaded.length === 0) return;
-    states = loaded;
+    if (!shownEra || !look.quiet) return;
+    const [loaded, provinces] = await Promise.all([loadStates(), shownEra === 'today' ? loadProvinces() : null]);
+    if (my !== statesGeneration) return;
+    if (loaded.length) states = loaded;
+    if (provinces?.length) provinceQids = qidNumbers(provinces);
+    const noLabel = noLabelFor(shownEra);
+    if (noLabel.length <= noLabelShown) return; // the lists only grow: nothing new to leave out
     while (my === statesGeneration && !map.getLayer(LABEL_LAYER)) {
       if (map.isStyleLoaded() && !map.getSource(SOURCE_ID)) return; // a style without markers
       await new Promise((r) => map.once('styledata', r));
     }
     if (my !== statesGeneration) return;
-    map.setLayoutProperty(LABEL_LAYER, 'text-field', labelText(look, states));
-    statesShown = true;
+    map.setLayoutProperty(LABEL_LAYER, 'text-field', labelText(look, noLabel));
+    noLabelShown = noLabel.length;
   }
 
   // Gilt ring on the place in the info panel (the source exists only on globes with markers).

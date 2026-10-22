@@ -12,7 +12,7 @@ import { polygonsOf } from '../borders/lib.mjs';
 import { controlLookup, controllersIn, plainLetters } from '../cities/names.mjs';
 import { CURATED as CURATED_CITIES } from '../cities/curated.mjs';
 import { createWikidata } from '../cities/wikidata.mjs';
-import { groupUnits, labelPoint, provinceLines, provinceTimeline, stripGeneric } from './lib.mjs';
+import { englishName, groupUnits, labelPoint, provinceLines, provinceTimeline, stripGeneric } from './lib.mjs';
 
 const MAX_BYTES = 3e6; // budget per output file
 const FROM_YEAR = 2000; // the border snapshots from this year give control (the today era)
@@ -63,7 +63,7 @@ async function cached(file, url) {
 
 const started = Date.now();
 const rules = JSON.parse(readFileSync(join(here, 'merge.json'), 'utf8'));
-const { CURATED_PROVINCES = {} } = await import(pathToFileURL(join(here, 'curated.mjs')).href);
+const { CURATED_PROVINCES = {}, CURATED_EN = {} } = await import(pathToFileURL(join(here, 'curated.mjs')).href);
 const curated = new Map(Object.entries(CURATED_PROVINCES));
 const hbQids = JSON.parse(readFileSync(join(here, '../borders/hb-qids.json'), 'utf8'));
 const languageStates = new Map(Object.entries(JSON.parse(readFileSync(join(here, '../cities/state-languages.json'), 'utf8'))));
@@ -171,7 +171,8 @@ for (const p of provinces) {
   }
   if (names.every((n) => n.name === null) || !inBox(p.lon, p.lat)) continue;
   const labels = entities.get(p.id)?.labels ?? {};
-  const en = stripGeneric(plainLetters(labels.en ?? labels.mul)) || null;
+  // The English name: the checked one of the curated table, else the label without generic words.
+  const en = CURATED_EN[p.id] ?? englishName(plainLetters(labels.en ?? labels.mul ?? ''));
   out.push({ id: p.id, lon: p.lon, lat: p.lat, area: p.area, en, names });
 }
 console.log(`name rules (provinces per rule, in any year; curated names not counted): ${Object.entries(stats).map(([k, v]) => `${k} ${v.size}`).join(', ')}`);

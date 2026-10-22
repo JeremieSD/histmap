@@ -69,6 +69,8 @@ export const GENERIC_WORDS = [
   'viloyati', 'viloyat', 'oblysy', 'oblusu', 'welayaty', 'voblasts',
   // Africa (Swahili, Moldova, Zulu/Xhosa, Hausa, Kinyarwanda, Malagasy) and Kurdish
   'mkoa', 'raionul', 'provense', 'iprovense', 'yankin', 'intara', 'faritra', 'parezgeha',
+  // Saint Lucia's quarters, Singapore's districts, the Central African economic prefectures
+  'quarter', 'community development council', 'economic prefecture',
 ];
 
 /** Words that are generic only before a connector ("Comunidad de Madrid", but "Comunidad Valenciana";
@@ -126,6 +128,18 @@ function stripWords(name) {
 }
 
 const capitalise = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+
+/** The English name of the hover text from a plain-letter English label: without generic words, unless
+ *  what is left is an adjective ("Silesian Voivodeship", "South Bohemian Region", "Jewish Autonomous
+ *  Oblast" stay whole: "Silesian" alone is not a name). An adjective ends in -ish, or in -ian with at
+ *  least 7 letters (not the pinyin of "Fujian Province"). Null for no label. */
+export function englishName(label) {
+  if (!label) return null;
+  const { text, removed } = stripWords(label);
+  const last = text.split(/[\s-]/).at(-1);
+  const adjective = /ish$/i.test(last) || (/ian$/i.test(last) && last.length >= 7);
+  return removed && adjective ? capitalise(label.trim()) : text || null;
+}
 
 // Chinese and Korean suffixes for province, region and city, cut from the label before romanization
 // (romanization writes Chinese and Korean as one word). Longest first.

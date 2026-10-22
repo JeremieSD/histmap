@@ -7,6 +7,8 @@ relief and water (`NE2_HR_LC_SR_W_DR`, 10 m, public domain). Run it in WSL (need
     bash web/scripts/terrain/build.sh                       # full: z0-6 -> web/public/data/terrain/ne2.pmtiles (ignored)
     bash web/scripts/terrain/build.sh --maxzoom 3 --out web/public/sample/terrain/ne2.pmtiles   # sample, in git
 
+Step 5 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain;
+the raster does not read the other steps, so it can also run first).
 Options: `--maxzoom N` (default 6), `--out FILE`, `--cache DIR` (default `../histmap-cities-cache/terrain`,
 next to the repository, outside git).
 
@@ -20,3 +22,9 @@ reaches the output path.
 - Sample archive (z0-3): 2,078,845 bytes (2.0 MB), sha256 `cae7653d2d30adc75b3005d0c48781c2255f0709f5405251035999c277d9eab4`
 
 Check an archive with `pmtiles show <file>`: tile type `webp`, bounds about +-85.05 latitude, min zoom 0.
+
+The relief shading of the today era is not built here: the style reads the Terrain Tiles of AWS Open Data
+(terrarium PNG, `TERRARIUM_TILES` in `src/era-styles/today.js`) at run time.
+
+Attribution: "Terrain: Natural Earth II (public domain); relief: Terrain Tiles (Mapzen and AWS Open Data;
+SRTM, GMTED, ETOPO1 and others)."

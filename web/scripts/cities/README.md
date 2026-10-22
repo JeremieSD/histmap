@@ -11,6 +11,7 @@ npm run cities -- --out public/data                               # full set (ig
 npm run cities -- --out public/sample --bbox -12,34,42,62         # sample (in git)
 ```
 
+Step 2 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain).
 Options: `--borders <dir>` (border snapshots, default `public/data/borders`; the sample uses the full
 borders too), `--cache <dir>` (default `../../histmap-cities-cache`). Build the borders first: the build
 reads `index.json` and the areas file of every snapshot, and stops with an error when `index.json` changes during the run
@@ -35,8 +36,11 @@ npm run states -- --out public/data                               # full set (ig
 npm run states -- --out public/sample --bbox -12,34,42,62         # sample (in git)
 ```
 
+Step 4 of the data build order in `../../README.md` (borders → cities → provinces → states → terrain).
+
 `states.json` = the QIDs (numbers) of the Earth marker items (`items.parquet`) that are states or former
-states: the today era shows their markers without a label (plan H, "map first, markers second"). Two
+states: the today era shows their markers without a label (plan H, "map first, markers second"; the items
+that are provinces, the QIDs of `provinces.json`, lose their label there too, see `src/main.js`). Two
 Wikidata Query Service queries give the candidates (all subclasses of `COUNTRY_CLASSES`, then their
 instances with coordinates; kept in `<cache>/states-candidates.json`, delete it to ask again); a candidate
 is kept when it is in `items.parquet` and its P31 passes `createClassTest` for `COUNTRY_CLASSES` but not

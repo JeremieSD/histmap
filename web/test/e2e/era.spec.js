@@ -680,3 +680,33 @@ test('today: an item listed in states.json keeps its marker but has no label', a
   await expect.poll(async () => (await shown()).circles).toContain(qid);
   expect((await shown()).labels).not.toContain(qid); // the same view gave it a label above
 });
+
+test('today: an item that is a province (its QID in provinces.json) keeps its marker but has no label', async ({ page }) => {
+  // As above: a labelled item of the view stands in for a province; states.json is empty, so only the
+  // province list leaves the label out.
+  const view = '#lat=48.14&lon=11.58&z=8&y=2000,2024';
+  const shown = () => page.evaluate(async () => {
+    const { map } = window.histmap;
+    if (!map.loaded()) await new Promise((r) => map.once('idle', r));
+    const props = (layer) => map.queryRenderedFeatures({ layers: [layer] }).map((f) => f.properties.qid);
+    return { labels: props('items-labels'), circles: props('items-circles') };
+  });
+  await open(page, view);
+  await expect.poll(async () => (await shown()).labels.length).toBeGreaterThan(0);
+  const qid = (await shown()).labels[0];
+  await page.route('**/states.json', (r) => r.fulfill({ json: [] }));
+  await page.route('**/provinces.json', async (r) => {
+    const json = await (await r.fetch()).json();
+    json.push({ id: `Q${qid}`, lon: 0, lat: 0, area: 1, en: 'Test', names: [{ from: 2000, to: null, name: 'Test' }] });
+    await r.fulfill({ json });
+  });
+  await page.goto('about:blank'); // a new load, not a hash change
+  await open(page, view);
+  // The label text is ['let', 'name', ['match', ['get', 'qid'], [QIDs], '', name], …].
+  await expect.poll(() => page.evaluate((q) => {
+    const name = window.histmap.map.getLayoutProperty('items-labels', 'text-field')[2];
+    return name[0] === 'match' && name[2].includes(q);
+  }, qid)).toBe(true);
+  await expect.poll(async () => (await shown()).circles).toContain(qid);
+  expect((await shown()).labels).not.toContain(qid);
+});

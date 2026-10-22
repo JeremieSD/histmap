@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   GENERIC_WORDS,
+  englishName,
   labelPoint,
   firstPart,
   groupUnits,
@@ -13,7 +14,7 @@ import {
   unitGroup,
 } from '../../scripts/provinces/lib.mjs';
 import { CURATED } from '../../scripts/cities/curated.mjs';
-import { CAPITAL_CITIES, CURATED_PROVINCES } from '../../scripts/provinces/curated.mjs';
+import { CAPITAL_CITIES, CURATED_EN, CURATED_PROVINCES } from '../../scripts/provinces/curated.mjs';
 
 const rules = JSON.parse(readFileSync(new URL('../../scripts/provinces/merge.json', import.meta.url), 'utf8'));
 
@@ -570,3 +571,56 @@ describe('Task 5 fix round 1', () => {
   });
 });
 
+
+describe('Task 8: name polish', () => {
+  const name = (qid) => CURATED_PROVINCES[qid].map((n) => n.name).join('/');
+
+  it('names the Greek regions in the nominative, without "Perifereia"', () => {
+    const greek = {
+      Q17152: 'Kentriki Makedonia', Q165408: 'Dytiki Makedonia', Q171314: 'Anatoliki Makedonia kai Thraki',
+      Q166919: 'Thessalia', Q180484: 'Ipeiros', Q1147674: 'Ionia Nisia', Q170291: 'Dytiki Ellada',
+      Q199580: 'Sterea Ellada', Q758056: 'Attiki', Q202484: 'Peloponnisos', Q173620: 'Voreio Aigaio',
+      Q173616: 'Notio Aigaio', Q34374: 'Kriti',
+    };
+    for (const [qid, n] of Object.entries(greek)) expect(name(qid), qid).toBe(n);
+  });
+
+  it('has no name in the full build that starts with "Perifereia"', () => {
+    const full = new URL('../../public/data/provinces.json', import.meta.url);
+    let provinces;
+    try {
+      provinces = JSON.parse(readFileSync(full, 'utf8'));
+    } catch {
+      return; // the full build is not in git
+    }
+    const bad = provinces.flatMap((p) => p.names.map((n) => n.name)).filter((n) => /^Perifereia/.test(n));
+    expect(bad).toEqual([]);
+  });
+
+  it('drops the quarters, community development councils and economic prefectures', () => {
+    expect(stripGeneric('Gros Islet Quarter')).toBe('Gros Islet');
+    expect(stripGeneric('South West Community Development Council')).toBe('South West');
+    expect(stripGeneric('Nana-Grebizi Economic Prefecture')).toBe('Nana-Grebizi');
+  });
+
+  it('gives proper English names: the curated ones, and an adjective keeps its generic word', () => {
+    expect(CURATED_EN).toMatchObject({ Q9337: 'Flanders', Q231: 'Wallonia', Q240: 'Brussels', Q1415305: 'Southwest' });
+    for (const en of Object.values(CURATED_EN)) expect(en).toMatch(/^[A-Z][A-Za-z' -]*$/);
+    expect(englishName('Silesian Voivodeship')).toBe('Silesian Voivodeship');
+    expect(englishName('South Bohemian Region')).toBe('South Bohemian Region');
+    expect(englishName('Jewish Autonomous Oblast')).toBe('Jewish Autonomous Oblast');
+    expect(englishName('Fujian Province')).toBe('Fujian');
+    expect(englishName('Bolu Province')).toBe('Bolu');
+    expect(englishName('Bavaria')).toBe('Bavaria');
+    expect(englishName('')).toBe(null);
+  });
+
+  it('has no bare adjective as an English name in the sample', () => {
+    const sample = JSON.parse(readFileSync(new URL('../../public/sample/provinces.json', import.meta.url), 'utf8'));
+    const byId = new Map(sample.map((p) => [p.id, p.en]));
+    expect(byId.get('Q9337')).toBe('Flanders');
+    expect(byId.get('Q240')).toBe('Brussels');
+    const bare = sample.map((p) => p.en).filter((en) => en && /^[A-Za-z-]+(ish|ian)$/.test(en) && en.length >= 7);
+    expect(bare).toEqual([]);
+  });
+});

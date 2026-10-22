@@ -6,7 +6,7 @@ import { buildEraStyle } from '../../src/era-styles/build.js';
 import { localEnglish, nameHoverText } from '../../src/era-styles/countries.js';
 import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { citiesFor } from '../../src/cities.js';
-import { PROVINCE_FONT, parseProvinces, provincesFor } from '../../src/provinces.js';
+import { PROVINCE_FONT, parseProvinces, provincesFor, qidNumbers } from '../../src/provinces.js';
 
 const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' };
 
@@ -45,6 +45,12 @@ describe('parseProvinces', () => {
     expect(parseProvinces([BAYERN, { id: 'Q2' }, null])).toEqual([BAYERN]);
     expect(parseProvinces({ provinces: [] })).toEqual([]);
     expect(parseProvinces(null)).toEqual([]);
+  });
+});
+
+describe('qidNumbers', () => {
+  it('gives the province QIDs as numbers, each once, for the list of items without a label', () => {
+    expect(qidNumbers([{ id: 'Q980' }, { id: 'Q219' }, { id: 'Q980' }, { id: 'X1' }, {}, null])).toEqual([980, 219]);
   });
 });
 
