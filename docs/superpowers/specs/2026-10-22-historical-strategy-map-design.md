@@ -1,6 +1,6 @@
 # Historical eras as strategy maps — design
 
-Date: 2026-10-22. Status: agreed in chat with the user, part by part; builder check done (no question needed the user; the answers are Claude's calls in section 5a).
+Date: 2026-10-22. Status: approved by the user ("I am fine with the rest"), part by part; builder check done (no question needed the user; the answers are Claude's calls in section 5a).
 
 ## 1. Intent
 
@@ -48,7 +48,8 @@ A throwaway spike (branch `spike-blaeu-terrain`, commit on top of `wheel-names`;
 
 ## 5a. Claude's calls after the builder check
 
-- **Coast:** as in the modern map: the era's own sea layer is drawn again above the fills (the `sea-cover` way of `today.js`, in each era's sea paint or pattern), so no build-time clipping. Today's coastline (OpenFreeMap water) is used for all years; errors on drained or flooded land (Zuiderzee, Aral) are accepted.
+- **Coast:** as in the modern map: the era's own sea layer is drawn again above the fills (the `sea-cover` way of `today.js`, in each era's sea paint or pattern), so no build-time clipping. Today's coastline (OpenFreeMap water) is the base for all years.
+- **Dynamic coasts** (user asked "is it possible for coasts to be dynamic?" and accepted the proposal): a small hand-made file of "old water" areas, each with a start and end year, drawn in the era's sea paint above the fills while the map year is in its range (same time filter as the borders). First set (about 20–40 areas): Zuiderzee polders (Flevoland, Wieringermeer, Noordoostpolder) before their drainage; the Aral Sea before its shrinking (Natural Earth historic lakes, public domain); the head of the Persian Gulf near Ur in early antiquity; the silted bays of Miletus and Ephesus; the Ravenna / Po delta coast in Roman times; large modern land reclamation (Dubai, Singapore, Tokyo Bay, Hong Kong). Shapes from Natural Earth (historic lakes, admin-1 for Flevoland) or drawn by hand from free-to-use old maps; marked approximate in About. Old land that is sea today (before the 1287 Zuiderzee flood) is optional and rare; it gets land paint, no relief and no fill. Changes not in the list stay at today's coast. Part of Plan I, after the coast cover.
 - **Speed:** measure first (Plan I builds without pre-tiling); pre-tiled areas only if an era is over the budget of section 4 by more than 25 %.
 - **Peoples vs states:** Claude decides (the user delegated these decisions); the list is a reviewed file in the repo with a reason per doubtful case; the user judges by screenshots afterwards. A wrong call is fixable data, not a gate.
 - **Identity table:** Claude writes it (with one-line reasons, as `countries.js`); the Plan H rule holds: the famous colour wins and the less famous neighbour is repaired. Lineage aliases are complete for the famous states; the rest uses the computed colour.
