@@ -302,6 +302,20 @@ test('the province lines file loads only from zoom 3, the province names only fr
   expect(lines.length).toBe(1);
 });
 
+test('a failed province lines load is tried again at the next zoom change', async ({ page }) => {
+  let n = 0;
+  await page.route('**/provinces-lines.json', (r) => (++n === 1 ? r.fulfill({ status: 503 }) : r.continue()));
+  await open(page, '#lat=42&lon=24&z=1.5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 4 }));
+  await expect.poll(() => n).toBe(1);
+  await page.waitForTimeout(300);
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: 4.5 }));
+  await expect.poll(() => n).toBe(2);
+  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('province-lines').length)).toBeGreaterThan(0);
+  await expect(page.locator('#message')).toBeHidden();
+});
+
 test('the Imperial year global state follows the end of the range', async ({ page }) => {
   await open(page, '#y=1800,1880');
   await expect.poll(() => era(page)).toBe('imperial');

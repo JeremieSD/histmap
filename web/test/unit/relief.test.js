@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { RELIEF_TILES, RETRY_MS, createReliefProtocol, flatTile } from '../../src/relief.js';
+import { FAILURES_TO_STOP, RELIEF_TILES, RETRY_MS, createReliefProtocol, flatTile } from '../../src/relief.js';
 
 const TILE = 'relief://s3.amazonaws.com/elevation-tiles-prod/terrarium/5/17/11.png';
 const bytes = (n) => new Uint8Array([n, n, n]).buffer;
@@ -95,5 +95,40 @@ describe('relief protocol', () => {
     await expect(cancelled).rejects.toThrow();
     expect(first(await waiting)).toBe(9);
     expect(calls.length).toBe(2);
+  });
+
+  it('after the server worked, one failed tile does not make the tiles flat; FAILURES_TO_STOP in a row do', async () => {
+    expect(FAILURES_TO_STOP).toBe(3);
+    const answers = [ok(1), null, ok(2), null, null, null, ok(3)]; // null: a network error
+    let calls = 0;
+    const load = createReliefProtocol(async () => {
+      const a = answers[calls++];
+      if (!a) throw new TypeError('Failed to fetch');
+      return a;
+    }, () => 0);
+    const get = () => load({ url: TILE }, new AbortController());
+    expect(first(await get())).toBe(1);
+    await get(); // one failure: a flat tile
+    expect(first(await get())).toBe(2); // still fetched; the success resets the count
+    await get();
+    await get();
+    await get(); // the third failure in a row: the server counts as down
+    expect(calls).toBe(6);
+    await get();
+    expect(calls).toBe(6); // flat, not fetched
+  });
+
+  it('a tile that waits for the test request stops at once when it is cancelled', async () => {
+    const gate = deferred();
+    const load = createReliefProtocol(async () => {
+      await gate.promise;
+      return ok(1);
+    });
+    load({ url: TILE }, new AbortController()); // the test request
+    const ac = new AbortController();
+    const waiting = load({ url: TILE }, ac);
+    ac.abort();
+    await expect(waiting).rejects.toThrow();
+    gate.resolve();
   });
 });

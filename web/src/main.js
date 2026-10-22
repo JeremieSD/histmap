@@ -18,7 +18,7 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
-import { ERA_DEFS, eraHasAreas } from './era-styles/index.js';
+import { ERA_DEFS, eraArchiveFor, eraHasAreas } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
@@ -52,6 +52,18 @@ const BORDERS_MESSAGE = 'Historical borders are not available now.';
 /** The absolute URL of `path` in the data folder. */
 const dataUrl = (path) => new URL(path, new URL(DATA_BASE, document.baseURI)).href;
 
+const archiveLoads = new Map(); // archive URL -> its header load while it runs
+/** pmtiles caches a failed header request, so an archive is added only after it loads. Calls for an
+ *  archive whose header loads now share that load; a failed load is not kept, so the next call tries again. */
+async function ensureArchive(url) {
+  if (protocol.get(url)) return;
+  if (!archiveLoads.has(url)) {
+    const p = new PMTiles(url);
+    archiveLoads.set(url, p.getHeader().then(() => protocol.add(p)).finally(() => archiveLoads.delete(url)));
+  }
+  await archiveLoads.get(url);
+}
+
 async function getJson(path) {
   const res = await fetch(dataUrl(path));
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -70,6 +82,14 @@ async function start() {
   }
   const globes = mergeGlobes(entries, document.baseURI, GLOBE_CONFIG);
   const state = parseHash(location.hash, defaultState(groups.length), globes.map((g) => g.slug), groups.length);
+  // The archive headers of the first style (the markers, and an era raster) load while the map is made:
+  // the style waits for them, and on a slow network each is a round trip (composeStyle uses these loads).
+  {
+    const first = globes.find((g) => g.slug === state.globe) ?? globes[0];
+    if (first?.url) ensureArchive(first.url).catch(() => {});
+    const raster = first?.basemap.kind === 'atlas' ? eraArchiveFor(state.to, { dataBase: dataUrl('') }) : null;
+    if (raster) ensureArchive(raster).catch(() => {});
+  }
 
   const map = new maplibregl.Map({
     container: 'map',
@@ -108,17 +128,21 @@ async function start() {
 
   // The city names are decoration: if cities.json fails, the era styles show no city labels and no
   // message (spec 4.5); a failed load is tried again at the next settle.
+  // The first border files of the page (start of the page, below); the first loads of cities.json and
+  // provinces.json wait for them, so on a slow network the borders, which the first view waits for, get
+  // the bandwidth first (NET 20: ready about 200 ms sooner, Plan H Task 9).
+  let firstBorders = Promise.resolve();
   let cities = []; // the loaded cities; empty until cities.json loads
   let citiesYear = null; // the end year of the city names on the map (set at each settle)
   let citiesNamed = ''; // the QIDs of the cities named in `citiesYear`, joined
   let citiesPromise = null;
-  const loadCities = () => (citiesPromise ??= getJson('cities.json').then(parseCities, () => {
+  const loadCities = () => (citiesPromise ??= firstBorders.then(() => getJson('cities.json')).then(parseCities, () => {
     citiesPromise = null;
     return [];
   }));
   // The province names are decoration too (today style only): no names and no message if provinces.json fails.
   let provincesPromise = null;
-  const loadProvinces = () => (provincesPromise ??= getJson('provinces.json').then(parseProvinces, () => {
+  const loadProvinces = () => (provincesPromise ??= firstBorders.then(() => getJson('provinces.json')).then(parseProvinces, () => {
     provincesPromise = null;
     return [];
   }));
@@ -164,14 +188,6 @@ async function start() {
     return true;
   }
 
-  // pmtiles caches a failed header request, so an archive is added only after it loads.
-  async function ensureArchive(url) {
-    if (protocol.get(url)) return;
-    const p = new PMTiles(url);
-    await p.getHeader();
-    protocol.add(p);
-  }
-
   const hasEras = (globe) => globe.basemap.kind === 'atlas';
   const currentGlobe = () => globes.find((g) => g.slug === state.globe) ?? globes[0];
 
@@ -187,13 +203,15 @@ async function start() {
       loadLanguages();
     }
     if (era === 'today') loadProvinces();
-    const [{ style }] = await Promise.all([
+    // The marker archive loads beside the base style (which may load an era raster archive), not after it.
+    const [{ style }, , markers] = await Promise.all([
       baseStyle(globe, fetch, 10000, ensureArchive, { endYear: year }),
       era && hasImages(era) ? preloadEraImages(era, devicePixelRatio) : null,
+      globe.url ? ensureArchive(globe.url).then(() => true, () => false) : null,
     ]);
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
-      await ensureArchive(globe.url);
+      if (!markers) throw new Error('marker archive');
       const look = lookOf(era);
       const filters = filterKey(era);
       const noLabel = noLabelFor(era);
@@ -499,6 +517,10 @@ async function start() {
     if (shownEra === 'today' && provincesShown === null && map.getZoom() >= PROVINCE_NAMES_FROM) syncProvinces();
   });
   map.on('styledata', syncProvinceLines);
+  // A failed load of the file (no message: the lines are decoration) is tried again at the next sync.
+  map.on('error', (e) => {
+    if (e.sourceId === 'province-lines') provinceLinesSource = null;
+  });
 
   /** In a quiet look, the states (and in the today era the provinces) get no marker label once states.json
    *  and provinces.json load (a style built before that has more labels). */
@@ -670,11 +692,13 @@ async function start() {
   // the style is built; the stores keep the loads, so syncBorders and syncCities use them. A failed load
   // is tried again there.
   if (hasEras(currentGlobe())) {
-    borders.years().then((years) => {
+    firstBorders = borders.years().then((years) => {
       const snap = bordersFor(years, state.from, state.to);
-      for (const year of [snap.start, snap.end]) if (year !== null) borders.load(year, 'lines').catch(() => {});
-      if (snap.end !== null && eraHasAreas(state.to)) borders.load(snap.end, 'areas').catch(() => {});
-    }, () => {});
+      const loads = [];
+      for (const year of [snap.start, snap.end]) if (year !== null) loads.push(borders.load(year, 'lines'));
+      if (snap.end !== null && eraHasAreas(state.to)) loads.push(borders.load(snap.end, 'areas'));
+      return Promise.all(loads);
+    }).catch(() => {}); // a failed load is tried again by syncBorders; the others go on
     loadCities();
     if (eraFor(state.to) === 'today') loadProvinces();
     if (lookOf(eraFor(state.to)).quiet) {
