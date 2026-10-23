@@ -58,9 +58,12 @@ export function createPrefetcher(cache, {
   let running = 0;
   const waiting = []; // the requests that wait for a free place, first in first out
   let bytes = 0;
-  let stopped = false;
+  let stopped = false; // no new range: the byte cap or a failed request; ranges admitted before still load
+  let dead = false; // the chain is not live any more: nothing more loads
   const sources = new Map(); // archive URL -> its fetch source
 
+  // why: the places are per chain. After an era change the old chain stops at its next live() check, so for a
+  // moment its requests in flight (at most 3) and the new chain's run together; they are short range reads.
   async function place() {
     while (running >= limit) await new Promise((r) => waiting.push(r));
     running++;
@@ -70,20 +73,21 @@ export function createPrefetcher(cache, {
     waiting.shift()?.();
   }
 
-  /** Loads a byte range of the archive at `url` into the cache; false when the chain has stopped. A range that
-   *  is in the cache, or loads now (a tile that MapLibre asked for), costs nothing. */
+  /** Loads a byte range of the archive at `url` into the cache; false when the range is refused (the chain takes
+   *  no new range: the byte cap, a failed request) or the chain is not live. A range that is in the cache, or
+   *  loads now (a tile that MapLibre asked for), costs nothing. */
   async function range(url, offset, length) {
-    if (stopped) return false;
+    if (stopped || dead) return false;
     if (cache.has(url, offset, length)) return true;
     if (bytes + length > maxBytes) {
-      stopped = true;
+      stopped = true; // why: only new ranges are refused; the ones admitted inside the cap still load
       return false;
     }
     bytes += length;
     await place();
     try {
-      if (stopped || !(await live())) {
-        stopped = true;
+      if (dead || !(await live())) {
+        dead = true;
         return false;
       }
       if (!sources.has(url)) sources.set(url, inner(url));
@@ -106,7 +110,7 @@ export function createPrefetcher(cache, {
     const root = await archive.cache.getDirectory(archive.source, h.rootDirectoryOffset, h.rootDirectoryLength, h);
     const loads = [];
     for (const [z, x, y] of list) {
-      if (stopped) break;
+      if (stopped || dead) break;
       if (z < h.minZoom || z > h.maxZoom) continue;
       const id = zxyToTileId(z, x, y);
       let entry = findTile(root, id);
@@ -128,9 +132,9 @@ export function createPrefetcher(cache, {
     get bytes() {
       return bytes;
     },
-    /** Whether the chain has stopped. */
+    /** Whether the chain takes no new range (the byte cap, a failed request, or not live). */
     get stopped() {
-      return stopped;
+      return stopped || dead;
     },
   };
 }

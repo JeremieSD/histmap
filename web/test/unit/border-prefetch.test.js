@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { randomBytes } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
-import { PMTiles } from 'pmtiles';
+import { PMTiles, findTile, zxyToTileId } from 'pmtiles';
 import { createRangeCache } from '../../src/archive-cache.js';
 import {
   ENTRY_BYTES, PREFETCH_IN_FLIGHT, PREFETCH_MAX_BYTES, createPrefetcher, viewTileZoom, viewTiles,
@@ -121,6 +121,22 @@ describe('raw prefetch', () => {
     expect(calls).toEqual([[0, 100], [100, 100]]);
   });
 
+  it('a range over the cap is refused, but the ranges admitted before it still load', async () => {
+    const slow = slowSource();
+    const prefetch = createPrefetcher(createRangeCache(), { inner: () => slow.source, limit: 1, maxBytes: 250 });
+    const a = prefetch.range('http://x/a.pmtiles', 0, 100);
+    const b = prefetch.range('http://x/a.pmtiles', 100, 100); // admitted, waits for a place
+    expect(await prefetch.range('http://x/a.pmtiles', 200, 100)).toBe(false); // over the cap
+    for (let i = 0; i < 4; i++) {
+      await flush();
+      slow.release();
+    }
+    expect(await a).toBe(true);
+    expect(await b).toBe(true);
+    expect(slow.calls).toBe(2);
+    expect(prefetch.stopped).toBe(true);
+  });
+
   it('a range in the cache costs no request and no bytes', async () => {
     const calls = [];
     const inner = memorySource(new Uint8Array(1000), calls);
@@ -168,11 +184,16 @@ describe('raw prefetch', () => {
     const archive = new PMTiles(cache.source(url, inner));
     const h = await archive.getHeader();
     expect(h.leafDirectoryLength).toBeGreaterThan(0);
-    const decompress = vi.spyOn(archive, 'decompress');
     const prefetch = createPrefetcher(cache, { inner: () => inner });
     const view = [...viewTiles([-180, -85, 180, 85], 2), [8, 3, 4], [8, 200, 70], [8, 5, 255]]; // the last is not in the archive
     await (await prefetch.tiles(archive, url, view)).done;
-    expect(decompress).not.toHaveBeenCalled(); // why: pmtiles decompresses tiles with it (directories go through its cache)
+    // The cache keeps the tile ranges raw: still gzip (1f 8b), not decompressed.
+    const root = await archive.cache.getDirectory(archive.source, h.rootDirectoryOffset, h.rootDirectoryLength, h);
+    for (const [z, x, y] of viewTiles([-180, -85, 180, 85], 2)) {
+      const e = findTile(root, zxyToTileId(z, x, y));
+      const raw = new Uint8Array((await cache.source(url, inner).getBytes(h.tileDataOffset + e.offset, e.length)).data);
+      expect([raw[0], raw[1]]).toEqual([0x1f, 0x8b]);
+    }
     const before = calls.length;
     for (const [z, x, y] of view) await archive.getZxy(z, x, y);
     expect(calls.length).toBe(before);
