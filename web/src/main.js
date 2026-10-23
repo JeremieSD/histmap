@@ -87,9 +87,17 @@ const BORDER_TILE_SIZE = 512;
 /** Opens a border archive (Plan K) for the pmtiles protocol; it reads its byte ranges through the range cache.
  *  Only the header (one request, with the root directory) is on the path of the borders. */
 async function openBorderArchive(url) {
+  // why: an archive the store let go while it showed keeps its instance (inUse), so an open again uses it
+  if (protocol.get(url)) return;
   const p = new PMTiles(rangeCache.source(url));
   await p.getHeader();
   protocol.add(p); // why: only after the load, as in ensureArchive: pmtiles caches a failed header request
+}
+
+/** Removes an archive the border store let go from the pmtiles protocol. why: each instance keeps its decoded
+ *  root directory (about 0.5 MB), and the protocol keeps every instance it was given. */
+function closeBorderArchive(url) {
+  protocol.tiles.delete(url);
 }
 
 const paletteChecked = new Set(); // the areas archives whose palette was checked (or is checked now)
@@ -497,7 +505,12 @@ async function start() {
   // Era style and borders follow the range after it stops for 250 ms, or at once when a handle is
   // let go or an era shortcut is picked (era-styles spec 2.1, 4.5).
   // why: absolute URLs, as for the terrain archive: the pmtiles URLs are fetched in the protocol, not by getJson
-  const borders = createBorderStore(getJson, dataUrl(''), openBorderArchive);
+  // why: inUse keeps the archives of the border sources on the map (shown, parked or kept until a swap) in the
+  // protocol; pmtiles would make a new instance for a tile of a missing one, but without the range cache
+  const borders = createBorderStore(getJson, dataUrl(''), openBorderArchive, undefined, {
+    onEvict: closeBorderArchive,
+    inUse: (url) => borderArchivesOnMap().has(url),
+  });
   let settleGeneration = 0;
   let bordersGeneration = 0;
   let bordersFailed = null; // "start,end" of the last failed load; retried at the next snapshot change
@@ -547,6 +560,7 @@ async function start() {
     if (e.tile && isBorderSource(e.sourceId)) tilesIn.add(e.sourceId);
   });
   map.on('error', (e) => {
+    // why: no message when tile ranges fail after the header opened (the borders stay blank): spec 4.5 covers the open only
     if (isBorderSource(e.sourceId)) tilesIn.add(e.sourceId);
   });
 
@@ -561,6 +575,20 @@ async function start() {
   }
   debug.borderSource = (role) => slots[role]?.sid ?? null;
   debug.borderLayer = liveLayer;
+
+  /** The URLs (no `pmtiles://`) of the border archives of the sources on the map: the shown and parked ones,
+   *  and the ones that show until a swap. */
+  function borderArchivesOnMap() {
+    const urls = new Set();
+    const add = (tiles) => {
+      if (tiles?.startsWith(PMTILES)) urls.add(tiles.slice(PMTILES.length).replace(/\/\{z\}\/\{x\}\/\{y\}$/, ''));
+    };
+    for (const slot of Object.values(slots)) add(slot.url);
+    for (const sid of [...Object.values(slots).map((slot) => slot.sid), ...retire.sources]) {
+      add(map.getSource(sid)?.serialize().tiles?.[0]);
+    }
+    return urls;
+  }
 
   /** The plan (border-swap.js) for an era change to `style` that keeps the borders and fills on the map until
    *  the new ones are in; null if none show. The old country names go at once. why: kept names take the

@@ -50,6 +50,7 @@ export function createRangeCache(maxBytes = RANGE_CACHE_BYTES) {
   }
 
   async function read(url, inner, offset, length, signal, etag) {
+    // why: no ETag in the key: the data changes only on a redeploy, and a reload clears the cache
     const value = await load(`${url}|${offset}|${length}`, inner, offset, length, etag);
     signal?.throwIfAborted();
     return copy(value);

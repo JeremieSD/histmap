@@ -104,6 +104,55 @@ describe('border store', () => {
     expect(openArchive).toHaveBeenCalledTimes(34);
   });
 
+  it('tells onEvict the URL of each archive that leaves the cache (after its open)', async () => {
+    const fetchJson = vi.fn(async () => Array.from({ length: 4 }, (_, i) => ({ year: i, linesTiles: `tiles/${i}.lines.pmtiles` })));
+    const onEvict = vi.fn();
+    const store = createBorderStore(fetchJson, '', async () => ({}), 2, { onEvict });
+    for (let i = 0; i < 3; i++) await store.archive(i, 'lines');
+    await new Promise((r) => setTimeout(r, 0));
+    expect(onEvict.mock.calls).toEqual([['borders/tiles/0.lines.pmtiles']]);
+    await store.archive(1, 'lines'); // 2 is now the least recently used
+    await store.archive(3, 'lines');
+    await new Promise((r) => setTimeout(r, 0));
+    expect(onEvict.mock.calls).toEqual([['borders/tiles/0.lines.pmtiles'], ['borders/tiles/2.lines.pmtiles']]);
+  });
+
+  it('does not evict an archive that is in use (the shown or parked borders): the next one goes', async () => {
+    const fetchJson = vi.fn(async () => Array.from({ length: 4 }, (_, i) => ({ year: i, linesTiles: `tiles/${i}.lines.pmtiles` })));
+    const onEvict = vi.fn();
+    const shown = new Set(['borders/tiles/0.lines.pmtiles']);
+    const openArchive = vi.fn(async () => ({}));
+    const store = createBorderStore(fetchJson, '', openArchive, 2, { onEvict, inUse: (url) => shown.has(url) });
+    for (let i = 0; i < 3; i++) await store.archive(i, 'lines');
+    await new Promise((r) => setTimeout(r, 0));
+    expect(onEvict.mock.calls).toEqual([['borders/tiles/1.lines.pmtiles']]);
+    await store.archive(0, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(3); // 0 stayed open
+    shown.clear(); // 0 shows no more: it goes at the next open past the size
+    shown.add('borders/tiles/2.lines.pmtiles');
+    await store.archive(3, 'lines');
+    await new Promise((r) => setTimeout(r, 0));
+    expect(onEvict.mock.calls.slice(1)).toEqual([['borders/tiles/0.lines.pmtiles']]);
+  });
+
+  it('does not evict an archive that opens again before its first open ends', async () => {
+    const fetchJson = vi.fn(async () => Array.from({ length: 2 }, (_, i) => ({ year: i, linesTiles: `tiles/${i}.lines.pmtiles` })));
+    const onEvict = vi.fn();
+    const ends = [];
+    const openArchive = vi.fn(() => new Promise((r) => ends.push(r)));
+    const store = createBorderStore(fetchJson, '', openArchive, 1, { onEvict });
+    const a = store.archive(0, 'lines');
+    await new Promise((r) => setTimeout(r, 0));
+    const b = store.archive(1, 'lines'); // 0 leaves the cache while it opens
+    await new Promise((r) => setTimeout(r, 0));
+    const c = store.archive(0, 'lines'); // and comes back (1 leaves)
+    await new Promise((r) => setTimeout(r, 0));
+    for (const end of ends) end({});
+    await Promise.all([a, b, c]);
+    await new Promise((r) => setTimeout(r, 0));
+    expect(onEvict.mock.calls).toEqual([['borders/tiles/1.lines.pmtiles']]);
+  });
+
   it('does not keep a failed open: the next call tries again', async () => {
     let fail = true;
     const openArchive = vi.fn(async () => {

@@ -56,8 +56,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   layers wait below the opaque background; the old borders and fills stay on screen until the new tiles are
   in, then the new layers move into place and the old source goes, in one frame (`src/border-swap.js`; no
   frame without borders). An empty source is made again in place. The archives read their byte ranges through
-  an in-memory cache of 64 MB (`src/archive-cache.js`), so a revisit makes no request; the store keeps 32
-  archives open. In idle time a prefetch (`src/border-prefetch.js`) puts raw byte ranges into that cache, at
+  an in-memory cache of 64 MB (`src/archive-cache.js`), so a revisit makes no request; the store keeps the
+  last 32 archives open (and all archives of the border sources on the map) and removes the others from the
+  pmtiles protocol. In idle time a prefetch (`src/border-prefetch.js`) puts raw byte ranges into that cache, at
   most 3 requests at once and 8 MB per shown era: first the start and end archives of the era buttons next
   to the shown era (areas before lines) with their tiles of the view, each followed by the glyph PBFs (the
   text layers shown at the zoom, all range files; they count against the 8 MB), the GeoJSON files and the
@@ -69,6 +70,13 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
   range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
   draws those letters itself, as after a failed request.
+- Speed (Plan K, accepted 2026-10-23; budget 1.25 x the today numbers): NET20 first visits of Mappa
+  (220-239 ms), Imperial, Pictorial and today are in the budget of 231 ms; Ptolemaic (287) and Blaeu (256)
+  are over. CPU 1x first visits of Mappa, Blaeu and Imperial take 216-253 ms (budget 208); CPU 4x first
+  visits of Ptolemaic (788), Mappa (557-628) and Blaeu (580-642) are over 556. NET20 cold load into Blaeu
+  1518 ms (budget 1500, Plan I max 1569). All revisits, the year change (120 ms), drag (144 fps) and the
+  blank check (0 frames) are in the budget. The floor is the worker decode and layout of the new tiles: no
+  request is left on the critical path of a click into a neighbour era.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
   border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn

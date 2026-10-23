@@ -213,3 +213,19 @@ Tests: e2e — after an era shows, the neighbour era's glyph PBFs and font files
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** `npm test` and `npx playwright test` PASS; commit.
 - [ ] **Step 5:** Rebuild `dist-k`, run the speed batch (all modes) and the blank check, with Task 7 numbers beside (same-session A/B against ed51f7c if the machine speed differs). Gate: if still over, stop and report with causes.
+
+## Result
+
+Final numbers after Task 8 (`.superpowers/sdd/2026-10-23-plan-k-pre-tiled-borders/task-8-report.md`; content
+ready, median of 3). The user accepted them on 2026-10-23 with the cells below over the budget.
+
+- NET20 first visits: Mappa 220-239 ms, Imperial, Pictorial and today in the budget of 231 ms; Ptolemaic 287
+  and Blaeu 256 ms over it.
+- CPU 1x first visits: Mappa, Blaeu and Imperial 216-253 ms (budget 208); the others in the budget.
+- CPU 4x first visits: Ptolemaic 788, Mappa 557-628 and Blaeu 580-642 ms (budget 556); the others in the budget.
+- NET20 cold load into Blaeu: 1518 ms (budget 1500; the Plan I max of 1569 is not exceeded).
+- In the budget: all revisits (1x, 4x, NET20), the year change 1600 -> 1650 (120 ms at 1x), drag (144 fps at
+  1x), and 0 blank frames in the blank check.
+- The floor is the worker decode and layout of the new era's tiles: no request is left on the critical path
+  of a click into a neighbour era. Ptolemaic is not a neighbour of today, so its view tiles and style files
+  still load on the click.

@@ -20,9 +20,12 @@ export function bordersFor(years, from, to) {
 /**
  * The border archives (Plan K) of each snapshot: `archive(year, part)` gives the `pmtiles://` URL of the
  * archive after `openArchive(url)` has opened it. Keeps the last `cacheSize` opens and shares the opens
- * that run; a failed open is not kept, so the next call tries again.
+ * that run; a failed open is not kept, so the next call tries again. `onEvict(url)` is called for an archive
+ * that leaves the cache (once its open ended, and only if it did not open again since); an archive for which
+ * `inUse(url)` is true does not leave (the next least recently used one goes), so the cache can be larger
+ * than `cacheSize` while archives show.
  */
-export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32) {
+export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32, { onEvict = () => {}, inUse = () => false } = {}) {
   const opens = new Map(); // archive URL -> Promise of its open, least recently used first
   let indexPromise = null;
 
@@ -47,8 +50,19 @@ export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32) 
       });
     }
     opens.set(url, p); // most recently used goes last
-    while (opens.size > cacheSize) opens.delete(opens.keys().next().value);
+    evict();
     return p;
+  }
+
+  /** Removes the least recently used archives that are not in use until the cache has `cacheSize` of them. */
+  function evict() {
+    for (const [url, p] of opens) {
+      if (opens.size <= cacheSize) return;
+      if (inUse(url)) continue;
+      opens.delete(url);
+      // why: after the open, so an open that ends later adds nothing; not if it opened again (the new open uses it)
+      p.then(() => { if (!opens.has(url)) onEvict(url); }, () => {});
+    }
   }
 
   async function urlOf(year, part) {
