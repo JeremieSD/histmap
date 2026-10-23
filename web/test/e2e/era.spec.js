@@ -688,6 +688,35 @@ test('in idle time the archives of the next era buttons open and their low zoom 
   }
 });
 
+test('the prefetch starts once the borders show, also when the map is idle before that', async ({ page }) => {
+  // The 1783 archive headers come late: the map is idle before the borders show.
+  await page.route('**/borders/tiles/1783.*', async (r) => {
+    if ((r.request().headers().range ?? '').startsWith('bytes=0-')) await new Promise((done) => setTimeout(done, 1500));
+    await r.continue().catch(() => {});
+  });
+  const asked = archiveRequests(page);
+  await open(page, '#y=1790,1799');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  await expect.poll(() => asked.filter((a) => a.startsWith('1500.areas.pmtiles')).length, { timeout: 10000 }).toBeGreaterThan(2);
+});
+
+test('no prefetch on a hidden page; it starts when the page shows', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.pageHidden = true;
+    Object.defineProperty(document, 'hidden', { get: () => window.pageHidden });
+  });
+  const asked = archiveRequests(page);
+  await open(page, '#y=1790,1799');
+  await idle(page);
+  await page.waitForTimeout(1500);
+  expect(asked.filter((a) => a.startsWith('1500.'))).toEqual([]);
+  await page.evaluate(() => {
+    window.pageHidden = false;
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await expect.poll(() => asked.filter((a) => a.startsWith('1500.')).length, { timeout: 10000 }).toBeGreaterThan(2);
+});
+
 test('no prefetch with the data saver on', async ({ page }) => {
   await noPrefetch(page);
   const asked = archiveRequests(page);

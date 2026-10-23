@@ -288,33 +288,44 @@ async function start() {
   }
 
   let prefetchToken = 0;
+  let prefetchEra = null; // the era whose neighbours prefetch once its borders show; null when started or none
+  /** Resolves when the page is visible. */
+  const visible = () => new Promise((r) => {
+    if (!document.hidden) r();
+    else document.addEventListener('visibilitychange', function seen() {
+      if (document.hidden) return;
+      document.removeEventListener('visibilitychange', seen);
+      r();
+    });
+  });
   /** In idle time, open the border archives of the era buttons next to `era` (their end snapshots) and load
    *  their tiles of the low zooms into the range cache, one request at a time, so a click on such a button
-   *  finds them. Not on a hidden page or with the data saver on. */
+   *  finds them. Called once the borders of `era` show (syncBorders): a failing border load prefetches
+   *  nothing (each request would fail and log an error too). It pauses while the page is hidden; not with the
+   *  data saver on. */
   function prefetchNeighbourBorders(era) {
     const token = ++prefetchToken; // a newer style replaces this chain
     if (navigator.connection?.saveData) return;
     const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
-    const live = () => token === prefetchToken && !document.hidden;
+    /** False when a newer chain started; waits while the page is hidden. */
+    const live = async () => {
+      if (document.hidden) await visible();
+      return token === prefetchToken;
+    };
     const run = async () => {
-      // why: no prefetch while the borders fail (each request would fail and log an error too)
-      if (token !== prefetchToken || !debug.borders) return;
-      if (document.hidden) { // wait until the page is visible again
-        document.addEventListener('visibilitychange', () => idle(run), { once: true });
-        return;
-      }
       try {
+        if (!(await live())) return;
         const years = await borders.years();
         const near = neighbourEras(era);
         for (const preset of eraPresets().filter((p) => p.id !== 'all' && near.includes(eraFor(p.to)))) {
           for (const part of eraHasAreas(preset.to) ? ['lines', 'areas'] : ['lines']) {
-            if (!live()) return;
+            if (!(await live())) return;
             const archive = protocol.get((await borders.archive(snapshotFor(years, preset.to), part)).slice(PMTILES.length));
             const h = await archive.getHeader();
             for (let z = h.minZoom; z <= Math.min(PREFETCH_MAX_ZOOM, h.maxZoom); z++) {
               for (let x = 0; x < 2 ** z; x++) {
                 for (let y = 0; y < 2 ** z; y++) {
-                  if (!live()) return;
+                  if (!(await live())) return;
                   await archive.getZxy(z, x, y);
                 }
               }
@@ -325,7 +336,7 @@ async function start() {
         // why: a prefetch is only a head start; the era change loads (and reports) what it needs
       }
     };
-    map.once('idle', () => idle(run)); // the style on the map comes first
+    map.once('idle', () => idle(run)); // the borders on the map come first
   }
 
   /** Call after each setStyle: the border and drawing sources are empty again. `noLabel`: how many
@@ -333,13 +344,10 @@ async function start() {
    *  change that keeps the old borders until the new ones are in. */
   function styleChanged(era, style, noLabel = 0, plan = null) {
     shownEra = era;
-    if (era) {
-      preloadNeighbours(era);
-      prefetchNeighbourBorders(era);
-    } else {
-      preloadToken++; // no chain continues on a globe without eras
-      prefetchToken++;
-    }
+    prefetchToken++; // the chain of the old style stops
+    prefetchEra = era; // syncBorders starts the new one once these borders show
+    if (era) preloadNeighbours(era);
+    else preloadToken++; // no chain continues on a globe without eras
     slots = plan ? plan.slots : slotsOf(style);
     swapMoves = plan ? plan.moves : [];
     retire = plan ? plan.retire : { layers: [], sources: [] };
@@ -561,7 +569,8 @@ async function start() {
       const layer = { ...map.getLayer(id).serialize(), id: `${canonicalId(id)}~${n}`, source: sid };
       map.addLayer(layer, order[0]);
       // why: just below the old layer, whose place it takes when that goes; an old name layer goes at once (as
-      // in keepPlan), so the copy goes below the next layer above it
+      // in keepPlan), so the copy goes below the next layer above it. That layer is never removed before the
+      // swap (only the end role has names), so the order of the roles in todo does not matter
       const before = names.includes(id) ? order.slice(order.indexOf(id) + 1).find((l) => !names.includes(l)) : id;
       swapMoves.push([layer.id, before]);
       return layer.id;
@@ -648,6 +657,10 @@ async function start() {
       if (!(await bordersSwapped(my))) return;
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
+      if (prefetchEra) {
+        prefetchNeighbourBorders(prefetchEra);
+        prefetchEra = null;
+      }
       if (bordersMessage) {
         // The borders work again: the next failure shows the message again.
         bordersMessage = false;
