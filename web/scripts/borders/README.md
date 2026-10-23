@@ -200,5 +200,8 @@ land). The areas metadata has `palette`, a hash of the identity palette, which t
 own. The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size
 budget (all archives at most 1.5 GB).
 
+**Full run** (2026-10-23, 264 snapshots): 528 archives, 1,400.6 MB (lines 279.2 MB, areas 1,121.4 MB), about
+12 minutes (707 s). The largest archives are `1492.areas.pmtiles` (8.0 MB) and `1497.areas.pmtiles` (7.9 MB).
+
 Run it again after a border rebuild and after any change to `src/era-styles/identity.js`, `countries.js`,
 `peoples.js` or `colour-repairs.json` (a changed palette makes old archives stale).

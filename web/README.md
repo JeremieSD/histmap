@@ -49,9 +49,15 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
 - Terrain: every era reads the Natural Earth II raster (`terrain/ne2.pmtiles`, `src/era-styles/terrain.js`),
   toned to its paper, and the relief shading of the AWS Terrain Tiles over the fills. Without the raster the
   era shows on its paper; without the relief host the relief is flat. Neither gives a message.
+- Borders: the app reads the border tiles (`borders/tiles/<year>.lines.pmtiles` and `<year>.areas.pmtiles`,
+  keys `linesTiles` and `areasTiles` of `borders/index.json`) as vector sources (`borders-start`, `borders-end`,
+  `borders-areas`); it does not read or cut the GeoJSON border files. When the snapshot of a source changes,
+  the source is made again with the new archive and its layers go back in their places.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
-  states of `countries.js`, else a computed colour). `paintAreas` adds them at run time to the border areas
-  as `fc` (fill), `fb` (border band) and `fo` (opacity); the border files do not change. An era may change
+  states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
+  border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); each era style turns `ic` into
+  its fill, border band and opacity with `match` expressions (`identityPaint`), so nothing is painted at run
+  time and the GeoJSON border files do not change. An era may change
   only the lightness and saturation of a colour (its `tone`, `areaOpacity`). The sea rule (`eraTone`'s `sea`
   option, `seaOpacity`): a colour that would read as the era's sea at the common opacity (France on the blue
   Pictorial sea, Argentina on the pale Imperial sea) gets a stronger tint, then darker steps if needed
@@ -77,7 +83,7 @@ node scripts/colours/extract.mjs && node scripts/colours/repair.mjs
 
 ## Map data of the era styles
 
-The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots, city names,
+The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots and their tiles, city names,
 province names and lines, the state and language lists and the terrain raster. The full set goes to `public/data/`
 (ignored by git); the sample in `public/sample/` is in git. Each step reads the output of the steps
 before it, so build them in this order (details and options in each script's README):
