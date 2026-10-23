@@ -51,14 +51,21 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   era shows on its paper; without the relief host the relief is flat. Neither gives a message.
 - Borders: the app reads the border tiles (`borders/tiles/<year>.lines.pmtiles` and `<year>.areas.pmtiles`,
   keys `linesTiles` and `areasTiles` of `borders/index.json`) as vector sources (`borders-start`, `borders-end`,
-  `borders-areas`); it does not read or cut the GeoJSON border files. When the snapshot of a source changes,
-  the source is made again with the new archive and its layers go back in their places.
+  `borders-areas`); it does not read or cut the GeoJSON border files. When the snapshot of a shown source
+  changes (a year or an era change), the new archive loads in a second source (id with the suffix `~n`) whose
+  layers wait below the opaque background; the old borders and fills stay on screen until the new tiles are
+  in, then the new layers move into place and the old source goes, in one frame (`src/border-swap.js`; no
+  frame without borders). An empty source is made again in place. The archives read their byte ranges through
+  an in-memory cache of 64 MB (`src/archive-cache.js`), so a revisit makes no request; the store keeps 32
+  archives open. In idle time the archives of the era buttons next to the shown era open and their tiles of
+  zooms 0-2 load (not on a hidden page or with the data saver on). The palette check of an areas archive
+  reads its metadata after the source is set.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
-  border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); each era style turns `ic` into
-  its fill, border band and opacity with `match` expressions (`identityPaint`), so nothing is painted at run
-  time and the GeoJSON border files do not change. An era may change
-  only the lightness and saturation of a colour (its `tone`, `areaOpacity`). The sea rule (`eraTone`'s `sea`
+  border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn
+  `ic` into their fill, border band and opacity with `match` expressions (`identityPaint`; the today era keeps
+  its name match), so nothing is painted at run time and the GeoJSON border files do not change. An era may
+  change only the lightness and saturation of a colour (its `tone`, `areaOpacity`). The sea rule (`eraTone`'s `sea`
   option, `seaOpacity`): a colour that would read as the era's sea at the common opacity (France on the blue
   Pictorial sea, Argentina on the pale Imperial sea) gets a stronger tint, then darker steps if needed
   (Pictorial: the full poster tint, and darker steps only under a lower limit, `inkDeltaE`).

@@ -197,8 +197,11 @@ Output in `<out>/borders/tiles/`: `<year>.lines.pmtiles` and `<year>.areas.pmtil
 options are fixed (`OPTIONS`: zoom 0-8, buffer 2048, tolerance 6, extent 8192; they equal MapLibre's own
 GeoJSON tiling). Area features get `ic`, the identity colour (lowercase hex, absent for peoples and unclaimed
 land). The areas metadata has `palette`, a hash of the identity palette, which the app compares with its
-own. The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size
-budget (all archives at most 1.5 GB).
+own. The root directory holds the tile entries of zooms 0-7 (`ROOT_MAX_ZOOM` in `pmtiles-writer.mjs`), then
+the leaf pointers of zoom 8, so the first 16 KB request of an archive finds every tile up to zoom 7 with no
+leaf directory request (largest: header + root + metadata of `1497.areas.pmtiles` 14,896 bytes of 16,384;
+zoom 8 too would need 41,137). The run writes to `tiles.new/` and replaces `tiles/` only when all archives
+are done and in the size budget (all archives at most 1.5 GB).
 
 **Full run** (2026-10-23, 264 snapshots): 528 archives, 1,400.6 MB (lines 279.2 MB, areas 1,121.4 MB), about
 12 minutes (707 s). The largest archives are `1492.areas.pmtiles` (8.0 MB) and `1497.areas.pmtiles` (7.9 MB).

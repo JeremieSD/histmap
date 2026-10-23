@@ -22,7 +22,7 @@ export function bordersFor(years, from, to) {
  * archive after `openArchive(url)` has opened it. Keeps the last `cacheSize` opens and shares the opens
  * that run; a failed open is not kept, so the next call tries again.
  */
-export function createBorderStore(fetchJson, base, openArchive, cacheSize = 8) {
+export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32) {
   const opens = new Map(); // archive URL -> Promise of its open, least recently used first
   let indexPromise = null;
 

@@ -6,6 +6,10 @@ import { zxyToTileId } from 'pmtiles'
 const HEADER_BYTES = 127
 const ROOT_BUDGET = 16384 // why: readers fetch the first 16 KB, so header + root + metadata must fit there
 const LEAF_ENTRIES_START = 4096
+// why: the root holds the tile entries of zooms 0..ROOT_MAX_ZOOM, so the globe view needs no leaf directory
+// request up to zoom 7; 7 is the largest zoom that keeps header + root + metadata of the biggest archive
+// (1497.areas: 14,896 bytes; zoom 8 would need 41,137) within ROOT_BUDGET
+export const ROOT_MAX_ZOOM = 7
 const COMPRESSION_GZIP = 2
 const TILE_TYPE_MVT = 1
 
@@ -66,22 +70,29 @@ function layoutTiles(tiles) {
   return { entries, chunks, size, contents: seen.size, addressed: sorted.length }
 }
 
-// Splits entries into leaf directories until the root directory is small enough.
-function buildDirectories(entries, rootBudget) {
+// Splits entries into leaf directories until the root directory is small enough. The tile entries of zooms
+// 0..rootMaxZoom stay in the root (their tile ids come before all others), followed by the leaf pointers.
+function buildDirectories(entries, rootBudget, rootMaxZoom) {
   const whole = serializeDirectory(entries)
   if (whole.length <= rootBudget) return { root: whole, leaves: [] }
+  const firstLeafId = zxyToTileId(rootMaxZoom + 1, 0, 0)
+  const low = entries.filter((e) => e.tileId < firstLeafId)
+  const high = entries.slice(low.length)
   for (let per = LEAF_ENTRIES_START; ; per *= 2) {
     const leaves = []
-    const rootEntries = []
+    const rootEntries = [...low]
     let leafOffset = 0
-    for (let i = 0; i < entries.length; i += per) {
-      const bytes = serializeDirectory(entries.slice(i, i + per))
-      rootEntries.push({ tileId: entries[i].tileId, offset: leafOffset, length: bytes.length, runLength: 0 })
+    for (let i = 0; i < high.length; i += per) {
+      const bytes = serializeDirectory(high.slice(i, i + per))
+      rootEntries.push({ tileId: high[i].tileId, offset: leafOffset, length: bytes.length, runLength: 0 })
       leaves.push(bytes)
       leafOffset += bytes.length
     }
     const root = serializeDirectory(rootEntries)
-    if (root.length <= rootBudget || per >= entries.length) return { root, leaves }
+    if (root.length <= rootBudget) return { root, leaves }
+    if (per >= high.length) {
+      throw new Error(`Root directory is ${root.length} bytes with the tiles of zooms 0-${rootMaxZoom}, over the ${rootBudget} bytes left: lower ROOT_MAX_ZOOM`)
+    }
   }
 }
 
@@ -110,10 +121,11 @@ function writeHeader(h) {
 }
 
 // tiles: [{ z, x, y, data }] with gzipped MVT bytes. meta: { minZoom, maxZoom, bounds, metadata }.
-export function writePmtiles(tiles, meta) {
+// rootMaxZoom: the highest zoom whose tile entries stay in the root directory.
+export function writePmtiles(tiles, meta, { rootMaxZoom = ROOT_MAX_ZOOM } = {}) {
   const { entries, chunks, size, contents, addressed } = layoutTiles(tiles)
   const metaBytes = gzipSync(Buffer.from(JSON.stringify(meta.metadata)))
-  const { root, leaves } = buildDirectories(entries, ROOT_BUDGET - HEADER_BYTES - metaBytes.length)
+  const { root, leaves } = buildDirectories(entries, ROOT_BUDGET - HEADER_BYTES - metaBytes.length, rootMaxZoom)
   const leafLength = leaves.reduce((n, l) => n + l.length, 0)
   const rootOffset = HEADER_BYTES
   const metaOffset = rootOffset + root.length

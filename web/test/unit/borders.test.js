@@ -82,6 +82,20 @@ describe('border store', () => {
     expect(openArchive).toHaveBeenCalledTimes(8);
   });
 
+  it('keeps 32 open archives by default (an era cycle uses about 17)', async () => {
+    const fetchJson = vi.fn(async () => Array.from({ length: 33 }, (_, i) => ({ year: i, linesTiles: `tiles/${i}.lines.pmtiles` })));
+    const openArchive = vi.fn(async () => ({}));
+    const store = createBorderStore(fetchJson, '', openArchive);
+    for (let i = 0; i < 32; i++) await store.archive(i, 'lines');
+    await store.archive(0, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(32);
+    await store.archive(32, 'lines'); // the 33rd: 1 is now the least recently used and goes
+    await store.archive(0, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(33);
+    await store.archive(1, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(34);
+  });
+
   it('does not keep a failed open: the next call tries again', async () => {
     let fail = true;
     const openArchive = vi.fn(async () => {

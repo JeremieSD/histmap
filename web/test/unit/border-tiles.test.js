@@ -7,17 +7,31 @@ import { GeoJSONVT } from '@maplibre/geojson-vt'
 import { fromGeojsonVt } from '@maplibre/vt-pbf'
 import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
-import { writePmtiles } from '../../scripts/borders/pmtiles-writer.mjs'
+import { ROOT_MAX_ZOOM, writePmtiles } from '../../scripts/borders/pmtiles-writer.mjs'
 import { tileCollection, OPTIONS } from '../../scripts/borders/tiles.mjs'
 import { identityColourOf, isPeopleArea, paletteHash } from '../../src/era-styles/identity.js'
 
-function memorySource(bytes) {
+function memorySource(bytes, calls = []) {
   return {
     getKey: () => 'mem',
-    getBytes: async (offset, length) => ({
-      data: bytes.buffer.slice(bytes.byteOffset + offset, bytes.byteOffset + offset + length),
-    }),
+    getBytes: async (offset, length) => {
+      calls.push([offset, length])
+      return { data: bytes.buffer.slice(bytes.byteOffset + offset, bytes.byteOffset + offset + length) }
+    },
   }
+}
+
+/** Reads every tile of zooms 0..maxZoom; gives the tiles found and the getBytes calls made. */
+async function readLowZooms(bytes, maxZoom) {
+  const calls = []
+  const reader = new PMTiles(memorySource(bytes, calls))
+  let found = 0
+  for (let z = 0; z <= maxZoom; z++) {
+    for (let x = 0; x < 2 ** z; x++) {
+      for (let y = 0; y < 2 ** z; y++) if (await reader.getZxy(z, x, y)) found++
+    }
+  }
+  return { found, calls }
 }
 
 // why: the reader gunzips tile bytes, so the archive must hold gzipped tiles
@@ -69,6 +83,30 @@ describe('writePmtiles', () => {
     }
     expect(zxyToTileId(8, 0, 0)).toBeGreaterThan(0)
   })
+
+  it('keeps the tiles of the low zooms in the root: no leaf request for them', async () => {
+    expect(ROOT_MAX_ZOOM).toBeGreaterThanOrEqual(4)
+    // why: random bytes of varied size, so the directory needs leaves
+    const tiles = []
+    for (let z = 0; z <= 4; z++) {
+      for (let x = 0; x < 2 ** z; x++) for (let y = 0; y < 2 ** z; y++) tiles.push({ z, x, y, data: gzipSync(randomBytes(1 + ((x * 31 + y * 7 + z) % 150))) })
+    }
+    for (let i = 0; i < 20000; i++) {
+      tiles.push({ z: 8, x: i % 256, y: Math.floor(i / 256), data: gzipSync(randomBytes(1 + (i % 97) + Math.floor(Math.random() * 200))) })
+    }
+    const bytes = writePmtiles(tiles, { minZoom: 0, maxZoom: 8, bounds: [-180, -85, 180, 85], metadata: {} })
+    const h = await new PMTiles(memorySource(bytes)).getHeader()
+    expect(h.leafDirectoryLength).toBeGreaterThan(0)
+    expect(127 + h.rootDirectoryLength + h.jsonMetadataLength).toBeLessThanOrEqual(16384)
+    const { found, calls } = await readLowZooms(bytes, 4)
+    expect(found).toBe(341)
+    expect(calls[0]).toEqual([0, 16384])
+    expect(calls.length).toBe(1 + found) // the header, then one call per tile
+    expect(calls.slice(1).every(([offset]) => offset >= h.tileDataOffset)).toBe(true)
+    // A high zoom tile still reads through its leaf directory.
+    const t = tiles[tiles.length - 1]
+    expect(Array.from(new Uint8Array((await new PMTiles(memorySource(bytes)).getZxy(t.z, t.x, t.y)).data))).toEqual(plain(t.data))
+  })
 })
 
 describe('tileCollection', () => {
@@ -116,6 +154,14 @@ describe('sample archives', () => {
       }
     }
     expect(withIc).toBeGreaterThan(0)
+  })
+
+  it('a sample areas archive gives every tile up to ROOT_MAX_ZOOM with no leaf request', async () => {
+    const bytes = new Uint8Array(readFileSync(new URL('../../public/sample/borders/tiles/1783.areas.pmtiles', import.meta.url)))
+    const { found, calls } = await readLowZooms(bytes, ROOT_MAX_ZOOM)
+    expect(found).toBeGreaterThan(0)
+    expect(calls[0]).toEqual([0, 16384])
+    expect(calls.length).toBe(1 + found)
   })
 
   it('sample archives match the palette', async () => {

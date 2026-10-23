@@ -11,8 +11,10 @@ import * as maplibregl from 'maplibre-gl';
 // Vite bundles MapLibre's worker (it imports a shared chunk), so the default worker URL does not work.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { PMTiles, Protocol } from 'pmtiles';
+import { createRangeCache } from './archive-cache.js';
 import { baseStyle, fallbackStyle } from './basemap.js';
-import { bordersFor, createBorderStore } from './borders.js';
+import { BORDER_ROLES, canonicalId, isBorderSource, keepBorders, slotsOf } from './border-swap.js';
+import { bordersFor, createBorderStore, snapshotFor } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
 import { DATA_BASE } from './config.js';
@@ -31,6 +33,7 @@ import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SO
 import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
+import { eraPresets } from './timescale.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
   buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
@@ -68,17 +71,30 @@ async function ensureArchive(url) {
   await archiveLoads.get(url);
 }
 
-/** Opens a border archive (Plan K) for the pmtiles protocol. An areas archive made with another identity
- *  palette than this code's gives wrong or no fills: the tiles must be made again (a console warning). */
+const PMTILES = 'pmtiles://';
+const rangeCache = createRangeCache(); // the byte ranges of all border archives (archive-cache.js)
+/** The tiles of zooms 0..PREFETCH_MAX_ZOOM of the next eras' snapshots load in idle time. */
+const PREFETCH_MAX_ZOOM = 2;
+
+/** Opens a border archive (Plan K) for the pmtiles protocol; it reads its byte ranges through the range cache.
+ *  Only the header (one request, with the root directory) is on the path of the borders. */
 async function openBorderArchive(url) {
-  const p = new PMTiles(url);
-  const areas = url.endsWith('.areas.pmtiles');
-  // why: only the areas metadata is read (the palette); the metadata is one more request after the header
-  const meta = areas ? await p.getMetadata() : await p.getHeader();
+  const p = new PMTiles(rangeCache.source(url));
+  await p.getHeader();
   protocol.add(p); // why: only after the load, as in ensureArchive: pmtiles caches a failed header request
-  if (areas && meta?.palette !== paletteHash()) {
-    console.warn(`Border tiles ${url} have palette ${meta?.palette}, the code has ${paletteHash()}: make the border tiles again.`);
-  }
+}
+
+const paletteChecked = new Set(); // the areas archives whose palette was checked (or is checked now)
+/** An areas archive made with another identity palette than this code's gives wrong or no fills: the tiles must
+ *  be made again (a console warning). Called after its source is set: the metadata is one more request. */
+function checkPalette(url) {
+  if (paletteChecked.has(url)) return;
+  paletteChecked.add(url);
+  protocol.get(url)?.getMetadata().then((meta) => {
+    if (meta?.palette !== paletteHash()) {
+      console.warn(`Border tiles ${url} have palette ${meta?.palette}, the code has ${paletteHash()}: make the border tiles again.`);
+    }
+  }, () => paletteChecked.delete(url));
 }
 
 async function getJson(path) {
@@ -124,7 +140,8 @@ async function start() {
   });
   bindHalo(map, document.getElementById('halo'));
   // era: the era of the Earth style (remembered while another globe shows); borders: its snapshot years.
-  const debug = { map, state, globes, ready: false, era: null, borders: null };
+  // borderSource(role) and borderLayer(id): the ids on the map now of a border source and layer (border-swap.js).
+  const debug = { map, state, globes, ready: false, era: null, borders: null, borderSource: null, borderLayer: null };
   window.histmap = debug;
 
   // Browsers limit replaceState calls (Safari: 100 in 30 s), so the hash is written at most every 200 ms.
@@ -270,12 +287,63 @@ async function start() {
     map.once('idle', () => idle(step)); // the style on the map comes first
   }
 
+  let prefetchToken = 0;
+  /** In idle time, open the border archives of the era buttons next to `era` (their end snapshots) and load
+   *  their tiles of the low zooms into the range cache, one request at a time, so a click on such a button
+   *  finds them. Not on a hidden page or with the data saver on. */
+  function prefetchNeighbourBorders(era) {
+    const token = ++prefetchToken; // a newer style replaces this chain
+    if (navigator.connection?.saveData) return;
+    const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
+    const live = () => token === prefetchToken && !document.hidden;
+    const run = async () => {
+      // why: no prefetch while the borders fail (each request would fail and log an error too)
+      if (token !== prefetchToken || !debug.borders) return;
+      if (document.hidden) { // wait until the page is visible again
+        document.addEventListener('visibilitychange', () => idle(run), { once: true });
+        return;
+      }
+      try {
+        const years = await borders.years();
+        const near = neighbourEras(era);
+        for (const preset of eraPresets().filter((p) => p.id !== 'all' && near.includes(eraFor(p.to)))) {
+          for (const part of eraHasAreas(preset.to) ? ['lines', 'areas'] : ['lines']) {
+            if (!live()) return;
+            const archive = protocol.get((await borders.archive(snapshotFor(years, preset.to), part)).slice(PMTILES.length));
+            const h = await archive.getHeader();
+            for (let z = h.minZoom; z <= Math.min(PREFETCH_MAX_ZOOM, h.maxZoom); z++) {
+              for (let x = 0; x < 2 ** z; x++) {
+                for (let y = 0; y < 2 ** z; y++) {
+                  if (!live()) return;
+                  await archive.getZxy(z, x, y);
+                }
+              }
+            }
+          }
+        }
+      } catch {
+        // why: a prefetch is only a head start; the era change loads (and reports) what it needs
+      }
+    };
+    map.once('idle', () => idle(run)); // the style on the map comes first
+  }
+
   /** Call after each setStyle: the border and drawing sources are empty again. `noLabel`: how many
-   *  QIDs the marker labels of the style leave out (composeStyle). */
-  function styleChanged(era, style, noLabel = 0) {
+   *  QIDs the marker labels of the style leave out (composeStyle). `plan`: the keepBorders plan of an era
+   *  change that keeps the old borders until the new ones are in. */
+  function styleChanged(era, style, noLabel = 0, plan = null) {
     shownEra = era;
-    if (era) preloadNeighbours(era);
-    else preloadToken++; // no chain continues on a globe without eras
+    if (era) {
+      preloadNeighbours(era);
+      prefetchNeighbourBorders(era);
+    } else {
+      preloadToken++; // no chain continues on a globe without eras
+      prefetchToken++;
+    }
+    slots = plan ? plan.slots : slotsOf(style);
+    swapMoves = plan ? plan.moves : [];
+    retire = plan ? plan.retire : { layers: [], sources: [] };
+    tilesIn.clear();
     bordersFailed = null; // a style change tries a failed load again
     bordersAreas = Boolean(style.sources['borders-areas']);
     if (era) debug.era = era;
@@ -388,8 +456,9 @@ async function start() {
     if (eraFor(state.to) !== shownEra) {
       const { style, era, filters, noLabel } = await composeStyle(globe);
       if (my !== settleGeneration || globeLoading || state.globe !== globe.slug) return;
-      map.setStyle(style, { diff: true });
-      styleChanged(era, style, noLabel);
+      const plan = keepPlan(style);
+      map.setStyle(plan ? plan.style : style, { diff: true });
+      styleChanged(era, style, noLabel, plan);
       select(selected); // the diff empties the selection source
       if (filters !== filterKey(era)) applyFilter(); // the filter changed while the style was built
     } else if (namesChanged) {
@@ -404,21 +473,65 @@ async function start() {
   }
   const settleSoon = debounce(settle, 250);
 
+  // The border sources on the map (border-swap.js): role -> { sid, layers, parked, url }. A new snapshot loads
+  // in a new source whose layers are parked at the bottom of the style; the old ones show until its tiles are in.
+  // Then `swapMoves` ([layer, before]) put the parked layers in place and the layers and sources of `retire` go.
+  let slots = {};
+  let swapMoves = [];
+  let retire = { layers: [], sources: [] };
+  let suffix = 0; // the last ~n of a new border source
+  const tilesIn = new Set(); // the border sources that have had a tile (or a tile error) since they were made
+  map.on('sourcedata', (e) => {
+    if (e.tile && isBorderSource(e.sourceId)) tilesIn.add(e.sourceId);
+  });
+  map.on('error', (e) => {
+    if (isBorderSource(e.sourceId)) tilesIn.add(e.sourceId);
+  });
+
+  /** The id on the map of the border layer `id` (as built) that shows now; `id` for another layer. */
+  function liveLayer(id) {
+    for (const slot of Object.values(slots)) {
+      const own = slot.layers.find((l) => canonicalId(l) === id);
+      if (own) return slot.parked ? (retire.layers.find((l) => canonicalId(l) === id) ?? own) : own;
+    }
+    return id;
+  }
+  debug.borderSource = (role) => slots[role]?.sid ?? null;
+  debug.borderLayer = liveLayer;
+
+  /** The plan (border-swap.js) for an era change to `style` that keeps the borders on the map until the new
+   *  ones are in; null if no borders show. */
+  function keepPlan(style) {
+    try {
+      const parked = new Set(swapMoves.map(([id]) => id));
+      const keep = map.getLayersOrder().filter((id) => {
+        const sid = map.getLayer(id).source;
+        return isBorderSource(sid) && !parked.has(id) && map.getSource(sid)?.tiles?.[0] !== EMPTY_TILES;
+      });
+      return keep.length ? keepBorders(map.getStyle(), style, keep, ++suffix) : null;
+    } catch {
+      return null; // why: a style that has not loaded yet has no borders to keep
+    }
+  }
+
   /** Resolves true when the border sources exist; false if a newer border load started first. */
   async function bordersReady(my) {
-    while (my === bordersGeneration && !(map.getSource('borders-start') && map.getSource('borders-end'))) {
+    const ready = () => slots.start && slots.end && map.getSource(slots.start.sid) && map.getSource(slots.end.sid);
+    while (my === bordersGeneration && !ready()) {
       await new Promise((r) => map.once('styledata', r));
     }
     return my === bordersGeneration;
   }
 
-  /** Shows the archive `url` (a `pmtiles://` URL) in the border source `id`; null empties the source. The source
-   *  is made again, with its layers in their places. why: not setTiles or setUrl: MapLibre 6.11 reloads the tiles
-   *  of a changed source with races (a tile that loads during a style update or another reload parses its old
-   *  data again), so the old borders, or none, could stay; setUrl also keeps the `tiles` of the source. */
-  function setBorderTiles(id, url) {
-    const sid = `borders-${id}`;
-    if (!map.getSource(sid)) return;
+  /** Shows the archive `url` (a `pmtiles://` URL) in the border source of `role`; null empties the source. The
+   *  source is made again, with its layers in their places (parked layers stay parked). why: not setTiles or
+   *  setUrl: MapLibre 6.11 reloads the tiles of a changed source with races (a tile that loads during a style
+   *  update or another reload parses its old data again), so the old borders, or none, could stay; setUrl also
+   *  keeps the `tiles` of the source. */
+  function setBorderTiles(role, url) {
+    const slot = slots[role];
+    if (!slot || !map.getSource(slot.sid)) return;
+    const { sid } = slot;
     const order = map.getLayersOrder();
     const on = order.filter((l) => map.getLayer(l).source === sid);
     // Each layer goes back before the next layer that stays, so the layers on the source keep their order.
@@ -426,8 +539,65 @@ async function start() {
     const layers = on.map((lid) => [map.getLayer(lid).serialize(), before(lid)]);
     for (const lid of on) map.removeLayer(lid);
     map.removeSource(sid);
+    tilesIn.delete(sid);
     map.addSource(sid, borderSource(url ? `${url}/{z}/{x}/{y}` : EMPTY_TILES));
     for (const [layer, next] of layers) map.addLayer(layer, next);
+    slot.url = url;
+  }
+
+  /** Loads the archive `url` for `role` in a new source, with copies of the role's layers parked at the bottom
+   *  of the style; the shown source and layers stay until the swap (no frame without borders). */
+  function stageBorderTiles(role, url) {
+    const old = slots[role];
+    const n = ++suffix;
+    const sid = `${canonicalId(old.sid)}~${n}`;
+    map.addSource(sid, borderSource(`${url}/{z}/{x}/{y}`));
+    const bottom = map.getLayersOrder()[0];
+    const layers = old.layers.map((id) => {
+      const layer = { ...map.getLayer(id).serialize(), id: `${canonicalId(id)}~${n}`, source: sid };
+      map.addLayer(layer, bottom);
+      swapMoves.push([layer.id, id]); // why: just below the old layer, whose place it takes when that goes
+      return layer.id;
+    });
+    retire.layers.push(...old.layers);
+    retire.sources.push(old.sid);
+    slots[role] = { sid, layers, parked: true, url };
+  }
+
+  /** Puts the parked border layers in place and removes the old ones, all before the next frame. */
+  function swapBorders() {
+    for (const [id, before] of swapMoves) if (map.getLayer(id)) map.moveLayer(id, before);
+    for (const id of retire.layers) if (map.getLayer(id)) map.removeLayer(id);
+    for (const sid of retire.sources) {
+      if (!map.getSource(sid)) continue;
+      map.removeSource(sid);
+      tilesIn.delete(sid);
+    }
+    for (const slot of Object.values(slots)) slot.parked = false;
+    swapMoves = [];
+    retire = { layers: [], sources: [] };
+  }
+
+  /** Resolves true when the parked border sources have their tiles in view and the swap is done (at once if
+   *  nothing waits); false if a newer border load started first (that one waits and swaps). */
+  async function bordersSwapped(my) {
+    const loaded = (slot) => !slot.parked || !slot.url || (map.getSource(slot.sid) && map.isSourceLoaded(slot.sid)
+      // why: a source made a moment ago has no tiles yet and counts as loaded; it is loaded once a tile came
+      && (tilesIn.has(slot.sid) || map.loaded()));
+    while (my === bordersGeneration && swapMoves.length && !Object.values(slots).every(loaded)) {
+      await new Promise((r) => {
+        const done = () => {
+          map.off('sourcedata', done);
+          map.off('idle', done);
+          r();
+        };
+        map.on('sourcedata', done);
+        map.on('idle', done);
+      });
+    }
+    if (my !== bordersGeneration) return false;
+    if (swapMoves.length) swapBorders();
+    return true;
   }
 
   let bordersLoading = 0; // border loads that open archives now
@@ -450,19 +620,24 @@ async function start() {
       // A style without area layers has no areas source.
       const want = { start: snap.start, end: snap.end, areas: bordersAreas ? snap.end : null };
       const todo = Object.keys(want).filter((id) => want[id] !== bordersShown[id]);
-      if (todo.length === 0) return;
-      const part = (id) => (id === 'areas' ? 'areas' : 'lines');
-      if (todo.some((id) => want[id] !== null)) {
-        fetching = true;
-        bordersLoading++;
-        setLoading(true);
+      if (todo.length) {
+        const part = (id) => (id === 'areas' ? 'areas' : 'lines');
+        if (todo.some((id) => want[id] !== null)) {
+          fetching = true;
+          bordersLoading++;
+          setLoading(true);
+        }
+        const urls = await Promise.all(todo.map((id) => (want[id] === null ? null : borders.archive(want[id], part(id)))));
+        if (!(await bordersReady(my))) return;
+        todo.forEach((role, i) => {
+          // A new snapshot in place of a shown one loads beside it; an empty or a parked source is made again.
+          if (urls[i] && bordersShown[role] !== null && !slots[role].parked) stageBorderTiles(role, urls[i]);
+          else setBorderTiles(role, urls[i]);
+          bordersShown[role] = want[role];
+          if (role === 'areas' && urls[i]) map.once('idle', () => checkPalette(urls[i].slice(PMTILES.length)));
+        });
       }
-      const urls = await Promise.all(todo.map((id) => (want[id] === null ? null : borders.archive(want[id], part(id)))));
-      if (!(await bordersReady(my))) return;
-      todo.forEach((id, i) => {
-        setBorderTiles(id, urls[i]);
-        bordersShown[id] = want[id];
-      });
+      if (!(await bordersSwapped(my))) return;
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
       if (bordersMessage) {
@@ -475,8 +650,9 @@ async function start() {
       bordersFailed = key; // null if the index failed: then each settle tries again
       debug.borders = null;
       // No borders and no names (spec 4.5); the markers still work. Emptied at once (no await), so that the
-      // shown state below is always the state of the sources.
-      for (const id of ['start', 'end', 'areas']) setBorderTiles(id, null);
+      // shown state below is always the state of the sources; parked layers go in place first.
+      swapBorders();
+      for (const role of BORDER_ROLES) setBorderTiles(role, null);
       bordersShown = { start: null, end: null, areas: null };
       if (!bordersMessage) {
         bordersMessage = true;
@@ -678,7 +854,7 @@ async function start() {
     const updateHover = perFrame(() => {
       const point = hoverPoint;
       if (!point) return;
-      const layers = HOVER_LAYERS.filter((id) => map.getLayer(id) && (id === CIRCLE_LAYER || shownEra === 'today'));
+      const layers = HOVER_LAYERS.map(liveLayer).filter((id) => map.getLayer(id) && (id === CIRCLE_LAYER || shownEra === 'today'));
       const hits = layers.length && pointOnGlobe(map, point) ? map.queryRenderedFeatures(point, { layers }) : [];
       const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
       map.getCanvas().style.cursor = marker ? 'pointer' : '';
@@ -686,7 +862,7 @@ async function start() {
         showHover(hoverText(marker.properties), point.x, point.y);
         return;
       }
-      const name = hits.map((f) => nameHoverText(f.layer.id, f.properties)).find(Boolean);
+      const name = hits.map((f) => nameHoverText(canonicalId(f.layer.id), f.properties)).find(Boolean);
       if (name) showHover(name, point.x, point.y);
       else hideHover();
     });
