@@ -676,7 +676,7 @@ const archiveRequests = (page) => {
   return asked;
 };
 
-test('in idle time the archives of the next era buttons open and their low zoom tiles load', async ({ page }) => {
+test('in idle time the archives of the next era buttons open and their tiles of the view load', async ({ page }) => {
   const asked = archiveRequests(page);
   // Early modern with both ends in the 1783 snapshot; the next buttons: Middle Ages (the 1500 snapshot,
   // with fills) and 19th c. (1783).
@@ -698,6 +698,40 @@ test('the prefetch starts once the borders show, also when the map is idle befor
   await open(page, '#y=1790,1799');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
   await expect.poll(() => asked.filter((a) => a.startsWith('1500.areas.pmtiles')).length, { timeout: 10000 }).toBeGreaterThan(2);
+});
+
+/** The first [offset, length] of each request of `file` in `asked`. */
+const rangesOf = (asked, file) => asked.filter((a) => a.startsWith(`${file} `)).map((a) => a.split(' ')[1]);
+
+test('the prefetch loads the start and end archives of the next buttons, areas first, and their tiles of the view', async ({ page }) => {
+  const asked = archiveRequests(page);
+  // 19th c. in the 1783 snapshot; the next buttons: Early modern (start 1500, end 1783) and 20th c. (1900).
+  await open(page, '#y=1800,1899');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  // The start snapshot of Early modern: its lines archive, the header and then tiles.
+  await expect.poll(() => rangesOf(asked, '1500.lines.pmtiles').filter((r) => r !== 'bytes=0-16383').length, { timeout: 10000 }).toBeGreaterThan(0);
+  // The end snapshot of 20th c.: both parts, the areas first.
+  for (const part of ['areas', 'lines']) {
+    await expect.poll(() => rangesOf(asked, `1900.${part}.pmtiles`).filter((r) => r !== 'bytes=0-16383').length, { timeout: 10000 }).toBeGreaterThan(0);
+  }
+  const first = (file) => asked.findIndex((a) => a.startsWith(`${file} `));
+  expect(first('1900.areas.pmtiles')).toBeLessThan(first('1900.lines.pmtiles'));
+});
+
+test('in idle time the entry of the archives of every other era button loads: its first 16 KB only', async ({ page }) => {
+  const asked = archiveRequests(page);
+  // Antiquity in the 1500 snapshot; its next button (Middle Ages) is 1500 too. The other buttons: Early
+  // modern (1500, 1783), 19th c. (1783), 20th c. and Today (1900).
+  await open(page, '#y=-500,400');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  for (const file of ['1783.lines', '1783.areas', '1900.lines', '1900.areas']) {
+    await expect.poll(() => rangesOf(asked, `${file}.pmtiles`), { timeout: 10000 }).toContain('bytes=0-16383');
+  }
+  await idle(page);
+  await page.waitForTimeout(500);
+  for (const file of ['1783.lines', '1783.areas', '1900.lines', '1900.areas']) {
+    expect(rangesOf(asked, `${file}.pmtiles`)).toEqual(['bytes=0-16383']); // no tiles
+  }
 });
 
 test('no prefetch on a hidden page; it starts when the page shows', async ({ page }) => {
@@ -723,7 +757,8 @@ test('no prefetch with the data saver on', async ({ page }) => {
   await open(page, '#y=1790,1799');
   await idle(page);
   await page.waitForTimeout(1500);
-  expect(asked.filter((a) => a.startsWith('1500.'))).toEqual([]);
+  // Only the shown 1783 snapshot: no archive of another button, not even its entry.
+  expect(asked.filter((a) => !a.startsWith('1783.'))).toEqual([]);
 });
 
 test('a revisit of a snapshot reads its archives from memory: no border request', async ({ page }) => {

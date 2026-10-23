@@ -57,9 +57,11 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   in, then the new layers move into place and the old source goes, in one frame (`src/border-swap.js`; no
   frame without borders). An empty source is made again in place. The archives read their byte ranges through
   an in-memory cache of 64 MB (`src/archive-cache.js`), so a revisit makes no request; the store keeps 32
-  archives open. In idle time the archives of the era buttons next to the shown era open and their tiles of
-  zooms 0-2 load (not on a hidden page or with the data saver on). The palette check of an areas archive
-  reads its metadata after the source is set.
+  archives open. In idle time a prefetch (`src/border-prefetch.js`) puts raw byte ranges into that cache, at
+  most 3 requests at once and 8 MB per shown era: first the start and end archives of the era buttons next
+  to the shown era (areas before lines) with their tiles of the view, then the first 16 KB (header, root,
+  metadata) of the archives of every other era button. It pauses on a hidden page and does not run with the
+  data saver on. The palette check of an areas archive reads its metadata after the source is set.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
   border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn

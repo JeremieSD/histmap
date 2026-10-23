@@ -44,6 +44,14 @@ describe('border store', () => {
     ]);
   });
 
+  it('gives the URL of an archive without opening it (for the prefetch)', async () => {
+    const { store, openArchive } = setup();
+    expect(await store.url(1650, 'areas')).toBe('http://x/data/borders/tiles/1650.areas.pmtiles');
+    expect(await store.url(1650, 'lines')).toBe('http://x/data/borders/tiles/1650.lines.pmtiles');
+    await expect(store.url(1651, 'lines')).rejects.toThrow(/1651/);
+    expect(openArchive).not.toHaveBeenCalled();
+  });
+
   it('shares one open for repeated and concurrent calls of the same archive', async () => {
     const { store, openArchive } = setup();
     const [a, b] = await Promise.all([store.archive(1650, 'lines'), store.archive(1650, 'lines')]);

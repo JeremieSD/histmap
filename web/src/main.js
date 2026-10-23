@@ -12,9 +12,10 @@ import * as maplibregl from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { PMTiles, Protocol } from 'pmtiles';
 import { createRangeCache } from './archive-cache.js';
+import { ENTRY_BYTES, createPrefetcher, viewTileZoom, viewTiles } from './border-prefetch.js';
 import { baseStyle, fallbackStyle } from './basemap.js';
 import { BORDER_ROLES, canonicalId, isBorderSource, keepBorders, slotsOf } from './border-swap.js';
-import { bordersFor, createBorderStore, snapshotFor } from './borders.js';
+import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
 import { DATA_BASE } from './config.js';
@@ -73,8 +74,8 @@ async function ensureArchive(url) {
 
 const PMTILES = 'pmtiles://';
 const rangeCache = createRangeCache(); // the byte ranges of all border archives (archive-cache.js)
-/** The tiles of zooms 0..PREFETCH_MAX_ZOOM of the next eras' snapshots load in idle time. */
-const PREFETCH_MAX_ZOOM = 2;
+/** The tile size of the border sources (era-styles/build.js borderSource: the MapLibre default). */
+const BORDER_TILE_SIZE = 512;
 
 /** Opens a border archive (Plan K) for the pmtiles protocol; it reads its byte ranges through the range cache.
  *  Only the header (one request, with the root directory) is on the path of the borders. */
@@ -298,11 +299,19 @@ async function start() {
       r();
     });
   });
-  /** In idle time, open the border archives of the era buttons next to `era` (their end snapshots) and load
-   *  their tiles of the low zooms into the range cache, one request at a time, so a click on such a button
-   *  finds them. Called once the borders of `era` show (syncBorders): a failing border load prefetches
-   *  nothing (each request would fail and log an error too). It pauses while the page is hidden; not with the
-   *  data saver on. */
+  /** The border archives that the era button `preset` shows, as [year, part]: the end snapshot (its areas first
+   *  if its era style has fills, then its lines), then the start snapshot (lines only). */
+  function buttonArchives(years, preset) {
+    const { start, end } = bordersFor(years, preset.from, preset.to);
+    const out = eraHasAreas(preset.to) ? [[end, 'areas'], [end, 'lines']] : [[end, 'lines']];
+    return start === null ? out : [...out, [start, 'lines']];
+  }
+  /** In idle time, load into the range cache (raw, at most 3 requests at once, at most 8 MB; border-prefetch.js):
+   *  first the archives of the era buttons next to `era` (start and end snapshots) with their tiles of the view
+   *  as it is now, then, in the next idle time, the entry (header, root, metadata) of the archives of every
+   *  other era button. So a click on a button finds them. Called once the borders of `era` show
+   *  (syncBorders): a failing border load prefetches nothing (each request would fail and log an error too).
+   *  It pauses while the page is hidden; not with the data saver on. */
   function prefetchNeighbourBorders(era) {
     const token = ++prefetchToken; // a newer style replaces this chain
     if (navigator.connection?.saveData) return;
@@ -315,23 +324,41 @@ async function start() {
     const run = async () => {
       try {
         if (!(await live())) return;
+        const chain = createPrefetcher(rangeCache, { live });
+        // why: the view when the chain starts; a later camera move does not restart it
+        const b = map.getBounds();
+        const bounds = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
+        const zoom = map.getZoom();
         const years = await borders.years();
         const near = neighbourEras(era);
-        for (const preset of eraPresets().filter((p) => p.id !== 'all' && near.includes(eraFor(p.to)))) {
-          for (const part of eraHasAreas(preset.to) ? ['lines', 'areas'] : ['lines']) {
-            if (!(await live())) return;
-            const archive = protocol.get((await borders.archive(snapshotFor(years, preset.to), part)).slice(PMTILES.length));
+        const buttons = eraPresets().filter((p) => p.id !== 'all');
+        const seen = new Set(); // archive URLs asked for
+        const loads = [];
+        for (const preset of buttons.filter((p) => near.includes(eraFor(p.to)))) {
+          for (const [year, part] of buttonArchives(years, preset)) {
+            const url = await borders.url(year, part);
+            if (seen.has(url)) continue;
+            seen.add(url);
+            if (!(await chain.range(url, 0, ENTRY_BYTES))) return;
+            const archive = protocol.get((await borders.archive(year, part)).slice(PMTILES.length));
             const h = await archive.getHeader();
-            for (let z = h.minZoom; z <= Math.min(PREFETCH_MAX_ZOOM, h.maxZoom); z++) {
-              for (let x = 0; x < 2 ** z; x++) {
-                for (let y = 0; y < 2 ** z; y++) {
-                  if (!(await live())) return;
-                  await archive.getZxy(z, x, y);
-                }
-              }
-            }
+            const view = viewTiles(bounds, viewTileZoom(zoom, h.maxZoom, BORDER_TILE_SIZE, h.minZoom));
+            loads.push((await chain.tiles(archive, url, view)).done);
           }
         }
+        await Promise.all(loads);
+        if (chain.stopped || !(await live())) return;
+        await new Promise((r) => idle(r));
+        const entries = [];
+        for (const preset of buttons) {
+          for (const [year, part] of buttonArchives(years, preset)) {
+            const url = await borders.url(year, part);
+            if (seen.has(url)) continue;
+            seen.add(url);
+            entries.push(chain.range(url, 0, ENTRY_BYTES));
+          }
+        }
+        await Promise.all(entries);
       } catch {
         // why: a prefetch is only a head start; the era change loads (and reports) what it needs
       }

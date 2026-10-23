@@ -51,6 +51,13 @@ export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32) 
     return p;
   }
 
+  async function urlOf(year, part) {
+    if (part !== 'lines' && part !== 'areas') throw new Error(`unknown border part ${part}`);
+    const e = (await entries()).find((x) => x.year === year);
+    if (!e) throw new Error(`no border snapshot for ${year}`);
+    return `${base}borders/${e[`${part}Tiles`]}`;
+  }
+
   return {
     /** Snapshot years, ascending. */
     async years() {
@@ -59,12 +66,11 @@ export function createBorderStore(fetchJson, base, openArchive, cacheSize = 32) 
     /** The `pmtiles://` URL of the snapshot archive at `year`, once it is open; `part` is 'lines' (borders and
      *  names) or 'areas' (fills). */
     async archive(year, part) {
-      if (part !== 'lines' && part !== 'areas') throw new Error(`unknown border part ${part}`);
-      const e = (await entries()).find((x) => x.year === year);
-      if (!e) throw new Error(`no border snapshot for ${year}`);
-      const url = `${base}borders/${e[`${part}Tiles`]}`;
+      const url = await urlOf(year, part);
       await open(url);
       return `pmtiles://${url}`;
     },
+    /** The URL of the snapshot archive at `year` (not opened). */
+    url: urlOf,
   };
 }
