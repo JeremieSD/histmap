@@ -23,7 +23,7 @@ Moving only the parse into the worker (a URL in `setData`) removes cause 2 but n
 
 ## 2. Goals
 
-1. Era change into every era, and a year change inside an era, within 25 % of the **fixed Plan H/I today numbers** (era change into today 166 / 177 ms at CPU 1x, 445 / 419 ms at 4x; NET20 185 / 178 ms), first visit and revisit, measured with the Plan H/I perf scripts. The today era will probably get faster too; its new numbers are reported but do not move the budget (Claude's call). A year change inside an era has no baseline yet: the first task measures it on `main` before any change, and it must not get slower than that.
+1. Era change into every era, and a year change inside an era, within 25 % of the **fixed Plan H/I today numbers** (era change into today 166 / 177 ms at CPU 1x, 445 / 419 ms at 4x; NET20 185 / 178 ms), first visit and revisit, measured with the Plan H/I perf scripts. The today era will probably get faster too; its new numbers are reported but do not move the budget (Claude's call). A year change inside an era: the Plan I baseline is 150 ms (Early modern 1600 -> 1650, `era-h.mjs`); it must not get slower than that.
 2. Drag stays as smooth as now (Task 10: 120 fps at 1x in all eras); the content after a drag release does not get slower.
 3. Cold load stays within budget (NET20 about 1.5 s; Task 10 maximum 1569 ms) and should improve, because only the visible tiles download.
 4. The map looks the same as before in every era: the same lines, dashed start lines, names, fills, colours, bands, washes and sea cover. The Plan I screenshot set (5 eras × 5 views) is the reference.
@@ -41,19 +41,19 @@ Moving only the parse into the worker (a URL in `setData`) removes cause 2 but n
 - Visible tile seams, lost small islands or lost names at low zoom: the tiles must not simplify or drop what the GeoJSON showed at the same zoom.
 - A name shown two times (a label point copied into two tiles and drawn twice), or a name lost at a tile edge.
 - Colours that differ from Plan I's colours for the same feature, era and year.
-- A data size that is much bigger than now (all GeoJSON borders: about 290 MB). Budget: all archives at most 400 MB, as the border build's budget.
+- A data size that is much bigger than needed. Budget: all archives at most 1.5 GB (Claude's call, changed during planning: a measurement with MapLibre's own tiler at the same detail gave 273 MB of lines and 1,054 MB of areas; the areas at zoom 6 would be 403 MB, but coarser fill edges at zoom 7–8 break the first anti-goal above. The user said no upload for now, and the R2 free tier is 10 GB).
 - Never put the user's email into code, headers or files.
 
 ## 5. Decided parts of the how (Claude's calls)
 
 - **Format:** one PMTiles archive per snapshot year, with source layers `lines` (the line and label features of `*.lines.json`) and `areas` (`*.areas.json`). The index (`index.json`) gives the archive for each year. The `pmtiles://` protocol is already registered for the terrain (`src/era-styles/terrain.js`).
 - **Zoom:** the GeoJSON sources use `maxzoom: 8`; the archives are made for zoom 0–8 and overzoom above 8, so the detail at each zoom is the same as now.
-- **Colours without run-time painting:** `paintAreas` cannot add properties to tiles. At build time each area feature gets a small integer `ci`: the index of its identity colour in one shared colour table (all identity and computed colours of all snapshots). Peoples get no `ci`. Each era style reads its colours with `['at', ['get', 'ci'], ['literal', <the era's toned table>]]`, the same pattern the older `p.fills` code uses. The toned tables (`fc`, `fb`, `fo` per era) are made once when the style is made, from `identity.js` (the same `def.tone`, `mixHex` and `def.areaOpacity` as `paintAreas` now). Thus the colour for a feature, era and year is the same as now.
-- **The colour index is data:** `ci` and the colour table come from `identity.js` at tiling time. A change to the identity table or the repairs needs a re-tile. The tiling step and the colour scripts check that the table in the archives matches the code (a hash), and the app test fails when they do not match.
-- **The today era keeps its own colour rule** (Claude's call): its fills match on `name` against `countries.js` (`countryColourExpr`, `fillOpacityExpr`), fill all areas including peoples, and use no `ci`. A `match` on `name` works on vector tiles unchanged. The colour table and its hash are only for the five older eras.
+- **Colours without run-time painting:** `paintAreas` cannot add properties to tiles. At build time each area feature with an identity gets `ic`: its identity colour (the hex string `identityOf` gives). Peoples get no `ic`. Each older era reads its colours with a `match` on `ic` over the identity palette (every colour `identityOf` can give, enumerated from the code): `['match', ['get', 'ic'], '#hex1', toned1, ...]` for the fill, the band and the opacity. The toned values are made once when the style is made, with the same `def.tone`, `mixHex` and `def.areaOpacity` as `paintAreas` now. Thus the colour for a feature, era and year is the same as now. (Claude's call during planning: a hex key in place of the integer index `ci` first written here, so that tiles never point at a wrong palette entry; an unknown key gets no fill.)
+- **The palette is data:** `ic` comes from `identity.js` at tiling time. A change to the identity table or the repairs needs a re-tile. Each areas archive stores the palette hash in its metadata; a unit test compares the sample archives with the code, and the app writes a console warning when an archive's hash differs.
+- **The today era keeps its own colour rule** (Claude's call): its fills match on `name` against `countries.js` (`countryColourExpr`, `fillOpacityExpr`), fill all areas including peoples, and use no `ic`. A `match` on `name` works on vector tiles unchanged. The palette and its hash are only for the five older eras.
 - **The today guard fixture** is the today style. Only its border source definitions change (from `geojson` to `vector` with the archive); its paint does not. This is a documented change. Everything else in the fixture stays byte-identical, and the today screenshots must match the Plan I set.
 - **Failure paths stay:** an archive that does not load gives the same border message and empty borders as a GeoJSON file that does not load now (spec 4.5 of the first design).
-- **Published data** (Claude's call): the app reads only the archives and `index.json`. The GeoJSON border files stay in the builder output as build input, but the app no longer loads them, and a later deploy uploads only the archives (no upload exists yet; the user said no Cloudflare upload for now). The 400 MB budget is for the archives alone.
+- **Published data** (Claude's call): the app reads only the archives and `index.json`. The GeoJSON border files stay in the builder output as build input, but the app no longer loads them, and a later deploy uploads only the archives (no upload exists yet; the user said no Cloudflare upload for now). The 1.5 GB budget is for the archives alone.
 - **The sample data** (`public/sample/borders`, 1500, 1783, 1900) gets archives too, so the e2e tests use the tiled path.
 
 ## 6. Left to the builder
@@ -66,9 +66,9 @@ Moving only the parse into the worker (a URL in `setData`) removes cause 2 but n
 
 ## 7. Checks
 
-- Unit: every area feature in the archives with an identity has the `ci` of its `identityOf` colour; peoples have none; the colour table hash matches the code; the toned tables equal `paintAreas`' results for all eras (a test over the colour fixture names).
+- Unit: every area feature in the archives with an identity has `ic` equal to its `identityOf` colour; peoples have none; the palette hash matches the code; the toned tables equal `paintAreas`' results for all eras (a test over the colour fixture names).
 - Unit: the today style equals the guard fixture except the documented source lines.
 - E2E: borders, names, fills and the dashed start lines show in each era on the sample data; no fill on a people's area; failure path (archive missing) shows the message.
 - Screenshots: the Plan I set (25 shots) again, compared by eye and by a pixel diff with the Plan I shots. Any difference above the noise is explained.
 - Speed: the Plan I perf scripts (`load.mjs`, `era-h.mjs`, `smooth-i.mjs`), 3 runs, medians, today in the same run; report against goals 1–3.
-- Size: the total archive size against the 400 MB budget.
+- Size: the total archive size against the 1.5 GB budget.
