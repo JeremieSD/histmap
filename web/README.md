@@ -52,8 +52,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). `paintAreas` adds them at run time to the border areas
   as `fc` (fill), `fb` (border band) and `fo` (opacity); the border files do not change. An era may change
-  only the lightness and saturation of a colour (its `tone`, `areaOpacity`): in the Pictorial era a blue that
-  would read as the strong blue sea gets a stronger tint.
+  only the lightness and saturation of a colour (its `tone`, `areaOpacity`). The sea rule (`eraTone`'s `sea`
+  option, `seaOpacity`): a colour that would read as the era's sea at the common opacity (France on the blue
+  Pictorial sea, Argentina on the pale Imperial sea) gets a stronger tint, then darker steps if needed.
 - Peoples: the peoples, cultures and tribal areas of the border data (`src/era-styles/peoples.js`) get no
   fill, only the terrain.
 - Old water: the five older eras paint drained, silted and reclaimed land as water while the end year of the
