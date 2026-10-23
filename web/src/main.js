@@ -18,7 +18,7 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
-import { EMPTY_TILES } from './era-styles/build.js';
+import { EMPTY_TILES, borderSource } from './era-styles/build.js';
 import { paletteHash } from './era-styles/identity.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
@@ -412,32 +412,22 @@ async function start() {
     return my === bordersGeneration;
   }
 
-  /** Shows the archive `url` (a `pmtiles://` URL) in the border source `id`; null empties the source. */
+  /** Shows the archive `url` (a `pmtiles://` URL) in the border source `id`; null empties the source. The source
+   *  is made again, with its layers in their places. why: not setTiles or setUrl: MapLibre 6.11 reloads the tiles
+   *  of a changed source with races (a tile that loads during a style update or another reload parses its old
+   *  data again), so the old borders, or none, could stay; setUrl also keeps the `tiles` of the source. */
   function setBorderTiles(id, url) {
-    // why: setTiles, not setUrl: a source made with `tiles` keeps them over the TileJSON of a new url
-    map.getSource(`borders-${id}`)?.setTiles([url ? `${url}/{z}/{x}/{y}` : EMPTY_TILES]);
-  }
-
-  /** Resolves at the next tile or source event, or when the map is idle (then every source is loaded). */
-  function nextSourceData() {
-    return new Promise((resolve) => {
-      const done = () => {
-        map.off('sourcedata', done);
-        map.off('idle', done);
-        resolve();
-      };
-      map.on('sourcedata', done);
-      map.on('idle', done);
-    });
-  }
-
-  /** Resolves true when no tile of the border sources `ids` ('start', 'end', 'areas') loads now; false if a newer
-   *  border load started first. why: MapLibre 6.11 reloads a tile that still loads by parsing its old data
-   *  again, so the tiles of a new archive set then would not show (and old borders would stay). */
-  async function bordersSettled(my, ids) {
-    const busy = () => ids.some((id) => map.getSource(`borders-${id}`) && !map.isSourceLoaded(`borders-${id}`));
-    while (my === bordersGeneration && busy()) await nextSourceData();
-    return my === bordersGeneration;
+    const sid = `borders-${id}`;
+    if (!map.getSource(sid)) return;
+    const order = map.getLayersOrder();
+    const on = order.filter((l) => map.getLayer(l).source === sid);
+    // Each layer goes back before the next layer that stays, so the layers on the source keep their order.
+    const before = (lid) => order.slice(order.indexOf(lid) + 1).find((l) => !on.includes(l));
+    const layers = on.map((lid) => [map.getLayer(lid).serialize(), before(lid)]);
+    for (const lid of on) map.removeLayer(lid);
+    map.removeSource(sid);
+    map.addSource(sid, borderSource(url ? `${url}/{z}/{x}/{y}` : EMPTY_TILES));
+    for (const [layer, next] of layers) map.addLayer(layer, next);
   }
 
   let bordersLoading = 0; // border loads that open archives now
@@ -468,7 +458,7 @@ async function start() {
         setLoading(true);
       }
       const urls = await Promise.all(todo.map((id) => (want[id] === null ? null : borders.archive(want[id], part(id)))));
-      if (!(await bordersReady(my)) || !(await bordersSettled(my, todo))) return;
+      if (!(await bordersReady(my))) return;
       todo.forEach((id, i) => {
         setBorderTiles(id, urls[i]);
         bordersShown[id] = want[id];
@@ -483,15 +473,15 @@ async function start() {
     } catch {
       if (my !== bordersGeneration) return;
       bordersFailed = key; // null if the index failed: then each settle tries again
-      bordersShown = { start: null, end: null, areas: null };
       debug.borders = null;
-      // No borders and no names (spec 4.5); the markers still work.
+      // No borders and no names (spec 4.5); the markers still work. Emptied at once (no await), so that the
+      // shown state below is always the state of the sources.
+      for (const id of ['start', 'end', 'areas']) setBorderTiles(id, null);
+      bordersShown = { start: null, end: null, areas: null };
       if (!bordersMessage) {
         bordersMessage = true;
         showMessage(BORDERS_MESSAGE);
       }
-      const all = ['start', 'end', 'areas'];
-      if (await bordersSettled(my, all)) for (const id of all) setBorderTiles(id, null);
     } finally {
       if (fetching) {
         bordersLoading--;

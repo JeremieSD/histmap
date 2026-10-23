@@ -17,8 +17,8 @@ const isKind = (k) => ['==', ['get', 'k'], k];
 export const EMPTY_TILES = 'histmap-empty://{z}/{x}/{y}';
 /** The border sources and the source layer of the archives (Plan K) each one reads. */
 export const BORDER_LAYERS = { 'borders-start': 'lines', 'borders-end': 'lines', 'borders-areas': 'areas' };
-/** A border source: pre-tiled to zoom 8 (as the GeoJSON sources were), overzoomed above. */
-const borderSource = () => ({ type: 'vector', tiles: [EMPTY_TILES], maxzoom: 8 });
+/** A border source on `tiles` (default: empty): pre-tiled to zoom 8 (as the GeoJSON sources were), overzoomed above. */
+export const borderSource = (tiles = EMPTY_TILES) => ({ type: 'vector', tiles: [tiles], maxzoom: 8 });
 
 /** The end year of the range (main.js sets the `year` global state); 0 before it is set. */
 export const YEAR = ['to-number', ['global-state', 'year'], 0];

@@ -43,7 +43,8 @@ const sourceCounts = (page) => page.evaluate((sources) => Object.entries(sources
   .map(([id, layer]) => (window.histmap.map.getSource(id) ? window.histmap.map.querySourceFeatures(id, { sourceLayer: layer }).length : 0)), SOURCES);
 /** The tile URL of each border source: an archive, or EMPTY_TILES. */
 const sourceTiles = (page) => page.evaluate((ids) => Object.fromEntries(ids.map((id) => [id.slice(8), window.histmap.map.getSource(id)?.tiles?.[0] ?? null])), Object.keys(SOURCES));
-const archiveTiles = (year, part) => `pmtiles://http://localhost:4174/sample/borders/tiles/${year}.${part}.pmtiles/{z}/{x}/{y}`;
+/** The tile URL of the sample archive of `year` and `part`, on the host of the page. */
+const archiveTiles = (page, year, part) => `pmtiles://${new URL(page.url()).origin}/sample/borders/tiles/${year}.${part}.pmtiles/{z}/{x}/{y}`;
 /** Resolves when the map has drawn all loaded tiles (no tile loads). */
 const idle = (page) => page.evaluate(() => new Promise((r) => (window.histmap.map.loaded() ? r() : window.histmap.map.once('idle', r))));
 
@@ -96,7 +97,7 @@ test('the hash range picks the border snapshots', async ({ page }) => {
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
   // The border tiles come from the archives of the snapshots.
   await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('borders-end', { sourceLayer: 'lines' }).length)).toBeGreaterThan(0);
-  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(1500, 'lines'), end: archiveTiles(1783, 'lines'), areas: archiveTiles(1783, 'areas') });
+  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(page, 1500, 'lines'), end: archiveTiles(page, 1783, 'lines'), areas: archiveTiles(page, 1783, 'areas') });
   await expect(page.locator('#cartouche')).toHaveText('Nova Totius Terrarum Orbis Tabula');
 });
 
@@ -141,7 +142,7 @@ test('a slow border archive that arrives late does not replace newer borders', a
   await page.waitForTimeout(2000); // the 1900 archive header has arrived
   expect(await era(page)).toBe('blaeu');
   expect(await borders(page)).toEqual({ start: null, end: 1500 });
-  expect((await sourceTiles(page)).end).toBe(archiveTiles(1500, 'lines'));
+  expect((await sourceTiles(page)).end).toBe(archiveTiles(page, 1500, 'lines'));
   await idle(page);
   const shown = await sourceNames(page);
   expect(shown.length).toBeGreaterThan(0);
@@ -158,7 +159,7 @@ test('two quick year changes end with the borders and the archives of the second
   await expect.poll(() => borders(page), { timeout: 5000 }).toEqual({ start: 1500, end: 1783 });
   await page.waitForTimeout(1000); // a late load of the first change would set its archives by now
   expect(await borders(page)).toEqual({ start: 1500, end: 1783 });
-  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(1500, 'lines'), end: archiveTiles(1783, 'lines'), areas: archiveTiles(1783, 'areas') });
+  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(page, 1500, 'lines'), end: archiveTiles(page, 1783, 'lines'), areas: archiveTiles(page, 1783, 'areas') });
   await idle(page);
   const shown = await sourceNames(page);
   expect(shown.length).toBeGreaterThan(0);
@@ -232,22 +233,21 @@ test('changing only the start handle sets only the start source', async ({ page 
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
   await page.evaluate(() => {
     const { map } = window.histmap;
+    // A border source is set by making it again (main.js setBorderTiles).
     window.setCalls = [];
-    for (const id of ['borders-start', 'borders-end', 'borders-areas']) {
-      const src = map.getSource(id);
-      if (!src) continue;
-      for (const method of ['setTiles', 'setUrl']) {
-        const orig = src[method].bind(src);
-        src[method] = (v) => { window.setCalls.push([id, method, v]); return orig(v); };
-      }
-    }
+    const orig = map.addSource.bind(map);
+    map.addSource = (id, source) => { window.setCalls.push([id, source.tiles]); return orig(id, source); };
   });
   const before = files.length;
   // The start handle moves to the end handle: both ends lie in the 1783 snapshot, the era stays.
   const to = await page.evaluate(() => document.getElementById('to').value);
   await setPositions(page, Number(to), Number(to));
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
-  expect(await page.evaluate(() => window.setCalls)).toEqual([['borders-start', 'setTiles', [EMPTY_TILES]]]);
+  expect(await page.evaluate(() => window.setCalls)).toEqual([['borders-start', [EMPTY_TILES]]]);
+  // The layers on the start source are back in their place, on the new source.
+  expect(await page.evaluate(() => window.histmap.map.getLayersOrder().filter((l) => window.histmap.map.getLayer(l).source === 'borders-start')))
+    .toEqual(['borders-start']);
+  expect(await page.evaluate(() => { const o = window.histmap.map.getLayersOrder(); return o.indexOf('borders-start') + 1 === o.indexOf('borders-end'); })).toBe(true);
   expect(files.length).toBe(before); // no border archive is requested again
 });
 
@@ -519,8 +519,42 @@ test('a snapshot whose archives fail: message, empty sources, markers; a year in
   await page.locator('#eras button', { hasText: '20th c.' }).click(); // 1900-1999: the 1900 snapshot
   await expect.poll(() => borders(page), { timeout: 5000 }).toEqual({ start: null, end: 1900 });
   await expect(page.locator('#message')).toBeHidden();
-  expect((await sourceTiles(page)).end).toBe(archiveTiles(1900, 'lines'));
+  expect((await sourceTiles(page)).end).toBe(archiveTiles(page, 1900, 'lines'));
   await expect.poll(async () => (await sourceCounts(page))[1]).toBeGreaterThan(0);
+});
+
+test('an archive that fails after borders have shown: message and empty sources inside one era', async ({ page }) => {
+  await open(page, '#y=1600,1700', { fail: '**/borders/tiles/1783.*' }); // Blaeu, the 1500 snapshot
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  await idle(page);
+  expect((await sourceCounts(page))[1]).toBeGreaterThan(0);
+  await setPositions(page, 650, 745); // 1600-1790: the end snapshot 1783 fails; the era stays
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  expect(await era(page)).toBe('blaeu');
+  await expect.poll(() => sourceTiles(page)).toEqual({ start: EMPTY_TILES, end: EMPTY_TILES, areas: EMPTY_TILES });
+  await idle(page);
+  expect(await borders(page)).toBeNull();
+  expect(await sourceCounts(page)).toEqual([0, 0, 0]);
+});
+
+test('a quick change after a failed load, while tiles load: no old start lines stay', async ({ page }) => {
+  let slow = false;
+  await page.route('**/borders/tiles/1900.lines.pmtiles', async (r) => {
+    if (slow) await new Promise((done) => setTimeout(done, 1500));
+    await r.continue().catch(() => {}); // the page can be closed by then
+  });
+  await open(page, '#y=1600,2024', { fail: '**/borders/tiles/1783.*' }); // today: start 1500, end 1900
+  await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1900 });
+  await idle(page);
+  // New end tiles now load slowly, so tiles load while the sources change.
+  slow = true;
+  await page.evaluate(() => window.histmap.map.jumpTo({ zoom: window.histmap.map.getZoom() + 1.5 }));
+  await setPositions(page, 745, 1000); // start 1790: the 1783 snapshot fails
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  await setPositions(page, 910, 1000); // start 1950: both ends in the 1900 snapshot
+  await expect.poll(() => borders(page), { timeout: 10000 }).toEqual({ start: null, end: 1900 });
+  expect(await sourceTiles(page)).toEqual({ start: EMPTY_TILES, end: archiveTiles(page, 1900, 'lines'), areas: archiveTiles(page, 1900, 'areas') });
+  await expect(page.locator('#message')).toBeHidden();
 });
 
 test('the border message shows again after a globe change', async ({ page }) => {

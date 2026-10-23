@@ -20,7 +20,7 @@ export function tileCollection(collection, layer) {
   for (const { z, x, y } of index.tileIndex.tileCoords) {
     const tile = index.getTile(z, x, y)
     if (!tile || !tile.features.length) continue
-    const mvt = fromGeojsonVt({ [layer]: tile }, { extent: OPTIONS.extent })
+    const mvt = fromGeojsonVt({ [layer]: tile }, { version: 2, extent: OPTIONS.extent }) // why: spec v2, as MapLibre (it warns on v1)
     tiles.push({ z, x, y, data: gzipSync(mvt, { level: 9 }) })
   }
   return tiles

@@ -80,7 +80,9 @@ describe('tileCollection', () => {
     const layer = new VectorTile(new PbfReader(gunzipSync(mine.data))).layers.lines
     const ref = new GeoJSONVT(collection, OPTIONS).getTile(3, 4, 2)
     expect(layer.length).toBe(ref.features.length)
-    const reDecoded = new VectorTile(new PbfReader(fromGeojsonVt({ lines: ref }, { extent: 8192 }))).layers.lines
+    // why: MapLibre writes its own GeoJSON tiles as spec v2 and warns on v1 tiles
+    expect(layer.version).toBe(2)
+    const reDecoded = new VectorTile(new PbfReader(fromGeojsonVt({ lines: ref }, { version: 2, extent: 8192 }))).layers.lines
     expect(layer.feature(0).loadGeometry()).toEqual(reDecoded.feature(0).loadGeometry())
   })
 })
@@ -101,6 +103,7 @@ describe('sample archives', () => {
           const tile = await reader.getZxy(z, x, y)
           if (!tile) continue
           const layer = new VectorTile(new PbfReader(new Uint8Array(tile.data))).layers.areas
+          expect(layer.version).toBe(2)
           for (let i = 0; i < layer.length; i++) {
             const props = layer.feature(i).properties
             if (isPeopleArea(props)) expect(props.ic).toBeUndefined()
