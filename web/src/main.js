@@ -488,25 +488,28 @@ async function start() {
     if (isBorderSource(e.sourceId)) tilesIn.add(e.sourceId);
   });
 
-  /** The id on the map of the border layer `id` (as built) that shows now; `id` for another layer. */
+  /** The id on the map of the border layer `id` (as built) that shows now (null if none shows: a parked
+   *  layer does not); `id` for another layer. */
   function liveLayer(id) {
     for (const slot of Object.values(slots)) {
       const own = slot.layers.find((l) => canonicalId(l) === id);
-      if (own) return slot.parked ? (retire.layers.find((l) => canonicalId(l) === id) ?? own) : own;
+      if (own) return slot.parked ? (retire.layers.find((l) => canonicalId(l) === id) ?? null) : own;
     }
     return id;
   }
   debug.borderSource = (role) => slots[role]?.sid ?? null;
   debug.borderLayer = liveLayer;
 
-  /** The plan (border-swap.js) for an era change to `style` that keeps the borders on the map until the new
-   *  ones are in; null if no borders show. */
+  /** The plan (border-swap.js) for an era change to `style` that keeps the borders and fills on the map until
+   *  the new ones are in; null if none show. The old country names go at once. why: kept names take the
+   *  label space of the new era's city names until the swap (seconds on a slow machine). */
   function keepPlan(style) {
     try {
       const parked = new Set(swapMoves.map(([id]) => id));
       const keep = map.getLayersOrder().filter((id) => {
-        const sid = map.getLayer(id).source;
-        return isBorderSource(sid) && !parked.has(id) && map.getSource(sid)?.tiles?.[0] !== EMPTY_TILES;
+        const layer = map.getLayer(id);
+        return isBorderSource(layer.source) && layer.type !== 'symbol' && !parked.has(id)
+          && map.getSource(layer.source)?.tiles?.[0] !== EMPTY_TILES;
       });
       return keep.length ? keepBorders(map.getStyle(), style, keep, ++suffix) : null;
     } catch {
@@ -552,14 +555,19 @@ async function start() {
     const n = ++suffix;
     const sid = `${canonicalId(old.sid)}~${n}`;
     map.addSource(sid, borderSource(`${url}/{z}/{x}/{y}`));
-    const bottom = map.getLayersOrder()[0];
+    const order = map.getLayersOrder();
+    const names = old.layers.filter((id) => map.getLayer(id).type === 'symbol');
     const layers = old.layers.map((id) => {
       const layer = { ...map.getLayer(id).serialize(), id: `${canonicalId(id)}~${n}`, source: sid };
-      map.addLayer(layer, bottom);
-      swapMoves.push([layer.id, id]); // why: just below the old layer, whose place it takes when that goes
+      map.addLayer(layer, order[0]);
+      // why: just below the old layer, whose place it takes when that goes; an old name layer goes at once (as
+      // in keepPlan), so the copy goes below the next layer above it
+      const before = names.includes(id) ? order.slice(order.indexOf(id) + 1).find((l) => !names.includes(l)) : id;
+      swapMoves.push([layer.id, before]);
       return layer.id;
     });
-    retire.layers.push(...old.layers);
+    for (const id of names) map.removeLayer(id);
+    retire.layers.push(...old.layers.filter((id) => !names.includes(id)));
     retire.sources.push(old.sid);
     slots[role] = { sid, layers, parked: true, url };
   }
