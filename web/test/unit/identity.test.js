@@ -356,4 +356,20 @@ describe('era tone and paintAreas', () => {
       }
     }
   });
+
+  it('keeps every Pictorial fill, at its opacity over the paper, at least ΔE00 10 from the Pictorial sea', () => {
+    // The strong poster sea is a mid blue: a blue state (France) at the common opacity read as sea.
+    const def = ERA_DEFS.pictorial;
+    const colours = [
+      ...Object.keys(LINEAGES).map((id) => [id, lineageColour(id)]),
+      ...Object.keys(COUNTRIES).filter((k) => countryOf(k).colour).map((k) => [k, countryOf(k).colour]),
+      ...COMPUTED.map((c, i) => [`computed ${i}`, c]),
+    ];
+    for (const [id, colour] of colours) {
+      const fc = def.tone(colour);
+      const shown = mixHex(def.palette.land, fc, def.areaOpacity(fc));
+      const d = deltaE2000(shown, def.palette.sea);
+      expect(d, `${id} ${colour} -> ${fc}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(10);
+    }
+  });
 });

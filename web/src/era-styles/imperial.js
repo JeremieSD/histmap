@@ -126,5 +126,7 @@ export default {
       },
     },
   ],
-  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#b5352b' },
+  // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
+  // the marker labels go below the city and country names, so those names are placed first.
+  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#b5352b', quiet: true, labelsBelow: 'city-labels' },
 };

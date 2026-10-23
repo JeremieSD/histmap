@@ -216,9 +216,19 @@ describe('marker look default', () => {
     expect(DARK_LOOK).toEqual({ stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space });
   });
 
-  it('is quiet (map first, markers second) only in the today era', () => {
+  it('is quiet (map first, markers second) in every era', () => {
     expect(ERA_DEFS.today.look).toEqual({ ...DARK_LOOK, quiet: true, labelsBelow: 'city-labels' });
-    for (const def of DEFS.filter((d) => d.id !== 'today')) expect(def.look.quiet, def.id).toBeUndefined();
+    for (const def of DEFS) {
+      expect(def.look.quiet, def.id).toBe(true);
+      expect(def.look.labelsBelow, def.id).toBe('city-labels');
+    }
+    // The older eras keep their own marker colours.
+    for (const def of DEFS.filter((d) => d.id !== 'today')) {
+      for (const key of ['stroke', 'label', 'halo', 'ring']) {
+        expect(def.look[key], `${def.id} ${key}`).toMatch(/^#[0-9a-f]{6}$/i);
+        expect(def.look[key], `${def.id} ${key}`).not.toBe(DARK_LOOK[key]);
+      }
+    }
   });
 });
 
@@ -610,8 +620,12 @@ describe('older eras as strategy maps', () => {
 
   it('Pictorial: flat poster tints (no tone toward the paper), the red name ribbons stay, surf over the sea cover', () => {
     const def = ERA_DEFS.pictorial;
-    expect(def.tone('#3f63b5')).toBe('#3f63b5');
-    expect(def.areaOpacity('#3f63b5')).toBe(0.6);
+    expect(def.tone('#b5523f')).toBe('#b5523f');
+    expect(def.areaOpacity('#b5523f')).toBe(0.6);
+    // A blue that would read as sea at 0.6 keeps its colour and gets a stronger tint (France).
+    expect(def.tone('#2a5db0')).toBe('#2a5db0');
+    expect(def.areaOpacity('#2a5db0')).toBe(0.85);
+    expect(def.palette.sea).toBe('#5f97c2');
     const s = buildEraStyle(def, CTX);
     const names = s.layers.find((l) => l.id === 'country-names');
     expect(names.layout['icon-image']).toBe('pictorial:ribbon');

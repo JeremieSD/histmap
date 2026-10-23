@@ -137,5 +137,7 @@ export default {
       paint: { 'line-color': '#3d3022', 'line-width': ['interpolate', ['linear'], ['zoom'], 0, 0.6, 5, 1.1] },
     },
   ],
-  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#a3262a' },
+  // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
+  // the marker labels go below the city and country names, so those names are placed first.
+  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#a3262a', quiet: true, labelsBelow: 'city-labels' },
 };

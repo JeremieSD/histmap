@@ -39,6 +39,38 @@ MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
   (default `./sample/basemaps/`, which has only Moon and Mars at zoom 0–2). See `../scripts/basemaps/README.md`.
 - `VITE_EARTH_STYLE`: `atlas` (default, the site's own style on OpenFreeMap tiles), `none`, or a style URL.
 
+## Era map styles
+
+The Earth globe of the atlas has six era styles (`src/era-styles/`, one per era of the time slider). The
+today era is the strategy map of Plan H; Plan I gives the five older eras (Ptolemaic, Mappa mundi, Blaeu,
+Imperial, Pictorial) the same "map first" build, each in its own paper, sea pattern, lettering, drawings
+and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-design.md`):
+
+- Terrain: every era reads the Natural Earth II raster (`terrain/ne2.pmtiles`, `src/era-styles/terrain.js`),
+  toned to its paper, and the relief shading of the AWS Terrain Tiles over the fills. Without the raster the
+  era shows on its paper; without the relief host the relief is flat. Neither gives a message.
+- Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
+  states of `countries.js`, else a computed colour). `paintAreas` adds them at run time to the border areas
+  as `fc` (fill), `fb` (border band) and `fo` (opacity); the border files do not change. An era may change
+  only the lightness and saturation of a colour (its `tone`, `areaOpacity`): in the Pictorial era a blue that
+  would read as the strong blue sea gets a stronger tint.
+- Peoples: the peoples, cultures and tribal areas of the border data (`src/era-styles/peoples.js`) get no
+  fill, only the terrain.
+- Old water: the five older eras paint drained, silted and reclaimed land as water while the end year of the
+  range is in the water years of the area (`src/era-styles/old-water.json`, [scripts/coasts/README.md](scripts/coasts/README.md)).
+- Quiet markers in all eras: smaller, fainter markers at low zoom, labels by importance, no marker label for
+  the states (`states.json`) and, below zoom 7, the languages (`languages.json`); the marker labels sit below
+  the city and country names. Each era keeps its own marker colours. The province names are today only.
+
+The colour fixtures and the neighbour repairs of the computed colours are made from the full border set
+(`public/data/borders/`). After a border rebuild, run them again and commit the changed files
+(`test/fixtures/colours/`, `src/era-styles/colour-repairs.json`):
+
+```bash
+cd web
+node scripts/colours/extract.mjs && node scripts/colours/repair.mjs
+```
+
 ## Map data of the era styles
 
 The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots, city names,
@@ -54,16 +86,16 @@ npm run borders -- --out public/data --cache ../../histmap-borders-cache
 npm run cities -- --out public/data
 # 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)
 npm run provinces -- --out public/data
-# 4. States and languages: the items without a marker label in the today era; the states read the
-#    cities (scripts/cities/README.md)
+# 4. States and languages: the items without a marker label in the quiet look (all eras); the states
+#    read the cities (scripts/cities/README.md)
 npm run states -- --out public/data
 npm run languages -- --out public/data
-# 5. Terrain: the painted world raster of the today era, in WSL (scripts/terrain/README.md)
+# 5. Terrain: the painted world raster of all eras, in WSL (scripts/terrain/README.md)
 wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/build.sh'
 ```
 
 For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
-have their own sample commands in their READMEs). The relief of the today era is not built: the style reads
+have their own sample commands in their READMEs). The relief of the eras is not built: the style reads
 the Terrain Tiles of AWS Open Data at run time. The old coasts of the older eras (`src/era-styles/old-water.json`)
 are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). To run the dev server on the full set:
 `VITE_DATA_BASE=./data/ VITE_BASEMAP_BASE=./data/basemaps/ npm run dev`.

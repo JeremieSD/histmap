@@ -1,6 +1,7 @@
 # Terrain raster (Natural Earth II)
 
-`build.sh` makes the painted world raster for the strategy map: Natural Earth II with shaded
+`build.sh` makes the painted world raster of the strategy maps of all six eras (the today era and,
+from Plan I, the five older eras, each toned to its paper in `src/era-styles/`): Natural Earth II with shaded
 relief and water (`NE2_HR_LC_SR_W_DR`, 10 m, public domain). Run it in WSL (needs GDAL,
 `pmtiles`, `curl`, `unzip`).
 
@@ -25,7 +26,7 @@ reaches the output path.
 
 Check an archive with `pmtiles show <file>`: tile type `webp`, bounds about +-85.05 latitude, min zoom 0.
 
-The relief shading of the today era is not built here: the style reads the Terrain Tiles of AWS Open Data
+The relief shading of the eras is not built here: the style reads the Terrain Tiles of AWS Open Data
 (terrarium PNG, `RELIEF_TILES` in `src/relief.js`) at run time, through the `relief` protocol: flat tiles,
 not one console error per tile, when AWS cannot be reached.
 

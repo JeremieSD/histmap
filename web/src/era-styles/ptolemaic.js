@@ -82,5 +82,7 @@ export default {
       paint: { 'line-color': '#5a3d22', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.7, 5, 1.2] },
     },
   ],
-  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPYRUS, ring: '#9e2a1c' },
+  // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
+  // the marker labels go below the city and country names, so those names are placed first.
+  look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPYRUS, ring: '#9e2a1c', quiet: true, labelsBelow: 'city-labels' },
 };

@@ -280,6 +280,46 @@ test('relief tiles that cannot be reached: one request, flat relief, no message'
   await expect(page.locator('#message')).toBeHidden();
 });
 
+test('missing terrain raster in an older era: ready, no message, the era on its paper', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.route('**/terrain/ne2.pmtiles', (r) => r.fulfill({ status: 404 }));
+  await open(page, '#lat=48&lon=10&z=4&y=1600,1700');
+  await expect.poll(() => era(page)).toBe('blaeu');
+  const style = await page.evaluate(() => {
+    const { map } = window.histmap;
+    return { ne2: Boolean(map.getSource('ne2')), terrain: Boolean(map.getLayer('terrain')), background: map.getPaintProperty('background', 'background-color'), fills: Boolean(map.getLayer('fills')), hillshade: Boolean(map.getLayer('hillshade')) };
+  });
+  expect(style).toEqual({ ne2: false, terrain: false, background: '#f3e9d2', fills: true, hillshade: true });
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('relief host down in an older era: flat relief, no message', async ({ page }) => {
+  const relief = [];
+  page.on('request', (r) => { if (r.url().includes('elevation-tiles-prod')) relief.push(r.url()); });
+  await open(page, '#lat=48&lon=10&z=5&y=1600,1700', { reliefDown: true });
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await page.evaluate(() => new Promise((r) => (window.histmap.map.loaded() ? r() : window.histmap.map.once('idle', r))));
+  expect(await page.evaluate(() => Boolean(window.histmap.map.getLayer('hillshade')))).toBe(true);
+  expect(relief.length).toBe(1); // the other tiles waited for the first and got flat tiles
+  await expect(page.locator('#message')).toBeHidden();
+});
+
+test('a peoples area has no fill in an older era; a state has one', async ({ page }) => {
+  // The sample 1500 snapshot (shown for 1600-1700) has one peoples area: Arabs (peoples.js).
+  await open(page, '#lat=24&lon=45&z=3&y=1600,1700');
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  const areas = () => page.evaluate(() => {
+    const features = window.histmap.map.querySourceFeatures('borders-areas');
+    const of = (name) => features.filter((f) => f.properties.name === name).map((f) => 'fc' in f.properties);
+    return { arabs: [...new Set(of('Arabs'))], ottomans: [...new Set(of('Ottoman Empire'))] };
+  });
+  await expect.poll(async () => (await areas()).arabs.length).toBeGreaterThan(0);
+  expect(await areas()).toEqual({ arabs: [false], ottomans: [true] });
+});
+
 test('the province lines file loads only from zoom 3, the province names only from zoom 4', async ({ page }) => {
   const lines = [];
   page.on('request', (r) => { if (r.url().endsWith('/provinces-lines.json')) lines.push(r.url()); });
@@ -766,10 +806,16 @@ test('today: the marker labels show by importance, and the state list loads', as
   const z7 = await shown(7.5);
   expect(z7.labels.length).toBeGreaterThan(0);
   expect(z7.labels.filter((l) => states.has(l.qid))).toEqual([]);
-  // Another era keeps the plain labels.
+  // An older era is quiet too (Plan I): the labels by importance, the states without a label, the
+  // marker labels below the city names.
   await page.locator('#eras button', { hasText: '19th c.' }).click();
   await expect.poll(() => era(page), { timeout: 5000 }).toBe('imperial');
-  expect(await page.evaluate(() => window.histmap.map.getLayoutProperty('items-labels', 'text-field'))).toEqual(['coalesce', ['get', 'label'], ['get', 'title']]);
+  await expect.poll(() => page.evaluate(() => JSON.stringify(window.histmap.map.getLayoutProperty('items-labels', 'text-field')).includes('"match"'))).toBe(true);
+  const field = JSON.stringify(await page.evaluate(() => window.histmap.map.getLayoutProperty('items-labels', 'text-field')));
+  expect(field).toContain('"step"');
+  const older = await page.evaluate(() => window.histmap.map.getStyle().layers.map((l) => l.id));
+  expect(older.indexOf('items-labels')).toBeLessThan(older.indexOf('city-labels'));
+  expect(older.indexOf('items-circles')).toBeGreaterThan(older.indexOf('country-names'));
 });
 
 test('today: an item listed in states.json keeps its marker but has no label', async ({ page }) => {
