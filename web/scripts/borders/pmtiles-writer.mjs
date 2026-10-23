@@ -7,8 +7,8 @@ const HEADER_BYTES = 127
 const ROOT_BUDGET = 16384 // why: readers fetch the first 16 KB, so header + root + metadata must fit there
 const LEAF_ENTRIES_START = 4096
 // why: the root holds the tile entries of zooms 0..ROOT_MAX_ZOOM, so the globe view needs no leaf directory
-// request up to zoom 7; 7 is the largest zoom that keeps header + root + metadata of the biggest archive
-// (1497.areas: 14,896 bytes; zoom 8 would need 41,137) within ROOT_BUDGET
+// request up to zoom 7; 7 is the largest zoom that keeps header + root + metadata of every archive within
+// ROOT_BUDGET (full run: at most 15,375 bytes, 2014.areas; 1497.areas 14,896, with zoom 8 too 41,137)
 export const ROOT_MAX_ZOOM = 7
 const COMPRESSION_GZIP = 2
 const TILE_TYPE_MVT = 1
