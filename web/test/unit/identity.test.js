@@ -304,6 +304,13 @@ describe('identity table', () => {
     for (const n of ['First French colonial empire', 'French Louisiana']) expect(identityOf({ name: n, ruler: n }).lineage, n).toBe('france');
   });
 
+  it('has the aliases of the famous states: the American zones, the Republic of China, the USSR of 1991', () => {
+    for (const n of ['Germany (USA)', 'Korea (USA)', 'Japan (USA)']) expect(identityOf({ name: n, ruler: 'USA' }).lineage, n).toBe('usa');
+    expect(identityOf({ name: 'China', ruler: 'China' }).lineage).toBe('roc');
+    const ussr = 'Union of Soviet Socialist Republics';
+    expect(identityOf({ name: ussr, ruler: ussr }).lineage).toBe('russia');
+  });
+
   it('keeps the Dannebrog hue for the Danish crown before 1815 (only saturation and lightness change)', () => {
     const hue = (hex) => {
       const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);

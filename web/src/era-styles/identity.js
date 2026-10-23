@@ -339,7 +339,7 @@ export const LINEAGE_NAMES = {
   vandals: ['Vandals', 'Vandal Kingdom'],
   // Europe: the east and the Balkans
   russia: ['Grand Principality of Moscow', 'Grand Duchy of Moscow', 'Tsardom of Muscovy', 'Tsardom of Russia',
-    'Russian Empire', 'Russia', 'South Russia', 'USSR'],
+    'Russian Empire', 'Russia', 'South Russia', 'USSR', 'Union of Soviet Socialist Republics'],
   kievan_rus: ["Rus' Khaganate", "Kievan Rus'", 'Principality of Kiev'],
   novgorod: ['Novgorod Republic', 'Principality of Novgorod', 'Novgorod'],
   serbia: ['Principality of Serbia', 'Grand Principality of Serbia', 'Kingdom of Serbia', 'Serbian Empire',
@@ -435,7 +435,7 @@ export const LINEAGE_NAMES = {
   china: ['Shang Dynasty', 'Zhou Dynasty', 'Han Dynasty', 'Han Empire', 'Western Jin', 'Sui Dynasty', 'Sui Empire',
     'Tang Dynasty', 'Tang Empire', 'Northern Song', 'Southern Song', 'Yuan Dynasty', 'Ming Dynasty',
     'Southern Ming', 'Later Jin Dynasty', 'Qing Dynasty', 'Qing Empire', 'Manchu Empire'],
-  roc: ['Kuomintang', 'Republic of China'],
+  roc: ['Kuomintang', 'Republic of China', 'China'], // why: 'China' is in the data 1945-1950 only, the Republic
   prc: ['Chinese Communists', "People's Republic of China"],
   liao: ['Liao Dynasty'],
   western_xia: ['Xia', 'Western Xia'],
@@ -504,7 +504,7 @@ export const LINEAGE_NAMES = {
   cameroon: ['Republic of Cameroon'],
   ghana: ['Ghana'],
   // The Americas
-  usa: ['United States of America', 'United States'],
+  usa: ['United States of America', 'United States', 'USA'], // why: 'USA' is the ruler of the zones of 1945-1958
   csa: ['Confederate States of America'],
   canada: ['Canada'],
   mexico: ['Mexicans', 'First Mexican Empire', 'Federated Republic of Mexico', 'Centralist Mexico',
@@ -570,6 +570,9 @@ export const ACCEPTED_CLOSE = {
   'Denmark / Germany (UK)': 'Dannebrog red and British red (British zone of Germany, 1945-1949): both famous', // why: the zone takes its ruler's colour
   "Hong Kong / People's Republic of China": 'British red (colony) and Chinese red: both famous; ΔE00 10.9, near the limit',
   'Hungary / USSR': 'Hungarian green and Russian green, both modern colours of the today map; they touch in the Soviet years only',
+  'Hungary / Union of Soviet Socialist Republics': 'Hungarian green and Russian green (the USSR of 1991): both modern colours of the today map; one snapshot only',
+  'Germany (France) / Germany (USA)': 'bleu de France and American blue (the French and American zones of Germany, 1945-1950): both famous', // why: each zone takes its ruler's colour
+  'Czechoslovakia / Germany (USA)': 'Czech blue and American blue (the American zone of Germany, 1945-1950): both modern colours of the today map',
   'First French colonial empire / United States of America': 'bleu de France (the French colonial empire of 1805-1814, Louisiana) and American blue: both famous',
   'French Louisiana / United States of America': 'bleu de France (French Louisiana, 1800-1803) and American blue: both famous',
   'Luisiana / United States of America': 'bleu de France (Louisiana under France in the data) and American blue: both famous',
