@@ -190,3 +190,26 @@ Tests: unit — the raw prefetch fills the cache so a later `getBytes` of the sa
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** `npm test` and `npx playwright test` PASS; commit.
 - [ ] **Step 5:** Rebuild `dist-k`, run the Task 5 speed batch (all modes, the batch-k6 scripts) and the blank check. Also run the era sequence once more with a 3 s pause before each click (a person who looks at the map before the next click) and report it as a second table; the budget is judged on the normal sequence. Report against the budget with the Task 6 numbers beside. Gate: if still over, stop and report with causes; no further speed work.
+
+### Task 8: Fonts, glyphs and water off the critical path (added by the controller after Task 7, user decision)
+
+Task 7 measured (report: `.superpowers/sdd/2026-10-23-plan-k-pre-tiled-borders/task-7-report.md`): after a click no border tile request is on the critical path, but NET20 first visits stay over for Ptolemaic 293, Mappa 313, Blaeu 285 (budget 231). The probe found on the critical path of a first visit: the era's web font file (`@fontsource` woff2 of the era's UI/label fonts), the glyph PBFs of the era's fontstacks (Mappa 6, Blaeu 5; `public/fonts/{fontstack}/{range}.pbf`, see `web/src/basemap.js`), and `old-water.json`, which is requested again on every era change.
+
+**Files:**
+- Modify: `web/src/main.js` (or `web/src/border-prefetch.js` / a new small module for the glyph and font prefetch), the module that sets the `old-water.json` source
+- Test: unit tests next to the changed modules, `web/test/e2e/era.spec.js`
+
+**Requirements:**
+1. **Glyphs of the next eras.** In the idle prefetch for the neighbour buttons (after their border ranges), fetch the glyph PBFs the neighbour era's style will request first: for each fontstack in its style, the ranges of the glyphs MapLibre asks for at the current view (at least range `0-255`; add the ranges the probe saw). A later request by MapLibre for the same PBF makes no network request (an in-memory cache behind a protocol, or the HTTP cache if the responses are cacheable — prove it in the e2e test by counting network requests).
+2. **Web fonts of the next eras.** In the same idle time, load the neighbour era's web font faces (`document.fonts.load` for each family/weight/style the era uses), so the woff2 is not on the critical path.
+3. **Water once.** `old-water.json` is requested at most once per page load (keep the parsed data or reuse the source), with no change to how the water looks.
+4. **Bounds.** No prefetch on a hidden page or with saveData (as now); a newer era change cancels the older chain; the 8 MB cap counts glyph bytes too.
+5. **No change** to the swap, the tiles, the styles or the look (screenshots of one older era before/after equal).
+
+Tests: e2e — after an era shows, the neighbour era's glyph PBFs and font files are requested in idle time, and a click into that era then makes no glyph or font request; two era changes request `old-water.json` once. Unit tests for any new module.
+
+- [ ] **Step 1:** Write the failing tests.
+- [ ] **Step 2:** Run — expected FAIL.
+- [ ] **Step 3:** Implement.
+- [ ] **Step 4:** `npm test` and `npx playwright test` PASS; commit.
+- [ ] **Step 5:** Rebuild `dist-k`, run the speed batch (all modes) and the blank check, with Task 7 numbers beside (same-session A/B against ed51f7c if the machine speed differs). Gate: if still over, stop and report with causes.
