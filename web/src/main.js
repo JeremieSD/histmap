@@ -283,12 +283,16 @@ async function start() {
    * The dated layers of the era styles (the old water, the Imperial lines) filter by the `year` global state.
    * A new style is set at once if it is loaded (a style diff), else when it loads, before its first frame.
    */
+  let yearOnLoad = false; // a style.load listener waits to set the year
   function setYearState(year) {
     try {
       map.setGlobalStateProperty('year', year);
     } catch {
       // why: MapLibre throws before the style is loaded; style.load comes before the first tiles are laid out
+      if (yearOnLoad) return; // the waiting listener reads state.to when it runs
+      yearOnLoad = true;
       map.once('style.load', () => {
+        yearOnLoad = false;
         if (shownEra) map.setGlobalStateProperty('year', state.to);
       });
     }

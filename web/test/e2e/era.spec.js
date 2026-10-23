@@ -325,14 +325,41 @@ test('the Imperial year global state follows the end of the range', async ({ pag
   await expect.poll(year).toEqual({ global: 1860, to: 1860 });
 });
 
-test('the old water: the year global state is set with the style, and the old-water source loads', async ({ page }) => {
-  await open(page, '#y=1600,1700');
+/** Records the `year` global state at every frame that has the old-water layer (Plan I task 8). */
+const recordYears = (page) => page.evaluate(() => {
+  const { map } = window.histmap;
+  window.oldWaterYears = [];
+  map.on('render', () => {
+    if (map.getLayer('old-water')) window.oldWaterYears.push(map.getGlobalState().year);
+  });
+});
+const recordedYears = (page) => page.evaluate(() => window.oldWaterYears);
+
+test('the old water: every frame of an older era style has the end year, after a full style load', async ({ page }) => {
+  await open(page, '#globe=moon&y=1600,1700');
+  await recordYears(page);
+  await page.selectOption('#globe', 'earth'); // showGlobe: setStyle without diff
+  await page.waitForFunction(() => window.histmap.ready === true && !!window.histmap.map.getLayer('old-water'));
   expect(await era(page)).toBe('blaeu');
-  // Set with the style itself (styleChanged), not only by the drawings.
-  expect(await page.evaluate(() => window.histmap.map.getGlobalState().year)).toBe(1700);
   await page.evaluate(() => window.histmap.map.jumpTo({ center: [5.5, 52.5], zoom: 5 }));
+  // The source loads (the built ?url path works in MapLibre's worker).
   await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('old-water').length), { timeout: 10000 })
     .toBeGreaterThan(0);
+  const years = await recordedYears(page);
+  expect(years.length).toBeGreaterThan(0);
+  expect(new Set(years)).toEqual(new Set([1700]));
+});
+
+test('the old water: every frame of an older era style has the end year, after a style diff', async ({ page }) => {
+  await open(page);
+  expect(await era(page)).toBe('today');
+  await recordYears(page);
+  await setPositions(page, 650, 700); // 1600-1700: settle sets the Blaeu style with a diff
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
+  await page.waitForFunction(() => window.histmap.map.loaded());
+  const years = await recordedYears(page);
+  expect(years.length).toBeGreaterThan(0);
+  expect(new Set(years)).toEqual(new Set([1700]));
 });
 
 test('an era change on the Moon applies on the way back to Earth', async ({ page }) => {
