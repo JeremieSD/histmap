@@ -66,7 +66,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   metadata) of the archives of every other era button. It pauses on a hidden page and does not run with the
   data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
   PBFs of the page and the old-water file go through an in-memory cache (`src/request-cache.js`, the map's
-  `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page.
+  `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
+  range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
+  draws those letters itself, as after a failed request.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
   border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn

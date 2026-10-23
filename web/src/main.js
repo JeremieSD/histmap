@@ -35,7 +35,7 @@ import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
 import { CACHE_PROTOCOL, createRequestCache } from './request-cache.js';
-import { cssRules, eraFontFaces, glyphUrls, styleDataUrls } from './style-assets.js';
+import { GLYPH_RANGES, cssRules, eraFontFaces, glyphUrls, styleDataUrls } from './style-assets.js';
 import { eraPresets } from './timescale.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
@@ -56,7 +56,7 @@ maplibregl.addProtocol('histmap-empty', async () => ({ data: new ArrayBuffer(0) 
 /** The glyphs URL of the era styles (basemap.js). */
 const GLYPHS = localGlyphsUrl(document.baseURI);
 // The glyph PBFs and the old water load once a page (request-cache.js); the prefetch of the next eras fills it.
-const requestCache = createRequestCache({ glyphBase: GLYPHS.slice(0, GLYPHS.indexOf('{fontstack}')) });
+const requestCache = createRequestCache({ glyphBase: GLYPHS.slice(0, GLYPHS.indexOf('{fontstack}')), glyphRanges: GLYPH_RANGES });
 maplibregl.addProtocol(CACHE_PROTOCOL, requestCache.protocol);
 
 /** The layers that give a hover text, top first: the markers, then the map names of the era styles (the

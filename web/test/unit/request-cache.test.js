@@ -53,6 +53,15 @@ describe('request cache', () => {
     expect(calls).toEqual([url]);
   });
 
+  it('a glyph range that has no file fails at once, with no request (MapLibre then draws those letters itself)', async () => {
+    const { calls, fetchFn } = countingFetch();
+    const cache = createRequestCache({ glyphBase: GLYPHS, fetchFn, glyphRanges: ['0-255'] });
+    const own = (range) => cache.transform(`${GLYPHS}X/${range}.pbf`, 'Glyphs').url;
+    await expect(cache.protocol({ url: own('5120-5375'), type: 'arrayBuffer' })).rejects.toThrow('no glyph file');
+    await expect(cache.protocol({ url: own('0-255'), type: 'arrayBuffer' })).resolves.toBeTruthy();
+    expect(calls).toEqual([`${GLYPHS}X/0-255.pbf`]);
+  });
+
   it('keeps no failed load: the next request tries again', async () => {
     let fail = true;
     const { calls, fetchFn } = countingFetch(() => (fail ? 404 : 200));

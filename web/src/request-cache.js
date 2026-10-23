@@ -6,8 +6,9 @@
 export const CACHE_PROTOCOL = 'histmap-cache';
 const PREFIX = `${CACHE_PROTOCOL}://`;
 
-/** `glyphBase`: the URL of the self-hosted glyphs folder; `fetchFn` is for the tests. */
-export function createRequestCache({ glyphBase, fetchFn = (url) => fetch(url) } = {}) {
+/** `glyphBase`: the URL of the self-hosted glyphs folder; `glyphRanges`: its range files (null: any); `fetchFn` is
+ *  for the tests. */
+export function createRequestCache({ glyphBase, glyphRanges = null, fetchFn = (url) => fetch(url) } = {}) {
   const loads = new Map(); // URL -> the promise of its bytes (an ArrayBuffer)
   const sources = new Set(); // the GeoJSON file URLs that go through the cache
 
@@ -41,7 +42,12 @@ export function createRequestCache({ glyphBase, fetchFn = (url) => fetch(url) } 
     },
     /** The protocol for maplibregl.addProtocol: a JSON request gets the parsed data, another a copy of the bytes. */
     async protocol(params) {
-      const bytes = await load(params.url.slice(PREFIX.length));
+      const url = params.url.slice(PREFIX.length);
+      // why: a range without a file (Cherokee letters in a name) fails on the server too; MapLibre then draws
+      // those letters itself, so no request is needed to learn it
+      const range = url.startsWith(glyphBase) ? url.match(/(\d+-\d+)\.pbf$/)?.[1] : null;
+      if (range && glyphRanges && !glyphRanges.includes(range)) throw new Error(`no glyph file ${url}`);
+      const bytes = await load(url);
       // why: a copy for each request, as MapLibre may transfer the buffer to a worker
       if (params.type === 'json') return { data: JSON.parse(new TextDecoder().decode(bytes)) };
       return { data: bytes.slice(0) };
