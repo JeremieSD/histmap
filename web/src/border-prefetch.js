@@ -103,8 +103,9 @@ export function createPrefetcher(cache, {
 
   /** Runs a load outside the range cache (a glyph PBF, a web font) in the chain: in a place, after the live check.
    *  `done()` true (it is in its cache or loads now) costs nothing. `run()` resolves with the bytes it loaded, which
-   *  count against the cap once it is in. why: their size is known only then; with at most `limit` in flight the
-   *  chain goes over the cap by at most those few files. False as for `range`. */
+   *  count against the cap once it is in. why: their size is known only then. The cap is checked again when the
+   *  task gets its place, so only the at most `limit` tasks in flight can take the chain over the cap; queued
+   *  tasks after that do not run. False as for `range`. */
   async function task(done, run) {
     if (stopped || dead) return false;
     if (done()) return true;
@@ -116,6 +117,11 @@ export function createPrefetcher(cache, {
     try {
       if (dead || !(await live())) {
         dead = true;
+        return false;
+      }
+      // why: tasks are queued many at once (the glyphs of an era), so each checks the cap again in its place
+      if (stopped || bytes >= maxBytes) {
+        stopped = true;
         return false;
       }
       bytes += (await run()) || 0;

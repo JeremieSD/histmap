@@ -8,15 +8,8 @@ import { GLYPH_RANGES as RANGES } from '../../src/style-assets.js';
 const FONTS = join(import.meta.dirname, '../../public/fonts');
 const SAMPLE_BORDERS = join(import.meta.dirname, '../../public/sample/borders');
 const REFERENCE = join(import.meta.dirname, '../fixtures/ofm-noto-sans-italic-0-255.pbf');
-const FONTSTACKS = [
-  'EB Garamond Regular',
-  'EB Garamond Italic',
-  'Cormorant Garamond SemiBold',
-  'Cinzel Regular',
-  'UnifrakturMaguntia Regular',
-  'Oswald SemiBold',
-  'Noto Sans Italic',
-];
+// why: every fontstack folder in public/fonts, so a new stack is checked against GLYPH_RANGES too
+const FONTSTACKS = readdirSync(FONTS, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
 const GLYPH_FIELDS = [undefined, 'id', 'bitmap', 'width', 'height', 'left', 'top', 'advance'];
 
 /** True when the code point belongs to the range file "a-b". */
@@ -48,6 +41,7 @@ function decode(file) {
 
 describe('glyph PBFs', () => {
   it('has every range file for every fontstack, with the Latin-1 glyphs', () => {
+    expect(FONTSTACKS.length).toBeGreaterThanOrEqual(7); // why: the folders were found
     for (const stack of FONTSTACKS) {
       for (const range of RANGES) {
         const file = join(FONTS, stack, `${range}.pbf`);

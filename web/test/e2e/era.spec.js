@@ -734,33 +734,6 @@ test('in idle time the entry of the archives of every other era button loads: it
   }
 });
 
-test('no prefetch on a hidden page; it starts when the page shows', async ({ page }) => {
-  await page.addInitScript(() => {
-    window.pageHidden = true;
-    Object.defineProperty(document, 'hidden', { get: () => window.pageHidden });
-  });
-  const asked = archiveRequests(page);
-  await open(page, '#y=1790,1799');
-  await idle(page);
-  await page.waitForTimeout(1500);
-  expect(asked.filter((a) => a.startsWith('1500.'))).toEqual([]);
-  await page.evaluate(() => {
-    window.pageHidden = false;
-    document.dispatchEvent(new Event('visibilitychange'));
-  });
-  await expect.poll(() => asked.filter((a) => a.startsWith('1500.')).length, { timeout: 10000 }).toBeGreaterThan(2);
-});
-
-test('no prefetch with the data saver on', async ({ page }) => {
-  await noPrefetch(page);
-  const asked = archiveRequests(page);
-  await open(page, '#y=1790,1799');
-  await idle(page);
-  await page.waitForTimeout(1500);
-  // Only the shown 1783 snapshot: no archive of another button, not even its entry.
-  expect(asked.filter((a) => !a.startsWith('1783.'))).toEqual([]);
-});
-
 /** The glyph PBFs, web font files and old-water files that the page requests, as decoded paths. */
 const assetRequests = (page) => {
   const asked = [];
@@ -772,6 +745,39 @@ const assetRequests = (page) => {
 };
 /** The Mappa style's own assets: its blackletter (names and cartouche) and its city name glyphs. */
 const MAPPA_ASSET = /UnifrakturMaguntia|unifrakturmaguntia|EB Garamond Italic/;
+
+test('no prefetch on a hidden page; it starts when the page shows', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.pageHidden = true;
+    Object.defineProperty(document, 'hidden', { get: () => window.pageHidden });
+  });
+  const asked = archiveRequests(page);
+  const files = assetRequests(page);
+  await open(page, '#y=1790,1799');
+  await idle(page);
+  await page.waitForTimeout(1500);
+  expect(asked.filter((a) => a.startsWith('1500.'))).toEqual([]);
+  expect(files.filter((a) => MAPPA_ASSET.test(a))).toEqual([]); // no glyph or font of the next era either
+  await page.evaluate(() => {
+    window.pageHidden = false;
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await expect.poll(() => asked.filter((a) => a.startsWith('1500.')).length, { timeout: 10000 }).toBeGreaterThan(2);
+  await expect.poll(() => files.filter((a) => MAPPA_ASSET.test(a)).length, { timeout: 10000 }).toBeGreaterThan(0);
+});
+
+test('no prefetch with the data saver on', async ({ page }) => {
+  await noPrefetch(page);
+  const asked = archiveRequests(page);
+  const files = assetRequests(page);
+  await open(page, '#y=1790,1799');
+  await idle(page);
+  await page.waitForTimeout(1500);
+  // Only the shown 1783 snapshot: no archive of another button, not even its entry.
+  expect(asked.filter((a) => !a.startsWith('1783.'))).toEqual([]);
+  // No glyph or web font of the next era (Middle Ages: Mappa) either.
+  expect(files.filter((a) => MAPPA_ASSET.test(a))).toEqual([]);
+});
 
 test('in idle time the glyphs and web fonts of the next eras load; a click into that era then requests neither', async ({ page }) => {
   const asked = assetRequests(page);

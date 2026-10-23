@@ -213,6 +213,17 @@ describe('other loads in the chain (glyphs, web fonts)', () => {
     expect(calls).toEqual(['a', 'b']);
   });
 
+  it('tasks queued at once stop at the cap: one in flight past it at most, the rest do not run', async () => {
+    const ran = [];
+    const prefetch = createPrefetcher(createRangeCache(), { limit: 1, maxBytes: 250 });
+    // why: queued in one go, as queueStyleFiles queues the glyphs of an era; each is checked again in its place
+    const all = [1, 2, 3, 4, 5].map((n) => prefetch.task(() => false, async () => { ran.push(n); return 100; }));
+    expect(await Promise.all(all)).toEqual([true, true, true, false, false]);
+    expect(ran).toEqual([1, 2, 3]); // 300 >= 250 after the third
+    expect(prefetch.bytes).toBe(300);
+    expect(prefetch.stopped).toBe(true);
+  });
+
   it('a task that is done costs nothing; tasks and ranges share the places, first in first out', async () => {
     const slow = slowSource();
     const prefetch = createPrefetcher(createRangeCache(), { inner: () => slow.source, limit: 1 });
