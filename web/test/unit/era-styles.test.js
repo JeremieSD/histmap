@@ -197,14 +197,14 @@ describe('extra layers', () => {
     expect(after(ids(ERA_DEFS.imperial), 'sea-cover')).toBe('imperial-waterline-3');
     expect(after(ids(ERA_DEFS.imperial), 'fills')).toBe('hillshade');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
-    expect(after(ids(ERA_DEFS.mappa), 'sea')).toBe('mappa-coast-band');
-    expect(after(ids(ERA_DEFS.ptolemaic), 'sea')).toBe('ptolemaic-graticule');
+    expect(after(ids(ERA_DEFS.mappa), 'sea-cover')).toBe('mappa-coast-band');
+    expect(after(ids(ERA_DEFS.ptolemaic), 'sea-cover')).toBe('ptolemaic-graticule');
     expect(buildEraStyle(ERA_DEFS.today, CTX).layers.some((l) => 'above' in l)).toBe(false);
   });
 
   it('must name a layer of the style', () => {
-    const def = { ...ERA_DEFS.ptolemaic, extraLayers: () => [{ id: 'x', type: 'background', above: 'fills' }] };
-    expect(() => buildEraStyle(def, CTX)).toThrow(/fills/);
+    const def = { ...ERA_DEFS.ptolemaic, extraLayers: () => [{ id: 'x', type: 'background', above: 'no-such-layer' }] };
+    expect(() => buildEraStyle(def, CTX)).toThrow(/no-such-layer/);
   });
 });
 
@@ -319,16 +319,13 @@ describe('Imperial railways and cables', () => {
   });
 });
 
-describe('the other eras', () => {
-  // Written from the builder before the today hooks (Plan H task 3): the hooks change nothing for them.
-  it.each(['ptolemaic', 'mappa', 'pictorial'])('%s builds the same style JSON as before the hooks', (id) => {
-    const before = readFileSync(new URL(`./fixtures/era-styles/${id}.json`, import.meta.url), 'utf8');
-    expect(`${JSON.stringify(buildEraStyle(ERA_DEFS[id], CTX))}\n`).toBe(before);
-  });
-});
-
 describe('optional era hooks', () => {
-  const plain = ERA_DEFS.mappa; // no fills of its own
+  // The Mappa era without its strategy-map hooks: no fills, no sea cover, no terrain of its own.
+  const plain = {
+    ...ERA_DEFS.mappa,
+    fillColour: undefined, fillOpacity: undefined, fillFilter: undefined, seaCover: undefined,
+    landLayers: undefined, extraLayers: undefined, extraSources: undefined, archive: undefined,
+  };
   const layer = (s, id) => s.layers.find((l) => l.id === id);
 
   it('fillColour and fillOpacity give fills on all areas, with the areas source', () => {
@@ -428,13 +425,11 @@ describe('today strategy-map style', () => {
       const year = e.until === null ? 2024 : e.until - 1;
       expect(eraHasAreas(year)).toBe('borders-areas' in eraStyleFor(year, CTX).sources);
     }
-    expect(eraHasAreas(2024)).toBe(true);
-    expect(eraHasAreas(1650)).toBe(true);
-    expect(eraHasAreas(1880)).toBe(true);
+    for (const year of [100, 1200, 1650, 1880, 1938, 2024]) expect(eraHasAreas(year), String(year)).toBe(true);
   });
 
-  it('only Ptolemaic, Mappa and Pictorial name no archive', () => {
-    for (const id of ['ptolemaic', 'mappa', 'pictorial']) expect(ERA_DEFS[id].archive, id).toBeUndefined();
+  it('every era names the terrain archive', () => {
+    for (const def of DEFS) expect(def.archive?.(CTX), def.id).toBe('http://x/data/terrain/ne2.pmtiles');
   });
 
   it('orders background < land layers < sea < fills < borders < names', () => {
@@ -503,8 +498,10 @@ describe('today strategy-map style', () => {
   });
 });
 
-/** The older eras drawn as strategy maps (Plan I): painted terrain, relief, identity fills. Task 7 adds the rest. */
-const STRATEGY = ['blaeu', 'imperial'];
+/** The older eras drawn as strategy maps (Plan I): painted terrain, relief, identity fills. */
+const STRATEGY = ['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial'];
+/** The eras that keep a border band (on the area features) over the full fill. */
+const BAND = { blaeu: 'blaeu-wash', imperial: 'imperial-border-band' };
 /** A year in each era. */
 const ERAS_YEAR = { ptolemaic: 100, mappa: 1200, blaeu: 1650, imperial: 1880, pictorial: 1938 };
 const AREA_FILL = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
@@ -534,9 +531,11 @@ describe('older eras as strategy maps', () => {
       const def = ERA_DEFS[id];
       const s = buildEraStyle(def, CTX);
       expect(s.layers.find((l) => l.id === 'fills').paint['fill-opacity']).toEqual(['get', 'fo']);
-      const band = s.layers.find((l) => l.id === (id === 'blaeu' ? 'blaeu-wash' : 'imperial-border-band'));
-      expect(band.paint['line-color']).toEqual(['get', 'fb']);
-      expect(band.filter).toEqual(AREA_FILL);
+      if (BAND[id]) {
+        const band = s.layers.find((l) => l.id === BAND[id]);
+        expect(band.paint['line-color']).toEqual(['get', 'fb']);
+        expect(band.filter).toEqual(AREA_FILL);
+      }
       expect(def.palette.fills).toBeNull();
       expect(def.tone('#3f63b5')).toMatch(/^#[0-9a-f]{6}$/);
       expect(def.areaOpacity('#808080')).toBeGreaterThan(0.3);
@@ -557,5 +556,33 @@ describe('older eras as strategy maps', () => {
   it('Imperial: the graticule and the cables show over the sea cover', () => {
     const ids = buildEraStyle(ERA_DEFS.imperial, CTX).layers.map((l) => l.id);
     for (const id of ['imperial-graticule', 'imperial-cables']) expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('sea-cover'));
+  });
+
+  it('Ptolemaic: the graticule, the coast wash and the coast show over the sea cover', () => {
+    const ids = buildEraStyle(ERA_DEFS.ptolemaic, CTX).layers.map((l) => l.id);
+    for (const id of ['ptolemaic-graticule', 'ptolemaic-coast-wash', 'ptolemaic-coast']) {
+      expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('sea-cover'));
+    }
+    expect(ERA_DEFS.ptolemaic.areaOpacity('#3f63b5')).toBe(0.35);
+  });
+
+  it('Mappa mundi: the gold borders and the red rule lie over the fills; the coast band over the sea cover', () => {
+    const ids = buildEraStyle(ERA_DEFS.mappa, CTX).layers.map((l) => l.id);
+    for (const id of ['borders-start', 'borders-end', 'mappa-border-rule']) expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('hillshade'));
+    for (const id of ['mappa-coast-band', 'mappa-coast']) expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('sea-cover'));
+    expect(ERA_DEFS.mappa.palette.border).toBe('#b08a2e');
+    expect(ERA_DEFS.mappa.areaOpacity('#3f63b5')).toBe(0.4);
+  });
+
+  it('Pictorial: flat poster tints (no tone toward the paper), the red name ribbons stay, surf over the sea cover', () => {
+    const def = ERA_DEFS.pictorial;
+    expect(def.tone('#3f63b5')).toBe('#3f63b5');
+    expect(def.areaOpacity('#3f63b5')).toBe(0.6);
+    const s = buildEraStyle(def, CTX);
+    const names = s.layers.find((l) => l.id === 'country-names');
+    expect(names.layout['icon-image']).toBe('pictorial:ribbon');
+    expect(names.paint['text-color']).toBe('#fdf6e3');
+    const ids = s.layers.map((l) => l.id);
+    for (const id of ['pictorial-surf', 'pictorial-coast']) expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('sea-cover'));
   });
 });

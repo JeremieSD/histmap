@@ -1,8 +1,11 @@
 // "Ptolemaic" era style (up to 499): Renaissance copies of Ptolemy's Geography and the Tabula
-// Peutingeriana. Warm papyrus, a pale faded sea with a few pen ripples, a brown pen coast with a
-// faint wash on the sea side, the graticule of meridians and parallels, brown-black ink, red-ink
-// Roman capitals, no fills.
+// Peutingeriana, as a strategy map (Plan I): the painted world in a warm papyrus tone with relief
+// shading, each state in a faded tint of its identity colour, and over them a pale faded sea with a
+// few pen ripples, a brown pen coast with a faint wash on the sea side, the graticule of meridians and
+// parallels, brown-black ink and red-ink Roman capitals.
+import { eraTone } from './identity.js';
 import { graticule } from './lines.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#3b2a1a';
 const PAPYRUS = '#e8d3a2';
@@ -24,27 +27,57 @@ export default {
     fills: null,
   },
   fonts: { names: 'Cinzel Regular', cities: 'EB Garamond Italic' },
+  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
+  fillColour: ['get', 'fc'],
+  fillOpacity: ['get', 'fo'],
+  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
+  // why: 0.3 toward the papyrus gives the faded colours of an old copy
+  tone: eraTone({ paper: PAPYRUS, ink: INK, mix: 0.3 }),
+  // why: 0.35, a light tint: the papyrus and its terrain stay the main thing
+  areaOpacity: () => 0.35,
+  // The sea again over the fills: no colour reaches into the sea.
+  seaCover: true,
   nameCase: 'upper',
   seaPattern: 'ptolemaic:sea',
   borderWidth: 0.8,
-  extraSources: () => ({ 'ptolemaic-graticule': { type: 'geojson', data: graticule() } }),
+  archive: terrainArchive,
+  landLayers: (ctx) => terrainRaster(ctx, {
+    // The painted world in a warm papyrus brown; it fades out before it gets coarse.
+    'raster-saturation': -0.7,
+    'raster-contrast': 0.2,
+    'raster-brightness-min': 0.3,
+    // why: brightness-max 0.85: the deserts were white on the papyrus
+    'raster-brightness-max': 0.85,
+    'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.7, 7, 0],
+  }),
+  extraSources: (ctx) => ({
+    ...terrainSources(ctx),
+    'ptolemaic-graticule': { type: 'geojson', data: graticule() },
+  }),
   extraLayers: () => [
+    // Relief in brown ink over the fills (the same painted terrain as the other eras, not hill symbols).
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 2, 0.3, 5, 0.45],
+      'hillshade-shadow-color': 'rgba(59, 42, 26, 0.7)',
+      'hillshade-highlight-color': 'rgba(248, 236, 205, 0.4)',
+      'hillshade-accent-color': 'rgba(59, 42, 26, 0.45)',
+    }, 2),
     {
       // Ptolemy's meridians and parallels: thin, faint pen lines over land and sea.
-      id: 'ptolemaic-graticule', type: 'line', source: 'ptolemaic-graticule', above: 'sea',
+      id: 'ptolemaic-graticule', type: 'line', source: 'ptolemaic-graticule', above: 'sea-cover',
       paint: { 'line-color': INK, 'line-width': 0.5, 'line-opacity': ['match', ['get', 'm'], 1, 0.22, 0.28] },
     },
     {
       // A faint wash on the sea side of each coast (water rings are clockwise, so a positive
       // offset is inside the water polygon). Only the sea: on lakes it is a smudge.
-      id: 'ptolemaic-coast-wash', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'ptolemaic-coast-wash', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#9aa284', 'line-width': 6, 'line-offset': 3, 'line-opacity': 0.45, 'line-blur': 3 },
     },
     {
       // From zoom 1: a line on the zoom 0 water tile needs more vertices than one bucket segment holds.
-      id: 'ptolemaic-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'ptolemaic-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#5a3d22', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.7, 5, 1.2] },
     },

@@ -206,7 +206,7 @@ test('changing only the start handle sets only the start source', async ({ page 
   expect(files.length).toBe(before); // no border file is requested again
 });
 
-test('an era with fills requests an areas file; an era without area layers does not', async ({ page }) => {
+test('every era requests an areas file', async ({ page }) => {
   const files = [];
   page.on('request', (r) => { if (r.url().includes('/borders/')) files.push(r.url().split('/borders/')[1]); });
   await open(page, '#y=1800,1880');
@@ -232,8 +232,8 @@ test('an era with fills requests an areas file; an era without area layers does 
   await expect.poll(() => era(page)).toBe('mappa');
   await expect.poll(() => borders(page)).not.toBeNull();
   expect(files.some((f) => f.endsWith('.lines.json'))).toBe(true);
-  expect(files.some((f) => f.endsWith('.areas.json'))).toBe(false);
-  expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(false);
+  await expect.poll(() => files.some((f) => f.endsWith('.areas.json'))).toBe(true); // the fills lie on the areas
+  expect(await page.evaluate(() => window.histmap.map.getLayer('fills').source)).toBe('borders-areas');
 });
 
 test('the today strategy map loads the areas, the terrain raster and the relief tiles', async ({ page }) => {

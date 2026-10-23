@@ -1,7 +1,10 @@
-// "Mappa mundi" era style (500-1499): Hereford and Ebstorf maps, the Catalan Atlas.
-// Vellum land, a green-blue sea with the regular wave lines of the Catalan Atlas, an inked coast
-// with an azure band on the sea side (as on the portolan charts), gold borders with a red rule,
-// rubric (red) blackletter names, no fills.
+// "Mappa mundi" era style (500-1499): Hereford and Ebstorf maps, the Catalan Atlas, as a strategy map
+// (Plan I): the painted world in a vellum tone with relief shading, each state in a tint of its identity
+// colour, gold borders with a red rule over the colours, and over them a green-blue sea with the regular
+// wave lines of the Catalan Atlas, an inked coast with an azure band on the sea side (as on the portolan
+// charts), and rubric (red) blackletter names.
+import { eraTone } from './identity.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2a1c14';
 const VELLUM = '#eedfc0';
@@ -24,10 +27,37 @@ export default {
     fills: null,
   },
   fonts: { names: 'UnifrakturMaguntia Regular', cities: 'EB Garamond Italic' },
+  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
+  fillColour: ['get', 'fc'],
+  fillOpacity: ['get', 'fo'],
+  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
+  // why: 0.2 toward the vellum keeps the strong colours of the illuminators
+  tone: eraTone({ paper: VELLUM, ink: INK, mix: 0.2 }),
+  areaOpacity: () => 0.4,
+  // The sea again over the fills: no colour reaches into the sea.
+  seaCover: true,
   nameCase: 'none',
   seaPattern: 'mappa:sea',
   borderWidth: 1.2,
+  archive: terrainArchive,
+  landLayers: (ctx) => terrainRaster(ctx, {
+    // The painted world in a vellum tone; it fades out before it gets coarse.
+    'raster-saturation': -0.55,
+    'raster-contrast': 0.25,
+    'raster-brightness-min': 0.25,
+    // why: brightness-max 0.85: the deserts and the ice were white on the vellum
+    'raster-brightness-max': 0.85,
+    'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.75, 7, 0],
+  }),
+  extraSources: (ctx) => terrainSources(ctx),
   extraLayers: () => [
+    // Relief in brown ink over the fills (the same painted terrain as the other eras, not hill symbols).
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 2, 0.3, 5, 0.45],
+      'hillshade-shadow-color': 'rgba(42, 28, 20, 0.7)',
+      'hillshade-highlight-color': 'rgba(250, 242, 222, 0.4)',
+      'hillshade-accent-color': 'rgba(42, 28, 20, 0.45)',
+    }, 2),
     {
       // Gold leaf touch: a thin red rule on the main gold border lines, as on illuminated maps.
       id: 'mappa-border-rule', above: 'borders-end', type: 'line', source: 'borders-end',
@@ -38,14 +68,14 @@ export default {
     {
       // An azure band on the sea side of each coast (water rings are clockwise, so a positive
       // offset is inside the water polygon). Only the sea: on lakes it is a smudge.
-      id: 'mappa-coast-band', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'mappa-coast-band', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#27509a', 'line-width': 4, 'line-offset': 2, 'line-opacity': 0.45, 'line-blur': 1 },
     },
     {
       // From zoom 1: a line on the zoom 0 water tile needs more vertices than one bucket segment holds.
-      id: 'mappa-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'mappa-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': INK, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 5, 1.4] },
     },

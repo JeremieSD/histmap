@@ -344,6 +344,16 @@ describe('era tone and paintAreas', () => {
     expect(paintAreas(file, undefined)).toBe(file);
   });
 
-  // Task 7 turns this on, when the older era defs have `tone`.
-  it.todo('keeps every toned lineage colour at least ΔE00 10 from the paper of each older era');
+  it('keeps every toned lineage colour at least ΔE00 10 from the paper of each older era', () => {
+    const older = Object.values(ERA_DEFS).filter((d) => d.id !== 'today');
+    expect(older.map((d) => d.id)).toEqual(['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial']);
+    for (const def of older) {
+      expect(typeof def.tone, def.id).toBe('function');
+      const colours = [...Object.keys(LINEAGES).map((id) => [id, lineageColour(id)]), ...COMPUTED.map((c, i) => [`computed ${i}`, c])];
+      for (const [id, colour] of colours) {
+        const d = deltaE2000(def.tone(colour), def.palette.land);
+        expect(d, `${def.id} ${id} ${colour}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(10);
+      }
+    }
+  });
 });

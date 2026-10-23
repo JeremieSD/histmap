@@ -1,6 +1,9 @@
-// "Pictorial" era style (1900-1999): "La Carta del Atlantico", MacDonald Gill.
-// A strong blue sea with wave strokes, cream land, bright flat country tints, cream names on red
-// ribbons, and a pale band of surf along each coast.
+// "Pictorial" era style (1900-1999): "La Carta del Atlantico", MacDonald Gill, as a strategy map
+// (Plan I): the painted world toned light under bright flat poster tints of the identity colours,
+// soft relief, a strong blue sea with wave strokes over them, cream names on red ribbons, and a pale
+// band of surf along each coast.
+import { eraTone } from './identity.js';
+import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#1d2433';
 const CREAM = '#f4e6c3';
@@ -19,27 +22,50 @@ export default {
     border: '#3a2e2a',
     label: '#fdf6e3',
     labelHalo: '#b3261e',
-    // Mustard, coral, sage, orange, lavender, sky, sand.
-    fills: ['#f2c14e', '#e98a6b', '#9cc58a', '#f4a259', '#c3a6d8', '#8ecae6', '#e9d8a6'],
+    fills: null,
   },
   fonts: { names: 'Oswald SemiBold', cities: 'Noto Sans Italic' },
+  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
+  fillColour: ['get', 'fc'],
+  fillOpacity: ['get', 'fo'],
+  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
+  // why: mix 0, the full colours of a poster; only a pale colour is lifted off the cream
+  tone: eraTone({ paper: CREAM, ink: INK, mix: 0 }),
+  areaOpacity: () => 0.6,
+  // The sea again over the fills: no colour reaches into the sea.
+  seaCover: true,
   nameCase: 'upper',
   namesStyle: 'ribbon',
   nameImage: 'pictorial:ribbon',
   seaPattern: 'pictorial:sea',
   borderWidth: 0.9,
+  archive: terrainArchive,
+  landLayers: (ctx) => terrainRaster(ctx, {
+    // The painted world toned light, so that the tints stay flat; it fades out before it gets coarse.
+    'raster-saturation': -0.5,
+    'raster-brightness-min': 0.35,
+    'raster-opacity': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 7, 0],
+  }),
+  extraSources: (ctx) => terrainSources(ctx),
   extraLayers: () => [
+    // Soft relief over the fills: the poster tints stay flat.
+    hillshade({
+      'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 2, 0.25, 5, 0.35],
+      'hillshade-shadow-color': 'rgba(29, 36, 51, 0.6)',
+      'hillshade-highlight-color': 'rgba(255, 248, 230, 0.35)',
+      'hillshade-accent-color': 'rgba(29, 36, 51, 0.35)',
+    }, 2),
     {
       // A pale band of surf on the sea side of each coast (water rings are clockwise, so a
       // positive offset is inside the water polygon). Only the sea: on lakes it is a smudge.
-      id: 'pictorial-surf', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'pictorial-surf', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       filter: OCEAN,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#cfe4f0', 'line-width': 5, 'line-offset': 2.5, 'line-opacity': 0.6, 'line-blur': 1.5 },
     },
     {
       // From zoom 1: a line on the zoom 0 water tile needs more vertices than one bucket segment holds.
-      id: 'pictorial-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea', minzoom: 1,
+      id: 'pictorial-coast', type: 'line', source: OMT, 'source-layer': 'water', above: 'sea-cover', minzoom: 1,
       layout: { 'line-join': 'round' },
       paint: { 'line-color': '#1f3c5c', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 5, 1.4] },
     },

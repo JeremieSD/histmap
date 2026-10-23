@@ -169,13 +169,12 @@ describe('raster base maps', () => {
     expect(failed.style.sources.ne2).toBeUndefined();
     expect(failed.style.layers.map((l) => l.id)).not.toContain('terrain');
     expect(failed.style.layers.map((l) => l.id)).toContain('hillshade');
-    // The Blaeu era (1600) reads the same archive; the Mappa era (1200) needs none.
-    asked.length = 0;
-    await baseStyle(atlas, undefined, 10000, async (url) => { asked.push(url); }, { endYear: 1600, baseHref: 'http://site.test/' });
-    expect(asked).toEqual(['http://site.test/sample/terrain/ne2.pmtiles']);
-    asked.length = 0;
-    await baseStyle(atlas, undefined, 10000, async (url) => { asked.push(url); }, { endYear: 1200, baseHref: 'http://site.test/' });
-    expect(asked).toEqual([]);
+    // The older eras (Blaeu 1600, Mappa 1200) read the same archive.
+    for (const endYear of [1600, 1200]) {
+      asked.length = 0;
+      await baseStyle(atlas, undefined, 10000, async (url) => { asked.push(url); }, { endYear, baseHref: 'http://site.test/' });
+      expect(asked, String(endYear)).toEqual(['http://site.test/sample/terrain/ne2.pmtiles']);
+    }
   });
 
   it('every base style has the sky', async () => {
