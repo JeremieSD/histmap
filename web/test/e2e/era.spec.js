@@ -325,6 +325,16 @@ test('the Imperial year global state follows the end of the range', async ({ pag
   await expect.poll(year).toEqual({ global: 1860, to: 1860 });
 });
 
+test('the old water: the year global state is set with the style, and the old-water source loads', async ({ page }) => {
+  await open(page, '#y=1600,1700');
+  expect(await era(page)).toBe('blaeu');
+  // Set with the style itself (styleChanged), not only by the drawings.
+  expect(await page.evaluate(() => window.histmap.map.getGlobalState().year)).toBe(1700);
+  await page.evaluate(() => window.histmap.map.jumpTo({ center: [5.5, 52.5], zoom: 5 }));
+  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('old-water').length), { timeout: 10000 })
+    .toBeGreaterThan(0);
+});
+
 test('an era change on the Moon applies on the way back to Earth', async ({ page }) => {
   await open(page);
   await page.locator('#eras button', { hasText: '19th c.' }).click();

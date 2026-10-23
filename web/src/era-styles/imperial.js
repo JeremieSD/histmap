@@ -3,6 +3,7 @@
 // shading, each state in a pastel tint of its identity colour with a stronger colour band inside
 // its border, and over them a pale blue machine-ruled sea with engraved water lines along the coasts,
 // a fine blue graticule, and the railways and submarine telegraph cables open in the end year of the range.
+import { YEAR } from './build.js';
 import { eraTone } from './identity.js';
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
 import { graticule } from './lines.js';
@@ -15,8 +16,6 @@ const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 /** The areas with an identity colour (main.js paintAreas); peoples have none. */
 const PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
-/** The end year of the range (main.js sets the `year` global state); 0 before it is set. */
-const YEAR = ['to-number', ['global-state', 'year'], 0];
 /** Lines open in the end year. */
 const OPEN = ['<=', ['get', 'from'], YEAR];
 
@@ -92,12 +91,12 @@ export default {
     },
     {
       // Submarine telegraph cables: fine dashed lines across the sea.
-      id: 'imperial-cables', type: 'line', source: 'imperial-cables', above: 'sea-cover', filter: OPEN,
+      id: 'imperial-cables', type: 'line', source: 'imperial-cables', above: 'old-water-coast', filter: OPEN,
       paint: { 'line-color': INK, 'line-width': 0.7, 'line-opacity': 0.6, 'line-dasharray': [4, 2.5] },
     },
     {
       // Meridians and parallels every 10 degrees, in fine blue lines over land and sea.
-      id: 'imperial-graticule', type: 'line', source: 'imperial-graticule', above: 'sea-cover',
+      id: 'imperial-graticule', type: 'line', source: 'imperial-graticule', above: 'old-water-coast',
       paint: { 'line-color': '#4f7590', 'line-width': 0.5, 'line-opacity': 0.4 },
     },
     {

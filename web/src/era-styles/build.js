@@ -6,10 +6,19 @@
 import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
 import { SKY } from '../tokens.js';
+import OLD_WATER_URL from './old-water.json?url';
 
 const OMT = 'openmaptiles';
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const isKind = (k) => ['==', ['get', 'k'], k];
+
+/** The end year of the range (main.js sets the `year` global state); 0 before it is set. */
+export const YEAR = ['to-number', ['global-state', 'year'], 0];
+/**
+ * An old-water feature (old-water.json, spec 5a "Dynamic coasts") is shown for years `from <= year < to`;
+ * `from` null = from the start of the map.
+ */
+export const OLD_WATER_NOW = ['all', ['<=', ['coalesce', ['get', 'from'], -1000000], YEAR], ['<', YEAR, ['get', 'to']]];
 
 /** Border line width: minor lines (`p == 1`) are 0.7 times as wide. */
 const borderWidth = (w) => ['case', ['==', ['get', 'p'], 1], w * 0.7, w];
@@ -49,8 +58,11 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * of the `palette.fills` index; `nameField`, `nameSize` and `nameSpacing` replace the country name text, size and letter spacing;
  * `namesFirst` puts the country names on top (placed before the city names and drawings);
  * `fillFilter` replaces the filter of the fills when `fillColour` is set (default: all areas);
- * `seaCover: true` draws the era sea (same paint, ocean only) again just above `borders-end`, as layer `sea-cover`
- * (extra layers may go above it);
+ * `seaCover: true` draws the era sea (same paint, ocean only) again just above `borders-end`, as layer `sea-cover`,
+ * and above it the dated old water (old-water.json, `old-water`, same paint) and the old shore lines
+ * (`old-water-coast`). Extra layers with `above: 'sea-cover'` (the era's coast lines along today's coast) go
+ * below the old water, which hides them where the coast was elsewhere; those with `above: 'old-water-coast'`
+ * (graticules, rhumb lines) go over it;
  * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era).
  */
 export function buildEraStyle(def, ctx) {
@@ -101,11 +113,26 @@ export function buildEraStyle(def, ctx) {
       layout: { 'line-join': 'round', 'line-cap': 'round' },
       paint: { 'line-color': p.border, 'line-width': borderWidth(def.borderWidth + 0.5), 'line-opacity': BORDER_OPACITY },
     },
-    ...(def.seaCover ? [{
-      // The sea over the colour fills again, so that no colour reaches into the sea.
-      id: 'sea-cover', type: 'fill', source: OMT, 'source-layer': 'water',
-      filter: ['==', ['get', 'class'], 'ocean'], paint: seaPaint,
-    }] : []),
+    ...(def.seaCover ? [
+      {
+        // The sea over the colour fills again, so that no colour reaches into the sea.
+        id: 'sea-cover', type: 'fill', source: OMT, 'source-layer': 'water',
+        filter: ['==', ['get', 'class'], 'ocean'], paint: seaPaint,
+      },
+      {
+        // Water of the end year that is land today (drained polders, the Aral Sea, silted bays), over the
+        // fills and over the era's lines along today's coast (the extras above sea-cover).
+        id: 'old-water', type: 'fill', source: 'old-water',
+        filter: ['all', isKind('water'), OLD_WATER_NOW],
+        // why: no antialiased outline, which drew the edges of overlapping areas (polders in the Zuiderzee) as lines in the water
+        paint: { ...seaPaint, 'fill-antialias': false },
+      },
+      {
+        // The old shore: only the edges of the old water that lie on today's land (not those in today's sea).
+        id: 'old-water-coast', type: 'line', source: 'old-water',
+        filter: ['all', isKind('shore'), OLD_WATER_NOW], paint: { 'line-color': p.coast, 'line-width': 0.8 },
+      },
+    ] : []),
     {
       id: 'country-names', type: 'symbol', source: 'borders-end', filter: isKind('label'),
       layout: {
@@ -172,11 +199,18 @@ export function buildEraStyle(def, ctx) {
       ...(layers.some((l) => l.source === 'borders-areas') ? { 'borders-areas': { type: 'geojson', data: EMPTY, maxzoom: 8 } } : {}),
       cities: { type: 'geojson', data: EMPTY },
       drawings: { type: 'geojson', data: EMPTY },
+      ...(def.seaCover ? { 'old-water': { type: 'geojson', data: onPage(OLD_WATER_URL, ctx) } } : {}),
       ...(def.extraSources?.(ctx) ?? {}),
     },
     layers,
   };
 }
+
+/**
+ * `path` as an absolute URL on the page's host (the glyphs are there): MapLibre loads GeoJSON in its
+ * worker, where a page-relative path does not resolve. Unchanged without a glyphs URL (eraHasAreas).
+ */
+const onPage = (path, ctx) => (URL.canParse(path, ctx.glyphs) ? new URL(path, ctx.glyphs).href : path);
 
 /** `base` with each extra layer just above its `above` layer (default `rivers`), in the given order. */
 function insertExtras(base, extras) {

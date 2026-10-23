@@ -64,5 +64,6 @@ wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/bu
 
 For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
 have their own sample commands in their READMEs). The relief of the today era is not built: the style reads
-the Terrain Tiles of AWS Open Data at run time. To run the dev server on the full set:
+the Terrain Tiles of AWS Open Data at run time. The old coasts of the older eras (`src/era-styles/old-water.json`)
+are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). To run the dev server on the full set:
 `VITE_DATA_BASE=./data/ VITE_BASEMAP_BASE=./data/basemaps/ npm run dev`.

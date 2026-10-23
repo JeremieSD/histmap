@@ -108,7 +108,7 @@ export default {
     },
     {
       // Rhumb lines fade out from the rose, like the faint ruled lines of a sea chart.
-      id: 'blaeu-rhumbs', type: 'line', source: 'blaeu-rhumbs', above: 'sea-cover',
+      id: 'blaeu-rhumbs', type: 'line', source: 'blaeu-rhumbs', above: 'old-water-coast',
       paint: {
         'line-width': ['match', ['get', 'w'], 0, 0.8, 0.5],
         'line-gradient': ['interpolate', ['linear'], ['line-progress'], 0, 'rgba(43, 33, 24, 0.55)', 1, 'rgba(43, 33, 24, 0)'],

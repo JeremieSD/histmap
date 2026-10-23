@@ -64,7 +64,7 @@ export default {
     }, 2),
     {
       // Ptolemy's meridians and parallels: thin, faint pen lines over land and sea.
-      id: 'ptolemaic-graticule', type: 'line', source: 'ptolemaic-graticule', above: 'sea-cover',
+      id: 'ptolemaic-graticule', type: 'line', source: 'ptolemaic-graticule', above: 'old-water-coast',
       paint: { 'line-color': INK, 'line-width': 0.5, 'line-opacity': ['match', ['get', 'm'], 1, 0.22, 0.28] },
     },
     {

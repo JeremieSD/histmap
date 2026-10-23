@@ -269,6 +269,7 @@ async function start() {
     debug.borders = null;
     drawingsShown = null;
     drawingsYear = null; // a new style has no global state
+    if (era) setYearState(state.to);
     drawingsGeneration++; // drop a drawing update that waits for the old style
     citiesShown = null;
     citiesGeneration++; // drop a city update that waits for the old style
@@ -276,6 +277,21 @@ async function start() {
     provincesGeneration++; // drop a province update that waits for the old style
     noLabelShown = noLabel;
     statesGeneration++; // drop a label update that waits for the old style
+  }
+
+  /**
+   * The dated layers of the era styles (the old water, the Imperial lines) filter by the `year` global state.
+   * A new style is set at once if it is loaded (a style diff), else when it loads, before its first frame.
+   */
+  function setYearState(year) {
+    try {
+      map.setGlobalStateProperty('year', year);
+    } catch {
+      // why: MapLibre throws before the style is loaded; style.load comes before the first tiles are laid out
+      map.once('style.load', () => {
+        if (shownEra) map.setGlobalStateProperty('year', state.to);
+      });
+    }
   }
 
   let generation = 0;

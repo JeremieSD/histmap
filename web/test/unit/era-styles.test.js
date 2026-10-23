@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
-import { buildEraStyle } from '../../src/era-styles/build.js';
+import { OLD_WATER_NOW, YEAR, buildEraStyle } from '../../src/era-styles/build.js';
 import { countryColourExpr, countryNameExpr } from '../../src/era-styles/countries.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from '../../src/era-styles/index.js';
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
@@ -55,7 +55,8 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
 
   it('has the sources and the layers in the common order', () => {
     expect(Object.keys(s.sources).sort()).toEqual(
-      ['borders-end', 'borders-start', ...(hasAreas ? ['borders-areas'] : []), 'cities', 'drawings', 'openmaptiles', ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
+      ['borders-end', 'borders-start', ...(hasAreas ? ['borders-areas'] : []), 'cities', 'drawings', 'openmaptiles',
+        ...(def.seaCover ? ['old-water'] : []), ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
     );
     for (const src of ['borders-start', 'borders-end', 'cities', 'drawings']) {
       const maxzoom = src.startsWith('borders') ? { maxzoom: 8 } : {};
@@ -195,10 +196,12 @@ describe('extra layers', () => {
   it('go just above rivers, or above the layer they name', () => {
     expect(after(ids(ERA_DEFS.blaeu), 'rivers')).toBe('blaeu-wash');
     expect(after(ids(ERA_DEFS.imperial), 'sea-cover')).toBe('imperial-waterline-3');
+    expect(after(ids(ERA_DEFS.imperial), 'old-water-coast')).toBe('imperial-cables');
     expect(after(ids(ERA_DEFS.imperial), 'fills')).toBe('hillshade');
     expect(after(ids(ERA_DEFS.mappa), 'borders-end')).toBe('mappa-border-rule');
     expect(after(ids(ERA_DEFS.mappa), 'sea-cover')).toBe('mappa-coast-band');
-    expect(after(ids(ERA_DEFS.ptolemaic), 'sea-cover')).toBe('ptolemaic-graticule');
+    expect(after(ids(ERA_DEFS.ptolemaic), 'sea-cover')).toBe('ptolemaic-coast-wash');
+    expect(after(ids(ERA_DEFS.ptolemaic), 'old-water-coast')).toBe('ptolemaic-graticule');
     expect(buildEraStyle(ERA_DEFS.today, CTX).layers.some((l) => 'above' in l)).toBe(false);
   });
 
@@ -357,7 +360,8 @@ describe('optional era hooks', () => {
   it('seaCover draws the era sea (with its pattern) again just above borders-end, ocean only', () => {
     const s = buildEraStyle({ ...plain, extraLayers: undefined, seaPattern: 'x:sea', seaCover: true }, CTX);
     const ids = s.layers.map((l) => l.id);
-    expect(ids.indexOf('sea-cover')).toBe(ids.indexOf('borders-end') + 1);
+    // The old water and its shore lines follow it (dynamic coasts).
+    expect(ids.slice(ids.indexOf('borders-end'), ids.indexOf('borders-end') + 4)).toEqual(['borders-end', 'sea-cover', 'old-water', 'old-water-coast']);
     const cover = layer(s, 'sea-cover');
     expect(cover.filter).toEqual(['==', ['get', 'class'], 'ocean']);
     expect(cover.paint).toEqual(layer(s, 'sea').paint);
@@ -365,10 +369,40 @@ describe('optional era hooks', () => {
     expect(buildEraStyle(plain, CTX).layers.some((l) => l.id === 'sea-cover')).toBe(false);
   });
 
-  it('extra layers can go above sea-cover', () => {
-    const extra = () => [{ id: 'x1', above: 'sea-cover', type: 'background', paint: {} }];
+  it('extra layers can go above sea-cover (below the old water) or above the old shore lines', () => {
+    const extra = () => [
+      { id: 'x1', above: 'sea-cover', type: 'background', paint: {} },
+      { id: 'x2', above: 'old-water-coast', type: 'background', paint: {} },
+    ];
     const ids = buildEraStyle({ ...plain, seaCover: true, extraLayers: extra }, CTX).layers.map((l) => l.id);
-    expect(ids.indexOf('x1')).toBe(ids.indexOf('sea-cover') + 1);
+    expect(ids.slice(ids.indexOf('sea-cover'), ids.indexOf('sea-cover') + 5)).toEqual(['sea-cover', 'x1', 'old-water', 'old-water-coast', 'x2']);
+  });
+
+  it('seaCover adds the dated old water: in sea paint over sea-cover, its old shore just above it', () => {
+    const def = { ...plain, extraLayers: undefined, seaPattern: 'x:sea', seaCover: true };
+    const s = buildEraStyle(def, CTX);
+    const ids = s.layers.map((l) => l.id);
+    expect(ids.indexOf('old-water')).toBe(ids.indexOf('sea-cover') + 1);
+    expect(ids.indexOf('old-water-coast')).toBe(ids.indexOf('old-water') + 1);
+    expect(s.sources['old-water'].type).toBe('geojson');
+    // An absolute URL: MapLibre loads GeoJSON in its worker, where a page-relative path does not resolve.
+    expect(s.sources['old-water'].data).toMatch(/^http:\/\/x\/.*old-water.*\.json$/);
+    const water = layer(s, 'old-water');
+    expect(water).toMatchObject({ type: 'fill', source: 'old-water' });
+    // The sea paint, without the antialiased outline (it drew the edges of overlapping areas in the water).
+    expect(water.paint).toEqual({ ...layer(s, 'sea').paint, 'fill-antialias': false });
+    expect(water.filter).toEqual(['all', ['==', ['get', 'k'], 'water'], OLD_WATER_NOW]);
+    const coast = layer(s, 'old-water-coast');
+    expect(coast).toMatchObject({ type: 'line', source: 'old-water' });
+    expect(coast.paint).toEqual({ 'line-color': def.palette.coast, 'line-width': 0.8 });
+    expect(coast.filter).toEqual(['all', ['==', ['get', 'k'], 'shore'], OLD_WATER_NOW]);
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(buildEraStyle(plain, CTX).sources['old-water']).toBeUndefined();
+  });
+
+  it('the year filter is the end year of the range (global state), water from `from` up to `to`', () => {
+    expect(YEAR).toEqual(['to-number', ['global-state', 'year'], 0]);
+    expect(OLD_WATER_NOW).toEqual(['all', ['<=', ['coalesce', ['get', 'from'], -1000000], YEAR], ['<', YEAR, ['get', 'to']]]);
   });
 
   it('fillFilter replaces the filter of the fills', () => {
@@ -584,5 +618,31 @@ describe('older eras as strategy maps', () => {
     expect(names.paint['text-color']).toBe('#fdf6e3');
     const ids = s.layers.map((l) => l.id);
     for (const id of ['pictorial-surf', 'pictorial-coast']) expect(ids.indexOf(id), id).toBeGreaterThan(ids.indexOf('sea-cover'));
+  });
+});
+
+describe('dynamic coasts (old water)', () => {
+  // Today's coast lines of an era (its extras on the water tiles) lie below the old water, so that no
+  // coast of today shows in the old water; graticules and rhumb lines cross it.
+  const OVER_OLD_WATER = ['ptolemaic-graticule', 'blaeu-rhumbs', 'imperial-cables', 'imperial-graticule'];
+  for (const id of STRATEGY) {
+    it(`${id}: old-water over sea-cover and today's coast lines, old-water-coast just above it`, () => {
+      const s = buildEraStyle(ERA_DEFS[id], CTX);
+      const ids = s.layers.map((l) => l.id);
+      const coastLines = s.layers.filter((l) => l['source-layer'] === 'water' && ids.indexOf(l.id) > ids.indexOf('sea-cover'));
+      expect(coastLines.length, id).toBeGreaterThan(0);
+      for (const l of coastLines) expect(ids.indexOf(l.id), l.id).toBeLessThan(ids.indexOf('old-water'));
+      expect(ids.indexOf('old-water'), id).toBe(ids.indexOf('sea-cover') + 1 + coastLines.length);
+      expect(ids.indexOf('old-water-coast'), id).toBe(ids.indexOf('old-water') + 1);
+      for (const o of OVER_OLD_WATER.filter((x) => ids.includes(x))) expect(ids.indexOf(o), o).toBeGreaterThan(ids.indexOf('old-water-coast'));
+      expect(s.layers.find((l) => l.id === 'old-water-coast').paint['line-color']).toBe(ERA_DEFS[id].palette.coast);
+      expect(s.sources['old-water'].type).toBe('geojson');
+    });
+  }
+
+  it('the today style has no old water', () => {
+    const s = eraStyleFor(2024, CTX);
+    expect(s.sources['old-water']).toBeUndefined();
+    expect(s.layers.some((l) => l.id.startsWith('old-water'))).toBe(false);
   });
 });
