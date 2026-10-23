@@ -167,3 +167,26 @@ Task 5 measured (report: `.superpowers/sdd/2026-10-23-plan-k-pre-tiled-borders/t
 - [ ] **Step 3:** Implement.
 - [ ] **Step 4:** `npm test` and `npx playwright test` PASS; re-tile the sample; commit.
 - [ ] **Step 5:** Re-tile `public/data` (`npm run borders:tiles -- --out public/data`), rebuild `dist-k`, run the Task 5 speed batch and `blank-k.mjs` again (the scripts are in `<scratchpad>/perf/` and `<scratchpad>/plan-k/`), and report against the budget (same table as Task 5). Gate as in Task 5: if still over, stop and report with causes; no further speed work.
+
+### Task 7: Prefetch for first visits (added by the controller after Task 6, user decision)
+
+Task 6 measured (report: `.superpowers/sdd/2026-10-23-plan-k-pre-tiled-borders/task-6-report.md`, sections "Step 5", "Profiled causes" and "Fix round 1"): every revisit and the today era meet the budget, the borders no longer blink, but NET20 **first** visits of the older eras stay over (Ptolemaic 348, Mappa 408, Blaeu 424, Imperial 363, Pictorial 287; budget 231), and 1x Blaeu 267 / Imperial 217 (budget 208). Causes: the prefetch reads only the **end** snapshot of the next buttons (a button range also shows a **start** snapshot, which then costs a header round trip and its tiles on the critical path); it runs one request at a time (1.5–3 s per neighbour), so it is not done when the next button is clicked; it fetches z0–2, not the tiles of the current view; eras that are not neighbours (Antiquity from today) get nothing; and `archive.getZxy` decompresses on the main thread during prefetch.
+
+**Files:**
+- Modify: `web/src/main.js` (prefetch), `web/src/archive-cache.js` (raw range prefetch), maybe a new small `web/src/border-prefetch.js` if main.js grows
+- Test: `web/test/unit/archive-cache.test.js` (or a new `border-prefetch.test.js`), `web/test/e2e/era.spec.js`
+
+**Requirements:**
+1. **Both snapshots.** The neighbour prefetch covers every snapshot the neighbour button shows (start and end), areas before lines.
+2. **The tiles of the view.** The prefetch fetches the neighbour snapshots' tiles that cover the current view at the zoom MapLibre will request (the view's tile zoom, capped at the archive max zoom), in place of fixed z0–2. A later camera move does not restart it.
+3. **Parallel, raw, bounded.** At most 3 prefetch requests in flight. Prefetch stores the raw byte ranges in the range cache (directory entry lookup in the cached root, then a ranged read) and does not decompress or decode tiles on the main thread. Total prefetch bytes per shown era ≤ 8 MB; a newer era change cancels the older chain (as now); the critical path (tiles MapLibre asks for) never waits behind a prefetch request — the cache shares an in-flight prefetch fetch of the same range instead of starting a second one.
+4. **Every era's entry point.** After the neighbour prefetch, in idle time, fetch the first 16,384 bytes (header + root + metadata) of the start and end lines/areas archives of every other era button, so a first visit to any era needs no header round trip. No prefetch on a hidden page or with `navigator.connection.saveData` (as now).
+5. **No change** to the swap, the tiles, the styles or the look.
+
+Tests: unit — the raw prefetch fills the cache so a later `getBytes` of the same range makes no fetch; at most 3 in flight; the byte cap stops the chain. e2e — after an era shows, the start and end archives of the neighbour buttons are requested (both parts); a header request for a non-neighbour era happens in idle time; no prefetch with saveData.
+
+- [ ] **Step 1:** Write the failing tests.
+- [ ] **Step 2:** Run — expected FAIL.
+- [ ] **Step 3:** Implement.
+- [ ] **Step 4:** `npm test` and `npx playwright test` PASS; commit.
+- [ ] **Step 5:** Rebuild `dist-k`, run the Task 5 speed batch (all modes, the batch-k6 scripts) and the blank check. Also run the era sequence once more with a 3 s pause before each click (a person who looks at the map before the next click) and report it as a second table; the budget is judged on the normal sequence. Report against the budget with the Task 6 numbers beside. Gate: if still over, stop and report with causes; no further speed work.
