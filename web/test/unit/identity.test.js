@@ -20,7 +20,6 @@ import {
   isPeople,
   isPeopleArea,
   lineageColour,
-  markIdentity,
   mixHex,
   paletteHash,
 } from '../../src/era-styles/identity.js';
@@ -118,7 +117,7 @@ describe('identity colours', () => {
 
   it('gives an area with no name and no ruler (unclaimed land) no identity', () => {
     expect(identityOf({ name: null, ruler: null })).toBeNull();
-    expect(markIdentity({ type: 'FeatureCollection', features: [area(null)] }).features[0].properties.ic).toBeUndefined();
+    expect(identityColourOf(area(null).properties)).toBeNull();
   });
 
   it('gives peoples no identity', () => {
@@ -336,7 +335,7 @@ describe('identity table', () => {
   });
 });
 
-describe('era tone and markIdentity', () => {
+describe('era tone', () => {
   it('mixes two colours channel by channel', () => {
     expect(mixHex('#000000', '#ffffff', 0.5)).toBe('#808080');
     expect(mixHex('#2a5db0', '#2a5db0', 0.3)).toBe('#2a5db0');
@@ -353,16 +352,6 @@ describe('era tone and markIdentity', () => {
     // At most 6 steps toward the ink, even when the ink is too pale to lift the colour off the paper.
     const faint = eraTone({ paper: '#efe2c0', ink: '#e4d6b2', mix: 0.25 });
     expect(faint('#efe2c0')).toBe([1, 2, 3, 4, 5, 6].reduce((c) => mixHex(c, '#e4d6b2', 0.1), '#efe2c0'));
-  });
-
-  it('markIdentity sets ic on states only, is era-independent, and never changes the cached file', () => {
-    const file = { type: 'FeatureCollection', features: [area('Habsburg Monarchy'), area('Khoisan')] };
-    const before = JSON.stringify(file);
-    const a = markIdentity(file);
-    expect(JSON.stringify(file)).toBe(before);
-    expect(a.features[0].properties).toMatchObject({ name: 'Habsburg Monarchy', ic: '#e6d29a' });
-    expect('ic' in a.features[1].properties).toBe(false);
-    expect(markIdentity(file)).toBe(a); // cached
   });
 
   it('keeps every toned lineage colour at least ΔE00 10 from the paper of each older era', () => {
@@ -490,10 +479,11 @@ describe('identity colours by key (ic)', () => {
   it('gives the same colours as Plan I paintAreas, in each older era, on 200 fixture areas', () => {
     const sample = states.filter((_, i) => i % 10 === 0).slice(0, 200);
     expect(sample.length).toBeGreaterThanOrEqual(150);
-    const marked = markIdentity({ type: 'FeatureCollection', features: sample.map((p) => ({ type: 'Feature', properties: { ...p, k: 'area' }, geometry: null })) });
+    // `ic` as the tiler writes it (scripts/borders/tiles.mjs).
+    const marked = sample.map((p) => ({ properties: { ...p, k: 'area', ic: identityColourOf(p) } }));
     for (const def of OLDER) {
       const paint = identityPaint(def);
-      for (const f of marked.features) {
+      for (const f of marked) {
         const fc = def.tone(identityOf(f.properties).colour.toLowerCase());
         const where = `${def.id} ${f.properties.name}`;
         expect(evaluate(paint.colour, f.properties), where).toBe(fc);

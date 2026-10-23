@@ -764,21 +764,3 @@ export function identityPaint(def) {
 
 /** Part of an area's border band toward the ink. */
 const BAND_INK = 0.3;
-
-/** Marked area collections: collection -> result. */
-const marked = new WeakMap();
-
-/** The border areas collection with `ic` (the identity colour key) on each area that has an identity; peoples
- *  and unclaimed land get none. The input is never changed (it is the border store's cached file); the result
- *  is cached per collection. Era-independent: the era styles tone `ic` themselves.
- *  why: stands in for the tiles until they carry `ic` (Plan K task 3); removed when the app loads tiles. */
-export function markIdentity(collection) {
-  if (marked.has(collection)) return marked.get(collection);
-  const features = collection.features.map((f) => {
-    const ic = identityColourOf(f.properties);
-    return ic ? { ...f, properties: { ...f.properties, ic } } : f;
-  });
-  const result = { ...collection, features };
-  marked.set(collection, result);
-  return result;
-}

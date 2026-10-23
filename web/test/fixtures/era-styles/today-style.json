@@ -34,27 +34,24 @@
     "attribution": "© OpenStreetMap contributors, OpenFreeMap"
    },
    "borders-start": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "borders-end": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "borders-areas": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "cities": {
@@ -674,7 +671,8 @@
       0.35,
       0.5
      ]
-    }
+    },
+    "source-layer": "areas"
    },
    {
     "id": "hillshade",
@@ -800,7 +798,8 @@
       3,
       2
      ]
-    }
+    },
+    "source-layer": "lines"
    },
    {
     "id": "borders-end",
@@ -846,7 +845,8 @@
       0.45,
       1
      ]
-    }
+    },
+    "source-layer": "lines"
    },
    {
     "id": "sea-cover",
@@ -1691,7 +1691,8 @@
      "text-halo-color": "rgba(240, 230, 205, 0.3)",
      "text-halo-width": 1.2,
      "text-halo-blur": 0.5
-    }
+    },
+    "source-layer": "lines"
    }
   ]
  },
@@ -1730,27 +1731,24 @@
     "attribution": "© OpenStreetMap contributors, OpenFreeMap"
    },
    "borders-start": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "borders-end": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "borders-areas": {
-    "type": "geojson",
-    "data": {
-     "type": "FeatureCollection",
-     "features": []
-    },
+    "type": "vector",
+    "tiles": [
+     "histmap-empty://{z}/{x}/{y}"
+    ],
     "maxzoom": 8
    },
    "cities": {
@@ -2340,7 +2338,8 @@
       0.35,
       0.5
      ]
-    }
+    },
+    "source-layer": "areas"
    },
    {
     "id": "hillshade",
@@ -2466,7 +2465,8 @@
       3,
       2
      ]
-    }
+    },
+    "source-layer": "lines"
    },
    {
     "id": "borders-end",
@@ -2512,7 +2512,8 @@
       0.45,
       1
      ]
-    }
+    },
+    "source-layer": "lines"
    },
    {
     "id": "sea-cover",
@@ -3357,7 +3358,8 @@
      "text-halo-color": "rgba(240, 230, 205, 0.3)",
      "text-halo-width": 1.2,
      "text-halo-blur": 0.5
-    }
+    },
+    "source-layer": "lines"
    }
   ]
  }

@@ -18,7 +18,8 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
-import { markIdentity } from './era-styles/identity.js';
+import { EMPTY_TILES } from './era-styles/build.js';
+import { paletteHash } from './era-styles/identity.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
@@ -44,8 +45,9 @@ maplibregl.setWorkerUrl(workerUrl);
 const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
 maplibregl.addProtocol(RELIEF_PROTOCOL, createReliefProtocol());
+// An empty border source (EMPTY_TILES) gets empty tiles: zero bytes are a valid vector tile with no layers.
+maplibregl.addProtocol('histmap-empty', async () => ({ data: new ArrayBuffer(0) }));
 
-const EMPTY = { type: 'FeatureCollection', features: [] };
 /** The layers that give a hover text, top first: the markers, then the map names of the era styles (the
  *  names only in the today era). */
 const HOVER_LAYERS = [CIRCLE_LAYER, 'city-labels', 'province-names', 'country-names'];
@@ -64,6 +66,19 @@ async function ensureArchive(url) {
     archiveLoads.set(url, p.getHeader().then(() => protocol.add(p)).finally(() => archiveLoads.delete(url)));
   }
   await archiveLoads.get(url);
+}
+
+/** Opens a border archive (Plan K) for the pmtiles protocol. An areas archive made with another identity
+ *  palette than this code's gives wrong or no fills: the tiles must be made again (a console warning). */
+async function openBorderArchive(url) {
+  const p = new PMTiles(url);
+  const areas = url.endsWith('.areas.pmtiles');
+  // why: only the areas metadata is read (the palette); the metadata is one more request after the header
+  const meta = areas ? await p.getMetadata() : await p.getHeader();
+  protocol.add(p); // why: only after the load, as in ensureArchive: pmtiles caches a failed header request
+  if (areas && meta?.palette !== paletteHash()) {
+    console.warn(`Border tiles ${url} have palette ${meta?.palette}, the code has ${paletteHash()}: make the border tiles again.`);
+  }
 }
 
 async function getJson(path) {
@@ -130,7 +145,7 @@ async function start() {
 
   // The city names are decoration: if cities.json fails, the era styles show no city labels and no
   // message (spec 4.5); a failed load is tried again at the next settle.
-  // The first border files of the page (start of the page, below); the first loads of cities.json and
+  // The first border archive opens of the page (start of the page, below); the first loads of cities.json and
   // provinces.json wait for them, so on a slow network the borders, which the first view waits for, get
   // the bandwidth first (NET 20: ready about 200 ms sooner, Plan H Task 9).
   let firstBorders = Promise.resolve();
@@ -351,7 +366,8 @@ async function start() {
 
   // Era style and borders follow the range after it stops for 250 ms, or at once when a handle is
   // let go or an era shortcut is picked (era-styles spec 2.1, 4.5).
-  const borders = createBorderStore(getJson, ''); // getJson resolves paths against DATA_BASE
+  // why: absolute URLs, as for the terrain archive: the pmtiles URLs are fetched in the protocol, not by getJson
+  const borders = createBorderStore(getJson, dataUrl(''), openBorderArchive);
   let settleGeneration = 0;
   let bordersGeneration = 0;
   let bordersFailed = null; // "start,end" of the last failed load; retried at the next snapshot change
@@ -396,8 +412,36 @@ async function start() {
     return my === bordersGeneration;
   }
 
-  let bordersLoading = 0; // border loads that fetch files now
-  /** The loading bar shows while the map loads or a border file loads. */
+  /** Shows the archive `url` (a `pmtiles://` URL) in the border source `id`; null empties the source. */
+  function setBorderTiles(id, url) {
+    // why: setTiles, not setUrl: a source made with `tiles` keeps them over the TileJSON of a new url
+    map.getSource(`borders-${id}`)?.setTiles([url ? `${url}/{z}/{x}/{y}` : EMPTY_TILES]);
+  }
+
+  /** Resolves at the next tile or source event, or when the map is idle (then every source is loaded). */
+  function nextSourceData() {
+    return new Promise((resolve) => {
+      const done = () => {
+        map.off('sourcedata', done);
+        map.off('idle', done);
+        resolve();
+      };
+      map.on('sourcedata', done);
+      map.on('idle', done);
+    });
+  }
+
+  /** Resolves true when no tile of the border sources `ids` ('start', 'end', 'areas') loads now; false if a newer
+   *  border load started first. why: MapLibre 6.11 reloads a tile that still loads by parsing its old data
+   *  again, so the tiles of a new archive set then would not show (and old borders would stay). */
+  async function bordersSettled(my, ids) {
+    const busy = () => ids.some((id) => map.getSource(`borders-${id}`) && !map.isSourceLoaded(`borders-${id}`));
+    while (my === bordersGeneration && busy()) await nextSourceData();
+    return my === bordersGeneration;
+  }
+
+  let bordersLoading = 0; // border loads that open archives now
+  /** The loading bar shows while the map loads or a border archive opens. */
   function loadingEnded() {
     if (bordersLoading === 0 && map.loaded()) setLoading(false);
   }
@@ -412,7 +456,7 @@ async function start() {
       const snap = bordersFor(years, state.from, state.to);
       key = `${snap.start},${snap.end}`;
       if (key === bordersFailed) return;
-      // Only the sources whose snapshot changed are loaded and set; the start source shows lines only.
+      // Only the sources whose snapshot changed are opened and set; the start source shows lines only.
       // A style without area layers has no areas source.
       const want = { start: snap.start, end: snap.end, areas: bordersAreas ? snap.end : null };
       const todo = Object.keys(want).filter((id) => want[id] !== bordersShown[id]);
@@ -423,11 +467,10 @@ async function start() {
         bordersLoading++;
         setLoading(true);
       }
-      const data = await Promise.all(todo.map((id) => (want[id] === null ? EMPTY : borders.load(want[id], part(id)))));
-      if (!(await bordersReady(my))) return;
+      const urls = await Promise.all(todo.map((id) => (want[id] === null ? null : borders.archive(want[id], part(id)))));
+      if (!(await bordersReady(my)) || !(await bordersSettled(my, todo))) return;
       todo.forEach((id, i) => {
-        // The areas get the key of their identity colour (the era styles tone it).
-        map.getSource(`borders-${id}`).setData(id === 'areas' ? markIdentity(data[i]) : data[i]);
+        setBorderTiles(id, urls[i]);
         bordersShown[id] = want[id];
       });
       bordersFailed = null;
@@ -443,11 +486,12 @@ async function start() {
       bordersShown = { start: null, end: null, areas: null };
       debug.borders = null;
       // No borders and no names (spec 4.5); the markers still work.
-      for (const id of ['borders-start', 'borders-end', 'borders-areas']) map.getSource(id)?.setData(EMPTY);
       if (!bordersMessage) {
         bordersMessage = true;
         showMessage(BORDERS_MESSAGE);
       }
+      const all = ['start', 'end', 'areas'];
+      if (await bordersSettled(my, all)) for (const id of all) setBorderTiles(id, null);
     } finally {
       if (fetching) {
         bordersLoading--;
@@ -716,15 +760,15 @@ async function start() {
     if (isWheelOpen() && !e.target.closest('#wheel') && !e.target.closest('#map')) closeWheel();
   });
 
-  // The border lines (and areas, for a style with fills) and city names of the first range download while
-  // the style is built; the stores keep the loads, so syncBorders and syncCities use them. A failed load
+  // The border archives (lines, and areas for a style with fills) of the first range open and the city names
+  // download while the style is built; the stores keep the loads, so syncBorders and syncCities use them. A failed load
   // is tried again there.
   if (hasEras(currentGlobe())) {
     firstBorders = borders.years().then((years) => {
       const snap = bordersFor(years, state.from, state.to);
       const loads = [];
-      for (const year of [snap.start, snap.end]) if (year !== null) loads.push(borders.load(year, 'lines'));
-      if (snap.end !== null && eraHasAreas(state.to)) loads.push(borders.load(snap.end, 'areas'));
+      for (const year of [snap.start, snap.end]) if (year !== null) loads.push(borders.archive(year, 'lines'));
+      if (snap.end !== null && eraHasAreas(state.to)) loads.push(borders.archive(snap.end, 'areas'));
       return Promise.all(loads);
     }).catch(() => {}); // a failed load is tried again by syncBorders; the others go on
     loadCities();

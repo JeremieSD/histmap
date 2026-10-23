@@ -4,6 +4,7 @@ node_modules/
 *.pmtiles
 !web/public/sample/*.pmtiles
 !web/public/sample/basemaps/*.pmtiles
+!web/public/sample/borders/tiles/*.pmtiles
 *.work/
 web/dist/
 web/dist-atlas/

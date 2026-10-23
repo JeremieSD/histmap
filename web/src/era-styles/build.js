@@ -12,6 +12,14 @@ const OMT = 'openmaptiles';
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const isKind = (k) => ['==', ['get', 'k'], k];
 
+/** Tiles of an empty border source (main.js answers this protocol with no data): a source shows no
+ *  snapshot until main.js sets the tiles of a snapshot archive. */
+export const EMPTY_TILES = 'histmap-empty://{z}/{x}/{y}';
+/** The border sources and the source layer of the archives (Plan K) each one reads. */
+export const BORDER_LAYERS = { 'borders-start': 'lines', 'borders-end': 'lines', 'borders-areas': 'areas' };
+/** A border source: pre-tiled to zoom 8 (as the GeoJSON sources were), overzoomed above. */
+const borderSource = () => ({ type: 'vector', tiles: [EMPTY_TILES], maxzoom: 8 });
+
 /** The end year of the range (main.js sets the `year` global state); 0 before it is set. */
 export const YEAR = ['to-number', ['global-state', 'year'], 0];
 /**
@@ -182,9 +190,11 @@ export function buildEraStyle(def, ctx) {
   const drawn = def.drawings === false ? base.filter((l) => l.id !== 'drawings') : base;
   const placed = insertExtras(drawn, def.extraLayers?.(ctx) ?? []);
   // With `namesFirst` the country names go on top, so they are placed before the city names and drawings.
-  const layers = def.namesFirst
+  const ordered = def.namesFirst
     ? [...placed.filter((l) => l.id !== 'country-names'), placed.find((l) => l.id === 'country-names')]
     : placed;
+  // why: one place for the source layer, so that no era file names it
+  const layers = ordered.map((l) => (Object.hasOwn(BORDER_LAYERS, l.source) ? { ...l, 'source-layer': BORDER_LAYERS[l.source] } : l));
   return {
     version: 8,
     glyphs: ctx.glyphs,
@@ -192,11 +202,10 @@ export function buildEraStyle(def, ctx) {
     sky: SKY,
     sources: {
       [OMT]: { ...OPENMAPTILES },
-      // The border files are simplified for low zoom; above zoom 8 the tiles are overzoomed.
-      'borders-start': { type: 'geojson', data: EMPTY, maxzoom: 8 },
-      'borders-end': { type: 'geojson', data: EMPTY, maxzoom: 8 },
+      'borders-start': borderSource(),
+      'borders-end': borderSource(),
       // Only a style with a layer on the area features (the fills, a wash, a band) has this source.
-      ...(layers.some((l) => l.source === 'borders-areas') ? { 'borders-areas': { type: 'geojson', data: EMPTY, maxzoom: 8 } } : {}),
+      ...(layers.some((l) => l.source === 'borders-areas') ? { 'borders-areas': borderSource() } : {}),
       cities: { type: 'geojson', data: EMPTY },
       drawings: { type: 'geojson', data: EMPTY },
       ...(def.seaCover ? { 'old-water': { type: 'geojson', data: onPage(OLD_WATER_URL, ctx) } } : {}),

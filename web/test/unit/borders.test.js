@@ -19,62 +19,95 @@ describe('snapshots', () => {
 });
 
 describe('border store', () => {
-  const index = Y.map((year) => ({ year, lines: `b${year}.lines.json`, areas: `b${year}.areas.json` }));
-  function setup() {
-    const fetchJson = vi.fn(async (path) => (path.endsWith('index.json') ? index : { path }));
-    return { fetchJson, store: createBorderStore(fetchJson, 'data/') };
+  const index = Y.map((year) => ({
+    year, lines: `${year}.lines.json`, areas: `${year}.areas.json`,
+    linesTiles: `tiles/${year}.lines.pmtiles`, areasTiles: `tiles/${year}.areas.pmtiles`,
+  }));
+  function setup(openArchive = vi.fn(async () => ({}))) {
+    const fetchJson = vi.fn(async () => index);
+    return { fetchJson, openArchive, store: createBorderStore(fetchJson, 'http://x/data/', openArchive) };
   }
-  const fileCalls = (f) => f.mock.calls.filter(([p]) => !p.endsWith('index.json')).length;
 
   it('lists the years from the index', async () => {
     const { store, fetchJson } = setup();
     expect(await store.years()).toEqual(Y);
-    expect(fetchJson).toHaveBeenCalledWith('data/borders/index.json');
+    expect(fetchJson).toHaveBeenCalledWith('http://x/data/borders/index.json');
   });
 
-  it('shares one fetch for repeated and concurrent loads', async () => {
-    const { store, fetchJson } = setup();
-    const [a, b] = await Promise.all([store.load(1650, 'lines'), store.load(1650, 'lines')]);
-    await store.load(1650, 'lines');
+  it('gives the pmtiles URL of the lines and the areas archive after it opens', async () => {
+    const { store, openArchive } = setup();
+    expect(await store.archive(1650, 'areas')).toBe('pmtiles://http://x/data/borders/tiles/1650.areas.pmtiles');
+    expect(await store.archive(1650, 'lines')).toBe('pmtiles://http://x/data/borders/tiles/1650.lines.pmtiles');
+    expect(openArchive.mock.calls).toEqual([
+      ['http://x/data/borders/tiles/1650.areas.pmtiles'],
+      ['http://x/data/borders/tiles/1650.lines.pmtiles'],
+    ]);
+  });
+
+  it('shares one open for repeated and concurrent calls of the same archive', async () => {
+    const { store, openArchive } = setup();
+    const [a, b] = await Promise.all([store.archive(1650, 'lines'), store.archive(1650, 'lines')]);
+    await store.archive(1650, 'lines');
     expect(a).toBe(b);
-    expect(a).toEqual({ path: 'data/borders/b1650.lines.json' });
-    expect(fileCalls(fetchJson)).toBe(1);
+    expect(openArchive).toHaveBeenCalledTimes(1);
   });
 
-  it('loads the lines file and the areas file of a snapshot as separate files', async () => {
-    const { store, fetchJson } = setup();
-    expect(await store.load(1650, 'areas')).toEqual({ path: 'data/borders/b1650.areas.json' });
-    expect(await store.load(1650, 'lines')).toEqual({ path: 'data/borders/b1650.lines.json' });
-    expect(fileCalls(fetchJson)).toBe(2);
+  it('waits for the open: the URL is not given before the archive opens', async () => {
+    let open;
+    const { store } = setup(vi.fn(() => new Promise((r) => { open = r; })));
+    let url = null;
+    const p = store.archive(1500, 'lines').then((u) => { url = u; });
+    await new Promise((r) => setTimeout(r, 0));
+    expect(url).toBeNull();
+    open({});
+    await p;
+    expect(url).toBe('pmtiles://http://x/data/borders/tiles/1500.lines.pmtiles');
   });
 
-  it('rejects an unknown part', async () => {
+  it('rejects an unknown part and an unknown year', async () => {
     const { store } = setup();
-    await expect(store.load(1650, 'fills')).rejects.toThrow(/part/);
+    await expect(store.archive(1650, 'fills')).rejects.toThrow(/part/);
+    await expect(store.archive(1651, 'lines')).rejects.toThrow(/1651/);
   });
 
-  it('evicts the least recently used file past the cache size', async () => {
-    const fetchJson = vi.fn(async (path) => (path.endsWith('index.json') ? Array.from({ length: 7 }, (_, i) => ({ year: i, lines: `f${i}.lines.json`, areas: `f${i}.areas.json` })) : { path }));
-    const store = createBorderStore(fetchJson, '', 6);
-    for (let i = 0; i < 7; i++) await store.load(i, 'lines');
-    expect(fileCalls(fetchJson)).toBe(7);
-    await store.load(0, 'lines');
-    expect(fileCalls(fetchJson)).toBe(8);
-    await store.load(6, 'lines');
-    expect(fileCalls(fetchJson)).toBe(8);
+  it('opens again an archive past the cache size (least recently used first)', async () => {
+    const fetchJson = vi.fn(async () => Array.from({ length: 7 }, (_, i) => ({ year: i, linesTiles: `tiles/${i}.lines.pmtiles` })));
+    const openArchive = vi.fn(async () => ({}));
+    const store = createBorderStore(fetchJson, '', openArchive, 6);
+    for (let i = 0; i < 7; i++) await store.archive(i, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(7);
+    await store.archive(0, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(8);
+    await store.archive(6, 'lines');
+    expect(openArchive).toHaveBeenCalledTimes(8);
   });
 
-  it('does not cache a rejected fetch', async () => {
+  it('does not keep a failed open: the next call tries again', async () => {
     let fail = true;
-    const fetchJson = vi.fn(async (path) => {
-      if (path.endsWith('index.json')) return index;
+    const openArchive = vi.fn(async () => {
       if (fail) throw new Error('boom');
-      return { path };
+      return {};
     });
-    const store = createBorderStore(fetchJson, '');
-    await expect(store.load(1650, 'lines')).rejects.toThrow('boom');
+    const { store } = setup(openArchive);
+    await expect(store.archive(1650, 'lines')).rejects.toThrow('boom');
     fail = false;
-    expect(await store.load(1650, 'lines')).toEqual({ path: 'borders/b1650.lines.json' });
-    expect(fileCalls(fetchJson)).toBe(2);
+    expect(await store.archive(1650, 'lines')).toBe('pmtiles://http://x/data/borders/tiles/1650.lines.pmtiles');
+    expect(openArchive).toHaveBeenCalledTimes(2);
+  });
+
+  it('does not keep a failed index load', async () => {
+    let fail = true;
+    const fetchJson = vi.fn(async () => {
+      if (fail) throw new Error('down');
+      return index;
+    });
+    const store = createBorderStore(fetchJson, '', async () => ({}));
+    await expect(store.years()).rejects.toThrow('down');
+    fail = false;
+    expect(await store.years()).toEqual(Y);
+  });
+
+  it('has no GeoJSON load any more', () => {
+    expect(setup().store.load).toBeUndefined();
   });
 });

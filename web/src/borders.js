@@ -17,9 +17,13 @@ export function bordersFor(years, from, to) {
   return { start: start === end ? null : start, end };
 }
 
-/** Loads border files through `fetchJson`; keeps the last `cacheSize` files and shares in-flight loads. */
-export function createBorderStore(fetchJson, base, cacheSize = 8) {
-  const files = new Map(); // file -> Promise, least recently used first
+/**
+ * The border archives (Plan K) of each snapshot: `archive(year, part)` gives the `pmtiles://` URL of the
+ * archive after `openArchive(url)` has opened it. Keeps the last `cacheSize` opens and shares the opens
+ * that run; a failed open is not kept, so the next call tries again.
+ */
+export function createBorderStore(fetchJson, base, openArchive, cacheSize = 8) {
+  const opens = new Map(); // archive URL -> Promise of its open, least recently used first
   let indexPromise = null;
 
   function entries() {
@@ -33,17 +37,17 @@ export function createBorderStore(fetchJson, base, cacheSize = 8) {
     return indexPromise;
   }
 
-  function file(name) {
-    let p = files.get(name);
-    if (p) files.delete(name);
+  function open(url) {
+    let p = opens.get(url);
+    if (p) opens.delete(url);
     else {
-      p = fetchJson(`${base}borders/${name}`);
+      p = Promise.resolve().then(() => openArchive(url));
       p.catch(() => {
-        if (files.get(name) === p) files.delete(name);
+        if (opens.get(url) === p) opens.delete(url);
       });
     }
-    files.set(name, p); // most recently used goes last
-    while (files.size > cacheSize) files.delete(files.keys().next().value);
+    opens.set(url, p); // most recently used goes last
+    while (opens.size > cacheSize) opens.delete(opens.keys().next().value);
     return p;
   }
 
@@ -52,12 +56,15 @@ export function createBorderStore(fetchJson, base, cacheSize = 8) {
     async years() {
       return (await entries()).map((e) => e.year);
     },
-    /** The FeatureCollection of the snapshot at `year`; `part` is 'lines' (borders and names) or 'areas' (fills). */
-    async load(year, part) {
+    /** The `pmtiles://` URL of the snapshot archive at `year`, once it is open; `part` is 'lines' (borders and
+     *  names) or 'areas' (fills). */
+    async archive(year, part) {
       if (part !== 'lines' && part !== 'areas') throw new Error(`unknown border part ${part}`);
       const e = (await entries()).find((x) => x.year === year);
       if (!e) throw new Error(`no border snapshot for ${year}`);
-      return file(e[part]);
+      const url = `${base}borders/${e[`${part}Tiles`]}`;
+      await open(url);
+      return `pmtiles://${url}`;
     },
   };
 }

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
-import { OLD_WATER_NOW, YEAR, buildEraStyle } from '../../src/era-styles/build.js';
+import { BORDER_LAYERS, EMPTY_TILES, OLD_WATER_NOW, YEAR, buildEraStyle } from '../../src/era-styles/build.js';
 import { identityPaint } from '../../src/era-styles/identity.js';
 import { countryColourExpr, countryNameExpr } from '../../src/era-styles/countries.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from '../../src/era-styles/index.js';
@@ -59,12 +59,13 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
       ['borders-end', 'borders-start', ...(hasAreas ? ['borders-areas'] : []), 'cities', 'drawings', 'openmaptiles',
         ...(def.seaCover ? ['old-water'] : []), ...Object.keys(def.extraSources?.(CTX) ?? {})].sort(),
     );
-    for (const src of ['borders-start', 'borders-end', 'cities', 'drawings']) {
-      const maxzoom = src.startsWith('borders') ? { maxzoom: 8 } : {};
-      expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, ...maxzoom });
+    for (const src of ['cities', 'drawings']) {
+      expect(s.sources[src]).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     }
+    // The border sources read the pre-tiled archives (Plan K); main.js sets their tiles per snapshot.
+    for (const src of ['borders-start', 'borders-end']) expect(s.sources[src]).toEqual({ type: 'vector', tiles: [EMPTY_TILES], maxzoom: 8 });
     if (hasAreas) {
-      expect(s.sources['borders-areas']).toEqual({ type: 'geojson', data: { type: 'FeatureCollection', features: [] }, maxzoom: 8 });
+      expect(s.sources['borders-areas']).toEqual({ type: 'vector', tiles: [EMPTY_TILES], maxzoom: 8 });
       if (def.palette.fills) expect(s.layers.find((l) => l.id === 'fills').source).toBe('borders-areas');
     }
     const kept = ORDER.filter((l) => (l !== 'fills' || def.palette.fills || def.fillColour) && (l !== 'drawings' || def.drawings !== false));
@@ -79,6 +80,15 @@ describe.each(DEFS.map((d) => [d.id, d]))('%s style', (id, def) => {
     expect(Boolean(s.sources['borders-areas'])).toBe(['blaeu', 'imperial'].includes(id) || Boolean(def.palette.fills || def.fillColour));
     // Layers on the area features (kind "area"; the provinces' `area` property is their size, not a kind).
     for (const l of s.layers.filter((x) => JSON.stringify(x.filter ?? '').includes('"k"],"area"'))) expect(l.source).toBe('borders-areas');
+  });
+
+  it('reads each border layer from its source layer in the archives', () => {
+    expect(EMPTY_TILES).toBe('histmap-empty://{z}/{x}/{y}');
+    expect(BORDER_LAYERS).toEqual({ 'borders-start': 'lines', 'borders-end': 'lines', 'borders-areas': 'areas' });
+    const on = s.layers.filter((l) => Object.hasOwn(BORDER_LAYERS, l.source));
+    expect(on.length).toBeGreaterThanOrEqual(3);
+    for (const l of on) expect(l['source-layer'], l.id).toBe(BORDER_LAYERS[l.source]);
+    expect(on.map((l) => l.id)).toEqual(expect.arrayContaining(['borders-start', 'borders-end', 'country-names']));
   });
 
   it('shows no modern borders or country labels', () => {
@@ -440,6 +450,33 @@ describe('today strategy-map style', () => {
     const want = JSON.parse(readFileSync(new URL('../fixtures/era-styles/today-style.json', import.meta.url), 'utf8'));
     expect(JSON.parse(JSON.stringify(eraStyleFor(2024, ctx)))).toEqual(want.ok);
     expect(JSON.parse(JSON.stringify(eraStyleFor(2024, { ...ctx, archiveFailed: true })))).toEqual(want.archiveFailed);
+  });
+
+  it('differs from the GeoJSON-era fixture (git 9a8181b) only in the border sources and source-layer keys', () => {
+    // why: Plan K changes the today style only there (spec 5: a documented change of the guard fixture)
+    const read = (f) => JSON.parse(readFileSync(new URL(`../fixtures/era-styles/${f}`, import.meta.url), 'utf8'));
+    const [old, now] = [read('today-style-geojson.json'), read('today-style.json')];
+    const borders = Object.keys(BORDER_LAYERS);
+    /** The style without the border sources and without `source-layer` on the border layers. */
+    const strip = (style) => ({
+      ...style,
+      sources: Object.fromEntries(Object.entries(style.sources).filter(([k]) => !borders.includes(k))),
+      layers: style.layers.map(({ 'source-layer': sl, ...l }) => (borders.includes(l.source) ? l : { ...l, ...(sl ? { 'source-layer': sl } : {}) })),
+    });
+    for (const key of ['ok', 'archiveFailed']) {
+      expect(strip(now[key]), key).toEqual(strip(old[key]));
+      expect(Object.keys(now[key].sources).sort(), key).toEqual(Object.keys(old[key].sources).sort());
+      for (const b of borders) {
+        expect(old[key].sources[b].type, `${key} ${b}`).toBe('geojson');
+        expect(now[key].sources[b], `${key} ${b}`).toEqual({ type: 'vector', tiles: [EMPTY_TILES], maxzoom: 8 });
+      }
+      // The layers keep their order and ids; only the border layers gain a source layer.
+      expect(now[key].layers.map((l) => l.id)).toEqual(old[key].layers.map((l) => l.id));
+      now[key].layers.forEach((l, i) => {
+        if (borders.includes(l.source)) expect(l['source-layer'], l.id).toBe(BORDER_LAYERS[l.source]);
+        else expect(l['source-layer'], l.id).toBe(old[key].layers[i]['source-layer']);
+      });
+    }
   });
 
   const s = buildEraStyle(ERA_DEFS.today, CTX);

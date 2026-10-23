@@ -29,12 +29,23 @@ const era = (page) => page.evaluate(() => window.histmap.era);
 const borders = (page) => page.evaluate(() => window.histmap.borders);
 const bodyEra = (page) => page.evaluate(() => document.body.dataset.era);
 
-/** Feature counts of the data in the `borders-end` source and of the sample file of `year`. */
-const endData = (page, year) => page.evaluate(async (y) => {
-  const shown = await window.histmap.map.getSource('borders-end').getData();
-  const file = await (await fetch(`sample/borders/${y}.lines.json`)).json();
-  return { shown: shown.features.length, file: file.features.length };
-}, year);
+const EMPTY_TILES = 'histmap-empty://{z}/{x}/{y}';
+const SOURCES = { 'borders-start': 'lines', 'borders-end': 'lines', 'borders-areas': 'areas' };
+/** The country names of the sample snapshot `year` (its GeoJSON lines file, the input of the archives). */
+const fileNames = (year) => new Set(JSON.parse(readFileSync(new URL(`../../public/sample/borders/${year}.lines.json`, import.meta.url), 'utf8'))
+  .features.filter((f) => f.properties.k === 'label').map((f) => f.properties.name));
+/** The names of the label features in the loaded tiles of `id`: a set, as querySourceFeatures gives a
+ *  feature once per tile it lies in. */
+const sourceNames = (page, id = 'borders-end') => page.evaluate((i) => [...new Set(window.histmap.map
+  .querySourceFeatures(i, { sourceLayer: 'lines' }).filter((f) => f.properties.k === 'label').map((f) => f.properties.name))], id);
+/** The feature count of each border source (0 for a source the style does not have). */
+const sourceCounts = (page) => page.evaluate((sources) => Object.entries(sources)
+  .map(([id, layer]) => (window.histmap.map.getSource(id) ? window.histmap.map.querySourceFeatures(id, { sourceLayer: layer }).length : 0)), SOURCES);
+/** The tile URL of each border source: an archive, or EMPTY_TILES. */
+const sourceTiles = (page) => page.evaluate((ids) => Object.fromEntries(ids.map((id) => [id.slice(8), window.histmap.map.getSource(id)?.tiles?.[0] ?? null])), Object.keys(SOURCES));
+const archiveTiles = (year, part) => `pmtiles://http://localhost:4174/sample/borders/tiles/${year}.${part}.pmtiles/{z}/{x}/{y}`;
+/** Resolves when the map has drawn all loaded tiles (no tile loads). */
+const idle = (page) => page.evaluate(() => new Promise((r) => (window.histmap.map.loaded() ? r() : window.histmap.map.once('idle', r))));
 
 /** Moves both slider handles to positions (0..1000) in one input event, as a fast drag does. */
 async function setPositions(page, a, b) {
@@ -83,8 +94,9 @@ test('each era shortcut sets its era style', async ({ page }) => {
 test('the hash range picks the border snapshots', async ({ page }) => {
   await open(page, '#y=1600,1790');
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
-  // The border tiles are made in the worker after setData.
-  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('borders-end').length)).toBeGreaterThan(0);
+  // The border tiles come from the archives of the snapshots.
+  await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('borders-end', { sourceLayer: 'lines' }).length)).toBeGreaterThan(0);
+  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(1500, 'lines'), end: archiveTiles(1783, 'lines'), areas: archiveTiles(1783, 'areas') });
   await expect(page.locator('#cartouche')).toHaveText('Nova Totius Terrarum Orbis Tabula');
 });
 
@@ -120,17 +132,48 @@ test('during a drag the style and borders wait until the range stops for 250 ms'
     .not.toBe(JSON.stringify(JSON.parse(before)[1]));
 });
 
-test('a slow border file that arrives late does not replace newer borders', async ({ page }) => {
-  await open(page, '#y=1500,1600', { slow: '**/borders/1900.lines.json' });
+test('a slow border archive that arrives late does not replace newer borders', async ({ page }) => {
+  await open(page, '#y=1500,1600', { slow: '**/borders/tiles/1900.lines.pmtiles' });
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
-  await setPositions(page, 850, 910); // 1900-1950: its border file takes 1.5 s
+  await setPositions(page, 850, 910); // 1900-1950: each request of its archive takes 1.5 s
   await page.waitForTimeout(400); // past the 250 ms settle: the 1900 load has started
   await setPositions(page, 650, 700); // 1600-1700
-  await page.waitForTimeout(2000); // the 1900 file has arrived
+  await page.waitForTimeout(2000); // the 1900 archive header has arrived
   expect(await era(page)).toBe('blaeu');
   expect(await borders(page)).toEqual({ start: null, end: 1500 });
-  const { shown, file } = await endData(page, 1500);
-  expect(shown).toBe(file);
+  expect((await sourceTiles(page)).end).toBe(archiveTiles(1500, 'lines'));
+  await idle(page);
+  const shown = await sourceNames(page);
+  expect(shown.length).toBeGreaterThan(0);
+  const [of1500, of1900] = [fileNames(1500), fileNames(1900)];
+  for (const n of shown) expect(of1500.has(n), n).toBe(true);
+  expect(shown.some((n) => !of1900.has(n))).toBe(true);
+});
+
+test('two quick year changes end with the borders and the archives of the second', async ({ page }) => {
+  await open(page, '#y=1000,1200');
+  await page.locator('#eras button', { hasText: '20th c.' }).click(); // the 1900 snapshot
+  await page.locator('#eras button', { hasText: 'Early modern' }).click(); // 1500-1799
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('blaeu');
+  await expect.poll(() => borders(page), { timeout: 5000 }).toEqual({ start: 1500, end: 1783 });
+  await page.waitForTimeout(1000); // a late load of the first change would set its archives by now
+  expect(await borders(page)).toEqual({ start: 1500, end: 1783 });
+  expect(await sourceTiles(page)).toEqual({ start: archiveTiles(1500, 'lines'), end: archiveTiles(1783, 'lines'), areas: archiveTiles(1783, 'areas') });
+  await idle(page);
+  const shown = await sourceNames(page);
+  expect(shown.length).toBeGreaterThan(0);
+  const of1783 = fileNames(1783);
+  for (const n of shown) expect(of1783.has(n), n).toBe(true);
+});
+
+test('a range inside one snapshot leaves the start source empty', async ({ page }) => {
+  await open(page, '#y=1600,1700'); // both ends in the 1500 snapshot
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  await idle(page);
+  expect((await sourceTiles(page)).start).toBe(EMPTY_TILES);
+  const [start, end] = await sourceCounts(page);
+  expect(start).toBe(0);
+  expect(end).toBeGreaterThan(0);
 });
 
 test('an era shortcut sets its style without the 250 ms wait of a drag', async ({ page }) => {
@@ -167,11 +210,11 @@ test('an era change sets the marker filters once', async ({ page }) => {
 
 test('ready waits for the first border load, and the loading bar shows during it', async ({ page }) => {
   await page.route('https://tiles.openfreemap.org/**', (r) => r.abort());
-  await page.route('**/borders/1783.lines.json', async (r) => {
+  await page.route('**/borders/tiles/1783.lines.pmtiles', async (r) => {
     await new Promise((done) => setTimeout(done, 1500));
     await r.continue().catch(() => {}); // the page can be closed by then
   });
-  const held = page.waitForRequest('**/borders/1783.lines.json');
+  const held = page.waitForRequest('**/borders/tiles/1783.lines.pmtiles');
   await page.goto('/#y=1600,1790');
   await held;
   await page.waitForTimeout(500); // still held for about 1 s
@@ -189,12 +232,14 @@ test('changing only the start handle sets only the start source', async ({ page 
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
   await page.evaluate(() => {
     const { map } = window.histmap;
-    window.setDataCalls = [];
+    window.setCalls = [];
     for (const id of ['borders-start', 'borders-end', 'borders-areas']) {
       const src = map.getSource(id);
       if (!src) continue;
-      const orig = src.setData.bind(src);
-      src.setData = (d) => { window.setDataCalls.push(id); return orig(d); };
+      for (const method of ['setTiles', 'setUrl']) {
+        const orig = src[method].bind(src);
+        src[method] = (v) => { window.setCalls.push([id, method, v]); return orig(v); };
+      }
     }
   });
   const before = files.length;
@@ -202,17 +247,17 @@ test('changing only the start handle sets only the start source', async ({ page 
   const to = await page.evaluate(() => document.getElementById('to').value);
   await setPositions(page, Number(to), Number(to));
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
-  expect(await page.evaluate(() => window.setDataCalls)).toEqual(['borders-start']);
-  expect(files.length).toBe(before); // no border file is requested again
+  expect(await page.evaluate(() => window.setCalls)).toEqual([['borders-start', 'setTiles', [EMPTY_TILES]]]);
+  expect(files.length).toBe(before); // no border archive is requested again
 });
 
-test('every era requests an areas file', async ({ page }) => {
+test('every era requests an areas archive', async ({ page }) => {
   const files = [];
   page.on('request', (r) => { if (r.url().includes('/borders/')) files.push(r.url().split('/borders/')[1]); });
   await open(page, '#y=1800,1880');
   await expect.poll(() => era(page)).toBe('imperial');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
-  await expect.poll(() => files.some((f) => f.endsWith('.areas.json'))).toBe(true);
+  await expect.poll(() => files.some((f) => f.endsWith('.areas.pmtiles'))).toBe(true);
   expect(await page.evaluate(() => !!window.histmap.map.getSource('borders-areas'))).toBe(true);
 
   files.length = 0;
@@ -221,7 +266,7 @@ test('every era requests an areas file', async ({ page }) => {
   await page.waitForFunction(() => window.histmap?.ready === true);
   await expect.poll(() => era(page)).toBe('blaeu');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
-  expect(files.some((f) => f.endsWith('.areas.json'))).toBe(true); // the wash lies on the areas
+  expect(files.some((f) => f.endsWith('.areas.pmtiles'))).toBe(true); // the wash lies on the areas
   const wash = await page.evaluate(() => window.histmap.map.getLayer('blaeu-wash').source);
   expect(wash).toBe('borders-areas');
 
@@ -231,8 +276,8 @@ test('every era requests an areas file', async ({ page }) => {
   await page.waitForFunction(() => window.histmap?.ready === true);
   await expect.poll(() => era(page)).toBe('mappa');
   await expect.poll(() => borders(page)).not.toBeNull();
-  expect(files.some((f) => f.endsWith('.lines.json'))).toBe(true);
-  await expect.poll(() => files.some((f) => f.endsWith('.areas.json'))).toBe(true); // the fills lie on the areas
+  expect(files.some((f) => f.endsWith('.lines.pmtiles'))).toBe(true);
+  await expect.poll(() => files.some((f) => f.endsWith('.areas.pmtiles'))).toBe(true); // the fills lie on the areas
   expect(await page.evaluate(() => window.histmap.map.getLayer('fills').source)).toBe('borders-areas');
 });
 
@@ -242,7 +287,7 @@ test('the today strategy map loads the areas, the terrain raster and the relief 
   await open(page, '#lat=42&lon=24&z=5&y=2000,2024');
   await expect.poll(() => era(page)).toBe('today');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
-  await expect.poll(() => urls.some((u) => u.endsWith('/borders/1900.areas.json'))).toBe(true);
+  await expect.poll(() => urls.some((u) => u.endsWith('/borders/tiles/1900.areas.pmtiles'))).toBe(true);
   await expect.poll(() => urls.some((u) => u.includes('/terrain/ne2.pmtiles'))).toBe(true);
   await expect.poll(() => urls.some((u) => u.startsWith('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/'))).toBe(true);
   const style = await page.evaluate(() => {
@@ -312,7 +357,7 @@ test('a peoples area has no fill in an older era; a state has one', async ({ pag
   await expect.poll(() => era(page)).toBe('blaeu');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
   const areas = () => page.evaluate(() => {
-    const features = window.histmap.map.querySourceFeatures('borders-areas');
+    const features = window.histmap.map.querySourceFeatures('borders-areas', { sourceLayer: 'areas' });
     const of = (name) => features.filter((f) => f.properties.name === name).map((f) => 'ic' in f.properties);
     return { arabs: [...new Set(of('Arabs'))], ottomans: [...new Set(of('Ottoman Empire'))] };
   });
@@ -418,7 +463,7 @@ test('an era change on the Moon applies on the way back to Earth', async ({ page
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1900 });
 });
 
-test('missing border files: a message, the era style, and the markers still work', async ({ page }) => {
+test('missing border data: a message, the era style, and the markers still work', async ({ page }) => {
   const errors = [];
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   await open(page, '', { fail: '**/borders/**' });
@@ -439,8 +484,8 @@ test('missing border files: a message, the era style, and the markers still work
   await clickMarker(page);
 });
 
-test('one missing snapshot file: a message, then the other snapshots still load', async ({ page }) => {
-  await open(page, '', { fail: '**/borders/1900.lines.json' }); // "All" ends in the 1900 snapshot
+test('one missing snapshot archive: a message, then the other snapshots still load', async ({ page }) => {
+  await open(page, '', { fail: '**/borders/tiles/1900.lines.pmtiles' }); // "All" ends in the 1900 snapshot
   await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
   expect(await borders(page)).toBeNull();
   expect(await era(page)).toBe('today');
@@ -451,16 +496,31 @@ test('one missing snapshot file: a message, then the other snapshots still load'
   await clickMarker(page);
 });
 
-test('an areas file that fails: the message shows once and the border sources are empty', async ({ page }) => {
-  await open(page, '#y=1800,1880', { fail: '**/*.areas.json' }); // Imperial has the areas source
+test('an areas archive that fails: the message shows once and the border sources are empty', async ({ page }) => {
+  await open(page, '#y=1800,1880', { fail: '**/*.areas.pmtiles' }); // Imperial has the areas source
   await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
   expect(await era(page)).toBe('imperial');
   expect(await borders(page)).toBeNull();
-  const counts = await page.evaluate(() => Promise.all(['borders-start', 'borders-end', 'borders-areas']
-    .map(async (id) => (await window.histmap.map.getSource(id).getData()).features.length)));
-  expect(counts).toEqual([0, 0, 0]);
+  await idle(page);
+  expect(await sourceTiles(page)).toEqual({ start: EMPTY_TILES, end: EMPTY_TILES, areas: EMPTY_TILES });
+  expect(await sourceCounts(page)).toEqual([0, 0, 0]);
   await expect(page.locator('#message')).toHaveCount(1);
   await clickMarker(page);
+});
+
+test('a snapshot whose archives fail: message, empty sources, markers; a year in 1900 clears the message', async ({ page }) => {
+  await open(page, '#y=1600,1790', { fail: '**/borders/tiles/1783.*' });
+  await expect(page.locator('#message')).toHaveText(BORDERS_MESSAGE);
+  expect(await borders(page)).toBeNull();
+  await idle(page);
+  expect(await sourceTiles(page)).toEqual({ start: EMPTY_TILES, end: EMPTY_TILES, areas: EMPTY_TILES });
+  expect(await sourceCounts(page)).toEqual([0, 0, 0]);
+  await clickMarker(page);
+  await page.locator('#eras button', { hasText: '20th c.' }).click(); // 1900-1999: the 1900 snapshot
+  await expect.poll(() => borders(page), { timeout: 5000 }).toEqual({ start: null, end: 1900 });
+  await expect(page.locator('#message')).toBeHidden();
+  expect((await sourceTiles(page)).end).toBe(archiveTiles(1900, 'lines'));
+  await expect.poll(async () => (await sourceCounts(page))[1]).toBeGreaterThan(0);
 });
 
 test('the border message shows again after a globe change', async ({ page }) => {

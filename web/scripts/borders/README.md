@@ -189,7 +189,7 @@ GeoJSON in the browser. It runs after the border build and does not change the G
 ```bash
 cd web
 npm run borders:tiles -- --out public/data     # all snapshots
-npm run borders:tiles -- --out public/sample   # sample (in git, with git add -f: *.pmtiles is ignored)
+npm run borders:tiles -- --out public/sample   # sample (in git)
 ```
 
 Output in `<out>/borders/tiles/`: `<year>.lines.pmtiles` and `<year>.areas.pmtiles` for each year of
