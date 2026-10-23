@@ -10,9 +10,12 @@ const CREAM = '#f4e6c3';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 const SEA = '#5f97c2';
-/** The sea rule (identity.js eraTone): the strong poster sea is a mid blue, and a blue state (France) at
- *  the common opacity 0.6 read as sea; such a colour gets the full poster tint 0.85. */
-const SEA_RULE = { colour: SEA, opacity: () => 0.6, strongOpacity: 0.85, minDeltaE: 10 };
+/** The sea rule (identity.js eraTone): the strong poster sea is a mid blue, and a blue state (France, the
+ *  French colonies in Africa) at the common opacity 0.6 read as sea, and at 0.85 still did by eye. A colour
+ *  closer than ΔE00 15 to the sea at 0.6 gets the full poster tint 1 (or keeps 0.6 when that stands farther
+ *  from the sea: a mid blue near the sea's own lightness); only while it is still closer than 11 does it go
+ *  toward the ink (more ink steps bring the blue states together; tested in identity.test.js). */
+const SEA_RULE = { colour: SEA, opacity: () => 0.6, strongOpacity: 1, minDeltaE: 15, inkDeltaE: 11 };
 
 /** Era definition for `buildEraStyle`. */
 export default {
@@ -35,7 +38,8 @@ export default {
   fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: mix 0, the full colours of a poster; only a pale colour is lifted off the cream
   tone: eraTone({ paper: CREAM, ink: INK, mix: 0, sea: SEA_RULE }),
-  // 0.85 for a toned colour that still reads as sea at 0.6, else 0.6: no fill reads as sea at its opacity (tested).
+  // 1 for a toned colour that reads as sea at 0.6 (unless 0.6 stands farther from it), else 0.6: no fill is
+  // closer than ΔE00 11 to the sea at its opacity, and the blue states stand out (tested).
   areaOpacity: seaOpacity(CREAM, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,

@@ -671,17 +671,32 @@ const TONE_STEPS = 6;
 /** Most steps toward the ink that eraTone takes to lift a colour off the sea. */
 const SEA_STEPS = 6;
 
+/** CIEDE2000 between `colour` at `opacity` over `paper` and the sea colour. */
+const seaDistance = (paper, sea, colour, opacity) => deltaE2000(mixHex(paper, colour, opacity), sea.colour);
+
 /** True when `colour` at `opacity` over `paper` is closer than `sea.minDeltaE` (CIEDE2000) to `sea.colour`. */
-const readsAsSea = (paper, sea, colour, opacity) => deltaE2000(mixHex(paper, colour, opacity), sea.colour) < sea.minDeltaE;
+const readsAsSea = (paper, sea, colour, opacity) => seaDistance(paper, sea, colour, opacity) < sea.minDeltaE;
+
+/** The opacity of a colour that reads as sea: `sea.strongOpacity`; with `sea.inkDeltaE`, the one of
+ *  `sea.opacity(fc)` and `sea.strongOpacity` that stands farther from the sea (a mid blue near the sea's own
+ *  lightness comes nearer to the sea at a stronger opacity). */
+function strongOpacityOf(paper, sea, colour) {
+  if (sea.inkDeltaE === undefined) return sea.strongOpacity;
+  const common = sea.opacity(colour);
+  return seaDistance(paper, sea, colour, common) > seaDistance(paper, sea, colour, sea.strongOpacity) ? common : sea.strongOpacity;
+}
 
 /** The tone function of an era (spec 5a): the identity colour mixed `mix` toward the paper, so that it sits
  *  in the era's paint; then, while it is closer than `minDeltaE` (CIEDE2000) to the paper, 0.1 more toward
  *  the ink (at most 6 steps). The hue stays; a pale colour (the Habsburg cream) gets darker and more golden
  *  on a cream paper instead of fading into it.
- *  `sea` (optional, the sea rule): { colour, opacity(fc), strongOpacity, minDeltaE }. A colour that, at
- *  `opacity(fc)` over the paper, is closer than `minDeltaE` to the sea colour reads as sea: seaOpacity gives
- *  it `strongOpacity`, and while it still reads as sea at that, it goes 0.1 more toward the ink (at most 6
- *  steps). Only the lightness, the saturation and the opacity change; the hue stays (within 10°, tested). */
+ *  `sea` (optional, the sea rule): { colour, opacity(fc), strongOpacity, minDeltaE, inkDeltaE? }. A colour
+ *  that, at `opacity(fc)` over the paper, is closer than `minDeltaE` to the sea colour reads as sea: seaOpacity
+ *  gives it `strongOpacity`, and while it is still closer than `inkDeltaE` (default `minDeltaE`) to the sea at
+ *  that, it goes 0.1 more toward the ink (at most 6 steps). With `inkDeltaE` (lower than `minDeltaE`), more
+ *  colours get the strong opacity but fewer take ink steps (each ink step brings the blue states nearer to each
+ *  other), and a colour that stands farther from the sea at `opacity(fc)` keeps it (strongOpacityOf).
+ *  Only the lightness, the saturation and the opacity change; the hue stays (within 10°, tested). */
 export function eraTone({ paper, ink, mix, minDeltaE = 10, sea = null }) {
   const withoutSea = (hex) => {
     let c = mixHex(hex, paper, mix);
@@ -691,19 +706,22 @@ export function eraTone({ paper, ink, mix, minDeltaE = 10, sea = null }) {
   const tone = (hex) => {
     let c = withoutSea(hex);
     if (!sea || !readsAsSea(paper, sea, c, sea.opacity(c))) return c;
-    for (let step = 0; step < SEA_STEPS && readsAsSea(paper, sea, c, sea.strongOpacity); step++) c = mixHex(c, ink, 0.1);
+    const inkDeltaE = sea.inkDeltaE ?? sea.minDeltaE;
+    const tooNear = () => seaDistance(paper, sea, c, strongOpacityOf(paper, sea, c)) < inkDeltaE;
+    for (let step = 0; step < SEA_STEPS && tooNear(); step++) c = mixHex(c, ink, 0.1);
     return c;
   };
   // The tone without the sea rule, for the tests (what the rule changes).
   return Object.assign(tone, { withoutSea });
 }
 
-/** The areaOpacity of an era with the sea rule of eraTone: `sea.strongOpacity` for a toned colour that reads
- *  as sea at `sea.opacity(fc)`, else `sea.opacity(fc)`. A colour that the ink steps took off the sea keeps
- *  `sea.opacity(fc)` only when it no longer reads as sea at it, so no fill reads as sea at its opacity
- *  (unless the steps run out; the unit test checks every colour). */
+/** The areaOpacity of an era with the sea rule of eraTone: the strong opacity (strongOpacityOf) for a toned
+ *  colour that reads as sea at `sea.opacity(fc)`, else `sea.opacity(fc)`. A colour that the ink steps took off
+ *  the sea keeps `sea.opacity(fc)` only when it no longer reads as sea at it, so no fill is closer than
+ *  `sea.inkDeltaE` (default `sea.minDeltaE`) to the sea at its opacity (unless the steps run out; the unit test
+ *  checks every colour). */
 export function seaOpacity(paper, sea) {
-  return (fc) => (readsAsSea(paper, sea, fc, sea.opacity(fc)) ? sea.strongOpacity : sea.opacity(fc));
+  return (fc) => (readsAsSea(paper, sea, fc, sea.opacity(fc)) ? strongOpacityOf(paper, sea, fc) : sea.opacity(fc));
 }
 
 /** Part of an area's border band toward the ink. */

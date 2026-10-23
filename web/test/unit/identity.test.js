@@ -383,10 +383,10 @@ describe('era tone and paintAreas', () => {
   });
 
   /** Least ΔE00 between a fill (at its opacity over the paper) and the sea, per older era: 10 where the sea is
-   *  a strong colour (Mappa, Pictorial). The pale hatched seas are near the bare paper (Ptolemaic 10.6, Blaeu
+   *  a strong colour (Mappa; Pictorial 11, its inkDeltaE: the blue states also take the full tint, below). The pale hatched seas are near the bare paper (Ptolemaic 10.6, Blaeu
    *  7.1, Imperial 12.1; the hatching and the coast line tell them apart): there a fill must stand off the sea
    *  about as far as the bare land does, and 10 made the ink steps bring neighbours together (era files). */
-  const SEA_DELTA_E = { ptolemaic: 8, mappa: 10, blaeu: 7, imperial: 8, pictorial: 10 };
+  const SEA_DELTA_E = { ptolemaic: 8, mappa: 10, blaeu: 7, imperial: 8, pictorial: 11 };
   const ALL_COLOURS = () => [
     ...Object.keys(LINEAGES).map((id) => [id, lineageColour(id)]),
     ...Object.keys(COUNTRIES).filter((k) => countryOf(k).colour).map((k) => [k, countryOf(k).colour]),
@@ -405,6 +405,17 @@ describe('era tone and paintAreas', () => {
         const d = deltaE2000(shownOn(def, colour), def.palette.sea);
         expect(d, `${def.id} ${id} ${colour} -> ${def.tone(colour)}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(SEA_DELTA_E[def.id]);
       }
+    }
+  });
+
+  it('Pictorial: the blue states read as land, well off the poster sea (ΔE00 ≥ 18 at their opacity)', () => {
+    // At 0.85 the French colonial blue (Algeria, Morocco, French West Africa) still read as sea by eye (ΔE 13.5).
+    const def = ERA_DEFS.pictorial;
+    const blues = [['France', countryOf('France').colour], ['United States', countryOf('United States').colour],
+      ...['Algeria (France)', 'Morocco (France)'].map((n) => [n, identityOf({ name: n, ruler: 'France' }).colour])];
+    for (const [id, colour] of blues) {
+      const d = deltaE2000(shownOn(def, colour), def.palette.sea);
+      expect(d, `${id} ${colour} -> ${def.tone(colour)} @ ${def.areaOpacity(def.tone(colour))}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(18);
     }
   });
 

@@ -622,9 +622,11 @@ describe('older eras as strategy maps', () => {
     const def = ERA_DEFS.pictorial;
     expect(def.tone('#b5523f')).toBe('#b5523f');
     expect(def.areaOpacity('#b5523f')).toBe(0.6);
-    // A blue that would read as sea at 0.6 keeps its colour and gets a stronger tint (France).
+    // A blue that would read as sea at 0.6 keeps its colour and gets the full poster tint (France).
     expect(def.tone('#2a5db0')).toBe('#2a5db0');
-    expect(def.areaOpacity('#2a5db0')).toBe(0.85);
+    expect(def.areaOpacity('#2a5db0')).toBe(1);
+    // A mid blue near the sea's own lightness stands farther from the sea at 0.6: it keeps 0.6.
+    expect(def.areaOpacity('#5b8dd4')).toBe(0.6);
     expect(def.palette.sea).toBe('#5f97c2');
     const s = buildEraStyle(def, CTX);
     const names = s.layers.find((l) => l.id === 'country-names');
