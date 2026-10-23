@@ -2,8 +2,7 @@
 // (Plan I): the painted world toned light under bright flat poster tints of the identity colours,
 // soft relief, a strong blue sea with wave strokes over them, cream names on red ribbons, and a pale
 // band of surf along each coast.
-import { deltaE2000 } from './countries.js';
-import { eraTone, mixHex } from './identity.js';
+import { eraTone, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#1d2433';
@@ -11,30 +10,9 @@ const CREAM = '#f4e6c3';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
 const SEA = '#5f97c2';
-/** Fill opacity of most states: the toned painted world shows a little through the poster tints. */
-const OPACITY = 0.6;
-/** Fill opacity of a colour that reads as sea at OPACITY (a mid blue: France): the full poster colour. */
-const STRONG_OPACITY = 0.85;
-/** Least CIEDE2000 distance between a fill (at its opacity over the cream) and the sea: the same as
- *  eraTone's distance to the paper, a step a reader sees at once as another colour. */
-const SEA_DELTA_E = 10;
-/** Most steps toward the ink that `tone` takes to lift a blue off the sea. */
-const SEA_STEPS = 6;
-
-/** True when `colour` at `opacity` over the cream is closer than SEA_DELTA_E to the sea. */
-const readsAsSea = (colour, opacity) => deltaE2000(mixHex(CREAM, colour, opacity), SEA) < SEA_DELTA_E;
-
-// why: mix 0, the full colours of a poster; only a pale colour is lifted off the cream
-const posterTone = eraTone({ paper: CREAM, ink: INK, mix: 0 });
-
-/** The poster tone; a colour that reads as sea at OPACITY gets STRONG_OPACITY (areaOpacity), and, while it
- *  still reads as sea at that, 0.1 more toward the ink (spec 5a: the hue stays, only the lightness moves). */
-function tone(hex) {
-  let c = posterTone(hex);
-  if (!readsAsSea(c, OPACITY)) return c;
-  for (let step = 0; step < SEA_STEPS && readsAsSea(c, STRONG_OPACITY); step++) c = mixHex(c, INK, 0.1);
-  return c;
-}
+/** The sea rule (identity.js eraTone): the strong poster sea is a mid blue, and a blue state (France) at
+ *  the common opacity 0.6 read as sea; such a colour gets the full poster tint 0.85. */
+const SEA_RULE = { colour: SEA, opacity: () => 0.6, strongOpacity: 0.85, minDeltaE: 10 };
 
 /** Era definition for `buildEraStyle`. */
 export default {
@@ -55,9 +33,10 @@ export default {
   fillColour: ['get', 'fc'],
   fillOpacity: ['get', 'fo'],
   fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
-  tone,
-  // A blue toned off the sea reads as land at either opacity (tested); the others keep OPACITY.
-  areaOpacity: (fc) => (readsAsSea(fc, OPACITY) ? STRONG_OPACITY : OPACITY),
+  // why: mix 0, the full colours of a poster; only a pale colour is lifted off the cream
+  tone: eraTone({ paper: CREAM, ink: INK, mix: 0, sea: SEA_RULE }),
+  // 0.85 for a toned colour that still reads as sea at 0.6, else 0.6: no fill reads as sea at its opacity (tested).
+  areaOpacity: seaOpacity(CREAM, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,
   nameCase: 'upper',

@@ -3,7 +3,7 @@
 // colour, gold borders with a red rule over the colours, and over them a green-blue sea with the regular
 // wave lines of the Catalan Atlas, an inked coast with an azure band on the sea side (as on the portolan
 // charts), and rubric (red) blackletter names.
-import { eraTone } from './identity.js';
+import { eraTone, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2a1c14';
@@ -11,13 +11,16 @@ const VELLUM = '#eedfc0';
 const RUBRIC = '#a3201b';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
+const SEA = '#5f8f86';
+/** The sea rule (identity.js eraTone): no colour reads as this dark green sea today; the rule keeps it so. */
+const SEA_RULE = { colour: SEA, opacity: () => 0.4, strongOpacity: 0.6, minDeltaE: 10 };
 
 /** Era definition for `buildEraStyle`. */
 export default {
   id: 'mappa',
   palette: {
     land: VELLUM,
-    sea: '#5f8f86',
+    sea: SEA,
     ink: INK,
     coast: '#7a5a22',
     river: '#4f7f78',
@@ -32,8 +35,8 @@ export default {
   fillOpacity: ['get', 'fo'],
   fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.2 toward the vellum keeps the strong colours of the illuminators
-  tone: eraTone({ paper: VELLUM, ink: INK, mix: 0.2 }),
-  areaOpacity: () => 0.4,
+  tone: eraTone({ paper: VELLUM, ink: INK, mix: 0.2, sea: SEA_RULE }),
+  areaOpacity: seaOpacity(VELLUM, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,
   nameCase: 'none',

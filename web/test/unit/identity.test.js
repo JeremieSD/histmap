@@ -23,6 +23,24 @@ import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { NOT_PEOPLES, PEOPLES, PEOPLE_PATTERN } from '../../src/era-styles/peoples.js';
 import { touchingByKey } from '../../scripts/colours/repair.mjs';
 
+/** CIE Lab (D65) of a '#rrggbb' colour. */
+function lab(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  const lin = [n >> 16, (n >> 8) & 255, n & 255].map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
+  const x = (0.4124564 * lin[0] + 0.3575761 * lin[1] + 0.1804375 * lin[2]) / 0.95047;
+  const y = 0.2126729 * lin[0] + 0.7151522 * lin[1] + 0.072175 * lin[2];
+  const z = (0.0193339 * lin[0] + 0.119192 * lin[1] + 0.9503041 * lin[2]) / 1.08883;
+  const f = (t) => (t > 216 / 24389 ? Math.cbrt(t) : (t * 24389) / 27 / 116 + 16 / 116);
+  return [116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))];
+}
+const chroma = (hex) => Math.hypot(lab(hex)[1], lab(hex)[2]);
+/** Difference of the Lab hue angles of two colours, in degrees (0-180). */
+function hueDifference(a, b) {
+  const h = (hex) => (Math.atan2(lab(hex)[2], lab(hex)[1]) * 180) / Math.PI;
+  const d = Math.abs(h(a) - h(b)) % 360;
+  return d > 180 ? 360 - d : d;
+}
+
 const fixture = (f) => JSON.parse(readFileSync(new URL(`../fixtures/colours/${f}`, import.meta.url), 'utf8'));
 const NAMES = fixture('names-all.json').names;
 const PAIRS = fixture('neighbours-all.json').pairs;
@@ -357,19 +375,64 @@ describe('era tone and paintAreas', () => {
     }
   });
 
-  it('keeps every Pictorial fill, at its opacity over the paper, at least ΔE00 10 from the Pictorial sea', () => {
-    // The strong poster sea is a mid blue: a blue state (France) at the common opacity read as sea.
-    const def = ERA_DEFS.pictorial;
-    const colours = [
-      ...Object.keys(LINEAGES).map((id) => [id, lineageColour(id)]),
-      ...Object.keys(COUNTRIES).filter((k) => countryOf(k).colour).map((k) => [k, countryOf(k).colour]),
-      ...COMPUTED.map((c, i) => [`computed ${i}`, c]),
-    ];
-    for (const [id, colour] of colours) {
-      const fc = def.tone(colour);
-      const shown = mixHex(def.palette.land, fc, def.areaOpacity(fc));
-      const d = deltaE2000(shown, def.palette.sea);
-      expect(d, `${id} ${colour} -> ${fc}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(10);
+  /** Least ΔE00 between a fill (at its opacity over the paper) and the sea, per older era: 10 where the sea is
+   *  a strong colour (Mappa, Pictorial). The pale hatched seas are near the bare paper (Ptolemaic 10.6, Blaeu
+   *  7.1, Imperial 12.1; the hatching and the coast line tell them apart): there a fill must stand off the sea
+   *  about as far as the bare land does, and 10 made the ink steps bring neighbours together (era files). */
+  const SEA_DELTA_E = { ptolemaic: 8, mappa: 10, blaeu: 7, imperial: 8, pictorial: 10 };
+  const ALL_COLOURS = () => [
+    ...Object.keys(LINEAGES).map((id) => [id, lineageColour(id)]),
+    ...Object.keys(COUNTRIES).filter((k) => countryOf(k).colour).map((k) => [k, countryOf(k).colour]),
+    ...COMPUTED.map((c, i) => [`computed ${i}`, c]),
+  ];
+  /** The colour of a fill as it shows: `fc` at its opacity over the paper of `def`. */
+  const shownOn = (def, colour) => {
+    const fc = def.tone(colour);
+    return mixHex(def.palette.land, fc, def.areaOpacity(fc));
+  };
+
+  it('keeps every fill of each older era, at its opacity over the paper, off the sea of that era', () => {
+    // A blue state at the common opacity read as sea (France in the Pictorial era, Argentina in the Imperial era).
+    for (const def of Object.values(ERA_DEFS).filter((d) => d.id !== 'today')) {
+      for (const [id, colour] of ALL_COLOURS()) {
+        const d = deltaE2000(shownOn(def, colour), def.palette.sea);
+        expect(d, `${def.id} ${id} ${colour} -> ${def.tone(colour)}: ΔE ${d.toFixed(1)}`).toBeGreaterThanOrEqual(SEA_DELTA_E[def.id]);
+      }
     }
+  });
+
+  it('the sea rule changes only the lightness, saturation and opacity, never the hue of a coloured fill', () => {
+    for (const def of Object.values(ERA_DEFS).filter((d) => d.id !== 'today')) {
+      for (const [id, colour] of ALL_COLOURS()) {
+        const before = def.tone.withoutSea(colour);
+        const after = def.tone(colour);
+        if (after === before || chroma(before) < 15) continue; // hue means little for a grey
+        const dh = hueDifference(before, after);
+        expect(dh, `${def.id} ${id} ${before} -> ${after}: hue moved ${dh.toFixed(1)}°`).toBeLessThanOrEqual(10);
+      }
+    }
+  });
+
+  /** Touching pairs that the sea rule brings under ΔE00 8, accepted: era and pair -> reason. */
+  const SEA_CLOSE = {
+    'pictorial French Africa / Gabon': 'they touch in one snapshot only (French Africa beside the new Gabon); both stay blue, Gabon darker',
+  };
+
+  it('the sea rule brings no touching pair closer than ΔE00 8 (toned colours), unless it was closer before', () => {
+    // The paper tone alone already brings some pairs close; this checks only what the sea rule changes.
+    const closer = [];
+    for (const def of Object.values(ERA_DEFS).filter((d) => d.id !== 'today')) {
+      const seen = new Set();
+      for (const [a, b, , fa, fb] of touchingAreas()) {
+        const ca = identityOf(fa).colour, cb = identityOf(fb).colour;
+        const key = `${a} / ${b}`;
+        if (ACCEPTED_CLOSE[key] || SEA_CLOSE[`${def.id} ${key}`] || seen.has(`${ca}${cb}`)) continue;
+        seen.add(`${ca}${cb}`);
+        const now = deltaE2000(def.tone(ca), def.tone(cb));
+        const was = deltaE2000(def.tone.withoutSea(ca), def.tone.withoutSea(cb));
+        if (now < 8 && now < was - 0.05) closer.push(`${def.id} ${key}: ${was.toFixed(1)} -> ${now.toFixed(1)}`);
+      }
+    }
+    expect(closer).toEqual([]);
   });
 });

@@ -3,7 +3,7 @@
 // shading, each state in a faded tint of its identity colour, and over them a pale faded sea with a
 // few pen ripples, a brown pen coast with a faint wash on the sea side, the graticule of meridians and
 // parallels, brown-black ink and red-ink Roman capitals.
-import { eraTone } from './identity.js';
+import { eraTone, seaOpacity } from './identity.js';
 import { graticule } from './lines.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -11,13 +11,19 @@ const INK = '#3b2a1a';
 const PAPYRUS = '#e8d3a2';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
+const SEA = '#d3d6bd';
+/** The sea rule (identity.js eraTone): a blue or grey-green wash at 0.35 on the papyrus read as the pale sea;
+ *  such a colour gets 0.6.
+ *  why: minDeltaE 8, not 10: the bare papyrus is only ΔE00 10.6 from this sea, so a 0.35 wash of any pale
+ *  colour sits near 10; with 10, 30% of the colours needed 0.6 and ink steps that brought neighbours together */
+const SEA_RULE = { colour: SEA, opacity: () => 0.35, strongOpacity: 0.6, minDeltaE: 8 };
 
 /** Era definition for `buildEraStyle`. */
 export default {
   id: 'ptolemaic',
   palette: {
     land: PAPYRUS,
-    sea: '#d3d6bd',
+    sea: SEA,
     ink: INK,
     coast: '#6b5032',
     river: '#7f978c',
@@ -32,9 +38,9 @@ export default {
   fillOpacity: ['get', 'fo'],
   fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.3 toward the papyrus gives the faded colours of an old copy
-  tone: eraTone({ paper: PAPYRUS, ink: INK, mix: 0.3 }),
+  tone: eraTone({ paper: PAPYRUS, ink: INK, mix: 0.3, sea: SEA_RULE }),
   // why: 0.35, a light tint: the papyrus and its terrain stay the main thing
-  areaOpacity: () => 0.35,
+  areaOpacity: seaOpacity(PAPYRUS, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,
   nameCase: 'upper',

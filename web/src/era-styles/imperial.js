@@ -4,7 +4,7 @@
 // its border, and over them a pale blue machine-ruled sea with engraved water lines along the coasts,
 // a fine blue graticule, and the railways and submarine telegraph cables open in the end year of the range.
 import { YEAR } from './build.js';
-import { eraTone } from './identity.js';
+import { eraTone, seaOpacity } from './identity.js';
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
 import { graticule } from './lines.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
@@ -14,6 +14,11 @@ const PAPER = '#f4efe2';
 const COAST = '#2f4a5a';
 const OMT = 'openmaptiles';
 const OCEAN = ['==', ['get', 'class'], 'ocean'];
+const SEA = '#cfe0e6';
+/** The sea rule (identity.js eraTone): a light blue at 0.5 (Argentina, Greece) read as the pale blue sea;
+ *  such a colour gets 0.75.
+ *  why: minDeltaE 8, not 10: with 10, the ink steps of 22 pale colours brought 7 neighbour pairs under ΔE00 8 */
+const SEA_RULE = { colour: SEA, opacity: () => 0.5, strongOpacity: 0.75, minDeltaE: 8 };
 /** The areas with an identity colour (main.js paintAreas); peoples have none. */
 const PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
 /** Lines open in the end year. */
@@ -33,7 +38,7 @@ export default {
   id: 'imperial',
   palette: {
     land: PAPER,
-    sea: '#cfe0e6',
+    sea: SEA,
     ink: INK,
     coast: COAST,
     river: '#4a7da0',
@@ -48,8 +53,8 @@ export default {
   fillOpacity: ['get', 'fo'],
   fillFilter: PAINTED,
   // why: 0.3 toward the paper gives the pastel tints of the school atlases
-  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.3 }),
-  areaOpacity: () => 0.5,
+  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.3, sea: SEA_RULE }),
+  areaOpacity: seaOpacity(PAPER, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,
   nameCase: 'upper',

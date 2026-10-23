@@ -4,7 +4,7 @@
 // watercolour band along the inner side of its border, and over all of that the light stippled sea with
 // an engraved coast and the rhumb lines from the compass roses.
 import { PLACEMENTS } from '../drawings/placements.js';
-import { eraTone } from './identity.js';
+import { eraTone, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2b2118';
@@ -21,6 +21,15 @@ const AREA_OPACITY = 0.45;
 /** Near-white colours (all channels from 200) are filled more, so that they read as a colour, not as paper. */
 const LIGHT_AREA_OPACITY = 0.6;
 const isLight = (hex) => [1, 3, 5].every((i) => parseInt(hex.slice(i, i + 2), 16) >= 200);
+/** The sea rule (identity.js eraTone): a fill must stand off the pale hatched sea about as far as the bare
+ *  paper does (ΔE00 7.1); a colour nearer the sea gets 0.65.
+ *  why: minDeltaE 7, not 10: the bare paper itself is only ΔE00 7.1 from this sea */
+const SEA_RULE = {
+  colour: SEA,
+  opacity: (fc) => (isLight(fc) ? LIGHT_AREA_OPACITY : AREA_OPACITY),
+  strongOpacity: 0.65,
+  minDeltaE: 7,
+};
 
 /**
  * The 32 rhumb lines (loxodromes) of each Blaeu-era compass rose, as GeoJSON. Property `w` is 0 for
@@ -69,8 +78,8 @@ export default {
   fillOpacity: ['get', 'fo'],
   fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.15 toward the paper keeps the colours strong, as the hand-coloured atlases were
-  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.15 }),
-  areaOpacity: (fc) => (isLight(fc) ? LIGHT_AREA_OPACITY : AREA_OPACITY),
+  tone: eraTone({ paper: PAPER, ink: INK, mix: 0.15, sea: SEA_RULE }),
+  areaOpacity: seaOpacity(PAPER, SEA_RULE),
   // The sea again over the fills: no colour reaches into the sea.
   seaCover: true,
   nameCase: 'upper',
