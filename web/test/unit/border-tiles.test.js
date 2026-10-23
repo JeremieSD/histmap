@@ -9,6 +9,7 @@ import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
 import { writePmtiles } from '../../scripts/borders/pmtiles-writer.mjs'
 import { tileCollection, OPTIONS } from '../../scripts/borders/tiles.mjs'
+import { identityColourOf, isPeopleArea, paletteHash } from '../../src/era-styles/identity.js'
 
 function memorySource(bytes) {
   return {
@@ -81,5 +82,43 @@ describe('tileCollection', () => {
     expect(layer.length).toBe(ref.features.length)
     const reDecoded = new VectorTile(new PbfReader(fromGeojsonVt({ lines: ref }, { extent: 8192 }))).layers.lines
     expect(layer.feature(0).loadGeometry()).toEqual(reDecoded.feature(0).loadGeometry())
+  })
+})
+
+const sampleArchive = (year) => {
+  const bytes = readFileSync(new URL(`../../public/sample/borders/tiles/${year}.areas.pmtiles`, import.meta.url))
+  return new PMTiles(memorySource(new Uint8Array(bytes)))
+}
+
+describe('sample archives', () => {
+  it('sample areas archives carry ic', async () => {
+    const reader = sampleArchive(1783)
+    const h = await reader.getHeader()
+    let withIc = 0
+    for (let z = h.minZoom; z <= Math.min(h.maxZoom, 3); z++) {
+      for (let x = 0; x < 2 ** z; x++) {
+        for (let y = 0; y < 2 ** z; y++) {
+          const tile = await reader.getZxy(z, x, y)
+          if (!tile) continue
+          const layer = new VectorTile(new PbfReader(new Uint8Array(tile.data))).layers.areas
+          for (let i = 0; i < layer.length; i++) {
+            const props = layer.feature(i).properties
+            if (isPeopleArea(props)) expect(props.ic).toBeUndefined()
+            if (props.ic !== undefined) {
+              expect(props.ic).toBe(identityColourOf(props))
+              withIc++
+            }
+          }
+        }
+      }
+    }
+    expect(withIc).toBeGreaterThan(0)
+  })
+
+  it('sample archives match the palette', async () => {
+    for (const year of [1500, 1783, 1900]) {
+      const meta = await sampleArchive(year).getMetadata()
+      expect(meta.palette, 're-tile: npm run borders:tiles -- --out public/sample (and public/data)').toBe(paletteHash())
+    }
   })
 })

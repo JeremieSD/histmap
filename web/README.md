@@ -86,6 +86,9 @@ before it, so build them in this order (details and options in each script's REA
 cd web
 # 1. Borders: the snapshots of all years (scripts/borders/README.md)
 npm run borders -- --out public/data --cache ../../histmap-borders-cache
+# 1b. Border tiles: PMTiles archives of the snapshots, with the identity colour; reads the borders
+#     (scripts/borders/README.md)
+npm run borders:tiles -- --out public/data
 # 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
 npm run cities -- --out public/data
 # 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)

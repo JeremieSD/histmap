@@ -19,7 +19,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
 ```
 
-Step 1 of the data build order in `../../README.md` (borders → cities → provinces → states → languages → terrain).
+Step 1 of the data build order in `../../README.md` (borders → border tiles → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
 `<out>/borders.new/` and replaces `<out>/borders/` only when all snapshots are written and inside the
@@ -180,3 +180,25 @@ The features of a snapshot (both files together) have the property `k` for the k
 `--bbox w,s,e,n` keeps only the features whose bounding box touches the box (for the sample).
 `--years` builds only the given years (any years from the first historical-basemaps snapshot).
 The full output goes to `web/public/data/borders/` (not in git) and later to the data host.
+
+## Border tiles (`tiles.mjs`)
+
+Cuts each snapshot into PMTiles archives, so the app reads ready-made vector tiles and does not cut the
+GeoJSON in the browser. It runs after the border build and does not change the GeoJSON files.
+
+```bash
+cd web
+npm run borders:tiles -- --out public/data     # all snapshots
+npm run borders:tiles -- --out public/sample   # sample (in git, with git add -f: *.pmtiles is ignored)
+```
+
+Output in `<out>/borders/tiles/`: `<year>.lines.pmtiles` and `<year>.areas.pmtiles` for each year of
+`index.json`, which gets the keys `linesTiles` and `areasTiles` (paths relative to `borders/`). The tiling
+options are fixed (`OPTIONS`: zoom 0-8, buffer 2048, tolerance 6, extent 8192; they equal MapLibre's own
+GeoJSON tiling). Area features get `ic`, the identity colour (lowercase hex, absent for peoples and unclaimed
+land). The areas metadata has `palette`, a hash of the identity palette, which the app compares with its
+own. The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size
+budget (all archives at most 1.5 GB).
+
+Run it again after a border rebuild and after any change to `src/era-styles/identity.js`, `countries.js`,
+`peoples.js` or `colour-repairs.json` (a changed palette makes old archives stale).

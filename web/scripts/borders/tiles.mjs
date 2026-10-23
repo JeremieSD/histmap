@@ -7,6 +7,7 @@ import { pathToFileURL } from 'node:url'
 import { GeoJSONVT } from '@maplibre/geojson-vt'
 import { fromGeojsonVt } from '@maplibre/vt-pbf'
 import { writePmtiles } from './pmtiles-writer.mjs'
+import { identityColourOf, paletteHash } from '../../src/era-styles/identity.js'
 
 // why: these equal MapLibre's own GeoJSON tiling (buffer 128 px and tolerance 0.375 px at 8192/512), so the picture does not change
 export const OPTIONS = { maxZoom: 8, indexMaxZoom: 8, indexMaxPoints: 0, buffer: 2048, tolerance: 6, extent: 8192 }
@@ -25,14 +26,23 @@ export function tileCollection(collection, layer) {
   return tiles
 }
 
+// why: the app paints areas by identity colour, so the colour is stored in each tile (no key when there is none)
+function withIdentity(collection) {
+  const features = collection.features.map((f) => {
+    const ic = identityColourOf(f.properties)
+    return ic ? { ...f, properties: { ...f.properties, ic } } : f
+  })
+  return { ...collection, features }
+}
+
 function archive(collection, layer) {
-  const tiles = tileCollection(collection, layer)
+  const tiles = tileCollection(layer === 'areas' ? withIdentity(collection) : collection, layer)
   const zooms = tiles.map((t) => t.z)
   const meta = {
     minZoom: zooms.length ? Math.min(...zooms) : 0,
     maxZoom: zooms.length ? Math.max(...zooms) : 0,
     bounds: [-180, -85.0511, 180, 85.0511],
-    metadata: { name: layer, format: 'pbf', vector_layers: [{ id: layer, fields: {} }] },
+    metadata: { name: layer, format: 'pbf', ...(layer === 'areas' ? { palette: paletteHash() } : {}), vector_layers: [{ id: layer, fields: {} }] },
   }
   return writePmtiles(tiles, meta)
 }
@@ -61,7 +71,8 @@ function main(outDir) {
   const live = join(bordersDir, 'tiles')
   rmSync(live, { recursive: true, force: true })
   renameSync(fresh, live)
-  writeFileSync(indexPath, JSON.stringify(index))
+  writeFileSync(indexPath, `${JSON.stringify(index)}
+`)
   console.log(`Wrote ${index.length * 2} archives, ${(total / 1e6).toFixed(1)} MB`)
 }
 
