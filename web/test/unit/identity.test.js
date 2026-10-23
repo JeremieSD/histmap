@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { createPropertyExpression, latest } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { COUNTRIES, MIN_NEIGHBOUR_DELTA_E, countryOf, deltaE2000 } from '../../src/era-styles/countries.js';
 import {
@@ -11,13 +12,17 @@ import {
   computedColour,
   eraTone,
   fnv1a,
+  identityColourOf,
   identityOf,
+  identityPalette,
+  identityPaint,
   identitySourceOf,
   isPeople,
   isPeopleArea,
   lineageColour,
+  markIdentity,
   mixHex,
-  paintAreas,
+  paletteHash,
 } from '../../src/era-styles/identity.js';
 import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { NOT_PEOPLES, PEOPLES, PEOPLE_PATTERN } from '../../src/era-styles/peoples.js';
@@ -113,7 +118,7 @@ describe('identity colours', () => {
 
   it('gives an area with no name and no ruler (unclaimed land) no identity', () => {
     expect(identityOf({ name: null, ruler: null })).toBeNull();
-    expect(paintAreas({ type: 'FeatureCollection', features: [area(null)] }, STUB_A).features[0].properties.fc).toBeUndefined();
+    expect(markIdentity({ type: 'FeatureCollection', features: [area(null)] }).features[0].properties.ic).toBeUndefined();
   });
 
   it('gives peoples no identity', () => {
@@ -331,7 +336,7 @@ describe('identity table', () => {
   });
 });
 
-describe('era tone and paintAreas', () => {
+describe('era tone and markIdentity', () => {
   it('mixes two colours channel by channel', () => {
     expect(mixHex('#000000', '#ffffff', 0.5)).toBe('#808080');
     expect(mixHex('#2a5db0', '#2a5db0', 0.3)).toBe('#2a5db0');
@@ -350,23 +355,14 @@ describe('era tone and paintAreas', () => {
     expect(faint('#efe2c0')).toBe([1, 2, 3, 4, 5, 6].reduce((c) => mixHex(c, '#e4d6b2', 0.1), '#efe2c0'));
   });
 
-  it('paintAreas tones per era, leaves peoples bare, and never changes the cached file', () => {
+  it('markIdentity sets ic on states only, is era-independent, and never changes the cached file', () => {
     const file = { type: 'FeatureCollection', features: [area('Habsburg Monarchy'), area('Khoisan')] };
     const before = JSON.stringify(file);
-    const a = paintAreas(file, STUB_A), b = paintAreas(file, STUB_B);
+    const a = markIdentity(file);
     expect(JSON.stringify(file)).toBe(before);
-    expect(a.features[0].properties.fc).not.toBe(b.features[0].properties.fc);
-    expect(a.features[0].properties).toMatchObject({
-      name: 'Habsburg Monarchy',
-      fc: STUB_A.tone('#e6d29a'),
-      fb: mixHex(STUB_A.tone('#e6d29a'), '#3a2a18', 0.3),
-      fo: 0.6,
-    });
-    expect(a.features[1].properties.fc).toBeUndefined();
-    expect(a.features[1].properties.fo).toBeUndefined();
-    expect(paintAreas(file, STUB_A)).toBe(a); // cached
-    expect(paintAreas(file, ERA_DEFS.today)).toBe(file);
-    expect(paintAreas(file, undefined)).toBe(file);
+    expect(a.features[0].properties).toMatchObject({ name: 'Habsburg Monarchy', ic: '#e6d29a' });
+    expect('ic' in a.features[1].properties).toBe(false);
+    expect(markIdentity(file)).toBe(a); // cached
   });
 
   it('keeps every toned lineage colour at least ΔE00 10 from the paper of each older era', () => {
@@ -452,5 +448,75 @@ describe('era tone and paintAreas', () => {
       }
     }
     expect(closer).toEqual([]);
+  });
+});
+
+/** Evaluates a fill paint expression (the colour, or the opacity as a number) on a feature with `properties`. */
+function evaluate(expr, properties, name = 'fill-color') {
+  const e = createPropertyExpression(expr, name, latest.paint_fill[name]);
+  if (e.result !== 'success') throw new Error(JSON.stringify(e.value));
+  const v = e.value.evaluate({ zoom: 5 }, { type: 3, properties });
+  // why: a colour value has opaque channels in 0-1
+  return name === 'fill-color' ? `#${[v.r, v.g, v.b].map((c) => Math.round(c * 255).toString(16).padStart(2, '0')).join('')}` : v;
+}
+const OLDER = ['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial'].map((id) => ERA_DEFS[id]);
+
+describe('identity colours by key (ic)', () => {
+  const states = NAMES.map((n) => ({ name: n.name, ruler: n.name })).filter((p) => identityOf(p));
+
+  it('has a sorted, unique, lowercase palette that holds every identity colour of the fixture names', () => {
+    const palette = identityPalette();
+    expect(palette).toEqual([...new Set(palette)].sort());
+    for (const c of palette) expect(c).toMatch(/^#[0-9a-f]{6}$/);
+    expect(states.length).toBeGreaterThan(1000);
+    for (const p of states) expect(palette, p.name).toContain(identityColourOf(p));
+    for (const c of COMPUTED) expect(palette).toContain(c.toLowerCase());
+    for (const id of Object.keys(LINEAGES)) expect(palette).toContain(lineageColour(id).toLowerCase());
+    for (const k of Object.keys(COUNTRIES)) if (countryOf(k).colour) expect(palette).toContain(countryOf(k).colour.toLowerCase());
+  });
+
+  it('hashes the palette to 8 hex digits, the same every time', () => {
+    expect(paletteHash()).toMatch(/^[0-9a-f]{8}$/);
+    expect(paletteHash()).toBe(paletteHash());
+    expect(paletteHash()).toBe(fnv1a(identityPalette().join(',')).toString(16).padStart(8, '0'));
+  });
+
+  it('gives identityColourOf a lowercase colour, or null for peoples and unclaimed land', () => {
+    expect(identityColourOf({ name: 'Habsburg Monarchy', ruler: 'Habsburg Monarchy' })).toBe('#e6d29a');
+    expect(identityColourOf({ name: 'Khoisan', ruler: 'Khoisan' })).toBeNull();
+    expect(identityColourOf({ name: null, ruler: null })).toBeNull();
+  });
+
+  it('gives the same colours as Plan I paintAreas, in each older era, on 200 fixture areas', () => {
+    const sample = states.filter((_, i) => i % 10 === 0).slice(0, 200);
+    expect(sample.length).toBeGreaterThanOrEqual(150);
+    const marked = markIdentity({ type: 'FeatureCollection', features: sample.map((p) => ({ type: 'Feature', properties: { ...p, k: 'area' }, geometry: null })) });
+    for (const def of OLDER) {
+      const paint = identityPaint(def);
+      for (const f of marked.features) {
+        const fc = def.tone(identityOf(f.properties).colour.toLowerCase());
+        const where = `${def.id} ${f.properties.name}`;
+        expect(evaluate(paint.colour, f.properties), where).toBe(fc);
+        expect(evaluate(paint.band, f.properties), where).toBe(mixHex(fc, def.palette.ink, 0.3));
+        expect(evaluate(paint.opacity, f.properties, 'fill-opacity'), where).toBe(def.areaOpacity(fc));
+      }
+    }
+  });
+
+  it('keeps the eras apart: Ottoman teal is toned by each era own rule', () => {
+    const props = { ic: '#1c7471' };
+    const blaeu = evaluate(identityPaint(ERA_DEFS.blaeu).colour, props);
+    const imperial = evaluate(identityPaint(ERA_DEFS.imperial).colour, props);
+    expect(blaeu).toBe(ERA_DEFS.blaeu.tone('#1c7471'));
+    expect(imperial).toBe(ERA_DEFS.imperial.tone('#1c7471'));
+    expect(blaeu).not.toBe(imperial);
+  });
+
+  it('falls back to the ink and opacity 0 for an unknown key; `has` tests ic; the paint is cached per def', () => {
+    const paint = identityPaint(ERA_DEFS.blaeu);
+    expect(evaluate(paint.colour, { ic: '#123456' })).toBe(ERA_DEFS.blaeu.palette.ink);
+    expect(evaluate(paint.opacity, { ic: '#123456' }, 'fill-opacity')).toBe(0);
+    expect(paint.has).toEqual(['has', 'ic']);
+    expect(identityPaint(ERA_DEFS.blaeu)).toBe(paint);
   });
 });

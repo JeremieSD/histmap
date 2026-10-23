@@ -18,7 +18,7 @@ import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.j
 import { DATA_BASE } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
-import { paintAreas } from './era-styles/identity.js';
+import { markIdentity } from './era-styles/identity.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
@@ -426,8 +426,8 @@ async function start() {
       const data = await Promise.all(todo.map((id) => (want[id] === null ? EMPTY : borders.load(want[id], part(id)))));
       if (!(await bordersReady(my))) return;
       todo.forEach((id, i) => {
-        // The areas get the era's identity colours (unchanged when the era has no tone).
-        map.getSource(`borders-${id}`).setData(id === 'areas' ? paintAreas(data[i], ERA_DEFS[shownEra]) : data[i]);
+        // The areas get the key of their identity colour (the era styles tone it).
+        map.getSource(`borders-${id}`).setData(id === 'areas' ? markIdentity(data[i]) : data[i]);
         bordersShown[id] = want[id];
       });
       bordersFailed = null;

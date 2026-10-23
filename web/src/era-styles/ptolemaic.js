@@ -3,7 +3,7 @@
 // shading, each state in a faded tint of its identity colour, and over them a pale faded sea with a
 // few pen ripples, a brown pen coast with a faint wash on the sea side, the graticule of meridians and
 // parallels, brown-black ink and red-ink Roman capitals.
-import { eraTone, seaOpacity } from './identity.js';
+import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { graticule } from './lines.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -19,8 +19,11 @@ const SEA = '#d3d6bd';
  *  colour sits near 10; with 10, 30% of the colours needed 0.6 and ink steps that brought neighbours together */
 const SEA_RULE = { colour: SEA, opacity: () => 0.35, strongOpacity: 0.6, minDeltaE: 8 };
 
+/** The areas with an identity colour (peoples have none). */
+const AREA_PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
+
 /** Era definition for `buildEraStyle`. */
-export default {
+const DEF = {
   id: 'ptolemaic',
   palette: {
     land: PAPYRUS,
@@ -34,10 +37,6 @@ export default {
     fills: null,
   },
   fonts: { names: 'Cinzel Regular', cities: 'EB Garamond Italic' },
-  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
-  fillColour: ['get', 'fc'],
-  fillOpacity: ['get', 'fo'],
-  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.3 toward the papyrus gives the faded colours of an old copy
   tone: eraTone({ paper: PAPYRUS, ink: INK, mix: 0.3, sea: SEA_RULE }),
   // The opacity of SEA_RULE: 0.35, or 0.6 for a colour that reads as sea at 0.35.
@@ -93,3 +92,12 @@ export default {
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPYRUS, ring: '#9e2a1c', quiet: true, labelsBelow: 'city-labels' },
 };
+
+const PAINT = identityPaint(DEF);
+
+export default Object.assign(DEF, {
+  // The identity colours by the key `ic` (identity.js identityPaint): the era's tone, band and opacity.
+  fillColour: PAINT.colour,
+  fillOpacity: PAINT.opacity,
+  fillFilter: AREA_PAINTED,
+});

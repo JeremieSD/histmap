@@ -4,7 +4,7 @@
 // its border, and over them a pale blue machine-ruled sea with engraved water lines along the coasts,
 // a fine blue graticule, and the railways and submarine telegraph cables open in the end year of the range.
 import { YEAR } from './build.js';
-import { eraTone, seaOpacity } from './identity.js';
+import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
 import { graticule } from './lines.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
@@ -19,8 +19,6 @@ const SEA = '#cfe0e6';
  *  such a colour gets 0.75.
  *  why: minDeltaE 8, not 10: with 10, the ink steps of 22 pale colours brought 7 neighbour pairs under ΔE00 8 */
 const SEA_RULE = { colour: SEA, opacity: () => 0.5, strongOpacity: 0.75, minDeltaE: 8 };
-/** The areas with an identity colour (main.js paintAreas); peoples have none. */
-const PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
 /** Lines open in the end year. */
 const OPEN = ['<=', ['get', 'from'], YEAR];
 
@@ -33,8 +31,11 @@ const waterLine = (n, offset, width, opacity) => ({
   paint: { 'line-color': COAST, 'line-width': width, 'line-offset': offset, 'line-opacity': opacity },
 });
 
+/** The areas with an identity colour (peoples have none). */
+const AREA_PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
+
 /** Era definition for `buildEraStyle`. */
-export default {
+const DEF = {
   id: 'imperial',
   palette: {
     land: PAPER,
@@ -48,10 +49,6 @@ export default {
     fills: null,
   },
   fonts: { names: 'Cormorant Garamond SemiBold', cities: 'EB Garamond Regular' },
-  // The identity colours (main.js paintAreas): `fc` the fill, `fb` the band, `fo` the opacity.
-  fillColour: ['get', 'fc'],
-  fillOpacity: ['get', 'fo'],
-  fillFilter: PAINTED,
   // why: 0.3 toward the paper gives the pastel tints of the school atlases
   tone: eraTone({ paper: PAPER, ink: INK, mix: 0.3, sea: SEA_RULE }),
   areaOpacity: seaOpacity(PAPER, SEA_RULE),
@@ -108,10 +105,10 @@ export default {
       // The stronger hand-colouring along the inner side of each border, as on Stieler's maps
       // (a positive offset is inside each country; see blaeu.js).
       id: 'imperial-border-band', type: 'line', source: 'borders-areas', above: 'fills',
-      filter: PAINTED,
+      filter: AREA_PAINTED,
       layout: { 'line-join': 'round' },
       paint: {
-        'line-color': ['get', 'fb'],
+        'line-color': PAINT.band,
         'line-width': ['interpolate', ['linear'], ['zoom'], 1, 1.6, 5, 3.2],
         'line-offset': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 5, 1.6],
         'line-opacity': 0.7,
@@ -135,3 +132,12 @@ export default {
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#b5352b', quiet: true, labelsBelow: 'city-labels' },
 };
+
+const PAINT = identityPaint(DEF);
+
+export default Object.assign(DEF, {
+  // The identity colours by the key `ic` (identity.js identityPaint): the era's tone, band and opacity.
+  fillColour: PAINT.colour,
+  fillOpacity: PAINT.opacity,
+  fillFilter: AREA_PAINTED,
+});

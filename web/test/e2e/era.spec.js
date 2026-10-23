@@ -313,7 +313,7 @@ test('a peoples area has no fill in an older era; a state has one', async ({ pag
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
   const areas = () => page.evaluate(() => {
     const features = window.histmap.map.querySourceFeatures('borders-areas');
-    const of = (name) => features.filter((f) => f.properties.name === name).map((f) => 'fc' in f.properties);
+    const of = (name) => features.filter((f) => f.properties.name === name).map((f) => 'ic' in f.properties);
     return { arabs: [...new Set(of('Arabs'))], ottomans: [...new Set(of('Ottoman Empire'))] };
   });
   await expect.poll(async () => (await areas()).arabs.length).toBeGreaterThan(0);

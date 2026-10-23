@@ -2,7 +2,7 @@
 // (Plan I): the painted world toned light under bright flat poster tints of the identity colours,
 // soft relief, a strong blue sea with wave strokes over them, cream names on red ribbons, and a pale
 // band of surf along each coast.
-import { eraTone, seaOpacity } from './identity.js';
+import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#1d2433';
@@ -17,8 +17,11 @@ const SEA = '#5f97c2';
  *  toward the ink (more ink steps bring the blue states together; tested in identity.test.js). */
 const SEA_RULE = { colour: SEA, opacity: () => 0.6, strongOpacity: 1, minDeltaE: 15, inkDeltaE: 11 };
 
+/** The areas with an identity colour (peoples have none). */
+const AREA_PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
+
 /** Era definition for `buildEraStyle`. */
-export default {
+const DEF = {
   id: 'pictorial',
   palette: {
     land: CREAM,
@@ -32,10 +35,6 @@ export default {
     fills: null,
   },
   fonts: { names: 'Oswald SemiBold', cities: 'Noto Sans Italic' },
-  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
-  fillColour: ['get', 'fc'],
-  fillOpacity: ['get', 'fo'],
-  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: mix 0, the full colours of a poster; only a pale colour is lifted off the cream
   tone: eraTone({ paper: CREAM, ink: INK, mix: 0, sea: SEA_RULE }),
   // 1 for a toned colour that reads as sea at 0.6 (unless 0.6 stands farther from it), else 0.6: no fill is
@@ -83,3 +82,12 @@ export default {
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: CREAM, ring: '#b3261e', quiet: true, labelsBelow: 'city-labels' },
 };
+
+const PAINT = identityPaint(DEF);
+
+export default Object.assign(DEF, {
+  // The identity colours by the key `ic` (identity.js identityPaint): the era's tone, band and opacity.
+  fillColour: PAINT.colour,
+  fillOpacity: PAINT.opacity,
+  fillFilter: AREA_PAINTED,
+});

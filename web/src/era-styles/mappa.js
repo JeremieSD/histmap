@@ -3,7 +3,7 @@
 // colour, gold borders with a red rule over the colours, and over them a green-blue sea with the regular
 // wave lines of the Catalan Atlas, an inked coast with an azure band on the sea side (as on the portolan
 // charts), and rubric (red) blackletter names.
-import { eraTone, seaOpacity } from './identity.js';
+import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2a1c14';
@@ -15,8 +15,11 @@ const SEA = '#5f8f86';
 /** The sea rule (identity.js eraTone): no colour reads as this dark green sea today; the rule keeps it so. */
 const SEA_RULE = { colour: SEA, opacity: () => 0.4, strongOpacity: 0.6, minDeltaE: 10 };
 
+/** The areas with an identity colour (peoples have none). */
+const AREA_PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
+
 /** Era definition for `buildEraStyle`. */
-export default {
+const DEF = {
   id: 'mappa',
   palette: {
     land: VELLUM,
@@ -30,10 +33,6 @@ export default {
     fills: null,
   },
   fonts: { names: 'UnifrakturMaguntia Regular', cities: 'EB Garamond Italic' },
-  // The identity colours (main.js paintAreas): `fc` the fill, `fo` the opacity; peoples have none.
-  fillColour: ['get', 'fc'],
-  fillOpacity: ['get', 'fo'],
-  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.2 toward the vellum keeps the strong colours of the illuminators
   tone: eraTone({ paper: VELLUM, ink: INK, mix: 0.2, sea: SEA_RULE }),
   areaOpacity: seaOpacity(VELLUM, SEA_RULE),
@@ -87,3 +86,12 @@ export default {
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: VELLUM, ring: RUBRIC, quiet: true, labelsBelow: 'city-labels' },
 };
+
+const PAINT = identityPaint(DEF);
+
+export default Object.assign(DEF, {
+  // The identity colours by the key `ic` (identity.js identityPaint): the era's tone, band and opacity.
+  fillColour: PAINT.colour,
+  fillOpacity: PAINT.opacity,
+  fillFilter: AREA_PAINTED,
+});

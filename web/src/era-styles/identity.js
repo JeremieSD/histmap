@@ -724,28 +724,61 @@ export function seaOpacity(paper, sea) {
   return (fc) => (readsAsSea(paper, sea, fc, sea.opacity(fc)) ? strongOpacityOf(paper, sea, fc) : sea.opacity(fc));
 }
 
+/** Identity colour of a border area as a lowercase hex (the `ic` key), or null for a people or unclaimed land. */
+export const identityColourOf = (area) => identityOf(area)?.colour.toLowerCase() ?? null;
+
+/** Every colour `identityOf` can give, as sorted unique lowercase hex: the lineage colours, the modern table
+ *  colours and the computed colours (repairs only pick a computed slot). The `ic` match expressions list it. */
+export function identityPalette() {
+  const all = [
+    ...Object.keys(LINEAGES).map(lineageColour),
+    ...Object.keys(COUNTRIES).map((k) => countryOf(k).colour),
+    ...COMPUTED,
+  ];
+  return [...new Set(all.filter(Boolean).map((c) => c.toLowerCase()))].sort();
+}
+
+/** Hash of the palette as 8 hex digits: the tiles name the palette they were built with (stale-tile check). */
+export const paletteHash = () => fnv1a(identityPalette().join(',')).toString(16).padStart(8, '0');
+
+/** A `match` on `ic` that gives `value(hex)` for each palette colour, else `fallback`. */
+const byKey = (value, fallback) => ['match', ['get', 'ic'], ...identityPalette().flatMap((h) => [h, value(h)]), fallback];
+
+/** Paint per def: def -> { colour, band, opacity, has }. */
+const paints = new WeakMap();
+
+/** The era's paint expressions on the identity key `ic`, which give the same values for a colour as the era's
+ *  `tone`, `areaOpacity` and a band `BAND_INK` toward the ink (the values `paintAreas` once wrote into each
+ *  feature). `has` is the filter of the areas with an identity. Cached per def. */
+export function identityPaint(def) {
+  if (paints.has(def)) return paints.get(def);
+  const paint = {
+    colour: byKey((h) => def.tone(h), def.palette.ink),
+    band: byKey((h) => mixHex(def.tone(h), def.palette.ink, BAND_INK), def.palette.ink),
+    opacity: byKey((h) => def.areaOpacity(def.tone(h)), 0),
+    has: ['has', 'ic'],
+  };
+  paints.set(def, paint);
+  return paint;
+}
+
 /** Part of an area's border band toward the ink. */
 const BAND_INK = 0.3;
 
-/** Painted area collections: collection -> era id -> result. */
-const painted = new WeakMap();
+/** Marked area collections: collection -> result. */
+const marked = new WeakMap();
 
-/** The border areas collection with the era's toned identity colours as feature properties: `fc` the fill,
- *  `fb` the border band (darker, toward the ink), `fo` the fill opacity (def.areaOpacity). Peoples get none.
- *  Returns the collection itself when the era has no `tone` (today, globes without eras). The input is never
- *  changed (it is the border store's cached file); the result is cached per collection and era. */
-export function paintAreas(collection, def) {
-  if (!def?.tone) return collection;
-  let byEra = painted.get(collection);
-  if (!byEra) painted.set(collection, (byEra = new Map()));
-  if (byEra.has(def.id)) return byEra.get(def.id);
+/** The border areas collection with `ic` (the identity colour key) on each area that has an identity; peoples
+ *  and unclaimed land get none. The input is never changed (it is the border store's cached file); the result
+ *  is cached per collection. Era-independent: the era styles tone `ic` themselves.
+ *  why: stands in for the tiles until they carry `ic` (Plan K task 3); removed when the app loads tiles. */
+export function markIdentity(collection) {
+  if (marked.has(collection)) return marked.get(collection);
   const features = collection.features.map((f) => {
-    const id = identityOf(f.properties);
-    if (!id) return f;
-    const fc = def.tone(id.colour);
-    return { ...f, properties: { ...f.properties, fc, fb: mixHex(fc, def.palette.ink, BAND_INK), fo: def.areaOpacity(fc) } };
+    const ic = identityColourOf(f.properties);
+    return ic ? { ...f, properties: { ...f.properties, ic } } : f;
   });
   const result = { ...collection, features };
-  byEra.set(def.id, result);
+  marked.set(collection, result);
   return result;
 }

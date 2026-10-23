@@ -3,6 +3,7 @@ import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { OLD_WATER_NOW, YEAR, buildEraStyle } from '../../src/era-styles/build.js';
+import { identityPaint } from '../../src/era-styles/identity.js';
 import { countryColourExpr, countryNameExpr } from '../../src/era-styles/countries.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from '../../src/era-styles/index.js';
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
@@ -548,11 +549,11 @@ const STRATEGY = ['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial'];
 const BAND = { blaeu: 'blaeu-wash', imperial: 'imperial-border-band' };
 /** A year in each era. */
 const ERAS_YEAR = { ptolemaic: 100, mappa: 1200, blaeu: 1650, imperial: 1880, pictorial: 1938 };
-const AREA_FILL = ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']];
+const AREA_FILL = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
 
 describe('older eras as strategy maps', () => {
   for (const id of STRATEGY) {
-    it(`${id}: terrain raster, relief, fills from paintAreas, sea over them, decoration over the sea`, () => {
+    it(`${id}: terrain raster, relief, fills from the identity key ic, sea over them, decoration over the sea`, () => {
       const s = buildEraStyle(ERA_DEFS[id], CTX);
       const ids = s.layers.map((l) => l.id);
       expect(s.sources.ne2.url).toBe(`pmtiles://${CTX.dataBase}terrain/ne2.pmtiles`);
@@ -562,7 +563,8 @@ describe('older eras as strategy maps', () => {
       expect(ids.indexOf('fills')).toBeLessThan(ids.indexOf('hillshade'));
       expect(ids.indexOf('borders-end')).toBeLessThan(ids.indexOf('sea-cover'));
       const fills = s.layers.find((l) => l.id === 'fills');
-      expect(fills.paint['fill-color']).toEqual(['get', 'fc']);
+      expect(fills.paint['fill-color']).toEqual(identityPaint(ERA_DEFS[id]).colour);
+      expect(JSON.stringify(s.layers.filter((l) => l.source === 'borders-areas'))).not.toMatch(/"(fc|fb|fo)"/);
       expect(fills.filter).toEqual(AREA_FILL);
       for (const l of s.layers.filter((x) => x['source-layer'] === 'water' && x.id !== 'sea' && x.id !== 'sea-cover')) {
         expect(ids.indexOf(l.id), l.id).toBeGreaterThan(ids.indexOf('sea-cover'));
@@ -571,13 +573,13 @@ describe('older eras as strategy maps', () => {
       expect(buildEraStyle(ERA_DEFS[id], { ...CTX, archiveFailed: true }).sources.ne2).toBeUndefined();
     });
 
-    it(`${id}: the fill opacity, the tone and the border band come from paintAreas`, () => {
+    it(`${id}: the fill opacity, the tone and the border band come from ic`, () => {
       const def = ERA_DEFS[id];
       const s = buildEraStyle(def, CTX);
-      expect(s.layers.find((l) => l.id === 'fills').paint['fill-opacity']).toEqual(['get', 'fo']);
+      expect(s.layers.find((l) => l.id === 'fills').paint['fill-opacity']).toEqual(identityPaint(def).opacity);
       if (BAND[id]) {
         const band = s.layers.find((l) => l.id === BAND[id]);
-        expect(band.paint['line-color']).toEqual(['get', 'fb']);
+        expect(band.paint['line-color']).toEqual(identityPaint(def).band);
         expect(band.filter).toEqual(AREA_FILL);
       }
       expect(def.palette.fills).toBeNull();

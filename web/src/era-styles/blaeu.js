@@ -4,7 +4,7 @@
 // watercolour band along the inner side of its border, and over all of that the light stippled sea with
 // an engraved coast and the rhumb lines from the compass roses.
 import { PLACEMENTS } from '../drawings/placements.js';
-import { eraTone, seaOpacity } from './identity.js';
+import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
 const INK = '#2b2118';
@@ -58,8 +58,11 @@ export function rhumbLines(placements = PLACEMENTS) {
   return { type: 'FeatureCollection', features };
 }
 
+/** The areas with an identity colour (peoples have none). */
+const AREA_PAINTED = ['all', ['==', ['get', 'k'], 'area'], ['has', 'ic']];
+
 /** Era definition for `buildEraStyle`. */
-export default {
+const DEF = {
   id: 'blaeu',
   palette: {
     land: PAPER,
@@ -73,10 +76,6 @@ export default {
     fills: null,
   },
   fonts: { names: 'Cormorant Garamond SemiBold', cities: 'EB Garamond Italic' },
-  // The identity colours (main.js paintAreas): `fc` the fill, `fb` the band, `fo` the opacity; peoples have none.
-  fillColour: ['get', 'fc'],
-  fillOpacity: ['get', 'fo'],
-  fillFilter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
   // why: 0.15 toward the paper keeps the colours strong, as the hand-coloured atlases were
   tone: eraTone({ paper: PAPER, ink: INK, mix: 0.15, sea: SEA_RULE }),
   areaOpacity: seaOpacity(PAPER, SEA_RULE),
@@ -111,9 +110,9 @@ export default {
       // MapLibre's GeoJSON tiler winds outer rings clockwise on screen, so a positive offset
       // (to the right of the ring) puts the band inside each country (checked in a render).
       id: 'blaeu-wash', type: 'line', source: 'borders-areas',
-      filter: ['all', ['==', ['get', 'k'], 'area'], ['has', 'fc']],
+      filter: AREA_PAINTED,
       layout: { 'line-join': 'round' },
-      paint: { 'line-color': ['get', 'fb'], 'line-width': 6, 'line-offset': 3, 'line-opacity': 0.75, 'line-blur': 1.5 },
+      paint: { 'line-color': PAINT.band, 'line-width': 6, 'line-offset': 3, 'line-opacity': 0.75, 'line-blur': 1.5 },
     },
     {
       // Rhumb lines fade out from the rose, like the faint ruled lines of a sea chart.
@@ -150,3 +149,12 @@ export default {
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#a3262a', quiet: true, labelsBelow: 'city-labels' },
 };
+
+const PAINT = identityPaint(DEF);
+
+export default Object.assign(DEF, {
+  // The identity colours by the key `ic` (identity.js identityPaint): the era's tone, band and opacity.
+  fillColour: PAINT.colour,
+  fillOpacity: PAINT.opacity,
+  fillFilter: AREA_PAINTED,
+});
