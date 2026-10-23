@@ -54,7 +54,8 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   as `fc` (fill), `fb` (border band) and `fo` (opacity); the border files do not change. An era may change
   only the lightness and saturation of a colour (its `tone`, `areaOpacity`). The sea rule (`eraTone`'s `sea`
   option, `seaOpacity`): a colour that would read as the era's sea at the common opacity (France on the blue
-  Pictorial sea, Argentina on the pale Imperial sea) gets a stronger tint, then darker steps if needed.
+  Pictorial sea, Argentina on the pale Imperial sea) gets a stronger tint, then darker steps if needed
+  (Pictorial: the full poster tint, and darker steps only under a lower limit, `inkDeltaE`).
 - Peoples: the peoples, cultures and tribal areas of the border data (`src/era-styles/peoples.js`) get no
   fill, only the terrain.
 - Old water: the five older eras paint drained, silted and reclaimed land as water while the end year of the
@@ -65,7 +66,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
 
 The colour fixtures and the neighbour repairs of the computed colours are made from the full border set
 (`public/data/borders/`). After a border rebuild, run them again and commit the changed files
-(`test/fixtures/colours/`, `src/era-styles/colour-repairs.json`):
+(`test/fixtures/colours/`, `src/era-styles/colour-repairs.json`). Run `repair.mjs` again also after any change
+to the lineages in `src/era-styles/identity.js` (`LINEAGES`, `LINEAGE_NAMES`, `NAME_LINEAGE`, `RULER_LINEAGE`):
+they decide which names take a computed colour, and so which computed colours need a repair.
 
 ```bash
 cd web

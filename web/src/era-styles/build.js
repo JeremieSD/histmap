@@ -210,7 +210,14 @@ export function buildEraStyle(def, ctx) {
  * `path` as an absolute URL on the page's host (the glyphs are there): MapLibre loads GeoJSON in its
  * worker, where a page-relative path does not resolve. Unchanged without a glyphs URL (eraHasAreas).
  */
-const onPage = (path, ctx) => (URL.canParse(path, ctx.glyphs) ? new URL(path, ctx.glyphs).href : path);
+function onPage(path, ctx) {
+  // why: not URL.canParse, which Safari before 17 does not have
+  try {
+    return new URL(path, ctx.glyphs).href;
+  } catch {
+    return path;
+  }
+}
 
 /** `base` with each extra layer just above its `above` layer (default `rivers`), in the given order. */
 function insertExtras(base, extras) {

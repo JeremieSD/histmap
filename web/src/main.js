@@ -230,7 +230,7 @@ async function start() {
   let bordersShown = { start: null, end: null, areas: null }; // the snapshot year in each border source; null = empty
   let bordersAreas = false; // whether the style on the map has the areas source
   let drawingsShown = null; // "era:ids" of the data in the drawings source
-  let drawingsYear = null; // the end year of the `year` global state
+  let yearShown = null; // the end year in the `year` global state of the style on the map
   let drawingsGeneration = 0;
   let citiesShown = null; // the names in the cities source, joined
   let citiesGeneration = 0;
@@ -268,8 +268,8 @@ async function start() {
     bordersShown = { start: null, end: null, areas: null };
     debug.borders = null;
     drawingsShown = null;
-    drawingsYear = null; // a new style has no global state
-    if (era) setYearState(state.to);
+    yearShown = null; // a new style has no global state
+    if (era) syncYear();
     drawingsGeneration++; // drop a drawing update that waits for the old style
     citiesShown = null;
     citiesGeneration++; // drop a city update that waits for the old style
@@ -380,6 +380,7 @@ async function start() {
       applyFilter();
     }
     syncBorders();
+    syncYear();
     syncDrawings();
     syncCities();
     syncProvinces();
@@ -461,6 +462,15 @@ async function start() {
     }
   }
 
+  /** Sets the `year` global state of an era style to the end year: the dated layers (the old water, the
+   *  Imperial railways and cables) change inside one era too. Its own call, not part of syncDrawings: an era
+   *  without drawings (`drawings: false`) still needs the year. */
+  function syncYear() {
+    if (!shownEra || yearShown === state.to) return;
+    setYearState(state.to);
+    yearShown = state.to;
+  }
+
   /** Shows the drawings of the shown era for the end year (era-styles spec 5.3). */
   async function syncDrawings() {
     const my = ++drawingsGeneration;
@@ -469,15 +479,11 @@ async function start() {
     const year = state.to;
     const data = placementsFor(era, year);
     const key = `${era}:${data.features.map((f) => f.id).join(',')}`;
-    if (key === drawingsShown && year === drawingsYear) return;
+    if (key === drawingsShown) return;
     while (my === drawingsGeneration && !map.getSource('drawings')) {
       await new Promise((r) => map.once('styledata', r));
     }
     if (my !== drawingsGeneration) return;
-    // Dated line layers of an era (the Imperial railways and cables) filter by this global state.
-    map.setGlobalStateProperty('year', year);
-    drawingsYear = year;
-    if (key === drawingsShown) return;
     map.getSource('drawings').setData(data);
     drawingsShown = key;
   }
