@@ -9,6 +9,7 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "borders": "node scripts/borders/build.mjs",
+    "borders:tiles": "node scripts/borders/tiles.mjs",
     "cities": "node scripts/cities/build.mjs",
     "states": "node scripts/cities/states.mjs",
     "languages": "node scripts/cities/languages.mjs",
@@ -28,7 +29,9 @@
   },
   "devDependencies": {
     "@mapbox/tiny-sdf": "^2.3.0",
+    "@maplibre/geojson-vt": "6.1.1",
     "@maplibre/maplibre-gl-style-spec": "^26.4.4",
+    "@maplibre/vt-pbf": "4.3.2",
     "@playwright/test": "^1.63.0",
     "any-ascii": "^0.3.3",
     "hyparquet": "^1.31.5",

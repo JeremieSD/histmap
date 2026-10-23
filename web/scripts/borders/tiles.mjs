@@ -1,0 +1,72 @@
+// Tiles each year's border GeoJSON into PMTiles archives (lines and areas), so the app
+// reads ready-made vector tiles instead of cutting GeoJSON in the browser.
+import { readFileSync, writeFileSync, mkdirSync, rmSync, renameSync } from 'node:fs'
+import { gzipSync } from 'node:zlib'
+import { join, resolve } from 'node:path'
+import { pathToFileURL } from 'node:url'
+import { GeoJSONVT } from '@maplibre/geojson-vt'
+import { fromGeojsonVt } from '@maplibre/vt-pbf'
+import { writePmtiles } from './pmtiles-writer.mjs'
+
+// why: these equal MapLibre's own GeoJSON tiling (buffer 128 px and tolerance 0.375 px at 8192/512), so the picture does not change
+export const OPTIONS = { maxZoom: 8, indexMaxZoom: 8, indexMaxPoints: 0, buffer: 2048, tolerance: 6, extent: 8192 }
+const MAX_TOTAL_BYTES = 1.5e9
+
+// Returns every non-empty tile of a FeatureCollection as { z, x, y, data } (gzipped MVT).
+export function tileCollection(collection, layer) {
+  const index = new GeoJSONVT(collection, OPTIONS)
+  const tiles = []
+  for (const { z, x, y } of index.tileIndex.tileCoords) {
+    const tile = index.getTile(z, x, y)
+    if (!tile || !tile.features.length) continue
+    const mvt = fromGeojsonVt({ [layer]: tile }, { extent: OPTIONS.extent })
+    tiles.push({ z, x, y, data: gzipSync(mvt, { level: 9 }) })
+  }
+  return tiles
+}
+
+function archive(collection, layer) {
+  const tiles = tileCollection(collection, layer)
+  const zooms = tiles.map((t) => t.z)
+  const meta = {
+    minZoom: zooms.length ? Math.min(...zooms) : 0,
+    maxZoom: zooms.length ? Math.max(...zooms) : 0,
+    bounds: [-180, -85.0511, 180, 85.0511],
+    metadata: { name: layer, format: 'pbf', vector_layers: [{ id: layer, fields: {} }] },
+  }
+  return writePmtiles(tiles, meta)
+}
+
+function main(outDir) {
+  const bordersDir = join(outDir, 'borders')
+  const indexPath = join(bordersDir, 'index.json')
+  const index = JSON.parse(readFileSync(indexPath, 'utf8'))
+  const fresh = join(bordersDir, 'tiles.new')
+  rmSync(fresh, { recursive: true, force: true })
+  mkdirSync(fresh, { recursive: true })
+  let total = 0
+  for (const entry of index) {
+    for (const layer of ['lines', 'areas']) {
+      const collection = JSON.parse(readFileSync(join(bordersDir, entry[layer]), 'utf8'))
+      const bytes = archive(collection, layer)
+      const name = `${entry.year}.${layer}.pmtiles`
+      writeFileSync(join(fresh, name), bytes)
+      entry[`${layer}Tiles`] = `tiles/${name}`
+      total += bytes.length
+      if (total > MAX_TOTAL_BYTES) throw new Error(`Archives are over 1.5 GB (${total} bytes so far)`)
+    }
+    console.log(`${entry.year}: ${(total / 1e6).toFixed(1)} MB so far`)
+  }
+  // why: swap only when every year is done, so a failed run leaves the old tiles intact
+  const live = join(bordersDir, 'tiles')
+  rmSync(live, { recursive: true, force: true })
+  renameSync(fresh, live)
+  writeFileSync(indexPath, JSON.stringify(index))
+  console.log(`Wrote ${index.length * 2} archives, ${(total / 1e6).toFixed(1)} MB`)
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const at = process.argv.indexOf('--out')
+  if (at < 0 || !process.argv[at + 1]) throw new Error('Usage: node scripts/borders/tiles.mjs --out <dir>')
+  main(process.argv[at + 1])
+}
