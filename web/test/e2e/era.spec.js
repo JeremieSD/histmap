@@ -761,6 +761,53 @@ test('no prefetch with the data saver on', async ({ page }) => {
   expect(asked.filter((a) => !a.startsWith('1783.'))).toEqual([]);
 });
 
+/** The glyph PBFs, web font files and old-water files that the page requests, as decoded paths. */
+const assetRequests = (page) => {
+  const asked = [];
+  page.on('request', (r) => {
+    const path = decodeURIComponent(new URL(r.url()).pathname);
+    if (/\/fonts\/.+\.pbf$|\.woff2?$|old-water/.test(path)) asked.push(path);
+  });
+  return asked;
+};
+/** The Mappa style's own assets: its blackletter (names and cartouche) and its city name glyphs. */
+const MAPPA_ASSET = /UnifrakturMaguntia|unifrakturmaguntia|EB Garamond Italic/;
+
+test('in idle time the glyphs and web fonts of the next eras load; a click into that era then requests neither', async ({ page }) => {
+  const asked = assetRequests(page);
+  // Early modern (Blaeu); the next button Middle Ages has the Mappa style.
+  await open(page, '#y=1790,1799');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  // Every glyph range of the Mappa names, and the blackletter web font of its cartouche, before any click.
+  await expect.poll(() => asked.filter((a) => a.includes('/fonts/UnifrakturMaguntia Regular/')).length, { timeout: 10000 }).toBe(6);
+  await expect.poll(() => asked.filter((a) => /unifrakturmaguntia.*\.woff2$/.test(a)).length, { timeout: 10000 }).toBeGreaterThan(0);
+  await idle(page);
+  await page.waitForTimeout(500);
+  const before = asked.length;
+  await page.locator('#eras button', { hasText: 'Middle Ages' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('mappa');
+  await expect.poll(() => borders(page), { timeout: 10000 }).toEqual({ start: null, end: 1500 });
+  await idle(page);
+  // The names are drawn with the prefetched glyphs: no glyph or font request of the Mappa style.
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: [window.histmap.borderLayer('country-names')] }).length))
+    .toBeGreaterThan(0);
+  expect(asked.slice(before).filter((a) => MAPPA_ASSET.test(a))).toEqual([]);
+});
+
+test('two era changes request old-water.json once, and the old water still shows', async ({ page }) => {
+  const asked = assetRequests(page);
+  await open(page, '#lat=52.5&lon=5.5&z=5&y=1790,1799'); // Blaeu, over the Zuiderzee
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
+  for (const [label, id] of [['19th c.', 'imperial'], ['Middle Ages', 'mappa']]) {
+    await page.locator('#eras button', { hasText: label }).click();
+    await expect.poll(() => era(page), { timeout: 5000 }).toBe(id);
+    await idle(page);
+    await expect.poll(() => page.evaluate(() => window.histmap.map.querySourceFeatures('old-water').length), { timeout: 10000 })
+      .toBeGreaterThan(0);
+  }
+  expect(asked.filter((a) => a.includes('old-water'))).toHaveLength(1);
+});
+
 test('a revisit of a snapshot reads its archives from memory: no border request', async ({ page }) => {
   await noPrefetch(page);
   await open(page, '#y=1600,1700'); // the 1500 snapshot

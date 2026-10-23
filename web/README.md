@@ -59,9 +59,14 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   an in-memory cache of 64 MB (`src/archive-cache.js`), so a revisit makes no request; the store keeps 32
   archives open. In idle time a prefetch (`src/border-prefetch.js`) puts raw byte ranges into that cache, at
   most 3 requests at once and 8 MB per shown era: first the start and end archives of the era buttons next
-  to the shown era (areas before lines) with their tiles of the view, then the first 16 KB (header, root,
+  to the shown era (areas before lines) with their tiles of the view, each followed by the glyph PBFs (the
+  text layers shown at the zoom, all range files; they count against the 8 MB), the GeoJSON files and the
+  web fonts of that era's style (`src/style-assets.js` reads them from the built style and `style.css`),
+  then the first 16 KB (header, root,
   metadata) of the archives of every other era button. It pauses on a hidden page and does not run with the
-  data saver on. The palette check of an areas archive reads its metadata after the source is set.
+  data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
+  PBFs of the page and the old-water file go through an in-memory cache (`src/request-cache.js`, the map's
+  `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page.
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
   border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn

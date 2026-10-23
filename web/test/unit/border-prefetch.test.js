@@ -200,3 +200,45 @@ describe('raw prefetch', () => {
     expect(prefetch.bytes).toBeGreaterThan(0);
   });
 });
+
+describe('other loads in the chain (glyphs, web fonts)', () => {
+  it('a task runs in a place of the chain and its bytes count against the cap', async () => {
+    const calls = [];
+    const prefetch = createPrefetcher(createRangeCache(), { maxBytes: 250 });
+    expect(await prefetch.task(() => false, async () => { calls.push('a'); return 200; })).toBe(true);
+    expect(prefetch.bytes).toBe(200);
+    expect(await prefetch.task(() => false, async () => { calls.push('b'); return 100; })).toBe(true); // 200 < 250: admitted
+    expect(await prefetch.task(() => false, async () => { calls.push('c'); return 1; })).toBe(false); // 300: the cap
+    expect(prefetch.stopped).toBe(true);
+    expect(calls).toEqual(['a', 'b']);
+  });
+
+  it('a task that is done costs nothing; tasks and ranges share the places, first in first out', async () => {
+    const slow = slowSource();
+    const prefetch = createPrefetcher(createRangeCache(), { inner: () => slow.source, limit: 1 });
+    const order = [];
+    expect(await prefetch.task(() => true, async () => { order.push('done'); return 5; })).toBe(true);
+    const r = prefetch.range('http://x/a.pmtiles', 0, 10).then(() => order.push('range'));
+    const t = prefetch.task(() => false, async () => { order.push('task'); return 5; });
+    for (let i = 0; i < 4; i++) {
+      await flush();
+      slow.release();
+    }
+    await Promise.all([r, t]);
+    expect(order).toEqual(['range', 'task']);
+    expect(slow.most).toBe(1);
+  });
+
+  it('a task does not run when the chain is no longer live; a failed task stops the chain', async () => {
+    let live = false;
+    const run = vi.fn(async () => 1);
+    const prefetch = createPrefetcher(createRangeCache(), { live: async () => live });
+    expect(await prefetch.task(() => false, run)).toBe(false);
+    expect(run).not.toHaveBeenCalled();
+    live = true;
+    const other = createPrefetcher(createRangeCache(), { live: async () => live });
+    expect(await other.task(() => false, async () => { throw new Error('down'); })).toBe(false);
+    expect(await other.task(() => false, run)).toBe(false);
+    expect(run).not.toHaveBeenCalled();
+  });
+});

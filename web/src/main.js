@@ -13,7 +13,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { PMTiles, Protocol } from 'pmtiles';
 import { createRangeCache } from './archive-cache.js';
 import { ENTRY_BYTES, createPrefetcher, viewTileZoom, viewTiles } from './border-prefetch.js';
-import { baseStyle, fallbackStyle } from './basemap.js';
+import { baseStyle, fallbackStyle, localGlyphsUrl } from './basemap.js';
 import { BORDER_ROLES, canonicalId, isBorderSource, keepBorders, slotsOf } from './border-swap.js';
 import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
@@ -23,7 +23,7 @@ import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.j
 import { nameHoverText } from './era-styles/countries.js';
 import { EMPTY_TILES, borderSource } from './era-styles/build.js';
 import { paletteHash } from './era-styles/identity.js';
-import { ERA_DEFS, eraArchiveFor, eraHasAreas } from './era-styles/index.js';
+import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
 import { ERAS, eraFor, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
@@ -34,6 +34,8 @@ import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SO
 import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
+import { CACHE_PROTOCOL, createRequestCache } from './request-cache.js';
+import { cssRules, eraFontFaces, glyphUrls, styleDataUrls } from './style-assets.js';
 import { eraPresets } from './timescale.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
@@ -51,6 +53,11 @@ maplibregl.addProtocol('pmtiles', protocol.tile);
 maplibregl.addProtocol(RELIEF_PROTOCOL, createReliefProtocol());
 // An empty border source (EMPTY_TILES) gets empty tiles: zero bytes are a valid vector tile with no layers.
 maplibregl.addProtocol('histmap-empty', async () => ({ data: new ArrayBuffer(0) }));
+/** The glyphs URL of the era styles (basemap.js). */
+const GLYPHS = localGlyphsUrl(document.baseURI);
+// The glyph PBFs and the old water load once a page (request-cache.js); the prefetch of the next eras fills it.
+const requestCache = createRequestCache({ glyphBase: GLYPHS.slice(0, GLYPHS.indexOf('{fontstack}')) });
+maplibregl.addProtocol(CACHE_PROTOCOL, requestCache.protocol);
 
 /** The layers that give a hover text, top first: the markers, then the map names of the era styles (the
  *  names only in the today era). */
@@ -132,6 +139,7 @@ async function start() {
     zoom: state.z,
     fadeDuration: 150, // labels fade in faster after a style change (default 300 ms)
     attributionControl: { compact: true },
+    transformRequest: requestCache.transform,
   });
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
   // The era images are in the cache before each era style is set (composeStyle). MapLibre 6 does not
@@ -244,6 +252,7 @@ async function start() {
       era && hasImages(era) ? preloadEraImages(era, devicePixelRatio) : null,
       globe.url ? ensureArchive(globe.url).then(() => true, () => false) : null,
     ]);
+    requestCache.keepSources(styleDataUrls(style)); // why: the old water loads once a page, not at each era change
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       if (!markers) throw new Error('marker archive');
@@ -306,9 +315,26 @@ async function start() {
     const out = eraHasAreas(preset.to) ? [[end, 'areas'], [end, 'lines']] : [[end, 'lines']];
     return start === null ? out : [...out, [start, 'lines']];
   }
+  /** Queues in `chain` the files of the era style of `year` that are not in their caches yet: the glyph PBFs of its
+   *  text layers shown at `zoom` and its GeoJSON files (request-cache.js), then the web fonts of its era look
+   *  (style.css). Their promises go into `loads`. */
+  function queueStyleFiles(chain, year, zoom, loads) {
+    const style = eraStyleFor(year, { glyphs: GLYPHS, dataBase: dataUrl('') });
+    const files = styleDataUrls(style);
+    requestCache.keepSources(files);
+    for (const url of [...glyphUrls(style, zoom), ...files]) {
+      loads.push(chain.task(() => requestCache.has(url), () => requestCache.prefetch(url)));
+    }
+    const root = getComputedStyle(document.documentElement);
+    for (const font of eraFontFaces(eraFor(year), cssRules(document.styleSheets), (name) => root.getPropertyValue(name))) {
+      // why: the font file size is not known here; a few small woff2 files, so they count 0 bytes
+      loads.push(chain.task(() => document.fonts.check(font), async () => (await document.fonts.load(font), 0)));
+    }
+  }
   /** In idle time, load into the range cache (raw, at most 3 requests at once, at most 8 MB; border-prefetch.js):
    *  first the archives of the era buttons next to `era` (start and end snapshots) with their tiles of the view
-   *  as it is now, then, in the next idle time, the entry (header, root, metadata) of the archives of every
+   *  as it is now, each followed by the glyphs, GeoJSON files and web fonts of its era style (queueStyleFiles;
+   *  the glyphs count against the 8 MB too), then, in the next idle time, the entry (header, root, metadata) of the archives of every
    *  other era button. So a click on a button finds them. Called once the borders of `era` show
    *  (syncBorders): a failing border load prefetches nothing (each request would fail and log an error too).
    *  It pauses while the page is hidden; not with the data saver on. */
@@ -345,6 +371,7 @@ async function start() {
             const view = viewTiles(bounds, viewTileZoom(zoom, h.maxZoom, BORDER_TILE_SIZE, h.minZoom));
             loads.push((await chain.tiles(archive, url, view)).done);
           }
+          queueStyleFiles(chain, preset.to, zoom, loads);
         }
         await Promise.all(loads);
         if (chain.stopped || !(await live())) return;

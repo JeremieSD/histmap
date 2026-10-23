@@ -48,8 +48,8 @@ export function viewTiles([west, south, east, north], z) {
 }
 
 /**
- * A prefetch chain into the range cache `cache`: at most `limit` requests at once, at most `maxBytes` in
- * all. It stops for good at the byte cap, at a failed request, or when `live()` (awaited before each
+ * A prefetch chain into the range cache `cache` (and other loads: `task`): at most `limit` requests at once, at
+ * most `maxBytes` in all. It stops for good at the byte cap, at a failed request, or when `live()` (awaited before each
  * request) gives false. `inner(url)` gives the source that fetches.
  */
 export function createPrefetcher(cache, {
@@ -101,6 +101,33 @@ export function createPrefetcher(cache, {
     }
   }
 
+  /** Runs a load outside the range cache (a glyph PBF, a web font) in the chain: in a place, after the live check.
+   *  `done()` true (it is in its cache or loads now) costs nothing. `run()` resolves with the bytes it loaded, which
+   *  count against the cap once it is in. why: their size is known only then; with at most `limit` in flight the
+   *  chain goes over the cap by at most those few files. False as for `range`. */
+  async function task(done, run) {
+    if (stopped || dead) return false;
+    if (done()) return true;
+    if (bytes >= maxBytes) {
+      stopped = true;
+      return false;
+    }
+    await place();
+    try {
+      if (dead || !(await live())) {
+        dead = true;
+        return false;
+      }
+      bytes += (await run()) || 0;
+      return true;
+    } catch {
+      stopped = true; // why: as for a range, a failed load ends the head start
+      return false;
+    } finally {
+      free();
+    }
+  }
+
   /** Loads the raw bytes of the tiles `list` ([z, x, y]) of the open pmtiles `archive` at `url`: each tile is
    *  looked up in the directories (a leaf directory loads through the chain first) and its byte range loads.
    *  Nothing is decompressed but directories. Resolves once every range waits in the chain (after the ones
@@ -127,6 +154,7 @@ export function createPrefetcher(cache, {
 
   return {
     range,
+    task,
     tiles,
     /** The bytes this chain has asked for. */
     get bytes() {

@@ -2,10 +2,11 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PbfReader } from 'pbf';
 import { describe, expect, it } from 'vitest';
+// why: the ranges that the prefetch loads (style-assets.js) are the range files here
+import { GLYPH_RANGES as RANGES } from '../../src/style-assets.js';
 
 const FONTS = join(import.meta.dirname, '../../public/fonts');
 const SAMPLE_BORDERS = join(import.meta.dirname, '../../public/sample/borders');
-const RANGES = ['0-255', '256-511', '512-767', '768-1023', '7680-7935', '8192-8447'];
 const REFERENCE = join(import.meta.dirname, '../fixtures/ofm-noto-sans-italic-0-255.pbf');
 const FONTSTACKS = [
   'EB Garamond Regular',
@@ -57,6 +58,9 @@ describe('glyph PBFs', () => {
         expect([...pbf.glyphs.keys()].filter((id) => !inRange(id, range)), `${stack} ${range}`).toEqual([]);
       }
       expect(decode(join(FONTS, stack, '0-255.pbf')).glyphs.size, stack).toBeGreaterThanOrEqual(180);
+      // why: the prefetch asks for each range of GLYPH_RANGES, so no more and no fewer files
+      const files = readdirSync(join(FONTS, stack)).filter((f) => f.endsWith('.pbf')).map((f) => f.slice(0, -4));
+      expect(files.sort(), stack).toEqual([...RANGES].sort());
     }
   });
 
