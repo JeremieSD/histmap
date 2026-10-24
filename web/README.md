@@ -70,8 +70,8 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
   range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
   draws those letters itself, as after a failed request.
-- Speed (Plan K, accepted 2026-10-23; budget 1.25 x the today numbers): NET20 first visits of Mappa
-  (220-239 ms), Imperial, Pictorial and today are in the budget of 231 ms; Ptolemaic (287) and Blaeu (256)
+- Speed (Plan K, accepted 2026-10-23; budget 1.25 x the today numbers): NET20 first visits of
+  Imperial, Pictorial and today are in the budget of 231 ms; Mappa (227, 220-239 over runs) is at the limit; Ptolemaic (287) and Blaeu (256)
   are over. CPU 1x first visits of Mappa, Blaeu and Imperial take 216-253 ms (budget 208); CPU 4x first
   visits of Ptolemaic (788), Mappa (557-628) and Blaeu (580-642) are over 556. NET20 cold load into Blaeu
   1518 ms (budget 1500, Plan I max 1569). All revisits, the year change (120 ms), drag (144 fps) and the

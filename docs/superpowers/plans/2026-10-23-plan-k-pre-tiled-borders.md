@@ -219,7 +219,7 @@ Tests: e2e — after an era shows, the neighbour era's glyph PBFs and font files
 Final numbers after Task 8 (`.superpowers/sdd/2026-10-23-plan-k-pre-tiled-borders/task-8-report.md`; content
 ready, median of 3). The user accepted them on 2026-10-23 with the cells below over the budget.
 
-- NET20 first visits: Mappa 220-239 ms, Imperial, Pictorial and today in the budget of 231 ms; Ptolemaic 287
+- NET20 first visits: Imperial, Pictorial and today in the budget of 231 ms; Mappa 227 (220-239 over runs) at the limit; Ptolemaic 287
   and Blaeu 256 ms over it.
 - CPU 1x first visits: Mappa, Blaeu and Imperial 216-253 ms (budget 208); the others in the budget.
 - CPU 4x first visits: Ptolemaic 788, Mappa 557-628 and Blaeu 580-642 ms (budget 556); the others in the budget.
