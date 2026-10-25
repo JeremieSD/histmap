@@ -1,7 +1,7 @@
 // An in-memory cache of files that MapLibre loads again at each era change (Plan K task 8): the glyph PBFs of the
 // page (public/fonts) and the GeoJSON files of the era styles (the old water). The styles keep their URLs; the
 // map's transformRequest sends these requests through the cache protocol, which loads each file once a page and
-// gives later requests the kept bytes. The prefetch of the next eras (main.js) fills it in idle time.
+// gives later requests the kept bytes. The prefetch of the other eras (main.js) fills it in idle time.
 
 export const CACHE_PROTOCOL = 'histmap-cache';
 const PREFIX = `${CACHE_PROTOCOL}://`;

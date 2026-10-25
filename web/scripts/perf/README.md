@@ -54,7 +54,7 @@ Settings in the environment:
 - `NET=20`: 20 Mbit/s down, 5 Mbit/s up, 40 ms latency (Chrome network emulation).
 - `TAG=<text>`: an extra part in the result file name.
 - `PERF_RESULTS=<folder>`: where the JSON files go (default `perf-out/results/`).
-- `era.mjs`: `PAUSE=<ms>` waits before each click (the prefetch of the next eras runs in that time);
+- `era.mjs`: `PAUSE=<ms>` waits before each click (the prefetch of the other eras runs in that time);
   `PROFILE=1` adds a CPU profile of two first visits and of the year change; `HASH=#y=...` starts in an era;
   `DPR=2` sets the device pixel ratio.
 - `load.mjs`: `HASH=#y=1500,1650` loads into an era.

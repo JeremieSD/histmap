@@ -103,6 +103,12 @@ test('each era shortcut sets its era style', async ({ page }) => {
   }
 });
 
+test('the tiles are parsed on several workers (half the logical processors, at most 4)', async ({ page }) => {
+  await open(page);
+  const { workers, cores } = await page.evaluate(() => ({ workers: window.histmap.workers, cores: navigator.hardwareConcurrency }));
+  expect(workers).toBe(Math.max(1, Math.min(4, Math.floor(cores / 2))));
+});
+
 test('the hash range picks the border snapshots', async ({ page }) => {
   await open(page, '#y=1600,1790');
   await expect.poll(() => borders(page)).toEqual({ start: 1500, end: 1783 });
@@ -718,20 +724,46 @@ test('the prefetch loads the start and end archives of the next buttons, areas f
   expect(first('1900.areas.pmtiles')).toBeLessThan(first('1900.lines.pmtiles'));
 });
 
-test('in idle time the entry of the archives of every other era button loads: its first 16 KB only', async ({ page }) => {
+test('in idle time, after the next buttons, every other era button loads: all entries first, then the tiles of the view', async ({ page }) => {
   const asked = archiveRequests(page);
   // Antiquity in the 1500 snapshot; its next button (Middle Ages) is 1500 too. The other buttons: Early
   // modern (1500, 1783), 19th c. (1783), 20th c. and Today (1900).
   await open(page, '#y=-500,400');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
-  for (const file of ['1783.lines', '1783.areas', '1900.lines', '1900.areas']) {
-    await expect.poll(() => rangesOf(asked, `${file}.pmtiles`), { timeout: 10000 }).toContain('bytes=0-16383');
-  }
+  const files = ['1783.lines', '1783.areas', '1900.lines', '1900.areas'];
+  const tilesOf = (file) => rangesOf(asked, `${file}.pmtiles`).filter((r) => r !== 'bytes=0-16383');
+  for (const file of files) await expect.poll(() => tilesOf(file).length, { timeout: 15000 }).toBeGreaterThan(0);
+  // The entry (header, root, metadata) of every other archive comes before the tiles of any of them.
+  const index = (file, entry) => asked.findIndex((a) => a.startsWith(`${file}.pmtiles `) && (a.endsWith(' bytes=0-16383') === entry));
+  expect(Math.max(...files.map((f) => index(f, true)))).toBeLessThan(Math.min(...files.map((f) => index(f, false))));
+});
+
+test('in idle time the drawings of the other eras are made; a click into a far era then makes none', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.svgRasters = 0; // the drawings are SVG images made into bitmaps (drawings/index.js rasterise)
+    const decode = HTMLImageElement.prototype.decode;
+    HTMLImageElement.prototype.decode = function () {
+      if (this.src.startsWith('data:image/svg+xml')) window.svgRasters++;
+      return decode.call(this);
+    };
+  });
+  await open(page); // Today: its next era is Pictorial; Antiquity (Ptolemaic) is the farthest
+  await expect.poll(() => borders(page)).not.toBeNull();
   await idle(page);
-  await page.waitForTimeout(500);
-  for (const file of ['1783.lines', '1783.areas', '1900.lines', '1900.areas']) {
-    expect(rangesOf(asked, `${file}.pmtiles`)).toEqual(['bytes=0-16383']); // no tiles
-  }
+  // Until no drawing is made for 2 s.
+  let last = -1;
+  await expect.poll(async () => {
+    const n = await page.evaluate(() => window.svgRasters);
+    const done = n > 0 && n === last;
+    last = n;
+    return done;
+  }, { intervals: [2000], timeout: 60000 }).toBe(true);
+  const before = await page.evaluate(() => window.svgRasters);
+  await page.locator('#eras button', { hasText: 'Antiquity' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('ptolemaic');
+  await expect.poll(() => borders(page), { timeout: 10000 }).not.toBeNull();
+  await idle(page);
+  expect(await page.evaluate(() => window.svgRasters)).toBe(before);
 });
 
 /** The glyph PBFs, web font files and old-water files that the page requests, as decoded paths. */

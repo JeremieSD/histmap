@@ -59,6 +59,7 @@ Moving only the parse into the worker (a URL in `setData`) removes cause 2 but n
 ## 6. Left to the builder
 
 - The tiling tool and its settings (tippecanoe in WSL, or a Node step with geojson-vt + vt-pbf + a PMTiles writer), provided that section 4 holds: no simplification beyond what geojson-vt does now at `maxzoom` 8 (tolerance 3 at 4096 extent, buffer 64), no feature dropping, label points not copied.
+  (2026-10-25: the tile buffer is now 16 px, not 128 px; the tolerance is the same. See `web/scripts/borders/README.md` and `docs/perf/2026-10-25-workers-buffer.md`.)
 - How the app changes the archive of a source (a new source per year, `setUrl`, or `setTiles` with the `pmtiles://` URL), and how it keeps the start/end/areas sources apart when start and end are the same year.
 - Whether the start lines, the end lines and the areas use one archive with two source layers through two sources, or other splits.
 - The run time of the full tiling (264 snapshots) and where it runs (WSL if needed).

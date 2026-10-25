@@ -9,6 +9,7 @@ The scripts that make these measurements are in `web/scripts/perf/` (README ther
 | `plan-g.md` | G (2026-10-20) | Border snapshots split into lines and areas, era buttons apply at once, drag filter throttled |
 | `plan-h.md` | H (2026-10-22) | The today era as a strategy map (fills, terrain, provinces) |
 | `plan-k.md` | K (2026-10-23) | Pre-tiled borders (PMTiles), no-blink swap, range cache, prefetch of the next eras |
+| `2026-10-25-workers-buffer.md` | after K (2026-10-25) | 4 MapLibre workers, a 16 px tile buffer, prefetch of all eras |
 
 Plan I (the older eras as strategy maps) has its numbers in brackets in the Plan K tables.
 

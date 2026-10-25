@@ -33,6 +33,9 @@ Upload `dist/` to the static host. The tile host must allow range requests and C
 
 MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
 (`src/main.js` imports it with `?worker&url` and calls `setWorkerUrl`); do not remove this.
+MapLibre 6 uses one worker (Safari: up to 3), so the tiles of an era change are parsed one after another; the
+app sets half the logical processors, 1 to 4 (`src/workers.js`, `setWorkerCount`). On a 16-thread PC the era
+changes took about half the time with 4 workers (2026-10-25, `docs/perf/2026-10-25-workers-buffer.md`).
 
 ## Base maps and Earth style
 
@@ -64,9 +67,11 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   to the shown era (areas before lines) with their tiles of the view, each followed by the glyph PBFs (the
   text layers shown at the zoom, all range files; they count against the 8 MB), the GeoJSON files and the
   web fonts of that era's style (`src/style-assets.js` reads them from the built style and `style.css`),
-  then the first 16 KB (header, root,
-  metadata) of the archives of every other era button. It pauses on a hidden page and does not run with the
-  data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
+  then the first 16 KB (header, root, metadata) of the archives of every other era button, and after all of
+  them the same tiles of the view and style files for each of those buttons, the nearest era first (about
+  0.1-0.3 MB per button). In idle time the drawings of the other eras are rasterised too, the nearest first.
+  So a click into any era, also a far one such as Antiquity from Today, finds its files. It pauses on a hidden
+  page and does not run with the data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
   PBFs of the page and the old-water file go through an in-memory cache (`src/request-cache.js`, the map's
   `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
   range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
@@ -116,7 +121,7 @@ before it, so build them in this order (details and options in each script's REA
 ```bash
 cd web
 # 1. Borders: the snapshots of all years and their tiles (PMTiles archives with the identity colour;
-#    about 11 minutes for the tiles; scripts/borders/README.md)
+#    about 12 minutes for the tiles; scripts/borders/README.md)
 npm run borders -- --out public/data --cache ../../histmap-borders-cache
 # 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
 npm run cities -- --out public/data

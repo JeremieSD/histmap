@@ -12,6 +12,8 @@ import { PbfReader } from 'pbf'
 import { ROOT_MAX_ZOOM, writePmtiles } from '../../scripts/borders/pmtiles-writer.mjs'
 import { tileBorders, tileCollection, OPTIONS } from '../../scripts/borders/tiles.mjs'
 import { identityColourOf, isPeopleArea, paletteHash } from '../../src/era-styles/identity.js'
+import { ERA_DEFS } from '../../src/era-styles/index.js'
+import { BORDER_LAYERS, buildEraStyle } from '../../src/era-styles/build.js'
 
 function memorySource(bytes, calls = []) {
   return {
@@ -194,6 +196,71 @@ describe('sample archives', () => {
     for (const year of [1500, 1783, 1900]) {
       const meta = await sampleArchive(year).getMetadata()
       expect(meta.palette, 're-tile: npm run borders:tiles -- --out public/sample (and public/data)').toBe(paletteHash())
+    }
+  })
+
+  it('sample tiles keep a buffer of 16 px only: no vertex lies further outside its tile', async () => {
+    for (const part of ['lines', 'areas']) {
+      const bytes = readFileSync(new URL(`../../public/sample/borders/tiles/1783.${part}.pmtiles`, import.meta.url))
+      const reader = new PMTiles(memorySource(new Uint8Array(bytes)))
+      let outside = 0
+      for (let z = 0; z <= 3; z++) {
+        for (let x = 0; x < 2 ** z; x++) {
+          for (let y = 0; y < 2 ** z; y++) {
+            const tile = await reader.getZxy(z, x, y)
+            if (!tile) continue
+            const layer = new VectorTile(new PbfReader(new Uint8Array(tile.data))).layers[part]
+            for (let i = 0; i < layer.length; i++) {
+              for (const ring of layer.feature(i).loadGeometry()) {
+                for (const p of ring) outside = Math.max(outside, -p.x, -p.y, p.x - layer.extent, p.y - layer.extent)
+              }
+            }
+          }
+        }
+      }
+      expect(outside, `${part}: re-tile the sample (npm run borders:tiles -- --out public/sample)`).toBeLessThanOrEqual(256)
+    }
+  })
+})
+
+/** Every number an expression of a paint value can give (the outputs of interpolate, step, case and match). */
+function outputs(v) {
+  if (typeof v === 'number') return [v]
+  const [op, ...a] = v
+  const odd = (list) => list.filter((_, i) => i % 2 === 1)
+  if (op === 'interpolate') return odd(a.slice(2)).flatMap(outputs)
+  if (op === 'step') return [a[1], ...odd(a.slice(2))].flatMap(outputs)
+  if (op === 'case') return [...odd(a), a.at(-1)].flatMap(outputs)
+  if (op === 'match') return [...odd(a.slice(1)), a.at(-1)].flatMap(outputs)
+  throw new Error(`outputs: add the expression ${op}`)
+}
+const most = (v) => (v === undefined ? 0 : Math.max(...outputs(v).map(Math.abs)))
+
+describe('tile buffer', () => {
+  const ctx = { glyphs: 'http://host/fonts/{fontstack}/{range}.pbf', dataBase: 'http://host/data/' }
+  const styles = Object.entries(ERA_DEFS).map(([era, def]) => [era, buildEraStyle(def, ctx)])
+  const onBorders = (l) => l.source in BORDER_LAYERS
+
+  it('is at least twice the reach of the widest line drawn from a border source, in every era', () => {
+    let widest = 0
+    for (const [, style] of styles) {
+      for (const l of style.layers.filter((x) => onBorders(x) && x.type === 'line')) {
+        const p = l.paint ?? {}
+        const width = p['line-width'] === undefined ? 1 : most(p['line-width'])
+        const gap = most(p['line-gap-width'])
+        widest = Math.max(widest, most(p['line-offset']) + most(p['line-blur']) + (gap ? gap / 2 + width : width / 2))
+      }
+    }
+    expect(widest).toBeGreaterThan(0)
+    // why: a line runs on past the tile edge by the buffer, so its joins and blur inside the tile are whole
+    // (the border sources have MapLibre's tile size of 512 px)
+    expect(OPTIONS.buffer * (512 / OPTIONS.extent)).toBeGreaterThanOrEqual(2 * widest)
+  })
+
+  it('a label on a border source sits at a point (a label along a line needs the line past the tile edge)', () => {
+    for (const [era, style] of styles) {
+      const along = style.layers.filter((l) => onBorders(l) && l.type === 'symbol' && (l.layout?.['symbol-placement'] ?? 'point') !== 'point')
+      expect(along.map((l) => l.id), era).toEqual([])
     }
   })
 })

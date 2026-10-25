@@ -1,6 +1,6 @@
 // The files that an era style needs besides its tiles (Plan K task 8): the glyph PBFs of its fontstacks, the web
 // fonts of its era look (style.css) and the GeoJSON files of its sources. All are read from the built style and the
-// style sheets, so that the prefetch of the next eras (main.js) needs no list of its own.
+// style sheets, so that the prefetch of the other eras (main.js) needs no list of its own.
 
 /** The glyph range files in public/fonts, range 0-255 first, then in the order of how often the older eras asked
  *  for them (Plan K task 7 probe: Mappa 6 ranges, Blaeu 5). why: the names use Latin letters with marks and

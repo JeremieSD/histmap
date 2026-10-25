@@ -15,6 +15,16 @@ export function eraFor(year) {
   return ERAS.find((e) => e.until === null || year < e.until).id;
 }
 
+/** The ids of the other eras, the nearest to `id` first (at the same distance, the earlier one first). */
+export function erasByDistance(id) {
+  const i = ERAS.findIndex((e) => e.id === id);
+  if (i < 0) return [];
+  return ERAS.map((e, j) => ({ id: e.id, d: Math.abs(j - i), j }))
+    .filter((e) => e.d > 0)
+    .sort((a, b) => a.d - b.d || a.j - b.j)
+    .map((e) => e.id);
+}
+
 /** The ids of the eras just before and after `id` (those that exist), in that order. */
 export function neighbourEras(id) {
   const i = ERAS.findIndex((e) => e.id === id);

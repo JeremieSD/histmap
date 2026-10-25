@@ -22,7 +22,7 @@ import { EMPTY_TILES, borderSource } from './era-styles/build.js';
 import { paletteHash } from './era-styles/identity.js';
 import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from './era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from './era-styles/today.js';
-import { ERAS, eraFor, neighbourEras } from './eras.js';
+import { ERAS, eraFor, erasByDistance, neighbourEras } from './eras.js';
 import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
@@ -42,8 +42,10 @@ import {
 import { pickWheelItems, wheelLayout } from './wheel.js';
 import { debounce, perFrame, throttle, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
+import { workerCountFor } from './workers.js';
 
 maplibregl.setWorkerUrl(workerUrl);
+maplibregl.setWorkerCount(workerCountFor(navigator.hardwareConcurrency));
 
 const protocol = new Protocol();
 maplibregl.addProtocol('pmtiles', protocol.tile);
@@ -52,7 +54,7 @@ maplibregl.addProtocol(RELIEF_PROTOCOL, createReliefProtocol());
 maplibregl.addProtocol('histmap-empty', async () => ({ data: new ArrayBuffer(0) }));
 /** The glyphs URL of the era styles (basemap.js). */
 const GLYPHS = localGlyphsUrl(document.baseURI);
-// The glyph PBFs and the old water load once a page (request-cache.js); the prefetch of the next eras fills it.
+// The glyph PBFs and the old water load once a page (request-cache.js); the prefetch of the other eras fills it.
 const requestCache = createRequestCache({ glyphBase: GLYPHS.slice(0, GLYPHS.indexOf('{fontstack}')), glyphRanges: GLYPH_RANGES });
 maplibregl.addProtocol(CACHE_PROTOCOL, requestCache.protocol);
 
@@ -155,7 +157,11 @@ async function start() {
   bindHalo(map, document.getElementById('halo'));
   // era: the era of the Earth style (remembered while another globe shows); borders: its snapshot years.
   // borderSource(role) and borderLayer(id): the ids on the map now of a border source and layer (border-swap.js).
-  const debug = { map, state, globes, ready: false, era: null, borders: null, borderSource: null, borderLayer: null };
+  // workers: the number of MapLibre workers (workers.js).
+  const debug = {
+    map, state, globes, ready: false, era: null, borders: null, borderSource: null, borderLayer: null,
+    workers: maplibregl.getWorkerCount(),
+  };
   window.histmap = debug;
 
   // Browsers limit replaceState calls (Safari: 100 in 30 s), so the hash is written at most every 200 ms.
@@ -286,10 +292,12 @@ async function start() {
   let noLabelShown = 0; // how many QIDs the marker labels of the style on the map leave out (states, provinces, languages)
   let statesGeneration = 0;
   let preloadToken = 0;
-  /** Rasterise the images of the eras next to `era` in idle time, one era per idle callback. */
-  function preloadNeighbours(era) {
+  /** Rasterise the images of the other eras in idle time, the nearest first, one era per idle callback. why: a
+   *  click into any era (a far one too, such as Antiquity from Today) then finds its drawings; an era's images
+   *  are about 0.2 megapixels (0.8 MB at pixel ratio 1), and they stay cached as after a visit. */
+  function preloadOtherEras(era) {
     const token = ++preloadToken; // a newer style replaces this chain
-    const queue = neighbourEras(era).filter(hasImages); // the today era draws no images
+    const queue = erasByDistance(era).filter(hasImages); // the today era draws no images
     const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
     const step = () => {
       if (token !== preloadToken || !queue.length) return;
@@ -303,7 +311,7 @@ async function start() {
   }
 
   let prefetchToken = 0;
-  let prefetchEra = null; // the era whose neighbours prefetch once its borders show; null when started or none
+  let prefetchEra = null; // the era whose prefetch of the other eras starts once its borders show; null when started or none
   /** Resolves when the page is visible. */
   const visible = () => new Promise((r) => {
     if (!document.hidden) r();
@@ -339,11 +347,13 @@ async function start() {
   /** In idle time, load into the range cache (raw, at most 3 requests at once, at most 8 MB; border-prefetch.js):
    *  first the archives of the era buttons next to `era` (start and end snapshots) with their tiles of the view
    *  as it is now, each followed by the glyphs, GeoJSON files and web fonts of its era style (queueStyleFiles;
-   *  the glyphs count against the 8 MB too), then, in the next idle time, the entry (header, root, metadata) of the archives of every
-   *  other era button. So a click on a button finds them. Called once the borders of `era` show
+   *  the glyphs count against the 8 MB too); then, in the next idle time, the entry (header, root, metadata) of
+   *  the archives of every other era button, and after all entries the same tiles and files for each of those
+   *  buttons, the nearest era first. So a click on any button finds them (a far era too, such as Antiquity from
+   *  Today; the tiles of a view are about 0.1-0.3 MB per button). Called once the borders of `era` show
    *  (syncBorders): a failing border load prefetches nothing (each request would fail and log an error too).
    *  It pauses while the page is hidden; not with the data saver on. */
-  function prefetchNeighbourBorders(era) {
+  function prefetchOtherEras(era) {
     const token = ++prefetchToken; // a newer style replaces this chain
     if (navigator.connection?.saveData) return;
     const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
@@ -361,36 +371,50 @@ async function start() {
         const bounds = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
         const zoom = map.getZoom();
         const years = await borders.years();
-        const near = neighbourEras(era);
-        const buttons = eraPresets().filter((p) => p.id !== 'all');
-        const seen = new Set(); // archive URLs asked for
-        const loads = [];
-        for (const preset of buttons.filter((p) => near.includes(eraFor(p.to)))) {
+        const tilesQueued = new Set(); // archive URLs whose tiles of the view are queued
+        /** Queues the tiles of the view of the archives of `preset` (each after its entry) and the files of its era
+         *  style into `loads`; false when the chain takes no more. */
+        const queueButton = async (preset, loads) => {
           for (const [year, part] of buttonArchives(years, preset)) {
             const url = await borders.url(year, part);
-            if (seen.has(url)) continue;
-            seen.add(url);
-            if (!(await chain.range(url, 0, ENTRY_BYTES))) return;
+            if (tilesQueued.has(url)) continue;
+            tilesQueued.add(url);
+            if (!(await chain.range(url, 0, ENTRY_BYTES))) return false;
             const archive = protocol.get((await borders.archive(year, part)).slice(PMTILES.length));
             const h = await archive.getHeader();
             const view = viewTiles(bounds, viewTileZoom(zoom, h.maxZoom, BORDER_TILE_SIZE, h.minZoom));
             loads.push((await chain.tiles(archive, url, view)).done);
           }
           queueStyleFiles(chain, preset.to, zoom, loads);
+          return true;
+        };
+        const near = neighbourEras(era);
+        const order = erasByDistance(era);
+        const buttons = eraPresets().filter((p) => p.id !== 'all');
+        const loads = [];
+        for (const preset of buttons.filter((p) => near.includes(eraFor(p.to)))) {
+          if (!(await queueButton(preset, loads))) return;
         }
         await Promise.all(loads);
         if (chain.stopped || !(await live())) return;
         await new Promise((r) => idle(r));
-        const entries = [];
-        for (const preset of buttons) {
+        const others = buttons.filter((p) => !near.includes(eraFor(p.to)))
+          .sort((p, q) => order.indexOf(eraFor(p.to)) - order.indexOf(eraFor(q.to)));
+        // why: the entries of all first, so a click on any button soon finds at least its archive headers
+        const entries = new Set();
+        for (const preset of others) {
           for (const [year, part] of buttonArchives(years, preset)) {
             const url = await borders.url(year, part);
-            if (seen.has(url)) continue;
-            seen.add(url);
-            entries.push(chain.range(url, 0, ENTRY_BYTES));
+            if (!tilesQueued.has(url) && !entries.has(url)) entries.add(url);
           }
         }
-        await Promise.all(entries);
+        await Promise.all([...entries].map((url) => chain.range(url, 0, ENTRY_BYTES)));
+        if (chain.stopped || !(await live())) return;
+        const more = [];
+        for (const preset of others) {
+          if (!(await queueButton(preset, more))) return;
+        }
+        await Promise.all(more);
       } catch {
         // why: a prefetch is only a head start; the era change loads (and reports) what it needs
       }
@@ -405,7 +429,7 @@ async function start() {
     shownEra = era;
     prefetchToken++; // the chain of the old style stops
     prefetchEra = era; // syncBorders starts the new one once these borders show
-    if (era) preloadNeighbours(era);
+    if (era) preloadOtherEras(era);
     else preloadToken++; // no chain continues on a globe without eras
     slots = plan ? plan.slots : slotsOf(style);
     swapMoves = plan ? plan.moves : [];
@@ -737,7 +761,7 @@ async function start() {
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
       if (prefetchEra) {
-        prefetchNeighbourBorders(prefetchEra);
+        prefetchOtherEras(prefetchEra);
         prefetchEra = null;
       }
       if (bordersMessage) {

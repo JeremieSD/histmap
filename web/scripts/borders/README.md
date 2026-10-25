@@ -22,7 +22,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
 Step 1 of the data build order in `../../README.md` (borders with their tiles → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
-`<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 11 minutes for all snapshots) and
+`<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 12 minutes for all snapshots) and
 replaces `<out>/borders/` only when all snapshots and their tiles are written and inside the size budgets
 (each file at most 3 MB as a warning, all files at most 400 MB, all archives at most 1.5 GB); else it stops
 with an error and the old set stays.
@@ -197,17 +197,24 @@ npm run borders:tiles -- --out public/sample   # sample (in git)
 
 Output in `<out>/borders/tiles/`: `<year>.lines.pmtiles` and `<year>.areas.pmtiles` for each year of
 `index.json`, which gets the keys `linesTiles` and `areasTiles` (paths relative to `borders/`). The tiling
-options are fixed (`OPTIONS`: zoom 0-8, buffer 2048, tolerance 6, extent 8192; they equal MapLibre's own
-GeoJSON tiling). Area features get `ic`, the identity colour (lowercase hex, absent for peoples and unclaimed
-land). The areas metadata has `palette`, a hash of the identity palette, which the app compares with its
-own. The root directory holds the tile entries of zooms 0-7 (`ROOT_MAX_ZOOM` in `pmtiles-writer.mjs`), then
-the leaf pointers of zoom 8, so the first 16 KB request of an archive finds every tile up to zoom 7 with no
-leaf directory request (full run: header + root + metadata at most 15,375 bytes of 16,384, in
-`2014.areas.pmtiles`; with zoom 8 too, `1497.areas.pmtiles` would need 41,137). The run writes to `tiles.new/` and replaces `tiles/` only when all archives
-are done and in the size budget (all archives at most 1.5 GB).
+options are fixed (`OPTIONS`: zoom 0-8, buffer 256, tolerance 6, extent 8192). The tolerance equals MapLibre's
+own GeoJSON tiling, so the lines do not change. The buffer is 16 px (MapLibre's GeoJSON sources use 128 px):
+fills are cut at the tile edge, a label comes from the tile of its point, and the widest line drawn from a
+border source (the Blaeu wash: offset 3 + width 6 / 2 + blur 1.5 = 7.5 px) needs less than half of it; the
+unit test 'tile buffer' checks this for every era style. Since 2026-10-25 (it was 2048, MapLibre's 128 px):
+the tiles have about half the vertices and the archives are 35 % smaller, and the screenshots of all eras
+differ only by sub-pixel antialiasing and by a few names that the label placement puts a few pixels away.
+Area features get `ic`, the identity colour (lowercase hex, absent for peoples and unclaimed land). The areas
+metadata has `palette`, a hash of the identity palette, which the app compares with its own. The root
+directory holds the tile entries of zooms 0-7 (`ROOT_MAX_ZOOM` in `pmtiles-writer.mjs`), then the leaf
+pointers of zoom 8, so the first 16 KB request of an archive finds every tile up to zoom 7 with no leaf
+directory request (full run: header + root + metadata at most 14,228 bytes of 16,384, in `2000.areas.pmtiles`).
+The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size budget
+(all archives at most 1.5 GB).
 
-**Full run** (2026-10-23, 264 snapshots, after the root change): 528 archives, 1,400.5 MB (lines 279.2 MB,
-areas 1,121.3 MB; the 264 areas archives have leaf directories), about 11 minutes (676 s). The largest archives are `1492.areas.pmtiles` (8.0 MB) and `1497.areas.pmtiles` (7.9 MB).
+**Full run** (2026-10-25, 264 snapshots, buffer 16 px): 528 archives, 906.0 MB (lines 170.0 MB, areas
+736.0 MB), about 13 minutes while other work ran (766 s; 676 s with the old buffer on a quiet PC). The largest
+archives are `1492.areas.pmtiles` and `1497.areas.pmtiles` (5.1 MB each).
 
 Run it alone after any change to `src/era-styles/identity.js`, `countries.js`, `peoples.js` or
 `colour-repairs.json` (a changed palette makes old archives stale). A border rebuild tiles by itself.

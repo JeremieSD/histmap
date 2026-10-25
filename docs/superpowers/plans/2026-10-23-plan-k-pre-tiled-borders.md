@@ -229,3 +229,6 @@ ready, median of 3). The user accepted them on 2026-10-23 with the cells below o
 - The floor is the worker decode and layout of the new era's tiles: no request is left on the critical path
   of a click into a neighbour era. Ptolemaic is not a neighbour of today, so its view tiles and style files
   still load on the click.
+
+After Plan K (2026-10-25): 4 MapLibre workers, a tile buffer of 16 px (not 128 px) and a prefetch of all era
+buttons took most of these cells into the budget; see `docs/perf/2026-10-25-workers-buffer.md`.
