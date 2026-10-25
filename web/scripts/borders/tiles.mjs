@@ -11,8 +11,9 @@ import { identityColourOf, paletteHash } from '../../src/era-styles/identity.js'
 
 // why: the tolerance equals MapLibre's own GeoJSON tiling (0.375 px at 8192/512), so the lines do not change. The buffer
 // is 32 px, not MapLibre's 128 px: fills are cut at the tile edge and a label comes from the tile of its point, so only
-// lines need it; the widest line on a border source reaches 7.5 px, also on a tile two zooms deeper that MapLibre shows
-// at 1/4 scale while it zooms out (test 'tile buffer'). The smaller buffer cuts the vertices of a tile by about 44 %
+// lines need it; the widest line on a border source reaches 7.5 px and stays whole also on a tile two zooms deeper, which
+// MapLibre shows at 1/4 scale while it zooms out (it shows loaded tiles up to three zooms deeper; test 'tile buffer').
+// The smaller buffer cuts the vertices of a tile by about 44 %
 export const OPTIONS = { maxZoom: 8, indexMaxZoom: 8, indexMaxPoints: 0, buffer: 512, tolerance: 6, extent: 8192 }
 const MAX_TOTAL_BYTES = 1.5e9
 

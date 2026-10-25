@@ -101,7 +101,7 @@ export function createPrefetcher(cache, {
     }
   }
 
-  /** Runs a load outside the range cache (a glyph PBF, a web font) in the chain: in a place, after the live check.
+  /** Runs a load outside the range cache (a glyph PBF or a GeoJSON file) in the chain: in a place, after the live check.
    *  `done()` true (it is in its cache or loads now) costs nothing. `run()` resolves with the bytes it loaded, which
    *  count against the cap once it is in. why: their size is known only then. The cap is checked again when the
    *  task gets its place, so only the at most `limit` tasks in flight can take the chain over the cap; queued

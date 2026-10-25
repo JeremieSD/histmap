@@ -201,7 +201,7 @@ describe('raw prefetch', () => {
   });
 });
 
-describe('other loads in the chain (glyphs, web fonts)', () => {
+describe('other loads in the chain (glyphs, GeoJSON files)', () => {
   it('a task runs in a place of the chain and its bytes count against the cap', async () => {
     const calls = [];
     const prefetch = createPrefetcher(createRangeCache(), { maxBytes: 250 });

@@ -253,8 +253,8 @@ describe('tile buffer', () => {
     }
     expect(widest).toBeGreaterThan(0)
     // why: a line runs on past the tile edge by the buffer, so its joins and blur inside the tile are whole; while
-    // MapLibre zooms out it shows loaded tiles up to two zooms deeper at 1/4 scale (the border sources have
-    // MapLibre's tile size of 512 px)
+    // MapLibre zooms out it shows loaded tiles up to three zooms deeper, and up to two zooms deeper (1/4 scale) the
+    // line stays whole (the border sources have MapLibre's tile size of 512 px)
     expect((OPTIONS.buffer * (512 / OPTIONS.extent)) / 4).toBeGreaterThanOrEqual(widest)
   })
 

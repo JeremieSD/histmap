@@ -78,12 +78,14 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
   range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
   draws those letters itself, as after a failed request.
-- Speed (2026-10-25, after Plan K: 4 workers, 16 px tile buffer, prefetch of all eras; budget 1.25 x the
+- Speed (2026-10-25, after Plan K: 4 workers, 32 px tile buffer, prefetch of all eras; budget 1.25 x the
   today numbers; `npm run perf`, `docs/perf/2026-10-25-workers-buffer.md`): every era change at CPU 1x
-  (first visits 72-174 ms, budget 208) and at NET20 (68-176 ms, budget 231) is in the budget, also the
-  revisits, the year change (61 ms, budget 150), the NET20 cold load (at most 1427 ms, budget 1500), drag
-  (144 fps) and the blank check (0 frames). Over: the CPU 4x first visits of Ptolemaic (562), Mappa (564) and
-  Blaeu (581), budget 556; at 4x the rest of an era change is main-thread work (style, labels, drawing).
+  (first visits 72-164 ms, budget 208) and at NET20 (73-171 ms, budget 231) is in the budget, also the
+  revisits, the year change (62 ms, budget 150), the NET20 cold load (at most 1432 ms, budget 1500), drag
+  (144 fps) and the blank check (0 frames). Two cells can be over: the first Antiquity visit at NET20 (238 ms)
+  when the click comes before the idle prefetch of that far era is done (about 1 s after the page shows; else
+  about 175 ms), and the CPU 4x first visit of Blaeu (577, budget 556), where the rest of an era change is
+  main-thread work (style, labels, drawing). The idle prefetch loads about 1.2-1.4 MB after the page shows.
   (Plan K alone, accepted 2026-10-23, had NET20 first visits up to 287 ms and 1x up to 253 ms.)
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
