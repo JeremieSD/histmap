@@ -104,9 +104,19 @@ test('each era shortcut sets its era style', async ({ page }) => {
 });
 
 test('the tiles are parsed on several workers (half the logical processors, at most 4)', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.workersMade = 0; // the workers MapLibre makes (only MapLibre makes workers in this app)
+    const Made = window.Worker;
+    window.Worker = class extends Made {
+      constructor(...args) {
+        super(...args);
+        window.workersMade++;
+      }
+    };
+  });
   await open(page);
-  const { workers, cores } = await page.evaluate(() => ({ workers: window.histmap.workers, cores: navigator.hardwareConcurrency }));
-  expect(workers).toBe(Math.max(1, Math.min(4, Math.floor(cores / 2))));
+  const { made, cores } = await page.evaluate(() => ({ made: window.workersMade, cores: navigator.hardwareConcurrency }));
+  expect(made).toBe(Math.max(1, Math.min(4, Math.floor(cores / 2))));
 });
 
 test('the hash range picks the border snapshots', async ({ page }) => {
@@ -736,6 +746,9 @@ test('in idle time, after the next buttons, every other era button loads: all en
   // The entry (header, root, metadata) of every other archive comes before the tiles of any of them.
   const index = (file, entry) => asked.findIndex((a) => a.startsWith(`${file}.pmtiles `) && (a.endsWith(' bytes=0-16383') === entry));
   expect(Math.max(...files.map((f) => index(f, true)))).toBeLessThan(Math.min(...files.map((f) => index(f, false))));
+  // The nearest era first: Early modern and 19th c. (1783) before 20th c. and Today (1900).
+  const firstTile = (year) => Math.min(index(`${year}.lines`, false), index(`${year}.areas`, false));
+  expect(firstTile(1783)).toBeLessThan(firstTile(1900));
 });
 
 test('in idle time the drawings of the other eras are made; a click into a far era then makes none', async ({ page }) => {

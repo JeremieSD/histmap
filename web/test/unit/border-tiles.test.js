@@ -114,7 +114,7 @@ describe('writePmtiles', () => {
 })
 
 describe('tileCollection', () => {
-  it("matches MapLibre's GeoJSON tiling", () => {
+  it('equals geojson-vt (the tiler of MapLibre) with OPTIONS', () => {
     const collection = JSON.parse(readFileSync(new URL('../../public/sample/borders/1500.lines.json', import.meta.url), 'utf8'))
     const tiles = tileCollection(collection, 'lines')
     const mine = tiles.find((t) => t.z === 3 && t.x === 4 && t.y === 2)
@@ -199,7 +199,7 @@ describe('sample archives', () => {
     }
   })
 
-  it('sample tiles keep a buffer of 16 px only: no vertex lies further outside its tile', async () => {
+  it('sample tiles are cut with the buffer of OPTIONS: no vertex lies further outside its tile', async () => {
     for (const part of ['lines', 'areas']) {
       const bytes = readFileSync(new URL(`../../public/sample/borders/tiles/1783.${part}.pmtiles`, import.meta.url))
       const reader = new PMTiles(memorySource(new Uint8Array(bytes)))
@@ -218,7 +218,7 @@ describe('sample archives', () => {
           }
         }
       }
-      expect(outside, `${part}: re-tile the sample (npm run borders:tiles -- --out public/sample)`).toBeLessThanOrEqual(256)
+      expect(outside, `${part}: re-tile the sample (npm run borders:tiles -- --out public/sample)`).toBe(OPTIONS.buffer)
     }
   })
 })
@@ -241,7 +241,7 @@ describe('tile buffer', () => {
   const styles = Object.entries(ERA_DEFS).map(([era, def]) => [era, buildEraStyle(def, ctx)])
   const onBorders = (l) => l.source in BORDER_LAYERS
 
-  it('is at least twice the reach of the widest line drawn from a border source, in every era', () => {
+  it('covers the widest line drawn from a border source, in every era, also on a tile shown at 1/4 scale', () => {
     let widest = 0
     for (const [, style] of styles) {
       for (const l of style.layers.filter((x) => onBorders(x) && x.type === 'line')) {
@@ -252,9 +252,10 @@ describe('tile buffer', () => {
       }
     }
     expect(widest).toBeGreaterThan(0)
-    // why: a line runs on past the tile edge by the buffer, so its joins and blur inside the tile are whole
-    // (the border sources have MapLibre's tile size of 512 px)
-    expect(OPTIONS.buffer * (512 / OPTIONS.extent)).toBeGreaterThanOrEqual(2 * widest)
+    // why: a line runs on past the tile edge by the buffer, so its joins and blur inside the tile are whole; while
+    // MapLibre zooms out it shows loaded tiles up to two zooms deeper at 1/4 scale (the border sources have
+    // MapLibre's tile size of 512 px)
+    expect((OPTIONS.buffer * (512 / OPTIONS.extent)) / 4).toBeGreaterThanOrEqual(widest)
   })
 
   it('a label on a border source sits at a point (a label along a line needs the line past the tile edge)', () => {

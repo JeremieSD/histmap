@@ -73,6 +73,33 @@ Cold load to ready (load.mjs, 3 runs; base/A and new/B):
 
 The 4 workers cost 25-39 ms of the cold load at 1x; the smaller tiles gain more than that at NET20.
 
+## Final state: all three changes (`npm run perf`, 3 runs per step)
+
+The standard batch on commit 308b066 (the perf build was made from the same files just before the commit, so
+it is named 4a1d739-dirty), results in `web/perf-out/results/final-workers-buffer16/`. Bold is over the budget.
+
+| era button | 1x first / revisit | CPU 4x first / revisit | NET20 first / revisit |
+|---|---|---|---|
+| budget | 208 / 221 | 556 / 524 | 231 / 223 |
+| Antiquity (Ptolemaic) | 159 / 60 | **562** / 267 | 176 / 61 |
+| Middle Ages (Mappa) | 129 / 85 | **564** / 299 | 147 / 84 |
+| Early modern (Blaeu) | 174 / 93 | **581** / 430 | 170 / 85 |
+| 19th c. (Imperial) | 123 / 95 | 455 / 394 | 125 / 92 |
+| 20th c. (Pictorial) | 83 / 77 | 355 / 312 | 87 / 72 |
+| Today | 72 / 64 | 307 / 281 | 68 / 63 |
+
+- Year change Early modern 1600 -> 1650: 61 ms at 1x (budget 150), 281 at 4x, 220 at NET20. Today 2010 -> 2024:
+  58 / 166 / 52.
+- Cold load to ready, NET20 median (max): Ptolemaic 1296 (1322), Mappa 1366 (1389), Blaeu 1319 (1363), Imperial
+  1348 (1353), Pictorial 1368 (1427), Today 1310 (1323); budget 1500. At 1x: 798-1073.
+- Drag: 144 fps at 1x in all eras (budget 120); 120-134 at 4x.
+- Blank frames: 0 in all three changes, at 1x and NET20.
+
+Against Plan K (Task 8): the first Antiquity visit from Today at NET20 fell from 287 to 176 ms (the prefetch of
+all eras) and at 4x from 788 to 562 ms (the drawings rasterised in idle time); 1x first visits fell from up to
+253 to at most 174 ms. Only three 4x first visits stay over, by 6-25 ms; at 4x the rest of an era change is
+main-thread work (the style change, label placement and drawing), which the workers and the buffer do not touch.
+
 ## Look of the 16 px buffer
 
 18 views (6 eras, each as the whole globe, Europe at zoom 3 and the Low Countries at zoom 5), tile set A, B and A

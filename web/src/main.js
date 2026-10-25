@@ -32,7 +32,7 @@ import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
 import { CACHE_PROTOCOL, createRequestCache } from './request-cache.js';
-import { GLYPH_RANGES, cssRules, eraFontFaces, glyphUrls, styleDataUrls } from './style-assets.js';
+import { GLYPH_RANGES, glyphUrls, styleDataUrls } from './style-assets.js';
 import { eraPresets } from './timescale.js';
 import {
   bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
@@ -157,11 +157,7 @@ async function start() {
   bindHalo(map, document.getElementById('halo'));
   // era: the era of the Earth style (remembered while another globe shows); borders: its snapshot years.
   // borderSource(role) and borderLayer(id): the ids on the map now of a border source and layer (border-swap.js).
-  // workers: the number of MapLibre workers (workers.js).
-  const debug = {
-    map, state, globes, ready: false, era: null, borders: null, borderSource: null, borderLayer: null,
-    workers: maplibregl.getWorkerCount(),
-  };
+  const debug = { map, state, globes, ready: false, era: null, borders: null, borderSource: null, borderLayer: null };
   window.histmap = debug;
 
   // Browsers limit replaceState calls (Safari: 100 in 30 s), so the hash is written at most every 200 ms.
@@ -293,11 +289,13 @@ async function start() {
   let statesGeneration = 0;
   let preloadToken = 0;
   /** Rasterise the images of the other eras in idle time, the nearest first, one era per idle callback. why: a
-   *  click into any era (a far one too, such as Antiquity from Today) then finds its drawings; an era's images
-   *  are about 0.2 megapixels (0.8 MB at pixel ratio 1), and they stay cached as after a visit. */
+   *  click into any era (a far one too, such as Antiquity from Today) then finds its drawings. An era's images are
+   *  about 0.1-0.2 megapixels (about 0.5 MB at pixel ratio 1, 2 MB at 2) and stay cached as after a visit; with
+   *  the data saver on or above pixel ratio 2, only the eras next to `era` (less memory and work). */
   function preloadOtherEras(era) {
     const token = ++preloadToken; // a newer style replaces this chain
-    const queue = erasByDistance(era).filter(hasImages); // the today era draws no images
+    const all = !navigator.connection?.saveData && devicePixelRatio <= 2;
+    const queue = (all ? erasByDistance(era) : neighbourEras(era)).filter(hasImages); // the today era draws no images
     const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
     const step = () => {
       if (token !== preloadToken || !queue.length) return;
@@ -329,8 +327,7 @@ async function start() {
     return start === null ? out : [...out, [start, 'lines']];
   }
   /** Queues in `chain` the files of the era style of `year` that are not in their caches yet: the glyph PBFs of its
-   *  text layers shown at `zoom` and its GeoJSON files (request-cache.js), then the web fonts of its era look
-   *  (style.css). Their promises go into `loads`. */
+   *  text layers shown at `zoom` and its GeoJSON files (request-cache.js). Their promises go into `loads`. */
   function queueStyleFiles(chain, year, zoom, loads) {
     const style = eraStyleFor(year, { glyphs: GLYPHS, dataBase: dataUrl('') });
     const files = styleDataUrls(style);
@@ -338,21 +335,17 @@ async function start() {
     for (const url of [...glyphUrls(style, zoom), ...files]) {
       loads.push(chain.task(() => requestCache.has(url), () => requestCache.prefetch(url)));
     }
-    const root = getComputedStyle(document.documentElement);
-    for (const font of eraFontFaces(eraFor(year), cssRules(document.styleSheets), (name) => root.getPropertyValue(name))) {
-      // why: the font file size is not known here; a few small woff2 files, so they count 0 bytes
-      loads.push(chain.task(() => document.fonts.check(font), async () => (await document.fonts.load(font), 0)));
-    }
   }
   /** In idle time, load into the range cache (raw, at most 3 requests at once, at most 8 MB; border-prefetch.js):
    *  first the archives of the era buttons next to `era` (start and end snapshots) with their tiles of the view
-   *  as it is now, each followed by the glyphs, GeoJSON files and web fonts of its era style (queueStyleFiles;
-   *  the glyphs count against the 8 MB too); then, in the next idle time, the entry (header, root, metadata) of
-   *  the archives of every other era button, and after all entries the same tiles and files for each of those
-   *  buttons, the nearest era first. So a click on any button finds them (a far era too, such as Antiquity from
-   *  Today; the tiles of a view are about 0.1-0.3 MB per button). Called once the borders of `era` show
-   *  (syncBorders): a failing border load prefetches nothing (each request would fail and log an error too).
-   *  It pauses while the page is hidden; not with the data saver on. */
+   *  as it is now, each followed by the glyphs and GeoJSON files of its era style (queueStyleFiles; the glyphs
+   *  count against the 8 MB too); then, in the next idle time, the entry (header, root, metadata) of the archives
+   *  of every other era button, and after all entries the same tiles and files for each of those buttons, the
+   *  nearest era first, one button per idle time. So a click on any button finds them (a far era too, such as
+   *  Antiquity from Today). The tiles of a view are about 0.1-0.3 MB per button; the glyphs load once a page
+   *  (request-cache.js), at most about 3 MB for all fonts. Called once the borders of `era` show (syncBorders):
+   *  a failing border load prefetches nothing (each request would fail and log an error too). It pauses while
+   *  the page is hidden; not with the data saver on. */
   function prefetchOtherEras(era) {
     const token = ++prefetchToken; // a newer style replaces this chain
     if (navigator.connection?.saveData) return;
@@ -373,8 +366,11 @@ async function start() {
         const years = await borders.years();
         const tilesQueued = new Set(); // archive URLs whose tiles of the view are queued
         /** Queues the tiles of the view of the archives of `preset` (each after its entry) and the files of its era
-         *  style into `loads`; false when the chain takes no more. */
+         *  style into `loads`, in an idle time of its own; false when the chain takes no more. why: the archive
+         *  opens (root decode) and the style build are main-thread work, also when all bytes are cached */
         const queueButton = async (preset, loads) => {
+          await new Promise((r) => idle(r));
+          if (chain.stopped || !(await live())) return false;
           for (const [year, part] of buttonArchives(years, preset)) {
             const url = await borders.url(year, part);
             if (tilesQueued.has(url)) continue;

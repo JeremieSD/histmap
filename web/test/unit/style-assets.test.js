@@ -1,10 +1,10 @@
-// The glyphs, web fonts and data files that an era style needs (Plan K task 8: prefetch for the next eras).
+// The glyphs and data files that an era style needs (Plan K task 8: prefetch for the next eras).
 import { describe, expect, it } from 'vitest';
 import { localGlyphsUrl } from '../../src/basemap.js';
 import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { buildEraStyle } from '../../src/era-styles/build.js';
 import {
-  GLYPH_RANGES, cssRules, eraFontFaces, glyphUrls, layerShownAt, styleDataUrls, styleFontstacks,
+  GLYPH_RANGES, glyphUrls, layerShownAt, styleDataUrls, styleFontstacks,
 } from '../../src/style-assets.js';
 
 const ctx = { glyphs: localGlyphsUrl('http://host/'), dataBase: 'http://host/data/' };
@@ -50,33 +50,5 @@ describe('data files of a style', () => {
     expect(urls.length).toBe(1);
     expect(urls[0]).toMatch(/old-water.*\.json$/);
     expect(styleDataUrls(style('today'))).toEqual([]);
-  });
-});
-
-describe('web fonts of an era', () => {
-  const rules = [
-    { selectorText: '.title', style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: 'italic' } },
-    { selectorText: 'body[data-era="mappa"] .title', style: { fontFamily: '"UnifrakturMaguntia", serif', fontWeight: '400', fontStyle: 'normal' } },
-    { selectorText: 'body[data-era="mappa"] .title::first-letter', style: { fontFamily: '', fontWeight: '', fontStyle: '' } },
-    { selectorText: "body[data-era='imperial'] .title", style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: '' } },
-    { selectorText: 'body[data-era="blaeu"] .title', style: { fontFamily: '', fontWeight: '', fontStyle: 'normal' } },
-  ];
-  const vars = { '--display': "'Cormorant Garamond', Georgia, serif" };
-
-  it('the font of each era rule with a family, with its weight and style', () => {
-    expect(eraFontFaces('mappa', rules, (v) => vars[v])).toEqual(['normal 400 16px "UnifrakturMaguntia"']);
-    expect(eraFontFaces('imperial', rules, (v) => vars[v])).toEqual(['normal 600 16px "Cormorant Garamond"']);
-    expect(eraFontFaces('blaeu', rules, (v) => vars[v])).toEqual([]);
-    expect(eraFontFaces('today', rules, (v) => vars[v])).toEqual([]);
-  });
-
-  it('reads the rules of the style sheets, also inside media rules and with an empty nested list, and skips a sheet it may not read', () => {
-    const inner = { selectorText: 'a', style: {} };
-    const sheets = [
-      // why: a style rule has cssRules too (CSS nesting): an empty list
-      { cssRules: [{ selectorText: 'b', style: {}, cssRules: [] }, { cssRules: [inner] }] },
-      { get cssRules() { throw new Error('cross-origin'); } },
-    ];
-    expect(cssRules(sheets).map((r) => r.selectorText)).toEqual(['b', 'a']);
   });
 });

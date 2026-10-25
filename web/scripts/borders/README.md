@@ -22,7 +22,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
 Step 1 of the data build order in `../../README.md` (borders with their tiles → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
-`<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 12 minutes for all snapshots) and
+`<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 11 minutes for all snapshots) and
 replaces `<out>/borders/` only when all snapshots and their tiles are written and inside the size budgets
 (each file at most 3 MB as a warning, all files at most 400 MB, all archives at most 1.5 GB); else it stops
 with an error and the old set stays.
@@ -197,24 +197,26 @@ npm run borders:tiles -- --out public/sample   # sample (in git)
 
 Output in `<out>/borders/tiles/`: `<year>.lines.pmtiles` and `<year>.areas.pmtiles` for each year of
 `index.json`, which gets the keys `linesTiles` and `areasTiles` (paths relative to `borders/`). The tiling
-options are fixed (`OPTIONS`: zoom 0-8, buffer 256, tolerance 6, extent 8192). The tolerance equals MapLibre's
-own GeoJSON tiling, so the lines do not change. The buffer is 16 px (MapLibre's GeoJSON sources use 128 px):
-fills are cut at the tile edge, a label comes from the tile of its point, and the widest line drawn from a
-border source (the Blaeu wash: offset 3 + width 6 / 2 + blur 1.5 = 7.5 px) needs less than half of it; the
-unit test 'tile buffer' checks this for every era style. Since 2026-10-25 (it was 2048, MapLibre's 128 px):
-the tiles have about half the vertices and the archives are 35 % smaller, and the screenshots of all eras
-differ only by sub-pixel antialiasing and by a few names that the label placement puts a few pixels away.
+options are fixed (`OPTIONS`: zoom 0-8, buffer 512, tolerance 6, extent 8192). The tolerance equals MapLibre's
+own GeoJSON tiling, so the lines do not change. The buffer is 32 px (MapLibre's GeoJSON sources use 128 px):
+fills are cut at the tile edge and a label comes from the tile of its point, so only lines need the buffer.
+The widest line drawn from a border source (the Blaeu wash: offset 3 + width 6 / 2 + blur 1.5 = 7.5 px) fits
+in it also on a tile two zooms deeper that MapLibre shows at 1/4 scale while it zooms out (8 px); the unit
+test 'tile buffer' checks this for every era style. A zoom-out of three levels before the new tiles load can
+show such a line cut at a tile edge for that short time. Since 2026-10-25 (it was 2048, MapLibre's 128 px):
+the tiles have about 44 % fewer vertices, and screenshots of all eras with a 16 px buffer differed only by
+sub-pixel antialiasing and by a few names that the label placement put a few pixels away.
 Area features get `ic`, the identity colour (lowercase hex, absent for peoples and unclaimed land). The areas
 metadata has `palette`, a hash of the identity palette, which the app compares with its own. The root
 directory holds the tile entries of zooms 0-7 (`ROOT_MAX_ZOOM` in `pmtiles-writer.mjs`), then the leaf
 pointers of zoom 8, so the first 16 KB request of an archive finds every tile up to zoom 7 with no leaf
-directory request (full run: header + root + metadata at most 14,228 bytes of 16,384, in `2000.areas.pmtiles`).
+directory request (full run: header + root + metadata at most 14,464 bytes of 16,384, in `2006.areas.pmtiles`).
 The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size budget
 (all archives at most 1.5 GB).
 
-**Full run** (2026-10-25, 264 snapshots, buffer 16 px): 528 archives, 906.0 MB (lines 170.0 MB, areas
-736.0 MB), about 13 minutes while other work ran (766 s; 676 s with the old buffer on a quiet PC). The largest
-archives are `1492.areas.pmtiles` and `1497.areas.pmtiles` (5.1 MB each).
+**Full run** (2026-10-25, 264 snapshots, buffer 32 px): 528 archives, 971.0 MB (lines 184.1 MB, areas
+786.9 MB; with the old 128 px buffer 1,400.5 MB), about 11 minutes (667 s). The largest archives are
+`1492.areas.pmtiles` (5.5 MB) and `1497.areas.pmtiles` (5.4 MB).
 
 Run it alone after any change to `src/era-styles/identity.js`, `countries.js`, `peoples.js` or
 `colour-repairs.json` (a changed palette makes old archives stale). A border rebuild tiles by itself.

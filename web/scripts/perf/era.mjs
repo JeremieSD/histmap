@@ -8,7 +8,7 @@ const { base, label, runs } = cli();
 const opts = { dpr: Number(process.env.DPR ?? 1), ...throttle() };
 const PROFILE = process.env.PROFILE === '1';
 const HASH = process.env.HASH ?? '';
-// why: a person looks at the map before the next click; the prefetch of the next eras runs in that time
+// why: a person looks at the map before the next click; the prefetch of the other eras runs in that time
 const PAUSE = Number(process.env.PAUSE ?? 0);
 
 const SEQ = ['antiquity', 'middle-ages', 'early-modern', '19th', '20th', 'today'];

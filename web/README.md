@@ -65,24 +65,26 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   pmtiles protocol. In idle time a prefetch (`src/border-prefetch.js`) puts raw byte ranges into that cache, at
   most 3 requests at once and 8 MB per shown era: first the start and end archives of the era buttons next
   to the shown era (areas before lines) with their tiles of the view, each followed by the glyph PBFs (the
-  text layers shown at the zoom, all range files; they count against the 8 MB), the GeoJSON files and the
-  web fonts of that era's style (`src/style-assets.js` reads them from the built style and `style.css`),
-  then the first 16 KB (header, root, metadata) of the archives of every other era button, and after all of
-  them the same tiles of the view and style files for each of those buttons, the nearest era first (about
-  0.1-0.3 MB per button). In idle time the drawings of the other eras are rasterised too, the nearest first.
-  So a click into any era, also a far one such as Antiquity from Today, finds its files. It pauses on a hidden
-  page and does not run with the data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
+  text layers shown at the zoom, all range files; they count against the 8 MB) and the GeoJSON files of that
+  era's style (`src/style-assets.js` reads them from the built style), then the first 16 KB (header, root,
+  metadata) of the archives of every other era button, and after all of them the same tiles of the view and
+  style files for each of those buttons, the nearest era first, one button per idle time. The tiles of a view
+  are about 0.1-0.3 MB per button; the glyphs load once a page, at most about 3 MB for all fonts (at zoom 2 and
+  more, where the city names show). In idle time the drawings of the other eras are rasterised too, the
+  nearest first (with the data saver on or above pixel ratio 2, only those of the next eras). So a click into
+  any era, also a far one such as Antiquity from Today, finds its files. It pauses on a hidden page and does
+  not run with the data saver on. The palette check of an areas archive reads its metadata after the source is set. The glyph
   PBFs of the page and the old-water file go through an in-memory cache (`src/request-cache.js`, the map's
   `transformRequest` and a protocol; the styles keep their URLs), so each loads at most once a page. A glyph
   range with no file (letters of other scripts in a name) fails there at once, with no request; MapLibre then
   draws those letters itself, as after a failed request.
-- Speed (Plan K, accepted 2026-10-23; budget 1.25 x the today numbers): NET20 first visits of
-  Imperial, Pictorial and today are in the budget of 231 ms; Mappa (227, 220-239 over runs) is at the limit; Ptolemaic (287) and Blaeu (256)
-  are over. CPU 1x first visits of Mappa, Blaeu and Imperial take 216-253 ms (budget 208); CPU 4x first
-  visits of Ptolemaic (788), Mappa (557-628) and Blaeu (580-642) are over 556. NET20 cold load into Blaeu
-  1518 ms (budget 1500, Plan I max 1569). All revisits, the year change (120 ms), drag (144 fps) and the
-  blank check (0 frames) are in the budget. The floor is the worker decode and layout of the new tiles: no
-  request is left on the critical path of a click into a neighbour era.
+- Speed (2026-10-25, after Plan K: 4 workers, 16 px tile buffer, prefetch of all eras; budget 1.25 x the
+  today numbers; `npm run perf`, `docs/perf/2026-10-25-workers-buffer.md`): every era change at CPU 1x
+  (first visits 72-174 ms, budget 208) and at NET20 (68-176 ms, budget 231) is in the budget, also the
+  revisits, the year change (61 ms, budget 150), the NET20 cold load (at most 1427 ms, budget 1500), drag
+  (144 fps) and the blank check (0 frames). Over: the CPU 4x first visits of Ptolemaic (562), Mappa (564) and
+  Blaeu (581), budget 556; at 4x the rest of an era change is main-thread work (style, labels, drawing).
+  (Plan K alone, accepted 2026-10-23, had NET20 first visits up to 287 ms and 1x up to 253 ms.)
 - Identity colours: each state has one colour in all eras (`src/era-styles/identity.js`: lineages, the modern
   states of `countries.js`, else a computed colour). The border tiler writes the colour into each area of the
   border tiles as `ic` (lowercase hex; absent for peoples and unclaimed land); the five older era styles turn
@@ -121,7 +123,7 @@ before it, so build them in this order (details and options in each script's REA
 ```bash
 cd web
 # 1. Borders: the snapshots of all years and their tiles (PMTiles archives with the identity colour;
-#    about 12 minutes for the tiles; scripts/borders/README.md)
+#    about 11 minutes for the tiles; scripts/borders/README.md)
 npm run borders -- --out public/data --cache ../../histmap-borders-cache
 # 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
 npm run cities -- --out public/data
