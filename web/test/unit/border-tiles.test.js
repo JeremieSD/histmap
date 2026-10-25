@@ -1,5 +1,7 @@
 import { describe, it, expect } from 'vitest'
-import { readFileSync } from 'node:fs'
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { randomBytes } from 'node:crypto'
 import { gunzipSync, gzipSync } from 'node:zlib'
 import { PMTiles, zxyToTileId } from 'pmtiles'
@@ -8,7 +10,7 @@ import { fromGeojsonVt } from '@maplibre/vt-pbf'
 import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
 import { ROOT_MAX_ZOOM, writePmtiles } from '../../scripts/borders/pmtiles-writer.mjs'
-import { tileCollection, OPTIONS } from '../../scripts/borders/tiles.mjs'
+import { tileBorders, tileCollection, OPTIONS } from '../../scripts/borders/tiles.mjs'
 import { identityColourOf, isPeopleArea, paletteHash } from '../../src/era-styles/identity.js'
 
 function memorySource(bytes, calls = []) {
@@ -122,6 +124,30 @@ describe('tileCollection', () => {
     expect(layer.version).toBe(2)
     const reDecoded = new VectorTile(new PbfReader(fromGeojsonVt({ lines: ref }, { version: 2, extent: 8192 }))).layers.lines
     expect(layer.feature(0).loadGeometry()).toEqual(reDecoded.feature(0).loadGeometry())
+  })
+})
+
+describe('tileBorders', () => {
+  it('tiles each snapshot of a borders folder in place and adds the archive keys to its index', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'histmap-tiles-'))
+    try {
+      const line = { type: 'Feature', properties: { k: 'line' }, geometry: { type: 'LineString', coordinates: [[0, 0], [10, 10]] } }
+      const area = { type: 'Feature', properties: { k: 'area', name: 'Test' }, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] } }
+      const collection = (f) => JSON.stringify({ type: 'FeatureCollection', features: [f] })
+      writeFileSync(join(dir, '-500.lines.json'), collection(line))
+      writeFileSync(join(dir, '-500.areas.json'), collection(area))
+      writeFileSync(join(dir, 'index.json'), JSON.stringify([{ year: -500, lines: '-500.lines.json', areas: '-500.areas.json' }]))
+      tileBorders(dir)
+      expect(JSON.parse(readFileSync(join(dir, 'index.json'), 'utf8'))).toEqual([
+        { year: -500, lines: '-500.lines.json', areas: '-500.areas.json', linesTiles: 'tiles/-500.lines.pmtiles', areasTiles: 'tiles/-500.areas.pmtiles' },
+      ])
+      const lines = new Uint8Array(readFileSync(join(dir, 'tiles', '-500.lines.pmtiles')))
+      expect(await new PMTiles(memorySource(lines)).getZxy(0, 0, 0)).toBeTruthy()
+      expect(existsSync(join(dir, 'tiles', '-500.areas.pmtiles'))).toBe(true)
+      expect(existsSync(join(dir, 'tiles.new'))).toBe(false)
+    } finally {
+      rmSync(dir, { recursive: true, force: true })
+    }
   })
 })
 

@@ -1,0 +1,16 @@
+# Speed results
+
+The speed measurements of the plans that changed the speed of the web app, with the numbers of that time.
+The scripts that make these measurements are in `web/scripts/perf/` (README there: `npm run perf:build`, then
+`npm run perf`).
+
+| File | Plan | What changed |
+|---|---|---|
+| `plan-g.md` | G (2026-10-20) | Border snapshots split into lines and areas, era buttons apply at once, drag filter throttled |
+| `plan-h.md` | H (2026-10-22) | The today era as a strategy map (fills, terrain, provinces) |
+| `plan-k.md` | K (2026-10-23) | Pre-tiled borders (PMTiles), no-blink swap, range cache, prefetch of the next eras |
+
+Plan I (the older eras as strategy maps) has its numbers in brackets in the Plan K tables.
+
+The speed of the PC changes between sessions (in Plan K the cold loads moved by 8-15 % from one session to the
+next). Compare two versions in the same session, one after the other, and not with a number from an older file.

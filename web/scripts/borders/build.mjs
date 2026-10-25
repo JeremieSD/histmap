@@ -1,4 +1,5 @@
-// Builds historical border snapshots from historical-basemaps and Cliopatria (pinned commits) into <out>/borders/.
+// Builds historical border snapshots from historical-basemaps and Cliopatria (pinned commits) into <out>/borders/,
+// with their PMTiles archives in <out>/borders/tiles/ (tiles.mjs).
 // Usage: node scripts/borders/build.mjs --out <dir> [--bbox w,s,e,n] [--years 1500,1783,1900] [--cache <dir>]
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
@@ -7,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { loadCliopatria } from './cliopatria.mjs';
 import { buildSnapshot, indexEntry, landMask, splitSnapshot, yearFromFile } from './lib.mjs';
 import { mergeAt, snapshotYears } from './merge.mjs';
+import { tileBorders } from './tiles.mjs';
 
 const COMMIT = 'da7a4b735ecef70aebdc9c73e409d8a2500d50f3';
 const REPO = 'https://github.com/aourednik/historical-basemaps';
@@ -169,6 +171,13 @@ if (dropped.size) {
 if (tooBig.length) console.warn(`warning: files larger than 3 MB: ${tooBig.join(', ')}`);
 if (total > MAX_TOTAL) {
   console.error(`size budget exceeded (total ${(total / 1e6).toFixed(1)} MB); ${tmpDir} kept, ${outDir} unchanged`);
+  process.exit(1);
+}
+// why: the app reads only the tiles, so the new set gets them before it goes live (a set without tiles shows no borders)
+try {
+  tileBorders(tmpDir);
+} catch (e) {
+  console.error(`tiling failed (${e.message}); ${tmpDir} kept, ${outDir} unchanged`);
   process.exit(1);
 }
 // Swap: the old set goes only after the new one is in place. On Windows a running dev server can hold

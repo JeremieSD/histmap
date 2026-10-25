@@ -12,3 +12,4 @@ web/test-results/
 web/playwright-report/
 web/public/data/
 !web/public/sample/terrain/*.pmtiles
+web/perf-out/

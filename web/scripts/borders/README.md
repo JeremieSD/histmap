@@ -19,12 +19,13 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
 ```
 
-Step 1 of the data build order in `../../README.md` (borders → border tiles → cities → provinces → states → languages → terrain).
+Step 1 of the data build order in `../../README.md` (borders with their tiles → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
-`<out>/borders.new/` and replaces `<out>/borders/` only when all snapshots are written and inside the
-size budget (each file at most 3 MB as a warning, all files at most 400 MB); else it stops with an error and the old
-set stays.
+`<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 11 minutes for all snapshots) and
+replaces `<out>/borders/` only when all snapshots and their tiles are written and inside the size budgets
+(each file at most 3 MB as a warning, all files at most 400 MB, all archives at most 1.5 GB); else it stops
+with an error and the old set stays.
 
 ## Merge (`merge.mjs`)
 
@@ -184,7 +185,9 @@ The full output goes to `web/public/data/borders/` (not in git) and later to the
 ## Border tiles (`tiles.mjs`)
 
 Cuts each snapshot into PMTiles archives, so the app reads ready-made vector tiles and does not cut the
-GeoJSON in the browser. It runs after the border build and does not change the GeoJSON files.
+GeoJSON in the browser. It does not change the GeoJSON files. The border build runs it (`tileBorders`) on
+its new set before that set goes live, so `npm run borders` gives the tiles too. Run it alone to tile the
+present set again:
 
 ```bash
 cd web
@@ -206,5 +209,5 @@ are done and in the size budget (all archives at most 1.5 GB).
 **Full run** (2026-10-23, 264 snapshots, after the root change): 528 archives, 1,400.5 MB (lines 279.2 MB,
 areas 1,121.3 MB; the 264 areas archives have leaf directories), about 11 minutes (676 s). The largest archives are `1492.areas.pmtiles` (8.0 MB) and `1497.areas.pmtiles` (7.9 MB).
 
-Run it again after a border rebuild and after any change to `src/era-styles/identity.js`, `countries.js`,
-`peoples.js` or `colour-repairs.json` (a changed palette makes old archives stale).
+Run it alone after any change to `src/era-styles/identity.js`, `countries.js`, `peoples.js` or
+`colour-repairs.json` (a changed palette makes old archives stale). A border rebuild tiles by itself.

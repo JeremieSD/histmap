@@ -9,6 +9,7 @@ Design: `docs/superpowers/specs/2026-09-28-histmap-design.md`, section 5.
 cd web
 npm install
 npm run dev        # http://localhost:5173, uses public/sample/
+npm run dev:data   # the same on the full set in public/data/ (not in git; see "Map data of the era styles")
 npm test           # unit tests (Vitest)
 npx playwright install chromium
 npm run e2e        # end-to-end tests (Playwright, offline base map)
@@ -114,11 +115,9 @@ before it, so build them in this order (details and options in each script's REA
 
 ```bash
 cd web
-# 1. Borders: the snapshots of all years (scripts/borders/README.md)
+# 1. Borders: the snapshots of all years and their tiles (PMTiles archives with the identity colour;
+#    about 11 minutes for the tiles; scripts/borders/README.md)
 npm run borders -- --out public/data --cache ../../histmap-borders-cache
-# 1b. Border tiles: PMTiles archives of the snapshots, with the identity colour; reads the borders
-#     (scripts/borders/README.md)
-npm run borders:tiles -- --out public/data
 # 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
 npm run cities -- --out public/data
 # 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)
@@ -134,5 +133,6 @@ wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/bu
 For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
 have their own sample commands in their READMEs). The relief of the eras is not built: the style reads
 the Terrain Tiles of AWS Open Data at run time. The old coasts of the older eras (`src/era-styles/old-water.json`)
-are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). To run the dev server on the full set:
-`VITE_DATA_BASE=./data/ VITE_BASEMAP_BASE=./data/basemaps/ npm run dev`.
+are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). After a change
+to the identity colours, `npm run borders:tiles -- --out public/data` tiles the present border set again
+(no border rebuild). To run the dev server on the full set: `npm run dev:data` (the settings are in `.env.data`).

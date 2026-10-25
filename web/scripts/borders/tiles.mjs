@@ -47,8 +47,9 @@ function archive(collection, layer) {
   return writePmtiles(tiles, meta)
 }
 
-function main(outDir) {
-  const bordersDir = join(outDir, 'borders')
+// Tiles every snapshot of a borders folder into its tiles/ folder and adds the keys linesTiles and
+// areasTiles to its index.json. The border build calls it on its new set, before that set goes live.
+export function tileBorders(bordersDir) {
   const indexPath = join(bordersDir, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8'))
   const fresh = join(bordersDir, 'tiles.new')
@@ -71,13 +72,12 @@ function main(outDir) {
   const live = join(bordersDir, 'tiles')
   rmSync(live, { recursive: true, force: true })
   renameSync(fresh, live)
-  writeFileSync(indexPath, `${JSON.stringify(index)}
-`)
+  writeFileSync(indexPath, `${JSON.stringify(index)}\n`)
   console.log(`Wrote ${index.length * 2} archives, ${(total / 1e6).toFixed(1)} MB`)
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const at = process.argv.indexOf('--out')
   if (at < 0 || !process.argv[at + 1]) throw new Error('Usage: node scripts/borders/tiles.mjs --out <dir>')
-  main(process.argv[at + 1])
+  tileBorders(join(process.argv[at + 1], 'borders'))
 }
