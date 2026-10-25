@@ -186,6 +186,7 @@ Small pictures at real locations, like on the user's samples: famous buildings, 
 - Blaeu: 2–4 compass roses in oceans with rhumb lines (GeoJSON lines from each rose, 16 directions, thin, faint).
 - Frame: a decorative border around the map area, per era, made with CSS `border-image` from an SVG (for example the red-white-blue chevron frame of the Pictorial sample, a plain double rule for Blaeu, gold and red for Mappa mundi). It is 8–12 px wide and it does not cover the controls. "Today" has no frame.
 - An era cartouche: a small decorative title near the slider that shows the era name in the era's font (for example "Orbis Terrarum" in Ptolemaic, "Mappa Mundi", "Nova Totius Terrarum Orbis Tabula" in Blaeu). It is decoration only (no new controls), it uses `aria-hidden`, and it hides on narrow screens (< 700 px).
+  **Removed 2026-10-25** at the user's request (the titles looked too cliché); do not add a map title back. The frames stay.
 
 ## 6. Code structure (Claude's call; the builder can change names)
 

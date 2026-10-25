@@ -22,12 +22,9 @@
     "perf": "node scripts/perf/batch.mjs"
   },
   "dependencies": {
-    "@fontsource/cinzel": "^5.3.0",
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/eb-garamond": "^5.3.0",
     "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/oswald": "^5.3.0",
-    "@fontsource/unifrakturmaguntia": "^5.3.0",
     "maplibre-gl": "^6.11.2",
     "pmtiles": "^4.5.0"
   },

@@ -32,7 +32,7 @@ A throwaway spike (branch `spike-blaeu-terrain`, commit on top of `wheel-names`;
 
 ## 4. Anti-goals
 
-- An older era must not lose its period character: its paper, sea pattern, lettering, drawings, cartouche and ornaments stay. It must not look like the modern map in other paper.
+- An older era must not lose its period character: its paper, sea pattern, lettering, drawings, cartouche and ornaments stay. It must not look like the modern map in other paper. (The title cartouche was removed on 2026-10-25 at the user's request; see the era-styles spec.)
 - No colour over the sea; no strong colour on peoples' land.
 - Speed: the older eras now load the areas file too. Era change and drag must stay in the range of the today era after Plan H (into today about 200 ms content on localhost; NET 20 cold load about 1.5 s). If that is not reachable, pre-tiled areas (Plan G open item) are in scope.
 - No province shapes presented as exact when they are computed.

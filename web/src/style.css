@@ -95,60 +95,6 @@ input[type='checkbox'] { accent-color: var(--gilt); }
   width: min(720px, calc(100% - 180px));
   display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 10px 14px 8px;
 }
-/* Era cartouche (spec 5.4): decoration above the time slider; empty for "Today". */
-#cartouche {
-  position: absolute; z-index: 2; left: 50%; bottom: 136px; transform: translateX(-50%);
-  font-family: var(--display); font-weight: 600; font-size: 20px; font-style: italic; letter-spacing: 0.04em;
-  color: var(--parchment); text-shadow: 0 0 4px var(--space), 0 0 10px var(--space);
-  white-space: nowrap; pointer-events: none;
-}
-/* Blaeu: an engraved title in Roman capitals on a paper label with a double rule. */
-body[data-era='blaeu'] #cartouche {
-  font-style: normal; font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase;
-  color: #2b2118; text-shadow: none; background: #f3e9d2; padding: 5px 16px 4px 19px;
-  border: 1px solid #2b2118; box-shadow: inset 0 0 0 2px #f3e9d2, inset 0 0 0 3px #d6a640, 0 0 0 2px #f3e9d2, 0 0 0 2.6px #2b2118;
-}
-/* Pictorial: a title in condensed poster capitals on a red ribbon with swallow-tailed ends. */
-body[data-era='pictorial'] #cartouche {
-  font-family: 'Oswald', sans-serif; font-style: normal; font-weight: 600; font-size: 16px; letter-spacing: 0.16em;
-  text-transform: uppercase; color: #fdf6e3; text-shadow: none;
-  background: #c0352b; padding: 3px 18px 4px 21px; border: 1px solid #1d2433;
-  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.22);
-}
-body[data-era='pictorial'] #cartouche::before, body[data-era='pictorial'] #cartouche::after {
-  content: ''; position: absolute; top: 6px; width: 16px; height: 100%;
-  background: #8c2219; border: 1px solid #1d2433;
-}
-body[data-era='pictorial'] #cartouche::before { left: -18px; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 40% 50%); }
-body[data-era='pictorial'] #cartouche::after { right: -18px; clip-path: polygon(0 0, 100% 0, 60% 50%, 100% 100%, 0 100%); }
-/* Ptolemaic: "Orbis Terrarum" in red-ink Roman capitals on a tabula ansata (a Roman inscription
-   tablet with dovetail handles), with a single brown rule. */
-body[data-era='ptolemaic'] #cartouche {
-  font-family: 'Cinzel', serif; font-style: normal; font-weight: 400; font-size: 17px; letter-spacing: 0.18em;
-  color: #9e2a1c; text-shadow: none; background: #e8d3a2; padding: 3px 14px 3px 17px;
-  border: 1px solid #5a3b1e; box-shadow: inset 0 0 0 2px #e8d3a2, inset 0 0 0 2.6px #8a6a44;
-}
-body[data-era='ptolemaic'] #cartouche::before, body[data-era='ptolemaic'] #cartouche::after {
-  content: ''; position: absolute; top: 50%; width: 14px; height: 22px; transform: translateY(-50%);
-  background: #5a3b1e;
-}
-body[data-era='ptolemaic'] #cartouche::before { left: -14px; clip-path: polygon(0 0, 100% 30%, 100% 70%, 0 100%, 45% 50%); }
-body[data-era='ptolemaic'] #cartouche::after { right: -14px; clip-path: polygon(0 30%, 100% 0, 55% 50%, 100% 100%, 0 70%); }
-/* Mappa mundi: a rubric title in blackletter on vellum, with a blue initial and red and gold rules. */
-body[data-era='mappa'] #cartouche {
-  font-family: 'UnifrakturMaguntia', serif; font-style: normal; font-weight: 400; font-size: 22px; letter-spacing: 0.02em;
-  color: #a3201b; text-shadow: none; background: #eedfc0; padding: 1px 16px 3px 14px; border: 1px solid #1b130d;
-  box-shadow: inset 0 0 0 2px #eedfc0, inset 0 0 0 3.5px #d4a43a, 0 0 0 2.5px #a3201b, 0 0 0 3.5px #1b130d;
-}
-body[data-era='mappa'] #cartouche::first-letter { color: #27509a; font-size: 1.25em; }
-/* Imperial atlas: an engraved title in spaced Roman capitals between thin double rules, on paper. */
-body[data-era='imperial'] #cartouche {
-  font-family: 'Cormorant Garamond', serif; font-style: normal; font-weight: 600; font-size: 15px; letter-spacing: 0.32em;
-  text-transform: uppercase; color: #1f2430; text-shadow: none; background: #f4efe2; padding: 4px 14px 3px 18px;
-  border-top: 3px double #1f2430; border-bottom: 3px double #1f2430; box-shadow: 0 0 0 1px rgba(31, 36, 48, 0.15);
-}
-#cartouche:empty { display: none; }
-@media (max-width: 699px) { #cartouche { display: none; } }
 #time span { font-family: var(--mono); font-size: 12px; min-width: 70px; color: var(--parchment); }
 #to-label { text-align: right; }
 .ranges { position: relative; flex: 1; height: 26px; }

@@ -109,7 +109,7 @@ test('the hash range picks the border snapshots', async ({ page }) => {
   // The border tiles come from the archives of the snapshots.
   await expect.poll(async () => (await sourceCounts(page))[1]).toBeGreaterThan(0);
   expect(await sourceTiles(page)).toEqual({ start: archiveTiles(page, 1500, 'lines'), end: archiveTiles(page, 1783, 'lines'), areas: archiveTiles(page, 1783, 'areas') });
-  await expect(page.locator('#cartouche')).toHaveText('Nova Totius Terrarum Orbis Tabula');
+  await expect(page.locator('#cartouche')).toHaveCount(0); // no map title above the time slider
 });
 
 test('a fast drag ends with the style and borders of the last range', async ({ page }) => {
@@ -743,7 +743,7 @@ const assetRequests = (page) => {
   });
   return asked;
 };
-/** The Mappa style's own assets: its blackletter (names and cartouche) and its city name glyphs. */
+/** The Mappa style's own assets: the glyphs of its blackletter names and of its city names (and no web font). */
 const MAPPA_ASSET = /UnifrakturMaguntia|unifrakturmaguntia|EB Garamond Italic/;
 
 test('no prefetch on a hidden page; it starts when the page shows', async ({ page }) => {
@@ -779,14 +779,13 @@ test('no prefetch with the data saver on', async ({ page }) => {
   expect(files.filter((a) => MAPPA_ASSET.test(a))).toEqual([]);
 });
 
-test('in idle time the glyphs and web fonts of the next eras load; a click into that era then requests neither', async ({ page }) => {
+test('in idle time the glyphs of the next eras load; a click into that era then requests none', async ({ page }) => {
   const asked = assetRequests(page);
   // Early modern (Blaeu); the next button Middle Ages has the Mappa style.
   await open(page, '#y=1790,1799');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
-  // Every glyph range of the Mappa names, and the blackletter web font of its cartouche, before any click.
+  // Every glyph range of the Mappa names before any click.
   await expect.poll(() => asked.filter((a) => a.includes('/fonts/UnifrakturMaguntia Regular/')).length, { timeout: 10000 }).toBe(6);
-  await expect.poll(() => asked.filter((a) => /unifrakturmaguntia.*\.woff2$/.test(a)).length, { timeout: 10000 }).toBeGreaterThan(0);
   await idle(page);
   await page.waitForTimeout(500);
   const before = asked.length;

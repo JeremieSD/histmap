@@ -55,11 +55,11 @@ describe('data files of a style', () => {
 
 describe('web fonts of an era', () => {
   const rules = [
-    { selectorText: '#cartouche', style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: 'italic' } },
-    { selectorText: 'body[data-era="mappa"] #cartouche', style: { fontFamily: '"UnifrakturMaguntia", serif', fontWeight: '400', fontStyle: 'normal' } },
-    { selectorText: 'body[data-era="mappa"] #cartouche::first-letter', style: { fontFamily: '', fontWeight: '', fontStyle: '' } },
-    { selectorText: "body[data-era='imperial'] #cartouche", style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: '' } },
-    { selectorText: 'body[data-era="blaeu"] #cartouche', style: { fontFamily: '', fontWeight: '', fontStyle: 'normal' } },
+    { selectorText: '.title', style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: 'italic' } },
+    { selectorText: 'body[data-era="mappa"] .title', style: { fontFamily: '"UnifrakturMaguntia", serif', fontWeight: '400', fontStyle: 'normal' } },
+    { selectorText: 'body[data-era="mappa"] .title::first-letter', style: { fontFamily: '', fontWeight: '', fontStyle: '' } },
+    { selectorText: "body[data-era='imperial'] .title", style: { fontFamily: 'var(--display)', fontWeight: '600', fontStyle: '' } },
+    { selectorText: 'body[data-era="blaeu"] .title', style: { fontFamily: '', fontWeight: '', fontStyle: 'normal' } },
   ];
   const vars = { '--display': "'Cormorant Garamond', Georgia, serif" };
 

@@ -115,11 +115,11 @@ export function showMessage(text) {
   el.hidden = false;
 }
 
-/** Era frame and cartouche (era-styles spec 5.4): `era` is an entry of ERAS, or null for no era look. */
+/** Era frame (era-styles spec 5.4; no title cartouche since 2026-10-25): `era` is an entry of ERAS, or null for
+ *  no era look. */
 export function setEra(era) {
   if (era) document.body.dataset.era = era.id;
   else delete document.body.dataset.era;
-  $('cartouche').textContent = era?.title ?? '';
 }
 
 export function clearMessage() {

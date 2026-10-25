@@ -3,11 +3,10 @@ import { ERAS, eraFor, neighbourEras } from '../../src/eras.js';
 import { eraPresets } from '../../src/timescale.js';
 
 describe('eras', () => {
-  it('lists the eras in order with their cartouche titles', () => {
+  it('lists the eras in order, with no map titles', () => {
     expect(ERAS.map((e) => e.id)).toEqual(['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial', 'today']);
-    expect(ERAS.map((e) => e.title)).toEqual([
-      'Orbis Terrarum', 'Mappa Mundi', 'Nova Totius Terrarum Orbis Tabula', 'Atlas of the World', 'A Pictorial Map of the World', '',
-    ]);
+    // why: the user found the era titles above the time slider too cliche (2026-10-25)
+    expect(ERAS.filter((e) => 'title' in e)).toEqual([]);
   });
 
   it('maps years to eras at the boundaries', () => {
