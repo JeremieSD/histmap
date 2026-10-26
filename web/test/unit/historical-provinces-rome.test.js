@@ -64,6 +64,24 @@ describe('the Rome table', () => {
     for (const year of [-6, 117, 291]) for (const name of regiones) expect(namesIn(year), `${name} ${year}`).toContain(name)
   })
 
+  it('the QIDs that the review checked on Wikidata', () => {
+    const qid = (id) => table.provinces.find((p) => p.id === id)?.qid
+    expect(qid('aemilia')).toBe('Q1237690') // Regio VIII Aemilia; the OHM tag Q123769 is a person
+    expect(qid('transpadana')).toBe('Q651732')
+    expect(qid('gallia-comata')).toBe('Q1143159')
+    expect(qid('dacia-aureliana')).toBe('Q1223485')
+    expect(qid('moesia')).toBe('Q199499')
+  })
+
+  it('the Vallis Poenina is Raetia\'s until the Alpes Graiae et Poeninae, and Syrmia has a seed of Pannonia Inferior', () => {
+    const ALPES = 2849415 // OHM Alpes Graiae et Poeninae
+    const named = (year, name) => activeProvinces(table, year).find((p) => p.name === name)
+    expect(named(0, 'Raetia').ohm).toContain(ALPES)
+    expect(named(117, 'Raetia').ohm).not.toContain(ALPES)
+    expect(named(117, 'Alpes Graiae et Poeninae').ohm).toEqual([ALPES])
+    expect(named(127, 'Pannonia Inferior').seeds).toContainEqual([19.61, 44.97]) // Sirmium
+  })
+
   it('no two active provinces share a name in a year', () => {
     const repeats = []
     for (let year = -240; year <= 700; year++) {

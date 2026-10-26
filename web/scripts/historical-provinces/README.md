@@ -107,7 +107,7 @@ relation is missing or does not close (it names the relation), an AWMC file is n
   build and read the error.
 
 `states/rome.json` has the provinces of the republic and the principate, from Sicilia (241 BCE) to the reform of
-Diocletian (Plan J task 5, 99 entries); task 6 adds the late empire. Its `note` lists the snapshots where the border
+Diocletian (Plan J task 5, 100 entries); task 6 adds the late empire. Its `note` lists the snapshots where the border
 data gives Rome land that no province held, or leaves out land of a province.
 
 ## The report
