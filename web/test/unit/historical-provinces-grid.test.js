@@ -63,6 +63,38 @@ function reach(grid, barrier, start) {
   return seen
 }
 
+/** The 8-connected parts of the labels by a plain flood fill: [{ label, cells, area }] in row order of their first cell. */
+function partsOf(grid, labels) {
+  const seen = new Uint8Array(grid.size)
+  const parts = []
+  for (let first = 0; first < grid.size; first++) {
+    if (labels[first] === 0 || seen[first]) continue
+    const cells = []
+    const stack = [first]
+    seen[first] = 1
+    while (stack.length) {
+      const i = stack.pop()
+      cells.push(i)
+      const x = i % grid.W
+      const y = (i / grid.W) | 0
+      for (let dy = -1; dy <= 1; dy++) {
+        for (let dx = -1; dx <= 1; dx++) {
+          const xx = x + dx
+          const yy = y + dy
+          if (xx < 0 || yy < 0 || xx >= grid.W || yy >= grid.H) continue
+          const j = yy * grid.W + xx
+          if (!seen[j] && labels[j] === labels[first]) {
+            seen[j] = 1
+            stack.push(j)
+          }
+        }
+      }
+    }
+    parts.push({ label: labels[first], cells, area: sum(cells.map((i) => grid.cellArea((i / grid.W) | 0))) })
+  }
+  return parts
+}
+
 const southToNorth = (line) => [line.coordinates[0], line.coordinates.at(-1)].sort((p, q) => p[1] - q[1])
 const dist = (p, lon, lat) => Math.hypot(p[0] - lon, p[1] - lat)
 
@@ -783,5 +815,74 @@ describe('labelPoints', () => {
     expect([...points.keys()].sort((a, b) => a - b)).toEqual([3, 7])
     expect(points.get(3).lat).toBeGreaterThan(10.6)
     expect(points.get(7).lat).toBeLessThan(10.4)
+  })
+
+  it('puts the point in the largest part, not in the deepest one', () => {
+    // a thin strip of 250 x 10 cells (about 3,000 km2) and a compact square of 30 x 30 (about 1,090 km2), far apart:
+    // the square is the deeper part (45 against 15) but the strip is the larger
+    const grid = makeGrid([10, 10, 13, 11]) // 300 x 100 cells
+    const strip = (x, y) => x >= 5 && x < 255 && y >= 45 && y < 55
+    const square = (x, y) => x >= 262 && x < 292 && y >= 60 && y < 90
+    const p = labelPoints(grid, paint(grid, (x, y) => (strip(x, y) || square(x, y) ? 1 : 0))).get(1)
+    // the deepest cells of the strip are rows 49 and 50 from x 9 to 250: the first in row order is (9, 49)
+    expect(p.lon).toBeCloseTo(grid.lonOf(9), 9)
+    expect(p.lat).toBeCloseTo(grid.latOf(49), 9)
+    // the area is that of both parts
+    expect(p.area).toBeGreaterThan(4050)
+    expect(p.area).toBeLessThan(4180)
+  })
+
+  it('joins parts that touch at a corner, and keeps parts one cell apart separate', () => {
+    const grid = makeGrid(UNIT)
+    const squareAt = (x0, y0, w, h) => (x, y) => x >= x0 && x < x0 + w && y >= y0 && y < y0 + h
+    const compact = squareAt(60, 60, 24, 25) // 600 cells, the deepest part (36)
+    // two squares of 400 cells meet at the corner (24, 24) / (25, 25): one part of 800 cells, larger than the compact one
+    const touching = [squareAt(5, 5, 20, 20), squareAt(25, 25, 20, 20), compact]
+    const joined = labelPoints(grid, paint(grid, (x, y) => (touching.some((f) => f(x, y)) ? 1 : 0)), 0).get(1)
+    expect(joined.lon).toBeCloseTo(grid.lonOf(14), 9) // the first deepest cell of the first square
+    expect(joined.lat).toBeCloseTo(grid.latOf(14), 9)
+    // the same when the second square lies to the south-west: they meet at (25, 24) / (24, 25)
+    const mirrored = [squareAt(25, 5, 20, 20), squareAt(5, 25, 20, 20), compact]
+    const other = labelPoints(grid, paint(grid, (x, y) => (mirrored.some((f) => f(x, y)) ? 1 : 0)), 0).get(1)
+    expect(other.lon).toBeCloseTo(grid.lonOf(34), 9)
+    expect(other.lat).toBeCloseTo(grid.latOf(14), 9)
+    // one cell farther apart they are two parts of 400 cells, and the compact one of 600 is the largest
+    const apart = [squareAt(5, 5, 20, 20), squareAt(26, 26, 20, 20), compact]
+    const split = labelPoints(grid, paint(grid, (x, y) => (apart.some((f) => f(x, y)) ? 1 : 0)), 0).get(1)
+    expect(split.lon).toBeCloseTo(grid.lonOf(71), 9) // rows 71 to 73 and x 71 and 72 are the deepest: first (71, 71)
+    expect(split.lat).toBeCloseTo(grid.latOf(71), 9)
+  })
+
+  it('goes to the first of two parts of equal area, and counts both in the area', () => {
+    const grid = makeGrid(UNIT)
+    const left = (x, y) => x >= 10 && x < 40 && y >= 40 && y < 70
+    const right = (x, y) => x >= 60 && x < 90 && y >= 40 && y < 70
+    // each part is 900 cells (about 1,090 km2), under the 2,000 km2 limit; the label together is over it
+    const p = labelPoints(grid, paint(grid, (x, y) => (left(x, y) || right(x, y) ? 1 : 0))).get(1)
+    expect(p.lon).toBeCloseTo(grid.lonOf(24), 9) // x 24 and 25, rows 54 and 55 are the deepest: first (24, 54)
+    expect(p.lat).toBeCloseTo(grid.latOf(54), 9)
+    expect(p.area).toBeGreaterThan(2100)
+    expect(p.area).toBeLessThan(2260)
+  })
+
+  it('always puts the point in a largest 8-connected part, as a plain flood fill finds the parts', () => {
+    // pseudo-random label maps of three labels and empty land, with many small parts and ties of area
+    let state = 2026
+    const random = () => (state = (Math.imul(state, 1664525) + 1013904223) >>> 0) / 4294967296
+    for (let round = 0; round < 150; round++) {
+      const grid = makeGrid([10, 10, 10.16, 10.12]) // 16 x 12 cells
+      const labels = paint(grid, () => (random() < 0.4 ? 0 : 1 + Math.floor(random() * 3)))
+      const parts = partsOf(grid, labels)
+      const points = labelPoints(grid, labels, 0)
+      expect([...points.keys()].sort()).toEqual([...new Set(parts.map((part) => part.label))].sort())
+      for (const [label, point] of points) {
+        const own = parts.filter((part) => part.label === label)
+        const cell = cellAt(grid, point.lon, point.lat)
+        expect(labels[cell]).toBe(label)
+        const holding = own.find((part) => part.cells.includes(cell))
+        expect(holding.area).toBeGreaterThanOrEqual(Math.max(...own.map((part) => part.area)) * (1 - 1e-9))
+        expect(Math.abs(point.area - sum(own.map((part) => part.area)))).toBeLessThanOrEqual(1)
+      }
+    }
   })
 })

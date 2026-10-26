@@ -614,11 +614,96 @@ export function traceLines(grid, labels, { fixed = null, barrier = null } = {}) 
   return lines
 }
 
+// For each label (arrays indexed by label): its area in km2, and the deepest cell of its largest part, or -1 when
+// the label has no cell. A part is a set of cells of one label joined through their 8 neighbours; the largest by
+// area is taken (the first in row order on a tie), and in it the cell of greatest depth (the first in row order on
+// a tie). The parts come from runs of one label along each row: each run is joined to the runs of the row above that
+// touch it, by a union-find whose root is always the first run of its part in row order.
+function largestParts(grid, labels, depth, rowArea) {
+  const { W, H } = grid
+  const runFirst = [] // the index of the first cell of each run
+  const runLength = []
+  const parent = []
+  const find = (r) => {
+    while (parent[r] !== r) {
+      parent[r] = parent[parent[r]]
+      r = parent[r]
+    }
+    return r
+  }
+  let aboveFrom = 0 // the runs of the row above are aboveFrom .. aboveTo - 1
+  let aboveTo = 0
+  for (let y = 0; y < H; y++) {
+    const row = y * W
+    const above = row - W
+    const rowFrom = runFirst.length
+    let p = aboveFrom
+    let x = 0
+    while (x < W) {
+      const l = labels[row + x]
+      if (l === 0) {
+        x++
+        continue
+      }
+      let end = x + 1
+      while (end < W && labels[row + end] === l) end++
+      const run = runFirst.length
+      runFirst.push(row + x)
+      runLength.push(end - x)
+      parent.push(run)
+      // a run above touches this one when it ends at column x or later and starts at column end or earlier
+      while (p < aboveTo && runFirst[p] - above + runLength[p] < x) p++
+      for (let q = p; q < aboveTo && runFirst[q] - above <= end; q++) {
+        if (labels[runFirst[q]] !== l) continue
+        const a = find(q)
+        const b = find(run)
+        if (a < b) parent[b] = a
+        else if (b < a) parent[a] = b
+      }
+      x = end
+    }
+    aboveFrom = rowFrom
+    aboveTo = runFirst.length
+  }
+  // the area and the deepest cell of each part, kept at its root; the runs of a part come in row order, so a strict
+  // > leaves the first cell among equals
+  const runs = runFirst.length
+  const partArea = new Float64Array(runs)
+  const partDepth = new Int32Array(runs).fill(-1)
+  const partCell = new Int32Array(runs)
+  for (let r = 0; r < runs; r++) {
+    const root = find(r)
+    const first = runFirst[r]
+    partArea[root] += runLength[r] * rowArea[(first / W) | 0]
+    let deepest = first
+    for (let c = first + 1, end = first + runLength[r]; c < end; c++) if (depth[c] > depth[deepest]) deepest = c
+    if (depth[deepest] > partDepth[root]) {
+      partDepth[root] = depth[deepest]
+      partCell[root] = deepest
+    }
+  }
+  const area = new Float64Array(MAX_LABEL + 1)
+  const largest = new Float64Array(MAX_LABEL + 1)
+  const cell = new Int32Array(MAX_LABEL + 1).fill(-1)
+  for (let r = 0; r < runs; r++) {
+    if (parent[r] !== r) continue
+    const l = labels[runFirst[r]]
+    area[l] += partArea[r]
+    if (partArea[r] > largest[l]) {
+      largest[l] = partArea[r]
+      cell[l] = partCell[r]
+    }
+  }
+  return { area, cell }
+}
+
 /**
  * The label points: a Map from label to { lon, lat, area } for each label whose area is at least minAreaKm2.
- * The point is the centre of the cell with the greatest distance to the nearest cell of another label (empty
- * land is another label) or to the edge of the grid, by a two-pass 3-4 chamfer distance; the first cell in row
- * order wins a tie. The area is the sum of the cell areas of the label, in km2 as a whole number.
+ * A label may have several parts (sets of its cells joined through their 8 neighbours); the point goes in the part
+ * with the largest area, at the centre of the cell with the greatest distance to the nearest cell of another label
+ * (empty land is another label) or to the edge of the grid, by a two-pass 3-4 chamfer distance. The first part, and
+ * in it the first cell, in row order wins a tie. The area is that of the whole label, all its parts, in km2 as a
+ * whole number; the limit applies to it.
  */
 export function labelPoints(grid, labels, minAreaKm2 = 2000) {
   const { W, H, size } = grid
@@ -646,9 +731,6 @@ export function labelPoints(grid, labels, minAreaKm2 = 2000) {
       d[i] = v
     }
   }
-  const bestDistance = new Int32Array(MAX_LABEL + 1).fill(-1)
-  const bestCell = new Int32Array(MAX_LABEL + 1)
-  const area = new Float64Array(MAX_LABEL + 1)
   for (let y = H - 1, i = size - 1; y >= 0; y--) {
     for (let x = W - 1; x >= 0; x--, i--) {
       const l = labels[i]
@@ -664,19 +746,13 @@ export function labelPoints(grid, labels, minAreaKm2 = 2000) {
       }
       v = Math.min(v, x + 1 < W && labels[i + 1] === l ? d[i + 1] + 3 : 3)
       d[i] = v
-      area[l] += rowArea[y]
-      // going backwards, so >= leaves the first cell in row order among equals
-      if (v >= bestDistance[l]) {
-        bestDistance[l] = v
-        bestCell[l] = i
-      }
     }
   }
+  const { area, cell } = largestParts(grid, labels, d, rowArea)
   const points = new Map()
   for (let l = 1; l <= MAX_LABEL; l++) {
-    if (bestDistance[l] < 0 || area[l] < minAreaKm2) continue
-    const cell = bestCell[l]
-    points.set(l, { lon: grid.lonOf(cell % W), lat: grid.latOf((cell / W) | 0), area: Math.round(area[l]) })
+    if (cell[l] < 0 || area[l] < minAreaKm2) continue
+    points.set(l, { lon: grid.lonOf(cell[l] % W), lat: grid.latOf((cell[l] / W) | 0), area: Math.round(area[l]) })
   }
   return points
 }
