@@ -127,6 +127,10 @@ cd web
 # 1. Borders: the snapshots of all years and their tiles (PMTiles archives with the identity colour;
 #    about 11 minutes for the tiles; scripts/borders/README.md)
 npm run borders -- --out public/data --cache ../../histmap-borders-cache
+# 1b. Historical provinces: the Roman provinces (lines and names) of the older snapshots; reads the borders and tiles
+#     again the lines archives of the years it changes (scripts/historical-provinces/README.md); run it again after
+#     every border rebuild
+npm run historical-provinces -- --out public/data
 # 2. Cities: the city names per year; reads the borders (scripts/cities/README.md)
 npm run cities -- --out public/data
 # 3. Provinces: the province names and lines of the today era; reads the borders (scripts/provinces/README.md)

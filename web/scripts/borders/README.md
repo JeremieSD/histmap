@@ -19,7 +19,7 @@ node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
 ```
 
-Step 1 of the data build order in `../../README.md` (borders with their tiles → cities → provinces → states → languages → terrain).
+Step 1 of the data build order in `../../README.md` (borders with their tiles → historical provinces → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
 is downloaded again only when it is missing or its checksum is wrong. The build writes into
 `<out>/borders.new/`, tiles the new set there (`tiles.mjs`, below; about 11 minutes for all snapshots) and
@@ -213,6 +213,17 @@ pointers of zoom 8, so the first 16 KB request of an archive finds every tile up
 directory request (full run: header + root + metadata at most 14,464 bytes of 16,384, in `2006.areas.pmtiles`).
 The run writes to `tiles.new/` and replaces `tiles/` only when all archives are done and in the size budget
 (all archives at most 1.5 GB).
+
+**Provinces and partial tiling** (Plan J, `scripts/historical-provinces/README.md`). An index entry with a `provinces`
+key (the file `<year>.provinces.json`, written by `npm run historical-provinces` after the border build) gets the
+features of that file (`k` is `pline` or `plabel`) in the `lines` layer of its lines archive, after the border features;
+its areas archive is as before. `tileBorders(dir, { years })` tiles only the entries of those years: their archives are
+written to `tiles.new/` and then each is renamed over the old one in `tiles/` (a failed run leaves the old archives); the
+other archives and all other keys of the index entries stay, `tiles.new/` is removed, and the 1.5 GB check counts the
+archives that stay too. The historical provinces build calls it for the years whose provinces file it added, changed or
+removed. The data build order is: borders (with their tiles) → historical provinces → cities → provinces → states →
+languages → terrain. A border rebuild makes a new set without `provinces` keys, so run the historical provinces build
+after it; a full `npm run borders:tiles` keeps the provinces (it reads the keys of the index).
 
 **Full run** (2026-10-25, 264 snapshots, buffer 32 px): 528 archives, 971.0 MB (lines 184.1 MB, areas
 786.9 MB; with the old 128 px buffer 1,400.5 MB), about 11 minutes (667 s). The largest archives are

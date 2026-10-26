@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { randomBytes } from 'node:crypto'
@@ -151,6 +151,151 @@ describe('tileBorders', () => {
       rmSync(dir, { recursive: true, force: true })
     }
   })
+})
+
+// A borders folder for the partial tiling and province tests: years with a border line and an area each.
+const featureOf = (properties, geometry) => ({ type: 'Feature', properties, geometry })
+const collectionOf = (...features) => JSON.stringify({ type: 'FeatureCollection', features })
+const lineOf = featureOf({ k: 'line', p: 3 }, { type: 'LineString', coordinates: [[0, 0], [10, 10]] })
+const areaOf = featureOf({ k: 'area', name: 'Test' }, { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] })
+const plabelOf = featureOf({ k: 'plabel', name: 'Asia', area: 120000 }, { type: 'Point', coordinates: [27.34, 37.94] })
+const plineOf = (approx) => featureOf(approx ? { k: 'pline', a: 1 } : { k: 'pline' }, { type: 'LineString', coordinates: [[20, 30], [25, 35]] })
+
+function writeBorders(dir, years) {
+  for (const year of years) {
+    writeFileSync(join(dir, `${year}.lines.json`), collectionOf(lineOf))
+    writeFileSync(join(dir, `${year}.areas.json`), collectionOf(areaOf))
+  }
+  writeFileSync(join(dir, 'index.json'), JSON.stringify(years.map((year) => ({ year, lines: `${year}.lines.json`, areas: `${year}.areas.json` }))))
+}
+
+const readIndex = (dir) => JSON.parse(readFileSync(join(dir, 'index.json'), 'utf8'))
+
+/** The properties of the features in the 0/0/0 tile of an archive file ([] when the archive has no such tile). */
+async function tileProperties(path, layer) {
+  const tile = await new PMTiles(memorySource(new Uint8Array(readFileSync(path)))).getZxy(0, 0, 0)
+  if (!tile) return []
+  const vt = new VectorTile(new PbfReader(new Uint8Array(tile.data))).layers[layer]
+  return Array.from({ length: vt.length }, (_, i) => vt.feature(i).properties)
+}
+
+function withTempDir(run) {
+  return async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'histmap-tiles-'))
+    try {
+      await run(dir)
+    } finally {
+      rmSync(dir, { recursive: true, force: true })
+    }
+  }
+}
+
+describe('tileBorders with provinces', () => {
+  it('tileBorders merges the provinces of an entry', withTempDir(async (dir) => {
+    // the lines file has no feature: the one feature of the lines archive comes from the provinces file
+    writeFileSync(join(dir, '117.lines.json'), collectionOf())
+    writeFileSync(join(dir, '117.areas.json'), collectionOf(areaOf))
+    writeFileSync(join(dir, '117.provinces.json'), collectionOf(plabelOf))
+    writeFileSync(join(dir, 'index.json'), JSON.stringify([{ year: 117, lines: '117.lines.json', areas: '117.areas.json', provinces: '117.provinces.json' }]))
+    tileBorders(dir)
+    expect(await tileProperties(join(dir, 'tiles', '117.lines.pmtiles'), 'lines')).toEqual([{ k: 'plabel', name: 'Asia', area: 120000 }])
+    // the key of the entry stays
+    expect(readIndex(dir)[0]).toEqual({
+      year: 117, lines: '117.lines.json', areas: '117.areas.json', provinces: '117.provinces.json',
+      linesTiles: 'tiles/117.lines.pmtiles', areasTiles: 'tiles/117.areas.pmtiles',
+    })
+  }))
+
+  it('puts the province features next to the border features of the lines archive, and only there', withTempDir(async (dir) => {
+    writeBorders(dir, [-500, 117])
+    writeFileSync(join(dir, '117.provinces.json'), collectionOf(plineOf(false), plineOf(true), plabelOf))
+    const index = readIndex(dir)
+    index[1].provinces = '117.provinces.json'
+    writeFileSync(join(dir, 'index.json'), JSON.stringify(index))
+    tileBorders(dir)
+    const kinds = (props) => props.map((p) => p.k).sort()
+    const lines = await tileProperties(join(dir, 'tiles', '117.lines.pmtiles'), 'lines')
+    expect(kinds(lines)).toEqual(['line', 'plabel', 'pline', 'pline'])
+    // the flag of an approximate line is kept, a sourced line has none
+    expect(lines.filter((p) => p.k === 'pline').map((p) => p.a).sort()).toEqual([1, undefined])
+    // the areas archive and the archives of an entry without provinces are as before
+    expect(kinds(await tileProperties(join(dir, 'tiles', '117.areas.pmtiles'), 'areas'))).toEqual(['area'])
+    expect(kinds(await tileProperties(join(dir, 'tiles', '-500.lines.pmtiles'), 'lines'))).toEqual(['line'])
+  }))
+})
+
+describe('tileBorders with years', () => {
+  it('tileBorders with years tiles only those', withTempDir(async (dir) => {
+    writeBorders(dir, [-500, 100])
+    tileBorders(dir)
+    const kept = ['-500.lines.pmtiles', '-500.areas.pmtiles'].map((name) => join(dir, 'tiles', name))
+    const before = kept.map((path) => readFileSync(path))
+    // why: an old modification time shows at once if an archive that should stay is written again
+    const old = new Date('2001-01-01T00:00:00Z')
+    for (const path of kept) utimesSync(path, old, old)
+    // year 100 gets its provinces; the entry of -500 has a key of its own that must stay
+    writeFileSync(join(dir, '100.provinces.json'), collectionOf(plabelOf))
+    const index = readIndex(dir)
+    index[0].note = 'kept'
+    index[1].provinces = '100.provinces.json'
+    writeFileSync(join(dir, 'index.json'), JSON.stringify(index))
+
+    tileBorders(dir, { years: [100] })
+
+    kept.forEach((path, i) => {
+      expect(readFileSync(path).equals(before[i])).toBe(true)
+      expect(statSync(path).mtimeMs).toBe(old.getTime())
+    })
+    expect((await tileProperties(join(dir, 'tiles', '100.lines.pmtiles'), 'lines')).map((p) => p.k).sort()).toEqual(['line', 'plabel'])
+    expect(existsSync(join(dir, 'tiles.new'))).toBe(false)
+    expect(readdirSync(join(dir, 'tiles')).sort()).toEqual(['-500.areas.pmtiles', '-500.lines.pmtiles', '100.areas.pmtiles', '100.lines.pmtiles'])
+    expect(readIndex(dir)).toEqual([
+      { year: -500, lines: '-500.lines.json', areas: '-500.areas.json', linesTiles: 'tiles/-500.lines.pmtiles', areasTiles: 'tiles/-500.areas.pmtiles', note: 'kept' },
+      { year: 100, lines: '100.lines.json', areas: '100.areas.json', provinces: '100.provinces.json', linesTiles: 'tiles/100.lines.pmtiles', areasTiles: 'tiles/100.areas.pmtiles' },
+    ])
+  }))
+
+  it('tiles the year again after it loses its provinces', withTempDir(async (dir) => {
+    writeBorders(dir, [100])
+    writeFileSync(join(dir, '100.provinces.json'), collectionOf(plabelOf))
+    writeFileSync(join(dir, 'index.json'), JSON.stringify([{ year: 100, lines: '100.lines.json', areas: '100.areas.json', provinces: '100.provinces.json' }]))
+    tileBorders(dir)
+    expect((await tileProperties(join(dir, 'tiles', '100.lines.pmtiles'), 'lines')).map((p) => p.k).sort()).toEqual(['line', 'plabel'])
+    const index = readIndex(dir)
+    delete index[0].provinces
+    writeFileSync(join(dir, 'index.json'), JSON.stringify(index))
+    tileBorders(dir, { years: [100] })
+    expect((await tileProperties(join(dir, 'tiles', '100.lines.pmtiles'), 'lines')).map((p) => p.k)).toEqual(['line'])
+  }))
+
+  it('stops on a year that is not in the index, and tiles nothing for an empty list', withTempDir(async (dir) => {
+    writeBorders(dir, [100])
+    tileBorders(dir)
+    const archive = join(dir, 'tiles', '100.lines.pmtiles')
+    const index = join(dir, 'index.json')
+    const old = new Date('2001-01-01T00:00:00Z')
+    utimesSync(archive, old, old)
+    utimesSync(index, old, old)
+    expect(() => tileBorders(dir, { years: [101] })).toThrow(/101/)
+    tileBorders(dir, { years: [] })
+    // nothing is written: not an archive, not the index
+    expect(statSync(archive).mtimeMs).toBe(old.getTime())
+    expect(statSync(index).mtimeMs).toBe(old.getTime())
+    expect(existsSync(join(dir, 'tiles.new'))).toBe(false)
+  }))
+
+  it('counts the archives it keeps against the size limit', withTempDir(async (dir) => {
+    writeBorders(dir, [-500, 100])
+    tileBorders(dir)
+    const size = (name) => statSync(join(dir, 'tiles', name)).size
+    const fresh = size('100.lines.pmtiles') + size('100.areas.pmtiles')
+    const all = fresh + size('-500.lines.pmtiles') + size('-500.areas.pmtiles')
+    const live = readFileSync(join(dir, 'tiles', '100.lines.pmtiles'))
+    // the new archives alone fit, together with the kept ones they do not
+    expect(() => tileBorders(dir, { years: [100], maxBytes: all - 1 })).toThrow(/over/)
+    expect(readFileSync(join(dir, 'tiles', '100.lines.pmtiles')).equals(live)).toBe(true)
+    expect(() => tileBorders(dir, { years: [100], maxBytes: all })).not.toThrow()
+  }))
 })
 
 const sampleArchive = (year) => {

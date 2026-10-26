@@ -11,6 +11,7 @@
     "e2e": "playwright test",
     "borders": "node scripts/borders/build.mjs",
     "borders:tiles": "node scripts/borders/tiles.mjs",
+    "historical-provinces": "node scripts/historical-provinces/build.mjs",
     "cities": "node scripts/cities/build.mjs",
     "states": "node scripts/cities/states.mjs",
     "languages": "node scripts/cities/languages.mjs",

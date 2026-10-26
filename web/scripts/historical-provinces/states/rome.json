@@ -1,0 +1,24 @@
+{
+  "state": "Rome",
+  "note": "First table, for the smoke run of the build: ten provinces of Trajan's and Hadrian's empire, with their dates narrowed to 106-130 so that only the snapshots 117 and 127 are built. The curation of the whole table (about 200 entries) replaces it.",
+  "rulers": [
+    "Roman Republic", "Rome", "Roman Empire", "Rome (Constantinus)", "Rome (Maximian)",
+    "Rome (Galerius)", "Rome (Diocletianus)", "Western Roman Empire", "Eastern Roman Empire"
+  ],
+  "barriers": [
+    { "from": 72, "to": 293, "set": "awmc-200" },
+    { "from": 293, "to": 641, "set": "awmc-late" }
+  ],
+  "provinces": [
+    { "id": "aegyptus", "name": "Aegyptus", "en": "Egypt", "qid": "Q202311", "from": 106, "to": 130, "ohm": [2849193], "note": "OHM 2849193 lasts from -27 to 641" },
+    { "id": "lusitania", "name": "Lusitania", "en": "Lusitania", "qid": "Q188650", "from": 106, "to": 130, "ohm": [2697833], "note": "OHM 2697833 lasts from -28 to 409" },
+    { "id": "baetica", "name": "Baetica", "en": "Hispania Baetica", "qid": "Q219415", "from": 106, "to": 130, "ohm": [2697835], "note": "OHM 2697835 lasts from -14 to 409" },
+    { "id": "tarraconensis", "name": "Tarraconensis", "en": "Hispania Tarraconensis", "qid": "Q216791", "from": 106, "to": 130, "ohm": [2697836], "note": "OHM 2697836 lasts from -27 to 295" },
+    { "id": "lugdunensis", "name": "Lugdunensis", "en": "Gallia Lugdunensis", "qid": "Q10971", "from": 106, "to": 130, "ohm": [2849410], "note": "OHM 2849410 lasts from -27 to 476" },
+    { "id": "asia", "name": "Asia", "en": "Asia", "qid": "Q210718", "from": 106, "to": 130, "seeds": [[27.34, 37.94]], "note": "capital Ephesus" },
+    { "id": "galatia", "name": "Galatia", "en": "Galatia", "qid": "Q1249412", "from": 106, "to": 130, "seeds": [[32.86, 39.94]], "note": "capital Ancyra" },
+    { "id": "cappadocia", "name": "Cappadocia", "en": "Cappadocia", "qid": "Q33490", "from": 106, "to": 130, "seeds": [[35.49, 38.72]], "note": "capital Caesarea" },
+    { "id": "macedonia", "name": "Macedonia", "en": "Macedonia", "qid": "Q207497", "from": 106, "to": 130, "seeds": [[22.94, 40.64]], "note": "capital Thessalonica" },
+    { "id": "achaia", "name": "Achaia", "en": "Achaea", "qid": "Q204772", "from": 106, "to": 130, "seeds": [[22.88, 37.91]], "note": "capital Corinth" }
+  ]
+}

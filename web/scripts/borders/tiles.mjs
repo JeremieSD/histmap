@@ -1,6 +1,6 @@
 // Tiles each year's border GeoJSON into PMTiles archives (lines and areas), so the app
 // reads ready-made vector tiles instead of cutting GeoJSON in the browser.
-import { readFileSync, writeFileSync, mkdirSync, rmSync, renameSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, renameSync, statSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import { join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -51,33 +51,74 @@ function archive(collection, layer) {
   return writePmtiles(tiles, meta)
 }
 
-// Tiles every snapshot of a borders folder into its tiles/ folder and adds the keys linesTiles and
-// areasTiles to its index.json. The border build calls it on its new set, before that set goes live.
-export function tileBorders(bordersDir) {
+// The features of one part of an entry. The lines part of an entry with a `provinces` key (the historical provinces
+// build) also holds the province features, so the lines archive carries them in its `lines` layer.
+function collectionOf(bordersDir, entry, layer) {
+  const collection = JSON.parse(readFileSync(join(bordersDir, entry[layer]), 'utf8'))
+  if (layer !== 'lines' || !entry.provinces) return collection
+  const provinces = JSON.parse(readFileSync(join(bordersDir, entry.provinces), 'utf8'))
+  return { ...collection, features: [...collection.features, ...provinces.features] }
+}
+
+// The size of an archive (path relative to the borders folder), 0 when there is none (a folder that was never tiled).
+function sizeOf(bordersDir, relative) {
+  if (!relative) return 0
+  try {
+    return statSync(join(bordersDir, relative)).size
+  } catch {
+    return 0
+  }
+}
+
+// Tiles the snapshots of a borders folder into its tiles/ folder and adds the keys linesTiles and areasTiles to its
+// index.json. The border build calls it on its new set, before that set goes live. An entry with a `provinces` key
+// has those features in its lines archive too. With `years` only those entries are tiled and the other archives
+// stay as they are (the historical provinces build tiles the years it changes). `maxBytes` is the size limit of
+// all archives, the kept ones included.
+export function tileBorders(bordersDir, { years, maxBytes = MAX_TOTAL_BYTES } = {}) {
   const indexPath = join(bordersDir, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8'))
+  const only = years === undefined ? null : new Set(years)
+  if (only !== null) {
+    for (const year of only) if (!index.some((entry) => entry.year === year)) throw new Error(`tileBorders: year ${year} is not in ${indexPath}`)
+    if (only.size === 0) return
+  }
   const fresh = join(bordersDir, 'tiles.new')
   rmSync(fresh, { recursive: true, force: true })
   mkdirSync(fresh, { recursive: true })
+  // the archives that stay count against the size limit too
   let total = 0
   for (const entry of index) {
+    if (only !== null && !only.has(entry.year)) total += sizeOf(bordersDir, entry.linesTiles) + sizeOf(bordersDir, entry.areasTiles)
+  }
+  let tiled = 0
+  for (const entry of index) {
+    if (only !== null && !only.has(entry.year)) continue
     for (const layer of ['lines', 'areas']) {
-      const collection = JSON.parse(readFileSync(join(bordersDir, entry[layer]), 'utf8'))
-      const bytes = archive(collection, layer)
+      const bytes = archive(collectionOf(bordersDir, entry, layer), layer)
       const name = `${entry.year}.${layer}.pmtiles`
       writeFileSync(join(fresh, name), bytes)
       entry[`${layer}Tiles`] = `tiles/${name}`
       total += bytes.length
-      if (total > MAX_TOTAL_BYTES) throw new Error(`Archives are over 1.5 GB (${total} bytes so far)`)
+      tiled++
+      if (total > maxBytes) throw new Error(`Archives are over ${maxBytes === MAX_TOTAL_BYTES ? '1.5 GB' : `${maxBytes} bytes`} (${total} bytes so far)`)
     }
     console.log(`${entry.year}: ${(total / 1e6).toFixed(1)} MB so far`)
   }
-  // why: swap only when every year is done, so a failed run leaves the old tiles intact
   const live = join(bordersDir, 'tiles')
-  rmSync(live, { recursive: true, force: true })
-  renameSync(fresh, live)
+  if (only === null) {
+    // why: swap only when every year is done, so a failed run leaves the old tiles intact
+    rmSync(live, { recursive: true, force: true })
+    renameSync(fresh, live)
+  } else {
+    // why: every new archive is written before the first one replaces an old one (a failed run leaves the old tiles
+    // intact); renaming a file over its old one is one step, so a reader sees the old or the new archive, never a half
+    mkdirSync(live, { recursive: true })
+    for (const name of readdirSync(fresh)) renameSync(join(fresh, name), join(live, name))
+    rmSync(fresh, { recursive: true, force: true })
+  }
   writeFileSync(indexPath, `${JSON.stringify(index)}\n`)
-  console.log(`Wrote ${index.length * 2} archives, ${(total / 1e6).toFixed(1)} MB`)
+  console.log(`Wrote ${tiled} archives, ${(total / 1e6).toFixed(1)} MB${only === null ? '' : ' with the kept ones'}`)
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

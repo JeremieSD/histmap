@@ -1,0 +1,147 @@
+# Historical provinces
+
+In the older eras, a state that had named provinces shows them: faint lines between the provinces and the province
+names in the lettering of the era. Rome is the first state (Aegyptus, Africa, Asia, Achaia, Lugdunensis, ...). The today
+era keeps its own modern provinces (`scripts/provinces/`) and does not change. Design:
+`docs/superpowers/specs/2026-10-26-historical-provinces-design.md`; plan:
+`docs/superpowers/plans/2026-10-26-plan-j-historical-provinces.md`.
+
+```bash
+cd web
+npm run historical-provinces -- --out public/data [--cache ../../histmap-provinces-cache]
+node scripts/historical-provinces/preview.mjs --out public/data --years 117,200 [--png]   # to web/perf-out/provinces/
+```
+
+This is step 1b of the data build order in `../../README.md`: borders → historical provinces → cities → provinces →
+states → languages → terrain. It reads the border snapshots and their tiles (`<out>/borders/`,
+`scripts/borders/README.md`), so it runs after them. A border rebuild makes a new set without provinces: run this build
+again after it.
+
+## Sources and licences
+
+| Source | Licence | Use |
+|---|---|---|
+| [OpenHistoricalMap](https://www.openhistoricalmap.org/) relations of Roman provinces (`ohm` ids in the table) | CC0 1.0 | the exact shape of a province, by relation id, through its Overpass API (`out geom meta`); the ways are joined into rings |
+| [AWMC geodata](https://github.com/AWMC/geodata) (Ancient World Mapping Center), commit `7ecf8bc` | ODbL 1.0 | two files of province boundary lines: about 200 CE (`awmc-200`, 80 lines) and after Diocletian (`awmc-late`, 96 lines); `files.json` has the sha256 of each |
+| Wikidata | CC0 1.0 | the QIDs, Latin labels and capitals, read while the tables are curated (the build does not read Wikidata) |
+| The border data (`scripts/borders/`) | GPL-3.0 and CC BY 4.0 | the area of the state in each snapshot |
+
+The lines of AWMC have no names and have gaps, so they serve as barriers and not as shapes. The map tiles and the
+"a-la-carte" data of AWMC are CC BY-NC and are not used; DARMC and klokantech are not used. The downloads go to the
+cache folder (default `histmap-provinces-cache` next to the repository): a file whose checksum is right is not
+downloaded again, and the OHM answer is kept as `ohm-relations-<hash of the sorted ids>.json` (a new list of ids is a
+new download). The build writes the sources, with the relation ids, versions and times, to
+`<out>/historical-provinces-SOURCE.txt`; the ODbL notice for the AWMC lines is there.
+
+## Method
+
+For each border snapshot where a state has an area (spec section 6; the code is `grid.mjs` and `build.mjs`):
+
+1. **Area of the state.** The areas of the snapshot whose ruler is in the `rulers` of the table. A client area (its
+   ruler is the state, its name is not: "Judea" under "Roman Empire") joins only when an active province has a seed in
+   it. The seed must lie in the polygon of the border data, so pick a seed that is inside it.
+2. **Active provinces.** The entries with `from <= year < to`.
+3. **Grid.** Cells of 0.01 degrees (about 1.1 km) over the box of the area plus 1 degree; the area is drawn into the
+   cells (a cell is in when its centre is in a polygon). The grid of 117 has 20.7 million cells.
+4. **Sources.** The exact shapes (the union of the OHM relations of an entry), cut to the area, fixed, in table order: a
+   cell keeps the first province that covers it. The seeds of the entries without a shape, each moved to the nearest
+   free cell of the area within 60 cells.
+5. **Fill.** One shortest-path fill from all sources (8 neighbours, costs in 0.1 km, the east-west step scaled by the
+   latitude). A fill does not enter a fixed cell. Entering a barrier cell (an AWMC line drawn 2 cells wide, the set of
+   the period) costs 1,000 km more, so a fill crosses a barrier only into land that no fill reaches from its own side.
+   A shape spreads at most 50 km beyond itself (only into the slivers up to the border), a seed province 800 km from its
+   nearest seed (`maxKm` of the entry changes this). A cell that no source reaches stays without a province: no name is
+   better than a wrong one.
+6. **Lines.** The cell edges between two provinces, joined, simplified (Douglas-Peucker, 0.75 cell) and smoothed
+   (Chaikin, 2 rounds), rounded to 0.001 degrees. A line is *sourced* (`{ k: 'pline' }`) where a cell next to it is a
+   cell of an exact shape or a barrier cell is within 2 cells; else it is *approximate* (`{ k: 'pline', a: 1 }`, drawn
+   dotted). A closed line shorter than 10 km (a ring round a few cells) is left out, and two lines with the same points
+   are one line.
+7. **Names.** For each province of 2,000 km2 or more, a point (`{ k: 'plabel', name, area }`) at the cell farthest from
+   the edge of the largest part of its region.
+8. **Report** (below).
+
+Output of the build:
+
+- `<out>/borders/<year>.provinces.json`: a FeatureCollection of those features, for each snapshot with provinces;
+- the key `provinces` (that file name) on those entries of `<out>/borders/index.json`, removed from the others;
+- `<out>/historical-provinces.json`: the sorted QIDs of the tables as numbers (the marker labels of the province items go
+  away in the older eras), and `<out>/historical-provinces-SOURCE.txt`;
+- the lines archives of the years whose provinces file was added, changed or removed (or is newer than its archive, as
+  after a run that stopped) are tiled again with the province features in their `lines` layer (`tileBorders` with
+  `years`, `scripts/borders/README.md`); all other archives stay. A second run changes nothing.
+
+The build writes nothing and stops when a table is not valid (the message names the file and the entry), an OHM
+relation is missing or does not close (it names the relation), an AWMC file is not the pinned one, or a file would pass
+3 MB.
+
+## The table
+
+`states/<state>.json`, one file for each state; the build reads all of them. The build checks it with `validateTable`
+(`table.mjs`).
+
+```json
+{
+  "state": "Rome",
+  "rulers": ["Roman Republic", "Rome", "Roman Empire", "Rome (Constantinus)", "Western Roman Empire"],
+  "barriers": [{ "from": 72, "to": 293, "set": "awmc-200" }, { "from": 293, "to": 641, "set": "awmc-late" }],
+  "provinces": [
+    { "id": "aegyptus", "name": "Aegyptus", "en": "Egypt", "qid": "Q202311", "from": -29, "to": 298, "ohm": [2849193] },
+    { "id": "asia", "name": "Asia", "en": "Asia", "qid": "Q210718", "from": -132, "to": 297, "seeds": [[27.34, 37.94]], "note": "capital Ephesus" }
+  ]
+}
+```
+
+- Years are astronomical (1 BCE is 0, 241 BCE is -240); `from` is in, `to` is out.
+- `name` is on the map and uses only the letters A-Z and spaces (the Latin name that Rome used: `Lugdunensis`, not
+  "Provincia Lugdunensis", no "Regio I"); `en` is the English name (not on the map); `qid` is the Wikidata item.
+- An entry has `ohm` (relation ids; their union is the shape), or `seeds` (`[lon, lat]`, the capital first, then the
+  places of detached parts), or both: then the shape is used, and the seeds only open client areas.
+- One entry for each stable shape and name: a province that changes its extent gets a new entry. Dates give the life of
+  the unit; the border data gives where the state ruled, and an entry draws only on that land.
+- `barriers` gives the AWMC set of each period (`awmc-200`, `awmc-late`); the AWMC files load only when a table has any.
+- `note` (on an entry, or on the table) says where a date or a choice comes from. `maxKm` changes the 800 km limit.
+- The build asks OHM for all relations of the tables in one request and stops at the first one that is missing or
+  does not close (4 of the 144 relations of the research sample did not make a shape), so try each new OHM id with a
+  build and read the error.
+
+`states/rome.json` has ten provinces valid from 106 to 130 for the first run of the build; Plan J tasks 5 and 6 replace
+it with the whole table (about 200 entries).
+
+## The report
+
+The build prints one line for each snapshot and state, for example
+
+```
+117 Rome: 10 of 10 provinces placed; 10 names; lines 4,126 km (3,383 sourced, 743 approximate); 38.8 % of the area without a province; 0.6 s; at the spread limit: aegyptus, ...
+```
+
+and then the lists that are not empty: `seeds moved` (a seed that was not in the area, and how far it moved), `seed not
+placed` (a province with a seed that has no free cell of the area within 60 cells), `no cell` (a province with no cell at
+all: a shape that misses the area, or no seed placed), `at the spread limit`. At the end a summary lists the seeds not
+placed and the provinces without a cell with their years, and the snapshots where more than 5 % of the area has no
+province. `buildHistoricalProvinces` gives the same as objects: `{ year, state, active, placed, snapped, unplaced,
+empty, capped, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`).
+
+For a finished table, read the report of every snapshot: no seed placed wrongly, no province without a cell (or a `note`
+that says why), a small share of the area without a province (a large empty region is a missing province), and no
+province at the spread limit where it should reach the next one.
+
+## Preview
+
+`preview.mjs --out <dir> --years 117,200 [--png]` draws each snapshot to `web/perf-out/provinces/<year>.svg` (and
+`<year>.png` with `--png`, through Playwright's chromium): the areas of the state, the lines (solid where sourced, dotted
+where approximate) and the names, over a grid of degrees, in a plate carree view (the longitude scaled by the cosine of
+the middle latitude). Compare it with a standard map of the Roman provinces of that time.
+
+## Known limits
+
+- A computed line lies half way (by path length) between two capitals, and is no more than a guess; it is dotted.
+- The cost of a step has a resolution of 0.1 km: at 60 N the east-west step is 7.8 % too long, so a limit of 800 km
+  there is about 740 km east-west. Near the equator the error is below 1 %.
+- A name is at the deepest cell of the largest part of its province; on a tie the first cell in row order wins. A long
+  strip of constant width would get its name at one end. In the previews of 117 (Mauretanias, Africa, Cyrenaica, Egypt)
+  the widths of the border polygons change, so the names sat near the middle.
+- A line or a name never leaves the area of the state in the border data, so a province that the data gives to
+  another ruler in a snapshot has no line there.
+- Only the Ptolemaic and Mappa styles show provinces (Plan J task 4); the names have no hover text.
