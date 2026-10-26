@@ -84,7 +84,8 @@ const DEF = {
   ],
   // The Roman provinces (Plan J): thin lines and the names in dark ink, in the italic of the city names (not
   // the rubric blackletter of the country names), with a vellum halo.
-  provinces: { font: 'EB Garamond Italic', ink: 'rgba(42, 28, 20, 0.8)', halo: 'rgba(238, 223, 192, 0.7)', spacing: 0.06 },
+  // why: as in the Ptolemaic era, a darker ink and a fuller halo than the first values (0.8 and 0.7)
+  provinces: { font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', spacing: 0.06 },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: VELLUM, ring: RUBRIC, quiet: true, labelsBelow: 'city-labels' },

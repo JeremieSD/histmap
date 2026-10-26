@@ -34,8 +34,9 @@ export const OLD_WATER_NOW = ['all', ['<=', ['coalesce', ['get', 'from'], -10000
 const borderWidth = (w) => ['case', ['==', ['get', 'p'], 1], w * 0.7, w];
 /** Border line opacity: minor lines (`p == 1`) are faint. */
 const BORDER_OPACITY = ['case', ['==', ['get', 'p'], 1], 0.45, 1];
-/** Opacity of the province lines and dots (`provinceLayers`): faint, and a little stronger as the map zooms in. */
-const PROVINCE_LINE_OPACITY = ['interpolate', ['linear'], ['zoom'], 3, 0.35, 5, 0.6];
+/** Opacity of the province lines and dots (`provinceLayers`): light, and stronger as the map zooms in.
+ *  why: 0.5 to 0.85, not 0.35 to 0.6: on the faded state fill the lines of 0.6 were hard to see (Task 5 screenshots) */
+const PROVINCE_LINE_OPACITY = ['interpolate', ['linear'], ['zoom'], 3, 0.5, 5, 0.85];
 
 /** Country name size by the total area (km²) of the name: 10 px for small states, 18 px for empires. */
 const NAME_SIZE = ['interpolate', ['linear'], ['get', 'area'], 0, 10, 50000, 11, 500000, 14, 5000000, 18];
@@ -247,7 +248,8 @@ function provinceLayers(def) {
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': ink,
-        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.5, 6, 0.9],
+        // why: thinner than the borders of the era (0.8 to 1 px and more), so a province line does not read as a border
+        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 6, 1.1],
         'line-opacity': PROVINCE_LINE_OPACITY,
       },
     },
@@ -258,7 +260,7 @@ function provinceLayers(def) {
       layout: { 'line-join': 'round', 'line-cap': 'round' },
       paint: {
         'line-color': ink,
-        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1, 6, 1.4],
+        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1.3, 6, 1.8],
         'line-opacity': PROVINCE_LINE_OPACITY,
         'line-dasharray': [0, 2.5],
       },
@@ -280,7 +282,8 @@ function provinceLayers(def) {
         // The names lie on the globe, so that none hangs out in space past the edge.
         'text-pitch-alignment': 'map',
       },
-      paint: { 'text-color': ink, 'text-halo-color': halo, 'text-halo-width': 1.2, 'text-halo-blur': 0.5 },
+      // why: halo 1.5 px, not 1.2: the thin capitals need a fuller halo to read on a tinted state fill
+      paint: { 'text-color': ink, 'text-halo-color': halo, 'text-halo-width': 1.5, 'text-halo-blur': 0.5 },
     },
   ];
 }

@@ -787,10 +787,10 @@ describe('historical province layers', () => {
 
   it('the era options: the lettering of each era', () => {
     expect(ERA_DEFS.ptolemaic.provinces).toEqual({
-      font: 'Cinzel Regular', ink: 'rgba(90, 61, 34, 0.85)', halo: 'rgba(232, 211, 162, 0.7)', upper: true, spacing: 0.18,
+      font: 'Cinzel Regular', ink: 'rgba(56, 37, 20, 0.98)', halo: 'rgba(238, 222, 182, 0.92)', upper: true, spacing: 0.18,
     });
     expect(ERA_DEFS.mappa.provinces).toEqual({
-      font: 'EB Garamond Italic', ink: 'rgba(42, 28, 20, 0.8)', halo: 'rgba(238, 223, 192, 0.7)', spacing: 0.06,
+      font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', spacing: 0.06,
     });
     // The fonts are fontstacks that the era draws already (no new glyph files).
     expect(ERA_DEFS.ptolemaic.provinces.font).toBe(ERA_DEFS.ptolemaic.fonts.names);
@@ -800,8 +800,8 @@ describe('historical province layers', () => {
   it.each(WITH)('%s: solid lines where a source gives the line, faint and thin, from zoom 3', (era) => {
     const [lines] = threeOf(era);
     expect(lines.paint['line-color']).toBe(ERA_DEFS[era].provinces.ink);
-    expect(lines.paint['line-width']).toEqual([...ZOOM, 3, 0.5, 6, 0.9]);
-    expect(lines.paint['line-opacity']).toEqual([...ZOOM, 3, 0.35, 5, 0.6]);
+    expect(lines.paint['line-width']).toEqual([...ZOOM, 3, 0.6, 6, 1.1]);
+    expect(lines.paint['line-opacity']).toEqual([...ZOOM, 3, 0.5, 5, 0.85]);
     expect(lines.paint['line-dasharray']).toBeUndefined();
     expect(lines.layout['line-cap']).not.toBe('round');
   });
@@ -811,7 +811,7 @@ describe('historical province layers', () => {
     expect(dots.layout['line-cap']).toBe('round');
     expect(dots.paint['line-dasharray']).toEqual([0, 2.5]);
     expect(dots.paint['line-color']).toBe(ERA_DEFS[era].provinces.ink);
-    expect(dots.paint['line-width']).toEqual([...ZOOM, 3, 1, 6, 1.4]);
+    expect(dots.paint['line-width']).toEqual([...ZOOM, 3, 1.3, 6, 1.8]);
     expect(dots.paint['line-opacity']).toEqual(lines.paint['line-opacity']);
   });
 
@@ -827,7 +827,7 @@ describe('historical province layers', () => {
     // The names lie on the globe, so that none hangs out in space past the edge.
     expect(names.layout['text-pitch-alignment']).toBe('map');
     expect(names.paint).toEqual({
-      'text-color': provinces.ink, 'text-halo-color': provinces.halo, 'text-halo-width': 1.2, 'text-halo-blur': 0.5,
+      'text-color': provinces.ink, 'text-halo-color': provinces.halo, 'text-halo-width': 1.5, 'text-halo-blur': 0.5,
     });
     // The today era draws its provinces with the same size and show rule.
     const today = layerOf(styleOf('today'), 'province-names');
