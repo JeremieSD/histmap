@@ -193,8 +193,10 @@ uses one array per bucket.
   `historical-province-lines` (`k == 'pline'`, no `a`: thin solid line), `historical-province-dots` (`a == 1`:
   round dots) from zoom 3, below the borders and above the relief; and `historical-province-names`
   (`k == 'plabel'`) in the era's lettering, the size by area as the today provinces, the provinces of 40,000 km²
-  and more from zoom 4 and all from zoom 5, the largest first, placed after the country names (lowest priority
-  of the map names).
+  and more from zoom 4 and all from zoom 5, the largest first. The names layer is the top symbol layer (just
+  above the city names), so the province names are placed first; the city names, drawings and country names
+  move aside or drop where a province name sits (ruling of Task 4: below the country names, most province
+  names were dropped: 2 of 9 at zoom 4, none over Gaul at zoom 5).
 - Ptolemaic: Cinzel in capitals, letter-spaced, in brown pen ink (not the red of the country names). Mappa: EB
   Garamond Italic in ink. The exact paint is tuned by screenshot.
 - `src/main.js`: in the quiet look of an older era, the QIDs of `historical-provinces.json` get no marker label
