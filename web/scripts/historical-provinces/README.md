@@ -106,8 +106,9 @@ relation is missing or does not close (it names the relation), an AWMC file is n
   does not close (4 of the 144 relations of the research sample did not make a shape), so try each new OHM id with a
   build and read the error.
 
-`states/rome.json` has ten provinces valid from 106 to 130 for the first run of the build; Plan J tasks 5 and 6 replace
-it with the whole table (about 200 entries).
+`states/rome.json` has the provinces of the republic and the principate, from Sicilia (241 BCE) to the reform of
+Diocletian (Plan J task 5, 97 entries); task 6 adds the late empire. Its `note` lists the snapshots where the border
+data gives Rome land that no province held, or leaves out land of a province.
 
 ## The report
 
@@ -142,6 +143,14 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
 ## Known limits
 
 - A computed line lies half way (by path length) between two capitals, and is no more than a guess; it is dotted.
+- A shape spreads up to 50 km into the land of a seed province next to it, when that land is nearer to the shape than
+  to the seed: so the line between the two lies up to 50 km inside the seed province (dotted). Example: Belgica and
+  Germania at 0, where the line runs east of the Rhine.
+- The fill crosses a narrow strait where the land of the border data touches across it (the Hellespont, the Bosporus,
+  the Strait of Messina): before the barriers of 72, a seed province can reach over it (Asia and Bithynia et Pontus
+  take a strip of the Thracian coast at -109 to -62). A shape on both sides (Italia and Sicilia) stops this.
+- `maxKm` keeps a seed province out of land that the border data gives to the state but no province held, such as
+  Sophene and Mesopotamia for Cappadocia (450 km); without it the province takes that land up to 800 km.
 - The cost of a step has a resolution of 0.1 km: at 60 N the east-west step is 7.8 % too long, so a limit of 800 km
   there is about 740 km east-west. Near the equator the error is below 1 %.
 - A name is at the deepest cell of the largest part of its province; on a tie the first cell in row order wins. A long
