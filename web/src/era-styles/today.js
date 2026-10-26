@@ -4,7 +4,7 @@
 // land (partly transparent, so the terrain shows), thin dark-brown borders, and the local country
 // names in spaced Roman capitals. No roads and no base-map place names.
 import { DARK_LOOK } from '../items-layer.js';
-import { PROVINCE_FONT } from '../provinces.js';
+import { PROVINCE_FONT, PROVINCE_FROM, PROVINCE_SIZE } from '../provinces.js';
 import { COUNTRIES, countryColourExpr, countryNameExpr, countryOf } from './countries.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -57,13 +57,6 @@ const COVER = [
 const BY_AREA = ['interpolate', ['linear'], ['get', 'area'], 0, 12, 50000, 13, 300000, 16, 1500000, 21, 8000000, 28];
 /** The names grow a little as the map zooms in, as names painted on the land would. */
 const NAME_SIZE = ['interpolate', ['linear'], ['zoom'], 2, ['*', 0.85, BY_AREA], 5, BY_AREA, 8, ['*', 1.6, BY_AREA]];
-
-/** Province name size by area (km²) at zoom 5: 11 px (a little above the 10 px city names) for small
- *  provinces, 15.5 px for the largest, so below most country names; larger closer in, as the country names. */
-const PROVINCE_BY_AREA = ['interpolate', ['linear'], ['get', 'area'], 0, 11, 20000, 11.5, 100000, 13, 500000, 14.5, 1500000, 15.5];
-const PROVINCE_SIZE = ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.9, PROVINCE_BY_AREA], 5, PROVINCE_BY_AREA, 8, ['*', 1.4, PROVINCE_BY_AREA]];
-/** Large provinces (from 40,000 km²) show from zoom 4, all from zoom 5. */
-const PROVINCE_FROM = ['step', ['zoom'], false, 4, ['>=', ['get', 'area'], 40000], 5, true];
 
 /** Shallow band width (px) by zoom; it lies inside the water (offset by half its width). */
 const SHALLOW_WIDTH = ['interpolate', ['linear'], ['zoom'], 0, 3, 3, 8, 5, 12, 7, 14];

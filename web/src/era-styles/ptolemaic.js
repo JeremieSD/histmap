@@ -88,6 +88,9 @@ const DEF = {
       paint: { 'line-color': '#5a3d22', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.7, 5, 1.2] },
     },
   ],
+  // The Roman provinces (Plan J): thin lines and the names in a brown pen ink (not the red of the country
+  // names), in spaced Cinzel capitals with a papyrus halo.
+  provinces: { font: 'Cinzel Regular', ink: 'rgba(90, 61, 34, 0.85)', halo: 'rgba(232, 211, 162, 0.7)', upper: true, spacing: 0.18 },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPYRUS, ring: '#9e2a1c', quiet: true, labelsBelow: 'city-labels' },

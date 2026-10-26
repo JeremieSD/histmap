@@ -5,6 +5,7 @@
 // (text-variable-anchor).
 import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
+import { PROVINCE_FROM, PROVINCE_SIZE } from '../provinces.js';
 import { SKY } from '../tokens.js';
 import OLD_WATER_URL from './old-water.json?url';
 
@@ -32,6 +33,8 @@ export const OLD_WATER_NOW = ['all', ['<=', ['coalesce', ['get', 'from'], -10000
 const borderWidth = (w) => ['case', ['==', ['get', 'p'], 1], w * 0.7, w];
 /** Border line opacity: minor lines (`p == 1`) are faint. */
 const BORDER_OPACITY = ['case', ['==', ['get', 'p'], 1], 0.45, 1];
+/** Opacity of the province lines and dots (`provinceLayers`): faint, and a little stronger as the map zooms in. */
+const PROVINCE_LINE_OPACITY = ['interpolate', ['linear'], ['zoom'], 3, 0.35, 5, 0.6];
 
 /** Country name size by the total area (km²) of the name: 10 px for small states, 18 px for empires. */
 const NAME_SIZE = ['interpolate', ['linear'], ['get', 'area'], 0, 10, 50000, 11, 500000, 14, 5000000, 18];
@@ -71,7 +74,11 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * (`old-water-coast`). Extra layers with `above: 'sea-cover'` (the era's coast lines along today's coast) go
  * below the old water, which hides them where the coast was elsewhere; those with `above: 'old-water-coast'`
  * (graticules, rhumb lines) go over it;
- * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era).
+ * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era);
+ * `provinces: { font, ink, halo, upper = false, spacing = 0.08 }` adds the historical provinces (Plan J) from the
+ * province features of the lines archives (see `provinceLayers`): the lines and dots just below `borders-start`, the
+ * names just below the country names, in the fontstack `font` and the colour `ink` with a `halo`; `upper` writes
+ * the names in capitals, `spacing` is their letter spacing (em). The layers come after the era's own extra layers.
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
@@ -188,7 +195,8 @@ export function buildEraStyle(def, ctx) {
     },
   ];
   const drawn = def.drawings === false ? base.filter((l) => l.id !== 'drawings') : base;
-  const placed = insertExtras(drawn, def.extraLayers?.(ctx) ?? []);
+  // The province layers follow the era's own extras, so they lie above the era's layers with the same anchor.
+  const placed = insertExtras(drawn, [...(def.extraLayers?.(ctx) ?? []), ...(def.provinces ? provinceLayers(def) : [])]);
   // With `namesFirst` the country names go on top, so they are placed before the city names and drawings.
   const ordered = def.namesFirst
     ? [...placed.filter((l) => l.id !== 'country-names'), placed.find((l) => l.id === 'country-names')]
@@ -213,6 +221,65 @@ export function buildEraStyle(def, ctx) {
     },
     layers,
   };
+}
+
+/**
+ * The layers of the historical provinces of an era (`def.provinces`, Plan J). They read the province features
+ * that the border tiler puts into the lines archive of a snapshot, through the `borders-end` source, so the
+ * border swap moves them with the borders: the lines between the provinces of a state (`k: 'pline'`), solid
+ * where an open source gives the line and round dots where the line is computed (`a: 1`), and the province
+ * names (`k: 'plabel'`). The lines and dots have the default anchor of an extra layer (above `rivers` and the
+ * relief, below `borders-start`); the sea cover hides what runs on past the coast. The names go just above the
+ * old shore lines (`old-water-coast`) of an era with a sea cover, else just above `borders-end`: just below the
+ * country names (unless the era has `namesFirst`). The country names are placed first, so the province names
+ * have the lowest priority of the map names.
+ */
+function provinceLayers(def) {
+  const { font, ink, halo, upper = false, spacing = 0.08 } = def.provinces;
+  const pline = isKind('pline');
+  return [
+    {
+      id: 'historical-province-lines', type: 'line', source: 'borders-end', minzoom: 3,
+      filter: ['all', pline, ['!', ['has', 'a']]],
+      layout: { 'line-join': 'round' },
+      paint: {
+        'line-color': ink,
+        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.5, 6, 0.9],
+        'line-opacity': PROVINCE_LINE_OPACITY,
+      },
+    },
+    {
+      id: 'historical-province-dots', type: 'line', source: 'borders-end', minzoom: 3,
+      filter: ['all', pline, ['==', ['get', 'a'], 1]],
+      // why: a dash of length 0 with a round cap is a dot; the gap between two dots is 2.5 line widths
+      layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: {
+        'line-color': ink,
+        'line-width': ['interpolate', ['linear'], ['zoom'], 3, 1, 6, 1.4],
+        'line-opacity': PROVINCE_LINE_OPACITY,
+        'line-dasharray': [0, 2.5],
+      },
+    },
+    {
+      // From zoom 4, where PROVINCE_FROM shows the large provinces; the size and the rule are those of the today provinces.
+      id: 'historical-province-names', above: def.seaCover ? 'old-water-coast' : 'borders-end',
+      type: 'symbol', source: 'borders-end', minzoom: 4, filter: ['all', isKind('plabel'), PROVINCE_FROM],
+      layout: {
+        'text-field': ['get', 'name'],
+        'text-font': [font],
+        'text-size': PROVINCE_SIZE,
+        'text-transform': upper ? 'uppercase' : 'none',
+        'text-letter-spacing': spacing,
+        'text-max-width': 7,
+        'text-padding': 4,
+        // The largest provinces are placed first.
+        'symbol-sort-key': ['-', ['get', 'area']],
+        // The names lie on the globe, so that none hangs out in space past the edge.
+        'text-pitch-alignment': 'map',
+      },
+      paint: { 'text-color': ink, 'text-halo-color': halo, 'text-halo-width': 1.2, 'text-halo-blur': 0.5 },
+    },
+  ];
 }
 
 /**

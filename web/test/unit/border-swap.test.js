@@ -31,7 +31,10 @@ describe('border swap', () => {
     expect(Object.keys(slots)).toEqual(['start', 'end', 'areas']);
     expect(slots.end).toEqual({ sid: 'borders-end', layers: ['borders-end', 'country-names'], parked: false, url: null });
     expect(slots.areas.layers).toEqual(['fills', 'blaeu-wash']);
-    expect(slotsOf(eraStyleFor(1200, CTX)).end.layers).toEqual(['borders-end', 'mappa-border-rule', 'country-names']);
+    // Mappa: the province layers (Plan J) are on borders-end too, so that the swap moves them with the borders.
+    expect(slotsOf(eraStyleFor(1200, CTX)).end.layers).toEqual([
+      'historical-province-lines', 'historical-province-dots', 'borders-end', 'mappa-border-rule', 'historical-province-names', 'country-names',
+    ]);
   });
 
   it('keepBorders parks the new borders at the bottom and keeps the shown ones in place', () => {
