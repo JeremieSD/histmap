@@ -96,7 +96,8 @@ relation is missing or does not close (it names the relation), an AWMC file is n
 - `name` is on the map and uses only the letters A-Z and spaces (the Latin name that Rome used: `Lugdunensis`, not
   "Provincia Lugdunensis", no "Regio I"); `en` is the English name (not on the map); `qid` is the Wikidata item.
 - An entry has `ohm` (relation ids; their union is the shape), or `seeds` (`[lon, lat]`, the capital first, then the
-  places of detached parts), or both: then the shape is used, and the seeds only open client areas.
+  places of detached parts), or both: then the shape is used, the seeds open client areas, and the report checks that
+  each seed lies in the shape (a seed in a hole of the shape, or in no relation of the entry, is outside).
 - One entry for each stable shape and name: a province that changes its extent gets a new entry. Dates give the life of
   the unit; the border data gives where the state ruled, and an entry draws only on that land.
 - `barriers` gives the AWMC set of each period (`awmc-200`, `awmc-late`); the AWMC files load only when a table has any.
@@ -117,15 +118,19 @@ The build prints one line for each snapshot and state, for example
 ```
 
 and then the lists that are not empty: `seeds moved` (a seed that was not in the area, and how far it moved), `seed not
-placed` (a province with a seed that has no free cell of the area within 60 cells), `no cell` (a province with no cell at
-all: a shape that misses the area, or no seed placed), `at the spread limit`. At the end a summary lists the seeds not
-placed and the provinces without a cell with their years, and the snapshots where more than 5 % of the area has no
-province. `buildHistoricalProvinces` gives the same as objects: `{ year, state, active, placed, snapped, unplaced,
-empty, capped, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`).
+placed` (a province with a seed that has no free cell of the area within 60 cells), `seed outside its shape` (a province
+with a shape and seeds, a seed of which is not in the shape), `no cell` (a province with no cell at all: a shape that
+misses the area, or no seed placed), `at the spread limit`. A snapshot where a province is active but the state has no
+area (for example a ruler that is not in `rulers`) has one line, `no area of the state in the border data`, and all its
+active provinces are in `no cell`. At the end a summary lists the seeds not placed, the seeds outside their shape and the
+provinces without a cell with their years, the snapshots without an area of the state, and the snapshots where more
+than 5 % of the area has no province. `buildHistoricalProvinces` gives the same as objects: `{ year, state, active,
+placed, snapped, unplaced, seedOutside, empty, capped, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`).
 
-For a finished table, read the report of every snapshot: no seed placed wrongly, no province without a cell (or a `note`
-that says why), a small share of the area without a province (a large empty region is a missing province), and no
-province at the spread limit where it should reach the next one.
+For a finished table, read the report of every snapshot: no seed placed wrongly or outside its shape, no province without
+a cell (or a `note` that says why), no snapshot without an area of the state (except where the table has provinces that
+outlive the state in the border data), a small share of the area without a province (a large empty region is a missing
+province), and no province at the spread limit where it should reach the next one.
 
 ## Preview
 

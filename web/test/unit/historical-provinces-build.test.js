@@ -113,6 +113,7 @@ describe('provincesForSnapshot', () => {
     expect(report.empty).toEqual(['far', 'miss']) // no cell at all: the seed was not placed, and the shape misses the area
     expect(report.capped).toEqual(['short']) // 20 km in an area that goes on
     expect(report.snapped).toEqual([])
+    expect(report.seedOutside).toEqual([]) // a province with a shape and no seed, and one with a seed and no shape: nothing to check
     expect(report.active).toBe(7)
     expect(report.placed).toBe(5)
     expect(report.labels).toBe(4)
@@ -147,11 +148,30 @@ describe('provincesForSnapshot', () => {
     expect(early.features).toEqual([])
     expect(early.report.active).toBe(0)
     expect(early.report.placed).toBe(0)
+    expect(early.report.empty).toEqual([]) // no province is active: none is without a cell
+    expect(early.report.areas).toEqual({})
+    const ids = SCENE.provinces.map((p) => p.id)
     const elsewhere = run({ areas: [area('Other', 'Other', 10, 10, 12, 12)] })
     expect(elsewhere.features).toEqual([])
     expect(elsewhere.report.active).toBe(7)
     expect(elsewhere.report.placed).toBe(0)
     expect(elsewhere.report.domainKm2).toBe(0)
+    // every active province is without a cell, and the report says so (else a snapshot that lost its area, by a ruler
+    // that is not in the table, would show in no list)
+    expect(elsewhere.report.empty).toEqual(ids)
+    expect(Object.keys(elsewhere.report.areas)).toEqual(ids)
+    expect(Object.values(elsewhere.report.areas).every((km2) => km2 === 0)).toBe(true)
+    expect(elsewhere.report.unplaced).toEqual([])
+  })
+
+  it('lists every active province as empty also when the area of the state has no cell', () => {
+    // an area of the state that is smaller than one cell: the area exists, no cell centre lies in it
+    const tiny = run({ areas: [area('Test', 'Test', 10, 10, 10.001, 10.001)] })
+    expect(tiny.features).toEqual([])
+    expect(tiny.report.domainKm2).toBe(0)
+    expect(tiny.report.placed).toBe(0)
+    expect(tiny.report.empty).toEqual(SCENE.provinces.map((p) => p.id))
+    expect(Object.values(tiny.report.areas)).toEqual([0, 0, 0, 0, 0, 0, 0])
   })
 
   it('accepts the areas as a FeatureCollection too', () => {
@@ -252,6 +272,44 @@ describe('provincesForSnapshot', () => {
 
   it('stops at a shape that was not loaded', () => {
     expect(() => run({ ohm: new Map() })).toThrow(/101/)
+  })
+
+  it('reports a province whose seed is outside its own shape', () => {
+    // with a shape and seeds, the shape is used and the seeds are only checked against it
+    const ohm = new Map([
+      [101, shape(10, 10, 11, 12)],
+      [102, shape(11, 10, 12, 12)],
+      [104, shape(13, 10, 13.5, 12)],
+      [106, shape(13.5, 10, 14, 12)],
+      [105, { polygons: [[ring(14, 10, 15, 12), ring(14.4, 10.4, 14.6, 10.6)]] }], // a shape with a hole
+      [107, shape(10, 13, 12, 14)], // the client area
+    ])
+    const table = tableOf([
+      province('inside', { ohm: [101], seeds: [[10.5, 11]] }),
+      province('outside', { ohm: [102], seeds: [[10.5, 11]] }), // the seed is in the shape of 'inside'
+      province('parts', { ohm: [104, 106], seeds: [[13.75, 11]] }), // in the second of its two relations: inside
+      province('hole', { ohm: [105], seeds: [[14.5, 10.5]] }), // in the hole of its shape: outside
+      province('partly', { ohm: [107], seeds: [[11, 13.5], [11, 12.5]] }), // one seed inside and one outside: listed once
+    ])
+    const { report } = provincesForSnapshot({ table, year: 150, areas: AREAS, ohm })
+    expect(report.seedOutside).toEqual(['outside', 'hole', 'partly'])
+    // the check changes nothing else: all five provinces have their cells
+    expect(report.empty).toEqual([])
+    expect(report.unplaced).toEqual([])
+    expect(report.placed).toBe(5)
+  })
+
+  it('checks the seeds against the shape also in a snapshot where the state has no area', () => {
+    const table = tableOf([
+      province('inside', { ohm: [101], seeds: [[10.5, 11]] }),
+      province('outside', { ohm: [102], seeds: [[10.5, 11]] }),
+    ])
+    const { features, report } = provincesForSnapshot({ table, year: 150, areas: [area('Other', 'Other', 10, 10, 12, 12)], ohm: SHAPES })
+    expect(features).toEqual([])
+    expect(report.empty).toEqual(['inside', 'outside'])
+    expect(report.seedOutside).toEqual(['outside'])
+    // a shape that was not loaded stops the check there too
+    expect(() => provincesForSnapshot({ table, year: 150, areas: [area('Other', 'Other', 10, 10, 12, 12)], ohm: new Map() })).toThrow(/101/)
   })
 
   it('refuses an area so large that its grid would not fit in memory', () => {
@@ -386,6 +444,8 @@ async function linesOf(dir, year) {
 }
 
 const build = (data, { fetch, ...options } = {}) => buildHistoricalProvinces({ out: data.out, cache: data.cache, statesDir: data.statesDir, fetch: fetch ?? fakeFetch().fetch, pins: PINS, ...options })
+/** Everything the build has printed so far, as one text. */
+const logged = () => log.mock.calls.map((call) => call.join(' ')).join('\n')
 
 describe('buildHistoricalProvinces', () => {
   it('buildHistoricalProvinces writes the outputs', async () => {
@@ -560,6 +620,45 @@ describe('buildHistoricalProvinces', () => {
     const again = await build(data)
     expect(again.tiled).toEqual([100, 117])
     expect((await linesOf(data.dir, 100)).map((p) => p.k)).toContain('plabel')
+  })
+
+  it('names the seeds outside their shape in the snapshot line and in the summary', async () => {
+    const data = makeData()
+    // alpha has a shape (10 to 11 degrees east) and a seed at 12.5 degrees east
+    writeTable(data, { ...BUILD_TABLE, provinces: BUILD_TABLE.provinces.map((p) => (p.id === 'alpha' ? { ...p, seeds: [[12.5, 11]] } : p)) })
+    const { reports } = await build(data)
+    expect(reports.map((r) => r.seedOutside)).toEqual([['alpha'], ['alpha']])
+    expect(logged()).toMatch(/^100 Test: .*; seed outside its shape: alpha/m)
+    expect(logged()).toMatch(/seeds outside their shape: alpha \(100, 117\)/)
+    // a table whose seeds are in their shapes has none
+    log.mockClear()
+    writeTable(data, { ...BUILD_TABLE, provinces: BUILD_TABLE.provinces.map((p) => (p.id === 'alpha' ? { ...p, seeds: [[10.5, 11]] } : p)) })
+    expect((await build(data)).reports.map((r) => r.seedOutside)).toEqual([[], []])
+    expect(logged()).not.toMatch(/seed outside its shape/)
+    expect(logged()).toMatch(/seeds outside their shape: none/)
+  })
+
+  it('lists the provinces of a snapshot without an area of the state in the report and in the summary', async () => {
+    const data = makeData()
+    // no area has the ruler "Nobody": the state has no area in any snapshot, as when a ruler name is not in the table
+    writeTable(data, { ...BUILD_TABLE, rulers: ['Nobody'] })
+    const { reports, tiled } = await build(data)
+    expect(tiled).toEqual([])
+    expect(existsSync(join(data.dir, '100.provinces.json'))).toBe(false)
+    const ids = ['alpha', 'west', 'east', 'far']
+    expect(reports.map((r) => [r.year, r.placed, r.empty])).toEqual([[100, 0, ids], [117, 0, ids]])
+    expect(logged()).toMatch(/^100 Test: no area of the state in the border data/m)
+    // the summary shows them: the provinces without a cell, and the snapshots without an area (the empty share is 0 there)
+    expect(logged()).toMatch(/provinces without a cell: alpha \(100, 117\), west \(100, 117\), east \(100, 117\), far \(100, 117\)/)
+    expect(logged()).toMatch(/no area of the state in the border data: 100 Test \(4 provinces\), 117 Test \(4 provinces\)/)
+    expect(logged()).toMatch(/more than 5 % of the area without a province: none/)
+  })
+
+  it('has no snapshot without an area in the summary when every snapshot has one', async () => {
+    const data = makeData()
+    writeTable(data, BUILD_TABLE)
+    await build(data)
+    expect(logged()).toMatch(/no area of the state in the border data: none/)
   })
 
   it('stops at a table that is not valid, before it writes anything', async () => {

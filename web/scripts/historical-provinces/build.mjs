@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import { tileBorders } from '../borders/tiles.mjs'
 import { fillProvinces, labelPoints, makeGrid, rasteriseLines, rasterisePolygons, snapSeed, traceLines } from './grid.mjs'
 import { AWMC_COMMIT, AWMC_SETS, ensureAwmc, loadOhm } from './sources.mjs'
-import { activeProvinces, barrierSetFor, domainPolygons, validateTable } from './table.mjs'
+import { activeProvinces, barrierSetFor, domainPolygons, pointInPolygon, validateTable } from './table.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const STATES_DIR = join(here, 'states')
@@ -73,7 +73,11 @@ function lengthKm(coordinates) {
  *   year, state; active (the number of provinces of the table in this year) and placed (the number with a cell);
  *   snapped [{ id, km }]: a seed that was not in the area and moved to a cell of it, and how far;
  *   unplaced [id]: a province without a shape that has a seed with no free cell of the area within 60 cells;
- *   empty [id]: a province with no cell at all, for any reason (so also one with all its seeds unplaced);
+ *   seedOutside [id]: a province with a shape and seeds, one of which lies outside the shape (the shape is used, the
+ *   seeds are only checked; a hole of the shape is outside); checked in every snapshot where the province is active,
+ *   also when the state has no area;
+ *   empty [id]: a province with no cell at all, for any reason: also one with all its seeds unplaced, and every active
+ *   province when the state has no area in the snapshot;
  *   capped [id]: a province whose spread stopped at its limit next to land that stays without a province;
  *   areas { id: km2 } (0 for an empty province); domainKm2 (the area of the state) and emptyShare (the part of it that
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
@@ -82,22 +86,46 @@ function lengthKm(coordinates) {
 export function provincesForSnapshot({ table, year, areas, ohm, barriers = null, res = 0.01 }) {
   const active = activeProvinces(table, year)
   const report = {
-    year, state: table.state, active: active.length, placed: 0, snapped: [], unplaced: [], empty: [], capped: [],
-    areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
+    year, state: table.state, active: active.length, placed: 0, snapped: [], unplaced: [], seedOutside: [], empty: [],
+    capped: [], areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
   }
   if (active.length === 0) return { features: [], report }
+
+  // the polygons of one OHM relation of a province (a relation that was not loaded is a mistake of the caller)
+  const partsOf = (p, id) => {
+    const relation = ohm?.get(id)
+    if (relation === undefined) throw new Error(`${table.state} ${year}: province "${p.id}": OHM relation ${id} is not loaded`)
+    return relation.polygons ?? relation
+  }
+  // a province with a shape and seeds: the shape is used, and each seed is checked to lie in it (a hole of the shape is
+  // outside). This does not depend on the area, so it is done in every snapshot where the province is active.
+  for (const p of active) {
+    if (!hasShape(p) || (p.seeds ?? []).length === 0) continue
+    const shape = p.ohm.flatMap((id) => partsOf(p, id))
+    if (p.seeds.some((seed) => !shape.some((polygon) => pointInPolygon(seed, polygon)))) report.seedOutside.push(p.id)
+  }
+
+  // why: a snapshot without an area of the state draws nothing, and the report must say that each active province has
+  // no cell (a ruler that is not in the table gives the same, and would else show in no list of the summary)
+  const withoutArea = () => {
+    for (const p of active) {
+      report.areas[p.id] = 0
+      report.empty.push(p.id)
+    }
+    return { features: [], report }
+  }
 
   // the area of the state: its own areas, and the client areas that an active province has a seed in (of a province
   // with a shape too: the shape does not need the seed, the client area does)
   const polygons = domainPolygons(Array.isArray(areas) ? areas : areas.features, table.rulers, active.flatMap((p) => p.seeds ?? []))
-  if (polygons.length === 0) return { features: [], report }
+  if (polygons.length === 0) return withoutArea()
   const [west, south, east, north] = boundsOf(polygons)
   const box = [Math.floor(west) - MARGIN_DEGREES, Math.floor(south) - MARGIN_DEGREES, Math.ceil(east) + MARGIN_DEGREES, Math.ceil(north) + MARGIN_DEGREES]
   const cells = Math.round((box[2] - box[0]) / res) * Math.round((box[3] - box[1]) / res)
   if (cells > MAX_CELLS) throw new Error(`${table.state} ${year}: the grid would have ${cells} cells (the limit is ${MAX_CELLS}); check the rulers of the table`)
   const grid = makeGrid(box, res)
   const domain = new Uint8Array(grid.size)
-  if (rasterisePolygons(grid, polygons, domain, 1) === 0) return { features: [], report }
+  if (rasterisePolygons(grid, polygons, domain, 1) === 0) return withoutArea()
 
   // the exact shapes, in table order: a cell keeps the first province that covers it, and a cell outside the area
   // is no one's (a fixed cell outside the area would be named and would spread)
@@ -107,11 +135,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     const label = k + 1
     caps[label] = hasShape(p) ? SHAPE_CAP_KM : p.maxKm ?? SEED_CAP_KM
     if (!hasShape(p)) return
-    for (const id of p.ohm) {
-      const relation = ohm?.get(id)
-      if (relation === undefined) throw new Error(`${table.state} ${year}: province "${p.id}": OHM relation ${id} is not loaded`)
-      rasterisePolygons(grid, relation.polygons ?? relation, fixed, label, (i) => domain[i] === 1 && fixed[i] === 0)
-    }
+    for (const id of p.ohm) rasterisePolygons(grid, partsOf(p, id), fixed, label, (i) => domain[i] === 1 && fixed[i] === 0)
   })
 
   let barrier = null
@@ -288,13 +312,15 @@ function reportLine(r, seconds) {
   ]
   if (r.snapped.length > 0) parts.push(`seeds moved: ${r.snapped.map((s) => `${s.id} ${s.km} km`).join(', ')}`)
   if (r.unplaced.length > 0) parts.push(`seed not placed: ${r.unplaced.join(', ')}`)
+  if (r.seedOutside.length > 0) parts.push(`seed outside its shape: ${r.seedOutside.join(', ')}`)
   if (r.empty.length > 0) parts.push(`no cell: ${r.empty.join(', ')}`)
   if (r.capped.length > 0) parts.push(`at the spread limit: ${r.capped.join(', ')}`)
   return parts.join('; ')
 }
 
-// The lines of the summary: the seeds not placed and the provinces without a cell (each with its years), and the
-// snapshots with more than EMPTY_WARNING of the area without a province.
+// The lines of the summary: the seeds not placed, the seeds outside their shape and the provinces without a cell (each
+// with its years), the snapshots where the state has no area although a province is active, and the snapshots with
+// more than EMPTY_WARNING of the area without a province.
 function summaryLines(reports) {
   // the provinces that a list of the reports has, each with the years: "asia (117, 127), galatia (117)"
   const withYears = (key) => {
@@ -302,11 +328,14 @@ function summaryLines(reports) {
     for (const r of reports) for (const id of r[key]) map.set(id, [...(map.get(id) ?? []), r.year])
     return [...map].map(([id, years]) => `${id} (${years.join(', ')})`).join(', ') || 'none'
   }
+  const noArea = reports.filter((r) => r.domainKm2 === 0).map((r) => `${r.year} ${r.state} (${r.active} provinces)`)
   const empty = reports.filter((r) => r.emptyShare > EMPTY_WARNING).map((r) => `${r.year} ${r.state} (${(r.emptyShare * 100).toFixed(1)} %)`)
   return [
     `summary: ${reports.length} reports (one for each state and snapshot with an active province)`,
     `  seeds not placed: ${withYears('unplaced')}`,
+    `  seeds outside their shape: ${withYears('seedOutside')}`,
     `  provinces without a cell: ${withYears('empty')}`,
+    `  no area of the state in the border data: ${noArea.join(', ') || 'none'}`,
     `  more than ${EMPTY_WARNING * 100} % of the area without a province: ${empty.join(', ') || 'none'}`,
   ]
 }
