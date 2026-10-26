@@ -2,7 +2,8 @@
 // Layer order, bottom to top: background, sea, fills, rivers, borders-start, borders-end,
 // country-names, drawings, city-labels; the markers go on top (items-layer.js). Higher layers are
 // placed first: the city names, then the drawings, then the country names, which move aside
-// (text-variable-anchor).
+// (text-variable-anchor). The province names of an era with `provinces` (Plan J) go above the city
+// names, so they are placed first and the other names give way.
 import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
 import { PROVINCE_FROM, PROVINCE_SIZE } from '../provinces.js';
@@ -77,8 +78,9 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era);
  * `provinces: { font, ink, halo, upper = false, spacing = 0.08 }` adds the historical provinces (Plan J) from the
  * province features of the lines archives (see `provinceLayers`): the lines and dots just below `borders-start`, the
- * names just below the country names, in the fontstack `font` and the colour `ink` with a `halo`; `upper` writes
- * the names in capitals, `spacing` is their letter spacing (em). The layers come after the era's own extra layers.
+ * names just above `city-labels` (so they are placed first), in the fontstack `font` and the colour `ink` with a
+ * `halo`; `upper` writes the names in capitals, `spacing` is their letter spacing (em). The layers come after the
+ * era's own extra layers.
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
@@ -229,10 +231,11 @@ export function buildEraStyle(def, ctx) {
  * border swap moves them with the borders: the lines between the provinces of a state (`k: 'pline'`), solid
  * where an open source gives the line and round dots where the line is computed (`a: 1`), and the province
  * names (`k: 'plabel'`). The lines and dots have the default anchor of an extra layer (above `rivers` and the
- * relief, below `borders-start`); the sea cover hides what runs on past the coast. The names go just above the
- * old shore lines (`old-water-coast`) of an era with a sea cover, else just above `borders-end`: just below the
- * country names (unless the era has `namesFirst`). The country names are placed first, so the province names
- * have the lowest priority of the map names.
+ * relief, below `borders-start`); the sea cover hides what runs on past the coast. The names go just above
+ * `city-labels`, on top of the style (with `namesFirst` the country names stay above them). Higher layers are
+ * placed first, so the province names are placed before the city names, the drawings and the country names,
+ * which move aside or drop. The marker labels go below `city-labels` (items-layer.js), so they are placed after
+ * the province names.
  */
 function provinceLayers(def) {
   const { font, ink, halo, upper = false, spacing = 0.08 } = def.provinces;
@@ -262,7 +265,7 @@ function provinceLayers(def) {
     },
     {
       // From zoom 4, where PROVINCE_FROM shows the large provinces; the size and the rule are those of the today provinces.
-      id: 'historical-province-names', above: def.seaCover ? 'old-water-coast' : 'borders-end',
+      id: 'historical-province-names', above: 'city-labels',
       type: 'symbol', source: 'borders-end', minzoom: 4, filter: ['all', isKind('plabel'), PROVINCE_FROM],
       layout: {
         'text-field': ['get', 'name'],

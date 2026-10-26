@@ -449,30 +449,30 @@ describe('optional era hooks', () => {
     /** The ids from `id` on, `n` of them. */
     const from = (ids, id, n) => ids.slice(ids.indexOf(id), ids.indexOf(id) + n);
 
-    it('puts the lines above rivers and the names above the old shore lines, with a sea cover', () => {
-      const s = buildEraStyle({ ...plain, seaCover: true, provinces }, CTX);
-      const ids = s.layers.map((l) => l.id);
-      expect(from(ids, 'rivers', 4)).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
-      expect(from(ids, 'old-water-coast', 3)).toEqual(['old-water-coast', 'historical-province-names', 'country-names']);
-      expect(validateStyleMin(s)).toEqual([]);
-    });
-
-    it('puts the names above borders-end without a sea cover', () => {
-      const ids = idsOf({ ...plain, provinces });
-      expect(from(ids, 'borders-end', 3)).toEqual(['borders-end', 'historical-province-names', 'country-names']);
-      expect(from(ids, 'rivers', 4)).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+    it('puts the lines above rivers and the names just above city-labels, with or without a sea cover', () => {
+      for (const seaCover of [true, undefined]) {
+        const s = buildEraStyle({ ...plain, seaCover, provinces }, CTX);
+        const ids = s.layers.map((l) => l.id);
+        expect(from(ids, 'rivers', 4), `seaCover ${seaCover}`).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+        // The top of the style (a third layer would show in the list): placed before the city names, the drawings and the country names.
+        expect(from(ids, 'city-labels', 3), `seaCover ${seaCover}`).toEqual(['city-labels', 'historical-province-names']);
+        expect(validateStyleMin(s), `seaCover ${seaCover}`).toEqual([]);
+      }
     });
 
     it('comes after the extra layers of the era that have the same anchor', () => {
       const extra = () => [
         { id: 'x1', type: 'background', paint: {} },
-        { id: 'x2', above: 'borders-end', type: 'background', paint: {} },
-        { id: 'x3', above: 'old-water-coast', type: 'background', paint: {} },
+        { id: 'x2', above: 'city-labels', type: 'background', paint: {} },
       ];
-      const ids = idsOf({ ...plain, seaCover: true, extraLayers: extra, provinces });
+      const ids = idsOf({ ...plain, extraLayers: extra, provinces });
       expect(from(ids, 'rivers', 5)).toEqual(['rivers', 'x1', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
-      expect(from(ids, 'borders-end', 2)).toEqual(['borders-end', 'x2']);
-      expect(from(ids, 'old-water-coast', 4)).toEqual(['old-water-coast', 'x3', 'historical-province-names', 'country-names']);
+      expect(from(ids, 'city-labels', 4)).toEqual(['city-labels', 'x2', 'historical-province-names']);
+    });
+
+    it('with namesFirst the country names stay on top, so they are placed before the province names', () => {
+      const ids = idsOf({ ...plain, namesFirst: true, provinces });
+      expect(ids.slice(-3)).toEqual(['city-labels', 'historical-province-names', 'country-names']);
     });
 
     it('takes the font, ink and halo of the option; capitals off and letter spacing 0.08 unless it says otherwise', () => {
@@ -856,17 +856,26 @@ describe('historical province layers', () => {
     }
   });
 
-  it('names layer below the country names', () => {
+  it('names layer right above city-labels, so that it is placed first', () => {
     for (const era of WITH) {
-      const ids = styleOf(era).layers.map((l) => l.id);
+      const def = ERA_DEFS[era];
+      const s = styleOf(era);
+      const ids = s.layers.map((l) => l.id);
       const at = (id) => ids.indexOf(id);
-      // Higher layers are placed first: the country names, then the province names, the lowest priority of the names.
-      expect(at('historical-province-names'), era).toBe(at('country-names') - 1);
-      // Over the sea, the old water and the graticule.
-      expect(at('historical-province-names'), era).toBeGreaterThan(at('old-water-coast'));
-      expect(at('historical-province-names'), era).toBeGreaterThan(at('sea-cover'));
+      // Higher layers are placed first: the province names, then the city names, the drawings and the country names,
+      // which move aside or drop. The top of the style, over the sea cover, the old water and the graticule.
+      expect(at('historical-province-names'), era).toBe(at('city-labels') + 1);
+      expect(ids.at(-1), era).toBe('historical-province-names');
+      expect(at('historical-province-names'), era).toBeGreaterThan(at('country-names'));
+      expect(at('historical-province-names'), era).toBeGreaterThan(at('drawings'));
+      // The line layers keep their place: above the relief, below borders-start.
+      expect(ids.slice(at('rivers'), at('rivers') + 4), era).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+      expect(at('historical-province-lines'), era).toBeGreaterThan(at('hillshade'));
+      // The marker labels go below city-labels, so they are placed after the province names; the circles stay on top.
+      const w = withItems(s, 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 0], def.look);
+      const order = w.layers.map((l) => l.id);
+      expect(order.indexOf(LABEL_LAYER), era).toBeLessThan(order.indexOf('city-labels'));
+      expect(order.indexOf(CIRCLE_LAYER), era).toBeGreaterThan(order.indexOf('historical-province-names'));
     }
-    const ptolemaic = styleOf('ptolemaic').layers.map((l) => l.id);
-    expect(ptolemaic.indexOf('historical-province-names')).toBeGreaterThan(ptolemaic.indexOf('ptolemaic-graticule'));
   });
 });
