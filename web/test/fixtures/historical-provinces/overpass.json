@@ -1,0 +1,103 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-26T11:12:07Z",
+    "copyright": "The data included in this document is from www.openhistoricalmap.org. The data is made available under CC0."
+  },
+  "elements": [
+    {
+      "type": "relation",
+      "id": 1,
+      "timestamp": "2025-03-01T10:00:00Z",
+      "version": 12,
+      "changeset": 1001,
+      "user": "mapper",
+      "uid": 1,
+      "bounds": { "minlat": 30.0, "minlon": 29.0, "maxlat": 32.0, "maxlon": 31.0 },
+      "members": [
+        {
+          "type": "way",
+          "ref": 11,
+          "role": "outer",
+          "geometry": [
+            { "lat": 30.0, "lon": 29.0 },
+            { "lat": 30.0, "lon": 31.0 },
+            { "lat": 32.0, "lon": 31.0 }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 12,
+          "role": "outer",
+          "geometry": [
+            { "lat": 30.0, "lon": 29.0 },
+            { "lat": 32.0, "lon": 29.0 },
+            { "lat": 32.0, "lon": 31.0 }
+          ]
+        }
+      ],
+      "tags": {
+        "admin_level": "4",
+        "boundary": "administrative",
+        "end_date": "0117",
+        "name": "Provincia Alpha",
+        "name:la": "Alpha",
+        "start_date": "-0027",
+        "type": "boundary"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2,
+      "timestamp": "2026-01-15T08:30:00Z",
+      "version": 3,
+      "changeset": 1002,
+      "user": "mapper",
+      "uid": 1,
+      "bounds": { "minlat": 30.0, "minlon": 33.0, "maxlat": 36.0, "maxlon": 39.0 },
+      "members": [
+        {
+          "type": "way",
+          "ref": 22,
+          "role": "outer",
+          "geometry": [
+            { "lat": 36.0, "lon": 39.0 },
+            { "lat": 36.0, "lon": 33.0 },
+            { "lat": 30.0, "lon": 33.0 }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 23,
+          "role": "inner",
+          "geometry": [
+            { "lat": 32.0, "lon": 35.0 },
+            { "lat": 32.0, "lon": 37.0 },
+            { "lat": 34.0, "lon": 37.0 },
+            { "lat": 34.0, "lon": 35.0 },
+            { "lat": 32.0, "lon": 35.0 }
+          ]
+        },
+        { "type": "node", "ref": 900, "role": "admin_centre", "lat": 31.0, "lon": 36.0 },
+        {
+          "type": "way",
+          "ref": 21,
+          "role": "outer",
+          "geometry": [
+            { "lat": 30.0, "lon": 33.0 },
+            { "lat": 30.0, "lon": 39.0 },
+            { "lat": 36.0, "lon": 39.0 }
+          ]
+        }
+      ],
+      "tags": {
+        "admin_level": "4",
+        "boundary": "administrative",
+        "name": "Provincia Beta",
+        "start_date": "0014",
+        "type": "boundary"
+      }
+    }
+  ]
+}
