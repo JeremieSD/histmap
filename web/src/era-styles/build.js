@@ -248,7 +248,8 @@ function provinceLayers(def) {
       layout: { 'line-join': 'round' },
       paint: {
         'line-color': ink,
-        // why: thinner than the borders of the era (0.8 to 1 px and more), so a province line does not read as a border
+        // why: thinner than the solid borders of the era (borderWidth + 0.5: 1.3 px Ptolemaic, 1.7 px Mappa) and solid in
+        // ink, not dashed in the border colour, so a province line does not read as a border
         'line-width': ['interpolate', ['linear'], ['zoom'], 3, 0.6, 6, 1.1],
         'line-opacity': PROVINCE_LINE_OPACITY,
       },
