@@ -19,7 +19,7 @@ describe('the Rome table', () => {
       'Aegyptus', 'Africa', 'Asia', 'Achaia', 'Macedonia', 'Thracia', 'Moesia Inferior', 'Moesia Superior', 'Dacia',
       'Pannonia Superior', 'Pannonia Inferior', 'Dalmatia', 'Noricum', 'Raetia', 'Germania Superior', 'Germania Inferior',
       'Belgica', 'Lugdunensis', 'Aquitania', 'Narbonensis', 'Britannia', 'Tarraconensis', 'Lusitania', 'Baetica',
-      'Mauretania Tingitana', 'Mauretania Caesariensis', 'Sicilia', 'Sardinia et Corsica', 'Creta et Cyrenaica', 'Cyprus',
+      'Mauretania Tingitana', 'Mauretania Caesariensis', 'Sicilia', 'Sardinia', 'Corsica', 'Creta et Cyrenaica', 'Cyprus',
       'Cilicia', 'Lycia et Pamphylia', 'Galatia', 'Cappadocia', 'Bithynia et Pontus', 'Syria', 'Iudaea', 'Arabia',
       'Armenia', 'Assyria', 'Epirus', 'Latium et Campania',
     ]) {
@@ -27,6 +27,8 @@ describe('the Rome table', () => {
     }
     // Dacia is one province from 106 to 118; Hadrian split it
     expect(names.filter((n) => n.startsWith('Dacia'))).toEqual(['Dacia'])
+    // Augustus divided Sardinia et Corsica in AD 6 (ruling of task 5)
+    expect(names).not.toContain('Sardinia et Corsica')
   })
 
   it("-62 has the republic's provinces", () => {
