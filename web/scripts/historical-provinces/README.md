@@ -109,7 +109,7 @@ relation is missing or does not close (it names the relation), an AWMC file is n
 
 `states/rome.json` has the provinces of the republic and the principate, from Sicilia (241 BCE) to the reform of
 Diocletian (Plan J task 5), and of the late empire, from the Laterculus Veronensis (about 314) and the Notitia
-Dignitatum (about 400) to Justinian and the loss of the East to the Arabs (Plan J task 6): 247 entries. The provinces
+Dignitatum (about 400) to Justinian and the loss of the East to the Arabs (Plan J task 6): 257 entries. The provinces
 of Africa and its islands run to the fall of Carthage (698) and Sicilia to its theme (687), so the snapshots of 647 to
 692 show only them. Its `note` gives the conventions of the late set and lists the snapshots where the border data
 gives Rome land that no province held, or leaves out land of a province.
@@ -180,8 +180,10 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
 - A seed that is not in the area moves up to 60 cells (about 66 km) to the nearest free cell of the area, also into the
   land of another province when the land of its own is not in the area: an island that the border data leaves out (the
   island seeds of Insulae moved to the coast of Asia at 299 to 347), or a capital that another state holds (Bourges at
-  469). The table avoids it with the seeds of each period (Insulae) or with the end year (Aquitanica Prima); the report
-  lists every moved seed with its distance.
+  469). The table avoids it with the seeds of each period (Insulae), with a second seed in the land that the border
+  data keeps (Limonum for Aquitanica Secunda at 417 and 443) or with the end year (Aquitanica Prima and Alpes Graiae et
+  Poeninae at 469, whose seeds moved into the Ossola valley). The report lists every moved seed with its distance, so
+  check a long move on the preview; a seed on a barrier line moves too (see above).
 - The cost of a step has a resolution of 0.1 km: at 60 N the east-west step is 7.8 % too long, so a limit of 800 km
   there is about 740 km east-west. Near the equator the error is below 1 %.
 - A name is at the deepest cell of the largest part of its province; on a tie the first cell in row order wins. A long

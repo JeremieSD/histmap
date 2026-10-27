@@ -126,6 +126,29 @@ describe('the Rome table', () => {
     expect(namesIn(647).sort()).toEqual(['Africa', 'Byzacena', 'Corsica', 'Mauretania Prima', 'Mauretania Tingitana', 'Numidia', 'Sardinia', 'Sicilia'])
   })
 
+  it('the first late set has the names of the Verona list, the later sets the names of their sources', () => {
+    const verona = ['Pannonia Superior', 'Pannonia Inferior', 'Moesia Superior', 'Moesia Inferior', 'Sequania', 'Dacia']
+    const notitia = ['Pannonia Prima', 'Pannonia Secunda', 'Moesia Prima', 'Moesia Secunda', 'Maxima Sequanorum', 'Dacia Mediterranea']
+    for (const year of [299, 347, 373]) {
+      for (const name of verona) expect(namesIn(year), `${name} ${year}`).toContain(name)
+      for (const name of notitia) expect(namesIn(year), `${name} ${year}`).not.toContain(name)
+    }
+    for (const name of notitia) expect(namesIn(400), name).toContain(name)
+    for (const name of verona) expect(namesIn(400), name).not.toContain(name)
+    // the Notitia names of about 400, then the names of the 5th and 6th centuries (Hierocles, about 527)
+    for (const name of ['Macedonia', 'Macedonia Salutaris', 'Palaestina Salutaris']) expect(namesIn(400), name).toContain(name)
+    expect(namesIn(417)).toContain('Palaestina Tertia')
+    expect(namesIn(417)).not.toContain('Palaestina Salutaris')
+    for (const name of ['Macedonia Prima', 'Macedonia Secunda', 'Palaestina Tertia', 'Syria Prima', 'Syria Secunda']) {
+      expect(namesIn(546), name).toContain(name)
+    }
+    for (const name of ['Macedonia', 'Macedonia Salutaris', 'Syria Salutaris']) expect(namesIn(546), name).not.toContain(name)
+    // a rename keeps the QID of the unit
+    const qidOf = (name, year) => activeProvinces(table, year).find((p) => p.name === name).qid
+    expect(qidOf('Moesia Superior', 373)).toBe(qidOf('Moesia Prima', 400))
+    expect(qidOf('Syria Salutaris', 500)).toBe(qidOf('Syria Secunda', 546))
+  })
+
   it('no province from 700', () => {
     for (let year = 700; year <= 1500; year++) expect(namesIn(year), String(year)).toEqual([])
   })
