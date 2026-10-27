@@ -107,8 +107,11 @@ relation is missing or does not close (it names the relation), an AWMC file is n
   build and read the error.
 
 `states/rome.json` has the provinces of the republic and the principate, from Sicilia (241 BCE) to the reform of
-Diocletian (Plan J task 5, 100 entries); task 6 adds the late empire. Its `note` lists the snapshots where the border
-data gives Rome land that no province held, or leaves out land of a province.
+Diocletian (Plan J task 5), and of the late empire, from the Laterculus Veronensis (about 314) and the Notitia
+Dignitatum (about 400) to Justinian and the loss of the East to the Arabs (Plan J task 6): 246 entries. The provinces
+of Africa and its islands run to the fall of Carthage (698) and Sicilia to its theme (687), so the snapshots of 647 to
+692 show only them. Its `note` gives the conventions of the late set and lists the snapshots where the border data
+gives Rome land that no province held, or leaves out land of a province.
 
 ## The report
 
@@ -155,8 +158,22 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
 - The fill crosses a narrow strait where the land of the border data touches across it (the Hellespont, the Bosporus,
   the Strait of Messina): before the barriers of 72, a seed province can reach over it (Asia and Bithynia et Pontus
   take a strip of the Thracian coast at -109 to -62). A shape on both sides (Italia and Sicilia) stops this.
+- A barrier does not hold a shape whose edge lies on it: its fixed cells on the line are barrier cells, and a fill pays
+  the penalty only when it enters a barrier cell from a cell that is not one. So such a shape spreads its 50 km over the
+  line into a seed province (Phoenice into Galilee, Palaestina Salutaris to Gaza at 400); the table answers with a seed
+  of that province near the line (Tiberias, Diocaesarea and Gadara for Palaestina Secunda, Gaza for Palaestina Prima).
 - `maxKm` keeps a seed province out of land that the border data gives to the state but no province held, such as
-  Sophene and Mesopotamia for Cappadocia (450 km); without it the province takes that land up to 800 km.
+  Sophene and Mesopotamia for Cappadocia (450 km); without it the province takes that land up to 800 km. In the late
+  empire this also holds for the land of a province that has ended while the border data still gives it to Rome
+  (Pannonia at 443, Savia at 600 and 623, Armenia Interior before 536, the Tripolitanian coast at 647 to 692): every
+  seed province next to it needs a `maxKm` (and, for a long province such as Dalmatia, more seeds), or the nearest one
+  takes it and its name or a line can move there. A province in empty land draws no line, so a spread that only reaches
+  into empty land does not show on the map.
+- A seed that is not in the area moves up to 60 cells (about 66 km) to the nearest free cell of the area, also into the
+  land of another province when the land of its own is not in the area: an island that the border data leaves out (the
+  island seeds of Insulae moved to the coast of Asia at 299 to 347), or a capital that another state holds (Bourges at
+  469). The table avoids it with the seeds of each period (Insulae) or with the end year (Aquitanica Prima); the report
+  lists every moved seed with its distance.
 - The cost of a step has a resolution of 0.1 km: at 60 N the east-west step is 7.8 % too long, so a limit of 800 km
   there is about 740 km east-west. Near the equator the error is below 1 %.
 - A name is at the deepest cell of the largest part of its province; on a tie the first cell in row order wins. A long

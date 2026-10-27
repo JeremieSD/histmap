@@ -82,6 +82,54 @@ describe('the Rome table', () => {
     expect(named(127, 'Pannonia Inferior').seeds).toContainEqual([19.61, 44.97]) // Sirmium
   })
 
+  it('400 has the late provinces', () => {
+    const names = namesIn(400)
+    for (const name of [
+      'Thebais', 'Augustamnica', 'Arcadia', 'Libya Superior', 'Hellespontus', 'Lydia', 'Caria', 'Pisidia', 'Lycaonia',
+      'Isauria', 'Paphlagonia', 'Honorias', 'Armenia Prima', 'Europa', 'Rhodope', 'Haemimontus', 'Scythia', 'Dardania',
+      'Praevalitana', 'Thessalia', 'Epirus Vetus', 'Epirus Nova', 'Pannonia Valeria', 'Savia', 'Noricum Ripense',
+      'Raetia Prima', 'Maxima Sequanorum', 'Lugdunensis Prima', 'Belgica Prima', 'Germania Prima', 'Viennensis',
+      'Narbonensis Prima', 'Novempopulana', 'Carthaginiensis', 'Gallaecia', 'Tuscia et Umbria', 'Byzacena', 'Tripolitania',
+      'Numidia', 'Mauretania Sitifensis', 'Maxima Caesariensis',
+    ]) {
+      expect(names, name).toContain(name)
+    }
+  })
+
+  it('490 keeps Italy and Dalmatia', () => {
+    const names = namesIn(490)
+    for (const name of ['Tuscia et Umbria', 'Campania', 'Sicilia', 'Dalmatia']) expect(names, name).toContain(name)
+    for (const name of ['Baetica', 'Viennensis', 'Lugdunensis Prima', 'Maxima Caesariensis']) expect(names, name).not.toContain(name)
+  })
+
+  it('500 has the East', () => {
+    const names = namesIn(500)
+    for (const name of ['Thebais', 'Lydia', 'Europa']) expect(names, name).toContain(name)
+    expect(names).not.toContain('Viennensis')
+  })
+
+  it('600 has the reconquests', () => {
+    const names = namesIn(600)
+    for (const name of ['Byzacena', 'Tripolitania', 'Spania', 'Sicilia']) expect(names, name).toContain(name)
+    expect(names).not.toContain('Viennensis')
+  })
+
+  it('a late province runs through the years of foreign rule, and the late set ends with its loss', () => {
+    // the example of the design: Byzacena is one entry from 293 to 698, through the Vandal kingdom (439 to 533)
+    expect(table.provinces.filter((p) => p.name === 'Byzacena').map((p) => [p.from, p.to])).toEqual([[293, 698]])
+    // the provinces of Italy run through the Ostrogoths, those of Africa through the Vandals
+    for (const name of ['Campania', 'Tuscia et Umbria', 'Sicilia', 'Africa', 'Numidia']) expect(namesIn(520), name).toContain(name)
+    // Roman rule in Britain ended about 410
+    expect(namesIn(409)).toContain('Maxima Caesariensis')
+    expect(namesIn(410)).not.toContain('Maxima Caesariensis')
+    // from the 640s only Africa, its islands and Sicily (to its theme) keep their provinces
+    expect(namesIn(647).sort()).toEqual(['Africa', 'Byzacena', 'Corsica', 'Mauretania Prima', 'Mauretania Tingitana', 'Numidia', 'Sardinia', 'Sicilia'])
+  })
+
+  it('no province from 700', () => {
+    for (let year = 700; year <= 1500; year++) expect(namesIn(year), String(year)).toEqual([])
+  })
+
   it('no two active provinces share a name in a year', () => {
     const repeats = []
     for (let year = -240; year <= 700; year++) {
