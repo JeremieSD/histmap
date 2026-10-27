@@ -1284,6 +1284,38 @@ test('today: an item that is a province (its QID in provinces.json) keeps its ma
   expect((await shown()).labels).not.toContain(qid);
 });
 
+test('an older era: an item listed in historical-provinces.json has no marker label, also when the list is late', async ({ page }) => {
+  // No item has this QID: only the label expression is checked. The style does not wait for the list (the answer
+  // comes after 1 s), so syncStates sets the marker labels again when it arrives.
+  const qid = 987654321;
+  await page.route('**/historical-provinces.json', async (r) => {
+    await new Promise((done) => setTimeout(done, 1000));
+    await r.fulfill({ json: [qid] }).catch(() => {}); // the page can be closed by then
+  });
+  /** Whether the marker label text leaves `qid` out (true) or not (false); null while it has no list at all. */
+  const leftOut = () => page.evaluate((q) => {
+    // The label text is ['let', 'name', ['match', ['get', 'qid'], [QIDs], '', name], …].
+    const name = window.histmap.map.getLayoutProperty('items-labels', 'text-field')?.[2];
+    return name?.[0] === 'match' ? name[2].includes(q) : null;
+  }, qid);
+  await open(page, '#lat=48.14&lon=11.58&z=8&y=1600,1790');
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await expect.poll(leftOut).toBe(true);
+  // The today era leaves out its provinces (provinces.json) and not these.
+  await page.locator('#eras button', { hasText: 'Today' }).click();
+  await expect.poll(() => era(page), { timeout: 5000 }).toBe('today');
+  await expect.poll(leftOut).toBe(false);
+});
+
+test('the today era does not load historical-provinces.json', async ({ page }) => {
+  const asked = [];
+  page.on('request', (r) => { if (r.url().includes('historical-provinces.json')) asked.push(r.url()); });
+  await open(page, '#lat=48.14&lon=11.58&z=8&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await page.waitForTimeout(500);
+  expect(asked).toEqual([]);
+});
+
 test('hover on a city name gives no text outside the today era', async ({ page }) => {
   await open(page, '#lat=48.5&lon=11&z=6&y=1900,1950');
   await expect.poll(() => era(page)).toBe('pictorial');

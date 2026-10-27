@@ -1,6 +1,7 @@
 // Province names of the today strategy map (Plan H, spec goal 3): the provinces of `provinces.json`
 // with their local name in a year, and the English name for the hover text. The size and the zoom rule of
 // the names are shared with the historical provinces of the older eras (Plan J, era-styles/build.js).
+// `noLabelQids` lists the marker items that get no marker label because a map name names them.
 
 /** The fontstack of the province names: an italic serif, below the Roman capitals of the country names. */
 export const PROVINCE_FONT = 'EB Garamond Italic';
@@ -47,4 +48,16 @@ export function qidNumbers(provinces) {
     if (m) out.add(Number(m[1]));
   }
   return [...out];
+}
+
+/**
+ * The QIDs (whole numbers, each once, in a new list) of the marker items that get no label in a style of `era`:
+ * in a quiet look, the `states` (the country names name them) and the provinces (the province names name them):
+ * `provinces` (provinces.json) in the today era, `historical` (historical-provinces.json, Plan J) in an older
+ * era. A look that is not quiet, and no era style, gives none. Each QID is there once: the branch labels of
+ * the `match` of the marker label (items-layer.js labelText) must be unique.
+ */
+export function noLabelQids(era, quiet, { states, provinces, historical }) {
+  if (!quiet || !era) return [];
+  return [...new Set([...states, ...(era === 'today' ? provinces : historical)])];
 }

@@ -29,7 +29,7 @@ import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel, wheelName } from './panel-model.js';
-import { parseProvinces, provincesFor, qidNumbers } from './provinces.js';
+import { noLabelQids, parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
 import { CACHE_PROTOCOL, createRequestCache } from './request-cache.js';
 import { GLYPH_RANGES, glyphUrls, styleDataUrls } from './style-assets.js';
@@ -216,11 +216,18 @@ async function start() {
   const lowNoLabelFor = (era) => (lookOf(era).quiet ? languages : []);
   // The items that are provinces get no marker label in the today era either: the province names name them.
   let provinceQids = []; // the QIDs (numbers) of provinces.json; empty until it loads
-  /** The QIDs without a marker label in a style of `era`: the states in a quiet look, and the provinces in the today era. */
-  const noLabelFor = (era) => {
-    if (!lookOf(era).quiet) return [];
-    return era === 'today' && provinceQids.length ? [...new Set([...states, ...provinceQids])] : states;
-  };
+  // The historical provinces get no marker label in the older eras either (Plan J: the era styles write their
+  // names). Decoration too, loaded like states.json: if historical-provinces.json fails, their labels show; a
+  // failed load is tried again at the next settle.
+  let historicalQids = []; // the QIDs (numbers) of historical-provinces.json; empty until it loads
+  let historicalPromise = null;
+  const loadHistoricalProvinces = () => (historicalPromise ??= getJson('historical-provinces.json').then(parseQids, () => {
+    historicalPromise = null;
+    return [];
+  }));
+  /** The QIDs without a marker label in a style of `era`: the states in a quiet look, and the provinces: those of
+   *  provinces.json in the today era, the historical provinces in an older era. */
+  const noLabelFor = (era) => noLabelQids(era, lookOf(era).quiet, { states, provinces: provinceQids, historical: historicalQids });
   /** The marker look of `era` (the dark look without an era style). */
   const lookOf = (era) => (era ? ERA_DEFS[era].look : DARK_LOOK);
   /** Whether the style of `era` draws images (drawings, sea pattern, name ribbons) that must be rasterised first. */
@@ -245,12 +252,14 @@ async function start() {
   async function composeStyle(globe) {
     const year = state.to;
     const era = hasEras(globe) ? eraFor(year) : null;
-    // A quiet look leaves out the labels of the states, languages and (today) provinces loaded so far.
-    // The style does not wait for those lists: at the first load that cost about 180 ms (their JSON
-    // parse came first). syncStates sets the labels again when a list arrives; the loads start here.
+    // A quiet look leaves out the labels of the states, languages and provinces (today: provinces.json; an older
+    // era: the historical provinces) loaded so far. The style does not wait for those lists: at the first
+    // load that cost about 180 ms (their JSON parse came first). syncStates sets the labels again when a
+    // list arrives; the loads start here.
     if (lookOf(era).quiet) {
       loadStates();
       loadLanguages();
+      if (era !== 'today') loadHistoricalProvinces();
     }
     if (era === 'today') loadProvinces();
     // The marker archive loads beside the base style (which may load an era raster archive), not after it.
@@ -881,19 +890,21 @@ async function start() {
     if (e.sourceId === 'province-lines') provinceLinesSource = null;
   });
 
-  /** In a quiet look, the states (and in the today era the provinces) get no marker label once states.json
-   *  and provinces.json load (a style built before that has more labels); languages.json hides the labels
-   *  of language items below zoom 7. */
+  /** In a quiet look, the states and the provinces (in the today era those of provinces.json, in an older era
+   *  the historical provinces) get no marker label once states.json and the province list load (a style built
+   *  before that has more labels); languages.json hides the labels of language items below zoom 7. */
   async function syncStates() {
     const my = ++statesGeneration;
     const look = lookOf(shownEra);
     if (!shownEra || !look.quiet) return;
-    const [loaded, provinces, langs] = await Promise.all([
-      loadStates(), shownEra === 'today' ? loadProvinces() : null, loadLanguages(),
+    const today = shownEra === 'today';
+    const [loaded, provinces, historical, langs] = await Promise.all([
+      loadStates(), today ? loadProvinces() : null, today ? null : loadHistoricalProvinces(), loadLanguages(),
     ]);
     if (my !== statesGeneration) return;
     if (loaded.length) states = loaded;
     if (provinces?.length) provinceQids = qidNumbers(provinces);
+    if (historical?.length) historicalQids = historical;
     if (langs.length) languages = langs;
     const noLabel = noLabelFor(shownEra);
     const lowNoLabel = lowNoLabelFor(shownEra);

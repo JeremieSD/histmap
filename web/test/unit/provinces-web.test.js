@@ -1,4 +1,4 @@
-// The province labels of the today map, the hover texts of the map names, and the English city names.
+// The province labels of the today map, the marker items without a label, the hover texts of the map names, and the English city names.
 import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { cityEnglish } from '../../scripts/cities/names.mjs';
@@ -7,7 +7,7 @@ import { localEnglish, nameHoverText } from '../../src/era-styles/countries.js';
 import { ERA_DEFS } from '../../src/era-styles/index.js';
 import { PROVINCE_LINES_FILE, PROVINCE_LINES_FROM, PROVINCE_NAMES_FROM } from '../../src/era-styles/today.js';
 import { citiesFor } from '../../src/cities.js';
-import { PROVINCE_FONT, parseProvinces, provincesFor, qidNumbers } from '../../src/provinces.js';
+import { PROVINCE_FONT, noLabelQids, parseProvinces, provincesFor, qidNumbers } from '../../src/provinces.js';
 
 const CTX = { glyphs: 'http://x/fonts/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' };
 
@@ -52,6 +52,37 @@ describe('parseProvinces', () => {
 describe('qidNumbers', () => {
   it('gives the province QIDs as numbers, each once, for the list of items without a label', () => {
     expect(qidNumbers([{ id: 'Q980' }, { id: 'Q219' }, { id: 'Q980' }, { id: 'X1' }, {}, null])).toEqual([980, 219]);
+  });
+});
+
+describe('noLabelQids', () => {
+  // The lists overlap (a state that is also a province; a state that is also a historical province): a QID in the
+  // marker label expression must be there once, as the branch labels of a `match` are unique.
+  const lists = { states: [16, 17, 219], provinces: [219, 980], historical: [17, 10971] };
+  const sorted = (qids) => [...qids].sort((a, b) => a - b);
+
+  it('today: the states and the provinces, each once', () => {
+    expect(sorted(noLabelQids('today', true, lists))).toEqual([16, 17, 219, 980]);
+  });
+
+  it('an older era: the states and the historical provinces, each once', () => {
+    for (const era of ['ptolemaic', 'mappa', 'pictorial', 'blaeu', 'imperial']) {
+      expect(sorted(noLabelQids(era, true, lists)), era).toEqual([16, 17, 219, 10971]);
+    }
+  });
+
+  it('gives none when the look is not quiet, or when there is no era style', () => {
+    expect(noLabelQids('today', false, lists)).toEqual([]);
+    expect(noLabelQids('ptolemaic', false, lists)).toEqual([]);
+    expect(noLabelQids(null, false, lists)).toEqual([]);
+    expect(noLabelQids(null, true, lists)).toEqual([]);
+  });
+
+  it('gives a new list, also when only the states have items', () => {
+    const states = [16, 17];
+    const out = noLabelQids('ptolemaic', true, { states, provinces: [], historical: [] });
+    expect(out).toEqual([16, 17]);
+    expect(out).not.toBe(states);
   });
 });
 
