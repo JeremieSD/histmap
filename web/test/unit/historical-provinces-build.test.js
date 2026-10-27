@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { PMTiles } from 'pmtiles'
 import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
-import { buildHistoricalProvinces, namesOffShape, provincesForSnapshot } from '../../scripts/historical-provinces/build.mjs'
+import { buildHistoricalProvinces, namesOffShape, provincesForSnapshot, reportLine } from '../../scripts/historical-provinces/build.mjs'
 import { previewSvg } from '../../scripts/historical-provinces/preview.mjs'
 import { tileBorders } from '../../scripts/borders/tiles.mjs'
 
@@ -270,6 +270,28 @@ describe('provincesForSnapshot', () => {
     expect(() => provincesForSnapshot({ table, year: 150, areas, ohm: new Map() })).toThrow(/awmc-200/)
   })
 
+  it('moves a seed that lies on a barrier line off the line, so that it does not take land across the line', () => {
+    // the line at 11.008 degrees east is drawn on the cells from 11.00 to 11.02; the seed of 'a' lies on it, one cell
+    // east of the west face; 'b' has its seed in the east face
+    const table = tableOf(
+      [province('a', { seeds: [[11.002, 10.5]] }), province('b', { seeds: [[12.5, 10.5]] })],
+      { barriers: [{ from: 100, to: 200, set: 'awmc-200' }] },
+    )
+    const areas = [area('Test', 'Test', 10, 10, 13, 11)]
+    const barriers = { 'awmc-200': [[[11.008, 9], [11.008, 12]]], 'awmc-late': [] }
+    const { report, features } = provincesForSnapshot({ table, year: 150, areas, ohm: new Map(), barriers })
+    // the seed moves one cell west, off the line, and the report says so
+    expect(report.snapped).toEqual([{ id: 'a', km: 1.1 }])
+    // 'a' keeps the west face (1 x 1 degrees, about 12,100 km2) and the cells of the line; a fill that started on the
+    // line would cross into the east face without the penalty and take it up to half way to the seed of 'b'
+    near(report.areas.a, 12340, 0.02)
+    near(report.areas.b, 23960, 0.02)
+    // so the only line between them is the barrier: sourced, at 11.01 degrees east
+    expect(plines(features)).toHaveLength(1)
+    expect(plines(features)[0].properties).toEqual({ k: 'pline' })
+    for (const [x] of at(plines(features)[0])) expect(Math.abs(x - 11.01)).toBeLessThan(0.03)
+  })
+
   it('stops at a shape that was not loaded', () => {
     expect(() => run({ ohm: new Map() })).toThrow(/101/)
   })
@@ -359,6 +381,19 @@ describe('provincesForSnapshot', () => {
     expect(off([{ index: 2, point: [12.5, 11] }])).toEqual([])
     // the names keep the order they come in
     expect(off([{ index: 1, point: [12.5, 11] }, { index: 2, point: [10.5, 11] }])).toEqual([{ id: 'other', on: null }, { id: 'seeded', on: 'own' }])
+  })
+
+  it('the report line names a name on the shape of another province with that province', () => {
+    // the build gives `on` null (its fill never enters a fixed cell), so the text of the guard is tested here
+    const report = {
+      year: 400, state: 'Test', active: 3, placed: 3, labels: 3, km: { sourced: 1000, approx: 234 }, domainKm2: 50000,
+      emptyShare: 0.012, snapped: [], unplaced: [], seedOutside: [], empty: [], capped: [],
+      labelOutside: [{ id: 'own', on: 'other' }, { id: 'strip', on: null }],
+    }
+    expect(reportLine(report, 0.25)).toBe(
+      '400 Test: 3 of 3 provinces placed; 3 names; lines 1,234 km (1,000 sourced, 234 approximate); 1.2 % of the area ' +
+        'without a province; 0.3 s; names off their shape: own (on the shape of other), strip (outside its shape)',
+    )
   })
 
   it('refuses an area so large that its grid would not fit in memory', () => {

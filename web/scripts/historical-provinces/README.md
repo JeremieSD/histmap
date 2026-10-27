@@ -45,7 +45,8 @@ For each border snapshot where a state has an area (spec section 6; the code is 
    cells (a cell is in when its centre is in a polygon). The grid of 117 has 20.7 million cells.
 4. **Sources.** The exact shapes (the union of the OHM relations of an entry), cut to the area, fixed, in table order: a
    cell keeps the first province that covers it. The seeds of the entries without a shape, each moved to the nearest
-   free cell of the area within 60 cells.
+   free cell of the area within 60 cells (a cell of a shape, of an earlier seed or of a barrier line of the period is
+   not free).
 5. **Fill.** One shortest-path fill from all sources (8 neighbours, costs in 0.1 km, the east-west step scaled by the
    latitude). A fill does not enter a fixed cell. Entering a barrier cell (an AWMC line drawn 2 cells wide, the set of
    the period) costs 1,000 km more, so a fill crosses a barrier only into land that no fill reaches from its own side.
@@ -162,6 +163,13 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
   the penalty only when it enters a barrier cell from a cell that is not one. So such a shape spreads its 50 km over the
   line into a seed province (Phoenice into Galilee, Palaestina Salutaris to Gaza at 400); the table answers with a seed
   of that province near the line (Tiberias, Diocaesarea and Gadara for Palaestina Secunda, Gaza for Palaestina Prima).
+- A fill that starts on a barrier cell moves along the line network without the penalty, and from the lines into every
+  face next to them: a seed on a line took line cells for hundreds of km and the faces without a seed next to them
+  (Alpes Graiae et Poeninae, whose seed at Octodurum was 0.2 km from a line, got the Maritime Alps at 299 to 443). So
+  the build never starts a seed on a barrier cell: a seed on a line moves to the nearest free cell off it, and the
+  report lists the move. That cell can be on the wrong side of the line, so a seed must lie inside the face of its
+  province, some km from every line. A fill that has paid the penalty once still moves along the lines with no new
+  penalty, so a face without a seed goes to the province that reaches its lines at the lowest cost.
 - `maxKm` keeps a seed province out of land that the border data gives to the state but no province held, such as
   Sophene and Mesopotamia for Cappadocia (450 km); without it the province takes that land up to 800 km. In the late
   empire this also holds for the land of a province that has ended while the border data still gives it to Rome

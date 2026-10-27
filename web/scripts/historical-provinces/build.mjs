@@ -71,7 +71,8 @@ function lengthKm(coordinates) {
  * `{ k: 'plabel', name, area }` Points; there are none when no province is active or the state has no area in the
  * snapshot. The report has:
  *   year, state; active (the number of provinces of the table in this year) and placed (the number with a cell);
- *   snapped [{ id, km }]: a seed that was not in the area and moved to a cell of it, and how far;
+ *   snapped [{ id, km }]: a seed that was not on a free cell of the area (outside it, on a shape, on an earlier seed
+ *   or on a barrier line of the period) and moved to the nearest free cell, and how far;
  *   unplaced [id]: a province without a shape that has a seed with no free cell of the area within 60 cells;
  *   seedOutside [id]: a province with a shape and seeds, one of which lies outside the shape (the shape is used, the
  *   seeds are only checked; a hole of the shape is outside); checked in every snapshot where the province is active,
@@ -79,7 +80,7 @@ function lengthKm(coordinates) {
  *   empty [id]: a province with no cell at all, for any reason: also one with all its seeds unplaced, and every active
  *   province when the state has no area in the snapshot;
  *   capped [id]: a province whose spread stopped at its limit next to land that stays without a province;
- *   labelOutside [{ id, on }]: a name that lies off its own land (see namesOffShape);
+ *   labelOutside [{ id, on }]: a name that lies off its own land (see namesOffShape; `on` is always null here);
  *   areas { id: km2 } (0 for an empty province); domainKm2 (the area of the state) and emptyShare (the part of it that
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
  *   of line that are drawn).
@@ -153,6 +154,9 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   // the capitals of the provinces without a shape, each moved to the nearest free cell of the area
   const taken = new Uint8Array(grid.size)
   for (let i = 0; i < grid.size; i++) if (fixed[i] !== 0) taken[i] = 1
+  // why: a fill that starts on a barrier cell moves along the line network without the penalty, and from the lines into
+  // every face next to them; so a barrier cell is not free, and a seed on a line moves to the nearest cell off it
+  if (barrier !== null) for (let i = 0; i < grid.size; i++) if (barrier[i] !== 0) taken[i] = 1
   const kmPerCell = res * 110
   const seeds = []
   const unplaced = new Set()
@@ -248,6 +252,10 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
  * `names` are [{ index, point }]: the index of the province in `active` and the point [lon, lat] of its name as it is
  * written; `shapeOf(p)` gives the polygons of a province with a shape; `holder(point)` gives the index in `active` of
  * the province whose exact shape holds the cell of the point (a fixed cell), or -1.
+ *
+ * The `on` branch is a guard: in a build it does not occur, because the fill never enters a fixed cell, so the cell of
+ * a name is always a cell of its own province, and provincesForSnapshot gives `on` null. It is kept for a change of the
+ * fill or of the name points.
  */
 export function namesOffShape({ active, names, shapeOf, holder }) {
   const off = []
@@ -333,7 +341,11 @@ function sourceText({ tables, ohm, awmc }) {
   return lines.join('\n')
 }
 
-function reportLine(r, seconds) {
+/**
+ * The line that the build prints for the report `r` of one snapshot, which took `seconds` to make: the counts, then
+ * each list that is not empty.
+ */
+export function reportLine(r, seconds) {
   if (r.domainKm2 === 0) return `${r.year} ${r.state}: no area of the state in the border data (${r.active} provinces active)`
   const parts = [
     `${r.year} ${r.state}: ${r.placed} of ${r.active} provinces placed`,
