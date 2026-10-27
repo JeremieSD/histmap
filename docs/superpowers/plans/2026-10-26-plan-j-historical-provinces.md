@@ -206,3 +206,69 @@ Curation rules as Task 5. Sources: the Laterculus Veronensis (about 314) for the
 - [ ] **Step 3: Docs**: `web/README.md` bullet (what shows, sources, the table, `npm run historical-provinces`, the order, the speed result); the plan's Result section (counts: entries, snapshots with provinces, archive size change, build time, speed table).
 - [ ] **Step 4: Run** `npx vitest run` and `npx playwright test` — all pass.
 - [ ] **Step 5: Commit** — "Plan J docs and speed results".
+
+## Result
+
+Final numbers after Task 9 (`.superpowers/sdd/2026-10-26-plan-j-historical-provinces/task-9-report.md`; the speed
+tables are in `docs/perf/plan-j.md`; the method, the table format and the known limits are in
+`web/scripts/historical-provinces/README.md`). Times are content ready in ms, median of 3 runs, with and without the
+province features in one session on 2026-10-27.
+
+- Table: `states/rome.json` has 257 entries (189 names) from 241 BCE to 698 CE. 90 entries have an OHM shape (75
+  relations) and 167 have seeds at their capital. The entries name 167 Wikidata items (`historical-provinces.json`).
+  The Ptolemaic and Mappa styles draw them. The marker labels of those items are off in the quiet look of the older
+  eras.
+- Snapshots: 42 of the 264 border snapshots have provinces (-201 to 692). Their files hold 2,403 names and 756,882
+  line vertices. Every name point lies inside the area of the state. 637 line vertices (0.08 %) lie outside it, by at
+  most 0.52 km (the smoothing; under half a pixel at zoom 5). 20 snapshots have more than 5 % of the area without a
+  province: -199 (37.9 %), 647 to 692 (94 to 97 %: only the African provinces and Sicilia remain) and 16 others at 5.1
+  to 8.1 %. The build report lists them.
+- Archives: the 42 lines archives went from 21.4 to 27.0 MB (+26.2 %; +0.1 % at -201, +51.6 % at 373). All 528
+  archives went from 971.0 to 976.6 MB (+5.6 MB, +0.58 %; the limit is 1.5 GB). The areas archives are byte-identical.
+  The 42 provinces files are 12.5 MB in all (the largest, 587,126 B; the limit is 3 MB).
+- Build: `npm run historical-provinces -- --out public/data` took 95.0 s on the full data (the fills of the 42
+  snapshots about 15 s, the tiling of 42 years the rest; the downloads were cached). A second run tiled nothing and took
+  15.0 s. After a restore (the `provinces` keys taken out of the index, the 42 years tiled again, the build run), the
+  index and all the files of the 42 years were byte-identical to before.
+- Speed (with provinces / without, same session). Budget, first visit / revisit: 1x 208 / 221, CPU 4x 556 / 524, NET20
+  231 / 223.
+
+  | first visit | 1x | 4x | NET20 |
+  |---|---|---|---|
+  | Antiquity (Ptolemaic) | 151 / 147 | 443 / 440 | **233** / **233** |
+  | Middle Ages (Mappa) | 132 / 124 | 423 / 422 | 125 / 129 |
+  | Early modern (Blaeu) | 145 / 143 | 415 / 415 | 144 / 145 |
+  | 19th c. (Imperial) | 100 / 97 | 328 / 326 | 95 / 98 |
+  | 20th c. (Pictorial) | 68 / 67 | 245 / 247 | 72 / 66 |
+  | Today | 61 / 59 | 211 / 219 | 61 / 60 |
+
+  | revisit | 1x | 4x | NET20 |
+  |---|---|---|---|
+  | Antiquity (Ptolemaic) | 51 / 53 | 199 / 197 | 51 / 52 |
+  | Middle Ages (Mappa) | 77 / 74 | 220 / 219 | 73 / 78 |
+  | Early modern (Blaeu) | 75 / 76 | 302 / 311 | 73 / 71 |
+  | 19th c. (Imperial) | 76 / 77 | 272 / 268 | 75 / 76 |
+  | 20th c. (Pictorial) | 63 / 66 | 220 / 220 | 62 / 62 |
+  | Today | 62 / 59 | 197 / 199 | 62 / 64 |
+
+  No cell is more than 15 % slower with provinces. The largest differences are +13 % (the 1x hop Today -> 20th c., an
+  era with no provinces; +8 ms) and +6 % (the 1x first visit of Mappa; +8 ms). The Middle Ages button loads the
+  snapshot 500 (with provinces) as its start source, so a small cost there is possible. The year change 1600 -> 1650
+  takes 54 / 57 ms at 1x (budget 150). The NET20 cold load is at most 1371 ms with provinces (budget 1500). The drag
+  is 127 fps at 1x in both. The blank check has 0 frames. The one cell over the budget, the first Antiquity visit at
+  NET20 (233 ms, budget 231), is the same with and without provinces: it is the two-level cell of
+  `docs/perf/2026-10-25-workers-buffer.md`.
+- Screenshots: 76 views of the app on the full data, each looked at one by one (not in git; Task 9 report). Ptolemaic
+  at -62, 14, 117, 200, 300, 400 and 490. Mappa at 500, 546, 600, 647 and 692 (the era follows the end year, and Mappa
+  starts at 500). The globe at zoom 2.2 (117 and 600), the Mediterranean at zoom 3.3, and zoom 5 over Gaul, Asia
+  Minor, Egypt and Italy (and, for 400 and later, Africa and the Balkans). The names read (Cinzel capitals; EB
+  Garamond italics). The solid and the dotted lines show at zoom 5 and are faint at zoom 3.3. Nothing of the provinces
+  shows at the globe zoom, and a view with no Roman land (Gaul from 490) shows none. No province name stands over a
+  country name, and no line leaves the state. What remains (not changed in Task 9): a name wider than its region runs
+  over the neighbour or the sea (Mesopotamia at 117, 200 and 400, and Osrhoene at 400, over Parthia, Armenia and the
+  Sasanians; Thessalia, Balearica and Tripolitania at 400 and Tripolitania at 490, over Visigoth land, the sea and the
+  Vandal coast; Praevalitana from 300 to 500 at its first letters; Liguria, Tuscia et Umbria and Apulia et Calabria at
+  Mappa 600, on narrow Roman strips, over the Lombard Kingdom of Italy); the name Dacia at 117 stands on the edge of
+  the area "Dacia" of the border data; and the marker circles of items draw over letters in dense places (the Nile,
+  the Levant coast, Sardinia, Sicily, the Aegean). From 647 the East has no provinces, as designed (the themes are not
+  in this plan).

@@ -10,6 +10,7 @@ The scripts that make these measurements are in `web/scripts/perf/` (README ther
 | `plan-h.md` | H (2026-10-22) | The today era as a strategy map (fills, terrain, provinces) |
 | `plan-k.md` | K (2026-10-23) | Pre-tiled borders (PMTiles), no-blink swap, range cache, prefetch of the next eras |
 | `2026-10-25-workers-buffer.md` | after K (2026-10-25) | 4 MapLibre workers, a 32 px tile buffer, prefetch of all eras |
+| `plan-j.md` | J (2026-10-27) | Roman provinces in the Ptolemaic and Mappa styles: province features in the lines archives of 42 years (A/B in one session) |
 
 Plan I (the older eras as strategy maps) has its numbers in brackets in the Plan K tables.
 

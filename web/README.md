@@ -100,9 +100,31 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   fill, only the terrain.
 - Old water: the five older eras paint drained, silted and reclaimed land as water while the end year of the
   range is in the water years of the area (`src/era-styles/old-water.json`, [scripts/coasts/README.md](scripts/coasts/README.md)).
+- Historical provinces (Plan J): the Ptolemaic and Mappa styles draw the provinces of Rome in the border snapshots
+  from 202 BCE to 692 CE (42 snapshots, the years -201 to 692; spec
+  `docs/superpowers/specs/2026-10-26-historical-provinces-design.md`): faint lines between the provinces and their
+  Latin names (Aegyptus, Africa, Lugdunensis; in capitals in the Ptolemaic style, in italics in the Mappa style). A
+  solid line follows an open source (an OpenHistoricalMap shape, CC0, or a boundary line of the Ancient World Mapping
+  Center, ODbL); a dotted line is computed by the build and is only approximate. The lines show from zoom 3. The names
+  show from zoom 4 (the provinces of 40,000 km2 and more), all from zoom 5, and are placed before the city and country
+  names. Each line (to 0.5 km) and each name point lies inside the area of Rome in that snapshot of the border data; a
+  long name can run over the edge of its province, over a neighbour or the sea. A snapshot without provinces, and
+  every other era, shows none. The province build (`npm run historical-provinces -- --out public/data`,
+  `scripts/historical-provinces/`) reads a table of the provinces (`states/rome.json`: 257 entries from 241 BCE to 698
+  CE; 90 have an OHM shape, the others a seed at their capital) and divides the area of the state in each snapshot
+  between them on a grid. It writes `borders/<year>.provinces.json`, and the border tiler puts those features into the
+  lines archive of that year (key `provinces` of `borders/index.json`). So the layers read the `borders-end` source,
+  and the swap of the border sources (`src/border-swap.js`) moves them with the borders. Run the build after the
+  border build and again after every border rebuild (step 1b below). Speed (2026-10-27, `docs/perf/plan-j.md`): the
+  lines archives of the 42 years are 26 % larger (+5.6 MB; all archives 976.6 MB of 1.5 GB), and no cell of the speed
+  batch is more than 15 % slower than without provinces in the same session (era changes: at most 8 ms slower).
 - Quiet markers in all eras: smaller, fainter markers at low zoom, labels by importance, no marker label for
   the states (`states.json`) and, below zoom 7, the languages (`languages.json`); the marker labels sit below
-  the city and country names. Each era keeps its own marker colours. The province names are today only.
+  the city and country names. Each era keeps its own marker colours. The province items get no marker label
+  either: in the today era (`provinces.json`) and, for the Roman province items, in the older eras
+  (`historical-provinces.json`, loaded as `states.json`; a failed load leaves the labels). The province names on
+  the map are the modern provinces in the today era and the Roman provinces in the Ptolemaic and Mappa styles
+  (Historical provinces, above).
 
 The colour fixtures and the neighbour repairs of the computed colours are made from the full border set
 (`public/data/borders/`). After a border rebuild, run them again and commit the changed files
@@ -117,8 +139,9 @@ node scripts/colours/extract.mjs && node scripts/colours/repair.mjs
 
 ## Map data of the era styles
 
-The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots and their tiles, city names,
-province names and lines, the state and language lists and the terrain raster. The full set goes to `public/data/`
+The era styles read their own data next to the markers (`VITE_DATA_BASE`): border snapshots and their tiles (with the
+Roman provinces of the older snapshots), city names, province names and lines of the today era, the state and
+language lists and the terrain raster. The full set goes to `public/data/`
 (ignored by git); the sample in `public/sample/` is in git. Each step reads the output of the steps
 before it, so build them in this order (details and options in each script's README):
 
@@ -144,7 +167,9 @@ wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/bu
 ```
 
 For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
-have their own sample commands in their READMEs). The relief of the eras is not built: the style reads
+have their own sample commands in their READMEs). The province build of the sample (step 1b) has no `--bbox`:
+`npm run historical-provinces -- --out public/sample` (run it after the sample border build, which makes the
+snapshot 117 with the Roman provinces). The relief of the eras is not built: the style reads
 the Terrain Tiles of AWS Open Data at run time. The old coasts of the older eras (`src/era-styles/old-water.json`)
 are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). After a change
 to the identity colours, `npm run borders:tiles -- --out public/data` tiles the present border set again
