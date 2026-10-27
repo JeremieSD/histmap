@@ -1,0 +1,86 @@
+Historical provinces (borders/<year>.provinces.json, historical-provinces.json): the lines between the provinces of a state and the province names, per border snapshot.
+Province shapes: OpenHistoricalMap, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ (https://www.openhistoricalmap.org/), relations read through its Overpass API:
+  relation 2684674 Dacia Superior, version 47, 2026-06-11T03:56:36Z
+  relation 2684675 Dacia Porolissensis, version 9, 2026-06-11T03:56:36Z
+  relation 2684676 Dacia Inferior, version 23, 2026-08-28T06:00:20Z
+  relation 2684677 Dacia Superior, version 52, 2026-06-11T03:56:37Z
+  relation 2684678 Dacia Apulensis, version 47, 2026-06-11T03:56:37Z
+  relation 2684679 Dacia Malvensis, version 20, 2026-08-28T06:00:20Z
+  relation 2684680 Dacia, version 58, 2026-10-11T19:47:44Z
+  relation 2686947 Regio I Latium et Campania, version 22, 2026-07-28T19:14:42Z
+  relation 2697833 Provincia Lusitania, version 20, 2026-10-06T22:27:20Z
+  relation 2697835 Hispania Baetica, version 16, 2026-10-06T22:27:21Z
+  relation 2697836 Hispania Tarraconensis, version 61, 2026-10-10T08:17:28Z
+  relation 2697837 Hispania Gallaecia, version 12, 2026-04-15T03:45:24Z
+  relation 2697838 Hispania Citerior, version 59, 2026-10-10T08:17:28Z
+  relation 2697839 Hispania Ulterio, version 23, 2026-10-06T22:27:21Z
+  relation 2697840 Hispania Carthaginensis, version 19, 2026-08-16T11:20:28Z
+  relation 2697842 Hispania Citerior, version 36, 2026-10-10T08:17:28Z
+  relation 2697843 Hispania Ulterior, version 13, 2026-08-16T11:20:31Z
+  relation 2803633 Regio VIII Aemilia, version 11, 2026-07-28T19:14:42Z
+  relation 2803634 Regio IX Liguria, version 18, 2026-07-28T19:14:42Z
+  relation 2803635 Regio XI Transpadana, version 7, 2026-07-28T19:14:42Z
+  relation 2803636 Regio X Venetia et Histria, version 20, 2026-07-28T19:14:42Z
+  relation 2803637 Regio VII Etruria, version 18, 2026-09-25T19:41:39Z
+  relation 2803638 Regio V Picenum, version 10, 2026-07-28T19:14:42Z
+  relation 2803639 Regio VI Umbria et Ager Gallicus, version 7, 2026-07-28T19:14:42Z
+  relation 2803640 Regio IV Samnium, version 9, 2026-07-28T19:14:42Z
+  relation 2803641 Regio III Lucania et Bruttii, version 9, 2026-07-28T19:14:42Z
+  relation 2803642 Regio II Apulia et Calabria, version 13, 2026-07-28T19:14:42Z
+  relation 2806632 Sicilia, version 12, 2026-01-14T20:17:37Z
+  relation 2849136 Mauretania Prima, version 12, 2026-10-08T19:58:17Z
+  relation 2849137 Mauretania Sitifensis, version 5, 2026-02-01T20:52:29Z
+  relation 2849138 Mauretania Caesariensis, version 10, 2026-10-08T19:58:17Z
+  relation 2849139 Mauretania Caesariensis, version 12, 2026-10-08T19:58:17Z
+  relation 2849143 Mauretania Tingitana, version 18, 2026-10-08T19:58:18Z
+  relation 2849153 Africa Proconsularis, version 13, 2026-07-28T19:14:42Z
+  relation 2849187 Provincia Creta et Cyrenae, version 7, 2026-09-21T03:20:48Z
+  relation 2849193 Provincia Aegypti, version 10, 2026-09-21T03:20:48Z
+  relation 2849199 Provincia Iudaea, version 7, 2026-01-14T03:02:09Z
+  relation 2849200 Palaestina III Salutaris, version 5, 2026-05-20T04:30:30Z
+  relation 2849201 Provincia Arabia Petraea, version 8, 2026-05-20T04:30:30Z
+  relation 2849203 Provincia Syria Palaestina, version 6, 2026-01-14T03:02:09Z
+  relation 2849306 Sicilia, version 12, 2026-01-14T20:17:37Z
+  relation 2849318 Britannia, version 7, 2025-11-04T05:06:10Z
+  relation 2849320 Britannia, version 9, 2026-08-21T07:38:31Z
+  relation 2849328 Scythia Minor, version 7, 2026-09-22T05:29:43Z
+  relation 2849330 Moesia, version 15, 2026-09-22T05:29:43Z
+  relation 2849331 Moesia Inferior, version 9, 2026-09-22T05:29:43Z
+  relation 2849332 Moesia I, version 6, 2026-04-02T04:37:29Z
+  relation 2849387 Germania Superior, version 11, 2026-08-21T07:38:37Z
+  relation 2849388 Germania Inferior, version 11, 2026-09-22T05:19:45Z
+  relation 2849409 Gallia Belgica, version 9, 2026-09-14T01:31:31Z
+  relation 2849410 Gallia Lugdunensis, version 6, 2026-01-17T13:09:22Z
+  relation 2849411 Gallia Aquitania, version 9, 2026-10-10T08:17:28Z
+  relation 2849414 Gallia Narbonensis, version 11, 2026-01-28T09:39:40Z
+  relation 2849415 Alpes Graiae et Poeninae, version 11, 2026-01-24T04:34:53Z
+  relation 2849416 Alpes Cottiae, version 5, 2026-07-28T19:14:42Z
+  relation 2849418 Alpes Maritimae, version 5, 2026-02-01T20:52:29Z
+  relation 2849485 Dalmatia, version 19, 2026-01-13T03:19:50Z
+  relation 2849486 Pannonia, version 4, 2026-01-18T10:42:37Z
+  relation 2849487 Illyricum, version 14, 2026-01-13T03:19:50Z
+  relation 2849489 Noricum, version 5, 2026-07-28T19:14:42Z
+  relation 2849491 Raetia, version 7, 2026-07-22T19:56:13Z
+  relation 2849544 Provincia Armenia, version 9, 2026-09-09T02:50:55Z
+  relation 2849545 Province of Assyria, version 2, 2025-04-12T18:26:03Z
+  relation 2849546 Provincia Mesopotamia, version 2, 2025-04-12T18:26:03Z
+  relation 2849547 Provincia Mesopotamia, version 4, 2025-06-21T21:27:06Z
+  relation 2849548 Provincia Osroene, version 4, 2025-06-21T21:27:06Z
+  relation 2849549 Euphratensis, version 4, 2025-06-21T21:27:06Z
+  relation 2849550 Syria Prima, version 3, 2026-01-14T03:02:42Z
+  relation 2849551 Syria Salutaris, version 2, 2025-04-12T18:26:08Z
+  relation 2849552 Provincia Coele Syria, version 6, 2026-01-14T03:02:42Z
+  relation 2849553 Phoenice, version 4, 2026-01-14T03:02:42Z
+  relation 2849554 Phoenice Libanensis, version 3, 2025-04-12T18:26:08Z
+  relation 2849555 Provincia Syria Phoenice, version 5, 2026-01-14T03:02:42Z
+  relation 2849556 Provincia Syria, version 7, 2026-01-14T03:02:42Z
+  relation 2850085 Aquitania Novempopulana, version 5, 2026-10-10T08:17:28Z
+Province boundary lines: Ancient World Mapping Center (AWMC) geodata, Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+Source: https://github.com/AWMC/geodata (commit 7ecf8bccea2efe1e1e9df2daf6001942de73fb87):
+  Cultural-Data/political_shading/roman_empire_ce_200_provinces/roman_empire_ce_200_provinces.geojson
+  Cultural-Data/political_shading/roman_empire_provinces post_diocletian/roman_empire_provinces post_diocletian.geojson
+Province boundaries derived from AWMC geodata are made available under the ODbL 1.0.
+Province names, dates and capitals: Wikidata, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ (the QIDs and Latin labels used while the tables were curated; the build does not read Wikidata), and the standard lists of Roman provinces.
+State areas: the border data (borders/SOURCE.txt: historical-basemaps by A. Ourednik and contributors, GPL-3.0, and Cliopatria of the Seshat Global History Databank, CC BY 4.0); every province line and name lies inside the area of its state in its snapshot.
+Changed: the area of a state in each border snapshot is divided between its provinces on a grid of 0.01 degrees: exact shapes stay as they are, capitals are the seeds of one shortest-path fill, and boundary lines are barriers that the fill crosses only into land that no fill reaches from its own side.
+The lines between the provinces are cut from the grid, simplified and smoothed, the line that follows a source is marked as such and the others as computed (approximate), and each name is placed at the middle of the largest part of its province.

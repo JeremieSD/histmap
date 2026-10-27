@@ -338,7 +338,7 @@ describe('sample archives', () => {
   })
 
   it('sample archives match the palette', async () => {
-    for (const year of [1500, 1783, 1900]) {
+    for (const year of [117, 1500, 1783, 1900]) {
       const meta = await sampleArchive(year).getMetadata()
       expect(meta.palette, 're-tile: npm run borders:tiles -- --out public/sample (and public/data)').toBe(paletteHash())
     }

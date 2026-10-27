@@ -547,10 +547,12 @@ test('a snapshot whose archives fail: message, empty sources, markers; a year in
   expect(await sourceCounts(page)).toEqual([0, 0, 0]);
   await clickMarker(page);
   await page.locator('#eras button', { hasText: '20th c.' }).click(); // 1900-1999: the 1900 snapshot
-  await expect.poll(() => borders(page), { timeout: 5000 }).toEqual({ start: null, end: 1900 });
+  // why: 15 s: with several pages at once the era change and the border load take 3 to 6 s (5 s failed in 3 of 40 runs with 5 workers)
+  await expect.poll(() => borders(page), { timeout: 15000 }).toEqual({ start: null, end: 1900 });
   await expect(page.locator('#message')).toBeHidden();
-  expect((await sourceTiles(page)).end).toBe(archiveTiles(page, 1900, 'lines'));
-  await expect.poll(async () => (await sourceCounts(page))[1]).toBeGreaterThan(0);
+  // why: polled: MapLibre gives a source made with `tiles` its `tiles` after one animation frame (it failed in 5 of 40 parallel runs)
+  await expect.poll(async () => (await sourceTiles(page)).end).toBe(archiveTiles(page, 1900, 'lines'));
+  await expect.poll(async () => (await sourceCounts(page))[1], { timeout: 15000 }).toBeGreaterThan(0);
 });
 
 test('an archive that fails after borders have shown: message and empty sources inside one era', async ({ page }) => {
@@ -694,13 +696,13 @@ const archiveRequests = (page) => {
 
 test('in idle time the archives of the next era buttons open and their tiles of the view load', async ({ page }) => {
   const asked = archiveRequests(page);
-  // Early modern with both ends in the 1783 snapshot; the next buttons: Middle Ages (the 1500 snapshot,
-  // with fills) and 19th c. (1783).
+  // Early modern with both ends in the 1783 snapshot; the next buttons: Middle Ages (the 117 snapshot, the
+  // first of the sample, with fills) and 19th c. (1783).
   await open(page, '#y=1790,1799');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
   for (const part of ['lines', 'areas']) {
     // The header, then tiles.
-    await expect.poll(() => asked.filter((a) => a.startsWith(`1500.${part}.pmtiles`)).length, { timeout: 10000 }).toBeGreaterThan(2);
+    await expect.poll(() => asked.filter((a) => a.startsWith(`117.${part}.pmtiles`)).length, { timeout: 10000 }).toBeGreaterThan(2);
   }
 });
 
@@ -713,7 +715,7 @@ test('the prefetch starts once the borders show, also when the map is idle befor
   const asked = archiveRequests(page);
   await open(page, '#y=1790,1799');
   await expect.poll(() => borders(page)).toEqual({ start: null, end: 1783 });
-  await expect.poll(() => asked.filter((a) => a.startsWith('1500.areas.pmtiles')).length, { timeout: 10000 }).toBeGreaterThan(2);
+  await expect.poll(() => asked.filter((a) => a.startsWith('117.areas.pmtiles')).length, { timeout: 10000 }).toBeGreaterThan(2);
 });
 
 /** The first [offset, length] of each request of `file` in `asked`. */
@@ -736,11 +738,12 @@ test('the prefetch loads the start and end archives of the next buttons, areas f
 
 test('in idle time, after the next buttons, every other era button loads: all entries first, then the tiles of the view', async ({ page }) => {
   const asked = archiveRequests(page);
-  // Antiquity in the 1500 snapshot; its next button (Middle Ages) is 1500 too. The other buttons: Early
-  // modern (1500, 1783), 19th c. (1783), 20th c. and Today (1900).
+  // Antiquity in the 117 snapshot (the first of the sample); its next button (Middle Ages) is 117 too. The other
+  // buttons: Early modern (1500, 1783), 19th c. (1783), 20th c. and Today (1900).
   await open(page, '#y=-500,400');
-  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
-  const files = ['1783.lines', '1783.areas', '1900.lines', '1900.areas'];
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 117 });
+  // why: 1500.lines too: with Antiquity in 117, Early modern is the one button that needs the 1500 snapshot
+  const files = ['1500.lines', '1783.lines', '1783.areas', '1900.lines', '1900.areas'];
   const tilesOf = (file) => rangesOf(asked, `${file}.pmtiles`).filter((r) => r !== 'bytes=0-16383');
   for (const file of files) await expect.poll(() => tilesOf(file).length, { timeout: 15000 }).toBeGreaterThan(0);
   // The entry (header, root, metadata) of every other archive comes before the tiles of any of them.
@@ -801,13 +804,13 @@ test('no prefetch on a hidden page; it starts when the page shows', async ({ pag
   await open(page, '#y=1790,1799');
   await idle(page);
   await page.waitForTimeout(1500);
-  expect(asked.filter((a) => a.startsWith('1500.'))).toEqual([]);
+  expect(asked.filter((a) => a.startsWith('117.'))).toEqual([]); // the archives of the next button (Middle Ages)
   expect(files.filter((a) => MAPPA_ASSET.test(a))).toEqual([]); // no glyph or font of the next era either
   await page.evaluate(() => {
     window.pageHidden = false;
     document.dispatchEvent(new Event('visibilitychange'));
   });
-  await expect.poll(() => asked.filter((a) => a.startsWith('1500.')).length, { timeout: 10000 }).toBeGreaterThan(2);
+  await expect.poll(() => asked.filter((a) => a.startsWith('117.')).length, { timeout: 10000 }).toBeGreaterThan(2);
   await expect.poll(() => files.filter((a) => MAPPA_ASSET.test(a)).length, { timeout: 10000 }).toBeGreaterThan(0);
 });
 
@@ -836,7 +839,7 @@ test('in idle time the glyphs of the next eras load; a click into that era then 
   const before = asked.length;
   await page.locator('#eras button', { hasText: 'Middle Ages' }).click();
   await expect.poll(() => era(page), { timeout: 5000 }).toBe('mappa');
-  await expect.poll(() => borders(page), { timeout: 10000 }).toEqual({ start: null, end: 1500 });
+  await expect.poll(() => borders(page), { timeout: 10000 }).toEqual({ start: null, end: 117 }); // the first snapshot of the sample
   await idle(page);
   // The names are drawn with the prefetched glyphs: no glyph or font request of the Mappa style.
   await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: [window.histmap.borderLayer('country-names')] }).length))
@@ -1314,6 +1317,104 @@ test('the today era does not load historical-provinces.json', async ({ page }) =
   await expect.poll(() => era(page)).toBe('today');
   await page.waitForTimeout(500);
   expect(asked).toEqual([]);
+});
+
+/** Gaul at zoom 5 in the Ptolemaic era, where the province names show (from zoom 4). The sample snapshot 117, the
+ *  only one before 1500, shows for every range of Antiquity and the Middle Ages; it has the Roman provinces (Plan J). */
+const ROMAN_VIEW = '#lat=44&lon=2&z=5&y=-499,117';
+/** Provinces of the view (the table has Latin names; one name can give way to another, so a test asks for two of them). */
+const VIEW_NAMES = ['Lugdunensis', 'Aquitania', 'Narbonensis', 'Tarraconensis', 'Belgica'];
+
+/** The names that the era style draws for the provinces now. why: the layer id comes from the app (`borderLayer`):
+ *  the border swap gives the layers of a new snapshot the suffix `~n`, and a layer that waits for its tiles has no live id. */
+const provinceNames = (page) => page.evaluate(() => {
+  const { map, borderLayer } = window.histmap;
+  const id = borderLayer('historical-province-names');
+  return id && map.getLayer(id) ? [...new Set(map.queryRenderedFeatures({ layers: [id] }).map((f) => f.properties.name))] : [];
+});
+/** How many of the names of VIEW_NAMES the era style draws now. */
+const viewNameCount = async (page) => (await provinceNames(page)).filter((n) => VIEW_NAMES.includes(n)).length;
+/** The number of rendered features of the border layer `id` (as built; 0 when the style on the map has no such layer). */
+const renderedCount = (page, id) => page.evaluate((layer) => {
+  const { map, borderLayer } = window.histmap;
+  const live = borderLayer(layer);
+  return live && map.getLayer(live) ? map.queryRenderedFeatures({ layers: [live] }).length : 0;
+}, id);
+/** The province features in the loaded tiles of the end source: the solid lines (no `a`), the dotted lines (`a` is 1) and the names. */
+const provinceFeatures = (page) => page.evaluate(() => {
+  const features = window.histmap.map.querySourceFeatures(window.histmap.borderSource('end'), { sourceLayer: 'lines' });
+  const lines = features.filter((f) => f.properties.k === 'pline');
+  return {
+    solid: lines.filter((f) => !('a' in f.properties)).length,
+    dotted: lines.filter((f) => f.properties.a === 1).length,
+    names: features.filter((f) => f.properties.k === 'plabel').length,
+  };
+});
+/** The province layers (ids as built) that the style on the map has now, the old ones that wait for a swap too. */
+const provinceLayers = (page) => page.evaluate(() => window.histmap.map.getStyle().layers
+  .map((l) => l.id.replace(/~\d+$/, '')).filter((id) => id.startsWith('historical-province-')));
+
+test('the Roman provinces of 117 show in the Ptolemaic era', async ({ page }) => {
+  await open(page, ROMAN_VIEW);
+  await expect.poll(() => era(page)).toBe('ptolemaic');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 117 });
+  // The Latin names of the table (two of the provinces of Gaul and Spain), drawn by the era style
+  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2);
+  // Both kinds of line are in the tiles of the end source: solid where an open source gives the line, dotted where it is computed
+  await expect.poll(async () => (await provinceFeatures(page)).solid, { timeout: 15000 }).toBeGreaterThan(0);
+  await expect.poll(async () => (await provinceFeatures(page)).dotted, { timeout: 15000 }).toBeGreaterThan(0);
+  // and their two layers draw them
+  await expect.poll(() => renderedCount(page, 'historical-province-lines')).toBeGreaterThan(0);
+  await expect.poll(() => renderedCount(page, 'historical-province-dots')).toBeGreaterThan(0);
+});
+
+test('the Roman provinces of 117 show in the Mappa era too', async ({ page }) => {
+  await open(page, '#lat=44&lon=2&z=5&y=500,1499'); // 117 is the only snapshot of the sample before 1500: it shows for the Middle Ages too
+  await expect.poll(() => era(page)).toBe('mappa');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 117 });
+  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2);
+  await expect.poll(() => renderedCount(page, 'historical-province-lines')).toBeGreaterThan(0);
+});
+
+test('no province names after a change to 1783', async ({ page }) => {
+  test.slow(); // why: two era changes, each with a border swap: 3 to 6 s each when several pages run at once
+  await open(page, ROMAN_VIEW);
+  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2); // 117 has them first
+  await page.locator('#eras button', { hasText: 'Early modern' }).click();
+  await expect.poll(() => era(page), { timeout: 10000 }).toBe('blaeu');
+  await expect.poll(() => borders(page), { timeout: 30000 }).toEqual({ start: 1500, end: 1783 });
+  await idle(page);
+  // The tiles of 1783 are in the end source (its country names), and no province feature with them
+  await expect.poll(async () => (await sourceNames(page)).length, { timeout: 15000 }).toBeGreaterThan(0);
+  expect(await provinceFeatures(page)).toEqual({ solid: 0, dotted: 0, names: 0 });
+  // The swap took the layers of the old snapshot away too: no province layer is left, and none draws a feature
+  expect(await provinceLayers(page)).toEqual([]);
+  for (const id of ['historical-province-lines', 'historical-province-dots', 'historical-province-names']) {
+    expect(await renderedCount(page, id), id).toBe(0);
+  }
+  // And back: the swap to 117 brings the layers and the names of the provinces again
+  await page.locator('#eras button', { hasText: 'Antiquity' }).click();
+  await expect.poll(() => era(page), { timeout: 10000 }).toBe('ptolemaic');
+  await expect.poll(() => borders(page), { timeout: 30000 }).toEqual({ start: null, end: 117 });
+  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2);
+  expect((await provinceLayers(page)).sort()).toEqual(['historical-province-dots', 'historical-province-lines', 'historical-province-names']);
+});
+
+test('missing historical-provinces.json: no message, no errors', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  let asked = 0;
+  await page.route('**/historical-provinces.json', (r) => {
+    asked++;
+    return r.fulfill({ status: 404 });
+  });
+  await open(page, ROMAN_VIEW);
+  await expect.poll(() => era(page)).toBe('ptolemaic');
+  await expect.poll(() => asked).toBeGreaterThan(0); // the list is asked for, and fails
+  // The names come with the borders, not with the list: they show
+  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2);
+  await expect(page.locator('#message')).toBeHidden();
+  expect(errors).toEqual([]);
 });
 
 test('hover on a city name gives no text outside the today era', async ({ page }) => {

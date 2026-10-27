@@ -15,9 +15,14 @@ they and `MemberOf` give the ruler of a polity (`rulerOf`). Alliances (`Type` RE
 ```bash
 cd web
 npm run borders -- --out public/data --cache ../../histmap-borders-cache          # all snapshots
-node scripts/borders/build.mjs --out public/sample --years 1500,1783,1900 \
+node scripts/borders/build.mjs --out public/sample --years 117,1500,1783,1900 \
   --bbox -12,34,42,62 --cache ../../histmap-borders-cache                         # sample (in git)
+npm run historical-provinces -- --out public/sample                               # then the Roman provinces of 117
 ```
+
+The sample has the snapshot 117 for the Roman provinces of Plan J (`../historical-provinces/README.md`): it is the first
+snapshot, so it also shows for every year before 1500 (Antiquity and the Middle Ages). Run the second command after the
+first: a border build replaces `public/sample/borders/` and so removes the province files and the `provinces` key of the index.
 
 Step 1 of the data build order in `../../README.md` (borders with their tiles → historical provinces → cities → provinces → states → languages → terrain).
 Downloads go to the cache directory (default: `histmap-borders-cache` next to the repository); a file
