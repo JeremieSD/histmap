@@ -79,6 +79,7 @@ function lengthKm(coordinates) {
  *   empty [id]: a province with no cell at all, for any reason: also one with all its seeds unplaced, and every active
  *   province when the state has no area in the snapshot;
  *   capped [id]: a province whose spread stopped at its limit next to land that stays without a province;
+ *   labelOutside [{ id, on }]: a name that lies off its own land (see namesOffShape);
  *   areas { id: km2 } (0 for an empty province); domainKm2 (the area of the state) and emptyShare (the part of it that
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
  *   of line that are drawn).
@@ -87,7 +88,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   const active = activeProvinces(table, year)
   const report = {
     year, state: table.state, active: active.length, placed: 0, snapped: [], unplaced: [], seedOutside: [], empty: [],
-    capped: [], areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
+    capped: [], labelOutside: [], areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
   }
   if (active.length === 0) return { features: [], report }
 
@@ -97,11 +98,13 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     if (relation === undefined) throw new Error(`${table.state} ${year}: province "${p.id}": OHM relation ${id} is not loaded`)
     return relation.polygons ?? relation
   }
+  // the exact shape of a province with OHM relations: the polygons of all of them
+  const shapeOf = (p) => p.ohm.flatMap((id) => partsOf(p, id))
   // a province with a shape and seeds: the shape is used, and each seed is checked to lie in it (a hole of the shape is
   // outside). This does not depend on the area, so it is done in every snapshot where the province is active.
   for (const p of active) {
     if (!hasShape(p) || (p.seeds ?? []).length === 0) continue
-    const shape = p.ohm.flatMap((id) => partsOf(p, id))
+    const shape = shapeOf(p)
     if (p.seeds.some((seed) => !shape.some((polygon) => pointInPolygon(seed, polygon)))) report.seedOutside.push(p.id)
   }
 
@@ -208,25 +211,54 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     features.push({ type: 'Feature', properties: line.approx ? { k: 'pline', a: 1 } : { k: 'pline' }, geometry: { type: 'LineString', coordinates: line.coordinates } })
     km[line.approx ? 'approx' : 'sourced'] += line.km
   }
+  const names = [] // the names that are drawn: { index, point } (the index of the province in active)
   active.forEach((p, k) => {
     const point = points.get(k + 1)
     report.areas[p.id] = point?.area ?? 0
     if (point === undefined) {
       report.empty.push(p.id)
     } else if (point.area >= MIN_LABEL_KM2) {
+      const coordinates = [round3(point.lon), round3(point.lat)]
       features.push({
         type: 'Feature',
         properties: { k: 'plabel', name: p.name, area: point.area },
-        geometry: { type: 'Point', coordinates: [round3(point.lon), round3(point.lat)] },
+        geometry: { type: 'Point', coordinates },
       })
+      names.push({ index: k, point: coordinates })
       report.labels++
     }
   })
+  // the province whose exact shape holds the cell of a point (a fixed cell has the label of that province)
+  const holder = ([lon, lat]) => fixed[grid.yOf(lat) * grid.W + grid.xOf(lon)] - 1
+  report.labelOutside = namesOffShape({ active, names, shapeOf, holder })
   report.placed = active.length - report.empty.length
   report.unplaced = [...unplaced]
   report.capped = [...capped].sort((a, b) => a - b).map((label) => active[label - 1].id)
   report.km = { sourced: Math.round(km.sourced), approx: Math.round(km.approx) }
   return { features, report }
+}
+
+/**
+ * The names of a snapshot that lie off their own land, as [{ id, on }] in the order of `names`. A name is listed when
+ * its province has an exact shape and the name lies outside it (`on` is null, or the province that holds the cell of
+ * the name), or when another province holds the cell of the name as a cell of its exact shape (`on` is that province).
+ * A name on a cell of its own shape is not listed when the exact shape of a later province covers that cell too: the
+ * table order gave the cell to the first province, and the name lies on its land.
+ *
+ * `names` are [{ index, point }]: the index of the province in `active` and the point [lon, lat] of its name as it is
+ * written; `shapeOf(p)` gives the polygons of a province with a shape; `holder(point)` gives the index in `active` of
+ * the province whose exact shape holds the cell of the point (a fixed cell), or -1.
+ */
+export function namesOffShape({ active, names, shapeOf, holder }) {
+  const off = []
+  for (const { index, point } of names) {
+    const p = active[index]
+    const held = holder(point)
+    const on = held >= 0 && held !== index ? active[held].id : null
+    const outside = hasShape(p) && !shapeOf(p).some((polygon) => pointInPolygon(point, polygon))
+    if (on !== null || outside) off.push({ id: p.id, on })
+  }
+  return off
 }
 
 /**
@@ -315,17 +347,26 @@ function reportLine(r, seconds) {
   if (r.seedOutside.length > 0) parts.push(`seed outside its shape: ${r.seedOutside.join(', ')}`)
   if (r.empty.length > 0) parts.push(`no cell: ${r.empty.join(', ')}`)
   if (r.capped.length > 0) parts.push(`at the spread limit: ${r.capped.join(', ')}`)
+  if (r.labelOutside.length > 0) {
+    parts.push(`names off their shape: ${r.labelOutside.map((n) => `${n.id} (${n.on === null ? 'outside its shape' : `on the shape of ${n.on}`})`).join(', ')}`)
+  }
   return parts.join('; ')
 }
 
-// The lines of the summary: the seeds not placed, the seeds outside their shape and the provinces without a cell (each
-// with its years), the snapshots where the state has no area although a province is active, and the snapshots with
-// more than EMPTY_WARNING of the area without a province.
+// The lines of the summary: the seeds not placed, the seeds outside their shape, the names off their shape and the
+// provinces without a cell (each with its years), the snapshots where the state has no area although a province is
+// active, and the snapshots with more than EMPTY_WARNING of the area without a province.
 function summaryLines(reports) {
-  // the provinces that a list of the reports has, each with the years: "asia (117, 127), galatia (117)"
-  const withYears = (key) => {
+  // the provinces that a list of the reports has, each with the years: "asia (117, 127), galatia (117)"; idOf gives the
+  // province of an item of the list
+  const withYears = (key, idOf = (item) => item) => {
     const map = new Map()
-    for (const r of reports) for (const id of r[key]) map.set(id, [...(map.get(id) ?? []), r.year])
+    for (const r of reports) {
+      for (const item of r[key]) {
+        const id = idOf(item)
+        map.set(id, [...(map.get(id) ?? []), r.year])
+      }
+    }
     return [...map].map(([id, years]) => `${id} (${years.join(', ')})`).join(', ') || 'none'
   }
   const noArea = reports.filter((r) => r.domainKm2 === 0).map((r) => `${r.year} ${r.state} (${r.active} provinces)`)
@@ -334,6 +375,7 @@ function summaryLines(reports) {
     `summary: ${reports.length} reports (one for each state and snapshot with an active province)`,
     `  seeds not placed: ${withYears('unplaced')}`,
     `  seeds outside their shape: ${withYears('seedOutside')}`,
+    `  names off their shape: ${withYears('labelOutside', (n) => n.id)}`,
     `  provinces without a cell: ${withYears('empty')}`,
     `  no area of the state in the border data: ${noArea.join(', ') || 'none'}`,
     `  more than ${EMPTY_WARNING * 100} % of the area without a province: ${empty.join(', ') || 'none'}`,

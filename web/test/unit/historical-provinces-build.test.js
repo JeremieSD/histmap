@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { PMTiles } from 'pmtiles'
 import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
-import { buildHistoricalProvinces, provincesForSnapshot } from '../../scripts/historical-provinces/build.mjs'
+import { buildHistoricalProvinces, namesOffShape, provincesForSnapshot } from '../../scripts/historical-provinces/build.mjs'
 import { previewSvg } from '../../scripts/historical-provinces/preview.mjs'
 import { tileBorders } from '../../scripts/borders/tiles.mjs'
 
@@ -310,6 +310,55 @@ describe('provincesForSnapshot', () => {
     expect(report.seedOutside).toEqual(['outside'])
     // a shape that was not loaded stops the check there too
     expect(() => provincesForSnapshot({ table, year: 150, areas: [area('Other', 'Other', 10, 10, 12, 12)], ohm: new Map() })).toThrow(/101/)
+  })
+
+  it('lists a name that lies outside its own exact shape, and not a name inside it', () => {
+    // 'strip' has a shape 0.1 degrees wide on the east edge of the first area; 'inside' holds the west half; the land
+    // between them is no one's, so 'strip' spreads 50 km west and the middle of its region is outside its shape
+    const ohm = new Map([[401, shape(10, 10, 11, 12)], [402, shape(11.9, 10, 12, 12)]])
+    const table = tableOf([province('inside', { ohm: [401] }), province('strip', { ohm: [402] }), province('west', { seeds: [[13.5, 11]] })])
+    const { features, report } = provincesForSnapshot({ table, year: 150, areas: AREAS, ohm })
+    const name = (id) => at(plabels(features).find((f) => f.properties.name === id[0].toUpperCase() + id.slice(1)))
+    expect(name('strip')[0]).toBeLessThan(11.9) // the name is drawn in the spread of the shape
+    expect(name('inside')[0]).toBeLessThan(11) // in its shape
+    expect(report.labelOutside).toEqual([{ id: 'strip', on: null }])
+    // the other lists do not change
+    expect(report.empty).toEqual([])
+    expect(report.labels).toBe(3)
+    // a snapshot whose names are in their shapes lists none
+    expect(run().report.labelOutside).toEqual([])
+    expect(run({ year: 50 }).report.labelOutside).toEqual([])
+  })
+
+  it('does not list a name on a cell of its own shape that the shape of a later province covers too', () => {
+    // the shapes overlap from 10.5 to 11 degrees east; 'first' comes first in the table, so it keeps those cells, and
+    // its name (at 10.5 degrees) lies on the exact shape of 'second' but on its own land
+    const ohm = new Map([[401, shape(10, 10, 11, 12)], [402, shape(10.45, 10, 12, 12)]])
+    const table = tableOf([province('first', { ohm: [401] }), province('second', { ohm: [402] })])
+    const { features, report } = provincesForSnapshot({ table, year: 150, areas: [AREAS[0]], ohm })
+    const first = at(plabels(features).find((f) => f.properties.name === 'First'))
+    expect(first[0]).toBeGreaterThan(10.45)
+    expect(report.labelOutside).toEqual([])
+  })
+
+  it('namesOffShape lists a name on a cell that another province holds, with that province', () => {
+    const active = [province('own', { ohm: [401] }), province('other', { ohm: [402] }), province('seeded', { seeds: [[11, 11]] })]
+    const shapes = new Map([[401, [rect(10, 10, 11, 12)]], [402, [rect(11, 10, 12, 12)]]])
+    const shapeOf = (p) => p.ohm.flatMap((id) => shapes.get(id))
+    // holder: the index (in active) of the province whose exact shape holds the cell of the point, or -1
+    const holder = ([lon]) => (lon < 11 ? 0 : lon < 12 ? 1 : -1)
+    const off = (names) => namesOffShape({ active, names, shapeOf, holder })
+    // in its own shape, on its own cell: not listed
+    expect(off([{ index: 0, point: [10.5, 11] }])).toEqual([])
+    // a name on a cell that the shape of another province holds: listed with that province
+    expect(off([{ index: 2, point: [11.5, 11] }])).toEqual([{ id: 'seeded', on: 'other' }])
+    expect(off([{ index: 0, point: [11.5, 11] }])).toEqual([{ id: 'own', on: 'other' }])
+    // outside its own shape on land that no shape holds: listed without a province
+    expect(off([{ index: 1, point: [12.5, 11] }])).toEqual([{ id: 'other', on: null }])
+    // a seed province on land that no shape holds: not listed
+    expect(off([{ index: 2, point: [12.5, 11] }])).toEqual([])
+    // the names keep the order they come in
+    expect(off([{ index: 1, point: [12.5, 11] }, { index: 2, point: [10.5, 11] }])).toEqual([{ id: 'other', on: null }, { id: 'seeded', on: 'own' }])
   })
 
   it('refuses an area so large that its grid would not fit in memory', () => {
@@ -636,6 +685,23 @@ describe('buildHistoricalProvinces', () => {
     expect((await build(data)).reports.map((r) => r.seedOutside)).toEqual([[], []])
     expect(logged()).not.toMatch(/seed outside its shape/)
     expect(logged()).toMatch(/seeds outside their shape: none/)
+  })
+
+  it('names the names off their shape in the snapshot line and in the summary', async () => {
+    const data = makeData()
+    writeTable(data, BUILD_TABLE)
+    // the shape of alpha is a strip on the east edge of the first area: its name lies in its 50 km spread
+    const { reports } = await build(data, { fetch: fakeFetch({ 101: [11.9, 10, 12, 12] }).fetch })
+    expect(reports.map((r) => r.labelOutside)).toEqual([[{ id: 'alpha', on: null }], [{ id: 'alpha', on: null }]])
+    expect(logged()).toMatch(/^100 Test: .*; names off their shape: alpha \(outside its shape\)/m)
+    expect(logged()).toMatch(/^ {2}names off their shape: alpha \(100, 117\)$/m)
+    // a table whose names are in their shapes has none
+    log.mockClear()
+    const again = makeData()
+    writeTable(again, BUILD_TABLE)
+    expect((await build(again)).reports.map((r) => r.labelOutside)).toEqual([[], []])
+    expect(logged()).not.toMatch(/names off their shape: alpha/)
+    expect(logged()).toMatch(/^ {2}names off their shape: none$/m)
   })
 
   it('lists the provinces of a snapshot without an area of the state in the report and in the summary', async () => {

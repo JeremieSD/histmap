@@ -121,17 +121,23 @@ The build prints one line for each snapshot and state, for example
 and then the lists that are not empty: `seeds moved` (a seed that was not in the area, and how far it moved), `seed not
 placed` (a province with a seed that has no free cell of the area within 60 cells), `seed outside its shape` (a province
 with a shape and seeds, a seed of which is not in the shape), `no cell` (a province with no cell at all: a shape that
-misses the area, or no seed placed), `at the spread limit`. A snapshot where a province is active but the state has no
-area (for example a ruler that is not in `rulers`) has one line, `no area of the state in the border data`, and all its
-active provinces are in `no cell`. At the end a summary lists the seeds not placed, the seeds outside their shape and the
-provinces without a cell with their years, the snapshots without an area of the state, and the snapshots where more
-than 5 % of the area has no province. `buildHistoricalProvinces` gives the same as objects: `{ year, state, active,
-placed, snapped, unplaced, seedOutside, empty, capped, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`).
+misses the area, or no seed placed), `at the spread limit`, `names off their shape` (a name of a province with a shape
+that lies outside the shape, for example in its 50 km spread: "outside its shape"; or a name on a cell that the exact
+shape of another province holds: "on the shape of <id>"; a name on a cell of its own shape is not listed when the shape
+of a later province covers that cell too, because the table order gave the cell to the first province). A snapshot where
+a province is active but the state has no area (for example a ruler that is not in `rulers`) has one line, `no area of
+the state in the border data`, and all its active provinces are in `no cell`. At the end a summary lists the seeds not
+placed, the seeds outside their shape, the names off their shape and the provinces without a cell with their years, the
+snapshots without an area of the state, and the snapshots where more than 5 % of the area has no province.
+`buildHistoricalProvinces` gives the same as objects: `{ year, state, active, placed, snapped, unplaced, seedOutside,
+empty, capped, labelOutside, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`; `labelOutside` is a list of
+`{ id, on }`, `on` the province whose shape holds the cell of the name, or null).
 
 For a finished table, read the report of every snapshot: no seed placed wrongly or outside its shape, no province without
-a cell (or a `note` that says why), no snapshot without an area of the state (except where the table has provinces that
-outlive the state in the border data), a small share of the area without a province (a large empty region is a missing
-province), and no province at the spread limit where it should reach the next one.
+a cell (or a `note` that says why), no name off its shape (or a `note` that says why), no snapshot without an area of the
+state (except where the table has provinces that outlive the state in the border data), a small share of the area
+without a province (a large empty region is a missing province), and no province at the spread limit where it should
+reach the next one.
 
 ## Preview
 
