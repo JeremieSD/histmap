@@ -107,9 +107,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   solid line follows an open source (an OpenHistoricalMap shape, CC0, or a boundary line of the Ancient World Mapping
   Center, ODbL); a dotted line is computed by the build and is only approximate. The lines show from zoom 3. The names
   show from zoom 4 (the provinces of 40,000 km2 and more), all from zoom 5, and are placed before the city and country
-  names. Each line (to 0.5 km) and each name point lies inside the area of Rome in that snapshot of the border data; a
-  long name can run over the edge of its province, over a neighbour or the sea. A snapshot without provinces, and
-  every other era, shows none. The province build (`npm run historical-provinces -- --out public/data`,
+  names. Each line (to about 0.5 km) and each name point lies inside the area of Rome in that snapshot of the border
+  data; a long name can run over the edge of its province, over a neighbour or the sea. A snapshot without provinces,
+  and every other era, shows none. The province build (`npm run historical-provinces -- --out public/data`,
   `scripts/historical-provinces/`) reads a table of the provinces (`states/rome.json`: 257 entries from 241 BCE to 698
   CE; 90 have an OHM shape, the others a seed at their capital) and divides the area of the state in each snapshot
   between them on a grid. It writes `borders/<year>.provinces.json`, and the border tiler puts those features into the
@@ -122,7 +122,7 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   the states (`states.json`) and, below zoom 7, the languages (`languages.json`); the marker labels sit below
   the city and country names. Each era keeps its own marker colours. The province items get no marker label
   either: in the today era (`provinces.json`) and, for the Roman province items, in the older eras
-  (`historical-provinces.json`, loaded as `states.json`; a failed load leaves the labels). The province names on
+  (`historical-provinces.json`, loaded like `states.json`; a failed load leaves the labels). The province names on
   the map are the modern provinces in the today era and the Roman provinces in the Ptolemaic and Mappa styles
   (Historical provinces, above).
 
@@ -168,8 +168,8 @@ wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/web/scripts/terrain/bu
 
 For the sample, use `--out public/sample --bbox -12,34,42,62` in steps 2-4 (the borders and the terrain
 have their own sample commands in their READMEs). The province build of the sample (step 1b) has no `--bbox`:
-`npm run historical-provinces -- --out public/sample` (run it after the sample border build, which makes the
-snapshot 117 with the Roman provinces). The relief of the eras is not built: the style reads
+`npm run historical-provinces -- --out public/sample` (run it after the sample border build: the sample has the
+snapshot 117, and this command adds its provinces). The relief of the eras is not built: the style reads
 the Terrain Tiles of AWS Open Data at run time. The old coasts of the older eras (`src/era-styles/old-water.json`)
 are built into the app, not into the data folder: `npm run coasts` (scripts/coasts/README.md). After a change
 to the identity colours, `npm run borders:tiles -- --out public/data` tiles the present border set again

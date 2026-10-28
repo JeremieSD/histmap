@@ -215,9 +215,9 @@ tables are in `docs/perf/plan-j.md`; the method, the table format and the known 
 province features in one session on 2026-10-27.
 
 - Table: `states/rome.json` has 257 entries (189 names) from 241 BCE to 698 CE. 90 entries have an OHM shape (75
-  relations) and 167 have seeds at their capital. The entries name 167 Wikidata items (`historical-provinces.json`).
-  The Ptolemaic and Mappa styles draw them. The marker labels of those items are off in the quiet look of the older
-  eras.
+  relations) and the other 167 have seeds at their capital. The entries name 167 Wikidata items
+  (`historical-provinces.json`). The Ptolemaic and Mappa styles draw them. The marker labels of those items are off in
+  the quiet look of the older eras.
 - Snapshots: 42 of the 264 border snapshots have provinces (-201 to 692). Their files hold 2,403 names and 756,882
   line vertices. Every name point lies inside the area of the state. 637 line vertices (0.08 %) lie outside it, by at
   most 0.52 km (the smoothing; under half a pixel at zoom 5). 20 snapshots have more than 5 % of the area without a
@@ -252,10 +252,11 @@ province features in one session on 2026-10-27.
   | Today | 62 / 59 | 197 / 199 | 62 / 64 |
 
   No cell is more than 15 % slower with provinces. The largest differences are +13 % (the 1x hop Today -> 20th c., an
-  era with no provinces; +8 ms) and +6 % (the 1x first visit of Mappa; +8 ms). The Middle Ages button loads the
-  snapshot 500 (with provinces) as its start source, so a small cost there is possible. The year change 1600 -> 1650
-  takes 54 / 57 ms at 1x (budget 150). The NET20 cold load is at most 1371 ms with provinces (budget 1500). The drag
-  is 127 fps at 1x in both. The blank check has 0 frames. The one cell over the budget, the first Antiquity visit at
+  era with no provinces; +8 ms), +10 % (the NET20 first visit of Pictorial, 72 against 66 ms; +6 ms; the runs overlap)
+  and +6 % (the 1x first visit of Mappa; +8 ms). The Middle Ages button loads the snapshot 500 (with provinces) as its
+  start source, so a small cost there is possible. The year change 1600 -> 1650 takes 54 / 57 ms at 1x (budget 150).
+  The NET20 cold load is at most 1371 ms with provinces (budget 1500). The drag is 127 fps at 1x with provinces and
+  126 to 127 fps without. The blank check has 0 frames. The one cell over the budget, the first Antiquity visit at
   NET20 (233 ms, budget 231), is the same with and without provinces: it is the two-level cell of
   `docs/perf/2026-10-25-workers-buffer.md`.
 - Screenshots: 76 views of the app on the full data, each looked at one by one (not in git; Task 9 report). Ptolemaic
@@ -264,11 +265,11 @@ province features in one session on 2026-10-27.
   Minor, Egypt and Italy (and, for 400 and later, Africa and the Balkans). The names read (Cinzel capitals; EB
   Garamond italics). The solid and the dotted lines show at zoom 5 and are faint at zoom 3.3. Nothing of the provinces
   shows at the globe zoom, and a view with no Roman land (Gaul from 490) shows none. No province name stands over a
-  country name, and no line leaves the state. What remains (not changed in Task 9): a name wider than its region runs
-  over the neighbour or the sea (Mesopotamia at 117, 200 and 400, and Osrhoene at 400, over Parthia, Armenia and the
-  Sasanians; Thessalia, Balearica and Tripolitania at 400 and Tripolitania at 490, over Visigoth land, the sea and the
-  Vandal coast; Praevalitana from 300 to 500 at its first letters; Liguria, Tuscia et Umbria and Apulia et Calabria at
-  Mappa 600, on narrow Roman strips, over the Lombard Kingdom of Italy); the name Dacia at 117 stands on the edge of
-  the area "Dacia" of the border data; and the marker circles of items draw over letters in dense places (the Nile,
-  the Levant coast, Sardinia, Sicily, the Aegean). From 647 the East has no provinces, as designed (the themes are not
-  in this plan).
+  country name, and no line seen in the views leaves the state. What remains (not changed in Task 9): a name wider
+  than its region runs over the neighbour or the sea (Mesopotamia at 117, 200 and 400, and Osrhoene at 400, over
+  Parthia, Armenia and the Sasanians; Thessalia, Balearica and Tripolitania at 400 and Tripolitania at 490, over
+  Visigoth land, the sea and the Vandal coast; Praevalitana from 300 to 500 at its first letters; Liguria, Tuscia et
+  Umbria and Apulia et Calabria at Mappa 600, on narrow Roman strips, over the Lombard Kingdom of Italy); the name
+  Dacia at 117 stands on the edge of the area "Dacia" of the border data; and the marker circles of items draw over
+  letters in dense places (the Nile, the Levant coast, Sardinia, Sicily, the Aegean). From 647 the East has no
+  provinces, as designed (the themes are not in this plan).

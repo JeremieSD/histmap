@@ -5,7 +5,12 @@ The speed of the app with and without the Roman province features, measured in o
 `docs/superpowers/plans/2026-10-26-plan-j-historical-provinces.md`, Task 9). Plan J changes the data, not the
 way the app loads it: the province lines and names are features in the lines archives of the 42 Roman
 snapshots (-201 to 692). The layers of the Ptolemaic and Mappa styles read them from the `borders-end` source;
-the other eras have no province layers. So the cost is the larger lines archives of those years.
+the other eras have no Roman province layers (the Today era has its own layers for the modern provinces). So the
+cost is the larger lines archives of those years.
+
+Both columns of this file run the same build, with the three province layers of the two styles and the load of
+`historical-provinces.json`. The A/B changes only the data (the 42 lines archives; the app does not read the
+`provinces` key of the index). So it measures the cost of the data, not that of the layers or of the file.
 
 How the A/B ran (build 4394095, the full data set, `vite preview`, one PC session):
 
@@ -23,9 +28,9 @@ drag at least 120 fps at 1x; NET20 cold load at most 1500 ms. The Antiquity butt
 lines archive holds provinces); the Middle Ages button shows 500 at the start (provinces, not drawn: only the end
 source is read) and 1497 at the end.
 
-The numbers of this session differ from those of the 2026-10-25 file (most times are lower; the drag rate is 127 fps
-in all eras against 144 then). The PC state changes from session to session (`docs/perf/README.md`): compare the two
-columns here, not with the older file.
+The numbers of this session differ from those of the 2026-10-25 file (most times are lower; the drag rate is 126 to
+127 fps in all eras against 144 then). The PC state changes from session to session (`docs/perf/README.md`): compare
+the two columns here, not with the older file.
 
 ## Data
 
@@ -45,8 +50,10 @@ files are 12.5 MB in all (the largest, 400, is 587,126 B; the limit is 3 MB). Th
 
 A cold load at 1x (until 1.5 s after ready) asks the same 101 border tile ranges (91 for Today) with or without
 provinces and receives 6-10 kB (0.5-0.9 %) more of its 1.0-1.2 MB, in every era. The extra bytes are most likely tiles
-of the Roman years that the idle prefetch of all eras reads (the cause was not checked request by request). In an
-older era the page loads `historical-provinces.json` once (1.3 kB).
+of the Roman years that the idle prefetch of all eras reads (the cause was not checked request by request). In each
+older era the cold load requests `historical-provinces.json` once: the file is 1,314 B on disk and 627 B transferred.
+The speed script counts it in its category "provinces.json" (it matches by substring), so the raw load files show
+627 B there; in the Today era that category is the real `provinces.json`, 99,247 B.
 
 ## Era change
 
@@ -96,15 +103,16 @@ The runs of the first visits vary more than the difference between the two colum
 - The hop Today -> Antiquity (a revisit of a far era, after the two passes): 53 / 53 ms at 1x, 203 / 205 at 4x, 52 / 51
   at NET20.
 
-The largest differences against the "without" column are +13 % (the hop Today -> 20th c. at 1x, 69 against
-61 ms, an era with no provinces), +9 % (NET20 first visit of Pictorial, 72 against 66) and +6 % (Mappa, above);
-the other direction has -14 % (the NET20 year change below). The runs of the +13 % and +9 % cells overlap. The
-runs of the two batches do not overlap in seven cells (checked for all cells of the era, year, hop and load steps).
-With provinces slower: the 1x first visit of Mappa (+8 ms, +6 %), the 1x revisit of Mappa (+3 ms, +4 %), the 1x
-first visit of Blaeu (+2 ms, +1 %), the 4x hop 20th c. -> Today (+4 ms, +2 %) and the warm load into Pictorial
-(+10 ms, +3 %). Faster: the NET20 first visit of Mappa (-3 ms) and the NET20 year change (-37 ms). The Middle Ages
-button shows the snapshot 500 as its start source (its lines archive holds provinces that no layer draws), so a
-small real cost there is possible. No cell is more than 15 % slower with provinces.
+The largest differences against the "without" column are +13 % (the hop Today -> 20th c. at 1x, 69 against 61 ms, an
+era with no provinces), +10 % (NET20 first visit of Pictorial, 72 against 66 ms) and +6 % (Mappa, above); the other
+direction has -14 % (the NET20 year change below). The runs of the +13 % and +10 % cells overlap. The runs of the two
+batches do not overlap in seven cells (checked for all cells of the era, year, hop and load steps). With provinces
+slower: the 1x first visit of Mappa (+8 ms, +6 %), the 1x revisit of Mappa (+3 ms, +4 %), the 1x first visit of Blaeu
+(+2 ms, +1 %), the 4x hop 20th c. -> Today (+4 ms, +2 %) and the warm load into Pictorial at 1x (327 [323-337] against
+317 [315-322] ms: +10 ms, +3 %; table below). Faster: the NET20 first visit of Mappa (-4 ms; 125 against 129 ms) and
+the NET20 year change (-37 ms). The Middle Ages button shows the snapshot 500 as its start source (its lines archive
+holds provinces that no layer draws), so a small real cost there is possible. No cell is more than 15 % slower with
+provinces.
 
 ## Year change, cold load, drag, blank frames
 
@@ -130,6 +138,20 @@ above those without in five eras (Today: -4 ms), also in eras that have no provi
 order and not the data. The NET20 medians differ by -69 to +60 ms inside the spread of the runs. All NET20 maxima
 are under 1500 ms.
 
+Warm load (a reload of the page) to ready, median [min-max of the 3 runs], ms:
+
+| era | 1x with | 1x without | NET20 with | NET20 without |
+|---|---|---|---|---|
+| Ptolemaic | 302 [292-318] | 295 [290-315] | 855 [795-869] | 839 [838-848] |
+| Mappa | 310 [308-312] | 310 [307-321] | 850 [816-897] | 847 [843-851] |
+| Blaeu | 365 [353-415] | 368 [348-375] | 900 [884-939] | 908 [888-909] |
+| Imperial | 329 [323-330] | 333 [330-342] | 875 [850-885] | 858 [836-896] |
+| Pictorial | 327 [323-337] | 317 [315-322] | 909 [886-912] | 883 [864-893] |
+| Today | 253 [245-260] | 245 [242-254] | 851 [828-876] | 861 [835-867] |
+
+The medians with provinces are -3 to +10 ms (1x) and -10 to +26 ms (NET20) from those without. The runs overlap in
+all cells but one: the warm load into Pictorial at 1x (an era with no provinces).
+
 Drag (fps during a 2 s drag, median; budget at least 120 at 1x):
 
 | era | 1x with | 1x without | 4x with | 4x without |
@@ -141,14 +163,20 @@ Drag (fps during a 2 s drag, median; budget at least 120 at 1x):
 | Pictorial | 127 | 127 | 124 | 120 |
 | Today | 127 | 127 | 122 | 121 |
 
+The drag cells need care (note below). In the second batch the third 1x runs of Pictorial and Today, after the wake,
+measured 144 fps instead of 127, and the third run of Imperial measured 0 fps (release 325 ms); the medians are not
+touched. The 4x drag steps of the second batch ran after the wake, and their release times (content ready after the
+release) are 37 to 57 % longer than in the first batch in all six eras, also in Today (Ptolemaic 181 and 252 ms, Today
+116 and 169 ms). So the 4x drag cells (fps and release) of the two columns are not comparable, and a difference there
+is no result on the provinces.
+
 Blank frames (lines and areas, the three changes of `blank.mjs`, at 1x and NET20): 0 in both batches.
 
 Note: the PC went to sleep at 18:22:58 and woke at 21:08:22 (power button) in the middle of the second batch, during
-the 1x drag step (one run of Imperial measured 0 fps; the median is not touched). The era and load steps of both
-batches, which carry the conclusion, ended before that. The drag at 4x and the blank checks of the second batch ran
-after the resume (the 4x drag medians of the two batches differ by up to 5 fps, in both directions). The power plan
-(Balanced) is set to sleep after 60 min without keyboard or mouse input on AC power, and a running batch does not stop
-that. When a step took far too long, look in the Windows event log (Power-Troubleshooter, event 1) for a sleep.
+the 1x drag step. The era and load steps of both batches, which carry the conclusion, ended before that. The 4x drag
+steps and the blank checks of the second batch ran after the resume. The power plan (Balanced) is set to sleep after
+60 min without keyboard or mouse input on AC power, and a running batch does not stop that. When a step took far too
+long, look in the Windows event log (Power-Troubleshooter, event 1) for a sleep.
 
 ## Restore of the data
 
@@ -161,8 +189,14 @@ before. A second run tiled 0 archives (15.0 s).
 
 ## Verdict
 
-The provinces cost 5.6 MB of archives (+0.58 %). In the era changes the medians with provinces are at most 8 ms above
-those without (the 1x first visit of Mappa, +6 %, and the hop Today -> 20th c., +13 %, an era with no provinces), and
-no cell is more than 15 % slower. Every cell that was in the budget stays in it, with and without provinces. The one
-cell over the budget, the first Antiquity visit at NET20 (233 ms, budget 231), is the same with and without provinces
-and is the two-level cell of the 2026-10-25 file.
+The provinces cost 5.6 MB of archives (+0.58 %). This A/B measures the data only: both columns run the same build,
+with the province layers and the load of `historical-provinces.json` (their own cost is in both columns and is not
+measured). In the era changes the medians with provinces are at most 8 ms above those without (the 1x first visit of
+Mappa, +6 %, and the hop Today -> 20th c., +13 %, an era with no provinces; the NET20 first visit of Pictorial is +6 ms,
++10 %), and no cell is more than 15 % slower. Every cell that was in the budget stays in it, with and without
+provinces. The one cell over the budget, the first Antiquity visit at NET20 (233 ms, budget 231), is the same with and
+without provinces and is the two-level cell of the 2026-10-25 file.
+
+Of the timed changes in the drag steps, only one lies on a province snapshot: the release of the Ptolemaic drag. That
+drag ends at year 433 (slider position 290 in `web/scripts/perf/drag.mjs`), where the end snapshot is 417, which has
+provinces. The release takes 37.9 ms with provinces and 37.4 ms without at 1x.
