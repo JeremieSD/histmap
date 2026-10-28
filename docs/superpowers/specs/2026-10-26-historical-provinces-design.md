@@ -6,7 +6,8 @@ spec `2026-10-22-historical-strategy-map-design.md` (goal 5, sections 5, 5a, 6, 
 histmap decisions ("continue without my explicit permission"; still ask before push, publish or delete).
 Builder check done: one question (land that the border data gives to Rome where no table province is active:
 the "Western Roman Empire" at 490, Justinian's reconquests at 569-623), settled as Claude's call by the date
-rule of section 7 and the spread limit of section 6, step 5.
+rule of section 7 and the spread limit of section 6, step 5. Changed on 2026-10-28 by the final review (finding
+I-1 and the controller's ruling): the room rule of the names (goal 4, the anti-goals, sections 6.7, 8 and 9).
 
 ## 1. Intent
 
@@ -36,7 +37,10 @@ late empire after Diocletian each show their own set; a year or state without da
    thin solid line; a computed line is dotted (spec 5: "approximate province lines are drawn as faint dotted
    lines"; anti-goal: no computed shape presented as exact).
 4. **The provinces fit the border data**: each snapshot divides the state's own area of that snapshot, so no
-   province line runs outside the state and no province name sits outside it.
+   province line runs outside the state and the point of each province name lies inside it. A name shows only
+   from the zoom at which its text has room: at most 5 % of its text box lies on the land of another area of the
+   snapshot (section 6.7). The sea and land without an area do not count, so a name can run over the sea next to
+   its coast, as on most maps.
 5. **Map first, markers second**: in the quiet look of the older eras, the marker labels of the province items
    (for example "Roman Egypt") go away, as the province items do in the today era.
 6. **The pipeline is general**: a state is one table file plus optional barrier line sets; a later plan can add
@@ -55,7 +59,8 @@ late empire after Diocletian each show their own set; a year or state without da
 
 ## 4. Anti-goals
 
-- No province line or name outside the state's area of the snapshot.
+- No province line outside the state's area of the snapshot, and no province name on the land of another area
+  (more than 5 % of its text box) at a zoom where the name shows (section 6.7). A name can run over the sea.
 - No computed line drawn like a sourced one.
 - No wrong province name on a region: a region that no province of the table reaches stays without a name and
   lines, and the build report lists it.
@@ -115,10 +120,20 @@ For each border snapshot year Y where the state has an area:
    else it is *approximate* (`a: 1`). A run of edges shorter than 5 km takes the flag of the longer run next to it.
 7. **Labels**: for each province region of at least 2,000 km², a point at the cell farthest from the edge of its
    region (two-pass chamfer distance; the largest part of a province in several parts wins), with `name` and
-   `area` (km², the sum of the cell areas).
+   `area` (km², the sum of the cell areas), and `fz`: the first zoom z of 4 to 8 at which at most 5 % of the
+   estimated text box of the name lies on the land of another area of the snapshot (99 when there is none). The
+   land of another area is every area polygon of the snapshot that is not in the domain: another state, a people,
+   unclaimed land (an area without a name and a ruler) and a client area that no seed opens. The sea and land
+   without an area do not count. The box: the widest lettering of the two era styles (Cinzel capitals with the
+   Ptolemaic letter spacing of 0.18 em, by the glyph advances of the app's glyph file), broken into lines at 7 em
+   as MapLibre breaks them, 1.2 em a line, at the size of `PROVINCE_SIZE` (`src/provinces.js`) at zoom z + 1 (a
+   tile of zoom z shows up to zoom z + 0.99), at the Mercator scale of zoom z at the latitude of the point. The
+   land test uses a mask of 0.01° over the domain and over the boxes of all names at zoom 4, which can reach
+   past the grid of step 3.
 8. **Report**: per snapshot, the active and placed provinces, snapped seeds (km), seeds not placed, provinces
    with no cells, provinces that reached their spread limit, the area of each province, the empty share of the
-   domain, the label count and the km of sourced and approximate lines.
+   domain, the label count, the names with no room up to zoom 8 (`fz` 99) and the km of sourced and approximate
+   lines.
 
 Spike result (117, 20.7 M cells, 55 provinces, 13 of them from seeds): the fill took 0.9 s; the map is a
 recognisable Roman empire of 117 (Asia, Bithynia et Pontus, Galatia, Cappadocia, Cilicia, Lycia et Pamphylia,
@@ -173,14 +188,16 @@ uses one array per bucket.
   `<out>/borders`, downloads and caches the OHM relations of the tables (a new id list makes a new fetch) and the
   pinned AWMC files (sha256 in `files.json`), and writes:
   - `borders/<year>.provinces.json` for each snapshot year with provinces: a FeatureCollection of
-    `{ k: 'pline', a?: 1 }` LineStrings and `{ k: 'plabel', name, area }` Points;
+    `{ k: 'pline', a?: 1 }` LineStrings and `{ k: 'plabel', name, area, fz }` Points;
   - the `provinces` key (that file name) on those entries of `borders/index.json` (removed from the others);
   - `historical-provinces.json` at the data root: the sorted QIDs of the tables (for the marker labels);
   - `historical-provinces-SOURCE.txt` at the data root: sources, licences, changes, the ODbL notice;
   - then it tiles the lines archives of the years whose provinces file changed (added, changed or removed).
 - **Tiler** (`scripts/borders/tiles.mjs`): the lines archive of an entry with `provinces` gets those features in
   its `lines` layer. `tileBorders(dir, { years })` tiles only the given years (the others stay); without
-  `years` it tiles all, as now.
+  `years` it tiles all, as now. With `parts: ['lines']` (the historical provinces build) it makes only the lines
+  archives of those years, so their areas archives keep their bytes and file times. It writes `index.json` as
+  `index.json.part` and renames it.
 - **Order**: borders → historical provinces → cities → provinces → states → languages → terrain. A border
   rebuild makes a new set without provinces; run the historical provinces after it.
 - The build prints the report (section 6.8) and fails when the table is invalid, an OHM relation is missing or
@@ -192,11 +209,11 @@ uses one array per bucket.
   style has three layers on the `borders-end` source (so the Plan K swap moves them with the borders):
   `historical-province-lines` (`k == 'pline'`, no `a`: thin solid line), `historical-province-dots` (`a == 1`:
   round dots) from zoom 3, below the borders and above the relief; and `historical-province-names`
-  (`k == 'plabel'`) in the era's lettering, the size by area as the today provinces, the provinces of 40,000 km²
-  and more from zoom 4 and all from zoom 5, the largest first. The names layer is the top symbol layer (just
-  above the city names), so the province names are placed first; the city names, drawings and country names
-  move aside or drop where a province name sits (ruling of Task 4: below the country names, most province
-  names were dropped: 2 of 9 at zoom 4, none over Gaul at zoom 5).
+  (`k == 'plabel'`) in the era's lettering, the size by area as the today provinces, each name from its zoom `fz`
+  (section 6.7; at zoom 4 only the provinces of 40,000 km² and more, as the today provinces), the largest first.
+  The names layer is the top symbol layer (just above the city names), so the province names are placed first;
+  the city names, drawings and country names move aside or drop where a province name sits (ruling of Task 4:
+  below the country names, most province names were dropped: 2 of 9 at zoom 4, none over Gaul at zoom 5).
 - Ptolemaic: Cinzel in capitals, letter-spaced, in brown pen ink (not the red of the country names). Mappa: EB
   Garamond Italic in ink. The exact paint is tuned by screenshot.
 - `src/main.js`: in the quiet look of an older era, the QIDs of `historical-provinces.json` get no marker label
@@ -208,8 +225,10 @@ uses one array per bucket.
 
 - Unit: table validation (unique ids, `from < to`, letters, seeds in range, shape or seeds); the grid, the fill
   (two seeds, a barrier, a fixed shape, the 50 km limit, an island without seed, the client-area rule), the line
-  tracing and its flags, the label point; the tiler merge and the partial tiling; the style layers of Ptolemaic
-  and Mappa and their absence elsewhere; the today snapshot byte-identical; the marker no-label list.
+  tracing and its flags, the label point; the room of a name (a narrow strip next to another state's land has no
+  name at zoom 5 and a name at zoom 7; the sea does not count; land past the grid counts; the size is that of
+  `PROVINCE_SIZE`); the tiler merge and the partial tiling; the style layers of Ptolemaic and Mappa (the names
+  filter by `fz`) and their absence elsewhere; the today snapshot byte-identical; the marker no-label list.
 - Build report reviewed for the full set: no province of the table without cells in all its snapshots unless
   the table notes why; the empty share of the domain small (a large empty region is a missing province).
 - E2E: the sample gets the snapshot 117 with its provinces; the Ptolemaic style at 117 shows Latin province names

@@ -105,11 +105,13 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   `docs/superpowers/specs/2026-10-26-historical-provinces-design.md`): faint lines between the provinces and their
   Latin names (Aegyptus, Africa, Lugdunensis; in capitals in the Ptolemaic style, in italics in the Mappa style). A
   solid line follows an open source (an OpenHistoricalMap shape, CC0, or a boundary line of the Ancient World Mapping
-  Center, ODbL); a dotted line is computed by the build and is only approximate. The lines show from zoom 3. The names
-  show from zoom 4 (the provinces of 40,000 km2 and more), all from zoom 5, and are placed before the city and country
-  names. Each line (to about 0.5 km) and each name point lies inside the area of Rome in that snapshot of the border
-  data; a long name can run over the edge of its province, over a neighbour or the sea. A snapshot without provinces,
-  and every other era, shows none. The province build (`npm run historical-provinces -- --out public/data`,
+  Center, ODbL); a dotted line is computed by the build and is only approximate. The lines show from zoom 3. A name
+  shows from the first zoom (4 to 8) at which its text has room: at most 5 % of the text on the land of another area
+  of the border data (a neighbour state, a people, unclaimed land); at zoom 4 only the provinces of 40,000 km2 and
+  more. The names are placed before the city and country names. Each line (to about 0.5 km) and each name point lies
+  inside the area of Rome in that snapshot of the border data; a name can run over the edge of its province or over
+  the sea, and (by the estimate of its text) not more than 5 % over a neighbour. A snapshot without provinces, and
+  every other era, shows none. The province build (`npm run historical-provinces -- --out public/data`,
   `scripts/historical-provinces/`) reads a table of the provinces (`states/rome.json`: 257 entries from 241 BCE to 698
   CE; 90 have an OHM shape, the others a seed at their capital) and divides the area of the state in each snapshot
   between them on a grid. It writes `borders/<year>.provinces.json`, and the border tiler puts those features into the

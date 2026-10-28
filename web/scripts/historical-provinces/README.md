@@ -35,7 +35,8 @@ new download). The build writes the sources, with the relation ids, versions and
 
 ## Method
 
-For each border snapshot where a state has an area (spec section 6; the code is `grid.mjs` and `build.mjs`):
+For each border snapshot where a state has an area (spec section 6; the code is `grid.mjs`, `names.mjs` and
+`build.mjs`):
 
 1. **Area of the state.** The areas of the snapshot whose ruler is in the `rulers` of the table. A client area (its
    ruler is the state, its name is not: "Judea" under "Roman Empire") joins only when an active province has a seed in
@@ -58,8 +59,19 @@ For each border snapshot where a state has an area (spec section 6; the code is 
    cell of an exact shape or a barrier cell is within 2 cells; else it is *approximate* (`{ k: 'pline', a: 1 }`, drawn
    dotted). A closed line shorter than 10 km (a ring round a few cells) is left out, and two lines with the same points
    are one line.
-7. **Names.** For each province of 2,000 km2 or more, a point (`{ k: 'plabel', name, area }`) at the cell farthest from
-   the edge of the largest part of its region.
+7. **Names.** For each province of 2,000 km2 or more, a point (`{ k: 'plabel', name, area, fz }`) at the cell farthest
+   from the edge of the largest part of its region. `fz` is the first zoom from 4 to 8 at which the name has room: at
+   most 5 % of its text box lies on the land of another area of the snapshot (another state, a people, unclaimed land
+   or a client area that no seed opens). The sea and land without an area do not count, so a name can run over the
+   sea next to its coast. `fz` is 99 when the name has room at no zoom up to 8. The names layer of the Ptolemaic and
+   Mappa styles shows a name from its `fz` (at zoom 4 only a province of 40,000 km2 or more, as the today provinces).
+   The text box (`names.mjs`) is an estimate of what MapLibre draws: the name in Cinzel capitals with the letter
+   spacing of the Ptolemaic names (0.18 em), by the glyph advances of `public/fonts/Cinzel Regular/0-255.pbf` (after
+   `npm run glyphs`, run this build again), broken into lines at 7 em as MapLibre breaks them, 1.2 em a line; the size
+   is `PROVINCE_SIZE` of `src/provinces.js` at zoom z + 1, because a tile of zoom z shows up to zoom z + 0.99; the
+   scale is that of Mercator at zoom z at the latitude of the point. 400 points of the box are tested on a land mask
+   of 0.01 degrees, which covers the area of the state and the boxes of all names at zoom 4 (they can reach past the
+   grid of step 3).
 8. **Report** (below).
 
 Output of the build:
@@ -70,7 +82,11 @@ Output of the build:
   away in the older eras), and `<out>/historical-provinces-SOURCE.txt`;
 - the lines archives of the years whose provinces file was added, changed or removed (or is newer than its archive, as
   after a run that stopped) are tiled again with the province features in their `lines` layer (`tileBorders` with
-  `years`, `scripts/borders/README.md`); all other archives stay. A second run changes nothing.
+  `years` and `parts: ['lines']`, `scripts/borders/README.md`); the areas archives and all other archives stay as they
+  are (bytes and file times). A second run changes nothing.
+
+On the full data (2026-10-28, 42 snapshots with provinces) a run that tiles all 42 lines archives takes about 23 s,
+and a second run, which tiles nothing, about 16 s.
 
 The build writes nothing and stops when a table is not valid (the message names the file and the entry), an OHM
 relation is missing or does not close (it names the relation), an AWMC file is not the pinned one, or a file would pass
@@ -122,26 +138,29 @@ The build prints one line for each snapshot and state, for example
 117 Rome: 10 of 10 provinces placed; 10 names; lines 4,126 km (3,383 sourced, 743 approximate); 38.8 % of the area without a province; 0.6 s; at the spread limit: aegyptus, ...
 ```
 
-and then the lists that are not empty: `seeds moved` (a seed that was not in the area, and how far it moved), `seed not
-placed` (a province with a seed that has no free cell of the area within 60 cells), `seed outside its shape` (a province
-with a shape and seeds, a seed of which is not in the shape), `no cell` (a province with no cell at all: a shape that
-misses the area, or no seed placed), `at the spread limit`, `names off their shape` (a name of a province with a shape
-that lies outside the shape, for example in its 50 km spread: "outside its shape"; or a name on a cell that the exact
-shape of another province holds: "on the shape of <id>"; a name on a cell of its own shape is not listed when the shape
-of a later province covers that cell too, because the table order gave the cell to the first province). A snapshot where
-a province is active but the state has no area (for example a ruler that is not in `rulers`) has one line, `no area of
-the state in the border data`, and all its active provinces are in `no cell`. At the end a summary lists the seeds not
-placed, the seeds outside their shape, the names off their shape and the provinces without a cell with their years, the
+and then the lists that are not empty: `seeds moved` (a seed that was not on a free cell of the area: outside the area,
+on a cell of an exact shape, on the cell of an earlier seed or on a barrier line of the period; and how far it moved),
+`seed not placed` (a province with a seed that has no free cell of the area within 60 cells), `seed outside its shape` (a
+province with a shape and seeds, a seed of which is not in the shape), `no cell` (a province with no cell at all: a shape
+that misses the area, or no seed placed), `at the spread limit`, `names off their shape` (a name of a province with a
+shape that lies outside the shape, for example in its 50 km spread: "outside its shape"; or a name on a cell that the
+exact shape of another province holds: "on the shape of <id>"; a name on a cell of its own shape is not listed when the
+shape of a later province covers that cell too, because the table order gave the cell to the first province), `no room
+for the name up to zoom 8` (a name whose `fz` is 99: the map never shows it). A snapshot where a province is active but
+the state has no area (for example a ruler that is not in `rulers`) has one line, `no area of the state in the border
+data`, and all its active provinces are in `no cell`. At the end a summary lists the seeds not placed, the seeds outside
+their shape, the names off their shape, the names with no room and the provinces without a cell with their years, the
 snapshots without an area of the state, and the snapshots where more than 5 % of the area has no province.
 `buildHistoricalProvinces` gives the same as objects: `{ year, state, active, placed, snapped, unplaced, seedOutside,
-empty, capped, labelOutside, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`; `labelOutside` is a list of
-`{ id, on }`, `on` the province whose shape holds the cell of the name, or null).
+empty, capped, labelOutside, noRoom, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`; `labelOutside` is a list
+of `{ id, on }`, `on` the province whose shape holds the cell of the name, or null).
 
 For a finished table, read the report of every snapshot: no seed placed wrongly or outside its shape, no province without
 a cell (or a `note` that says why), no name off its shape (or a `note` that says why), no snapshot without an area of the
 state (except where the table has provinces that outlive the state in the border data), a small share of the area
 without a province (a large empty region is a missing province), and no province at the spread limit where it should
-reach the next one.
+reach the next one. A name with no room up to zoom 8 is not a fault of the table: the land of the province is too narrow
+for its name (Picenum Suburbicarium at 592 and 600, a strip between the Lombard duchies).
 
 ## Preview
 
@@ -177,18 +196,41 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
   seed province next to it needs a `maxKm` (and, for a long province such as Dalmatia, more seeds), or the nearest one
   takes it and its name or a line can move there. A province in empty land draws no line, so a spread that only reaches
   into empty land does not show on the map.
-- A seed that is not in the area moves up to 60 cells (about 66 km) to the nearest free cell of the area, also into the
-  land of another province when the land of its own is not in the area: an island that the border data leaves out (the
-  island seeds of Insulae moved to the coast of Asia at 299 to 347), or a capital that another state holds (Bourges at
-  469). The table avoids it with the seeds of each period (Insulae), with a second seed in the land that the border
-  data keeps (Limonum for Aquitanica Secunda at 417 and 443) or with the end year (Aquitanica Prima and Alpes Graiae et
-  Poeninae at 469, whose seeds moved into the Ossola valley). The report lists every moved seed with its distance, so
-  check a long move on the preview; a seed on a barrier line moves too (see above).
-- The cost of a step has a resolution of 0.1 km: at 60 N the east-west step is 7.8 % too long, so a limit of 800 km
-  there is about 740 km east-west. Near the equator the error is below 1 %.
+- A seed that is not on a free cell of the area moves to the nearest free cell at most 60 cells away in each direction
+  (about 66 km north-south; a move along a diagonal can be longer, up to about 93 km), also into the land of another
+  province when the land of its own is not in the area: an island that the border data leaves out (the island seeds of
+  Insulae moved to the coast of Asia at 299 to 347), or a capital that another state holds (Bourges at 469). The table
+  avoids this where it can: with the seeds of each period (Insulae), with a second seed in the land that the border data
+  keeps (Limonum for Aquitanica Secunda at 417 and 443) or with the end year (Aquitanica Prima and Alpes Graiae et
+  Poeninae at 469, whose seeds moved into the Ossola valley). Long moves remain (full build of 2026-10-28, moves of 40 km
+  or more): Pannonia Superior 64.4 km at 117 to 270 (Carnuntum, see its note), Armenia Prima 65.9 km at 397, Aquitanica
+  Secunda 42 km at 417 and 443 (see its note), Tripolitania 76.3 km at 443 to 490, Africa 47.3 km at 469, 490, 674 and
+  692, Byzacena 53.1 km at 469 and 490, Moesia Prima 54.3 km at 523 and 546. The report lists every moved seed with its
+  distance, so check a long move on the preview; a seed on a barrier line moves too (see above).
+- The cost of a step is a whole number of 0.1 km, so the east-west step (1.113 km times the cosine of the latitude for
+  0.01 degree) is rounded: at the equator it is 1.2 % too short, and from 20 to 60 N the error goes between -7.7 % and
+  +7.8 % (+5.5 % at 40 N, -4.8 % at 41 N, -6.0 % at 48 N, +7.0 % at 54 N, +7.8 % at 60 N; the north-south step is 0.5 %
+  too short). So the fill does not spread the same in all directions, and a limit such as 800 km can be up to 8 % wrong
+  east-west (at 60 N about 740 km). A unit of 0.01 km would make the error small, but it changes all outputs and the
+  limits that the table tuned on them; a later plan can change it.
 - A name is at the deepest cell of the largest part of its province; on a tie the first cell in row order wins. A long
   strip of constant width would get its name at one end. In the previews of 117 (Mauretanias, Africa, Cyrenaica, Egypt)
   the widths of the border polygons change, so the names sat near the middle.
-- A line or a name never leaves the area of the state in the border data, so a province that the data gives to
-  another ruler in a snapshot has no line there.
+- A line or the point of a name never leaves the area of the state in the border data, so a province that the data gives
+  to another ruler in a snapshot has no line there.
+- The room of a name (step 7) is an estimate. It counts the advances of the glyphs, not the halo, and the scale is that
+  of Mercator at the latitude of the name: on the globe of the low zooms the scale away from the middle of the view is a
+  little different. The box is that of the Ptolemaic capitals, the widest lettering: a name that MapLibre breaks into
+  two lines in capitals but keeps on one longer line in the Mappa italics (21 of the 189 names of the table, for example
+  Lucania et Bruttii) is wider in the Mappa era. In the full build of 2026-10-28 one shown name has more than 5 % of its
+  Mappa box on the land of another area: Lucania et Bruttii at 592, zoom 5 (6 %). With the old rule (the size alone)
+  127 names had more than 5 % of the box on such land at zoom 5; with the room rule 2,233 of the 2,403 names show at
+  zoom 5 (170 from a later zoom), and 2 never show.
+- The pipeline takes a new state as a new table without new code (goal 6 of the spec) only inside these limits:
+  `table.mjs` refuses a seed outside lon -30 to 80 and lat 0 to 65 (Mughal Bengal, most of Russia and the Americas lie
+  outside that box); the barrier sets are the two AWMC sets only (`BARRIER_SETS` in `table.mjs`, `AWMC_SETS` in
+  `sources.mjs` and the pins in `files.json`), so another set of boundary lines needs code; the grid has cells of 0.01
+  degrees and at most 50 million cells (`MAX_CELLS` in `build.mjs`), which stops a state as large as the Spanish
+  viceroyalties, and a table cannot set a coarser grid. The Ottoman eyalets and the French provinces before 1790 fit
+  these limits.
 - Only the Ptolemaic and Mappa styles show provinces (Plan J task 4); the names have no hover text.
