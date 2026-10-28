@@ -1,31 +1,27 @@
-// The room of the province names (design spec 2026-10-26-historical-provinces-design.md, section 6.7): each name gets
-// `fz`, the first zoom of PROVINCE_FIT_ZOOMS (4 to 8) at which at most 5 % of its text box lies on the land of another
-// area of the snapshot (another state, a people, unclaimed land, a client area that no seed opens), or 99 when there is
-// none; the names layer of the era styles shows the name from that zoom. The sea, and land without an area in the
-// border data, do not count: a name can run over the sea next to its coast, as on most maps.
+// The room of the province names (design spec 2026-10-26-historical-provinces-design.md, section 6.7): for each
+// lettering of the era styles (PROVINCE_LETTERINGS of src/provinces.js), each name gets the first zoom of
+// PROVINCE_FIT_ZOOMS (4 to 8) at which at most 5 % of its text box in that lettering lies on the land of another area
+// of the snapshot (another state, a people, unclaimed land, a client area that no seed opens), or 99 when there is
+// none; the names layer of each era style shows the name from the zoom of its own lettering. The sea, and land without
+// an area in the border data, do not count: a name can run over the sea next to its coast, as on most maps.
 //
-// The box is an estimate of what MapLibre draws: the name in the widest lettering of the era styles (the Cinzel
-// capitals of the Ptolemaic names with their letter spacing, by the glyph advances of the glyph file that MapLibre
-// uses), broken into lines as MapLibre breaks it, at the size of PROVINCE_SIZE (src/provinces.js) at zoom z + 1 (a tile
-// of zoom z shows up to zoom z + 0.99, and the text grows with the zoom), at the Mercator scale of zoom z (the box is
-// largest at the lowest zoom of the step) at the latitude of the name.
+// The box is an estimate of what MapLibre draws: the name in the lettering (its font by the glyph advances of the glyph
+// file that MapLibre uses, in capitals when the lettering says so, with its letter spacing), broken into lines as
+// MapLibre breaks it, at the size of PROVINCE_SIZE (src/provinces.js) at zoom z + 1 (a tile of zoom z shows up to zoom
+// z + 0.99, and the text grows with the zoom), at the Mercator scale of zoom z (the box is largest at the lowest zoom of
+// the step) at the latitude of the name.
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { PbfReader } from 'pbf'
-import { PROVINCE_FIT_ZOOMS, PROVINCE_SIZE_BY_AREA, PROVINCE_SIZE_BY_ZOOM } from '../../src/provinces.js'
+import { PROVINCE_FIT_ZOOMS, PROVINCE_LETTERINGS, PROVINCE_NAME_MAX_WIDTH, PROVINCE_SIZE_BY_AREA, PROVINCE_SIZE_BY_ZOOM } from '../../src/provinces.js'
 import { makeGrid, rasterisePolygons } from './grid.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const FONTS_DIR = resolve(here, '../../public/fonts')
 
-/**
- * The lettering that is measured: that of the Ptolemaic names layer (era-styles/ptolemaic.js, build.js): `font`, in
- * capitals (`upper`), `spacing` the letter spacing (em), `maxWidth` the width (em) at which MapLibre breaks a name
- * into lines (text-max-width), `lineHeight` the height of a line (em; MapLibre's text-line-height, which the layer
- * keeps). The Mappa names (EB Garamond Italic, spacing 0.06 em) are narrower letter by letter.
- */
-export const NAME_LETTERING = { font: 'Cinzel Regular', upper: true, spacing: 0.18, maxWidth: 7, lineHeight: 1.2 }
+/** The height of a line of a name (em): MapLibre's text-line-height, which the names layers keep. */
+export const LINE_HEIGHT = 1.2
 /** A name has room at a zoom when at most this part of its box lies on the land of another area. */
 export const FIT_SHARE = 0.05
 /** The zoom of a name that has room at no zoom of PROVINCE_FIT_ZOOMS: the names layer never shows it. */
@@ -128,19 +124,24 @@ export function glyphAdvances(file) {
   return advances
 }
 
-let lettering = null
-// The advances of the measured lettering, read once from the glyph file of the app (the names use A-Z, a-z and spaces,
-// all in the range 0-255).
-const letteringAdvances = () => (lettering ??= glyphAdvances(join(FONTS_DIR, NAME_LETTERING.font, '0-255.pbf')))
+const fonts = new Map()
+// The advances of a font, read once from the glyph file of the app (the names use A-Z, a-z and spaces, all in the range
+// 0-255).
+function fontAdvances(font) {
+  if (!fonts.has(font)) fonts.set(font, glyphAdvances(join(FONTS_DIR, font, '0-255.pbf')))
+  return fonts.get(font)
+}
 
 /**
  * Half the width and half the height in degrees, { hx, hy }, of the box of the name of a province of `area` km2 whose
- * point is at latitude `lat`, as the names layer shows it from `zoom` on: the text size of zoom + 1 at the scale of
- * `zoom` (degrees of latitude shrink with the cosine of the latitude, as in Mercator).
+ * point is at latitude `lat`, in `lettering` (an entry of PROVINCE_LETTERINGS), as the names layer shows it from
+ * `zoom` on: the text size of zoom + 1 at the scale of `zoom` (degrees of latitude shrink with the cosine of the
+ * latitude, as in Mercator).
  */
-export function nameBox(name, area, lat, zoom) {
-  const text = NAME_LETTERING.upper ? name.toUpperCase() : name
-  const { width, height } = textBox(text, { ...NAME_LETTERING, advances: letteringAdvances() })
+export function nameBox(name, area, lat, zoom, lettering) {
+  const text = lettering.upper ? name.toUpperCase() : name
+  const advances = fontAdvances(lettering.font)
+  const { width, height } = textBox(text, { advances, spacing: lettering.spacing, maxWidth: PROVINCE_NAME_MAX_WIDTH, lineHeight: LINE_HEIGHT })
   // degrees of longitude for an em: the text size (px) at zoom + 1 times the degrees of a px at zoom
   const em = nameSize(zoom + 1, area) * (360 / (TILE_PX * 2 ** zoom))
   return { hx: (width * em) / 2, hy: (height * em * Math.cos((lat * Math.PI) / 180)) / 2 }
@@ -174,22 +175,27 @@ function shareOnLand(grid, land, lon, lat, { hx, hy }) {
 }
 
 /**
- * The first zoom with room for each name ({ name, area, point: [lon, lat] }), in the order of `names`: a zoom of
- * PROVINCE_FIT_ZOOMS, or NO_FIT. `domain` and `other` are the polygons of the state and of all other areas of the
- * snapshot (splitAreas of table.mjs); `res` is the cell size of the land mask in degrees.
+ * The first zoom with room for each name ({ name, area, point: [lon, lat] }) in each lettering, in the order of
+ * `names`: for each name an object { [lettering.fit]: zoom } with a zoom of PROVINCE_FIT_ZOOMS, or NO_FIT, for each
+ * lettering of `letterings` (default PROVINCE_LETTERINGS). `domain` and `other` are the polygons of the state and of
+ * all other areas of the snapshot (splitAreas of table.mjs); `res` is the cell size of the land mask in degrees.
  */
-export function fitZooms(names, { domain, other, res = 0.01 }) {
+export function fitZooms(names, { domain, other, res = 0.01, letterings = PROVINCE_LETTERINGS }) {
   if (names.length === 0) return []
-  const boxes = names.map(({ name, area, point }) => PROVINCE_FIT_ZOOMS.map((zoom) => nameBox(name, area, point[1], zoom)))
+  const kinds = Object.values(letterings)
+  // the boxes of each name: by lettering, by zoom
+  const boxes = names.map(({ name, area, point }) => kinds.map((lettering) => PROVINCE_FIT_ZOOMS.map((zoom) => nameBox(name, area, point[1], zoom, lettering))))
   // why: the mask covers the state and the box of every name at the first zoom (the largest: a box shrinks as the zoom
   // grows), which can reach far past the grid of the fill (the box of the state and 1 degree)
   const box = boundsOf(domain)
   names.forEach(({ point: [lon, lat] }, k) => {
-    const { hx, hy } = boxes[k][0]
-    box[0] = Math.min(box[0], lon - hx)
-    box[1] = Math.min(box[1], lat - hy)
-    box[2] = Math.max(box[2], lon + hx)
-    box[3] = Math.max(box[3], lat + hy)
+    for (const byZoom of boxes[k]) {
+      const { hx, hy } = byZoom[0]
+      box[0] = Math.min(box[0], lon - hx)
+      box[1] = Math.min(box[1], lat - hy)
+      box[2] = Math.max(box[2], lon + hx)
+      box[3] = Math.max(box[3], lat + hy)
+    }
   })
   const [west, south, east, north] = [Math.floor(box[0]), Math.floor(box[1]), Math.ceil(box[2]), Math.ceil(box[3])]
   const grid = makeGrid([west, south, east, north], res)
@@ -202,7 +208,11 @@ export function fitZooms(names, { domain, other, res = 0.01 }) {
   rasterisePolygons(grid, near, land, 1)
   rasterisePolygons(grid, domain, land, 0)
   return names.map(({ point: [lon, lat] }, k) => {
-    const zoom = PROVINCE_FIT_ZOOMS.findIndex((_, z) => shareOnLand(grid, land, lon, lat, boxes[k][z]) <= FIT_SHARE)
-    return zoom < 0 ? NO_FIT : PROVINCE_FIT_ZOOMS[zoom]
+    const fits = {}
+    kinds.forEach((lettering, l) => {
+      const zoom = PROVINCE_FIT_ZOOMS.findIndex((_, z) => shareOnLand(grid, land, lon, lat, boxes[k][l][z]) <= FIT_SHARE)
+      fits[lettering.fit] = zoom < 0 ? NO_FIT : PROVINCE_FIT_ZOOMS[zoom]
+    })
+    return fits
   })
 }

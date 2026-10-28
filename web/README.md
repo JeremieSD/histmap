@@ -106,8 +106,9 @@ and ornaments (spec `docs/superpowers/specs/2026-10-22-historical-strategy-map-d
   Latin names (Aegyptus, Africa, Lugdunensis; in capitals in the Ptolemaic style, in italics in the Mappa style). A
   solid line follows an open source (an OpenHistoricalMap shape, CC0, or a boundary line of the Ancient World Mapping
   Center, ODbL); a dotted line is computed by the build and is only approximate. The lines show from zoom 3. A name
-  shows from the first zoom (4 to 8) at which its text has room: at most 5 % of the text on the land of another area
-  of the border data (a neighbour state, a people, unclaimed land); at zoom 4 only the provinces of 40,000 km2 and
+  shows from the first zoom (4 to 8) at which its text, in the lettering of the style, has room: at most 5 % of the
+  text on the land of another area of the border data (a neighbour state, a people, unclaimed land); the build writes
+  one such zoom for each lettering (`fz_ptolemaic`, `fz_mappa`); at zoom 4 only the provinces of 40,000 km2 and
   more. The names are placed before the city and country names. Each line (to about 0.5 km) and each name point lies
   inside the area of Rome in that snapshot of the border data; a name can run over the edge of its province or over
   the sea, and (by the estimate of its text) not more than 5 % over a neighbour. A snapshot without provinces, and

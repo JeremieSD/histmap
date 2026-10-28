@@ -7,7 +7,7 @@
 import { existsSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { PROVINCE_FIT_ZOOMS } from '../../src/provinces.js'
+import { PROVINCE_FIT_ZOOMS, PROVINCE_LETTERINGS } from '../../src/provinces.js'
 import { tileBorders } from '../borders/tiles.mjs'
 import { fillProvinces, labelPoints, makeGrid, rasteriseLines, rasterisePolygons, snapSeed, traceLines } from './grid.mjs'
 import { NO_FIT, fitZooms } from './names.mjs'
@@ -71,8 +71,9 @@ function lengthKm(coordinates) {
  * a year where the table has a barrier set), `res` the size of a grid cell in degrees.
  *
  * Gives { features, report }. The features are `{ k: 'pline', a?: 1 }` LineStrings (`a: 1` marks a computed line) and
- * `{ k: 'plabel', name, area, fz }` Points (`fz` the first zoom at which the name has room, see names.mjs); there are
- * none when no province is active or the state has no area in the snapshot. The report has:
+ * `{ k: 'plabel', name, area, fz_ptolemaic, fz_mappa }` Points (for each lettering of PROVINCE_LETTERINGS, the first
+ * zoom at which the name has room in it, see names.mjs); there are none when no province is active or the state has
+ * no area in the snapshot. The report has:
  *   year, state; active (the number of provinces of the table in this year) and placed (the number with a cell);
  *   snapped [{ id, km }]: a seed that was not on a free cell of the area (outside it, on a shape, on an earlier seed
  *   or on a barrier line of the period) and moved to the nearest free cell, and how far;
@@ -84,7 +85,8 @@ function lengthKm(coordinates) {
  *   province when the state has no area in the snapshot;
  *   capped [id]: a province whose spread stopped at its limit next to land that stays without a province;
  *   labelOutside [{ id, on }]: a name that lies off its own land (see namesOffShape; `on` is always null here);
- *   noRoom [id]: a name that has room at no zoom up to 8 (`fz` 99), so the map never shows it;
+ *   noRoom [{ id, letterings }]: a name that has room at no zoom up to 8 in these letterings (the keys of
+ *   PROVINCE_LETTERINGS whose zoom is 99), so the era styles with them never show it;
  *   areas { id: km2 } (0 for an empty province); domainKm2 (the area of the state) and emptyShare (the part of it that
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
  *   of line that are drawn).
@@ -238,11 +240,12 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
       report.labels++
     }
   })
-  // the zoom from which each name shows: the first at which its text box has room (names.mjs)
+  // the zoom from which each name shows in each lettering: the first at which its text box has room (names.mjs)
   const fits = fitZooms(names.map(({ feature: f }) => ({ name: f.properties.name, area: f.properties.area, point: f.geometry.coordinates })), { domain: polygons, other, res })
   names.forEach(({ index, feature }, i) => {
-    feature.properties.fz = fits[i]
-    if (fits[i] === NO_FIT) report.noRoom.push(active[index].id)
+    Object.assign(feature.properties, fits[i])
+    const letterings = Object.keys(PROVINCE_LETTERINGS).filter((key) => fits[i][PROVINCE_LETTERINGS[key].fit] === NO_FIT)
+    if (letterings.length > 0) report.noRoom.push({ id: active[index].id, letterings })
   })
   // the province whose exact shape holds the cell of a point (a fixed cell has the label of that province)
   const holder = ([lon, lat]) => fixed[grid.yOf(lat) * grid.W + grid.xOf(lon)] - 1
@@ -374,7 +377,9 @@ export function reportLine(r, seconds) {
   if (r.labelOutside.length > 0) {
     parts.push(`names off their shape: ${r.labelOutside.map((n) => `${n.id} (${n.on === null ? 'outside its shape' : `on the shape of ${n.on}`})`).join(', ')}`)
   }
-  if (r.noRoom.length > 0) parts.push(`no room for the name up to zoom ${LAST_FIT_ZOOM}: ${r.noRoom.join(', ')}`)
+  if (r.noRoom.length > 0) {
+    parts.push(`no room for the name up to zoom ${LAST_FIT_ZOOM}: ${r.noRoom.map((n) => `${n.id} (${n.letterings.join(', ')})`).join(', ')}`)
+  }
   return parts.join('; ')
 }
 
@@ -401,7 +406,7 @@ function summaryLines(reports) {
     `  seeds not placed: ${withYears('unplaced')}`,
     `  seeds outside their shape: ${withYears('seedOutside')}`,
     `  names off their shape: ${withYears('labelOutside', (n) => n.id)}`,
-    `  names with no room up to zoom ${LAST_FIT_ZOOM}: ${withYears('noRoom')}`,
+    `  names with no room up to zoom ${LAST_FIT_ZOOM}: ${withYears('noRoom', (n) => n.id)}`,
     `  provinces without a cell: ${withYears('empty')}`,
     `  no area of the state in the border data: ${noArea.join(', ') || 'none'}`,
     `  more than ${EMPTY_WARNING * 100} % of the area without a province: ${empty.join(', ') || 'none'}`,

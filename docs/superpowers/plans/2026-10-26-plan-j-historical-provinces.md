@@ -273,13 +273,17 @@ province features in one session on 2026-10-27.
   Dacia at 117 stands on the edge of the area "Dacia" of the border data; and the marker circles of items draw over
   letters in dense places (the Nile, the Levant coast, Sardinia, Sicily, the Aegean). From 647 the East has no
   provinces, as designed (the themes are not in this plan).
-- Final review fixes (2026-10-28). Each name gets `fz`, the first zoom (4 to 8) at which its text has room: at most
-  5 % of its text box on the land of another area (spec section 6.7); the names layer shows it from that zoom. Names
-  shown, and names with more than 5 % of the box on the land of another area (the measure of the final review),
-  before and after: zoom 4: 867 and 69, now 764 and 0; zoom 5: 2,403 and 127, now 2,233 and 4 (1 by the glyph
-  advances: Lucania et Bruttii at Mappa 592, 6 %); zoom 6: 2,403 and 29, now 2,346 and 0; zoom 7: 2,403 and 9, now
-  2,388 and 0. Two names never show (Picenum Suburbicarium at 592 and 600). Of the names over a neighbour in the
-  screenshots above, Mesopotamia (117, 200, 400), Osrhoene (400), Tripolitania (490), Liguria, Tuscia et Umbria and
-  Apulia et Calabria (600) now show from zoom 6 to 8; Thessalia at 400 shows from zoom 5, where by the estimate less
-  than 4 % of its box lies on Visigoth land. The build tiles only the lines archives: 22.5 s with the tiling of all 42
-  (95.0 s before), 16.1 s for a run that tiles nothing; the areas archives keep their bytes and times.
+- Final review fixes (2026-10-28). Each name gets, for the lettering of each era style, the first zoom (4 to 8) at
+  which its text in that lettering has room: at most 5 % of its text box on the land of another area (spec section
+  6.7): `fz_ptolemaic` and `fz_mappa`. The names layer of each style shows a name from the zoom of its own lettering.
+  Names shown at zoom 4 / 5 / 6 / 7, before and after, and the names among them with more than 5 % of the box on the
+  land of another area (glyph advances of the style's font, MapLibre's line breaks):
+  Ptolemaic (32 snapshots to 490, 1,888 names): shown 775 / 1,888 / 1,888 / 1,888, now 693 / 1,777 / 1,848 / 1,881;
+  over other land 65 / 96 / 15 / 5, now 0 / 0 / 0 / 0. Mappa (10 snapshots from 500, 515 names): shown 92 / 515 / 515 /
+  515, now 88 / 478 / 507 / 511; over other land 4 / 25 / 8 / 2, now 0 / 0 / 0 / 0. Picenum Suburbicarium (592, 600)
+  shows in the Mappa italics from zoom 8 and never in the capitals. Of the names over a neighbour in the screenshots
+  above, Mesopotamia (117, 200, 400), Osrhoene (400) and Tripolitania (490) now show from zoom 6 to 8, and at Mappa
+  600 Liguria from zoom 7 and Tuscia et Umbria from zoom 6; Apulia et Calabria at Mappa 600 shows from zoom 5, where
+  its box in the italics lies on Roman land, and Thessalia at 400 from zoom 5, where by the estimate less than 4 % of
+  its box lies on Visigoth land. The build tiles only the lines archives: 23.0 s with the tiling of all 42 (95.0 s
+  before), 16.7 s for a run that tiles nothing; the areas archives keep their bytes and times.

@@ -3,6 +3,7 @@
 // shading, each state in a faded tint of its identity colour, and over them a pale faded sea with a
 // few pen ripples, a brown pen coast with a faint wash on the sea side, the graticule of meridians and
 // parallels, brown-black ink and red-ink Roman capitals.
+import { PROVINCE_LETTERINGS } from '../provinces.js';
 import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { graticule } from './lines.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
@@ -89,10 +90,11 @@ const DEF = {
     },
   ],
   // The Roman provinces (Plan J): thin lines and the names in a brown pen ink (not the red of the country
-  // names), in spaced Cinzel capitals with a papyrus halo.
+  // names), in spaced Cinzel capitals with a papyrus halo (the lettering of PROVINCE_LETTERINGS, which the
+  // province build measures too).
   // why: a dark brown and a full papyrus halo: the first values (ink 90, 61, 34 at 0.85, halo at 0.7) read weakly
   // on the faded purple of Rome (Task 5 screenshots)
-  provinces: { font: 'Cinzel Regular', ink: 'rgba(56, 37, 20, 0.98)', halo: 'rgba(238, 222, 182, 0.92)', upper: true, spacing: 0.18 },
+  provinces: { ...PROVINCE_LETTERINGS.ptolemaic, ink: 'rgba(56, 37, 20, 0.98)', halo: 'rgba(238, 222, 182, 0.92)' },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPYRUS, ring: '#9e2a1c', quiet: true, labelsBelow: 'city-labels' },

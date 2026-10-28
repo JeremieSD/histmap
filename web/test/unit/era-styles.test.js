@@ -444,7 +444,7 @@ describe('optional era hooks', () => {
   });
 
   describe('provinces (the historical provinces of Plan J)', () => {
-    const provinces = { font: 'Cinzel Regular', ink: '#111111', halo: '#eeeeee' };
+    const provinces = { font: 'Cinzel Regular', ink: '#111111', halo: '#eeeeee', fit: 'fz_test' };
     const idsOf = (def) => buildEraStyle(def, CTX).layers.map((l) => l.id);
     /** The ids from `id` on, `n` of them. */
     const from = (ids, id, n) => ids.slice(ids.indexOf(id), ids.indexOf(id) + n);
@@ -486,6 +486,16 @@ describe('optional era hooks', () => {
       const spaced = names({ ...provinces, upper: true, spacing: 0.2 });
       expect(spaced.layout['text-transform']).toBe('uppercase');
       expect(spaced.layout['text-letter-spacing']).toBe(0.2);
+    });
+
+    it('shows a name from the zoom in the property `fit`, and needs that property', () => {
+      const names = (p) => buildEraStyle({ ...plain, provinces: p }, CTX).layers.find((l) => l.id === 'historical-province-names');
+      const filter = featureFilter(names(provinces).filter, 'layers[0].filter');
+      const shown = (properties) => filter.filter({ zoom: 6 }, { type: 1, properties: { k: 'plabel', area: 50000, ...properties } });
+      expect(shown({ fz_test: 6 })).toBe(true);
+      expect(shown({ fz_test: 7 })).toBe(false);
+      // without the property the build would write nothing that the names layer can read
+      expect(() => names({ font: 'Cinzel Regular', ink: '#111111', halo: '#eeeeee' })).toThrow(/fit/);
     });
 
     it('adds nothing without the option', () => {
@@ -789,9 +799,11 @@ describe('historical province layers', () => {
   it('the era options: the lettering of each era', () => {
     expect(ERA_DEFS.ptolemaic.provinces).toEqual({
       font: 'Cinzel Regular', ink: 'rgba(56, 37, 20, 0.98)', halo: 'rgba(238, 222, 182, 0.92)', upper: true, spacing: 0.18,
+      fit: 'fz_ptolemaic',
     });
     expect(ERA_DEFS.mappa.provinces).toEqual({
-      font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', spacing: 0.06,
+      font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', upper: false, spacing: 0.06,
+      fit: 'fz_mappa',
     });
     // The fonts are fontstacks that the era draws already (no new glyph files).
     expect(ERA_DEFS.ptolemaic.provinces.font).toBe(ERA_DEFS.ptolemaic.fonts.names);
@@ -836,14 +848,15 @@ describe('historical province layers', () => {
     expect(today.filter).toEqual(PROVINCE_FROM);
   });
 
-  it.each(WITH)('%s: a name shows from its zoom fz (the first zoom with room for it); at zoom 4 only a large province', (era) => {
+  it.each(WITH)('%s: a name shows from the first zoom with room in its lettering; at zoom 4 only a large province', (era) => {
     const [, , names] = threeOf(era);
     // The layer starts at the first step of its filter, so a name with room at zoom 4 shows there.
     expect(names.minzoom).toBeLessThanOrEqual(4);
     const filter = featureFilter(names.filter, 'layers[0].filter');
     const ZOOMS = [4, 4.5, 5, 6, 6.9, 7, 8, 12];
     const shownAt = (properties, type = 1) => ZOOMS.filter((zoom) => filter.filter({ zoom }, { type, properties }));
-    const name = (fz, area) => ({ k: 'plabel', name: 'Asia', area, fz });
+    // the zoom of the lettering of this era (the build writes one for each lettering)
+    const name = (fz, area) => ({ k: 'plabel', name: 'Asia', area, [ERA_DEFS[era].provinces.fit]: fz });
     expect(shownAt(name(4, 40000))).toEqual(ZOOMS);
     // the 40,000 km² rule of the today provinces holds at zoom 4
     expect(shownAt(name(4, 39999))).toEqual([5, 6, 6.9, 7, 8, 12]);
@@ -854,7 +867,7 @@ describe('historical province layers', () => {
     // 99: no room up to zoom 8, so never (the tiles end at zoom 8 and are only scaled above it)
     expect(shownAt(name(99, 500000))).toEqual([]);
     // a province line is not a name
-    expect(shownAt({ k: 'pline', fz: 4, area: 500000 }, 2)).toEqual([]);
+    expect(shownAt({ k: 'pline', [ERA_DEFS[era].provinces.fit]: 4, area: 500000 }, 2)).toEqual([]);
   });
 
   it('the other eras have none', () => {

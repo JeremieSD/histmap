@@ -6,7 +6,7 @@
 // names, so they are placed first and the other names give way.
 import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
-import { PROVINCE_FIT_ZOOMS, PROVINCE_LARGE, PROVINCE_SIZE } from '../provinces.js';
+import { PROVINCE_FIT_ZOOMS, PROVINCE_LARGE, PROVINCE_NAME_MAX_WIDTH, PROVINCE_SIZE } from '../provinces.js';
 import { SKY } from '../tokens.js';
 import OLD_WATER_URL from './old-water.json?url';
 
@@ -38,14 +38,15 @@ const BORDER_OPACITY = ['case', ['==', ['get', 'p'], 1], 0.45, 1];
  *  why: 0.5 to 0.85, not 0.35 to 0.6: on the faded state fill the lines of 0.6 were hard to see (Task 5 screenshots) */
 const PROVINCE_LINE_OPACITY = ['interpolate', ['linear'], ['zoom'], 3, 0.5, 5, 0.85];
 /**
- * The province names by zoom (Plan J, the room rule of the design spec, section 6.7): a name shows from the zoom `fz`
- * that the province build gives it, the first zoom of PROVINCE_FIT_ZOOMS at which its text box has room (at most 5 %
- * on the land of another area). At the first of them only the large provinces, as the today provinces at zoom 4.
- * A filter sees the zoom of its tile, so a step holds from its zoom to the next one.
+ * The province names by zoom (Plan J, the room rule of the design spec, section 6.7): a name shows from the zoom in
+ * its property `fit` (the lettering's, see PROVINCE_LETTERINGS), which the province build gives it: the first zoom of
+ * PROVINCE_FIT_ZOOMS at which its text box in that lettering has room (at most 5 % on the land of another area). At
+ * the first of them only the large provinces, as the today provinces at zoom 4. A filter sees the zoom of its tile,
+ * so a step holds from its zoom to the next one.
  */
-const PROVINCE_FITS = ['step', ['zoom'], false,
+const provinceFits = (fit) => ['step', ['zoom'], false,
   ...PROVINCE_FIT_ZOOMS.flatMap((zoom, i) => {
-    const fits = ['<=', ['get', 'fz'], zoom];
+    const fits = ['<=', ['get', fit], zoom];
     return [zoom, i === 0 ? ['all', PROVINCE_LARGE, fits] : fits];
   })];
 
@@ -88,11 +89,12 @@ const NAME_ANCHORS = ['center', 'top', 'bottom', 'left', 'right'];
  * below the old water, which hides them where the coast was elsewhere; those with `above: 'old-water-coast'`
  * (graticules, rhumb lines) go over it;
  * `drawings: false` leaves out the drawings layer (the source stays, so main.js can fill it as for any era);
- * `provinces: { font, ink, halo, upper = false, spacing = 0.08 }` adds the historical provinces (Plan J) from the
+ * `provinces: { font, ink, halo, upper = false, spacing = 0.08, fit }` adds the historical provinces (Plan J) from the
  * province features of the lines archives (see `provinceLayers`): the lines and dots just below `borders-start`, the
  * names just above `city-labels` (so they are placed first), in the fontstack `font` and the colour `ink` with a
- * `halo`; `upper` writes the names in capitals, `spacing` is their letter spacing (em). The layers come after the
- * era's own extra layers.
+ * `halo`; `upper` writes the names in capitals, `spacing` is their letter spacing (em), and a name shows from the
+ * zoom in its property `fit` (the first zoom at which it has room in this lettering: PROVINCE_LETTERINGS). The
+ * layers come after the era's own extra layers.
  */
 export function buildEraStyle(def, ctx) {
   const p = def.palette;
@@ -250,7 +252,10 @@ export function buildEraStyle(def, ctx) {
  * the province names.
  */
 function provinceLayers(def) {
-  const { font, ink, halo, upper = false, spacing = 0.08 } = def.provinces;
+  const { font, ink, halo, upper = false, spacing = 0.08, fit } = def.provinces;
+  // why: the build writes one zoom for each lettering of PROVINCE_LETTERINGS; without the property of its own the
+  // names layer would show no name
+  if (typeof fit !== 'string' || fit === '') throw new Error('era style: provinces needs fit, the property of the zoom of its lettering');
   const pline = isKind('pline');
   return [
     {
@@ -278,17 +283,17 @@ function provinceLayers(def) {
       },
     },
     {
-      // From the first zoom of PROVINCE_FITS; the size and the zoom-4 rule (large provinces) are those of the today
-      // provinces, and a name shows only from the zoom at which it has room.
+      // From the first zoom of PROVINCE_FIT_ZOOMS; the size and the zoom-4 rule (large provinces) are those of the today
+      // provinces, and a name shows only from the zoom at which it has room in this lettering.
       id: 'historical-province-names', above: 'city-labels',
-      type: 'symbol', source: 'borders-end', minzoom: PROVINCE_FIT_ZOOMS[0], filter: ['all', isKind('plabel'), PROVINCE_FITS],
+      type: 'symbol', source: 'borders-end', minzoom: PROVINCE_FIT_ZOOMS[0], filter: ['all', isKind('plabel'), provinceFits(fit)],
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [font],
         'text-size': PROVINCE_SIZE,
         'text-transform': upper ? 'uppercase' : 'none',
         'text-letter-spacing': spacing,
-        'text-max-width': 7,
+        'text-max-width': PROVINCE_NAME_MAX_WIDTH,
         'text-padding': 4,
         // The largest provinces are placed first.
         'symbol-sort-key': ['-', ['get', 'area']],

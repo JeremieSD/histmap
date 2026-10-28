@@ -59,19 +59,21 @@ For each border snapshot where a state has an area (spec section 6; the code is 
    cell of an exact shape or a barrier cell is within 2 cells; else it is *approximate* (`{ k: 'pline', a: 1 }`, drawn
    dotted). A closed line shorter than 10 km (a ring round a few cells) is left out, and two lines with the same points
    are one line.
-7. **Names.** For each province of 2,000 km2 or more, a point (`{ k: 'plabel', name, area, fz }`) at the cell farthest
-   from the edge of the largest part of its region. `fz` is the first zoom from 4 to 8 at which the name has room: at
-   most 5 % of its text box lies on the land of another area of the snapshot (another state, a people, unclaimed land
-   or a client area that no seed opens). The sea and land without an area do not count, so a name can run over the
-   sea next to its coast. `fz` is 99 when the name has room at no zoom up to 8. The names layer of the Ptolemaic and
-   Mappa styles shows a name from its `fz` (at zoom 4 only a province of 40,000 km2 or more, as the today provinces).
-   The text box (`names.mjs`) is an estimate of what MapLibre draws: the name in Cinzel capitals with the letter
-   spacing of the Ptolemaic names (0.18 em), by the glyph advances of `public/fonts/Cinzel Regular/0-255.pbf` (after
-   `npm run glyphs`, run this build again), broken into lines at 7 em as MapLibre breaks them, 1.2 em a line; the size
-   is `PROVINCE_SIZE` of `src/provinces.js` at zoom z + 1, because a tile of zoom z shows up to zoom z + 0.99; the
-   scale is that of Mercator at zoom z at the latitude of the point. 400 points of the box are tested on a land mask
-   of 0.01 degrees, which covers the area of the state and the boxes of all names at zoom 4 (they can reach past the
-   grid of step 3).
+7. **Names.** For each province of 2,000 km2 or more, a point (`{ k: 'plabel', name, area, fz_ptolemaic, fz_mappa }`)
+   at the cell farthest from the edge of the largest part of its region. `fz_ptolemaic` and `fz_mappa` are, for the
+   lettering of each era style, the first zoom from 4 to 8 at which the name has room: at most 5 % of its text box in
+   that lettering lies on the land of another area of the snapshot (another state, a people, unclaimed land or a
+   client area that no seed opens). The sea and land without an area do not count, so a name can run over the sea
+   next to its coast. The zoom is 99 when the name has room at no zoom up to 8. The names layer of each style shows a
+   name from the zoom of its own lettering (at zoom 4 only a province of 40,000 km2 or more, as the today provinces).
+   The letterings are `PROVINCE_LETTERINGS` of `src/provinces.js`, which the era styles use too: Ptolemaic, Cinzel
+   capitals with a letter spacing of 0.18 em (`fz_ptolemaic`); Mappa, EB Garamond Italic with 0.06 em (`fz_mappa`).
+   The text box (`names.mjs`) is an estimate of what MapLibre draws: the name in the lettering, by the glyph advances
+   of `public/fonts/<font>/0-255.pbf` (after `npm run glyphs`, run this build again), broken into lines at 7 em as
+   MapLibre breaks them, 1.2 em a line; the size is `PROVINCE_SIZE` of `src/provinces.js` at zoom z + 1, because a
+   tile of zoom z shows up to zoom z + 0.99; the scale is that of Mercator at zoom z at the latitude of the point. 400
+   points of the box are tested on a land mask of 0.01 degrees, which covers the area of the state and the boxes of
+   all names at zoom 4 (they can reach past the grid of step 3).
 8. **Report** (below).
 
 Output of the build:
@@ -86,7 +88,7 @@ Output of the build:
   are (bytes and file times). A second run changes nothing.
 
 On the full data (2026-10-28, 42 snapshots with provinces) a run that tiles all 42 lines archives takes about 23 s,
-and a second run, which tiles nothing, about 16 s.
+and a second run, which tiles nothing, about 17 s.
 
 The build writes nothing and stops when a table is not valid (the message names the file and the entry), an OHM
 relation is missing or does not close (it names the relation), an AWMC file is not the pinned one, or a file would pass
@@ -146,21 +148,23 @@ that misses the area, or no seed placed), `at the spread limit`, `names off thei
 shape that lies outside the shape, for example in its 50 km spread: "outside its shape"; or a name on a cell that the
 exact shape of another province holds: "on the shape of <id>"; a name on a cell of its own shape is not listed when the
 shape of a later province covers that cell too, because the table order gave the cell to the first province), `no room
-for the name up to zoom 8` (a name whose `fz` is 99: the map never shows it). A snapshot where a province is active but
-the state has no area (for example a ruler that is not in `rulers`) has one line, `no area of the state in the border
-data`, and all its active provinces are in `no cell`. At the end a summary lists the seeds not placed, the seeds outside
-their shape, the names off their shape, the names with no room and the provinces without a cell with their years, the
-snapshots without an area of the state, and the snapshots where more than 5 % of the area has no province.
-`buildHistoricalProvinces` gives the same as objects: `{ year, state, active, placed, snapped, unplaced, seedOutside,
-empty, capped, labelOutside, noRoom, areas, domainKm2, emptyShare, labels, km }` (`build.mjs`; `labelOutside` is a list
-of `{ id, on }`, `on` the province whose shape holds the cell of the name, or null).
+for the name up to zoom 8` (a name whose zoom is 99 in a lettering, with the letterings: the style with that lettering
+never shows it). A snapshot where a province is active but the state has no area (for example a ruler that is not in
+`rulers`) has one line, `no area of the state in the border data`, and all its active provinces are in `no cell`. At
+the end a summary lists the seeds not placed, the seeds outside their shape, the names off their shape, the names with
+no room and the provinces without a cell with their years, the snapshots without an area of the state, and the
+snapshots where more than 5 % of the area has no province. `buildHistoricalProvinces` gives the same as objects:
+`{ year, state, active, placed, snapped, unplaced, seedOutside, empty, capped, labelOutside, noRoom, areas, domainKm2,
+emptyShare, labels, km }` (`build.mjs`; `labelOutside` is a list of `{ id, on }`, `on` the province whose shape holds
+the cell of the name, or null; `noRoom` a list of `{ id, letterings }`).
 
 For a finished table, read the report of every snapshot: no seed placed wrongly or outside its shape, no province without
 a cell (or a `note` that says why), no name off its shape (or a `note` that says why), no snapshot without an area of the
 state (except where the table has provinces that outlive the state in the border data), a small share of the area
 without a province (a large empty region is a missing province), and no province at the spread limit where it should
 reach the next one. A name with no room up to zoom 8 is not a fault of the table: the land of the province is too narrow
-for its name (Picenum Suburbicarium at 592 and 600, a strip between the Lombard duchies).
+for its name (Picenum Suburbicarium at 592 and 600, a strip between the Lombard duchies, in the capitals; in the Mappa
+italics, which these snapshots use, it shows from zoom 8).
 
 ## Preview
 
@@ -220,12 +224,12 @@ the middle latitude). Compare it with a standard map of the Roman provinces of t
   to another ruler in a snapshot has no line there.
 - The room of a name (step 7) is an estimate. It counts the advances of the glyphs, not the halo, and the scale is that
   of Mercator at the latitude of the name: on the globe of the low zooms the scale away from the middle of the view is a
-  little different. The box is that of the Ptolemaic capitals, the widest lettering: a name that MapLibre breaks into
-  two lines in capitals but keeps on one longer line in the Mappa italics (21 of the 189 names of the table, for example
-  Lucania et Bruttii) is wider in the Mappa era. In the full build of 2026-10-28 one shown name has more than 5 % of its
-  Mappa box on the land of another area: Lucania et Bruttii at 592, zoom 5 (6 %). With the old rule (the size alone)
-  127 names had more than 5 % of the box on such land at zoom 5; with the room rule 2,233 of the 2,403 names show at
-  zoom 5 (170 from a later zoom), and 2 never show.
+  little different. Each lettering has its own zoom because the boxes differ: 21 of the 189 names of the table are two
+  lines in the capitals and one wider line in the italics (Syria Prima: 3.93 x 2.4 em against 5.39 x 1.2 em). With the
+  old rule (the size alone), in the full build of 2026-10-28, 96 of the 1,888 names of the Ptolemaic snapshots (to 490)
+  and 25 of the 515 names of the Mappa snapshots (from 500) had more than 5 % of the box on the land of another area at
+  zoom 5; with the room rule none has, and 1,777 and 478 of them show at zoom 5. Picenum Suburbicarium (592, 600) never
+  shows in the capitals; in the italics it shows from zoom 8.
 - The pipeline takes a new state as a new table without new code (goal 6 of the spec) only inside these limits:
   `table.mjs` refuses a seed outside lon -30 to 80 and lat 0 to 65 (Mughal Bengal, most of Russia and the Americas lie
   outside that box); the barrier sets are the two AWMC sets only (`BARRIER_SETS` in `table.mjs`, `AWMC_SETS` in

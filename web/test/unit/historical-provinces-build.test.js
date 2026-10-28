@@ -94,11 +94,12 @@ describe('provincesForSnapshot', () => {
     for (const f of names) {
       expect(f.geometry.type).toBe('Point')
       near(f.properties.area, 24166, 0.02) // the line between west and east leaves 101 columns to one and 99 to the other
-      expect(Object.keys(f.properties).sort()).toEqual(['area', 'fz', 'k', 'name'])
+      expect(Object.keys(f.properties).sort()).toEqual(['area', 'fz_mappa', 'fz_ptolemaic', 'k', 'name'])
     }
-    // the first zoom at which each name has room: at zoom 4 the box of EAST (1.48 degrees wide, at 14.5 degrees east)
-    // runs 0.24 degrees over the area 'Other' (from 15 degrees east), at zoom 5 (0.84 degrees) it does not
-    expect(names.map((f) => f.properties.fz)).toEqual([4, 4, 4, 5])
+    // the first zoom at which each name has room, in each lettering: at zoom 4 the box of EAST in capitals (1.48 degrees
+    // wide, at 14.5 degrees east) runs 0.24 degrees over the area 'Other' (from 15 degrees east), at zoom 5 (0.84
+    // degrees) it does not; East in the italics is 0.94 degrees wide at zoom 4 and has room there
+    expect(names.map((f) => [f.properties.fz_ptolemaic, f.properties.fz_mappa])).toEqual([[4, 4], [4, 4], [4, 4], [5, 4]])
     // each name lies in its province, on the middle line of the 1 x 2 degree region
     const [alpha, beta, west, east] = names.map((f) => at(f))
     for (const [point, lon] of [[alpha, 10.5], [beta, 11.5], [west, 13.5], [east, 14.5]]) {
@@ -460,64 +461,90 @@ describe('provincesForSnapshot lines', () => {
   })
 })
 
-// The room of the names (design spec section 6.7): a name gets `fz`, the first zoom of 4 to 8 at which at most 5 % of
-// its text box lies on the land of another area of the snapshot; 99 when there is none. The box of ALPHA (4.095 em in
-// Cinzel capitals) on a strip of about 36,900 km2 (11.82 px at zoom 5) is 2.1 degrees wide at zoom 4, 1.21 at zoom 5,
-// 0.67 at zoom 6 and 0.37 at zoom 7.
+// The room of the names (design spec section 6.7): a name gets, for each lettering of the era styles, the first zoom
+// of 4 to 8 at which at most 5 % of its text box lies on the land of another area of the snapshot; 99 when there is
+// none (`fz_ptolemaic`, `fz_mappa`). The box of ALPHA (4.095 em in Cinzel capitals) on a strip of about 36,900 km2
+// (11.82 px at zoom 5) is 2.1 degrees wide at zoom 4, 1.21 at zoom 5, 0.67 at zoom 6 and 0.37 at zoom 7; that of Alpha
+// in the Mappa italics (2.657 em) is 0.78 degrees wide at zoom 5 and 0.44 at zoom 6.
 describe('provincesForSnapshot name room', () => {
   // a strip 0.5 degrees wide (west to east) and 6 degrees long, all one province, its name at 10.245 degrees east
   const strip = area('Test', 'Test', 10, 0, 10.5, 6)
   const table = tableOf([province('alpha', { seeds: [[10.25, 3]] })])
   const nameOf = (areas, t = table) => plabels(provincesForSnapshot({ table: t, year: 150, areas, ohm: new Map() }).features)[0]
+  const fitsOf = (areas, t) => {
+    const { fz_ptolemaic: ptolemaic, fz_mappa: mappa } = nameOf(areas, t).properties
+    return { ptolemaic, mappa }
+  }
   // two areas of the same name and ruler, west and east of the strip
   const sides = (name, ruler) => [area(name, ruler, 8, -2, 10, 8), area(name, ruler, 10.5, -2, 12.5, 8)]
-  const ptolemaicNames = buildEraStyle(ERA_DEFS.ptolemaic, { glyphs: 'http://x/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' })
-    .layers.find((l) => l.id === 'historical-province-names')
+  const namesFilter = (era) => featureFilter(
+    buildEraStyle(ERA_DEFS[era], { glyphs: 'http://x/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' }).layers
+      .find((l) => l.id === 'historical-province-names').filter,
+    'layers[0].filter',
+  )
 
   it('a narrow strip between the land of two states has no name at zoom 5 and a name at zoom 7', () => {
     const name = nameOf([strip, ...sides('West', 'West')])
-    // at zoom 6 a quarter of the box lies on the land on either side, at zoom 7 none
-    expect(name.properties.fz).toBe(7)
-    // the names layer of the era style shows it from zoom 7
-    const filter = featureFilter(ptolemaicNames.filter, 'layers[0].filter')
-    expect([5, 6, 7, 8].map((zoom) => filter.filter({ zoom }, { type: 1, properties: name.properties }))).toEqual([false, false, true, true])
+    // at zoom 6 a quarter of the box in capitals lies on the land on either side, at zoom 7 none; the narrower box in
+    // italics has room at zoom 6
+    expect(name.properties.fz_ptolemaic).toBe(7)
+    expect(name.properties.fz_mappa).toBe(6)
+    // the names layer of each era style shows it from the zoom of its own lettering
+    const shown = (era) => [5, 6, 7, 8].map((zoom) => namesFilter(era).filter({ zoom }, { type: 1, properties: name.properties }))
+    expect(shown('ptolemaic')).toEqual([false, false, true, true])
+    expect(shown('mappa')).toEqual([false, true, true, true])
   })
 
   it('the sea does not count: the same strip between the sea has room from zoom 4', () => {
-    expect(nameOf([strip]).properties.fz).toBe(4)
+    expect(fitsOf([strip])).toEqual({ ptolemaic: 4, mappa: 4 })
   })
 
   it('counts unclaimed land, a people and a client area that no seed opens as the land of another area', () => {
-    expect(nameOf([strip, ...sides(null, null)]).properties.fz).toBe(7)
-    expect(nameOf([strip, ...sides('Sarmatians', null)]).properties.fz).toBe(7)
+    expect(fitsOf([strip, ...sides(null, null)])).toEqual({ ptolemaic: 7, mappa: 6 })
+    expect(fitsOf([strip, ...sides('Sarmatians', null)])).toEqual({ ptolemaic: 7, mappa: 6 })
     // a client area: its ruler is the state, its name is not; no seed of an active province lies in it
-    expect(nameOf([strip, ...sides('Westia', 'Test')]).properties.fz).toBe(7)
+    expect(fitsOf([strip, ...sides('Westia', 'Test')])).toEqual({ ptolemaic: 7, mappa: 6 })
   })
 
   it('takes the land of the state as its own where another area overlaps it', () => {
-    // 'Big' covers the strip and 0.2 degrees on each side: at zoom 6 the box runs over its land beside the strip, at
-    // zoom 7 it lies on the strip, which is the state's
-    expect(nameOf([strip, area('Big', 'Big', 9.8, -2, 10.7, 8)]).properties.fz).toBe(7)
+    // 'Big' covers the strip and 0.2 degrees on each side: the boxes run over its land beside the strip until they lie
+    // on the strip, which is the state's
+    expect(fitsOf([strip, area('Big', 'Big', 9.8, -2, 10.7, 8)])).toEqual({ ptolemaic: 7, mappa: 6 })
+  })
+
+  it('gives each lettering its own zoom: the one line of the italics is wider, the two lines of the capitals higher', () => {
+    // SYRIA PRIMA in capitals is two lines, 3.93 x 2.4 em; Syria Prima in the italics one line, 5.39 x 1.2 em
+    const t = tableOf([province('syria', { name: 'Syria Prima', seeds: [[10.2, 3]] })])
+    // a strip 0.4 degrees wide (name at 10.195 degrees east), the land of 'West' on both sides: at zoom 7 the capitals
+    // are 0.35 degrees wide and have room, the italics 0.48 degrees wide and have not; at zoom 8 they are 0.24 wide
+    const narrow = area('Test', 'Test', 10, 0, 10.4, 6)
+    expect(fitsOf([narrow, area('West', 'West', 8, -2, 10, 8), area('West', 'West', 10.4, -2, 12.4, 8)], t)).toEqual({ ptolemaic: 7, mappa: 8 })
+    // a strip 0.08 degrees high (name at 0.045 degrees north), the land of 'West' north and south of it: at zoom 8 the
+    // capitals are 0.103 degrees high and never have room, the italics 0.051 degrees high and have it
+    const low = area('Test', 'Test', 10, 0, 16, 0.08)
+    const lowTable = tableOf([province('syria', { name: 'Syria Prima', seeds: [[13, 0.04]] })])
+    expect(fitsOf([low, area('West', 'West', 8, -2, 18, 0), area('West', 'West', 8, 0.08, 18, 2)], lowTable)).toEqual({ ptolemaic: 99, mappa: 8 })
   })
 
   it('sees the land of another area past the grid of the fill', () => {
     // the area of the state is 1 x 3 degrees, 10 to 11 degrees east: the grid of the fill ends at 12 degrees east. The
     // box of MAURETANIA (8.495 em) at zoom 4 is 4.4 degrees wide, at 10.495 degrees east: it runs 0.4 degrees over the
-    // land of 'Other' from 12.3 degrees east; at zoom 5 it is 2.5 degrees wide and has room
+    // land of 'Other' from 12.3 degrees east; at zoom 5 it is 2.5 degrees wide and has room. Mauretania in the italics
+    // (5.373 em) is 2.8 degrees wide at zoom 4 and has room there.
     const own = area('Test', 'Test', 10, 10, 11, 13)
     const t = tableOf([province('mauretania', { seeds: [[10.5, 11.5]] })])
-    expect(nameOf([own, area('Other', 'Other', 12.3, 5, 20, 18)], t).properties.fz).toBe(5)
-    expect(nameOf([own], t).properties.fz).toBe(4)
+    expect(fitsOf([own, area('Other', 'Other', 12.3, 5, 20, 18)], t)).toEqual({ ptolemaic: 5, mappa: 4 })
+    expect(fitsOf([own], t)).toEqual({ ptolemaic: 4, mappa: 4 })
   })
 
-  it('gives a name with no room up to zoom 8 the zoom 99, and the report lists it', () => {
-    // a strip 0.1 degrees wide: at zoom 8 the box of ALPHA is 0.18 degrees wide
+  it('gives a name with no room up to zoom 8 the zoom 99, and the report lists it with its letterings', () => {
+    // a strip 0.1 degrees wide: at zoom 8 the box of ALPHA is 0.18 degrees wide, that of Alpha 0.11
     const thin = [area('Test', 'Test', 10, 0, 10.1, 6), area('West', 'West', 8, -2, 10, 8), area('East', 'East', 10.1, -2, 12.1, 8)]
     const t = tableOf([province('alpha', { seeds: [[10.05, 3]] })])
     const { features, report } = provincesForSnapshot({ table: t, year: 150, areas: thin, ohm: new Map() })
-    expect(plabels(features)[0].properties.fz).toBe(99)
-    expect(report.noRoom).toEqual(['alpha'])
-    expect(reportLine(report, 0.1)).toMatch(/; no room for the name up to zoom 8: alpha$/)
+    expect(plabels(features)[0].properties).toMatchObject({ fz_ptolemaic: 99, fz_mappa: 99 })
+    expect(report.noRoom).toEqual([{ id: 'alpha', letterings: ['ptolemaic', 'mappa'] }])
+    expect(reportLine(report, 0.1)).toMatch(/; no room for the name up to zoom 8: alpha \(ptolemaic, mappa\)$/)
     // a name with room is not listed
     expect(provincesForSnapshot({ table, year: 150, areas: [strip], ohm: new Map() }).report.noRoom).toEqual([])
   })
@@ -838,11 +865,12 @@ describe('buildHistoricalProvinces', () => {
   })
 
   it('names the names with no room up to zoom 8 in the snapshot line and in the summary', async () => {
-    // the area of the state is a strip 0.1 degrees wide between the land of another state: WEST has no room at any zoom
-    const data = makeData(YEARS, [area('Test', 'Test', 13, 10, 13.1, 16), area('Other', 'Other', 11, 8, 13, 18), area('Other', 'Other', 13.1, 8, 15, 18)])
-    writeTable(data, tableOf([province('west', { seeds: [[13.05, 13]], from: 80 })]))
+    // the area of the state is a strip 0.08 degrees wide between the land of another state: WEST and West have no room
+    // at any zoom (at zoom 8 they are 0.14 and 0.09 degrees wide)
+    const data = makeData(YEARS, [area('Test', 'Test', 13, 10, 13.08, 16), area('Other', 'Other', 11, 8, 13, 18), area('Other', 'Other', 13.08, 8, 15, 18)])
+    writeTable(data, tableOf([province('west', { seeds: [[13.04, 13]], from: 80 })]))
     await build(data)
-    expect(logged()).toMatch(/^100 Test: .*; no room for the name up to zoom 8: west$/m)
+    expect(logged()).toMatch(/^100 Test: .*; no room for the name up to zoom 8: west \(ptolemaic, mappa\)$/m)
     expect(logged()).toMatch(/^ {2}names with no room up to zoom 8: west \(100, 117\)$/m)
   })
 

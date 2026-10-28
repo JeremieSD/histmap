@@ -3,6 +3,7 @@
 // colour, gold borders with a red rule over the colours, and over them a green-blue sea with the regular
 // wave lines of the Catalan Atlas, an inked coast with an azure band on the sea side (as on the portolan
 // charts), and rubric (red) blackletter names.
+import { PROVINCE_LETTERINGS } from '../provinces.js';
 import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -83,9 +84,10 @@ const DEF = {
     },
   ],
   // The Roman provinces (Plan J): thin lines and the names in dark ink, in the italic of the city names (not
-  // the rubric blackletter of the country names), with a vellum halo.
+  // the rubric blackletter of the country names), with a vellum halo (the lettering of PROVINCE_LETTERINGS,
+  // which the province build measures too).
   // why: as in the Ptolemaic era, a darker ink and a fuller halo than the first values (0.8 and 0.7)
-  provinces: { font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', spacing: 0.06 },
+  provinces: { ...PROVINCE_LETTERINGS.mappa, ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)' },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: VELLUM, ring: RUBRIC, quiet: true, labelsBelow: 'city-labels' },

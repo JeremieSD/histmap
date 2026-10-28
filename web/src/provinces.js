@@ -22,9 +22,22 @@ export const PROVINCE_SIZE = ['interpolate', ['linear'], ['zoom'],
 export const PROVINCE_LARGE = ['>=', ['get', 'area'], 40000];
 /** Large provinces show from zoom 4, all from zoom 5. */
 export const PROVINCE_FROM = ['step', ['zoom'], false, 4, PROVINCE_LARGE, 5, true];
-/** The zooms at which the historical provinces build tests a name for room (Plan J): it gives each name the first of
- *  them at which its text box has room (`fz`), and the names layer of the older eras shows it from that zoom. */
+/** The zooms at which the historical provinces build tests a name for room (Plan J): it gives each name, for each
+ *  lettering of PROVINCE_LETTERINGS, the first of them at which its text box has room, and the names layer of an
+ *  older era shows the name from the zoom of its own lettering. */
 export const PROVINCE_FIT_ZOOMS = [4, 5, 6, 7, 8];
+/**
+ * The lettering of the historical province names in each older era that draws them (Plan J), by era: the fontstack
+ * `font`, capitals (`upper`), the letter spacing (`spacing`, em), and `fit`, the property of a province name that
+ * holds the first zoom at which the name has room in this lettering. The era styles take their lettering from here
+ * (ptolemaic.js, mappa.js), and the historical provinces build measures the names with it.
+ */
+export const PROVINCE_LETTERINGS = {
+  ptolemaic: { font: 'Cinzel Regular', upper: true, spacing: 0.18, fit: 'fz_ptolemaic' },
+  mappa: { font: 'EB Garamond Italic', upper: false, spacing: 0.06, fit: 'fz_mappa' },
+};
+/** The width (em) at which MapLibre breaks a historical province name into lines (`text-max-width`). */
+export const PROVINCE_NAME_MAX_WIDTH = 7;
 
 /** True when `year` lies in the range `r` (`from`/`to` included; null is an open end). */
 const covers = (r, year) => (r.from === null || r.from <= year) && (r.to === null || year <= r.to);
