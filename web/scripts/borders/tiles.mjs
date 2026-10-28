@@ -70,15 +70,22 @@ function sizeOf(bordersDir, relative) {
   }
 }
 
+const PARTS = ['lines', 'areas']
+
 // Tiles the snapshots of a borders folder into its tiles/ folder and adds the keys linesTiles and areasTiles to its
 // index.json. The border build calls it on its new set, before that set goes live. An entry with a `provinces` key
 // has those features in its lines archive too. With `years` only those entries are tiled and the other archives
-// stay as they are (the historical provinces build tiles the years it changes). `maxBytes` is the size limit of
-// all archives, the kept ones included.
-export function tileBorders(bordersDir, { years, maxBytes = MAX_TOTAL_BYTES } = {}) {
+// stay as they are (the historical provinces build tiles the years it changes); `parts` (with `years` only; default
+// both) names the archives of those years that are made again: the historical provinces build passes ['lines'], so
+// the areas archives keep their bytes and times. `maxBytes` is the size limit of all archives, the kept ones included.
+export function tileBorders(bordersDir, { years, parts, maxBytes = MAX_TOTAL_BYTES } = {}) {
   const indexPath = join(bordersDir, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8'))
   const only = years === undefined ? null : new Set(years)
+  // why: a full run replaces the whole tiles/ folder, so it must make every archive
+  if (parts !== undefined && only === null) throw new Error('tileBorders: parts needs years (a full run makes all archives)')
+  const layers = parts ?? PARTS
+  if (layers.length === 0 || layers.some((part) => !PARTS.includes(part))) throw new Error(`tileBorders: parts ${JSON.stringify(parts)} must name lines, areas or both`)
   if (only !== null) {
     for (const year of only) if (!index.some((entry) => entry.year === year)) throw new Error(`tileBorders: year ${year} is not in ${indexPath}`)
     if (only.size === 0) return
@@ -86,15 +93,17 @@ export function tileBorders(bordersDir, { years, maxBytes = MAX_TOTAL_BYTES } = 
   const fresh = join(bordersDir, 'tiles.new')
   rmSync(fresh, { recursive: true, force: true })
   mkdirSync(fresh, { recursive: true })
-  // the archives that stay count against the size limit too
+  // the archives that stay count against the size limit too: those of the other years, and the parts left out
   let total = 0
-  for (const entry of index) {
-    if (only !== null && !only.has(entry.year)) total += sizeOf(bordersDir, entry.linesTiles) + sizeOf(bordersDir, entry.areasTiles)
+  if (only !== null) {
+    for (const entry of index) {
+      for (const layer of PARTS) if (!only.has(entry.year) || !layers.includes(layer)) total += sizeOf(bordersDir, entry[`${layer}Tiles`])
+    }
   }
   let tiled = 0
   for (const entry of index) {
     if (only !== null && !only.has(entry.year)) continue
-    for (const layer of ['lines', 'areas']) {
+    for (const layer of layers) {
       const bytes = archive(collectionOf(bordersDir, entry, layer), layer)
       const name = `${entry.year}.${layer}.pmtiles`
       writeFileSync(join(fresh, name), bytes)
@@ -117,7 +126,10 @@ export function tileBorders(bordersDir, { years, maxBytes = MAX_TOTAL_BYTES } = 
     for (const name of readdirSync(fresh)) renameSync(join(fresh, name), join(live, name))
     rmSync(fresh, { recursive: true, force: true })
   }
-  writeFileSync(indexPath, `${JSON.stringify(index)}\n`)
+  // why: the app and the builds read the live index, so it is written as .part and renamed: a run that stops during the
+  // write leaves the old index whole
+  writeFileSync(`${indexPath}.part`, `${JSON.stringify(index)}\n`)
+  renameSync(`${indexPath}.part`, indexPath)
   console.log(`Wrote ${tiled} archives, ${(total / 1e6).toFixed(1)} MB${only === null ? '' : ' with the kept ones'}`)
 }
 

@@ -488,9 +488,10 @@ export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, fetch, 
   writeAtomic(join(out, 'historical-provinces-SOURCE.txt'), sourcesText)
 
   // why: the tiler reads the provinces files and the keys that are in place now; a removed file goes only after the
-  // tiling, so a run that stops before it sees the file again and tiles the year again
+  // tiling, so a run that stops before it sees the file again and tiles the year again. Only the lines archives hold
+  // province features: the areas archives stay as they are (bytes and times)
   const tiled = [...new Set(tile)]
-  if (tiled.length > 0) tileBorders(bordersDir, { years: tiled })
+  if (tiled.length > 0) tileBorders(bordersDir, { years: tiled, parts: ['lines'] })
   for (const path of removed) rmSync(path, { force: true })
   console.log(`${texts.size} provinces files, ${tiled.length} lines archives tiled${tiled.length > 0 ? ` (${tiled.join(', ')})` : ''}, ${((performance.now() - started) / 1000).toFixed(1)} s`)
   return { reports, tiled }

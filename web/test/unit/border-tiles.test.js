@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { randomBytes } from 'node:crypto'
@@ -282,6 +282,67 @@ describe('tileBorders with years', () => {
     expect(statSync(archive).mtimeMs).toBe(old.getTime())
     expect(statSync(index).mtimeMs).toBe(old.getTime())
     expect(existsSync(join(dir, 'tiles.new'))).toBe(false)
+  }))
+
+  it('with parts makes only those archives of the years: the areas archive keeps its bytes and time', withTempDir(async (dir) => {
+    writeBorders(dir, [-500, 100])
+    tileBorders(dir)
+    const areas = join(dir, 'tiles', '100.areas.pmtiles')
+    const lines = join(dir, 'tiles', '100.lines.pmtiles')
+    const bytes = readFileSync(areas)
+    const old = new Date('2001-01-01T00:00:00Z')
+    for (const path of [areas, lines]) utimesSync(path, old, old)
+    writeFileSync(join(dir, '100.provinces.json'), collectionOf(plabelOf))
+    const index = readIndex(dir)
+    index[1].provinces = '100.provinces.json'
+    writeFileSync(join(dir, 'index.json'), JSON.stringify(index))
+
+    tileBorders(dir, { years: [100], parts: ['lines'] })
+
+    expect(readFileSync(areas).equals(bytes)).toBe(true)
+    expect(statSync(areas).mtimeMs).toBe(old.getTime())
+    // the lines archive is new and has the province features
+    expect(statSync(lines).mtimeMs).toBeGreaterThan(old.getTime())
+    expect((await tileProperties(lines, 'lines')).map((p) => p.k).sort()).toEqual(['line', 'plabel'])
+    expect(readIndex(dir)[1]).toEqual({
+      year: 100, lines: '100.lines.json', areas: '100.areas.json', provinces: '100.provinces.json',
+      linesTiles: 'tiles/100.lines.pmtiles', areasTiles: 'tiles/100.areas.pmtiles',
+    })
+    expect(existsSync(join(dir, 'tiles.new'))).toBe(false)
+  }))
+
+  it('counts the archive that parts leaves out against the size limit', withTempDir(async (dir) => {
+    writeBorders(dir, [-500, 100])
+    tileBorders(dir)
+    const size = (name) => statSync(join(dir, 'tiles', name)).size
+    const all = ['-500.lines', '-500.areas', '100.lines', '100.areas'].reduce((sum, name) => sum + size(`${name}.pmtiles`), 0)
+    // the new lines archive of 100 and the three kept ones (its areas archive too) are all the bytes
+    expect(() => tileBorders(dir, { years: [100], parts: ['lines'], maxBytes: all - 1 })).toThrow(/over/)
+    expect(() => tileBorders(dir, { years: [100], parts: ['lines'], maxBytes: all })).not.toThrow()
+  }))
+
+  it('refuses parts without years (a full run makes all archives) and a part it does not know', withTempDir(async (dir) => {
+    writeBorders(dir, [100])
+    tileBorders(dir)
+    expect(() => tileBorders(dir, { parts: ['lines'] })).toThrow(/years/)
+    expect(() => tileBorders(dir, { years: [100], parts: ['roads'] })).toThrow(/roads/)
+    expect(() => tileBorders(dir, { years: [100], parts: [] })).toThrow(/parts/)
+  }))
+
+  it('writes index.json through index.json.part, so a write that fails leaves the old index whole', withTempDir(async (dir) => {
+    writeBorders(dir, [100])
+    tileBorders(dir)
+    const indexPath = join(dir, 'index.json')
+    const before = readFileSync(indexPath, 'utf8')
+    // a folder in the place of the .part file makes the write of the new index fail
+    mkdirSync(join(dir, 'index.json.part'))
+    expect(() => tileBorders(dir, { years: [100] })).toThrow()
+    expect(readFileSync(indexPath, 'utf8')).toBe(before)
+    // without it the next run writes the index and leaves no .part file
+    rmSync(join(dir, 'index.json.part'), { recursive: true })
+    tileBorders(dir)
+    expect(readFileSync(indexPath, 'utf8')).toBe(before)
+    expect(existsSync(join(dir, 'index.json.part'))).toBe(false)
   }))
 
   it('counts the archives it keeps against the size limit', withTempDir(async (dir) => {

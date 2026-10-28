@@ -225,10 +225,14 @@ features of that file (`k` is `pline` or `plabel`) in the `lines` layer of its l
 its areas archive is as before. `tileBorders(dir, { years })` tiles only the entries of those years: their archives are
 written to `tiles.new/` and then each is renamed over the old one in `tiles/` (a failed run leaves the old archives); the
 other archives and all other keys of the index entries stay, `tiles.new/` is removed, and the 1.5 GB check counts the
-archives that stay too. The historical provinces build calls it for the years whose provinces file it added, changed or
-removed. The data build order is: borders (with their tiles) → historical provinces → cities → provinces → states →
-languages → terrain. A border rebuild makes a new set without `provinces` keys, so run the historical provinces build
-after it; a full `npm run borders:tiles` keeps the provinces (it reads the keys of the index).
+archives that stay too. `parts` (only with `years`; default both) names the archives of those years that are made again.
+The historical provinces build calls `tileBorders(dir, { years, parts: ['lines'] })` for the years whose provinces file it
+added, changed or removed: only their lines archives change, and the areas archives keep their bytes and file times (a
+copy to the data host by file time does not send them again). The data build order is: borders (with their tiles) →
+historical provinces → cities → provinces → states → languages → terrain. A border rebuild makes a new set without
+`provinces` keys, so run the historical provinces build after it; a full `npm run borders:tiles` keeps the provinces (it
+reads the keys of the index). Every run writes `index.json` as `index.json.part` and renames it, so a run that stops
+during the write leaves the old index whole.
 
 **Full run** (2026-10-25, 264 snapshots, buffer 32 px): 528 archives, 971.0 MB (lines 184.1 MB, areas
 786.9 MB; with the old 128 px buffer 1,400.5 MB), about 11 minutes (667 s). The largest archives are

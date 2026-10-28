@@ -539,13 +539,18 @@ describe('buildHistoricalProvinces', () => {
     // why: an old modification time shows at once if an archive that should stay is written again (tiling is
     // deterministic, so the bytes alone would not show it)
     const old = new Date('2001-01-01T00:00:00Z')
-    const untouched = [50, 500].flatMap((year) => ['lines', 'areas'].map((part) => join(data.dir, 'tiles', `${year}.${part}.pmtiles`)))
+    // the archives of the years without provinces, and the areas archives of all years: the build tiles only the
+    // lines archives of the years it changes
+    const untouched = [
+      ...[50, 500].map((year) => join(data.dir, 'tiles', `${year}.lines.pmtiles`)),
+      ...YEARS.map((year) => join(data.dir, 'tiles', `${year}.areas.pmtiles`)),
+    ]
     for (const path of untouched) utimesSync(path, old, old)
     const { reports, tiled } = await build(data)
 
     // the provinces file of the years with active provinces (100 and 117; not 50, and not 500)
     expect(tiled).toEqual([100, 117])
-    for (const path of untouched) expect(statSync(path).mtimeMs).toBe(old.getTime())
+    for (const path of untouched) expect(statSync(path).mtimeMs, path).toBe(old.getTime())
     expect(reports.map((r) => r.year)).toEqual([100, 117])
     for (const year of [100, 117]) {
       const collection = JSON.parse(readFileSync(join(data.dir, `${year}.provinces.json`), 'utf8'))
