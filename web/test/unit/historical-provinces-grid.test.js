@@ -541,6 +541,11 @@ describe('fillProvinces', () => {
     expect(() => run(s, [], [0, 800], { penaltyKm: Number.NaN })).toThrow(RangeError)
   })
 
+  it('refuses a cost that is not finite: its ring of buckets would never end', () => {
+    const s = scene(UNIT, [rect(10, 10, 11, 11)])
+    expect(() => run(s, [], [0, 800], { penaltyKm: Number.POSITIVE_INFINITY })).toThrow(RangeError)
+  })
+
   it('needs only a domain and seeds', () => {
     const s = scene(UNIT, [rect(10, 10, 11, 11)])
     const { labels, capped } = fillProvinces(s.grid, { domain: s.domain, seeds: [seed(s.grid, 1, 10.5, 10.5)] })

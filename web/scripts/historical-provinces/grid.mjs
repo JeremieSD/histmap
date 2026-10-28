@@ -229,7 +229,8 @@ export function snapSeed(grid, domain, taken, lon, lat, maxCells = 60) {
  */
 export function fillProvinces(grid, { domain, fixed = null, seeds = [], caps = [], barrier = null, penaltyKm = 1000 }) {
   const { W, H, size, res } = grid
-  if (!(penaltyKm >= 0)) throw new RangeError(`fillProvinces: penaltyKm ${penaltyKm} is not a distance`)
+  // why: a cost that is not finite makes a ring of buckets that has no end (the loop below doubles it for ever)
+  if (!(penaltyKm >= 0) || !Number.isFinite(penaltyKm)) throw new RangeError(`fillProvinces: penaltyKm ${penaltyKm} is not a finite distance`)
   const penalty = Math.round(penaltyKm * 10)
   // step lengths: north-south one value, east-west and diagonal per row
   const ns = Math.max(1, Math.round(res * 1105.7))
