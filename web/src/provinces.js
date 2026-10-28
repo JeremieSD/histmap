@@ -1,18 +1,30 @@
 // Province names of the today strategy map (Plan H, spec goal 3): the provinces of `provinces.json`
-// with their local name in a year, and the English name for the hover text. The size and the zoom rule of
-// the names are shared with the historical provinces of the older eras (Plan J, era-styles/build.js).
+// with their local name in a year, and the English name for the hover text. The size and the zoom-4 rule of
+// the names are shared with the historical provinces of the older eras (Plan J, era-styles/build.js), which
+// show a name only from the zoom at which it has room (PROVINCE_FIT_ZOOMS).
 // `noLabelQids` lists the marker items that get no marker label because a map name names them.
 
 /** The fontstack of the province names: an italic serif, below the Roman capitals of the country names. */
 export const PROVINCE_FONT = 'EB Garamond Italic';
 
-/** Province name size by area (km²) at zoom 5: 11 px (a little above the 10 px city names) for small
- *  provinces, 15.5 px for the largest, so below most country names; larger closer in, as the country names. */
-const PROVINCE_BY_AREA = ['interpolate', ['linear'], ['get', 'area'], 0, 11, 20000, 11.5, 100000, 13, 500000, 14.5, 1500000, 15.5];
-/** `PROVINCE_BY_AREA` by zoom: 0.9 times at zoom 4, 1.4 times at zoom 8. */
-export const PROVINCE_SIZE = ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.9, PROVINCE_BY_AREA], 5, PROVINCE_BY_AREA, 8, ['*', 1.4, PROVINCE_BY_AREA]];
-/** Large provinces (from 40,000 km²) show from zoom 4, all from zoom 5. */
-export const PROVINCE_FROM = ['step', ['zoom'], false, 4, ['>=', ['get', 'area'], 40000], 5, true];
+/** Province name size by area (km²) at zoom 5, as [area, px] stops: 11 px (a little above the 10 px city names)
+ *  for small provinces, 15.5 px for the largest, so below most country names; larger closer in, as the country
+ *  names. The historical provinces build reads the stops to measure the names (scripts/historical-provinces). */
+export const PROVINCE_SIZE_BY_AREA = [[0, 11], [20000, 11.5], [100000, 13], [500000, 14.5], [1500000, 15.5]];
+/** The factor of that size by zoom, as [zoom, factor] stops: 0.9 times at zoom 4, 1.4 times at zoom 8. */
+export const PROVINCE_SIZE_BY_ZOOM = [[4, 0.9], [5, 1], [8, 1.4]];
+const PROVINCE_BY_AREA = ['interpolate', ['linear'], ['get', 'area'], ...PROVINCE_SIZE_BY_AREA.flat()];
+/** `PROVINCE_BY_AREA` by zoom, times the factor of `PROVINCE_SIZE_BY_ZOOM`.
+ *  why: a factor of 1 is not written, as the style always had it (the today style stays as it was) */
+export const PROVINCE_SIZE = ['interpolate', ['linear'], ['zoom'],
+  ...PROVINCE_SIZE_BY_ZOOM.flatMap(([zoom, factor]) => [zoom, factor === 1 ? PROVINCE_BY_AREA : ['*', factor, PROVINCE_BY_AREA]])];
+/** A large province: from 40,000 km². */
+export const PROVINCE_LARGE = ['>=', ['get', 'area'], 40000];
+/** Large provinces show from zoom 4, all from zoom 5. */
+export const PROVINCE_FROM = ['step', ['zoom'], false, 4, PROVINCE_LARGE, 5, true];
+/** The zooms at which the historical provinces build tests a name for room (Plan J): it gives each name the first of
+ *  them at which its text box has room (`fz`), and the names layer of the older eras shows it from that zoom. */
+export const PROVINCE_FIT_ZOOMS = [4, 5, 6, 7, 8];
 
 /** True when `year` lies in the range `r` (`from`/`to` included; null is an open end). */
 const covers = (r, year) => (r.from === null || r.from <= year) && (r.to === null || year <= r.to);

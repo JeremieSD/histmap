@@ -5,6 +5,7 @@ import {
   barrierSetFor,
   domainPolygons,
   pointInPolygon,
+  splitAreas,
   validateTable,
 } from '../../scripts/historical-provinces/table.mjs'
 
@@ -249,6 +250,25 @@ describe('domainPolygons', () => {
     ]
     expect(domainPolygons(features, RULERS, [])).toEqual([])
     expect(domainPolygons(features, RULERS, [[10, 40]])).toEqual([square(0, 30, 20, 45)])
+  })
+})
+
+describe('splitAreas', () => {
+  it('gives the domain and the other areas: another state, a people, unclaimed land, a client area that no seed opens', () => {
+    const features = [
+      area('Roman Empire', 'Roman Empire', polygon(0, 30, 20, 45)),
+      area('Judea', 'Roman Empire', polygon(34, 31, 36, 33)), // a client area that the seed opens
+      area('Odrysian Kingdom', 'Roman Empire', polygon(24, 41, 28, 43)), // a client area that no seed opens
+      area('Parthia', 'Parthia', { type: 'MultiPolygon', coordinates: [square(40, 30, 50, 38), square(52, 30, 54, 32)] }),
+      area('Sarmatians', null, polygon(30, 46, 40, 50)), // a people
+      area(null, null, polygon(-10, 50, 0, 58)), // unclaimed land
+      area('Parthia', 'Parthia', polygon(40, 30, 50, 38), 'label'), // not an area
+    ]
+    const { domain, other } = splitAreas(features, RULERS, [[35, 32]])
+    expect(domain).toEqual([square(0, 30, 20, 45), square(34, 31, 36, 33)])
+    expect(other).toEqual([square(24, 41, 28, 43), square(40, 30, 50, 38), square(52, 30, 54, 32), square(30, 46, 40, 50), square(-10, 50, 0, 58)])
+    // domainPolygons is the domain of it
+    expect(domainPolygons(features, RULERS, [[35, 32]])).toEqual(domain)
   })
 })
 

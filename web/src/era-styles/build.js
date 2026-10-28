@@ -6,7 +6,7 @@
 // names, so they are placed first and the other names give way.
 import { ALL_CITY_RANKS_ZOOM } from '../cities.js';
 import { OPENMAPTILES } from '../earth-style.js';
-import { PROVINCE_FROM, PROVINCE_SIZE } from '../provinces.js';
+import { PROVINCE_FIT_ZOOMS, PROVINCE_LARGE, PROVINCE_SIZE } from '../provinces.js';
 import { SKY } from '../tokens.js';
 import OLD_WATER_URL from './old-water.json?url';
 
@@ -37,6 +37,17 @@ const BORDER_OPACITY = ['case', ['==', ['get', 'p'], 1], 0.45, 1];
 /** Opacity of the province lines and dots (`provinceLayers`): light, and stronger as the map zooms in.
  *  why: 0.5 to 0.85, not 0.35 to 0.6: on the faded state fill the lines of 0.6 were hard to see (Task 5 screenshots) */
 const PROVINCE_LINE_OPACITY = ['interpolate', ['linear'], ['zoom'], 3, 0.5, 5, 0.85];
+/**
+ * The province names by zoom (Plan J, the room rule of the design spec, section 6.7): a name shows from the zoom `fz`
+ * that the province build gives it, the first zoom of PROVINCE_FIT_ZOOMS at which its text box has room (at most 5 %
+ * on the land of another area). At the first of them only the large provinces, as the today provinces at zoom 4.
+ * A filter sees the zoom of its tile, so a step holds from its zoom to the next one.
+ */
+const PROVINCE_FITS = ['step', ['zoom'], false,
+  ...PROVINCE_FIT_ZOOMS.flatMap((zoom, i) => {
+    const fits = ['<=', ['get', 'fz'], zoom];
+    return [zoom, i === 0 ? ['all', PROVINCE_LARGE, fits] : fits];
+  })];
 
 /** Country name size by the total area (km²) of the name: 10 px for small states, 18 px for empires. */
 const NAME_SIZE = ['interpolate', ['linear'], ['get', 'area'], 0, 10, 50000, 11, 500000, 14, 5000000, 18];
@@ -267,9 +278,10 @@ function provinceLayers(def) {
       },
     },
     {
-      // From zoom 4, where PROVINCE_FROM shows the large provinces; the size and the rule are those of the today provinces.
+      // From the first zoom of PROVINCE_FITS; the size and the zoom-4 rule (large provinces) are those of the today
+      // provinces, and a name shows only from the zoom at which it has room.
       id: 'historical-province-names', above: 'city-labels',
-      type: 'symbol', source: 'borders-end', minzoom: 4, filter: ['all', isKind('plabel'), PROVINCE_FROM],
+      type: 'symbol', source: 'borders-end', minzoom: PROVINCE_FIT_ZOOMS[0], filter: ['all', isKind('plabel'), PROVINCE_FITS],
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [font],

@@ -7,10 +7,12 @@
 import { existsSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { PROVINCE_FIT_ZOOMS } from '../../src/provinces.js'
 import { tileBorders } from '../borders/tiles.mjs'
 import { fillProvinces, labelPoints, makeGrid, rasteriseLines, rasterisePolygons, snapSeed, traceLines } from './grid.mjs'
+import { NO_FIT, fitZooms } from './names.mjs'
 import { AWMC_COMMIT, AWMC_SETS, ensureAwmc, loadOhm } from './sources.mjs'
-import { activeProvinces, barrierSetFor, domainPolygons, pointInPolygon, validateTable } from './table.mjs'
+import { activeProvinces, barrierSetFor, pointInPolygon, splitAreas, validateTable } from './table.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const STATES_DIR = join(here, 'states')
@@ -29,6 +31,7 @@ const EMPTY_WARNING = 0.05 // the summary names the snapshots where more of the 
 const SHARE_DIGITS = 4 // the empty share is kept to this many decimals
 
 const MIN_RING_KM = 10 // a closed line shorter than this goes round a few cells (about 6 km2) and is left out
+const LAST_FIT_ZOOM = PROVINCE_FIT_ZOOMS[PROVINCE_FIT_ZOOMS.length - 1] // a name with no room up to it never shows
 
 const hasShape = (p) => Array.isArray(p.ohm) && p.ohm.length > 0
 const isRing = (c) => c.length > 3 && c[0][0] === c[c.length - 1][0] && c[0][1] === c[c.length - 1][1]
@@ -68,8 +71,8 @@ function lengthKm(coordinates) {
  * a year where the table has a barrier set), `res` the size of a grid cell in degrees.
  *
  * Gives { features, report }. The features are `{ k: 'pline', a?: 1 }` LineStrings (`a: 1` marks a computed line) and
- * `{ k: 'plabel', name, area }` Points; there are none when no province is active or the state has no area in the
- * snapshot. The report has:
+ * `{ k: 'plabel', name, area, fz }` Points (`fz` the first zoom at which the name has room, see names.mjs); there are
+ * none when no province is active or the state has no area in the snapshot. The report has:
  *   year, state; active (the number of provinces of the table in this year) and placed (the number with a cell);
  *   snapped [{ id, km }]: a seed that was not on a free cell of the area (outside it, on a shape, on an earlier seed
  *   or on a barrier line of the period) and moved to the nearest free cell, and how far;
@@ -81,6 +84,7 @@ function lengthKm(coordinates) {
  *   province when the state has no area in the snapshot;
  *   capped [id]: a province whose spread stopped at its limit next to land that stays without a province;
  *   labelOutside [{ id, on }]: a name that lies off its own land (see namesOffShape; `on` is always null here);
+ *   noRoom [id]: a name that has room at no zoom up to 8 (`fz` 99), so the map never shows it;
  *   areas { id: km2 } (0 for an empty province); domainKm2 (the area of the state) and emptyShare (the part of it that
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
  *   of line that are drawn).
@@ -89,7 +93,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   const active = activeProvinces(table, year)
   const report = {
     year, state: table.state, active: active.length, placed: 0, snapped: [], unplaced: [], seedOutside: [], empty: [],
-    capped: [], labelOutside: [], areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
+    capped: [], labelOutside: [], noRoom: [], areas: {}, domainKm2: 0, emptyShare: 0, labels: 0, km: { sourced: 0, approx: 0 },
   }
   if (active.length === 0) return { features: [], report }
 
@@ -120,8 +124,9 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   }
 
   // the area of the state: its own areas, and the client areas that an active province has a seed in (of a province
-  // with a shape too: the shape does not need the seed, the client area does)
-  const polygons = domainPolygons(Array.isArray(areas) ? areas : areas.features, table.rulers, active.flatMap((p) => p.seeds ?? []))
+  // with a shape too: the shape does not need the seed, the client area does); the other areas are the land that a
+  // name must not lie on
+  const { domain: polygons, other } = splitAreas(Array.isArray(areas) ? areas : areas.features, table.rulers, active.flatMap((p) => p.seeds ?? []))
   if (polygons.length === 0) return withoutArea()
   const [west, south, east, north] = boundsOf(polygons)
   const box = [Math.floor(west) - MARGIN_DEGREES, Math.floor(south) - MARGIN_DEGREES, Math.ceil(east) + MARGIN_DEGREES, Math.ceil(north) + MARGIN_DEGREES]
@@ -215,7 +220,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     features.push({ type: 'Feature', properties: line.approx ? { k: 'pline', a: 1 } : { k: 'pline' }, geometry: { type: 'LineString', coordinates: line.coordinates } })
     km[line.approx ? 'approx' : 'sourced'] += line.km
   }
-  const names = [] // the names that are drawn: { index, point } (the index of the province in active)
+  const names = [] // the names that are drawn: { index, point, feature } (the index of the province in active)
   active.forEach((p, k) => {
     const point = points.get(k + 1)
     report.areas[p.id] = point?.area ?? 0
@@ -223,14 +228,21 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
       report.empty.push(p.id)
     } else if (point.area >= MIN_LABEL_KM2) {
       const coordinates = [round3(point.lon), round3(point.lat)]
-      features.push({
+      const feature = {
         type: 'Feature',
         properties: { k: 'plabel', name: p.name, area: point.area },
         geometry: { type: 'Point', coordinates },
-      })
-      names.push({ index: k, point: coordinates })
+      }
+      features.push(feature)
+      names.push({ index: k, point: coordinates, feature })
       report.labels++
     }
+  })
+  // the zoom from which each name shows: the first at which its text box has room (names.mjs)
+  const fits = fitZooms(names.map(({ feature: f }) => ({ name: f.properties.name, area: f.properties.area, point: f.geometry.coordinates })), { domain: polygons, other, res })
+  names.forEach(({ index, feature }, i) => {
+    feature.properties.fz = fits[i]
+    if (fits[i] === NO_FIT) report.noRoom.push(active[index].id)
   })
   // the province whose exact shape holds the cell of a point (a fixed cell has the label of that province)
   const holder = ([lon, lat]) => fixed[grid.yOf(lat) * grid.W + grid.xOf(lon)] - 1
@@ -362,12 +374,13 @@ export function reportLine(r, seconds) {
   if (r.labelOutside.length > 0) {
     parts.push(`names off their shape: ${r.labelOutside.map((n) => `${n.id} (${n.on === null ? 'outside its shape' : `on the shape of ${n.on}`})`).join(', ')}`)
   }
+  if (r.noRoom.length > 0) parts.push(`no room for the name up to zoom ${LAST_FIT_ZOOM}: ${r.noRoom.join(', ')}`)
   return parts.join('; ')
 }
 
-// The lines of the summary: the seeds not placed, the seeds outside their shape, the names off their shape and the
-// provinces without a cell (each with its years), the snapshots where the state has no area although a province is
-// active, and the snapshots with more than EMPTY_WARNING of the area without a province.
+// The lines of the summary: the seeds not placed, the seeds outside their shape, the names off their shape, the names
+// with no room and the provinces without a cell (each with its years), the snapshots where the state has no area
+// although a province is active, and the snapshots with more than EMPTY_WARNING of the area without a province.
 function summaryLines(reports) {
   // the provinces that a list of the reports has, each with the years: "asia (117, 127), galatia (117)"; idOf gives the
   // province of an item of the list
@@ -388,6 +401,7 @@ function summaryLines(reports) {
     `  seeds not placed: ${withYears('unplaced')}`,
     `  seeds outside their shape: ${withYears('seedOutside')}`,
     `  names off their shape: ${withYears('labelOutside', (n) => n.id)}`,
+    `  names with no room up to zoom ${LAST_FIT_ZOOM}: ${withYears('noRoom')}`,
     `  provinces without a cell: ${withYears('empty')}`,
     `  no area of the state in the border data: ${noArea.join(', ') || 'none'}`,
     `  more than ${EMPTY_WARNING * 100} % of the area without a province: ${empty.join(', ') || 'none'}`,

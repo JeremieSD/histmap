@@ -167,14 +167,25 @@ function polygonsOf(geometry) {
  * taken only when one of `seeds` ([lon, lat]) lies in it, and then with all its parts.
  */
 export function domainPolygons(features, rulers, seeds = []) {
+  return splitAreas(features, rulers, seeds).domain
+}
+
+/**
+ * The areas of a border snapshot in two flat lists of Polygon coordinates: `domain`, the polygons of the state (see
+ * domainPolygons), and `other`, the polygons of every other area: another state, a people, unclaimed land (no name
+ * and no ruler) and a client area that no seed opens. The province names must not lie on the land of `other`.
+ */
+export function splitAreas(features, rulers, seeds = []) {
   const own = new Set(rulers)
-  const polygons = []
+  const domain = []
+  const other = []
   for (const feature of features) {
     const p = feature?.properties
-    if (p?.k !== 'area' || !own.has(p.ruler)) continue
+    if (p?.k !== 'area') continue
     const parts = polygonsOf(feature.geometry)
-    if (!own.has(p.name) && !parts.some((part) => seeds.some((seed) => pointInPolygon(seed, part)))) continue
-    polygons.push(...parts)
+    const ours = own.has(p.ruler) && (own.has(p.name) || parts.some((part) => seeds.some((seed) => pointInPolygon(seed, part))))
+    if (ours) domain.push(...parts)
+    else other.push(...parts)
   }
-  return polygons
+  return { domain, other }
 }

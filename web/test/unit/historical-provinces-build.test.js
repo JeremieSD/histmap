@@ -6,9 +6,12 @@ import { join } from 'node:path'
 import { PMTiles } from 'pmtiles'
 import { VectorTile } from '@mapbox/vector-tile'
 import { PbfReader } from 'pbf'
+import { featureFilter } from '@maplibre/maplibre-gl-style-spec'
 import { buildHistoricalProvinces, namesOffShape, provincesForSnapshot, reportLine } from '../../scripts/historical-provinces/build.mjs'
 import { previewSvg } from '../../scripts/historical-provinces/preview.mjs'
 import { tileBorders } from '../../scripts/borders/tiles.mjs'
+import { buildEraStyle } from '../../src/era-styles/build.js'
+import { ERA_DEFS } from '../../src/era-styles/index.js'
 
 // why: the tests make no network request: every download goes through a fake fetch, and the data is a few synthetic
 // areas a few degrees wide, so a grid of 0.01 degrees stays small
@@ -91,8 +94,11 @@ describe('provincesForSnapshot', () => {
     for (const f of names) {
       expect(f.geometry.type).toBe('Point')
       near(f.properties.area, 24166, 0.02) // the line between west and east leaves 101 columns to one and 99 to the other
-      expect(Object.keys(f.properties).sort()).toEqual(['area', 'k', 'name'])
+      expect(Object.keys(f.properties).sort()).toEqual(['area', 'fz', 'k', 'name'])
     }
+    // the first zoom at which each name has room: at zoom 4 the box of EAST (1.48 degrees wide, at 14.5 degrees east)
+    // runs 0.24 degrees over the area 'Other' (from 15 degrees east), at zoom 5 (0.84 degrees) it does not
+    expect(names.map((f) => f.properties.fz)).toEqual([4, 4, 4, 5])
     // each name lies in its province, on the middle line of the 1 x 2 degree region
     const [alpha, beta, west, east] = names.map((f) => at(f))
     for (const [point, lon] of [[alpha, 10.5], [beta, 11.5], [west, 13.5], [east, 14.5]]) {
@@ -388,7 +394,7 @@ describe('provincesForSnapshot', () => {
     const report = {
       year: 400, state: 'Test', active: 3, placed: 3, labels: 3, km: { sourced: 1000, approx: 234 }, domainKm2: 50000,
       emptyShare: 0.012, snapped: [], unplaced: [], seedOutside: [], empty: [], capped: [],
-      labelOutside: [{ id: 'own', on: 'other' }, { id: 'strip', on: null }],
+      labelOutside: [{ id: 'own', on: 'other' }, { id: 'strip', on: null }], noRoom: [],
     }
     expect(reportLine(report, 0.25)).toBe(
       '400 Test: 3 of 3 provinces placed; 3 names; lines 1,234 km (1,000 sourced, 234 approximate); 1.2 % of the area ' +
@@ -454,6 +460,69 @@ describe('provincesForSnapshot lines', () => {
   })
 })
 
+// The room of the names (design spec section 6.7): a name gets `fz`, the first zoom of 4 to 8 at which at most 5 % of
+// its text box lies on the land of another area of the snapshot; 99 when there is none. The box of ALPHA (4.095 em in
+// Cinzel capitals) on a strip of about 36,900 km2 (11.82 px at zoom 5) is 2.1 degrees wide at zoom 4, 1.21 at zoom 5,
+// 0.67 at zoom 6 and 0.37 at zoom 7.
+describe('provincesForSnapshot name room', () => {
+  // a strip 0.5 degrees wide (west to east) and 6 degrees long, all one province, its name at 10.245 degrees east
+  const strip = area('Test', 'Test', 10, 0, 10.5, 6)
+  const table = tableOf([province('alpha', { seeds: [[10.25, 3]] })])
+  const nameOf = (areas, t = table) => plabels(provincesForSnapshot({ table: t, year: 150, areas, ohm: new Map() }).features)[0]
+  // two areas of the same name and ruler, west and east of the strip
+  const sides = (name, ruler) => [area(name, ruler, 8, -2, 10, 8), area(name, ruler, 10.5, -2, 12.5, 8)]
+  const ptolemaicNames = buildEraStyle(ERA_DEFS.ptolemaic, { glyphs: 'http://x/{fontstack}/{range}.pbf', dataBase: 'http://x/data/' })
+    .layers.find((l) => l.id === 'historical-province-names')
+
+  it('a narrow strip between the land of two states has no name at zoom 5 and a name at zoom 7', () => {
+    const name = nameOf([strip, ...sides('West', 'West')])
+    // at zoom 6 a quarter of the box lies on the land on either side, at zoom 7 none
+    expect(name.properties.fz).toBe(7)
+    // the names layer of the era style shows it from zoom 7
+    const filter = featureFilter(ptolemaicNames.filter, 'layers[0].filter')
+    expect([5, 6, 7, 8].map((zoom) => filter.filter({ zoom }, { type: 1, properties: name.properties }))).toEqual([false, false, true, true])
+  })
+
+  it('the sea does not count: the same strip between the sea has room from zoom 4', () => {
+    expect(nameOf([strip]).properties.fz).toBe(4)
+  })
+
+  it('counts unclaimed land, a people and a client area that no seed opens as the land of another area', () => {
+    expect(nameOf([strip, ...sides(null, null)]).properties.fz).toBe(7)
+    expect(nameOf([strip, ...sides('Sarmatians', null)]).properties.fz).toBe(7)
+    // a client area: its ruler is the state, its name is not; no seed of an active province lies in it
+    expect(nameOf([strip, ...sides('Westia', 'Test')]).properties.fz).toBe(7)
+  })
+
+  it('takes the land of the state as its own where another area overlaps it', () => {
+    // 'Big' covers the strip and 0.2 degrees on each side: at zoom 6 the box runs over its land beside the strip, at
+    // zoom 7 it lies on the strip, which is the state's
+    expect(nameOf([strip, area('Big', 'Big', 9.8, -2, 10.7, 8)]).properties.fz).toBe(7)
+  })
+
+  it('sees the land of another area past the grid of the fill', () => {
+    // the area of the state is 1 x 3 degrees, 10 to 11 degrees east: the grid of the fill ends at 12 degrees east. The
+    // box of MAURETANIA (8.495 em) at zoom 4 is 4.4 degrees wide, at 10.495 degrees east: it runs 0.4 degrees over the
+    // land of 'Other' from 12.3 degrees east; at zoom 5 it is 2.5 degrees wide and has room
+    const own = area('Test', 'Test', 10, 10, 11, 13)
+    const t = tableOf([province('mauretania', { seeds: [[10.5, 11.5]] })])
+    expect(nameOf([own, area('Other', 'Other', 12.3, 5, 20, 18)], t).properties.fz).toBe(5)
+    expect(nameOf([own], t).properties.fz).toBe(4)
+  })
+
+  it('gives a name with no room up to zoom 8 the zoom 99, and the report lists it', () => {
+    // a strip 0.1 degrees wide: at zoom 8 the box of ALPHA is 0.18 degrees wide
+    const thin = [area('Test', 'Test', 10, 0, 10.1, 6), area('West', 'West', 8, -2, 10, 8), area('East', 'East', 10.1, -2, 12.1, 8)]
+    const t = tableOf([province('alpha', { seeds: [[10.05, 3]] })])
+    const { features, report } = provincesForSnapshot({ table: t, year: 150, areas: thin, ohm: new Map() })
+    expect(plabels(features)[0].properties.fz).toBe(99)
+    expect(report.noRoom).toEqual(['alpha'])
+    expect(reportLine(report, 0.1)).toMatch(/; no room for the name up to zoom 8: alpha$/)
+    // a name with room is not listed
+    expect(provincesForSnapshot({ table, year: 150, areas: [strip], ohm: new Map() }).report.noRoom).toEqual([])
+  })
+})
+
 // ---------------------------------------------------------------------------------------------------------------
 // buildHistoricalProvinces
 
@@ -497,15 +566,15 @@ function fakeFetch(boxes = { 101: [10, 10, 11, 12] }) {
   return { fetch, calls }
 }
 
-/** A data folder as the border build leaves it: snapshots with a border line, their index and their archives. */
-function makeData(years = YEARS) {
+/** A data folder as the border build leaves it: snapshots with a border line and `areas`, their index and their archives. */
+function makeData(years = YEARS, areas = AREAS) {
   const out = tempDir()
   const dir = join(out, 'borders')
   mkdirSync(dir)
   const border = { type: 'Feature', properties: { k: 'line', p: 3 }, geometry: { type: 'LineString', coordinates: [[10, 10], [12, 12]] } }
   for (const year of years) {
     writeFileSync(join(dir, `${year}.lines.json`), JSON.stringify({ type: 'FeatureCollection', features: [border] }))
-    writeFileSync(join(dir, `${year}.areas.json`), JSON.stringify({ type: 'FeatureCollection', features: AREAS }))
+    writeFileSync(join(dir, `${year}.areas.json`), JSON.stringify({ type: 'FeatureCollection', features: areas }))
   }
   writeFileSync(join(dir, 'index.json'), JSON.stringify(years.map((year) => ({ year, lines: `${year}.lines.json`, areas: `${year}.areas.json` }))))
   tileBorders(dir) // the border build tiles its snapshots
@@ -765,6 +834,16 @@ describe('buildHistoricalProvinces', () => {
     writeTable(data, BUILD_TABLE)
     await build(data)
     expect(logged()).toMatch(/no area of the state in the border data: none/)
+    expect(logged()).toMatch(/^ {2}names with no room up to zoom 8: none$/m)
+  })
+
+  it('names the names with no room up to zoom 8 in the snapshot line and in the summary', async () => {
+    // the area of the state is a strip 0.1 degrees wide between the land of another state: WEST has no room at any zoom
+    const data = makeData(YEARS, [area('Test', 'Test', 13, 10, 13.1, 16), area('Other', 'Other', 11, 8, 13, 18), area('Other', 'Other', 13.1, 8, 15, 18)])
+    writeTable(data, tableOf([province('west', { seeds: [[13.05, 13]], from: 80 })]))
+    await build(data)
+    expect(logged()).toMatch(/^100 Test: .*; no room for the name up to zoom 8: west$/m)
+    expect(logged()).toMatch(/^ {2}names with no room up to zoom 8: west \(100, 117\)$/m)
   })
 
   it('stops at a table that is not valid, before it writes anything', async () => {

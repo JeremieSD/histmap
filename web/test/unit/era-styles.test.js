@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
+import { featureFilter, validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { describe, expect, it } from 'vitest';
 import { rhumbLines } from '../../src/era-styles/blaeu.js';
 import { BORDER_LAYERS, EMPTY_TILES, OLD_WATER_NOW, YEAR, buildEraStyle } from '../../src/era-styles/build.js';
@@ -776,7 +776,8 @@ describe('historical province layers', () => {
       for (const l of [lines, dots, names]) expect(l, `${era} ${l?.id}`).toMatchObject({ source: 'borders-end', 'source-layer': 'lines' });
       expect(lines, era).toMatchObject({ type: 'line', minzoom: 3, filter: ['all', ['==', ['get', 'k'], 'pline'], ['!', ['has', 'a']]] });
       expect(dots, era).toMatchObject({ type: 'line', minzoom: 3, filter: ['all', ['==', ['get', 'k'], 'pline'], ['==', ['get', 'a'], 1]] });
-      expect(names, era).toMatchObject({ type: 'symbol', minzoom: 4, filter: ['all', ['==', ['get', 'k'], 'plabel'], PROVINCE_FROM] });
+      expect(names, era).toMatchObject({ type: 'symbol', minzoom: 4 });
+      expect(names.filter.slice(0, 2), era).toEqual(['all', ['==', ['get', 'k'], 'plabel']]);
       expect(names.layout['text-font'], era).toEqual([ERA_DEFS[era].provinces.font]);
       expect(validateStyleMin(s), era).toEqual([]);
     }
@@ -829,10 +830,31 @@ describe('historical province layers', () => {
     expect(names.paint).toEqual({
       'text-color': provinces.ink, 'text-halo-color': provinces.halo, 'text-halo-width': 1.5, 'text-halo-blur': 0.5,
     });
-    // The today era draws its provinces with the same size and show rule.
+    // The today era draws its provinces with the same size; its show rule is by area alone (PROVINCE_FROM).
     const today = layerOf(styleOf('today'), 'province-names');
     expect(names.layout['text-size']).toEqual(today.layout['text-size']);
-    expect(names.filter[2]).toEqual(today.filter);
+    expect(today.filter).toEqual(PROVINCE_FROM);
+  });
+
+  it.each(WITH)('%s: a name shows from its zoom fz (the first zoom with room for it); at zoom 4 only a large province', (era) => {
+    const [, , names] = threeOf(era);
+    // The layer starts at the first step of its filter, so a name with room at zoom 4 shows there.
+    expect(names.minzoom).toBeLessThanOrEqual(4);
+    const filter = featureFilter(names.filter, 'layers[0].filter');
+    const ZOOMS = [4, 4.5, 5, 6, 6.9, 7, 8, 12];
+    const shownAt = (properties, type = 1) => ZOOMS.filter((zoom) => filter.filter({ zoom }, { type, properties }));
+    const name = (fz, area) => ({ k: 'plabel', name: 'Asia', area, fz });
+    expect(shownAt(name(4, 40000))).toEqual(ZOOMS);
+    // the 40,000 km² rule of the today provinces holds at zoom 4
+    expect(shownAt(name(4, 39999))).toEqual([5, 6, 6.9, 7, 8, 12]);
+    expect(shownAt(name(5, 500000))).toEqual([5, 6, 6.9, 7, 8, 12]);
+    expect(shownAt(name(6, 500000))).toEqual([6, 6.9, 7, 8, 12]);
+    expect(shownAt(name(7, 3000))).toEqual([7, 8, 12]);
+    expect(shownAt(name(8, 3000))).toEqual([8, 12]);
+    // 99: no room up to zoom 8, so never (the tiles end at zoom 8 and are only scaled above it)
+    expect(shownAt(name(99, 500000))).toEqual([]);
+    // a province line is not a name
+    expect(shownAt({ k: 'pline', fz: 4, area: 500000 }, 2)).toEqual([]);
   });
 
   it('the other eras have none', () => {
