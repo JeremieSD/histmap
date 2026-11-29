@@ -1,0 +1,54 @@
+# Builds the web site (web/, with the sample data in web/public/sample/) and publishes it on GitHub Pages.
+# One-time setup: repository Settings > Pages > Source: "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+    paths: ['web/**', '.github/workflows/deploy.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a running deployment is not cancelled.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm test
+      # Optional repository variables (Settings > Secrets and variables > Actions > Variables) point the site at
+      # the full data set on a tile host (web/README.md, "Build for production"); without them it uses the sample.
+      - run: npm run build
+        env:
+          VITE_DATA_BASE: ${{ vars.VITE_DATA_BASE || './sample/' }}
+          VITE_BASEMAP_BASE: ${{ vars.VITE_BASEMAP_BASE || './sample/basemaps/' }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
