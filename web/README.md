@@ -31,6 +31,14 @@ VITE_DATA_BASE=https://<tiles-host>/ npm run build
 Upload `dist/` to the static host. The tile host must allow range requests and CORS
 (spec 2.3: methods GET/HEAD, headers `range` and `if-match`, exposed header `etag`).
 
+### GitHub Pages
+
+`.github/workflows/deploy.yml` runs the unit tests, builds the site and publishes `dist/` on GitHub Pages
+(`https://<owner>.github.io/histmap/`) on each push to `master` that changes `web/`, and on a manual run
+(Actions > Deploy to GitHub Pages > Run workflow). Set it up once: Settings > Pages > Source: "GitHub Actions".
+The site shows the sample data (`public/sample/`). For the full set, put it on a tile host and set the repository
+variables `VITE_DATA_BASE` and `VITE_BASEMAP_BASE` (Settings > Secrets and variables > Actions > Variables).
+
 MapLibre v6 starts its web worker from a separate file. Vite bundles that worker
 (`src/main.js` imports it with `?worker&url` and calls `setWorkerUrl`); do not remove this.
 MapLibre 6 uses one worker (Safari: up to 3), so the tiles of an era change are parsed one after another; the
