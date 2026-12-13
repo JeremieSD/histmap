@@ -45,6 +45,16 @@ The binary is `$CARGO_TARGET_DIR/release/builder`.
 
    Output: `<globe>.pmtiles` for each globe, `globes.json`, `groups.json`.
 
+4. Search database (seconds). Writes SQL files for SQLite or Cloudflare D1:
+
+   ```bash
+   $B db --items ~/histmap-data/items.parquet --out ~/histmap-data/db
+   ```
+
+   Output: `schema.sql`, `items-NNNN.sql` (INSERTs of 2,000 rows, 50,000 rows a file),
+   `fts-NNNN.sql` (one FTS statement for each 50,000 rows) and `report.json`.
+   Run the files in this order: schema, items, fts.
+
 ## Checks
 
 - `node scripts/verify-qids.mjs` (from Windows, in the repository root) checks the QIDs in

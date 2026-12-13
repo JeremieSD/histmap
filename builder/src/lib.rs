@@ -2,6 +2,7 @@
 
 pub mod classify;
 pub mod config;
+pub mod db;
 pub mod dates;
 pub mod entity;
 pub mod eras;
