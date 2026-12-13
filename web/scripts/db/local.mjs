@@ -4,12 +4,18 @@ import { readFileSync, readdirSync, statSync, rmSync, mkdirSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-/** Runs schema.sql, then items-*.sql, then fts-*.sql (name order), each file in one transaction. */
-export function loadSqlDir(db, dir) {
+/** The SQL files of a `builder db` directory in load order: schema.sql, items-*.sql, fts-*.sql (name order). */
+export function sqlFiles(dir) {
   const names = readdirSync(dir);
   const sorted = (re) => names.filter((n) => re.test(n)).sort();
   const files = [...sorted(/^schema\.sql$/), ...sorted(/^items-\d+\.sql$/), ...sorted(/^fts-\d+\.sql$/)];
   if (!files.includes('schema.sql')) throw new Error(`no schema.sql in ${dir}`);
+  return files;
+}
+
+/** Runs the files of sqlFiles(dir) in order, each file in one transaction. */
+export function loadSqlDir(db, dir) {
+  const files = sqlFiles(dir);
   for (const f of files) {
     db.exec('BEGIN');
     try {

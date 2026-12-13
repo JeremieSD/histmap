@@ -65,7 +65,8 @@ export async function onRequestGet({ request, env, params, waitUntil }) {
       if (hit) return hit.headers.get('Content-Range') ? new Response(hit.body, { status: 206, headers: hit.headers }) : hit;
     }
 
-    const opts = { onlyIf: { etagMatches: head.httpEtag } };
+    // onlyIf takes the unquoted etag; R2 refuses the quoted httpEtag (TypeError).
+    const opts = { onlyIf: { etagMatches: head.etag } };
     if (range) opts.range = { offset: range.start, length: range.end - range.start + 1 };
     const object = await env.DATA.get(key, opts);
     if (!object) return new Response('Not found', { status: 404 });

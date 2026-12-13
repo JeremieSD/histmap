@@ -1,0 +1,13 @@
+# Cloudflare Pages project for histmap. No account id here: `wrangler login` picks the account.
+name = "histmap"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-13"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "histmap"
+database_id = "local-placeholder"
+
+[[r2_buckets]]
+binding = "DATA"
+bucket_name = "histmap-data"

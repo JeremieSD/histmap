@@ -37,6 +37,29 @@ MapLibre 6 uses one worker (Safari: up to 3), so the tiles of an era change are 
 app sets half the logical processors, 1 to 4 (`src/workers.js`, `setWorkerCount`). On a 16-thread PC the era
 changes took about half the time with 4 workers (2026-10-25, `docs/perf/2026-10-25-workers-buffer.md`).
 
+## Search database (Cloudflare D1)
+
+Place search and item links can go through `/api` (Pages Functions in `functions/`, D1 database, R2 for the
+large PMTiles files). `wrangler.toml` holds the bindings (`DB`, `DATA`); it has no account id.
+
+```bash
+# 1. In WSL: the SQL files (git-ignored db-out/)
+wsl -e bash -lc 'export CARGO_TARGET_DIR=$HOME/.cache/histmap-target; cd /mnt/c/Users/Jerem/Projects/histmap/builder && cargo run --release -q -- db --items $HOME/histmap-data/items.parquet --out /mnt/c/Users/Jerem/Projects/histmap/web/db-out'
+npm run db:local -- --sql db-out --out db-out/histmap.sqlite   # optional: one SQLite file, sizes
+npm run db:d1:local -- --sql db-out   # 2. load into the local D1 (.wrangler/state, git-ignored)
+npm run db:reads                      # 3. rows read per search (scripts/db/queries.json); exit 1 above 300
+npm run dev:api -- --seed-r2          # 4. build (mode data, VITE_SEARCH_API=/api), local R2, http://localhost:5198
+```
+
+`--seed-r2` puts the large files into the local R2 bucket; it is necessary one time only (later: `npm run dev:api`,
+or `npm run dev:api -- --no-build` to use the `dist/` that is there).
+
+`dev:api` needs the full data in `public/data/`. In a git worktree you can make `public/data` a directory junction
+to the data of the main checkout (`New-Item -ItemType Junction -Path public\data -Target <main>\web\public\data`).
+**WARNING:** do not recursive-delete through the junction and do not delete files in it: they are the files of the
+main checkout. To remove the junction, remove only the link: `cmd /c rmdir public\data`. While the junction is
+there, each `vite build` copies the full data (about 1.9 GB) into `dist/`.
+
 ## Base maps and Earth style
 
 - `VITE_BASEMAP_BASE`: the URL of the directory with the planet base maps `<slug>.pmtiles`

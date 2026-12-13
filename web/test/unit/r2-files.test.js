@@ -11,7 +11,7 @@ function fakeBucket(files) {
   const calls = { get: [], head: [] };
   const meta = (key) => {
     const data = files[key];
-    return { key, size: data.length, httpEtag: ETAG, writeHttpMetadata(h) { h.set('Content-Type', 'application/octet-stream'); } };
+    return { key, size: data.length, etag: ETAG.replaceAll('"', ''), httpEtag: ETAG, writeHttpMetadata(h) { h.set('Content-Type', 'application/octet-stream'); } };
   };
   return {
     calls,
@@ -22,7 +22,9 @@ function fakeBucket(files) {
     async get(key, opts = {}) {
       calls.get.push([key, opts]);
       if (!(key in files)) return null;
-      if (opts.onlyIf?.etagMatches && opts.onlyIf.etagMatches !== ETAG) return meta(key);
+      // Like R2 (miniflare): a quoted ETag in onlyIf is a TypeError; the match is on the unquoted etag.
+      if (opts.onlyIf?.etagMatches?.startsWith('"')) throw new TypeError('Conditional ETag should not be wrapped in quotes');
+      if (opts.onlyIf?.etagMatches && opts.onlyIf.etagMatches !== meta(key).etag) return meta(key);
       const data = files[key];
       let offset = 0;
       let length = data.length;
@@ -197,11 +199,17 @@ describe('Cache API', () => {
 });
 
 describe('replaced object between head and get', () => {
+  it('get() has onlyIf with the unquoted etag', async () => {
+    const { res, env } = await call('earth.pmtiles', { Range: 'bytes=0-3' });
+    expect(res.status).toBe(206);
+    expect(env.DATA.calls.get[0][1].onlyIf).toEqual({ etagMatches: 'abc123' });
+  });
+
   it('retries once, then 412', async () => {
     const files = { 'earth.pmtiles': BYTES };
     const bucket = fakeBucket(files);
     const realGet = bucket.get;
-    bucket.get = async (k, o) => realGet(k, { ...o, onlyIf: { etagMatches: '"stale"' } });
+    bucket.get = async (k, o) => realGet(k, { ...o, onlyIf: { etagMatches: 'stale' } });
     const request = new Request('https://x.test/data/earth.pmtiles', { headers: { Range: 'bytes=0-3' } });
     const res = await onRequestGet({ request, env: { DATA: bucket }, params: { path: ['earth.pmtiles'] } });
     expect(res.status).toBe(412);
