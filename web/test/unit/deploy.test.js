@@ -156,6 +156,18 @@ describe('verifyRemote', () => {
     ]);
   });
 
+  it('a body whose cancel() fails does not fail the check', async () => {
+    const fetch = async (url) => {
+      const key = url.split('/data/')[1];
+      const res = new Response('x', { status: 206, headers: { 'Content-Range': `bytes 0-0/${sizes[key]}` } });
+      Object.defineProperty(res, 'body', { value: { cancel: () => Promise.reject(new TypeError('locked')) } });
+      return res;
+    };
+    const r = await verifyRemote('https://example.pages.dev', Object.keys(sizes), sizes, { fetch, log: () => {}, sleep: async () => {} });
+    expect(r.bad).toEqual([]);
+    expect(r.ok.sort()).toEqual(Object.keys(sizes).sort());
+  });
+
   it('200, a wrong total and a network error are each reported', async () => {
     const fetch = async (url) => {
       if (url.endsWith('a.pmtiles')) return new Response('whole', { status: 200 });
@@ -253,7 +265,7 @@ describe('verifyRemote', () => {
 });
 
 describe('main', () => {
-  const paths = () => ({ web: dir, dataDir: data, distDir: dist, outDir: out });
+  const paths = () => ({ web: dir, dataDir: data, distDir: dist, outDir: out, sleep: async () => {} });
 
   it('dry run (default and --dry-run): no child process, no network, nothing changed, 4 steps in order', async () => {
     for (const argv of [[], ['--dry-run'], ['--dry-run', '--yes']]) {
@@ -323,6 +335,8 @@ describe('main', () => {
     expect(text).toMatch(/histmap\.pages\.dev/);
     expect(text).toMatch(/Pages is already deployed; the site is live and these R2 files failed the check: .*earth\.pmtiles.*\(5 files\)\. Fix and run again now\./);
     expect(text).toMatch(/DATA \(R2\) or DB \(D1\) binding/);
+    expect(text).toMatch(/database_id.*bucket_name.*web\/wrangler\.toml/);
+    expect(text).not.toMatch(/Settings, Bindings/);
     expect(JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'))).toEqual({});
   });
 
@@ -345,6 +359,58 @@ describe('main', () => {
     expect(await main(['--yes'], { ...paths(), run, fetch: good, log })).toBe(0);
     expect(bulk).toEqual([[...R2].sort(), ['moon.pmtiles']]);
     expect(Object.keys(JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'))).sort()).toEqual([...R2].sort());
+  });
+
+  it('an all-fail run keeps the manifest entries of untouched keys; the next run uploads only the failed ones', async () => {
+    const bulk = [];
+    const run = (cmd, args) => {
+      if (cmd === 'git') return 'abc1234\n';
+      if (args.includes('bulk')) bulk.push(JSON.parse(readFileSync(args[args.indexOf('--filename') + 1], 'utf8')).map((e) => e.key));
+      return '';
+    };
+    const { log } = quiet();
+    const sizeNow = (k) => readFileSync(join(data, ...k.split('/'))).length;
+    const goodNow = (url) => {
+      const key = url.split('/data/')[1];
+      return new Response('x', { status: 206, headers: { 'Content-Range': `bytes 0-0/${sizeNow(key)}` } });
+    };
+    expect(await main(['--yes'], { ...paths(), run, fetch: goodNow, log })).toBe(0);
+    const first = JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'));
+    expect(Object.keys(first).sort()).toEqual([...R2].sort());
+
+    // Two files change; every check fails (say a missing binding).
+    const changed = ['earth.pmtiles', 'terrain/ne2.pmtiles'];
+    for (const f of changed) put(data, f, `new data ${f}`);
+    for (const f of R2) put(dist, `data/${f}`, `data ${f}`);
+    expect(await main(['--yes'], { ...paths(), run, fetch: async () => new Response('x', { status: 500 }), log })).toBe(1);
+    const second = JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'));
+    const untouched = R2.filter((k) => !changed.includes(k));
+    expect(Object.keys(second).sort()).toEqual([...untouched].sort());
+    for (const k of untouched) expect(second[k]).toEqual(first[k]);
+
+    for (const f of R2) put(dist, `data/${f}`, `data ${f}`);
+    expect(await main(['--yes'], { ...paths(), run, fetch: goodNow, log })).toBe(0);
+    expect(bulk).toEqual([[...R2].sort(), [...changed].sort(), [...changed].sort()]);
+    expect(Object.keys(JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'))).sort()).toEqual([...R2].sort());
+  });
+
+  it('waits 10 s after the Pages deploy before the first check', async () => {
+    const events = [];
+    const run = (cmd, args) => {
+      if (cmd === 'git') return 'abc1234\n';
+      if (args.includes('pages')) events.push('deploy');
+      return '';
+    };
+    const fetch = async (url) => {
+      events.push('fetch');
+      return good(url);
+    };
+    const sleep = async (ms) => events.push(`sleep ${ms}`);
+    const { lines, log } = quiet();
+    expect(await main(['--yes'], { ...paths(), run, fetch, log, sleep })).toBe(0);
+    expect(events.slice(0, 3)).toEqual(['deploy', 'sleep 10000', 'fetch']);
+    expect(events.filter((e) => e.startsWith('sleep'))).toEqual(['sleep 10000']);
+    expect(lines.join('\n')).toMatch(/waiting 10 s/);
   });
 
   it('pages deploy fails after the upload: exit 1, no manifest, says the files are not verified', async () => {

@@ -31,6 +31,8 @@ export const BULK_CONCURRENCY = 8;
 // verifyRemote: each request stops after 30 s; network errors, time-outs, 404 and 5xx are tried 3 times.
 export const VERIFY_TIMEOUT_MS = 30_000;
 export const VERIFY_BACKOFF_MS = [1000, 3000];
+// After `pages deploy`, the new deployment can take a few seconds to answer: wait before the first check.
+export const VERIFY_START_DELAY_MS = 10_000;
 
 const toPosix = (p) => p.split('\\').join('/');
 
@@ -155,7 +157,8 @@ function readManifest(outDir) {
 
 /** Step 3. Uploads the changed R2 files with one `wrangler r2 bulk put --remote`. */
 export async function uploadChanged(dataDir, keys, { dryRun, run, outDir, log, wrangler }) {
-  const plan = await r2Plan(dataDir, keys, readManifest(outDir));
+  const previous = readManifest(outDir);
+  const plan = { ...(await r2Plan(dataDir, keys, previous)), previous };
   checkR2Sizes(plan.current);
   const bytes = plan.changed.reduce((s, k) => s + plan.current[k].size, 0);
   log(`R2: ${keys.length} files; ${plan.changed.length} new or changed (${bytes} bytes) since the last verified upload`);
@@ -202,7 +205,11 @@ export async function verifyRemote(siteUrl, keys, sizes, {
       const what = e?.name === 'TimeoutError' || e?.name === 'AbortError' ? `time-out (${timeoutMs} ms)` : 'request failed';
       return { retry: true, reason: `${what}: ${e?.message}` };
     }
-    await res.body?.cancel();
+    try {
+      await res.body?.cancel();
+    } catch {
+      // the body is not needed; a failed cancel does not change the answer
+    }
     if (res.status === 404 || res.status >= 500) return { retry: true, reason: `status ${res.status} (expected 206)` };
     if (res.status !== 206) return { reason: `status ${res.status} (expected 206)` };
     const range = res.headers.get('Content-Range');
@@ -258,8 +265,30 @@ export function runCommand(cmd, args, { cwd = WEB, env = process.env, capture = 
   return r.stdout ?? '';
 }
 
+const realSleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * The manifest after a check: the old entries of keys not uploaded in this run and unchanged locally (same size
+ * and MD5), plus the keys uploaded in this run that passed. An uploaded key that failed gets no entry, so the next
+ * run uploads it again; keys gone from the data are dropped.
+ */
+export function nextManifest(previous, plan, okKeys) {
+  const uploaded = new Set(plan.changed);
+  const passed = new Set(okKeys);
+  const out = {};
+  for (const [k, cur] of Object.entries(plan.current)) {
+    const old = previous[k];
+    if (!uploaded.has(k)) {
+      if (old && old.size === cur.size && old.md5 === cur.md5) out[k] = old;
+    } else if (passed.has(k)) {
+      out[k] = cur;
+    }
+  }
+  return out;
+}
+
 export async function main(argv, {
-  run = runCommand, fetch = globalThis.fetch, log = console.log, sleep,
+  run = runCommand, fetch = globalThis.fetch, log = console.log, sleep = realSleep,
   web = WEB, dataDir = join(web, 'public', 'data'), distDir = join(web, 'dist'), outDir = join(web, 'deploy-out'),
 } = {}) {
   let o;
@@ -316,26 +345,28 @@ export async function main(argv, {
 
     log('== verifyRemote');
     if (dryRun) {
-      log(`would GET ${o.site}/data/<key> with Range: bytes=0-0 for ${keys.length} keys (expect 206 and the local size)`);
+      log(`would wait ${VERIFY_START_DELAY_MS / 1000} s, then GET ${o.site}/data/<key> with Range: bytes=0-0 for ${keys.length} keys (expect 206 and the local size)`);
       log(`summary: R2 ${keys.length} keys / ${r2Bytes} bytes; static ${limits.files} files / ${limits.bytes} bytes; `
         + `largest static ${limits.largest?.path} (${limits.largest?.size} bytes); _routes.json ${limits.rules} rules`);
       log('DRY RUN done: nothing was changed.');
       return 0;
     }
+    log(`waiting ${VERIFY_START_DELAY_MS / 1000} s for the new deployment`);
+    await sleep(VERIFY_START_DELAY_MS);
     const check = await verifyRemote(o.site, keys, Object.fromEntries(keys.map((k) => [k, plan.current[k].size])),
-      { fetch, log, ...(sleep ? { sleep } : {}) });
-    // The manifest holds only the keys that passed the check: the next run uploads the failed ones again.
-    const manifest = Object.fromEntries(check.ok.map((k) => [k, plan.current[k]]));
+      { fetch, log, sleep });
+    const manifest = nextManifest(plan.previous, plan, check.ok);
     mkdirSync(outDir, { recursive: true });
     writeFileSync(join(outDir, 'r2-manifest.json'), JSON.stringify(manifest, null, 1) + '\n');
-    log(`wrote ${toPosix(join(outDir, 'r2-manifest.json'))} (${check.ok.length} verified keys)`);
+    log(`wrote ${toPosix(join(outDir, 'r2-manifest.json'))} (${Object.keys(manifest).length} keys)`);
     if (check.bad.length) {
       const first = check.bad.slice(0, 20).map((b) => b.key).join(', ');
       log(`Pages is already deployed; the site is live and these R2 files failed the check: ${first}`
         + `${check.bad.length > 20 ? ', ...' : ''} (${check.bad.length} files). Fix and run again now.`);
       if (check.bad.length === keys.length) {
         log('Hint: on a first deploy, a 404 or 500 on every file usually means that the DATA (R2) or DB (D1) binding '
-          + 'is not set in the Pages project settings (Settings, Bindings).');
+          + 'is wrong: check database_id and bucket_name in web/wrangler.toml (with pages_build_output_dir, '
+          + 'wrangler.toml is the source of the bindings; the dashboard cannot edit them), then run again.');
       }
       return 1;
     }
