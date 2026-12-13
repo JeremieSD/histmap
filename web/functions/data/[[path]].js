@@ -1,7 +1,6 @@
-// GET /data/<large file> : serves the big PMTiles files from R2 with HTTP range support.
-import { LARGE_FILES } from '../_lib/large-files.js';
-
-export { LARGE_FILES };
+// GET /data/<key>.pmtiles : serves every PMTiles file from R2 with HTTP range support (Pages static assets
+// answer a Range request with 200 and the whole file). _routes.json sends only these paths here.
+import { isR2Key } from '../_lib/r2-keys.js';
 
 const RANGE_RE = /^bytes=(\d*)-(\d*)$/;
 
@@ -33,8 +32,8 @@ function parseRange(header, size) {
 
 export async function onRequestGet({ request, env, params, waitUntil }) {
   const segments = Array.isArray(params.path) ? params.path : [params.path];
+  if (!isR2Key(segments)) return new Response('Not found', { status: 404 });
   const key = segments.join('/');
-  if (!LARGE_FILES.includes(key)) return new Response('Not found', { status: 404 });
 
   const rangeHeader = request.headers.get('Range');
   const ifRange = request.headers.get('If-Range');

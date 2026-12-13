@@ -1,7 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
 import { onRequestGet } from '../../functions/data/[[path]].js';
-import { LARGE_FILES } from '../../functions/_lib/large-files.js';
+import { isR2Key } from '../../functions/_lib/r2-keys.js';
 
 const BYTES = new Uint8Array(1000).map((_, i) => i % 251);
 let ETAG = '"abc123"';
@@ -132,17 +131,38 @@ describe('R2 range server', () => {
     expect(res.status).toBe(206);
   });
 
-  it('unknown paths and traversal: 404', async () => {
-    for (const path of ['other.pmtiles', 'basemaps/earth.pmtiles', '../x', 'basemaps/../earth.pmtiles', 'earth.pmtiles/extra']) {
-      const env = { DATA: fakeBucket({ 'earth.pmtiles': BYTES }) };
-      const request = new Request('https://x.test/data/x');
-      const res = await onRequestGet({ request, env, params: { path: path.split('/') } });
-      expect(res.status).toBe(404);
-      expect(env.DATA.calls.get).toEqual([]);
+  it('allowlist: any .pmtiles key of safe segments goes to R2', async () => {
+    for (const key of ['-109.lines.pmtiles', 'borders/tiles/-109.lines.pmtiles', 'borders/tiles/2024.areas.pmtiles',
+      'basemaps/moon.pmtiles', 'terrain/ne2.pmtiles', 'mars.pmtiles', 'a/b/c/d.pmtiles']) {
+      expect(isR2Key(key.split('/'))).toBe(true);
+      const { res } = await call(key, { Range: 'bytes=0-15' }, { [key]: BYTES });
+      expect(res.status).toBe(206);
+      expect(await bytes(res)).toEqual(BYTES.slice(0, 16));
     }
   });
 
-  it('listed file missing from the bucket: 404', async () => {
+  it('allowlist: other keys get 404 before R2 is read', async () => {
+    const bad = ['../x.pmtiles', 'a/./b.pmtiles', 'a/../b.pmtiles', 'x.json', 'borders/index.json', 'a/b/c/d/e.pmtiles',
+      'earth.pmtiles/extra', 'a//b.pmtiles', '', 'a b.pmtiles', 'a%2Fb.pmtiles', 'é.pmtiles', 'x.pmtiles.json', 'a\\b.pmtiles'];
+    for (const key of bad) {
+      expect(isR2Key(key.split('/'))).toBe(false);
+      const env = { DATA: fakeBucket({ [key]: BYTES }) };
+      const request = new Request('https://x.test/data/x');
+      const res = await onRequestGet({ request, env, params: { path: key.split('/') } });
+      expect(res.status).toBe(404);
+      expect(env.DATA.calls.head).toEqual([]);
+      expect(env.DATA.calls.get).toEqual([]);
+    }
+    expect(isR2Key(['a/b.pmtiles'])).toBe(false);
+    expect(isR2Key(undefined)).toBe(false);
+  });
+
+  it('allowed key missing from the bucket: 404', async () => {
+    const { res } = await call('borders/tiles/1.lines.pmtiles', { Range: 'bytes=0-15' });
+    expect(res.status).toBe(404);
+  });
+
+  it('earth.pmtiles missing from the bucket: 404', async () => {
     const { res } = await call('earth.pmtiles', {}, {});
     expect(res.status).toBe(404);
   });
@@ -214,27 +234,5 @@ describe('replaced object between head and get', () => {
     const res = await onRequestGet({ request, env: { DATA: bucket }, params: { path: ['earth.pmtiles'] } });
     expect(res.status).toBe(412);
     expect(bucket.calls.head.length).toBe(2);
-  });
-});
-
-describe('_routes.json', () => {
-  it('matches LARGE_FILES plus /api/*', () => {
-    const routes = JSON.parse(readFileSync(new URL('../../public/_routes.json', import.meta.url), 'utf8'));
-    expect(routes).toEqual({
-      version: 1,
-      include: ['/api/*', ...LARGE_FILES.map((f) => '/data/' + f)],
-      exclude: [],
-    });
-  });
-
-  it('LARGE_FILES is the six known files', () => {
-    expect(LARGE_FILES).toEqual([
-      'earth.pmtiles',
-      'basemaps/mercury.pmtiles',
-      'basemaps/moon.pmtiles',
-      'basemaps/venus.pmtiles',
-      'basemaps/ganymede.pmtiles',
-      'basemaps/europa.pmtiles',
-    ]);
   });
 });

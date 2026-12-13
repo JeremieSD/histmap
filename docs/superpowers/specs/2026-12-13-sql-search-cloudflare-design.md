@@ -166,16 +166,23 @@ answer); the index is not made smaller for this reason.
 ### 7.6 Hosting
 
 - Pages project for `web/dist` (Vite build) plus `web/functions`.
-- Data files at or below 25 MiB: in the Pages deploy (free static requests). Files above 25 MiB (`earth.pmtiles` and
-  5 basemaps): in R2. The user has no domain on Cloudflare (answer 2026-12-13), and `r2.dev` is for development
-  only, so a Pages Function with an R2 binding serves these files at the same paths (`/data/earth.pmtiles`, …), with
-  HTTP range requests (206, `Content-Range`, `Accept-Ranges`, `ETag`, `If-Range`) and the Cache API in front. The app
-  URLs do not change. Risk: each range request is a Function request; the free plan has 100,000 a day. The Workers
-  paid plan (10 million a month included) removes this risk; the user accepts that plan if the database is above
-  500 MB (answer 2026-12-13), and the deploy notes tell the user to take it also if the request count gets near the
-  free limit.
+- All `.pmtiles` files (globes, basemaps, `terrain/ne2.pmtiles`, the 528 border archives in `borders/tiles/`): in R2.
+  The other data files (JSON, fonts, …) stay in the Pages deploy (free static requests). Why all `.pmtiles` files and
+  not only the files above 25 MiB: Pages answers a Range request for a static asset with 200 and the whole file, never
+  206 (Cloudflare docs: Pages "serving pages" and Workers static-assets limits), and the app reads every `.pmtiles`
+  file with range requests (ruling R7). The user has no domain on Cloudflare (answer 2026-12-13), and `r2.dev` is for
+  development only, so a Pages Function with an R2 binding (`functions/data/[[path]].js`) serves these files at the
+  same paths (`/data/earth.pmtiles`, `/data/borders/tiles/<year>.lines.pmtiles`, …), with HTTP range requests (206,
+  `Content-Range`, `Accept-Ranges`, `ETag`, `If-Range`) and the Cache API in front. The Function serves only keys
+  `<seg>(/<seg>)*.pmtiles` (at most 4 segments of `[A-Za-z0-9_.-]`, no `.` or `..`). `_routes.json` sends `/api/*`,
+  `/data/basemaps/*`, `/data/terrain/*`, `/data/borders/tiles/*` and one rule for each root `data/*.pmtiles` file to
+  the Functions (Pages limit: 100 rules); `scripts/deploy/routes.mjs` makes it from the data folder, and the deploy
+  writes it again into `dist/` before each deploy. The app URLs do not change. Risk: each range request is a Function
+  request; the free plan has 100,000 a day. The Workers paid plan (10 million a month included) removes this risk; the
+  user accepts that plan if the database is above 500 MB (answer 2026-12-13), and the deploy notes tell the user to
+  take it also if the request count gets near the free limit.
 - A deploy script (`npm run deploy` in `web/`): build, check that no file in the Pages output is above 25 MiB,
-  upload large files to R2 only when changed, `wrangler pages deploy`. Nothing in the repo holds an account id or a
+  upload the `.pmtiles` files to R2 only when changed and remove them from `dist/`, `wrangler pages deploy`. Nothing in the repo holds an account id or a
   token; `wrangler` reads the user's login.
 - Each publish step to Cloudflare is done only after the user says so (push/publish rule). The plan includes the
   real steps (create D1, load, create R2 bucket, upload, deploy) as tasks that wait for the user's word, and starts
@@ -195,7 +202,7 @@ answer); the index is not made smaller for this reason.
 ## 8. Answers from the user (2026-12-13)
 
 1. Open work on `proof-optimal-thinning`: commit it, then merge it to `main`; this work starts from there.
-2. No domain on Cloudflare: the six large files go through a Pages Function (7.6).
+2. No domain on Cloudflare: the R2 files go through a Pages Function (7.6; since ruling R7: all `.pmtiles` files).
 3. If the database is above the free 500 MB: take the Workers paid plan (5 USD a month), not a smaller index.
 
 ## 9. Left to the builder
