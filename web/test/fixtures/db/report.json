@@ -1,5 +1,5 @@
 {
-  "items": 65,
+  "items": 68,
   "files": [
     "schema.sql",
     "items-0001.sql",
@@ -8,7 +8,7 @@
     "fts-9999.sql"
   ],
   "by_globe": {
-    "earth": 45,
+    "earth": 48,
     "mars": 10,
     "moon": 10
   }

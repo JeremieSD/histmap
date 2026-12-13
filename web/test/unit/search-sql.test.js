@@ -41,6 +41,19 @@ describe('ftsMatch', () => {
     expect(m).toMatch(/^("[\p{L}\p{N}]+" ?)*"[\p{L}\p{N}]+"\*$/u);
     expect(() => raw.prepare('SELECT rowid FROM items_fts WHERE items_fts MATCH ?').all(m)).not.toThrow();
   });
+  it('keeps Greek and Cyrillic marks (NFC terms) and ORs the folded terms when they differ', () => {
+    expect(ftsMatch('Καθεδρικός')).toBe('("καθεδρικός"*) OR ("καθεδρικος"*)');
+    expect(ftsMatch('Национальный парк')).toBe('("национальный" "парк"*) OR ("национальныи" "парк"*)');
+    expect(ftsMatch('Москва')).toBe('"москва"*');
+  });
+  it('lets no FTS syntax through with marks', () => {
+    const q = 'й" OR ё NEAR(ό) -\u0301 *:^ (x';
+    const m = ftsMatch(q);
+    const group = '("[\\p{L}\\p{N}\\p{M}]+" ?)*"[\\p{L}\\p{N}\\p{M}]+"\\*';
+    expect(m).toMatch(new RegExp(`^\\(${group}\\) OR \\(${group}\\)$`, 'u'));
+    expect(() => raw.prepare('SELECT rowid FROM items_fts WHERE items_fts MATCH ?').all(m)).not.toThrow();
+    expect(() => raw.prepare(SEARCH_SQL).all(searchMatch(q, 'earth'), 'earth', 5)).not.toThrow();
+  });
 });
 
 describe('searchItems', () => {
@@ -48,6 +61,18 @@ describe('searchItems', () => {
     expect(await names('моск')).toContain('Москва');
     expect(await names('chateau d')).toContain("Château d'If");
     expect(await names('osa')).toContain('Ōsaka');
+  });
+  it('finds Greek and Cyrillic names whose marks FTS5 does not fold', async () => {
+    expect(await names('Καθεδρικός')).toContain('Καθεδρικός Ναός Αγίας Τριάδος');
+    expect(await names('Национальный')).toContain('Национальный парк');
+    expect(await names('национальный па')).toContain('Национальный парк');
+  });
+  it('keeps the folded match (no regression): ё finds е, Latin accents fold both ways', async () => {
+    expect(await names('королёв')).toContain('Королев');
+    expect(await names('Château')).toContain("Château d'If");
+    expect(await names('chateau')).toContain("Château d'If");
+    expect(await names('Ōsaka')).toContain('Ōsaka');
+    expect(await names('osaka')).toContain('Ōsaka');
   });
   it('puts the exact name before a more important prefix match', async () => {
     const r = await names('gold');
