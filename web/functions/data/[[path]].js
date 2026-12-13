@@ -10,7 +10,6 @@ const baseHeaders = (object) => {
   h.set('ETag', object.httpEtag);
   h.set('Accept-Ranges', 'bytes');
   h.set('Cache-Control', 'public, max-age=86400');
-  h.set('Access-Control-Allow-Origin', '*');
   return h;
 };
 
@@ -30,7 +29,22 @@ function parseRange(header, size) {
   return { start, end: Math.min(end, size - 1) };
 }
 
-export async function onRequestGet({ request, env, params, waitUntil }) {
+// A failure of R2 or the Cache API: 500 with a short body, never a stack trace.
+const storageError = () =>
+  new Response(JSON.stringify({ error: 'storage error' }), {
+    status: 500,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
+  });
+
+export async function onRequestGet(context) {
+  try {
+    return await serve(context);
+  } catch {
+    return storageError();
+  }
+}
+
+async function serve({ request, env, params, waitUntil }) {
   const segments = Array.isArray(params.path) ? params.path : [params.path];
   if (!isR2Key(segments)) return new Response('Not found', { status: 404 });
   const key = segments.join('/');
@@ -49,7 +63,7 @@ export async function onRequestGet({ request, env, params, waitUntil }) {
     let range = rangeHeader ? parseRange(rangeHeader, size) : null;
     if (range && ifRange && ifRange !== head.httpEtag) range = null;
     if (range === 'unsatisfiable') {
-      const h = new Headers({ 'Content-Range': `bytes */${size}`, 'Access-Control-Allow-Origin': '*' });
+      const h = new Headers({ 'Content-Range': `bytes */${size}` });
       return new Response(null, { status: 416, headers: h });
     }
 
@@ -88,5 +102,5 @@ export async function onRequestGet({ request, env, params, waitUntil }) {
     }
     return response;
   }
-  return new Response('Precondition failed', { status: 412, headers: { 'Access-Control-Allow-Origin': '*' } });
+  return new Response('Precondition failed', { status: 412 });
 }

@@ -57,7 +57,7 @@ describe('R2 range server', () => {
     expect(res.headers.get('Content-Length')).toBe('1000');
     expect(res.headers.get('ETag')).toBe(ETAG);
     expect(res.headers.get('Cache-Control')).toBe('public, max-age=86400');
-    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBeNull(); // same-origin app: no CORS header
     expect(await bytes(res)).toEqual(BYTES);
   });
 
@@ -68,7 +68,7 @@ describe('R2 range server', () => {
     expect(res.headers.get('Content-Length')).toBe('16');
     expect(res.headers.get('Accept-Ranges')).toBe('bytes');
     expect(res.headers.get('ETag')).toBe(ETAG);
-    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBeNull(); // same-origin app: no CORS header
     expect(await bytes(res)).toEqual(BYTES.slice(0, 16));
   });
 
@@ -105,6 +105,7 @@ describe('R2 range server', () => {
       const { res, env } = await call('earth.pmtiles', { Range: range });
       expect(res.status).toBe(416);
       expect(res.headers.get('Content-Range')).toBe('bytes */1000');
+      expect(res.headers.get('Access-Control-Allow-Origin')).toBeNull();
       expect(env.DATA.calls.get).toEqual([]);
     }
   });
@@ -233,6 +234,29 @@ describe('replaced object between head and get', () => {
     const request = new Request('https://x.test/data/earth.pmtiles', { headers: { Range: 'bytes=0-3' } });
     const res = await onRequestGet({ request, env: { DATA: bucket }, params: { path: ['earth.pmtiles'] } });
     expect(res.status).toBe(412);
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBeNull();
     expect(bucket.calls.head.length).toBe(2);
   });
+});
+
+describe('R2 errors', () => {
+  const failing = (where) => {
+    const bucket = fakeBucket({ 'earth.pmtiles': BYTES });
+    bucket[where] = async () => {
+      throw new Error('R2 internal: secret stack detail');
+    };
+    return bucket;
+  };
+  for (const where of ['head', 'get']) {
+    it(`a throw in ${where}() gives 500 with a short JSON body and no stack`, async () => {
+      const request = new Request('https://x.test/data/earth.pmtiles', { headers: { Range: 'bytes=0-3' } });
+      const res = await onRequestGet({ request, env: { DATA: failing(where) }, params: { path: ['earth.pmtiles'] } });
+      expect(res.status).toBe(500);
+      expect(res.headers.get('Content-Type')).toMatch(/^application\/json/);
+      expect(res.headers.get('Cache-Control')).toBe('no-store');
+      const text = await res.text();
+      expect(JSON.parse(text)).toEqual({ error: 'storage error' });
+      expect(text).not.toMatch(/secret|stack|at /);
+    });
+  }
 });
