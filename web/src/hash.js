@@ -55,10 +55,15 @@ export function parseHash(hash, defaults, knownGlobes, groupCount) {
   const u = p.get('u');
   if (u === '0' || u === '1') s.undated = u === '1';
   if (p.get('f') === '1') s.future = true;
+
+  // The item in the info panel (a Wikidata number: "Q42" or "42").
+  const item = /^Q?(\d{1,12})$/.exec(p.get('item') ?? '');
+  if (item && Number(item[1]) > 0) s.item = Number(item[1]);
   return s;
 }
 
 export function formatHash(s) {
   return `#globe=${s.globe}&lat=${s.lat.toFixed(4)}&lon=${s.lon.toFixed(4)}&z=${s.z.toFixed(2)}`
-    + `&y=${s.from},${s.to}&g=${s.groups.join(',')}&u=${s.undated ? 1 : 0}${s.future ? '&f=1' : ''}`;
+    + `&y=${s.from},${s.to}&g=${s.groups.join(',')}&u=${s.undated ? 1 : 0}${s.future ? '&f=1' : ''}`
+    + `${Number.isInteger(s.item) ? `&item=Q${s.item}` : ''}`;
 }

@@ -91,3 +91,86 @@ test('planetary globe uses low-zoom labels, shows undated recovery hint, and res
   await expect(page.locator('#from-label')).toHaveText('501 BCE');
   await expect(page.locator('#to-label')).toHaveText('117 CE');
 });
+
+// Runs only in the "search-api" project: a build with VITE_SEARCH_API=/api (playwright.config.js). No real
+// server: /api/* is stubbed.
+test.describe('search API @api', () => {
+  const ROW = (qid, name, extra = {}) => ({ qid, name, title: name, lat: 10, lon: 20, s: null, e: null, g: 0, i: 5, ...extra });
+  const searchesOf = (page) => {
+    const seen = [];
+    page.on('request', (req) => {
+      if (req.url().includes('/api/search')) seen.push(new URL(req.url()));
+    });
+    return seen;
+  };
+
+  test('an API item of the Moon globe shows in the results', async ({ page }) => {
+    const seen = searchesOf(page);
+    await page.route('**/api/search**', (r) => r.fulfill({ json: [ROW(990001, 'Zzyzx Crater')] }));
+    await open(page, '#globe=moon');
+    await page.keyboard.press('/');
+    await page.locator('#search-input').fill('Zzyzx');
+    await expect(page.locator('#search-results .search-item', { hasText: 'Zzyzx Crater' })).toBeVisible();
+    expect(seen.at(-1).searchParams.get('globe')).toBe('moon');
+    expect(seen.at(-1).searchParams.get('q')).toBe('Zzyzx');
+    expect(seen.at(-1).searchParams.get('limit')).toBe('25');
+    expect(await page.evaluate(() => performance.getEntriesByType('resource').some((e) => e.name.includes('search.json')))).toBe(false);
+  });
+
+  test('a late answer for an old query does not show', async ({ page }) => {
+    await page.route('**/api/search**', async (r) => {
+      const q = new URL(r.request().url()).searchParams.get('q');
+      if (q === 'Zzyx') {
+        await new Promise((res) => setTimeout(res, 800));
+        await r.fulfill({ json: [ROW(990002, 'Zzyx Old')] }).catch(() => {});
+      } else {
+        await r.fulfill({ json: [ROW(990003, 'Zzyxw New')] });
+      }
+    });
+    await open(page, '#globe=moon');
+    await page.keyboard.press('/');
+    await page.locator('#search-input').fill('Zzyx');
+    await page.locator('#search-input').fill('Zzyxw');
+    await expect(page.locator('#search-results .search-item', { hasText: 'Zzyxw New' })).toBeVisible();
+    await page.waitForTimeout(1200);
+    await expect(page.locator('#search-results .search-item', { hasText: 'Zzyx Old' })).toHaveCount(0);
+    await expect(page.locator('#search-results .search-item', { hasText: 'Zzyxw New' })).toBeVisible();
+  });
+
+  test('an API error keeps the local results and shows no message', async ({ page }) => {
+    await page.route('**/api/search**', (r) => r.fulfill({ status: 500, json: { error: 'internal' } }));
+    await open(page);
+    await page.keyboard.press('/');
+    const answered = page.waitForResponse((res) => res.url().includes('/api/search'));
+    await page.locator('#search-input').fill('Zzyzx');
+    expect((await answered).status()).toBe(500);
+    // The local result (here: no local match) stays; no API item and no message.
+    await expect(page.locator('#search-results .search-empty')).toHaveText('No matching places');
+    await page.waitForTimeout(300);
+    await expect(page.locator('#search-results .search-item')).toHaveCount(0);
+    await expect(page.locator('#search-results .search-empty')).toBeVisible();
+    await expect(page.locator('#message')).toBeHidden();
+  });
+
+  test('#item= opens the panel of the item (on its globe) and closing removes it from the hash', async ({ page }) => {
+    await page.route('**/api/item/**', (r) => r.fulfill({ json: { ...ROW(990004, 'Stub Place'), globe: 'moon' } }));
+    await open(page, '#item=Q990004');
+    await expect(page.locator('#info')).toBeVisible();
+    await expect(page.locator('#info-heading')).toHaveText('Stub Place');
+    await expect.poll(() => page.evaluate(() => location.hash)).toContain('globe=moon');
+    await expect.poll(() => page.evaluate(() => location.hash)).toContain('&item=Q990004');
+    await page.locator('#info-close').click();
+    await expect(page.locator('#info')).toBeHidden();
+    await expect.poll(() => page.evaluate(() => location.hash)).not.toContain('item=');
+  });
+
+  test('#item= with an unknown QID opens nothing and shows no message', async ({ page }) => {
+    await page.route('**/api/item/**', (r) => r.fulfill({ status: 404, json: { error: 'not found' } }));
+    const answered = page.waitForResponse((res) => res.url().includes('/api/item/'));
+    await open(page, '#item=Q1');
+    await answered;
+    await page.waitForTimeout(300);
+    await expect(page.locator('#info')).toBeHidden();
+    await expect(page.locator('#message')).toBeHidden();
+  });
+});

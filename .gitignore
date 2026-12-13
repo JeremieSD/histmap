@@ -8,6 +8,7 @@ node_modules/
 *.work/
 web/dist/
 web/dist-atlas/
+web/dist-api/
 web/test-results/
 web/playwright-report/
 web/public/data/

@@ -23,9 +23,18 @@ export default defineConfig({
       reuseExistingServer: false,
       timeout: 120_000,
     },
+    {
+      // Search through the API (mode "api": .env.api); the tests stub /api/* (search-api tests in improvements.spec.js).
+      command: 'npm run build -- --mode api --outDir dist-api && npx vite preview --outDir dist-api --port 4175 --strictPort',
+      url: 'http://localhost:4175',
+      env: { VITE_EARTH_STYLE: 'none' },
+      reuseExistingServer: false,
+      timeout: 120_000,
+    },
   ],
   projects: [
-    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /era\.spec\.js/ },
+    { name: 'chromium', use: { ...devices['Desktop Chrome'] }, testIgnore: /era\.spec\.js/, grepInvert: /@api/ },
     { name: 'atlas-eras', use: { ...devices['Desktop Chrome'], baseURL: 'http://localhost:4174' }, testMatch: /era\.spec\.js/ },
+    { name: 'search-api', use: { ...devices['Desktop Chrome'], baseURL: 'http://localhost:4175' }, testMatch: /improvements\.spec\.js/, grep: /@api/ },
   ],
 });
