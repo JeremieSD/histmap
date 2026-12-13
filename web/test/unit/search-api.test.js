@@ -99,7 +99,30 @@ describe('createSearchApi().item', () => {
     const api = createSearchApi({ base: '/api', fetchFn });
     expect(await api.item('Qx')).toBeNull();
     expect(fetchFn).not.toHaveBeenCalled();
-    const slow = createSearchApi({ base: '/api', fetchFn: hanging(), timeoutMs: 20 });
+    const slow = createSearchApi({ base: '/api', fetchFn: hanging(), itemTimeoutMs: 20 });
     expect(await slow.item(42)).toBeNull();
+  });
+
+  it('waits 5000 ms by default (search waits 1500 ms)', async () => {
+    vi.useFakeTimers();
+    try {
+      const fetchFn = hanging();
+      const api = createSearchApi({ base: '/api', fetchFn });
+      const item = api.item(42);
+      const search = api.search('tyc', 'moon');
+      const [itemSignal, searchSignal] = fetchFn.mock.calls.map((c) => c[1].signal);
+      await vi.advanceTimersByTimeAsync(1499);
+      expect(searchSignal.aborted).toBe(false);
+      await vi.advanceTimersByTimeAsync(1);
+      expect(searchSignal.aborted).toBe(true);
+      expect(await search).toBeNull();
+      await vi.advanceTimersByTimeAsync(4999 - 1500);
+      expect(itemSignal.aborted).toBe(false);
+      await vi.advanceTimersByTimeAsync(1);
+      expect(itemSignal.aborted).toBe(true);
+      expect(await item).toBeNull();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
