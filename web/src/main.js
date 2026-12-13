@@ -134,6 +134,7 @@ async function start() {
   }
   const globes = mergeGlobes(entries, document.baseURI, GLOBE_CONFIG);
   const state = parseHash(location.hash, defaultState(groups.length), globes.map((g) => g.slug), groups.length);
+  if (!SEARCH_API) delete state.item; // item links (#item=) need the search API
   // The archive headers of the first style (the markers, and an era raster) load while the map is made:
   // the style waits for them, and on a slow network each is a round trip (composeStyle uses these loads).
   {
@@ -996,8 +997,11 @@ async function start() {
   });
   markPreset(state.from, state.to);
   bindPanelToggle();
+  // With SEARCH_API: search through the API, and item links (#item=). Without it: search.json, no item links.
+  const searchApi = SEARCH_API ? createSearchApi({ base: SEARCH_API, version: DATA_VERSION }) : null;
   // The item link (#item=) is in the hash only while the panel of a searched or linked item is open.
   const setItemLink = (qid) => {
+    if (!searchApi) return;
     const next = Number.isInteger(qid) && qid > 0 ? qid : undefined;
     if (state.item === next) return;
     state.item = next;
@@ -1072,7 +1076,6 @@ async function start() {
   let searchCtrl = { refresh: () => {} };
   // With SEARCH_API, search.json is not loaded: the API answers for each query on every globe. Its rows are the
   // index for that query (and globe) only; until they come (or when the API fails) the local results show.
-  const searchApi = SEARCH_API ? createSearchApi({ base: SEARCH_API, version: DATA_VERSION }) : null;
   let apiAsked = null; // { query, globe } of the last API call
   let apiIndex = { query: null, globe: null, rows: [] };
   let latestQuery = null;
@@ -1085,7 +1088,7 @@ async function start() {
       if (tuples === null || latestQuery !== query || currentGlobe().slug !== globe) return;
       apiIndex = { query, globe, rows: parseSearchIndex(tuples) };
       searchCtrl.refresh();
-    });
+    }).catch(() => {}); // a bad answer keeps the local results
     return [];
   };
   const loadSearchIndex = () => (searchIndexPromise ??= getJson('search.json').then((json) => {
@@ -1127,7 +1130,8 @@ async function start() {
       if (map.getSource(SOURCE_ID)) {
         try {
           for (const f of map.querySourceFeatures(SOURCE_ID, { sourceLayer: 'items' })) {
-            features.push({ ...f, _groupName: groupNameOf(f.properties?.g) });
+            // why: geometry is a getter of MapLibre's feature class, so a spread copy has none
+            features.push({ ...f, geometry: f.geometry, _groupName: groupNameOf(f.properties?.g) });
           }
         } catch {
           // source may still be loading
@@ -1315,6 +1319,7 @@ async function start() {
   // React to manual hash edits or browser history navigation.
   window.addEventListener('hashchange', () => {
     const next = parseHash(location.hash, defaultState(groups.length), globes.map((g) => g.slug), groups.length);
+    if (!searchApi) delete next.item;
     stopPlay();
     lastWheel = null;
     closeWheel();
@@ -1360,10 +1365,7 @@ async function start() {
     }
   }
   await showGlobe(state.globe);
-  if (state.item !== undefined) {
-    if (searchApi) openLinkedItem(state.item);
-    else setItemLink(undefined); // without the API there is no way to find the item
-  }
+  if (state.item !== undefined) openLinkedItem(state.item);
 }
 
 start();

@@ -55,6 +55,52 @@ test('search loads global index, flies to match, adjusts range, and opens info p
   }
 });
 
+/** The label and QID of a loaded marker (the "items" source) with a name of 3+ letters. */
+const markerOf = (page) => page.evaluate(() => window.histmap.map.querySourceFeatures('items', { sourceLayer: 'items' })
+  .map((f) => ({ label: f.properties.label, qid: f.properties.qid }))
+  .find((m) => typeof m.label === 'string' && m.label.length >= 3));
+
+test('search finds a loaded marker by its name (no search index on the Moon)', async ({ page }) => {
+  await open(page, '#globe=moon');
+  const marker = await markerOf(page);
+  expect(marker).toBeTruthy();
+  await page.keyboard.press('/');
+  await page.locator('#search-input').fill(marker.label);
+  await expect(page.locator('#search-results .search-item').first()).toContainText(marker.label);
+});
+
+test('a marker and its search index row give one result', async ({ page }) => {
+  await open(page);
+  const both = await page.evaluate(async () => {
+    const rows = await (await fetch('./sample/search.json')).json();
+    const names = new Map(rows.map((r) => [r[0], r[1]]));
+    return window.histmap.map.querySourceFeatures('items', { sourceLayer: 'items' })
+      .map((f) => ({ qid: f.properties.qid, label: f.properties.label }))
+      .find((m) => names.get(Number(m.qid)) === m.label && m.label.length >= 3);
+  });
+  expect(both).toBeTruthy();
+  await page.keyboard.press('/');
+  await page.locator('#search-input').fill(both.label);
+  await expect(page.locator('#search-results .search-item').first()).toBeVisible();
+  await expect(page.locator('#search-results .search-item > span:first-child', { hasText: new RegExp(`^${both.label}$`) })).toHaveCount(1);
+});
+
+test('without the search API, no item= goes into the hash, and an item= edit changes nothing', async ({ page }) => {
+  await open(page, '#y=1900,2026&item=Q1');
+  await page.keyboard.press('/');
+  const name = await page.evaluate(async () => (await (await fetch('./sample/search.json')).json())[0][1]);
+  await page.locator('#search-input').fill(name);
+  await page.locator('#search-results .search-item').first().click();
+  await expect(page.locator('#info')).toBeVisible();
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(() => location.hash)).not.toContain('item=');
+  await page.locator('#share-link').click();
+  expect(await page.evaluate(() => location.href)).not.toContain('item=');
+  await page.evaluate(() => { location.hash = `${location.hash}&item=Q5`; });
+  await page.waitForTimeout(300);
+  await expect(page.locator('#info')).toBeVisible();
+});
+
 test('inline year edit, era keyboard shortcuts, and copy link work', async ({ page }) => {
   await open(page, '#y=1000,1800');
   await page.locator('#from-label').click();
@@ -149,6 +195,20 @@ test.describe('search API @api', () => {
     await page.waitForTimeout(300);
     await expect(page.locator('#search-results .search-item')).toHaveCount(0);
     await expect(page.locator('#search-results .search-empty')).toBeVisible();
+    await expect(page.locator('#message')).toBeHidden();
+  });
+
+  test('an API error keeps a local marker match', async ({ page }) => {
+    await page.route('**/api/search**', (r) => r.fulfill({ status: 500, json: { error: 'internal' } }));
+    await open(page, '#globe=moon');
+    const marker = await markerOf(page);
+    expect(marker).toBeTruthy();
+    await page.keyboard.press('/');
+    const answered = page.waitForResponse((res) => res.url().includes('/api/search'));
+    await page.locator('#search-input').fill(marker.label);
+    expect((await answered).status()).toBe(500);
+    await page.waitForTimeout(300);
+    await expect(page.locator('#search-results .search-item').first()).toContainText(marker.label);
     await expect(page.locator('#message')).toBeHidden();
   });
 
