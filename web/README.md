@@ -48,10 +48,15 @@ and the whole file, and the app reads PMTiles files with range requests. The oth
 # 1. In WSL: the SQL files (git-ignored db-out/)
 wsl -e bash -lc 'export CARGO_TARGET_DIR=$HOME/.cache/histmap-target; cd /mnt/c/Users/Jerem/Projects/histmap/builder && cargo run --release -q -- db --items $HOME/histmap-data/items.parquet --out /mnt/c/Users/Jerem/Projects/histmap/web/db-out'
 npm run db:local -- --sql db-out --out db-out/histmap.sqlite   # optional: one SQLite file, sizes
-npm run db:d1:local -- --sql db-out   # 2. load into the local D1 (.wrangler/state, git-ignored)
+npm run db:d1:local -- --sql db-out   # 2. load into the local D1 (.wrangler/state, git-ignored); prints rows written
 npm run db:reads                      # 3. rows read per search (scripts/db/queries.json); exit 1 above 300
 npm run dev:api -- --seed-r2          # 4. build (mode data, VITE_SEARCH_API=/api), local R2, http://localhost:5198
 ```
+
+The local D1 data is kept for each `database_id` of `wrangler.toml`. After you change `database_id` (for example from
+`local-placeholder` to the id of the real database), run `npm run db:d1:local -- --sql db-out` again: until then the
+local D1 is empty. `db:d1:local` prints the rows written for one full load (5,694,802 on 2026-12-13); the D1 free plan
+permits 100,000 rows written a day, so the remote load needs the Workers Paid plan (see `docs/deploy/cloudflare.md`).
 
 `--seed-r2` puts every `.pmtiles` file of `public/data` (578 files, one `wrangler r2 bulk put`) into the local R2
 bucket; it is necessary one time only, and again after the data changes (later: `npm run dev:api`, or
@@ -72,8 +77,8 @@ npm run deploy             # dry run (the default): prints each step and command
 npm run deploy -- --yes    # build, upload changed R2 files, pages deploy, check each R2 file through the site
 ```
 
-The one-time steps (login, D1, bucket, Pages project), the D1 load, the steps of the script and the free-plan
-limits are in `docs/deploy/cloudflare.md`. The script removes the `.pmtiles` files only from `dist/data/` (never
+The one-time steps (Workers Paid plan, login, D1, bucket, Pages project), the D1 load, the steps of the script and
+the plan limits are in `docs/deploy/cloudflare.md`. The script removes the `.pmtiles` files only from `dist/data/` (never
 through a link or junction), and keeps the last verified upload in the git-ignored `deploy-out/r2-manifest.json`.
 
 ## Base maps and Earth style

@@ -71,13 +71,19 @@ its data goes into SQL so that the panel does not depend on a loaded tile.
   or through `r2.dev` (rate-limited, for development only). Range requests work.
 - Cloudflare D1: SQLite with FTS5. Free plan: 500 MB for each database, 5 GB in total, 5 million rows read each day.
   Workers paid plan (5 USD a month): 10 GB for each database, 25 billion rows read each month.
+- D1 rows written: Workers Free plan 100,000 a day (enforced since 2026-09-01); Workers Paid plan 50 million a month
+  included. One full load writes 5,694,802 rows (measured locally with `npm run db:d1:local`, 1,423,699 items: items
+  + 2 indexes = 4,271,097, FTS 1,423,699; the FTS5 shadow-table writes are not in the local count, so remote can be
+  about 7.2 million). `schema.sql` drops the tables, so every data update reloads all rows. So the Workers Paid plan
+  (5 USD a month) is REQUIRED before the first remote D1 load; the free plan cannot load the database.
 - Pages Functions are Workers: free plan 100,000 requests a day.
 - No `wrangler` on the PC now; it comes as a dev dependency of `web/`. Login (`wrangler login`) is the user's action.
 
 ## 6. Approaches considered
 
 - **A. Pages + R2 + D1 with two API calls (chosen by the user).** One call for each search, all items, fast. Cost:
-  D1 free plan if the database is below 500 MB, else 5 USD a month (or a smaller index).
+  Workers Paid plan, 5 USD a month (one full D1 load writes about 5.7 million rows; the free plan permits 100,000
+  rows written a day; see section 5).
 - **B. One SQLite file on R2, read by the browser with range requests (sql.js-httpvfs or similar).** No server, no
   D1 limits, free; but 3 to 6 requests one after the other for each search (0.3 to 1 s), a 1 MB WASM engine, and
   libraries with little maintenance.
