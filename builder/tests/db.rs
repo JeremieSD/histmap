@@ -245,3 +245,55 @@ fn db_missing_group_is_error() {
     });
     assert!(r.is_err());
 }
+
+#[test]
+fn db_statements_stay_under_byte_cap() {
+    let long = "L".repeat(1000);
+    let items: Vec<Item> =
+        (1..=300).map(|q| item(q, &format!("{long}{q}"), &format!("{long}{q}"), 1000 - q as u16, None, None, 2)).collect();
+    let (_d, out, report) = build(&items, 2000);
+    let mut stmts = 0;
+    for f in report.files.iter().filter(|f| f.starts_with("items-")) {
+        for st in statements(&std::fs::read_to_string(out.join(f)).unwrap()) {
+            assert!(st.len() < 100_000, "{} bytes", st.len());
+            stmts += 1;
+        }
+    }
+    assert!(stmts >= 3, "byte cap did not split: {stmts}");
+    assert_eq!(all_rows(&out, &report).len(), 300);
+}
+
+fn many(n: u32) -> Vec<Item> {
+    (1..=n).map(|q| item(q, "X", "X", 1, None, None, 2)).collect()
+}
+
+#[test]
+fn db_split_at_exactly_50000() {
+    let (_d, out, report) = build(&many(50_000), 2000);
+    assert_eq!(report.files, vec!["schema.sql", "items-0001.sql", "fts-0001.sql"]);
+    let fts = std::fs::read_to_string(out.join("fts-0001.sql")).unwrap();
+    assert!(fts.contains("BETWEEN 1 AND 50000;"), "{fts}");
+}
+
+#[test]
+fn db_split_at_50001() {
+    let (_d, out, report) = build(&many(50_001), 2000);
+    assert_eq!(
+        report.files,
+        vec!["schema.sql", "items-0001.sql", "items-0002.sql", "fts-0001.sql", "fts-0002.sql"]
+    );
+    let rows = parse_rows(&statements(&std::fs::read_to_string(out.join("items-0002.sql")).unwrap())[0]);
+    assert_eq!(rows.len(), 1);
+    assert_eq!(rows[0][0], V::Int(50_001));
+    let fts = std::fs::read_to_string(out.join("fts-0002.sql")).unwrap();
+    assert!(fts.contains("BETWEEN 50001 AND 50001;"), "{fts}");
+}
+
+#[test]
+fn db_empty_input_writes_schema_and_report_only() {
+    let (_d, out, report) = build(&[], 2000);
+    assert_eq!(report.items, 0);
+    assert_eq!(report.files, vec!["schema.sql"]);
+    assert!(out.join("report.json").exists());
+    assert!(!out.join("items-0001.sql").exists());
+}

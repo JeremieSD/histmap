@@ -15,6 +15,8 @@ use crate::store;
 
 /// Rows that one `items-NNNN.sql` or one FTS statement holds at most.
 pub const FILE_ROWS: usize = 50_000;
+/// A statement stays below this size (D1 allows 100,000 bytes for each statement).
+pub const STMT_BYTES: usize = 90_000;
 
 const SCHEMA: &str = "\
 DROP TABLE IF EXISTS items_fts;
@@ -122,16 +124,28 @@ pub fn run(o: &DbOptions) -> Result<DbReport> {
     let mut slugs: BTreeMap<u32, String> = BTreeMap::new();
     for (n, file_items) in items.chunks(FILE_ROWS).enumerate() {
         let mut text = String::new();
-        for (m, chunk) in file_items.chunks(o.batch).enumerate() {
-            text.push_str("INSERT INTO items VALUES\n");
-            for (k, it) in chunk.iter().enumerate() {
-                let rid = n * FILE_ROWS + m * o.batch + k + 1;
-                let slug = slugs.entry(it.globe).or_insert_with(|| globes.slug_and_name(it.globe).0);
-                *by_globe.entry(slug.clone()).or_default() += 1;
-                text.push_str(if k == 0 { " " } else { "," });
-                text.push_str(&row_sql(rid, slug, it)?);
-                text.push('\n');
+        let (mut in_stmt, mut stmt_bytes) = (0usize, 0usize);
+        for (k, it) in file_items.iter().enumerate() {
+            let rid = n * FILE_ROWS + k + 1;
+            let slug = slugs.entry(it.globe).or_insert_with(|| globes.slug_and_name(it.globe).0);
+            *by_globe.entry(slug.clone()).or_default() += 1;
+            let row = row_sql(rid, slug, it)?;
+            // Close the statement at the row cap, or before it would pass the byte cap.
+            if in_stmt > 0 && (in_stmt == o.batch || stmt_bytes + row.len() + 4 > STMT_BYTES) {
+                text.push_str(";\n");
+                in_stmt = 0;
             }
+            if in_stmt == 0 {
+                text.push_str("INSERT INTO items VALUES\n");
+                stmt_bytes = "INSERT INTO items VALUES\n;\n".len();
+            }
+            text.push_str(if in_stmt == 0 { " " } else { "," });
+            text.push_str(&row);
+            text.push('\n');
+            stmt_bytes += row.len() + 2;
+            in_stmt += 1;
+        }
+        if in_stmt > 0 {
             text.push_str(";\n");
         }
         let name = format!("items-{:04}.sql", n + 1);
