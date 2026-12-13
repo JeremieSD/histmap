@@ -9,7 +9,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createReadStream, existsSync, lstatSync, mkdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { dirname, join, relative, resolve } from 'node:path';
+import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { R2_FILES, listFiles } from './r2-files.mjs';
 import { MAX_RULES, routesFor, writeRoutes } from './routes.mjs';
@@ -27,13 +27,17 @@ export const PROJECT = 'histmap';
 export const BRANCH = 'main';
 export const DEFAULT_SITE = 'https://histmap.pages.dev';
 export const VERIFY_CONCURRENCY = 8;
+export const BULK_CONCURRENCY = 8;
+// verifyRemote: each request stops after 30 s; network errors, time-outs, 404 and 5xx are tried 3 times.
+export const VERIFY_TIMEOUT_MS = 30_000;
+export const VERIFY_BACKOFF_MS = [1000, 3000];
 
 const toPosix = (p) => p.split('\\').join('/');
 
 /** Throws if `path` or a folder between `root` and `path` is a symbolic link or junction. */
 function assertNoLink(root, path) {
   const rel = relative(root, path);
-  if (rel.startsWith('..')) throw new Error(`refusing: ${path} is not under ${root}`);
+  if (rel === '..' || rel.startsWith(`..${sep}`) || isAbsolute(rel)) throw new Error(`refusing: ${path} is not under ${root}`);
   let cur = root;
   for (const seg of ['', ...rel.split(/[\\/]/).filter(Boolean)]) {
     cur = seg ? join(cur, seg) : cur;
@@ -43,7 +47,9 @@ function assertNoLink(root, path) {
     } catch {
       return; // not there: nothing to delete through it
     }
-    if (st.isSymbolicLink()) throw new Error(`refusing to delete: a link (symlink or junction) at ${cur}`);
+    if (st.isSymbolicLink()) {
+      throw new Error(`refusing to delete: a link (symlink or junction) at ${cur}. Remove the link in dist/data (only the link), then build again.`);
+    }
   }
 }
 
@@ -155,12 +161,12 @@ export async function uploadChanged(dataDir, keys, { dryRun, run, outDir, log, w
   log(`R2: ${keys.length} files; ${plan.changed.length} new or changed (${bytes} bytes) since the last verified upload`);
   if (plan.gone.length) log(`R2: ${plan.gone.length} keys of the last upload are not in the data (left in the bucket): ${plan.gone.join(', ')}`);
   const list = join(outDir, 'r2-upload.json');
-  const args = ['r2', 'bulk', 'put', BUCKET, '--remote', '--filename', list, '--force', '--concurrency', String(VERIFY_CONCURRENCY)];
+  const args = ['r2', 'bulk', 'put', BUCKET, '--remote', '--filename', list, '--force', '--concurrency', String(BULK_CONCURRENCY)];
   if (!plan.changed.length) {
     log('R2: nothing to upload');
     return plan;
   }
-  log(`$ npx wrangler ${args.map((a) => (a === list ? toPosix(relative(WEB, list) || list) : a)).join(' ')}`);
+  log(`$ ${wrangler.show(args)}`);
   if (dryRun) return plan;
   mkdirSync(outDir, { recursive: true });
   writeFileSync(list, JSON.stringify(plan.changed.map((key) => ({ key, file: join(dataDir, ...key.split('/')) }))));
@@ -171,40 +177,62 @@ export async function uploadChanged(dataDir, keys, { dryRun, run, outDir, log, w
 /** Step 4. Direct upload of dist/ (and functions/) to the Pages project, production branch. */
 export function deployPages({ dryRun, log, wrangler }) {
   const args = ['pages', 'deploy', 'dist', '--project-name', PROJECT, '--branch', BRANCH];
-  log(`$ npx wrangler ${args.join(' ')}`);
+  log(`$ ${wrangler.show(args)}`);
   if (!dryRun) wrangler(args);
 }
 
 /**
  * Step 5 (--yes only). GET <site>/data/<key> with Range bytes=0-0 for every key: 206 and a Content-Range total
  * equal to the local size. bulk put does not report each file, so this is the upload check.
+ * Network errors, time-outs (30 s), 404 and 5xx are tried again (3 tries, 1 s and 3 s between); a 200 or another
+ * status, or a wrong total, fails at once. Returns { ok: keys that passed, bad: [{ key, reason }] }.
  */
-export async function verifyRemote(siteUrl, keys, sizes, { fetch = globalThis.fetch, concurrency = VERIFY_CONCURRENCY, log = console.log } = {}) {
+export async function verifyRemote(siteUrl, keys, sizes, {
+  fetch = globalThis.fetch, concurrency = VERIFY_CONCURRENCY, log = console.log,
+  timeoutMs = VERIFY_TIMEOUT_MS, backoffMs = VERIFY_BACKOFF_MS, sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
+} = {}) {
   const base = siteUrl.replace(/\/+$/, '');
   const bad = [];
+  const ok = [];
+  async function checkOnce(key) {
+    let res;
+    try {
+      res = await fetch(`${base}/data/${key}`, { headers: { Range: 'bytes=0-0' }, signal: AbortSignal.timeout(timeoutMs) });
+    } catch (e) {
+      const what = e?.name === 'TimeoutError' || e?.name === 'AbortError' ? `time-out (${timeoutMs} ms)` : 'request failed';
+      return { retry: true, reason: `${what}: ${e?.message}` };
+    }
+    await res.body?.cancel();
+    if (res.status === 404 || res.status >= 500) return { retry: true, reason: `status ${res.status} (expected 206)` };
+    if (res.status !== 206) return { reason: `status ${res.status} (expected 206)` };
+    const range = res.headers.get('Content-Range');
+    const m = /^bytes \d+-\d+\/(\d+)$/.exec(range ?? '');
+    if (!m) return { reason: `no Content-Range total (${range})` };
+    if (Number(m[1]) !== sizes[key]) return { reason: `Content-Range total ${m[1]}, local size ${sizes[key]}` };
+    return null;
+  }
   let next = 0;
   async function worker() {
     while (next < keys.length) {
       const i = next++;
       const key = keys[i];
-      try {
-        const res = await fetch(`${base}/data/${key}`, { headers: { Range: 'bytes=0-0' } });
-        await res.body?.cancel();
-        const m = /^bytes \d+-\d+\/(\d+)$/.exec(res.headers.get('Content-Range') ?? '');
-        if (res.status !== 206) bad.push({ i, key, reason: `status ${res.status} (expected 206)` });
-        else if (!m) bad.push({ i, key, reason: `no Content-Range total (${res.headers.get('Content-Range')})` });
-        else if (Number(m[1]) !== sizes[key]) bad.push({ i, key, reason: `Content-Range total ${m[1]}, local size ${sizes[key]}` });
-      } catch (e) {
-        bad.push({ i, key, reason: `request failed: ${e.message}` });
+      let fail;
+      for (let t = 0; ; t++) {
+        fail = await checkOnce(key);
+        if (!fail?.retry || t >= backoffMs.length) break;
+        await sleep(backoffMs[t]);
       }
+      if (fail) bad.push({ i, key, reason: fail.retry ? `${fail.reason}, after ${backoffMs.length + 1} tries` : fail.reason });
+      else ok.push({ i, key });
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, keys.length) }, worker));
   bad.sort((a, b) => a.i - b.i);
-  log(`remote check ${base}: ${keys.length - bad.length} of ${keys.length} R2 files OK`);
+  ok.sort((a, b) => a.i - b.i);
+  log(`remote check ${base}: ${ok.length} of ${keys.length} R2 files OK`);
   for (const b of bad.slice(0, 50)) log(`  BAD ${b.key}: ${b.reason}`);
   if (bad.length > 50) log(`  ... and ${bad.length - 50} more`);
-  return { bad: bad.map(({ key, reason }) => ({ key, reason })) };
+  return { ok: ok.map((o) => o.key), bad: bad.map(({ key, reason }) => ({ key, reason })) };
 }
 
 export function parseArgs(argv) {
@@ -231,7 +259,7 @@ export function runCommand(cmd, args, { cwd = WEB, env = process.env, capture = 
 }
 
 export async function main(argv, {
-  run = runCommand, fetch = globalThis.fetch, log = console.log,
+  run = runCommand, fetch = globalThis.fetch, log = console.log, sleep,
   web = WEB, dataDir = join(web, 'public', 'data'), distDir = join(web, 'dist'), outDir = join(web, 'deploy-out'),
 } = {}) {
   let o;
@@ -245,6 +273,10 @@ export async function main(argv, {
   const { dryRun } = o;
   const wranglerJs = join(dirname(require.resolve('wrangler/package.json')), 'bin', 'wrangler.js');
   const wrangler = (args) => run(process.execPath, [wranglerJs, ...args], { cwd: web, env: { ...process.env, WRANGLER_SEND_METRICS: 'false' } });
+  // The command as it runs (cwd web/), with paths relative to web/ where possible.
+  wrangler.show = (args) => ['node', toPosix(relative(web, wranglerJs)), ...args]
+    .map((a) => (isAbsolute(a) && !relative(web, a).startsWith('..') ? toPosix(relative(web, a)) : a)).join(' ');
+  let stage = 'before upload';
   try {
     if (dryRun) log('DRY RUN: no command runs, no file changes, no network. Add --yes to deploy.');
     if (!existsSync(join(dataDir, 'basemaps'))) throw new Error(`missing ${dataDir}/basemaps (the full data set is not in public/data)`);
@@ -276,9 +308,11 @@ export async function main(argv, {
 
     log('== uploadChanged');
     const plan = await uploadChanged(dataDir, keys, { dryRun, run, outDir, log, wrangler });
+    if (!dryRun && plan.changed.length) stage = 'uploaded';
 
     log('== deployPages');
     deployPages({ dryRun, log, wrangler });
+    stage = 'deployed';
 
     log('== verifyRemote');
     if (dryRun) {
@@ -288,17 +322,31 @@ export async function main(argv, {
       log('DRY RUN done: nothing was changed.');
       return 0;
     }
-    const check = await verifyRemote(o.site, keys, Object.fromEntries(keys.map((k) => [k, plan.current[k].size])), { fetch, log });
+    const check = await verifyRemote(o.site, keys, Object.fromEntries(keys.map((k) => [k, plan.current[k].size])),
+      { fetch, log, ...(sleep ? { sleep } : {}) });
+    // The manifest holds only the keys that passed the check: the next run uploads the failed ones again.
+    const manifest = Object.fromEntries(check.ok.map((k) => [k, plan.current[k]]));
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(join(outDir, 'r2-manifest.json'), JSON.stringify(manifest, null, 1) + '\n');
+    log(`wrote ${toPosix(join(outDir, 'r2-manifest.json'))} (${check.ok.length} verified keys)`);
     if (check.bad.length) {
-      log(`remote check failed for ${check.bad.length} files; the R2 manifest is not updated, so the next deploy uploads them again`);
+      const first = check.bad.slice(0, 20).map((b) => b.key).join(', ');
+      log(`Pages is already deployed; the site is live and these R2 files failed the check: ${first}`
+        + `${check.bad.length > 20 ? ', ...' : ''} (${check.bad.length} files). Fix and run again now.`);
+      if (check.bad.length === keys.length) {
+        log('Hint: on a first deploy, a 404 or 500 on every file usually means that the DATA (R2) or DB (D1) binding '
+          + 'is not set in the Pages project settings (Settings, Bindings).');
+      }
       return 1;
     }
-    mkdirSync(outDir, { recursive: true });
-    writeFileSync(join(outDir, 'r2-manifest.json'), JSON.stringify(plan.current, null, 1) + '\n');
-    log(`deployed; wrote ${toPosix(join(outDir, 'r2-manifest.json'))}`);
+    log('deployed; every R2 file passed the check');
     return 0;
   } catch (e) {
     log(`deploy stopped: ${e.message}`);
+    if (stage === 'uploaded') {
+      log('The R2 upload ran, but Pages was not deployed, so the files are not verified: the manifest is not written. '
+        + 'The next run uploads them again.');
+    }
     return 1;
   }
 }

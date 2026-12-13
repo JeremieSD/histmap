@@ -69,7 +69,7 @@ describe('splitLarge', () => {
     put(real, 'tiles/-109.lines.pmtiles');
     rmSync(join(dist, 'data', 'borders', 'tiles'), { recursive: true });
     symlinkSync(join(real, 'tiles'), join(dist, 'data', 'borders', 'tiles'), 'junction');
-    expect(() => splitLarge(dist, data, { log: () => {} })).toThrow(/link.*borders/);
+    expect(() => splitLarge(dist, data, { log: () => {} })).toThrow(/link.*borders.*Remove the link in dist\/data.*build again/);
     expect(existsSync(join(real, 'tiles', '-109.lines.pmtiles'))).toBe(true);
     expect(existsSync(join(dist, 'data', 'earth.pmtiles'))).toBe(true);
 
@@ -163,11 +163,76 @@ describe('verifyRemote', () => {
       throw new Error('offline');
     };
     const r = await verifyRemote('https://x.pages.dev', [...Object.keys(sizes), 'd.pmtiles'],
-      { ...sizes, 'd.pmtiles': 1 }, { fetch, log: () => {} });
+      { ...sizes, 'd.pmtiles': 1 }, { fetch, log: () => {}, sleep: async () => {} });
     expect(r.bad.map((b) => b.key)).toEqual(['a.pmtiles', 'b/c.pmtiles', 'd.pmtiles']);
     expect(r.bad[0].reason).toMatch(/200/);
     expect(r.bad[1].reason).toMatch(/19.*20/);
-    expect(r.bad[2].reason).toMatch(/offline/);
+    expect(r.bad[2].reason).toMatch(/offline.*after 3 tries/);
+    expect(r.ok).toEqual([]);
+  });
+
+  const fast = { log: () => {}, sleep: async () => {} };
+  const ok206 = () => new Response('x', { status: 206, headers: { 'Content-Range': 'bytes 0-0/10' } });
+
+  it('a network error twice, then 206: passes after 3 tries with 1 s and 3 s waits; a time-out signal is sent', async () => {
+    let n = 0;
+    const waits = [];
+    const fetch = async (url, init) => {
+      expect(init.signal).toBeInstanceOf(AbortSignal);
+      if (++n <= 2) throw new TypeError('fetch failed');
+      return ok206();
+    };
+    const r = await verifyRemote('https://x.pages.dev', ['a.pmtiles'], { 'a.pmtiles': 10 },
+      { fetch, log: () => {}, sleep: async (ms) => waits.push(ms) });
+    expect(r).toEqual({ ok: ['a.pmtiles'], bad: [] });
+    expect(n).toBe(3);
+    expect(waits).toEqual([1000, 3000]);
+  });
+
+  it('always 503: fails after 3 tries; 404 is also tried again', async () => {
+    for (const status of [503, 404]) {
+      let n = 0;
+      const fetch = async () => {
+        n++;
+        return new Response('', { status });
+      };
+      const r = await verifyRemote('https://x.pages.dev', ['a.pmtiles'], { 'a.pmtiles': 10 }, { fetch, ...fast });
+      expect(n).toBe(3);
+      expect(r.ok).toEqual([]);
+      expect(r.bad[0].reason).toMatch(new RegExp(`status ${status}.*after 3 tries`));
+    }
+  });
+
+  it('a time-out (AbortError) is tried again and reported as a time-out', async () => {
+    let n = 0;
+    const fetch = async () => {
+      n++;
+      throw new DOMException('The operation was aborted due to timeout', 'TimeoutError');
+    };
+    const r = await verifyRemote('https://x.pages.dev', ['a.pmtiles'], { 'a.pmtiles': 10 }, { fetch, ...fast });
+    expect(n).toBe(3);
+    expect(r.bad[0].reason).toMatch(/time-out.*after 3 tries/);
+    let m = 0;
+    const abort = async () => {
+      if (++m === 1) throw new DOMException('aborted', 'AbortError');
+      return ok206();
+    };
+    expect((await verifyRemote('https://x.pages.dev', ['a.pmtiles'], { 'a.pmtiles': 10 }, { fetch: abort, ...fast })).ok)
+      .toEqual(['a.pmtiles']);
+  });
+
+  it('200 and a wrong total fail at once, with no second try', async () => {
+    for (const res of [() => new Response('whole', { status: 200 }),
+      () => new Response('x', { status: 206, headers: { 'Content-Range': 'bytes 0-0/9' } })]) {
+      let n = 0;
+      const fetch = async () => {
+        n++;
+        return res();
+      };
+      const r = await verifyRemote('https://x.pages.dev', ['a.pmtiles'], { 'a.pmtiles': 10 }, { fetch, ...fast });
+      expect(n).toBe(1);
+      expect(r.bad.length).toBe(1);
+    }
   });
 
   it('never more than 8 requests at once', async () => {
@@ -200,8 +265,8 @@ describe('main', () => {
       expect(at.every((i) => i >= 0)).toBe(true);
       expect([...at].sort((a, b) => a - b)).toEqual(at);
       expect(text).toMatch(/vite.* build --mode data/);
-      expect(text).toMatch(/r2 bulk put histmap-data --remote/);
-      expect(text).toMatch(/pages deploy dist --project-name histmap --branch main/);
+      expect(text).toMatch(/\$ node \S*wrangler\.js r2 bulk put histmap-data --remote --filename deploy-out\/r2-upload\.json/);
+      expect(text).toMatch(/\$ node \S*wrangler\.js pages deploy dist --project-name histmap --branch main/);
       expect(text).toMatch(/DRY RUN/);
       for (const f of R2) expect(existsSync(join(dist, 'data', ...f.split('/')))).toBe(true);
       expect(existsSync(join(dist, '_routes.json'))).toBe(false);
@@ -243,12 +308,54 @@ describe('main', () => {
     expect(calls.some((c) => c.includes(' bulk '))).toBe(false);
   });
 
-  it('a failed remote check exits 1 and does not write the manifest', async () => {
+  const sizeOf = (k) => `data ${k}`.length;
+  const good = (url) => {
+    const key = url.split('/data/')[1];
+    return new Response('x', { status: 206, headers: { 'Content-Range': `bytes 0-0/${sizeOf(key)}` } });
+  };
+
+  it('every file fails the check: exit 1, says Pages is live, binding hint, empty manifest', async () => {
     const run = (cmd) => (cmd === 'git' ? 'abc1234\n' : '');
     const fetch = async () => new Response('whole file', { status: 200 });
     const { lines, log } = quiet();
     expect(await main(['--yes'], { ...paths(), run, fetch, log })).toBe(1);
-    expect(lines.join('\n')).toMatch(/histmap\.pages\.dev/);
+    const text = lines.join('\n');
+    expect(text).toMatch(/histmap\.pages\.dev/);
+    expect(text).toMatch(/Pages is already deployed; the site is live and these R2 files failed the check: .*earth\.pmtiles.*\(5 files\)\. Fix and run again now\./);
+    expect(text).toMatch(/DATA \(R2\) or DB \(D1\) binding/);
+    expect(JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'))).toEqual({});
+  });
+
+  it('some files fail: the manifest keeps the verified keys; the next run uploads only the failed ones', async () => {
+    const bulk = [];
+    const run = (cmd, args) => {
+      if (cmd === 'git') return 'abc1234\n';
+      if (args.includes('bulk')) bulk.push(JSON.parse(readFileSync(args[args.indexOf('--filename') + 1], 'utf8')).map((e) => e.key));
+      return '';
+    };
+    const fetch = async (url) => (url.endsWith('/data/moon.pmtiles') ? new Response('whole', { status: 200 }) : good(url));
+    const { lines, log } = quiet();
+    expect(await main(['--yes'], { ...paths(), run, fetch, log })).toBe(1);
+    expect(lines.join('\n')).toMatch(/failed the check: moon\.pmtiles \(1 files\)/);
+    expect(lines.join('\n')).not.toMatch(/binding/);
+    const manifest = JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'));
+    expect(Object.keys(manifest).sort()).toEqual(R2.filter((k) => k !== 'moon.pmtiles').sort());
+
+    for (const f of R2) put(dist, `data/${f}`, `data ${f}`);
+    expect(await main(['--yes'], { ...paths(), run, fetch: good, log })).toBe(0);
+    expect(bulk).toEqual([[...R2].sort(), ['moon.pmtiles']]);
+    expect(Object.keys(JSON.parse(readFileSync(join(out, 'r2-manifest.json'), 'utf8'))).sort()).toEqual([...R2].sort());
+  });
+
+  it('pages deploy fails after the upload: exit 1, no manifest, says the files are not verified', async () => {
+    const run = (cmd, args) => {
+      if (cmd === 'git') return 'abc1234\n';
+      if (args.includes('pages')) throw new Error('pages deploy failed (exit 1)');
+      return '';
+    };
+    const { lines, log } = quiet();
+    expect(await main(['--yes'], { ...paths(), run, fetch: noFetch, log })).toBe(1);
+    expect(lines.join('\n')).toMatch(/R2 upload ran, but Pages was not deployed.*manifest is not written/);
     expect(existsSync(join(out, 'r2-manifest.json'))).toBe(false);
   });
 

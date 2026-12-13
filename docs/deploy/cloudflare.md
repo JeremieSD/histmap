@@ -42,9 +42,10 @@ Do these each time the data changes.
 
 ### Load D1
 
-`schema.sql` drops and makes the tables again, so search gives no results until the last file is loaded (some
-minutes). Load the files in this order: `schema.sql`, then `items-*.sql`, then `fts-*.sql` (Git Bash or WSL, in
-`web/`):
+`schema.sql` starts with `DROP TABLE IF EXISTS items_fts; DROP TABLE IF EXISTS items;` and then makes the tables
+again, so search gives no results until the last file is loaded (some minutes). Load the files in this order:
+`schema.sql`, then `items-*.sql`, then `fts-*.sql` (Git Bash or WSL, in `web/`). The builder writes the numbers with
+4 digits (`items-0001.sql`, `fts-0001.sql`), so the shell glob sorts them in the correct order.
 
 ```bash
 for f in db-out/schema.sql db-out/items-*.sql db-out/fts-*.sql; do
@@ -54,6 +55,12 @@ npx wrangler d1 execute histmap --remote --command "SELECT count(*) AS n FROM it
 ```
 
 The count must be equal to `items` in `db-out/report.json`.
+
+After a failure, run the whole loop again from the start: `schema.sql` drops and makes the tables again, so a
+partly loaded database is cleared. Do not start again at the file that failed.
+
+Search can fail or give wrong results between the D1 load and the Pages deploy, when the data of the new database
+and the deployed site are not the same version. Deploy soon after the load.
 
 ## Deploy
 
@@ -73,14 +80,27 @@ npm run deploy -- --yes --site https://<name>.pages.dev   # when the project has
    checks that no R2 file is above 300 MiB (314,572,800 bytes), the largest file that wrangler 4.173.1 uploads
    (`earth.pmtiles` is 297,798,567 bytes).
 3. `uploadChanged`: compares the size and MD5 of each R2 file with `deploy-out/r2-manifest.json` (git-ignored; the
-   files of the last verified deploy). Only new and changed files go up, with one
+   files that passed the last check). Only new and changed files go up, with one
    `wrangler r2 bulk put histmap-data --remote`. Keys that are gone from the data stay in the bucket (the script
    prints them; remove them by hand if necessary).
+   `r2 bulk put` is a hidden wrangler command (not in `wrangler r2 --help`). After a wrangler upgrade, make sure
+   that it is still there and that its options are the same (`npx wrangler r2 bulk put --help`).
 4. `deployPages`: `wrangler pages deploy dist --project-name histmap --branch main` (also uploads `functions/`).
 5. `verifyRemote` (only with `--yes`): for each R2 file, `GET <site>/data/<key>` with `Range: bytes=0-0` (8 at a
-   time). Each answer must be 206 with a `Content-Range` total equal to the local size. `bulk put` does not report
-   each file, so this is the upload check. If one file fails, the script stops with exit 1 and does not write the
-   manifest: the next deploy uploads the files again. Only after a good check does it write the manifest.
+   time, 30 s time-out for each request). Each answer must be 206 with a `Content-Range` total equal to the local
+   size. `bulk put` does not report each file, so this is the upload check. A network error, a time-out, a 404 or a
+   5xx gets 3 tries (1 s, then 3 s between them); a 200 or a wrong size fails at once.
+   The script then writes the manifest with only the files that passed, so the next run uploads the failed files
+   again (and the changed files).
+
+If the check fails, Pages is already deployed: the site is live, and the files in the list do not load. The script
+prints "Pages is already deployed; the site is live and these R2 files failed the check: ..." (the first 20 files and
+the count) and stops with exit 1. Fix the cause and run `npm run deploy -- --yes` again now. On a first deploy, a 404
+or 500 on every file usually means that the `DATA` (R2) or `DB` (D1) binding is not set in the Pages project
+settings (Settings, Bindings).
+
+If `pages deploy` fails after the R2 upload, the uploaded files are not verified: the script does not write the
+manifest, and the next run uploads them again.
 
 On the first deploy, all 578 files (about 1.6 GB) go up. After that, only the changed files go up.
 
