@@ -54,6 +54,9 @@ enum Cmd {
         /// Items for each era for each tile below max zoom.
         #[arg(long, default_value_t = tiles::DEFAULT_ERA_LIMIT)]
         limit: u32,
+        /// Compute the minimum zooms with the proved Lean executable `thin` at this path.
+        #[arg(long)]
+        verified_thin: Option<PathBuf>,
         /// Year used for "open" end dates. Default: the current year.
         #[arg(long)]
         current_year: Option<i32>,
@@ -81,7 +84,7 @@ fn main() -> Result<()> {
                 Outcome::Done(report) => println!("{}", serde_json::to_string_pretty(&report)?),
             }
         }
-        Cmd::Tiles { items, out, groups, globes, max_zoom, limit, current_year: year } => {
+        Cmd::Tiles { items, out, groups, globes, max_zoom, limit, verified_thin, current_year: year } => {
             let entries = tiles::run(&TilesOptions {
                 items,
                 out_dir: out,
@@ -89,6 +92,7 @@ fn main() -> Result<()> {
                 globes,
                 max_zoom,
                 limit,
+                verified_thin,
                 current_year: year.unwrap_or_else(current_year),
             })?;
             println!("{}", serde_json::to_string_pretty(&entries)?);

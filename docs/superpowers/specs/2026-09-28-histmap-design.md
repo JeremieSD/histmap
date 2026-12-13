@@ -227,19 +227,41 @@ Eras:
 | Era | Years |
 |---|---|
 | Undated | — |
-| 1 | before −499 (before 500 BCE) |
-| 2 | −499 to 499 |
-| 3 | 500 to 999 |
-| 4 | 1000 to 1499 |
-| 5 | 1500 to 1799 |
-| 6 | 1800 to 1899 |
-| 7 | 1900 to 1949 |
-| 8 | 1950 and later |
+| 1 | before -1500 |
+| 2 | -1500 to -500 |
+| 3 | -499 to 499 |
+| 4 | 500 to 999 |
+| 5 | 1000 to 1149 |
+| 6 | 1150 to 1329 |
+| 7 | 1330 to 1499 |
+| 8 | 1500 to 1619 |
+| 9 | 1620 to 1729 |
+| 10 | 1730 to 1799 |
+| 11 | 1800 to 1829 |
+| 12 | 1830 to 1849 |
+| 13 | 1850 to 1866 |
+| 14 | 1867 to 1884 |
+| 15 | 1885 to 1899 |
+| 16 | 1900 to 1919 |
+| 17 | 1920 to 1934 |
+| 18 | 1935 to 1949 |
+| 19 | 1950 to 1962 |
+| 20 | 1963 to 1974 |
+| 21 | 1975 to 1987 |
+| 22 | 1988 to 1999 |
+| 23 | 2000 to 2011 |
+| 24 | 2012 and later |
 
+Each slider tick and each era button starts an era. The other cuts are the cheapest partition for the real data (docs/perf/2026-11-01-optimal-thinning.md).
+
+- An item that starts after the current year has its own bucket, and it shows only with the option "Show future items" (off by default). The slider ends at the current year.
 - An item belongs to each era that its date range touches. An "open" end continues to the current year.
 - In each tile and each era, the builder keeps the items with the highest importance, up to a limit (default 60 for each era for each tile, chosen after the first full build; the value is a command-line option).
 - An item kept for one era is kept one time only in the tile (no duplicate features).
-- An item kept at zoom z is also kept at all higher zoom levels. Items that a tile gets from its parent tile count toward the limit first. Then the builder adds new items until each era reaches the limit.
+- An item kept at zoom z is also kept at all higher zoom levels. This needs no rule of its own: a tile at a higher zoom is a part of a tile at a lower zoom, so an item has fewer items in front of it (`optimal_monotone`).
+- The builder does not count parent items first. All items of a tile count toward its top list. This changed on 2026-11-01: the earlier rule could keep a less important item in place of a more important one.
+
+The result is the optimal solution in `proofs/Histmap/Premise.lean`: it holds the top items of each tile and each era, and no smaller set does. A window made of whole eras (each era button and the window between two slider ticks) shows its true top items. A window that ends inside an era has the weaker promise of `free_window_guarantee` in `proofs/Histmap/Windows.lean`; on the real data such a window holds about 99.7 % of its true top items.
 
 ### 4.4 Other bodies
 
