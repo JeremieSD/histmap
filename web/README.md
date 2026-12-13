@@ -65,6 +65,17 @@ to the data of the main checkout (`New-Item -ItemType Junction -Path public\data
 main checkout. To remove the junction, remove only the link: `cmd /c rmdir public\data`. While the junction is
 there, each `vite build` copies the full data (about 1.9 GB) into `dist/`.
 
+## Deploy (Cloudflare Pages, D1, R2)
+
+```bash
+npm run deploy             # dry run (the default): prints each step and command, runs nothing, changes nothing
+npm run deploy -- --yes    # build, upload changed R2 files, pages deploy, check each R2 file through the site
+```
+
+The one-time steps (login, D1, bucket, Pages project), the D1 load, the steps of the script and the free-plan
+limits are in `docs/deploy/cloudflare.md`. The script removes the `.pmtiles` files only from `dist/data/` (never
+through a link or junction), and keeps the last verified upload in the git-ignored `deploy-out/r2-manifest.json`.
+
 ## Base maps and Earth style
 
 - `VITE_BASEMAP_BASE`: the URL of the directory with the planet base maps `<slug>.pmtiles`
