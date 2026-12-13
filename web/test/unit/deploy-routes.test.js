@@ -53,6 +53,12 @@ describe('routesFor', () => {
     put('terrain/readme.txt');
     expect(() => routesFor(dir)).toThrow(/terrain\/readme\.txt/);
   });
+
+
+  it('a .pmtiles file that no rule covers fails', () => {
+    put('borders/x.pmtiles');
+    expect(() => routesFor(dir)).toThrow(/borders\/x\.pmtiles/);
+  });
 });
 
 describe('R2_FILES', () => {

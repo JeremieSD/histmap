@@ -6,7 +6,7 @@
 import { existsSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { listFiles } from './r2-files.mjs';
+import { R2_FILES, listFiles } from './r2-files.mjs';
 
 // Pages limits: at most 100 include + exclude rules, each at most 100 characters.
 export const MAX_RULES = 100;
@@ -28,6 +28,12 @@ export function routesFor(dataDir) {
     .map((e) => e.name)
     .sort();
   const include = ['/api/*', ...PMTILES_DIRS.map((d) => `/data/${d}/*`), ...root.map((f) => `/data/${f}`)];
+  // Every R2 key must reach the Function; a .pmtiles file elsewhere would be served static (200, no ranges).
+  const uncovered = R2_FILES(dataDir)
+    .filter((k) => !root.includes(k) && !PMTILES_DIRS.some((d) => k.startsWith(`${d}/`)));
+  if (uncovered.length) {
+    throw new Error(`.pmtiles files outside ${PMTILES_DIRS.join(', ')} and the data root (no _routes.json rule): ${uncovered.join(', ')}`);
+  }
   if (include.length > MAX_RULES) {
     throw new Error(`_routes.json would have ${include.length} rules; Pages allows at most ${MAX_RULES}. Move root .pmtiles files into a folder.`);
   }
