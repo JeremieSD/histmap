@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "include": [
+    "/api/*",
+    "/data/earth.pmtiles",
+    "/data/basemaps/mercury.pmtiles",
+    "/data/basemaps/moon.pmtiles",
+    "/data/basemaps/venus.pmtiles",
+    "/data/basemaps/ganymede.pmtiles",
+    "/data/basemaps/europa.pmtiles"
+  ],
+  "exclude": []
+}

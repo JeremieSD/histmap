@@ -1,0 +1,79 @@
+// GET /data/<large file> : serves the big PMTiles files from R2 with HTTP range support.
+import { LARGE_FILES } from '../_lib/large-files.js';
+
+export { LARGE_FILES };
+
+const RANGE_RE = /^bytes=(\d*)-(\d*)$/;
+
+const baseHeaders = (object) => {
+  const h = new Headers();
+  if (typeof object.writeHttpMetadata === 'function') object.writeHttpMetadata(h);
+  h.set('ETag', object.httpEtag);
+  h.set('Accept-Ranges', 'bytes');
+  h.set('Cache-Control', 'public, max-age=86400');
+  h.set('Access-Control-Allow-Origin', '*');
+  return h;
+};
+
+// Returns { start, end } (inclusive), 'unsatisfiable', or null (no usable single range: serve whole).
+function parseRange(header, size) {
+  const m = RANGE_RE.exec((header ?? '').trim());
+  if (!m || (m[1] === '' && m[2] === '')) return null;
+  if (m[1] === '') {
+    const n = Number(m[2]);
+    if (n === 0) return 'unsatisfiable';
+    return { start: Math.max(0, size - n), end: size - 1 };
+  }
+  const start = Number(m[1]);
+  const end = m[2] === '' ? size - 1 : Number(m[2]);
+  if (m[2] !== '' && end < start) return null;
+  if (start >= size) return 'unsatisfiable';
+  return { start, end: Math.min(end, size - 1) };
+}
+
+export async function onRequestGet({ request, env, params, waitUntil }) {
+  const segments = Array.isArray(params.path) ? params.path : [params.path];
+  const key = segments.join('/');
+  if (!LARGE_FILES.includes(key)) return new Response('Not found', { status: 404 });
+
+  const rangeHeader = request.headers.get('Range');
+  const ifRange = request.headers.get('If-Range');
+  const cache = typeof caches !== 'undefined' && rangeHeader && !ifRange ? caches.default : null;
+  const cacheKey = cache ? new Request(`${new URL(request.url).origin}/data/${key}?range=${encodeURIComponent(rangeHeader ?? '')}`) : null;
+  if (cache) {
+    const hit = await cache.match(cacheKey);
+    // The Cache API refuses 206, so ranges are stored as 200 and turned back into 206 here.
+    if (hit) return hit.headers.get('Content-Range') ? new Response(hit.body, { status: 206, headers: hit.headers }) : hit;
+  }
+
+  const head = await env.DATA.head(key);
+  if (!head) return new Response('Not found', { status: 404 });
+  const size = head.size;
+
+  let range = rangeHeader ? parseRange(rangeHeader, size) : null;
+  if (range && ifRange && ifRange !== head.httpEtag) range = null;
+  if (range === 'unsatisfiable') {
+    const h = new Headers({ 'Content-Range': `bytes */${size}`, 'Access-Control-Allow-Origin': '*' });
+    return new Response(null, { status: 416, headers: h });
+  }
+
+  const object = await env.DATA.get(key, range ? { range: { offset: range.start, length: range.end - range.start + 1 } } : undefined);
+  if (!object) return new Response('Not found', { status: 404 });
+
+  const headers = baseHeaders(object);
+  let status = 200;
+  if (range) {
+    status = 206;
+    headers.set('Content-Range', `bytes ${range.start}-${range.end}/${size}`);
+    headers.set('Content-Length', String(range.end - range.start + 1));
+  } else {
+    headers.set('Content-Length', String(size));
+  }
+  const response = new Response(object.body, { status, headers });
+  if (cache && status === 206) {
+    const put = cache.put(cacheKey, new Response(response.clone().body, { status: 200, headers })).catch(() => {});
+    if (typeof waitUntil === 'function') waitUntil(put);
+    else await put;
+  }
+  return response;
+}

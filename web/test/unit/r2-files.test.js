@@ -1,0 +1,168 @@
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { onRequestGet } from '../../functions/data/[[path]].js';
+import { LARGE_FILES } from '../../functions/_lib/large-files.js';
+
+const BYTES = new Uint8Array(1000).map((_, i) => i % 251);
+const ETAG = '"abc123"';
+
+// Fake R2 bucket following the Workers API: get(key, { range, onlyIf }), head(key).
+function fakeBucket(files) {
+  const calls = { get: [], head: [] };
+  const meta = (key) => {
+    const data = files[key];
+    return { key, size: data.length, httpEtag: ETAG, writeHttpMetadata(h) { h.set('Content-Type', 'application/octet-stream'); } };
+  };
+  return {
+    calls,
+    async head(key) {
+      calls.head.push(key);
+      return key in files ? meta(key) : null;
+    },
+    async get(key, opts = {}) {
+      calls.get.push([key, opts]);
+      if (!(key in files)) return null;
+      const data = files[key];
+      let offset = 0;
+      let length = data.length;
+      if (opts.range) {
+        if (opts.range.suffix !== undefined) {
+          length = Math.min(opts.range.suffix, data.length);
+          offset = data.length - length;
+        } else {
+          offset = opts.range.offset ?? 0;
+          length = Math.min(opts.range.length ?? data.length - offset, data.length - offset);
+        }
+      }
+      const slice = data.slice(offset, offset + length);
+      return { ...meta(key), range: { offset, length }, body: new Response(slice).body };
+    },
+  };
+}
+
+const call = (path, headers = {}, files = { 'earth.pmtiles': BYTES }) => {
+  const env = { DATA: fakeBucket(files) };
+  const request = new Request('https://x.test/data/' + path, { headers });
+  return onRequestGet({ request, env, params: { path: path.split('/') } }).then((res) => ({ res, env }));
+};
+const bytes = async (res) => new Uint8Array(await res.arrayBuffer());
+
+describe('R2 range server', () => {
+  it('no Range: whole object, 200', async () => {
+    const { res } = await call('earth.pmtiles');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('Accept-Ranges')).toBe('bytes');
+    expect(res.headers.get('Content-Length')).toBe('1000');
+    expect(res.headers.get('ETag')).toBe(ETAG);
+    expect(res.headers.get('Cache-Control')).toBe('public, max-age=86400');
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(await bytes(res)).toEqual(BYTES);
+  });
+
+  it('bytes=0-15: 16 bytes, 206', async () => {
+    const { res } = await call('earth.pmtiles', { Range: 'bytes=0-15' });
+    expect(res.status).toBe(206);
+    expect(res.headers.get('Content-Range')).toBe('bytes 0-15/1000');
+    expect(res.headers.get('Content-Length')).toBe('16');
+    expect(res.headers.get('Accept-Ranges')).toBe('bytes');
+    expect(res.headers.get('ETag')).toBe(ETAG);
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(await bytes(res)).toEqual(BYTES.slice(0, 16));
+  });
+
+  it('bytes=990-: open ended', async () => {
+    const { res } = await call('earth.pmtiles', { Range: 'bytes=990-' });
+    expect(res.status).toBe(206);
+    expect(res.headers.get('Content-Range')).toBe('bytes 990-999/1000');
+    expect(await bytes(res)).toEqual(BYTES.slice(990));
+  });
+
+  it('bytes=-500: last 500 bytes', async () => {
+    const { res } = await call('earth.pmtiles', { Range: 'bytes=-500' });
+    expect(res.status).toBe(206);
+    expect(res.headers.get('Content-Range')).toBe('bytes 500-999/1000');
+    expect(res.headers.get('Content-Length')).toBe('500');
+    expect(await bytes(res)).toEqual(BYTES.slice(500));
+  });
+
+  it('end past the size is clamped', async () => {
+    const { res } = await call('earth.pmtiles', { Range: 'bytes=900-5000' });
+    expect(res.status).toBe(206);
+    expect(res.headers.get('Content-Range')).toBe('bytes 900-999/1000');
+    expect(await bytes(res)).toEqual(BYTES.slice(900));
+  });
+
+  it('suffix larger than the object gives the whole object as 206', async () => {
+    const { res } = await call('earth.pmtiles', { Range: 'bytes=-5000' });
+    expect(res.status).toBe(206);
+    expect(res.headers.get('Content-Range')).toBe('bytes 0-999/1000');
+  });
+
+  it('start past the end: 416 without reading the body', async () => {
+    for (const range of ['bytes=1000-1010', 'bytes=5000-', 'bytes=-0']) {
+      const { res, env } = await call('earth.pmtiles', { Range: range });
+      expect(res.status).toBe(416);
+      expect(res.headers.get('Content-Range')).toBe('bytes */1000');
+      expect(env.DATA.calls.get).toEqual([]);
+    }
+  });
+
+  it('multiple ranges and garbage: whole object, 200', async () => {
+    for (const range of ['bytes=0-1,5-6', 'garbage', 'bytes=9-3']) {
+      const { res } = await call('earth.pmtiles', { Range: range });
+      expect(res.status).toBe(200);
+      expect(await bytes(res)).toEqual(BYTES);
+    }
+  });
+
+  it('If-Range with the same ETag keeps the range; a different ETag gives 200 whole', async () => {
+    const same = await call('earth.pmtiles', { Range: 'bytes=0-9', 'If-Range': ETAG });
+    expect(same.res.status).toBe(206);
+    const other = await call('earth.pmtiles', { Range: 'bytes=0-9', 'If-Range': '"old"' });
+    expect(other.res.status).toBe(200);
+    expect(other.res.headers.get('Content-Length')).toBe('1000');
+    expect(await bytes(other.res)).toEqual(BYTES);
+  });
+
+  it('serves nested basemap paths', async () => {
+    const { res } = await call('basemaps/moon.pmtiles', { Range: 'bytes=0-3' }, { 'basemaps/moon.pmtiles': BYTES });
+    expect(res.status).toBe(206);
+  });
+
+  it('unknown paths and traversal: 404', async () => {
+    for (const path of ['other.pmtiles', 'basemaps/earth.pmtiles', '../x', 'basemaps/../earth.pmtiles', 'earth.pmtiles/extra']) {
+      const env = { DATA: fakeBucket({ 'earth.pmtiles': BYTES }) };
+      const request = new Request('https://x.test/data/x');
+      const res = await onRequestGet({ request, env, params: { path: path.split('/') } });
+      expect(res.status).toBe(404);
+      expect(env.DATA.calls.get).toEqual([]);
+    }
+  });
+
+  it('listed file missing from the bucket: 404', async () => {
+    const { res } = await call('earth.pmtiles', {}, {});
+    expect(res.status).toBe(404);
+  });
+});
+
+describe('_routes.json', () => {
+  it('matches LARGE_FILES plus /api/*', () => {
+    const routes = JSON.parse(readFileSync(new URL('../../public/_routes.json', import.meta.url), 'utf8'));
+    expect(routes).toEqual({
+      version: 1,
+      include: ['/api/*', ...LARGE_FILES.map((f) => '/data/' + f)],
+      exclude: [],
+    });
+  });
+
+  it('LARGE_FILES is the six known files', () => {
+    expect(LARGE_FILES).toEqual([
+      'earth.pmtiles',
+      'basemaps/mercury.pmtiles',
+      'basemaps/moon.pmtiles',
+      'basemaps/venus.pmtiles',
+      'basemaps/ganymede.pmtiles',
+      'basemaps/europa.pmtiles',
+    ]);
+  });
+});
