@@ -4,7 +4,7 @@ import { onRequestGet } from '../../functions/data/[[path]].js';
 import { LARGE_FILES } from '../../functions/_lib/large-files.js';
 
 const BYTES = new Uint8Array(1000).map((_, i) => i % 251);
-const ETAG = '"abc123"';
+let ETAG = '"abc123"';
 
 // Fake R2 bucket following the Workers API: get(key, { range, onlyIf }), head(key).
 function fakeBucket(files) {
@@ -22,6 +22,7 @@ function fakeBucket(files) {
     async get(key, opts = {}) {
       calls.get.push([key, opts]);
       if (!(key in files)) return null;
+      if (opts.onlyIf?.etagMatches && opts.onlyIf.etagMatches !== ETAG) return meta(key);
       const data = files[key];
       let offset = 0;
       let length = data.length;
@@ -40,10 +41,10 @@ function fakeBucket(files) {
   };
 }
 
-const call = (path, headers = {}, files = { 'earth.pmtiles': BYTES }) => {
+const call = (path, headers = {}, files = { 'earth.pmtiles': BYTES }, extra = {}) => {
   const env = { DATA: fakeBucket(files) };
   const request = new Request('https://x.test/data/' + path, { headers });
-  return onRequestGet({ request, env, params: { path: path.split('/') } }).then((res) => ({ res, env }));
+  return onRequestGet({ request, env, params: { path: path.split('/') }, ...extra }).then((res) => ({ res, env }));
 };
 const bytes = async (res) => new Uint8Array(await res.arrayBuffer());
 
@@ -142,6 +143,69 @@ describe('R2 range server', () => {
   it('listed file missing from the bucket: 404', async () => {
     const { res } = await call('earth.pmtiles', {}, {});
     expect(res.status).toBe(404);
+  });
+});
+
+describe('Cache API', () => {
+  const store = new Map();
+  const puts = [];
+  const pending = [];
+  const waitUntil = (p) => pending.push(p);
+  const stub = {
+    match: async (req) => store.get(req.url)?.clone(),
+    put: async (req, res) => { puts.push(res.status); store.set(req.url, res.clone()); },
+  };
+  const run = async (path, headers, files) => {
+    const out = await call(path, headers, files, { waitUntil });
+    const data = await bytes(out.res.clone());
+    await Promise.all(pending.splice(0));
+    return { res: out.res, data, env: out.env };
+  };
+
+  it('hits on repeat, misses after the object changes, stores only 206', async () => {
+    const original = ETAG;
+    globalThis.caches = { default: stub };
+    try {
+      const h = { Range: 'bytes=10-19' };
+      const first = await run('earth.pmtiles', h, { 'earth.pmtiles': BYTES });
+      expect(first.res.status).toBe(206);
+      expect(first.env.DATA.calls.get.length).toBe(1);
+      const second = await run('earth.pmtiles', h, { 'earth.pmtiles': BYTES });
+      expect(second.env.DATA.calls.get.length).toBe(0);
+      expect(second.res.status).toBe(206);
+      expect(second.res.headers.get('Content-Range')).toBe('bytes 10-19/1000');
+      expect(second.res.headers.get('Content-Length')).toBe('10');
+      expect(second.data).toEqual(first.data);
+
+      ETAG = '"new"';
+      const fresh = BYTES.map((b) => 255 - b);
+      const third = await run('earth.pmtiles', h, { 'earth.pmtiles': fresh });
+      expect(third.env.DATA.calls.get.length).toBe(1);
+      expect(third.data).toEqual(fresh.slice(10, 20));
+
+      const stored = puts.length;
+      await run('earth.pmtiles', {}, { 'earth.pmtiles': fresh });
+      await run('earth.pmtiles', { Range: 'bytes=5000-' }, { 'earth.pmtiles': fresh });
+      await run('earth.pmtiles', { Range: 'bytes=0-3' }, {});
+      expect(puts.length).toBe(stored);
+      expect(puts.every((s) => s === 200)).toBe(true);
+    } finally {
+      delete globalThis.caches;
+      ETAG = original;
+    }
+  });
+});
+
+describe('replaced object between head and get', () => {
+  it('retries once, then 412', async () => {
+    const files = { 'earth.pmtiles': BYTES };
+    const bucket = fakeBucket(files);
+    const realGet = bucket.get;
+    bucket.get = async (k, o) => realGet(k, { ...o, onlyIf: { etagMatches: '"stale"' } });
+    const request = new Request('https://x.test/data/earth.pmtiles', { headers: { Range: 'bytes=0-3' } });
+    const res = await onRequestGet({ request, env: { DATA: bucket }, params: { path: ['earth.pmtiles'] } });
+    expect(res.status).toBe(412);
+    expect(bucket.calls.head.length).toBe(2);
   });
 });
 

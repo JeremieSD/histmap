@@ -38,42 +38,55 @@ export async function onRequestGet({ request, env, params, waitUntil }) {
 
   const rangeHeader = request.headers.get('Range');
   const ifRange = request.headers.get('If-Range');
-  const cache = typeof caches !== 'undefined' && rangeHeader && !ifRange ? caches.default : null;
-  const cacheKey = cache ? new Request(`${new URL(request.url).origin}/data/${key}?range=${encodeURIComponent(rangeHeader ?? '')}`) : null;
-  if (cache) {
-    const hit = await cache.match(cacheKey);
-    // The Cache API refuses 206, so ranges are stored as 200 and turned back into 206 here.
-    if (hit) return hit.headers.get('Content-Range') ? new Response(hit.body, { status: 206, headers: hit.headers }) : hit;
-  }
+  const useCache = typeof caches !== 'undefined' && !!rangeHeader && !ifRange;
+  const origin = new URL(request.url).origin;
 
-  const head = await env.DATA.head(key);
-  if (!head) return new Response('Not found', { status: 404 });
-  const size = head.size;
+  // head, cache lookup, get; one retry if the object was replaced between head and get.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const head = await env.DATA.head(key);
+    if (!head) return new Response('Not found', { status: 404 });
+    const size = head.size;
 
-  let range = rangeHeader ? parseRange(rangeHeader, size) : null;
-  if (range && ifRange && ifRange !== head.httpEtag) range = null;
-  if (range === 'unsatisfiable') {
-    const h = new Headers({ 'Content-Range': `bytes */${size}`, 'Access-Control-Allow-Origin': '*' });
-    return new Response(null, { status: 416, headers: h });
-  }
+    let range = rangeHeader ? parseRange(rangeHeader, size) : null;
+    if (range && ifRange && ifRange !== head.httpEtag) range = null;
+    if (range === 'unsatisfiable') {
+      const h = new Headers({ 'Content-Range': `bytes */${size}`, 'Access-Control-Allow-Origin': '*' });
+      return new Response(null, { status: 416, headers: h });
+    }
 
-  const object = await env.DATA.get(key, range ? { range: { offset: range.start, length: range.end - range.start + 1 } } : undefined);
-  if (!object) return new Response('Not found', { status: 404 });
+    // Cache key carries the ETag, so a replaced object never meets stale ranges.
+    const cache = useCache && range ? caches.default : null;
+    const cacheKey = cache
+      ? new Request(`${origin}/data/${key}?v=${encodeURIComponent(head.httpEtag)}&range=${range.start}-${range.end}`)
+      : null;
+    if (cache) {
+      const hit = await cache.match(cacheKey);
+      // The Cache API refuses 206, so ranges are stored as 200 and turned back into 206 here.
+      if (hit) return hit.headers.get('Content-Range') ? new Response(hit.body, { status: 206, headers: hit.headers }) : hit;
+    }
 
-  const headers = baseHeaders(object);
-  let status = 200;
-  if (range) {
-    status = 206;
-    headers.set('Content-Range', `bytes ${range.start}-${range.end}/${size}`);
-    headers.set('Content-Length', String(range.end - range.start + 1));
-  } else {
-    headers.set('Content-Length', String(size));
+    const opts = { onlyIf: { etagMatches: head.httpEtag } };
+    if (range) opts.range = { offset: range.start, length: range.end - range.start + 1 };
+    const object = await env.DATA.get(key, opts);
+    if (!object) return new Response('Not found', { status: 404 });
+    if (!object.body) continue; // precondition failed: object replaced
+
+    const headers = baseHeaders(object);
+    let status = 200;
+    if (range) {
+      status = 206;
+      headers.set('Content-Range', `bytes ${range.start}-${range.end}/${size}`);
+      headers.set('Content-Length', String(range.end - range.start + 1));
+    } else {
+      headers.set('Content-Length', String(size));
+    }
+    const response = new Response(object.body, { status, headers });
+    if (cache && status === 206) {
+      const put = cache.put(cacheKey, new Response(response.clone().body, { status: 200, headers })).catch(() => {});
+      if (typeof waitUntil === 'function') waitUntil(put);
+      else await put;
+    }
+    return response;
   }
-  const response = new Response(object.body, { status, headers });
-  if (cache && status === 206) {
-    const put = cache.put(cacheKey, new Response(response.clone().body, { status: 200, headers })).catch(() => {});
-    if (typeof waitUntil === 'function') waitUntil(put);
-    else await put;
-  }
-  return response;
+  return new Response('Precondition failed', { status: 412, headers: { 'Access-Control-Allow-Origin': '*' } });
 }
