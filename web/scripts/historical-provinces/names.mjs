@@ -210,8 +210,10 @@ export function fitZooms(names, { domain, other, res = 0.01, letterings = PROVIN
   return names.map(({ point: [lon, lat] }, k) => {
     const fits = {}
     kinds.forEach((lettering, l) => {
-      const zoom = PROVINCE_FIT_ZOOMS.findIndex((_, z) => shareOnLand(grid, land, lon, lat, boxes[k][l][z]) <= FIT_SHARE)
-      fits[lettering.fit] = zoom < 0 ? NO_FIT : PROVINCE_FIT_ZOOMS[zoom]
+      // why: the zoom after the last one without room, not the first with room: a box that shrinks can have more land
+      // in its share at a higher zoom (`room_later_fails`, `stableFit_sound` in proofs/Histmap/ProvinceFit.lean)
+      const zoom = PROVINCE_FIT_ZOOMS.findLastIndex((_, z) => shareOnLand(grid, land, lon, lat, boxes[k][l][z]) > FIT_SHARE) + 1
+      fits[lettering.fit] = zoom === PROVINCE_FIT_ZOOMS.length ? NO_FIT : PROVINCE_FIT_ZOOMS[zoom]
     })
     return fits
   })

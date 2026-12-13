@@ -54,10 +54,11 @@ export function parseHash(hash, defaults, knownGlobes, groupCount) {
 
   const u = p.get('u');
   if (u === '0' || u === '1') s.undated = u === '1';
+  if (p.get('f') === '1') s.future = true;
   return s;
 }
 
 export function formatHash(s) {
   return `#globe=${s.globe}&lat=${s.lat.toFixed(4)}&lon=${s.lon.toFixed(4)}&z=${s.z.toFixed(2)}`
-    + `&y=${s.from},${s.to}&g=${s.groups.join(',')}&u=${s.undated ? 1 : 0}`;
+    + `&y=${s.from},${s.to}&g=${s.groups.join(',')}&u=${s.undated ? 1 : 0}${s.future ? '&f=1' : ''}`;
 }

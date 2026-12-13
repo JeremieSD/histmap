@@ -15,14 +15,33 @@
     <header id="top">
       <label for="globe">Globe</label>
       <select id="globe"></select>
+      <div id="search-wrap">
+        <button id="search-toggle" type="button" aria-label="Search places" aria-expanded="false" title="Search places (/)">⌕</button>
+        <input id="search-input" type="search" placeholder="Find city, region, feature…" aria-label="Search places" autocomplete="off" hidden />
+        <div id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </div>
+      <button id="share-link" type="button" aria-label="Copy link to current view" title="Copy link to current view">⧉</button>
     </header>
     <div id="loading" hidden aria-hidden="true"></div>
 
     <button id="panel-toggle" type="button" aria-controls="filters" aria-expanded="false">Filters</button>
     <aside id="filters" aria-label="Filters">
-      <h2>Types</h2>
+      <div id="filters-head">
+        <h2>Types</h2>
+        <div id="groups-actions">
+          <button id="groups-all" type="button" aria-label="Show every type">All</button>
+          <span aria-hidden="true">·</span>
+          <button id="groups-none" type="button" aria-label="Hide every type">None</button>
+          <button id="panel-collapse" type="button" aria-label="Hide filters" title="Hide filters">×</button>
+        </div>
+      </div>
       <div id="groups"></div>
       <label class="check"><input id="undated" type="checkbox" checked /> Show undated items</label>
+      <label class="check"><input id="future" type="checkbox" /> Show future items</label>
+      <div id="planet-undated-hint" hidden>
+        Most features on this globe are undated.
+        <button id="planet-show-undated" type="button">Show undated</button>
+      </div>
       <details id="about">
         <summary>About</summary>
         <p>Markers: Wikidata (CC0). Summaries and images: Wikipedia, under their own licences.
@@ -46,20 +65,27 @@
     </aside>
 
     <section id="time" aria-label="Time range">
-      <span id="from-label"></span>
+      <button id="play-toggle" type="button" aria-label="Play timeline" aria-pressed="false" title="Play timeline">▶</button>
+      <span id="from-label" role="button" tabindex="0" title="Click to enter start year"></span>
       <div class="ranges">
+        <div id="range-fill" aria-hidden="true" title="Drag to shift time window"></div>
         <input id="from" type="range" min="0" max="1000" step="1" aria-label="From year" />
         <input id="to" type="range" min="0" max="1000" step="1" aria-label="To year" />
         <div id="ticks" aria-hidden="true"></div>
       </div>
-      <span id="to-label"></span>
+      <span id="to-label" role="button" tabindex="0" title="Click to enter end year"></span>
       <div id="eras" role="group" aria-label="Era shortcuts"></div>
+      <div id="time-meta">
+        <span id="snapshot-label" hidden></span>
+        <span id="planet-time-note" hidden>Earth timeline (applies when returning to Earth)</span>
+      </div>
     </section>
 
     <div id="message" role="status" hidden></div>
 
     <aside id="info" hidden aria-label="Item details">
       <button id="info-close" type="button" aria-label="Close">×</button>
+      <button id="info-back" type="button" hidden></button>
       <img id="info-image" alt="" hidden />
       <h2 id="info-heading" tabindex="-1"></h2>
       <p id="info-dates"></p>

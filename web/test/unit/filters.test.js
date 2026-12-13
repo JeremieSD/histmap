@@ -61,3 +61,20 @@ describe('groupFilter and itemsFilter', () => {
     expect(passes(itemsFilter(state), undated)).toBe(false); // group 10 not selected
   });
 });
+
+describe('the future option', () => {
+  const eclipse = { s: 2600 + 0, e: 2600 };
+  const window = { from: 1500, to: 1600, undated: false };
+
+  it('is off by default, and then the filter does not change', () => {
+    expect(passes(timeFilter(window), eclipse)).toBe(false);
+    expect(timeFilter({ ...window, future: false })).toEqual(timeFilter(window));
+  });
+
+  it('shows an item after the current year in any window, and no other item', () => {
+    const on = timeFilter({ ...window, future: true });
+    expect(passes(on, eclipse)).toBe(true);
+    expect(passes(on, { s: 1000, e: 1100 })).toBe(false);
+    expect(passes(on, { u: 1 })).toBe(false);
+  });
+});

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatDates, formatYear } from '../../src/years.js';
+import { formatDates, formatYear, parseYear } from '../../src/years.js';
 
 describe('formatYear', () => {
   it('uses BCE for year 0 and below (astronomical numbering)', () => {
@@ -23,5 +23,24 @@ describe('formatDates', () => {
     expect(formatDates(1200, undefined)).toBe('1200 – present');
     expect(formatDates(1850, 1995)).toBe('1850 – 1995');
     expect(formatDates(-100, 50)).toBe('101 BCE – 50 CE');
+  });
+});
+
+describe('parseYear', () => {
+  it('parses BCE, CE, plain and astronomical years and clamps to bounds', () => {
+    expect(parseYear('44 BCE', -2999, 2026)).toBe(-43);
+    expect(parseYear('1 bce', -2999, 2026)).toBe(0);
+    expect(parseYear('490 BC', -2999, 2026)).toBe(-489);
+    expect(parseYear('500 CE', -2999, 2026)).toBe(500);
+    expect(parseYear('1453', -2999, 2026)).toBe(1453);
+    expect(parseYear('-43', -2999, 2026)).toBe(-43);
+    expect(parseYear('9999', -2999, 2026)).toBe(2026);
+    expect(parseYear('5000 BCE', -2999, 2026)).toBe(-2999);
+  });
+
+  it('returns null for invalid inputs', () => {
+    expect(parseYear('')).toBeNull();
+    expect(parseYear('0 BCE')).toBeNull();
+    expect(parseYear('abc')).toBeNull();
   });
 });

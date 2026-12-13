@@ -2,7 +2,7 @@ import { createPropertyExpression, latest, validateStyleMin } from '@maplibre/ma
 import { describe, expect, it } from 'vitest';
 import { baseStyle, fallbackStyle, graticule, rasterStyle } from '../../src/basemap.js';
 import { mergeGlobes } from '../../src/globes.js';
-import { CIRCLE_LAYER, LABEL_LAYER, SELECTED_LAYER, SELECTED_SOURCE, SOURCE_ID, colorExpression, labelText, parseQids, withItems } from '../../src/items-layer.js';
+import { CIRCLE_LAYER, LABEL_LAYER, PLANET_LOOK, SELECTED_LAYER, SELECTED_SOURCE, SOURCE_ID, colorExpression, labelText, parseQids, withItems } from '../../src/items-layer.js';
 import { SKY, TOKENS } from '../../src/tokens.js';
 
 const ENTRIES = [
@@ -200,6 +200,13 @@ describe('marker look', () => {
     expect(labels.paint['text-color']).toBe(TOKENS.parchment);
     expect(labels.paint['text-halo-color']).toBe(TOKENS.space);
     expect(labels.layout['text-font']).toEqual(['Noto Sans Italic']);
+    expect(labels.minzoom).toBe(5);
+  });
+
+  it('uses low-zoom labels for PLANET_LOOK', () => {
+    const s = withItems(fallbackStyle(), 'http://x/mars.pmtiles', GROUPS, ['==', ['get', 'g'], 1], PLANET_LOOK);
+    expect(validateStyleMin(s)).toEqual([]);
+    expect(s.layers.find((l) => l.id === LABEL_LAYER).minzoom).toBe(2);
   });
 });
 

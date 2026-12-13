@@ -77,6 +77,16 @@ test('group checkbox and undated checkbox update the filter', async ({ page }) =
   expect(hash).toMatch(/g=0,2,3,4,5,6,7,8,9,10(&|$)/);
 });
 
+test('the future option is off at first, and goes into the hash and the filter', async ({ page }) => {
+  await open(page);
+  await expect(page.locator('#future')).not.toBeChecked();
+  const hasFuture = () => page.evaluate(() => JSON.stringify(window.histmap.map.getFilter('items-circles')).includes('">",["get","s"]'));
+  expect(await hasFuture()).toBe(false);
+  await page.locator('#future').check();
+  await expect.poll(() => page.evaluate(() => location.hash)).toContain('f=1');
+  await expect.poll(hasFuture).toBe(true);
+});
+
 test('globe change updates the hash and the source', async ({ page }) => {
   await open(page);
   await page.locator('#globe').selectOption('mars');

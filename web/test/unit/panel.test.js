@@ -46,6 +46,23 @@ describe('fetchSummary', () => {
     expect(await fetchSummary('X', async () => { throw new Error('offline'); })).toBeNull();
     expect(await fetchSummary('X', async () => ({ ok: true, json: async () => { throw new SyntaxError('bad'); } }))).toBeNull();
   });
+
+  it('caches successful summaries per fetch function and retries after failures', async () => {
+    let calls = 0;
+    let fail = true;
+    const fetchFn = async () => {
+      calls++;
+      if (fail) return { ok: false, status: 503 };
+      return { ok: true, json: async () => ({ extract: 'Cached text.' }) };
+    };
+    expect(await fetchSummary('Rome', fetchFn)).toBeNull();
+    fail = false;
+    const first = await fetchSummary('Rome', fetchFn);
+    const second = await fetchSummary('Rome', fetchFn);
+    expect(first).toEqual({ extract: 'Cached text.', thumbnail: null, url: articleUrl('Rome') });
+    expect(second).toBe(first);
+    expect(calls).toBe(2);
+  });
 });
 
 describe('panelModel', () => {

@@ -16,6 +16,7 @@
     "states": "node scripts/cities/states.mjs",
     "languages": "node scripts/cities/languages.mjs",
     "provinces": "node scripts/provinces/build.mjs",
+    "search": "node scripts/search/build.mjs",
     "glyphs": "node scripts/glyphs/build.mjs",
     "coasts": "node scripts/coasts/build.mjs",
     "perf:build": "node scripts/perf/build.mjs",
