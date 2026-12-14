@@ -2,7 +2,7 @@
 // usage: npm run deploy -- [--dry-run | --yes] [--site <url>]
 //   default / --dry-run  print every step and command; run no command, change no file, no network
 //   --yes                build, upload the changed R2 files, deploy Pages, check every R2 file through the site
-//   --site <url>         the deployed site for the check (default https://histmap.pages.dev)
+//   --site <url>         the deployed site for the check (default https://histmap-1nn.pages.dev)
 // Steps (main): build -> splitLarge (+ _routes.json, limits) -> uploadChanged -> deployPages -> verifyRemote.
 // The script never creates Cloudflare resources (D1, bucket, Pages project): see docs/deploy/cloudflare.md.
 import { spawnSync } from 'node:child_process';
@@ -25,7 +25,7 @@ export const R2_MAX_PUT = 314_572_800;
 export const BUCKET = 'histmap-data';
 export const PROJECT = 'histmap';
 export const BRANCH = 'main';
-export const DEFAULT_SITE = 'https://histmap.pages.dev';
+export const DEFAULT_SITE = 'https://histmap-1nn.pages.dev';
 export const VERIFY_CONCURRENCY = 8;
 export const BULK_CONCURRENCY = 8;
 // verifyRemote: each request stops after 30 s; network errors, time-outs, 404 and 5xx are tried 3 times.

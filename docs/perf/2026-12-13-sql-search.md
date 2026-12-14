@@ -69,3 +69,12 @@ tables. Task 8 measures the same queries on the real D1.
   wrapped in quotes"). Fix: `onlyIf: { etagMatches: head.etag }` (unquoted); the `ETag` header stays `httpEtag`.
 - `/api/search?q=chu&globe=earth` → 10 rows (Chu (state) first); `q=copern&globe=moon` → Copernicus (lunar crater);
   `/api/item/90` → Paris, globe earth; unknown QID → 404 `{"error":"not found"}`; `globe=EARTH` → 400.
+
+## Real D1 (2026-12-14, after the first deploy)
+
+- Remote load: 59 files, about 4 s each; `SELECT count(*) FROM items` = 1,423,699.
+- rows_read of the real SEARCH_SQL on the remote D1 (globe earth, LIMIT 25): chu 49, copern 36, paris 49, "new y" 49.
+  EXACT_SQL paris: 5. The real D1 counts more than the local workerd counter (34 max), but each search stays far
+  below the 300 limit.
+- First verify after the first deploy: 16 of 578 R2 files gave 522 (Function cold start); all gave 206 a minute later,
+  and a second `deploy --yes` uploaded only those 16 and verified 578 of 578.

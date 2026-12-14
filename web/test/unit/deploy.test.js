@@ -332,7 +332,7 @@ describe('main', () => {
     const { lines, log } = quiet();
     expect(await main(['--yes'], { ...paths(), run, fetch, log })).toBe(1);
     const text = lines.join('\n');
-    expect(text).toMatch(/histmap\.pages\.dev/);
+    expect(text).toMatch(/histmap-1nn\.pages\.dev/);
     expect(text).toMatch(/Pages is already deployed; the site is live and these R2 files failed the check: .*earth\.pmtiles.*\(5 files\)\. Fix and run again now\./);
     expect(text).toMatch(/DATA \(R2\) or DB \(D1\) binding/);
     expect(text).toMatch(/database_id.*bucket_name.*web\/wrangler\.toml/);

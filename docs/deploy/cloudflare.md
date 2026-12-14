@@ -8,8 +8,8 @@ The site runs on Cloudflare Pages. The static files (HTML, JS, JSON data) are Pa
   (binding `DATA`). Pages answers a Range request for a static asset with 200 and the full file, and the map reads
   PMTiles files with Range requests, so these files cannot be static assets.
 
-There is no custom domain. The site is at `https://histmap.pages.dev` (or the name that Cloudflare gives to the
-project when `histmap` is not free; then use `--site <url>` with the deploy script).
+There is no custom domain. The site is at `https://histmap-1nn.pages.dev` (Cloudflare added `-1nn` because
+`histmap` was not free). This is the default `--site` of the deploy script.
 
 The deploy script never creates Cloudflare resources. Nothing in the repository holds an account id, a token or an
 email address: `wrangler login` (or an API token in the environment) selects the account.
