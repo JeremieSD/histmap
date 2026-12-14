@@ -1,0 +1,15 @@
+{
+  "items": 68,
+  "files": [
+    "schema.sql",
+    "items-0001.sql",
+    "fts-0001.sql",
+    "items-9999.sql",
+    "fts-9999.sql"
+  ],
+  "by_globe": {
+    "earth": 48,
+    "mars": 10,
+    "moon": 10
+  }
+}

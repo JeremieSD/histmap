@@ -37,6 +37,7 @@ fn build() -> (tempfile::TempDir, PathBuf) {
         max_zoom: 12,
         limit: 200,
         current_year: 2026,
+        verified_thin: None,
     })
     .unwrap();
     (dir, out_dir)
@@ -127,6 +128,7 @@ fn part_file_is_refused() {
         max_zoom: 12,
         limit: 200,
         current_year: 2026,
+        verified_thin: None,
     })
     .unwrap_err()
     .to_string();
@@ -144,6 +146,7 @@ fn bad_max_zoom_is_refused() {
         max_zoom: 23,
         limit: 200,
         current_year: 2026,
+        verified_thin: None,
     })
     .unwrap_err()
     .to_string();

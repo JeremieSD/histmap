@@ -45,6 +45,50 @@ MapLibre 6 uses one worker (Safari: up to 3), so the tiles of an era change are 
 app sets half the logical processors, 1 to 4 (`src/workers.js`, `setWorkerCount`). On a 16-thread PC the era
 changes took about half the time with 4 workers (2026-10-25, `docs/perf/2026-10-25-workers-buffer.md`).
 
+## Search database (Cloudflare D1)
+
+Place search and item links can go through `/api` (Pages Functions in `functions/`, D1 database). All `.pmtiles`
+files come from R2 through `functions/data/[[path]].js`: Pages answers a Range request for a static asset with 200
+and the whole file, and the app reads PMTiles files with range requests. The other data files stay static.
+`wrangler.toml` holds the bindings (`DB`, `DATA`); it has no account id.
+
+```bash
+# 1. In WSL: the SQL files (git-ignored db-out/)
+wsl -e bash -lc 'export CARGO_TARGET_DIR=$HOME/.cache/histmap-target; cd /mnt/c/Users/Jerem/Projects/histmap/builder && cargo run --release -q -- db --items $HOME/histmap-data/items.parquet --out /mnt/c/Users/Jerem/Projects/histmap/web/db-out'
+npm run db:local -- --sql db-out --out db-out/histmap.sqlite   # optional: one SQLite file, sizes
+npm run db:d1:local -- --sql db-out   # 2. load into the local D1 (.wrangler/state, git-ignored); prints rows written
+npm run db:reads                      # 3. rows read per search (scripts/db/queries.json); exit 1 above 300
+npm run dev:api -- --seed-r2          # 4. build (mode data, VITE_SEARCH_API=/api), local R2, http://localhost:5198
+```
+
+The local D1 data is kept for each `database_id` of `wrangler.toml`. After you change `database_id` (for example from
+`local-placeholder` to the id of the real database), run `npm run db:d1:local -- --sql db-out` again: until then the
+local D1 is empty. `db:d1:local` prints the rows written for one full load (5,694,802 on 2026-12-13); the D1 free plan
+permits 100,000 rows written a day, so the remote load needs the Workers Paid plan (see `docs/deploy/cloudflare.md`).
+
+`--seed-r2` puts every `.pmtiles` file of `public/data` (578 files, one `wrangler r2 bulk put`) into the local R2
+bucket; it is necessary one time only, and again after the data changes (later: `npm run dev:api`, or
+`npm run dev:api -- --no-build` to use the `dist/` that is there). `dev:api` writes `dist/_routes.json` from
+`public/data`. `public/_routes.json` is the output for the full data set: after the set of root `.pmtiles` files
+changes, run `node scripts/deploy/routes.mjs` (a unit test compares the two when `public/data` is there).
+
+`dev:api` needs the full data in `public/data/`. In a git worktree you can make `public/data` a directory junction
+to the data of the main checkout (`New-Item -ItemType Junction -Path public\data -Target <main>\web\public\data`).
+**WARNING:** do not recursive-delete through the junction and do not delete files in it: they are the files of the
+main checkout. To remove the junction, remove only the link: `cmd /c rmdir public\data`. While the junction is
+there, each `vite build` copies the full data (about 1.9 GB) into `dist/`.
+
+## Deploy (Cloudflare Pages, D1, R2)
+
+```bash
+npm run deploy             # dry run (the default): prints each step and command, runs nothing, changes nothing
+npm run deploy -- --yes    # build, upload changed R2 files, pages deploy, check each R2 file through the site
+```
+
+The one-time steps (Workers Paid plan, login, D1, bucket, Pages project), the D1 load, the steps of the script and
+the plan limits are in `docs/deploy/cloudflare.md`. The script removes the `.pmtiles` files only from `dist/data/` (never
+through a link or junction), and keeps the last verified upload in the git-ignored `deploy-out/r2-manifest.json`.
+
 ## Base maps and Earth style
 
 - `VITE_BASEMAP_BASE`: the URL of the directory with the planet base maps `<slug>.pmtiles`

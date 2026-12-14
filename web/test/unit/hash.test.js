@@ -37,6 +37,38 @@ describe('parseHash', () => {
   });
 });
 
+describe('the future option', () => {
+  it('is in the hash only when on', () => {
+    expect(formatHash(D)).not.toContain('f=');
+    const h = formatHash({ ...D, future: true });
+    expect(h).toContain('&f=1');
+    expect(parseHash(h, D, GLOBES, 11).future).toBe(true);
+    expect(parseHash('#f=7', D, GLOBES, 11)).toEqual(D);
+  });
+});
+
+describe('the item link', () => {
+  it('reads item=Q42 and item=42 as 42', () => {
+    expect(parseHash('#item=Q42', D, GLOBES, 11).item).toBe(42);
+    expect(parseHash('#item=42', D, GLOBES, 11).item).toBe(42);
+  });
+
+  it('ignores a bad value', () => {
+    expect(parseHash('#item=Qx', D, GLOBES, 11)).toEqual(D);
+    expect(parseHash('#item=Qx', D, GLOBES, 11)).not.toHaveProperty('item');
+    expect(parseHash('#item=', D, GLOBES, 11)).not.toHaveProperty('item');
+    expect(parseHash('#item=Q0', D, GLOBES, 11)).not.toHaveProperty('item');
+  });
+
+  it('is in the hash only when set, and round-trips', () => {
+    expect(formatHash(D)).not.toContain('item=');
+    expect(formatHash({ ...D, item: undefined })).not.toContain('item=');
+    const h = formatHash({ ...D, item: 42 });
+    expect(h).toContain('&item=Q42');
+    expect(parseHash(h, D, GLOBES, 11)).toEqual({ ...D, lat: 20, item: 42 });
+  });
+});
+
 describe('formatHash', () => {
   it('round-trips', () => {
     const s = { globe: 'moon', lat: -10.123456, lon: 20.5, z: 3.25, from: -489, to: 1600, groups: [0, 4], undated: false };

@@ -16,11 +16,17 @@
     "states": "node scripts/cities/states.mjs",
     "languages": "node scripts/cities/languages.mjs",
     "provinces": "node scripts/provinces/build.mjs",
+    "search": "node scripts/search/build.mjs",
+    "db:local": "node scripts/db/local.mjs",
     "glyphs": "node scripts/glyphs/build.mjs",
     "coasts": "node scripts/coasts/build.mjs",
     "perf:build": "node scripts/perf/build.mjs",
     "perf:serve": "node scripts/perf/serve.mjs",
-    "perf": "node scripts/perf/batch.mjs"
+    "perf": "node scripts/perf/batch.mjs",
+    "db:d1:local": "node scripts/db/d1-local.mjs",
+    "db:reads": "node scripts/db/reads.mjs",
+    "dev:api": "node scripts/db/dev-api.mjs",
+    "deploy": "node scripts/deploy/deploy.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",
@@ -44,6 +50,7 @@
     "polygon-clipping": "^0.15.7",
     "polylabel": "^2.1.0",
     "vite": "^8.3.1",
-    "vitest": "^5.0.2"
+    "vitest": "^5.0.2",
+    "wrangler": "4.173.1"
   }
 }

@@ -10,6 +10,8 @@ export const NO_SELECTION = { type: 'FeatureCollection', features: [] };
 
 /** Marker stroke and label colours on the dark Celestial atlas (the default look). */
 export const DARK_LOOK = { stroke: TOKENS.space, strokeWidth: 0.8, label: TOKENS.parchment, halo: TOKENS.space };
+/** Non-Earth planetary globes have no city/country label layers, so marker labels start at low zoom. */
+export const PLANET_LOOK = { ...DARK_LOOK, labelMinZoom: 2 };
 
 export function colorExpression(groups) {
   const e = ['match', ['get', 'g']];
@@ -108,7 +110,7 @@ export function withItems(style, pmtilesUrl, groups, filter, look = DARK_LOOK, l
     type: 'symbol',
     source: SOURCE_ID,
     'source-layer': 'items',
-    minzoom: 5,
+    minzoom: look.labelMinZoom ?? 5,
     filter: labelFilter,
     layout: {
       'text-field': labelText(look, noLabel, lowNoLabel),

@@ -52,6 +52,10 @@ pub fn year_of(v: &TimeValue) -> YearOf {
     if h == 0 {
         return YearOf::Bad;
     }
+    // why: a year this large is out of range for i32 anyway; the arithmetic below would overflow i64 (`middle_overflows_i64`)
+    if h.unsigned_abs() > u64::from(u32::MAX) {
+        return YearOf::Bad;
+    }
     let a = h.abs();
     let m = match v.precision {
         8 => a / 10 * 10 + 5,

@@ -1,0 +1,13 @@
+name = "histmap-proofs"
+defaultTargets = ["Histmap", "vectors", "thin"]
+
+[[lean_lib]]
+name = "Histmap"
+
+[[lean_exe]]
+name = "vectors"
+root = "Vectors"
+
+[[lean_exe]]
+name = "thin"
+root = "ThinMain"

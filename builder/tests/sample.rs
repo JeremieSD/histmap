@@ -42,6 +42,7 @@ fn real_sample_builds() {
         max_zoom: 12,
         limit: 200,
         current_year: 2026,
+        verified_thin: None,
     })
     .unwrap();
     assert_eq!(entries[0].slug, "earth");

@@ -12,14 +12,14 @@ use rayon::prelude::*;
 use serde::{Deserialize, Serialize};
 
 use crate::config::{Globes, Groups};
-use crate::eras::era_mask;
+use crate::eras::thin_mask;
 use crate::model::{Item, MAX_LAT};
 use crate::project::{mercator, pixel_in_tile, tile_of};
 use crate::store;
 use crate::thin::{ThinInput, min_zooms};
 
 pub const EXTENT: u32 = 4096;
-/// Items for each era in each tile below the maximum zoom (spec 4.3).
+/// The items that each era holds in a tile, below the maximum zoom (spec 4.3). A tile has at most `ERA_COUNT` times this.
 pub const DEFAULT_ERA_LIMIT: u32 = 60;
 
 pub struct TilesOptions {
@@ -30,6 +30,8 @@ pub struct TilesOptions {
     pub max_zoom: u8,
     pub limit: u32,
     pub current_year: i32,
+    /// The executable `thin` of `proofs/`: the proved Lean code then computes the minimum zooms.
+    pub verified_thin: Option<PathBuf>,
 }
 
 /// One row of globes.json (spec 4.1).
@@ -102,6 +104,44 @@ fn encode_tile(items: &[Item], xy: &[(f64, f64)], idx: &[usize], z: u8, tx: u32,
     Ok(tile.to_bytes()?)
 }
 
+/// Fixed-point bits for `thin`. `floor(floor(x * 2^22) * 2^z / 2^22) = floor(x * 2^z)` for each zoom up to 22.
+const THIN_BITS: u32 = 22;
+
+/// The minimum zooms from the proved Lean executable.
+fn verified_min_zooms(exe: &Path, items: &[ThinInput], max_zoom: u8, limit: u32) -> Result<Vec<u8>> {
+    use std::io::Write;
+    let dir = tempfile_dir()?;
+    let (input, output) = (dir.join("thin-in.txt"), dir.join("thin-out.txt"));
+    let mut w = BufWriter::new(File::create(&input)?);
+    let scale = f64::from(1u32 << THIN_BITS);
+    for i in items {
+        writeln!(w, "{} {} {} {} {}", (i.x * scale) as u64, (i.y * scale) as u64, i.importance, i.qid, i.eras)?;
+    }
+    w.flush()?;
+    drop(w);
+    let status = std::process::Command::new(exe)
+        .args([max_zoom.to_string(), limit.to_string(), THIN_BITS.to_string()])
+        .arg(&input)
+        .arg(&output)
+        .status()
+        .with_context(|| format!("run {}", exe.display()))?;
+    if !status.success() {
+        bail!("{} failed: {status}", exe.display());
+    }
+    let result: Vec<u8> = fs::read_to_string(&output)?.lines().map(str::parse).collect::<Result<_, _>>()?;
+    fs::remove_dir_all(&dir)?;
+    if result.len() != items.len() {
+        bail!("{} gave {} results for {} items", exe.display(), result.len(), items.len());
+    }
+    Ok(result)
+}
+
+fn tempfile_dir() -> Result<PathBuf> {
+    let dir = std::env::temp_dir().join(format!("histmap-thin-{}", std::process::id()));
+    fs::create_dir_all(&dir)?;
+    Ok(dir)
+}
+
 fn write_globe(items: &[Item], path: &Path, slug: &str, o: &TilesOptions) -> Result<()> {
     let xy: Vec<(f64, f64)> = items.iter().map(|i| mercator(i.lon, i.lat)).collect();
     let thin: Vec<ThinInput> = items
@@ -112,10 +152,13 @@ fn write_globe(items: &[Item], path: &Path, slug: &str, o: &TilesOptions) -> Res
             y,
             importance: i.importance,
             qid: i.qid,
-            eras: era_mask(i.start_year, i.end_year, o.current_year),
+            eras: thin_mask(i.start_year, i.end_year, o.current_year),
         })
         .collect();
-    let min_zoom = min_zooms(&thin, o.max_zoom, o.limit);
+    let min_zoom = match &o.verified_thin {
+        Some(exe) => verified_min_zooms(exe, &thin, o.max_zoom, o.limit)?,
+        None => min_zooms(&thin, o.max_zoom, o.limit),
+    };
 
     let file = File::create(path).with_context(|| format!("create {}", path.display()))?;
     let mut w = PmTilesWriter::new(TileType::Mvt)

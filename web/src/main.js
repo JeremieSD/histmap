@@ -15,7 +15,7 @@ import { BORDER_ROLES, canonicalId, isBorderSource, keepBorders, slotsOf } from 
 import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
-import { DATA_BASE } from './config.js';
+import { CURRENT_YEAR, DATA_BASE, DATA_VERSION, MIN_YEAR, SEARCH_API } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
 import { EMPTY_TILES, borderSource } from './era-styles/build.js';
@@ -27,7 +27,7 @@ import { itemsFilter } from './filters.js';
 import { GLOBE_CONFIG, mergeGlobes } from './globes.js';
 import { bindHalo, pointOnGlobe } from './halo.js';
 import { defaultState, formatHash, parseHash } from './hash.js';
-import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
+import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, NO_SELECTION, PLANET_LOOK, SELECTED_SOURCE, SOURCE_ID, labelText, parseQids, withItems } from './items-layer.js';
 import { hoverText, panelModel, wheelName } from './panel-model.js';
 import { noLabelQids, parseProvinces, provincesFor, qidNumbers } from './provinces.js';
 import { RELIEF_PROTOCOL, createReliefProtocol } from './relief.js';
@@ -35,14 +35,18 @@ import { CACHE_PROTOCOL, createRequestCache } from './request-cache.js';
 import { GLYPH_RANGES, glyphUrls, styleDataUrls } from './style-assets.js';
 import { eraPresets } from './timescale.js';
 import {
-  bindPanelClose, bindPanelToggle, bindSlider, bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu,
-  buildGroupList, clearMessage, clearMessageIf, closePanel, closeWheel, hideHover, isWheelOpen, markPreset,
-  openPanel, openWheel, setEra, setLoading, showHover, showMessage, showSummary,
+  bindFuture, bindPanelClose, bindPanelToggle, bindPlayToggle, bindSearch, bindShareLink, bindShortcuts, bindSlider,
+  bindUndated, buildEraPresets, buildEraTicks, buildGlobeMenu, buildGroupList, clearMessage, clearMessageIf, closePanel,
+  closeWheel, hideHover, isWheelOpen, markPreset, openPanel, openWheel, setEra, setGlobeKind, setLoading,
+  setPlaying, setSnapshotLabel, showHover, showMessage, showSummary, updatePlanetUndatedHint,
 } from './ui.js';
+import { createSearchApi } from './search-api.js';
+import { normalizeQuery, parseSearchIndex, rangeForItem, searchPlaces } from './search.js';
 import { pickWheelItems, wheelLayout } from './wheel.js';
 import { debounce, perFrame, throttle, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 import { workerCountFor } from './workers.js';
+import { formatYear } from './years.js';
 
 maplibregl.setWorkerUrl(workerUrl);
 maplibregl.setWorkerCount(workerCountFor(navigator.hardwareConcurrency));
@@ -130,6 +134,7 @@ async function start() {
   }
   const globes = mergeGlobes(entries, document.baseURI, GLOBE_CONFIG);
   const state = parseHash(location.hash, defaultState(groups.length), globes.map((g) => g.slug), groups.length);
+  if (!SEARCH_API) delete state.item; // item links (#item=) need the search API
   // The archive headers of the first style (the markers, and an era raster) load while the map is made:
   // the style waits for them, and on a slow network each is a round trip (composeStyle uses these loads).
   {
@@ -191,8 +196,12 @@ async function start() {
     return [];
   }));
   // The province names are decoration too (today style only): no names and no message if provinces.json fails.
+  let provincesList = [];
   let provincesPromise = null;
-  const loadProvinces = () => (provincesPromise ??= firstBorders.then(() => getJson('provinces.json')).then(parseProvinces, () => {
+  const loadProvinces = () => (provincesPromise ??= firstBorders.then(() => getJson('provinces.json')).then((json) => {
+    provincesList = parseProvinces(json);
+    return provincesList;
+  }, () => {
     provincesPromise = null;
     return [];
   }));
@@ -228,8 +237,8 @@ async function start() {
   /** The QIDs without a marker label in a style of `era`: the states in a quiet look, and the provinces: those of
    *  provinces.json in the today era, the historical provinces in an older era. */
   const noLabelFor = (era) => noLabelQids(era, lookOf(era).quiet, { states, provinces: provinceQids, historical: historicalQids });
-  /** The marker look of `era` (the dark look without an era style). */
-  const lookOf = (era) => (era ? ERA_DEFS[era].look : DARK_LOOK);
+  /** The marker look of `era` (PLANET_LOOK on non-Earth globes so surface labels appear at low zoom). */
+  const lookOf = (era, globe = currentGlobe()) => (era ? ERA_DEFS[era].look : (globe?.slug && globe.slug !== 'earth' ? PLANET_LOOK : DARK_LOOK));
   /** Whether the style of `era` draws images (drawings, sea pattern, name ribbons) that must be rasterised first. */
   const hasImages = (era) => ERA_DEFS[era].drawings !== false;
   /** The marker label filter: in an era style, the era city name replaces the marker label of a city named then. */
@@ -272,7 +281,7 @@ async function start() {
     if (!globe.url) return { style, era, filters: null, message: null };
     try {
       if (!markers) throw new Error('marker archive');
-      const look = lookOf(era);
+      const look = lookOf(era, globe);
       const filters = filterKey(era);
       const noLabel = noLabelFor(era);
       const lowNoLabel = lowNoLabelFor(era);
@@ -494,8 +503,21 @@ async function start() {
     });
   }
 
+  let lastWheel = null; // { point, items, more } of the last opened wheel, for "Back to N places"
+  let playTimer = null;
+  let playingStep = false;
+  function stopPlay() {
+    if (playTimer !== null) {
+      clearInterval(playTimer);
+      playTimer = null;
+    }
+    setPlaying(false);
+  }
+
   async function showGlobe(slug, animate = false) {
     const my = ++generation;
+    stopPlay();
+    lastWheel = null;
     debug.ready = false;
     globeIdle = false;
     globeBordersDone = false;
@@ -504,6 +526,9 @@ async function start() {
     selected = null; // the selection ring belongs to the old globe
     const globe = globes.find((g) => g.slug === slug) ?? globes[0];
     state.globe = globe.slug;
+    const isEarth = hasEras(globe);
+    setGlobeKind(isEarth, state.undated);
+    if (!isEarth) setSnapshotLabel(null);
     const { style: full, era, noLabel, message } = await composeStyle(globe);
     if (my !== generation) return; // a newer globe change started
     globeLoading = false;
@@ -765,6 +790,7 @@ async function start() {
       if (!(await bordersSwapped(my))) return;
       bordersFailed = null;
       debug.borders = { start: snap.start, end: snap.end };
+      setSnapshotLabel(snap.end !== null ? `Borders: ${formatYear(snap.end)}` : null);
       if (prefetchEra) {
         prefetchOtherEras(prefetchEra);
         prefetchEra = null;
@@ -778,6 +804,7 @@ async function start() {
       if (my !== bordersGeneration) return;
       bordersFailed = key; // null if the index failed: then each settle tries again
       debug.borders = null;
+      setSnapshotLabel(null);
       // No borders and no names (spec 4.5); the markers still work. Emptied at once (no await), so that the
       // shown state below is always the state of the sources; parked layers go in place first.
       swapBorders();
@@ -929,21 +956,28 @@ async function start() {
     map.getSource(SELECTED_SOURCE)?.setData(data);
   };
 
-  buildGlobeMenu(globes, state.globe, (slug) => {
+  const globeMenu = buildGlobeMenu(globes, state.globe, (slug) => {
     closePanel();
+    setItemLink(undefined);
     const { start } = globeChangeCamera(matchMedia('(prefers-reduced-motion: reduce)').matches);
     map.jumpTo(start);
     showGlobe(slug, true);
   });
-  buildGroupList(groups, state.groups, (list) => {
+  const groupList = buildGroupList(groups, state.groups, (list) => {
     state.groups = list;
     applyFilter();
   });
-  bindUndated(state.undated, (on) => {
+  const undatedCtrl = bindUndated(state.undated, (on) => {
     state.undated = on;
+    updatePlanetUndatedHint(hasEras(currentGlobe()), on);
+    applyFilter();
+  });
+  const futureCtrl = bindFuture(state.future, (on) => {
+    state.future = on;
     applyFilter();
   });
   const slider = bindSlider(state.from, state.to, (from, to) => {
+    if (!playingStep) stopPlay();
     state.from = from;
     state.to = to;
     markPreset(from, to);
@@ -956,13 +990,219 @@ async function start() {
   buildEraTicks();
   // An era shortcut changes the style and borders at once, without the 250 ms wait of a drag.
   buildEraPresets((from, to) => {
+    stopPlay();
     slider.setRange(from, to);
     dragFilter.flush();
     settleSoon.flush();
   });
   markPreset(state.from, state.to);
   bindPanelToggle();
-  bindPanelClose(() => select(null));
+  // With SEARCH_API: search through the API, and item links (#item=). Without it: search.json, no item links.
+  const searchApi = SEARCH_API ? createSearchApi({ base: SEARCH_API, version: DATA_VERSION }) : null;
+  // The item link (#item=) is in the hash only while the panel of a searched or linked item is open.
+  const setItemLink = (qid) => {
+    if (!searchApi) return;
+    const next = Number.isInteger(qid) && qid > 0 ? qid : undefined;
+    if (state.item === next) return;
+    state.item = next;
+    writeHash();
+  };
+  bindPanelClose(() => {
+    select(null);
+    setItemLink(undefined);
+  });
+
+  const togglePlay = async () => {
+    if (playTimer !== null) {
+      stopPlay();
+      return;
+    }
+    if (!hasEras(currentGlobe())) return;
+    let years = [];
+    try {
+      years = await borders.years();
+    } catch {
+      years = [];
+    }
+    const inRange = years.filter((y) => y >= MIN_YEAR && y <= CURRENT_YEAR);
+    const steps = inRange.length ? inRange : Array.from({ length: 50 }, (_, i) => Math.min(CURRENT_YEAR, MIN_YEAR + i * 100));
+    const span = Math.max(10, Math.min(200, state.to - state.from || 100));
+    const advance = () => {
+      if (!hasEras(currentGlobe())) {
+        stopPlay();
+        return;
+      }
+      const next = steps.find((y) => y > state.to) ?? steps[0];
+      const lo = Math.max(MIN_YEAR, next - span);
+      playingStep = true;
+      slider.setRange(lo, next);
+      playingStep = false;
+      dragFilter.flush();
+      settleSoon.flush();
+    };
+    setPlaying(true);
+    advance();
+    playTimer = setInterval(advance, 1400);
+  };
+  bindPlayToggle(togglePlay);
+
+  bindShareLink(() => {
+    const c = map.getCenter();
+    Object.assign(state, { lat: c.lat, lon: c.lng, z: map.getZoom() });
+    history.replaceState(null, '', formatHash(state));
+    return location.href;
+  });
+
+  const stepEra = (delta) => {
+    const presets = eraPresets().filter((p) => p.id !== 'all');
+    const curEra = eraFor(state.to);
+    const idx = Math.max(0, presets.findIndex((p) => eraFor(p.to) === curEra));
+    const next = presets[Math.max(0, Math.min(presets.length - 1, idx + delta))];
+    if (!next) return;
+    stopPlay();
+    slider.setRange(next.from, next.to);
+    dragFilter.flush();
+    settleSoon.flush();
+  };
+  bindShortcuts({
+    onPrevEra: () => stepEra(-1),
+    onNextEra: () => stepEra(1),
+    onTogglePlay: togglePlay,
+  });
+
+  const groupNameOf = (g) => groups.find((x) => x.index === g)?.name ?? 'Place';
+  let searchIndex = [];
+  let searchIndexPromise = null;
+  let searchCtrl = { refresh: () => {} };
+  // With SEARCH_API, search.json is not loaded: the API answers for each query on every globe. Its rows are the
+  // index for that query (and globe) only; until they come (or when the API fails) the local results show.
+  let apiAsked = null; // { query, globe } of the last API call
+  let apiIndex = { query: null, globe: null, rows: [] };
+  let latestQuery = null;
+  const apiIndexFor = (query, globe) => {
+    if (apiIndex.query === query && apiIndex.globe === globe) return apiIndex.rows;
+    if (normalizeQuery(query).length < 2 || (apiAsked?.query === query && apiAsked.globe === globe)) return [];
+    apiAsked = { query, globe };
+    searchApi.search(query, globe).then((tuples) => {
+      // An answer for an older query (or another globe) is dropped; null keeps the local results.
+      if (tuples === null || latestQuery !== query || currentGlobe().slug !== globe) return;
+      apiIndex = { query, globe, rows: parseSearchIndex(tuples) };
+      searchCtrl.refresh();
+    }).catch(() => {}); // a bad answer keeps the local results
+    return [];
+  };
+  const loadSearchIndex = () => (searchIndexPromise ??= getJson('search.json').then((json) => {
+    searchIndex = parseSearchIndex(json);
+    searchCtrl.refresh();
+    return searchIndex;
+  }, () => {
+    searchIndexPromise = null;
+    return [];
+  }));
+
+  searchCtrl = bindSearch({
+    onOpen() {
+      if (currentGlobe().slug === 'earth') {
+        if (hasEras(currentGlobe()) && cities.length === 0) loadCities();
+        if (!searchApi && searchIndex.length === 0) loadSearchIndex();
+      }
+    },
+    onSearch(query) {
+      const isEarth = currentGlobe().slug === 'earth';
+      const hasEarthAtlas = hasEras(currentGlobe());
+      if (hasEarthAtlas && cities.length === 0) loadCities();
+      if (!searchApi && isEarth && searchIndex.length === 0) loadSearchIndex();
+      latestQuery = query;
+      const countries = [];
+      if (hasEarthAtlas && slots.end?.sid && map.getSource(slots.end.sid)) {
+        try {
+          for (const f of map.querySourceFeatures(slots.end.sid, { sourceLayer: 'lines' })) {
+            if (f.properties?.k === 'label' && f.geometry?.type === 'Point') {
+              const [lon, lat] = f.geometry.coordinates;
+              countries.push({ name: f.properties.name, en: f.properties.en, lat, lon });
+            }
+          }
+        } catch {
+          // source may still be loading
+        }
+      }
+      const features = [];
+      if (map.getSource(SOURCE_ID)) {
+        try {
+          for (const f of map.querySourceFeatures(SOURCE_ID, { sourceLayer: 'items' })) {
+            // why: geometry is a getter of MapLibre's feature class, so a spread copy has none
+            features.push({ ...f, geometry: f.geometry, _groupName: groupNameOf(f.properties?.g) });
+          }
+        } catch {
+          // source may still be loading
+        }
+      }
+      return searchPlaces(query, {
+        cities: hasEarthAtlas ? cities : [],
+        provinces: hasEarthAtlas ? provincesList : [],
+        countries,
+        features,
+        index: searchApi ? apiIndexFor(query, currentGlobe().slug) : (isEarth ? searchIndex : []),
+        groupNameOf,
+        year: state.to,
+      });
+    },
+    onPick: pickItem,
+  });
+
+  // Search results and item links (#item=): fly to the place; open the panel of an item.
+  function pickItem(item) {
+    stopPlay();
+    closeWheel();
+    if (Number.isInteger(item.g) && !state.groups.includes(item.g)) {
+      state.groups = [...state.groups, item.g].sort((a, b) => a - b);
+      groupList.setSelected(state.groups);
+      applyFilter();
+    }
+    if (item.s !== undefined && item.s !== null) {
+      const adj = rangeForItem(item, state.from, state.to, MIN_YEAR, CURRENT_YEAR);
+      if (adj) {
+        slider.setRange(adj.from, adj.to);
+        dragFilter.flush();
+        settleSoon.flush();
+      }
+    }
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    map.flyTo({ center: [item.lon, item.lat], zoom: Math.max(map.getZoom(), item.zoom), duration: reduced ? 0 : 900 });
+    if (item.feature) {
+      openItem(item.feature, false, true);
+    } else if (item.qid !== undefined && item.title) {
+      openItem({
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: [item.lon, item.lat] },
+        properties: { qid: item.qid, label: item.name, title: item.title, s: item.s, e: item.e, g: item.g },
+      }, false, true);
+    } else {
+      setItemLink(undefined);
+    }
+  }
+
+  // #item=: the API gives the item and its globe; on no answer nothing opens (and no message shows).
+  async function openLinkedItem(qid) {
+    const row = searchApi ? await searchApi.item(qid) : null;
+    if (state.item !== qid) return; // the link changed while the API answered
+    if (!row || !globes.some((g) => g.slug === row.globe) || !Number.isFinite(row.lat) || !Number.isFinite(row.lon)) {
+      setItemLink(undefined);
+      return;
+    }
+    if (row.globe !== state.globe) {
+      closePanel();
+      globeMenu.setValue(row.globe);
+      await showGlobe(row.globe, false);
+      if (state.globe !== row.globe) return;
+    }
+    if (!map.isStyleLoaded()) await new Promise((r) => map.once('idle', r));
+    if (state.item !== qid || state.globe !== row.globe) return;
+    pickItem({
+      name: row.name, lat: row.lat, lon: row.lon, zoom: 7, qid: row.qid, title: row.title || row.name,
+      s: row.s ?? null, e: row.e ?? null, g: row.g,
+    });
+  }
 
   map.on('dataloading', () => setLoading(true));
   map.on('idle', loadingEnded);
@@ -975,6 +1215,17 @@ async function start() {
     map.getCanvas().style.cursor = '';
     hideHover();
   });
+
+  // One marker under the click opens the panel; two or more open the spider wheel.
+  // Only a small box is queried: large boxes find almost nothing in globe view (MapLibre).
+  const PICK_PX = 12;
+  const markersNear = (point) => map
+    .queryRenderedFeatures([[point.x - PICK_PX, point.y - PICK_PX], [point.x + PICK_PX, point.y + PICK_PX]], { layers: [CIRCLE_LAYER] })
+    .filter((f) => {
+      const q = map.project(f.geometry.coordinates);
+      return Math.hypot(q.x - point.x, q.y - point.y) <= PICK_PX;
+    });
+
   if (matchMedia('(hover: hover)').matches) {
     // A marker under the pointer gives its hover text; else the topmost map name (a city, province or
     // country name of the era style) gives "Local (English)". The map names have it only in the today
@@ -990,7 +1241,9 @@ async function start() {
       const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
       map.getCanvas().style.cursor = marker ? 'pointer' : '';
       if (marker) {
-        showHover(hoverText(marker.properties), point.x, point.y);
+        const stackCount = new Set(markersNear(point).map((f) => f.properties.qid)).size;
+        const base = hoverText(marker.properties);
+        showHover(stackCount > 1 ? `${base} (+${stackCount - 1} more)` : base, point.x, point.y);
         return;
       }
       const name = hits.map((f) => nameHoverText(canonicalId(f.layer.id), f.properties)).find(Boolean);
@@ -1012,49 +1265,85 @@ async function start() {
       hideHover();
     });
   }
-  async function openItem(feature) {
+
+  const colorOf = (g) => groups.find((x) => x.index === g)?.color ?? '#888888';
+  function showWheelAt(point, items, more) {
+    lastWheel = { point, items, more };
+    hideHover();
+    const layout = wheelLayout(items.length);
+    openWheel(
+      point,
+      items.map((f, k) => ({ ...wheelName(f.properties), color: colorOf(f.properties.g), at: layout[k] })),
+      more,
+      (k) => openItem(items[k], true),
+    );
+  }
+
+  // link: the panel is of a searched or linked item (its QID goes into the hash as item=).
+  async function openItem(feature, fromWheel = false, link = false) {
     const props = feature.properties;
+    setItemLink(link ? Number(props.qid) : undefined);
     const model = panelModel(props, groups);
+    if (!fromWheel) lastWheel = null;
     hideHover();
     closeWheel();
     select(feature);
-    openPanel(model);
+    const total = lastWheel ? lastWheel.items.length + lastWheel.more : 0;
+    const back = fromWheel && lastWheel
+      ? { backLabel: `Back to ${total} places`, onBack: () => lastWheel && showWheelAt(lastWheel.point, lastWheel.items, lastWheel.more) }
+      : {};
+    openPanel(model, back);
     showSummary(model.qid, await fetchSummary(props.title));
   }
 
-  // One marker under the click opens the panel; two or more open the spider wheel.
-  // Only a small box is queried: large boxes find almost nothing in globe view (MapLibre).
-  const PICK_PX = 12;
-  const colorOf = (g) => groups.find((x) => x.index === g)?.color ?? '#888888';
   map.on('click', (e) => {
     closeWheel();
     if (!map.getLayer(CIRCLE_LAYER) || !pointOnGlobe(map, e.point)) return;
-    const { x, y } = e.point;
-    const near = map
-      .queryRenderedFeatures([[x - PICK_PX, y - PICK_PX], [x + PICK_PX, y + PICK_PX]], { layers: [CIRCLE_LAYER] })
-      .filter((f) => {
-        const q = map.project(f.geometry.coordinates);
-        return Math.hypot(q.x - x, q.y - y) <= PICK_PX;
-      });
-    const { items, more } = pickWheelItems(near);
+    const { items, more } = pickWheelItems(markersNear(e.point));
     if (items.length === 0) return;
     if (items.length === 1) {
       openItem(items[0]);
       return;
     }
-    hideHover();
-    const layout = wheelLayout(items.length);
-    openWheel(
-      e.point,
-      items.map((f, k) => ({ ...wheelName(f.properties), color: colorOf(f.properties.g), at: layout[k] })),
-      more,
-      (k) => openItem(items[k]),
-    );
+    showWheelAt(e.point, items, more);
   });
-  map.on('movestart', () => closeWheel());
+  map.on('movestart', () => {
+    lastWheel = null;
+    closeWheel();
+  });
   // A click on a panel (not the map) also closes the wheel.
   document.addEventListener('pointerdown', (e) => {
     if (isWheelOpen() && !e.target.closest('#wheel') && !e.target.closest('#map')) closeWheel();
+  });
+
+  // React to manual hash edits or browser history navigation.
+  window.addEventListener('hashchange', () => {
+    const next = parseHash(location.hash, defaultState(groups.length), globes.map((g) => g.slug), groups.length);
+    if (!searchApi) delete next.item;
+    stopPlay();
+    lastWheel = null;
+    closeWheel();
+    const globeChanged = next.globe !== state.globe;
+    const itemChanged = next.item !== state.item;
+    Object.assign(state, next);
+    state.item = next.item;
+    if (itemChanged && !globeChanged && closePanel()) select(null);
+    globeMenu.setValue(state.globe);
+    groupList.setSelected(state.groups);
+    undatedCtrl.setValue(state.undated);
+    futureCtrl.setValue(state.future);
+    slider.setRange(state.from, state.to, true);
+    markPreset(state.from, state.to);
+    map.jumpTo({ center: [state.lon, state.lat], zoom: state.z });
+    if (globeChanged) {
+      closePanel();
+      showGlobe(state.globe, false);
+    } else {
+      updatePlanetUndatedHint(hasEras(currentGlobe()), state.undated);
+      applyFilter();
+      settle();
+    }
+    if (itemChanged && state.item !== undefined) openLinkedItem(state.item);
   });
 
   // The border archives (lines, and areas for a style with fills) of the first range open and the city names
@@ -1076,6 +1365,7 @@ async function start() {
     }
   }
   await showGlobe(state.globe);
+  if (state.item !== undefined) openLinkedItem(state.item);
 }
 
 start();
