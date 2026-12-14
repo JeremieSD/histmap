@@ -1,7 +1,10 @@
 # histmap web site
 
-Static site: MapLibre globe with the markers from the builder (`../builder`).
-Design: `docs/superpowers/specs/2026-09-28-histmap-design.md`, section 5.
+MapLibre globe with the markers from the builder (`../builder`). Live: https://histmap-1nn.pages.dev (Cloudflare
+Pages, D1 and R2; see "Deploy" below). A push to `master` also publishes a build with the sample data on GitHub Pages
+(`.github/workflows/deploy.yml`).
+Design: `docs/superpowers/specs/2026-09-28-histmap-design.md`, section 5; search and hosting:
+`docs/superpowers/specs/2026-12-13-sql-search-cloudflare-design.md`.
 
 ## Develop
 
@@ -20,9 +23,15 @@ npm run e2e        # end-to-end tests (Playwright, offline base map)
 
 ## Build for production
 
+The Cloudflare site is built by `npm run deploy` (see "Deploy" below): mode `data` with `VITE_SEARCH_API=/api`. To
+build for an other static host:
+
 ```bash
 VITE_DATA_BASE=https://<tiles-host>/ npm run build
 ```
+
+- `VITE_SEARCH_API`: the URL of the search API (for example `/api`). When it is empty (the default), search uses
+  `search.json` of the data directory, and item links (`#item=`) are off.
 
 - `VITE_DATA_BASE`: the URL of the directory with `globes.json`, `groups.json` and the `.pmtiles` files
   (default `./sample/`).
