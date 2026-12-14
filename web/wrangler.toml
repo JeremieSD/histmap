@@ -6,7 +6,7 @@ compatibility_date = "2026-12-13"
 [[d1_databases]]
 binding = "DB"
 database_name = "histmap"
-database_id = "local-placeholder"
+database_id = "7bb8a252-6734-4646-a9d1-ee093d8a05e3"
 
 [[r2_buckets]]
 binding = "DATA"
