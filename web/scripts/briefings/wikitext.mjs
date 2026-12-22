@@ -43,7 +43,7 @@ function template(body) {
   if (/^composition bar/i.test(name)) return `${plain[0]}/${plain[1]}`;
   if (/^(start|end|birth|death|film)?[- ]?date/i.test(name)) return plain.filter((a) => /^\d+$/.test(a)).slice(0, 3).join('-');
   if (/^(ill|interlanguage link)$/i.test(name)) return plain[0] ?? '';
-  if (/^convert$/i.test(name)) return plain.slice(0, 2).join(' ');
+  if (/^(convert|cvt)$/i.test(name)) return plain.slice(0, 2).join(' ');
   if (LIST.test(name)) return plain.map((a) => a.replace(/^\*\s*/gm, '').trim()).filter(Boolean).join('; ');
   if (SECOND.test(name)) return plain[1] ?? plain[0] ?? '';
   if (FIRST.test(name)) return plain[0] ?? '';

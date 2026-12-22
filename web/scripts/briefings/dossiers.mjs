@@ -2,33 +2,27 @@
 // -> briefings-work/dossiers/<id>.md (plain text from English Wikipedia, CC BY-SA 4.0, numbered sources) and
 //    <id>.sources.json (the numbered sources: title, permanent link of the revision, date of the revision).
 // The writer of a briefing reads only the dossier; check.mjs tests the briefing against it. The folder is git-ignored.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { COUNTRY_LIST } from './countries.mjs';
 import { createFetcher } from './fetch.mjs';
+import { short } from './names.mjs';
+import { daysOf, electionRows, newsOf, portalOf, rowOf } from './watch.mjs';
 import { createWikipedia } from './wikipedia.mjs';
-import { cut, infobox, lead, links, plain, sections, stripNotes } from './wikitext.mjs';
+import { cut, infobox, lead, links, plain, sections } from './wikitext.mjs';
 
 const work = fileURLToPath(new URL('../../briefings-work/', import.meta.url));
 // why the pause: Wikipedia lets a client with no contact address make only a few requests a minute.
 const get = createFetcher({ dir: `${work}cache`, pauseMs: 3000 });
-const { load, page } = createWikipedia(get);
+const { load, fillLeaders, page } = createWikipedia(get);
 mkdirSync(`${work}dossiers`, { recursive: true });
 const figures = JSON.parse(readFileSync(new URL('../../public/briefings/figures.json', import.meta.url), 'utf8'));
 const YEAR = new Date().getUTCFullYear();
+/** In the first half of a year the article about it is short: the events of the last months are in the one before. */
+const LAST_YEAR = new Date().getUTCMonth() < 6 ? YEAR - 1 : null;
 const MAX_PARTIES = 14;
-
-
-/** The row of each country in "List of next general elections": name -> raw wikitext. */
-function electionRows(text) {
-  const rows = new Map();
-  for (const raw of stripNotes(text).split(/^\|-.*$/m)) {
-    const m = /\{\{\s*(?:flag|flagcountry|flagu)\s*\|\s*([^|}]+)/i.exec(raw);
-    if (m && !rows.has(m[1].trim())) rows.set(m[1].trim(), raw);
-  }
-  return rows;
-}
+const NEWS_DAYS = 14;
 
 /** chamber title -> { text, parties: [title, the largest first] } of the infobox as Wikipedia shows it. */
 const shown = new Map();
@@ -96,12 +90,14 @@ function partyText(p) {
   return `${facts.join('\n')}\n${cut(lead(p.text), 1000)}${policy ? `\n[What it wants]\n${policy}` : ''}`;
 }
 
-/** The year article: the incumbents, the events to come, and the latest events that fit. */
-function yearText(p, room) {
-  const all = sections(p.text);
-  const parts = all.filter((s) => s.level === 2 && /incumbent|scheduled|predicted|upcoming|expected/i.test(s.title)).map((s) => `[${s.title}]\n${cut(plain(s.text), 1500)}`);
-  const events = all.find((s) => s.level === 2 && /^events/i.test(s.title));
-  const text = events ? plain(events.text) : '';
+const eventsText = (p) => {
+  const events = sections(p?.text ?? '').find((s) => s.level === 2 && /^events/i.test(s.title));
+  return events ? plain(events.text) : '';
+};
+/** The year article: the incumbents, the events to come, and the latest events that fit. `over` = an older year: only its events. */
+function yearText(p, room, over = false) {
+  const parts = over ? [] : sections(p.text).filter((s) => s.level === 2 && /incumbent|scheduled|predicted|upcoming|expected/i.test(s.title)).map((s) => `[${s.title}]\n${cut(plain(s.text), 1500)}`);
+  const text = eventsText(p);
   // why: the end of the list is the newest; a long year loses its first months
   if (text) parts.push(`[Events${text.length > room ? ', the latest' : ''}]\n${text.length > room ? text.slice(-room).replace(/^[^\n]*\n/, '') : text}`);
   return parts.join('\n');
@@ -109,9 +105,8 @@ function yearText(p, room) {
 
 // The pages of a country come in steps, because each step reads the links of the step before. Every step is loaded
 // for all countries together: 50 pages in a request, not one request for a country.
-const short = (c) => c.inName.replace(/^the /, '');
 const titlesOf = (c) => ({
-  year: `${YEAR} in ${c.inName}`, politics: `Politics of ${c.inName}`,
+  year: `${YEAR} in ${c.inName}`, lastYear: LAST_YEAR ? `${LAST_YEAR} in ${c.inName}` : '', politics: `Politics of ${c.inName}`,
   list: `List of political parties in ${c.inName}`, economy: `Economy of ${c.inName}`,
 });
 const mainBox = (c) => infobox(page(c.title)?.text ?? '');
@@ -120,7 +115,6 @@ const chamberOf = (c) => {
   return links(box.lower_house ?? '')[0] ?? links(box.legislature ?? '')[0];
 };
 const electionsOf = (row) => (row ? links(row).filter((l) => /election/i.test(l) && /\d{4}|next/i.test(l)).slice(0, 4) : []);
-const rowOf = (c, rows) => rows.get(c.title) ?? rows.get(c.name) ?? rows.get(short(c)) ?? rows.get(c.inName);
 const groupLinks = (c) => [...new Set([...(shown.get(chamberOf(c))?.parties ?? []).slice(0, 30), ...partyLinks(infobox(page(chamberOf(c))?.text ?? '')).slice(0, 24)])];
 const unique = (list) => [...new Map(list.map((p) => [p.title, p])).values()];
 
@@ -135,8 +129,16 @@ function otherLinks(c, rows) {
     .filter((x) => /party|movement|front|union|congress|alliance|coalition|league|rally|democra|national|people/i.test(x)).slice(0, 25);
 }
 
+/** The news pages with news about the country: the last two weeks, and the days that its page on the site names as a source. */
+const lastDays = daysOf(new Date(Date.now() - NEWS_DAYS * 86_400_000).toISOString().slice(0, 10), new Date().toISOString().slice(0, 10)).map(portalOf);
+function newsTitles(c) {
+  const file = new URL(`../../public/briefings/pages/${c.id}.json`, import.meta.url);
+  const cited = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).sources.map((s) => s.title).filter((t) => t.startsWith('Portal:Current events/')) : [];
+  return [...new Set([...cited, ...lastDays])];
+}
+
 function dossier(c, rows) {
-  const { year, politics, list, economy } = titlesOf(c);
+  const { year, lastYear, politics, list, economy } = titlesOf(c);
   const main = page(c.title);
   if (!main) throw new Error(`${c.id}: no article ${c.title}`);
   const box = infobox(main.text);
@@ -158,6 +160,8 @@ function dossier(c, rows) {
   const wanted = sections(main.text).filter((s) => s.level === 2 && /politic|government|governance|foreign|military|econom/i.test(s.title));
   add(main, `${facts}\n${wanted.map((s) => `[${s.title}] ${cut(plain(s.text), 2400)}`).join('\n')}`);
   add(yearPage, yearPage && yearText(yearPage, 9000));
+  const before = LAST_YEAR && (page(lastYear) ?? page(`${LAST_YEAR} in ${short(c)}`));
+  if (before) add(before, yearText(before, Math.max(3000, 9000 - eventsText(yearPage).length), true));
   if (row) add(page('List of next general elections'), `Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):\n${plain(`{|\n|-\n${row}\n|}`)}`);
   add(page(politics), page(politics) && cut(lead(page(politics).text), 2200));
   if (chamber && page(chamber)) {
@@ -172,6 +176,7 @@ function dossier(c, rows) {
   add(page(economy), page(economy) && cut(lead(page(economy).text), 1500));
   for (const p of parties) add(p, partyText(p));
   if (parties.length < 3 && page(list)) add(page(list), cut(plain(page(list).text), 5000));
+  for (const p of newsTitles(c).map(page)) add(p, newsOf(p?.text, '').filter((n) => n.ids.includes(c.id)).map((n) => n.text).join('\n'));
   const fig = figures.countries[c.id];
   for (const [from, about] of Object.entries(figures.sources)) {
     const lines = [];
@@ -200,10 +205,12 @@ const step = async (name, titles) => {
   await load(titles);
   console.log(`loaded ${name}: ${titles.length} titles`);
 };
-await step('countries', todo.flatMap((c) => [c.title, ...Object.values(titlesOf(c)), `${YEAR} in ${short(c)}`]));
+await step('countries', todo.flatMap((c) => [c.title, ...Object.values(titlesOf(c)), `${YEAR} in ${short(c)}`, LAST_YEAR && `${LAST_YEAR} in ${short(c)}`]));
+await fillLeaders(todo.map((c) => c.title));
 await step('chambers and elections', todo.flatMap((c) => [chamberOf(c), ...electionsOf(rowOf(c, rows))]));
 for (const c of todo) await loadChamber(chamberOf(c));
 console.log('loaded the seat tables');
+await step('news', todo.flatMap(newsTitles));
 await step('parties', todo.flatMap(groupLinks));
 await step('more parties', todo.flatMap((c) => otherLinks(c, rows)));
 let failed = 0;

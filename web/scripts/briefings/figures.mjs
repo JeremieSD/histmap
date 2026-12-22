@@ -11,6 +11,8 @@ const FIRST_YEAR = 2019;
 const get = createFetcher({ dir: `${root}briefings-work/cache` });
 const today = new Date().toISOString().slice(0, 10);
 const thisYear = Number(today.slice(0, 4));
+// Until about July the statistics have no final value for last year: it is a forecast too.
+const firstForecast = Number(today.slice(5, 7)) < 7 ? thisYear - 1 : thisYear;
 
 /** World Bank series of all countries: iso3 -> [{ y, v, f }], oldest first. */
 async function worldBank(indicator, source) {
@@ -102,9 +104,8 @@ for (const { id, iso3 } of COUNTRY_LIST) {
     const lastPast = past.at(-1)?.y ?? 0;
     points = [...past, ...(prospects.series.get(iso3) ?? []).filter((p) => p.y > lastPast)];
   }
-  // A year that is not over at the build has no final value: from this year on, each value is a forecast.
   if (points.length >= 3) {
-    entry.growth = { from, points: points.map((p) => ({ y: p.y, v: round(p.v, 1), ...(p.y >= thisYear && { f: 1 }) })) };
+    entry.growth = { from, points: points.map((p) => ({ y: p.y, v: round(p.v, 1), ...(p.y >= firstForecast && { f: 1 }) })) };
   }
   for (const k of Object.keys(entry)) if (!entry[k]) delete entry[k];
   countries[id] = entry;

@@ -49,7 +49,7 @@ export const isoDay = (date = new Date()) => date.toISOString().slice(0, 10);
 export function ageNotice(page, today = isoDay()) {
   const { next } = page;
   if (next && lastDay(next.date) < today) {
-    return `The ${lowerFirst(next.what)} was due ${next.by ? 'by' : 'in'} ${formatDate(next.date)}`.replace(/ in (\d+ \w+ \d+)$/, ' on $1')
+    return `The ${lowerFirst(next.what)} ${/elections$/.test(next.what) ? 'were' : 'was'} due ${next.by ? 'by' : 'in'} ${formatDate(next.date)}`.replace(/ in (\d+ \w+ \d+)$/, ' on $1')
       + ', after this page was written. The government and the parties below can be out of date.';
   }
   const days = Math.round((Date.parse(today) - Date.parse(page.asOf)) / DAY);

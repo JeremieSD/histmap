@@ -1,5 +1,5 @@
 // The DOM of the Countries tab. Page texts are data: they go in as text nodes, never as HTML.
-import { LIKELIHOOD, ROLES, STANCES, ageNotice, axisEnd, chamberSegments, formatDate, isoDay, linePoints, nextVotes } from './model.js';
+import { LIKELIHOOD, ROLES, STANCES, ageNotice, axisEnd, chamberSegments, formatDate, isoDay, lastDay, linePoints, nextVotes } from './model.js';
 
 /** An element: h('p', { class: 'x' }, 'text', child, ...); null children are left out. */
 export function h(tag, props = {}, ...children) {
@@ -72,11 +72,12 @@ export function homeView(entries, today = isoDay()) {
   );
 }
 
-function facts(page, figures) {
+function facts(page, figures, today) {
+  const over = page.next && lastDay(page.next.date) < today; // the notice says it too
   const rows = [
     ['System', page.system],
     ...page.leaders.map((l) => [l.role, l.party ? `${l.name} (${l.party})` : l.name]),
-    ['Next vote', page.next ? `${page.next.what}, ${page.next.by ? 'by ' : ''}${formatDate(page.next.date)}` : 'No date is set'],
+    [over ? 'Last known vote' : 'Next vote', page.next ? `${page.next.what}, ${page.next.by ? 'by ' : ''}${formatDate(page.next.date)}` : 'No date is set'],
     figures.population && ['Population', `${compact(figures.population.v)} (${figures.population.y})`],
     figures.gdpPerHead && ['GDP per person', `$${number.format(figures.gdpPerHead.v)} (${figures.gdpPerHead.y})`],
     figures.inflation && ['Inflation', `${figures.inflation.v}% (${figures.inflation.y})`],
@@ -281,6 +282,7 @@ const PARTS = { situation: 'The situation now', armed: 'Armed groups', outlook: 
 export function countryView({ page, figures = {}, figureSources, long, local, colour, mapLink }, today = isoDay()) {
   const own = long?.countries[page.id];
   const notice = ageNotice(page, today);
+  const calendar = page.calendar.filter((c) => lastDay(c.date) >= today);
   return h(
     'article', { class: 'country', style: colour ? `--country: ${colour}` : null },
     h('p', { class: 'back' }, h('a', { href: '#' }, 'All countries')),
@@ -289,7 +291,7 @@ export function countryView({ page, figures = {}, figureSources, long, local, co
     notice && h('p', { class: 'notice', role: 'note' }, notice),
     h('p', { class: 'summary' }, page.summary),
     h('nav', { class: 'parts', 'aria-label': 'Parts of this page' }, Object.entries(PARTS).map(([id, name]) => h('a', { href: `#${id}`, 'data-part': id }, name))),
-    facts(page, figures),
+    facts(page, figures, today),
     h(
       'section', { 'aria-labelledby': 'situation' },
       h('h2', { id: 'situation', tabindex: '-1' }, 'The situation now'),
@@ -300,9 +302,9 @@ export function countryView({ page, figures = {}, figureSources, long, local, co
       'section', { 'aria-labelledby': 'outlook' },
       h('h2', { id: 'outlook', tabindex: '-1' }, 'What comes next'),
       h('ul', { class: 'expected' }, page.expected.map((e) => h('li', { class: e.likelihood }, h('b', {}, LIKELIHOOD[e.likelihood]), h('span', {}, e.text, refLinks(e.refs))))),
-      page.calendar.length > 0 && [
+      calendar.length > 0 && [
         h('h3', {}, 'On the calendar'),
-        h('dl', { class: 'calendar' }, page.calendar.map((c) => [h('dt', {}, formatDate(c.date)), h('dd', {}, c.text, refLinks(c.refs))])),
+        h('dl', { class: 'calendar' }, calendar.map((c) => [h('dt', {}, formatDate(c.date)), h('dd', {}, c.text, refLinks(c.refs))])),
       ],
       figures.growth && growthChart(figures.growth, figureSources),
     ),

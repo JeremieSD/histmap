@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { COUNTRY_LIST } from './countries.mjs';
 import { createFetcher } from './fetch.mjs';
+import { count, mentions, namesOf } from './names.mjs';
 import { createWikipedia } from './wikipedia.mjs';
 import { cut, infobox, lead, links, plain, sections, stripNotes } from './wikitext.mjs';
 
@@ -18,6 +19,7 @@ mkdirSync(`${work}dossiers-long`, { recursive: true });
 const longTerm = JSON.parse(readFileSync(new URL('../../public/briefings/long-term.json', import.meta.url), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 const YEAR = Number(today.slice(0, 4));
+const FIGURES_YEAR = longTerm.now; // the numbers of long-term.json can be from last year
 const MAX_CONFLICTS = 6;
 const MAX_GROUPS = 14;
 
@@ -29,22 +31,6 @@ const AI_LAW = 'Regulation of artificial intelligence';
 const REGIONS = ['Climate change in Africa', 'Climate change in Europe', 'Climate change in Asia', 'Climate change in the Caribbean', 'Climate change in the Middle East and North Africa',
   'Climate change in South America', 'Effects of climate change on small island countries', 'Sea level rise', 'Climate change in Oceania', 'Desertification'];
 const EU = new Set(['austria', 'belgium', 'bulgaria', 'croatia', 'cyprus', 'czechia', 'czech-republic', 'denmark', 'estonia', 'finland', 'france', 'germany', 'greece', 'hungary', 'ireland', 'italy', 'latvia', 'lithuania', 'luxembourg', 'malta', 'netherlands', 'poland', 'portugal', 'romania', 'slovakia', 'slovenia', 'spain', 'sweden']);
-
-/** Other names of a country in the lists of Wikipedia. */
-const ALIASES = {
-  'dr-congo': ['Democratic Republic of the Congo', 'DR Congo'], congo: ['Republic of the Congo', 'Republic of Congo'],
-  'ivory-coast': ['Ivory Coast', "Côte d'Ivoire"], myanmar: ['Myanmar', 'Burma'], 'east-timor': ['East Timor', 'Timor-Leste'],
-  palestine: ['Palestine', 'Gaza Strip', 'West Bank'], 'united-kingdom': ['United Kingdom', 'Northern Ireland'],
-  'united-states': ['United States'], micronesia: ['Micronesia'], georgia: ['Georgia'], ireland: ['Republic of Ireland', 'Ireland'],
-  'saint-vincent': ['Saint Vincent and the Grenadines'], 'sao-tome-and-principe': ['São Tomé and Príncipe'], turkey: ['Turkey', 'Türkiye'],
-};
-const short = (c) => c.inName.replace(/^the /, '');
-const namesOf = (c) => ALIASES[c.id] ?? [...new Set([c.title.replace(/ \(.*\)$/, ''), short(c), c.name])];
-const literal = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-// "Niger" is not "Nigeria", "Guinea" is not "Guinea-Bissau" or "Papua New Guinea", "Congo" is not "DR Congo", "Sudan" is not "South Sudan".
-const testOf = new Map(COUNTRY_LIST.map((c) => [c.id, new RegExp(`(?<!\\p{L}|New |Equatorial |South |Democratic Republic of the |New South )(?:${namesOf(c).map(literal).join('|')}|\\{\\{${c.iso3}\\}\\})(?!\\p{L}|-Bissau)`, 'u')]));
-const mentions = (c, text) => testOf.get(c.id).test(text ?? '');
-const count = (c, text) => (text.match(new RegExp(testOf.get(c.id).source, 'gu')) ?? []).length;
 
 const unique = (list) => [...new Map(list.filter(Boolean).map((p) => [p.title, p])).values()];
 
@@ -69,8 +55,11 @@ function pick(p, wanted, room, unwanted = /histor|see also|reference|note|furthe
 const rowsOf = (title) => stripNotes(page(title).text).split(/^\|-.*$/m).slice(1);
 /** Rows of the list of conflicts: { place (raw), links, text }. The place is the cell with the flags. */
 let conflicts;
+let conflictYears; // the two years of the columns with the deaths, for example "2025", "2026"
 function readConflicts() {
   const main = sections(page(CONFLICTS).text).find((s) => /^List of current/.test(s.title)).text;
+  conflictYears = [...main.matchAll(/\b(20\d\d) fatalities/g)].slice(0, 2).map((m) => m[1]);
+  if (conflictYears.length < 2) throw new Error(`${CONFLICTS}: the columns with the deaths are not there`);
   conflicts = main.split(/^\|-.*$/m).slice(1).map((raw) => {
     const cells = raw.split(/\n\s*\|(?!\})/);
     const place = cells.find((x, i) => i > 1 && /\{\{\s*flag/i.test(x)) ?? '';
@@ -157,7 +146,7 @@ const titlesOf = (c) => {
     people: [`Demographics of ${x}`], ageing: [`Aging of ${x}`, `Ageing of ${x}`, `Aging in ${x}`, `Population decline in ${x}`], moves: [`Immigration to ${x}`, `Emigration from ${x}`],
     ai: [`Artificial intelligence industry in ${x}`, `Artificial intelligence in ${x}`, `Regulation of artificial intelligence in ${x}`],
     climate: [`Climate change in ${x}`, `Environmental issues in ${x}`, `Climate of ${x}`], energy: [`Renewable energy in ${x}`, `Energy in ${x}`],
-    economy: [`Economy of ${x}`], more: [`${YEAR} in ${x}`, `Science and technology in ${x}`, `Telecommunications in ${x}`, `Internet in ${x}`, `Politics of ${x}`, c.title],
+    economy: [`Economy of ${x}`], more: [`${YEAR} in ${x}`, `${YEAR - 1} in ${x}`, `Science and technology in ${x}`, `Telecommunications in ${x}`, `Internet in ${x}`, `Politics of ${x}`, c.title],
   };
 };
 const PLAN = /\b(vision|agenda|plan|strategy|horizon)\b.*\b20[3-9]\d\b|\b20[3-9]\d\b.*\b(vision|agenda|plan|strategy)\b/i;
@@ -261,7 +250,7 @@ function figureSources(c) {
   }
   if (f.ai) out.push([microsoft, [`People aged 15 to 64 who used a generative AI tool: ${f.ai.v}% (quarter that ended on ${f.ai.day})${f.ai.before ? `, ${f.ai.before.v}% (quarter that ended on ${f.ai.before.day})` : ''}. The world: 18.8% in the second quarter of 2026. An estimate from Microsoft, made from the use of its own products.`]]);
   if (f.exposed) out.push([ilo, [`Workers in occupations that generative AI can change (all four levels of exposure): ${f.exposed.v}% (${f.exposed.y})${f.exposed.high !== undefined ? `; in the highest level, where most tasks can be automated: ${f.exposed.high}%` : ''}.`]]);
-  if (f.deaths) out.push([ucdp, [`Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): ${YEAR - 1}: ${f.deaths[YEAR - 1] ?? 'no data'}; ${YEAR}, first three quarters, provisional: ${f.deaths[YEAR] ?? 'no data'}.`]]);
+  if (f.deaths) out.push([ucdp, [`Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): ${FIGURES_YEAR - 1}: ${f.deaths[FIGURES_YEAR - 1] ?? 'no data'}; ${FIGURES_YEAR}, first three quarters, provisional: ${f.deaths[FIGURES_YEAR] ?? 'no data'}.`]]);
   return out;
 }
 
@@ -280,7 +269,7 @@ function dossier(c) {
   out.push('\n# PART 1: ARMED GROUPS');
   const rows = conflictRows(c);
   const held = territoryRows(c);
-  wiki(page(CONFLICTS), rows.length ? `Rows about this country (start | conflict | continent | places | all deaths | deaths in ${YEAR - 1} | deaths in ${YEAR}):\n${rows.map((r) => cut(r.text.replace(/\n/g, '; '), 900)).join('\n')}` : 'The list of armed conflicts that go on now has no conflict on the territory of this country.');
+  wiki(page(CONFLICTS), rows.length ? `Rows about this country (start | conflict | continent | places | all deaths | deaths in ${conflictYears[0]} | deaths in ${conflictYears[1]}):\n${rows.map((r) => cut(r.text.replace(/\n/g, '; '), 900)).join('\n')}` : 'The list of armed conflicts that go on now has no conflict on the territory of this country.');
   if (held.length) wiki(page(TERRITORY), `Rows (state | group | conflict | since | territory | notes | leader | seat):\n${held.map((r) => cut(plain(`{|\n|-\n${r}\n|}`).replace(/\n/g, '; '), 700)).join('\n')}`);
   const conflictsHere = conflictPages(c);
   const groupsHere = groups(c);

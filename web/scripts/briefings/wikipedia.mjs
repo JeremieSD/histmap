@@ -1,5 +1,6 @@
 // Articles of English Wikipedia as wikitext, 50 titles in one request (the limit of the API).
 const BATCH = 50;
+const LEADER = /\{\{(?:current leader|current [\w ]+ monarch|incumbent) ?[^{}]*\}\}/gi;
 
 /** @param {(url: string) => Promise<string>} get a fetcher of fetch.mjs */
 export function createWikipedia(get) {
@@ -32,5 +33,20 @@ export function createWikipedia(get) {
     }
   }
 
-  return { load, page: (t) => pages.get(t) ?? null };
+  /** Some articles take their leaders from templates ("{{Current leader|Sweden|Monarch}}"): puts the names in the text. */
+  async function fillLeaders(titles) {
+    const found = titles.map((t) => pages.get(t)).filter(Boolean);
+    const wanted = [...new Set(found.flatMap((p) => p.text.match(LEADER) ?? []))];
+    const names = new Map();
+    for (let i = 0; i < wanted.length; i += BATCH) {
+      const batch = wanted.slice(i, i + BATCH);
+      const query = new URLSearchParams({ action: 'expandtemplates', format: 'json', formatversion: '2', prop: 'wikitext', text: batch.join('\n@@\n') });
+      const out = JSON.parse(await get(`https://en.wikipedia.org/w/api.php?${query}`)).expandtemplates.wikitext.split('\n@@\n');
+      if (out.length !== batch.length) throw new Error('expandtemplates: another number of names');
+      batch.forEach((t, k) => names.set(t, out[k].trim()));
+    }
+    for (const p of found) p.text = p.text.replace(LEADER, (t) => names.get(t));
+  }
+
+  return { load, fillLeaders, page: (t) => pages.get(t) ?? null };
 }

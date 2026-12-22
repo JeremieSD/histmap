@@ -4,29 +4,13 @@
 // This script looks for a statement with no quote, and for a quote that is not in the source that it names.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { flat, quoteParts, sentences, sourceTexts } from './text.mjs';
 
 const work = fileURLToPath(new URL('../../briefings-work/', import.meta.url));
 const programmes = fileURLToPath(new URL('programmes/', import.meta.url));
 const read = (file) => readFileSync(file, 'utf8');
 
-/** The same text for the same words: no accents, plain quotation marks and hyphens, one space, small letters. */
-const flat = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '').replace(/[‘’`´]/g, "'").replace(/[“”«»]/g, '"')
-  .replace(/[‐-―−]/g, '-').replace(/[\s*]+/g, ' ').toLowerCase().trim();
-/** A point after an abbreviation or inside a name does not end a sentence. */
-const sentences = (text) => text.replace(/\b(St|Dr|Mr|Mrs|vs|No|Gen|Col|U\.S|al)\. /g, '$1.\u0001')
-  .split(/(?<=[.!?]["')]?)\s+(?=[A-Z0-9"'(])/).map((s) => s.replaceAll('\u0001', ' ').trim()).filter(Boolean);
-
-/** ref -> the text of that source, for the two dossiers and the programmes of a country. */
-function sourceTexts(id) {
-  const out = new Map();
-  for (const [file, sign] of [['dossiers', ''], ['dossiers-long', 'l']]) {
-    const parts = read(`${work}${file}/${id}.md`).split(sign ? /^#* ?SOURCE L(\d+)\b/m : /^#* ?SOURCE (\d+)\b/m);
-    for (let i = 1; i < parts.length; i += 2) out.set(sign + parts[i], flat(parts[i + 1]));
-  }
-  const more = `${programmes}${id}.json`;
-  if (existsSync(more)) JSON.parse(read(more)).forEach((s, i) => out.set(`p${i + 1}`, flat(`${s.title} ${s.date} ${s.text}`)));
-  return out;
-}
+const sourcesOf = (id) => sourceTexts(read(`${work}dossiers/${id}.md`), read(`${work}dossiers-long/${id}.md`), existsSync(`${programmes}${id}.json`) ? JSON.parse(read(`${programmes}${id}.json`)) : []);
 
 /** What is not proved in one country. */
 function openPoints(id) {
@@ -34,7 +18,7 @@ function openPoints(id) {
   if (!existsSync(file)) return ['there is no proof file'];
   const { armed } = JSON.parse(read(`${work}drafts/${id}.json`));
   const proofs = JSON.parse(read(file));
-  const sources = sourceTexts(id);
+  const sources = sourcesOf(id);
   const items = new Map([['armed text', { refs: armed.refs, statements: sentences(armed.text) }]]);
   for (const g of armed.groups) items.set(g.name, { refs: g.refs, statements: [g.area, g.strength, ...g.aims, ...sentences(g.now)].filter(Boolean) });
   const bad = [];
@@ -50,7 +34,7 @@ function openPoints(id) {
     } else if (!item.refs.map(String).includes(String(ref))) bad.push(`${where}: ${ref} is not in the refs of the item`);
     else {
       const text = sources.get(String(ref)) ?? '';
-      for (const q of quote.split(/\[?(?:\.\.\.|…)\]?/)) if (!text.includes(flat(q))) bad.push(`${where}: not in ${ref}: "${q.trim().slice(0, 120)}"`);
+      for (const q of quoteParts(quote)) if (!text.includes(flat(q))) bad.push(`${where}: not in ${ref}: "${q.trim().slice(0, 120)}"`);
     }
   }
   return bad;

@@ -58,6 +58,7 @@ describe('dates', () => {
     expect(ageNotice(page, '2027-04-18')).toBeNull();
     expect(ageNotice(page, '2027-04-19')).toBe('The parliamentary election was due on 18 April 2027, after this page was written. The government and the parties below can be out of date.');
     expect(ageNotice({ ...page, next: { ...page.next, date: '2027-04', by: true } }, '2027-05-01')).toContain('was due by April 2027');
+    expect(ageNotice({ ...page, next: { ...page.next, what: 'Presidential and legislative elections' } }, '2027-04-19')).toContain('The presidential and legislative elections were due on');
     expect(ageNotice({ ...page, next: null }, '2027-06-01')).toBeNull();
     expect(ageNotice({ ...page, next: null }, '2027-07-22')).toContain('7 months old');
   });
@@ -159,6 +160,16 @@ describe('view', () => {
     expect(text).toMatch(/Northern Army NA.*Where.*The north.*Wants.*Independence.*Now.*Hill Guard/s);
     expect(countryView({ page: samplePage() }).querySelector('.deaths')).toBeNull();
   });
+  it('leaves out the events that are over, and does not call a past vote the next one', () => {
+    const page = samplePage({ calendar: [{ date: '2027-01-10', text: 'Summit of the neighbours', refs: [1] }, { date: '2027-04-18', text: 'Parliamentary election', refs: [2] }] });
+    const text = (today) => countryView({ page }, today).textContent;
+    expect(text('2027-01-10')).toContain('Summit of the neighbours');
+    expect(text('2027-01-11')).not.toContain('Summit of the neighbours');
+    expect(text('2027-04-18')).toContain('Next vote');
+    expect(text('2027-04-19')).toContain('Last known vote');
+    expect(text('2027-04-19')).not.toContain('On the calendar');
+  });
+
   it('gives the deaths once: when the text has them, only the credit follows', () => {
     const page = samplePage();
     page.armed.text = 'The Uppsala Conflict Data Program counted 1,234 deaths in 2025.';

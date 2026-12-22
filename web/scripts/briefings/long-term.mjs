@@ -11,6 +11,9 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const get = createFetcher({ dir: `${root}briefings-work/cache`, pauseMs: 500 });
 const today = new Date().toISOString().slice(0, 10);
 const NOW = Number(today.slice(0, 4));
+// The deaths of a year: provisional to September in autumn, final about in the next June. The page says "from January
+// to September", so in another month this script would give a wrong number with a good look.
+if (Number(today.slice(5, 7)) < 10) throw new Error('run this only from October to December (see the comment)');
 const YEARS = Array.from({ length: 31 }, (_, i) => 1950 + i * 5); // the points of the lines
 const round = (v, digits) => Number(v.toFixed(digits));
 

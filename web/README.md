@@ -35,8 +35,19 @@ page; "Show on the map" goes back. The texts are static files in `public/briefin
 | `figures.json` | Population, GDP per person, inflation, unemployment, growth with forecast (World Bank, OECD) |
 | `long-term.json` | Population, fertility rate and age from 1950 to 2100, users of generative AI, jobs that it can change, deaths in armed conflicts |
 
-The page says so when its text is more than 180 days old, or when the vote that it calls the next one is over. To
-write pages again (all, or only some ids):
+The page says so when its text is more than 180 days old, or when the vote that it calls the next one is over; events of
+the calendar that are over do not show. **To keep the pages up to date**, `scripts/briefings/UPDATING.md` has the weekly
+run (an AI agent does it, a person approves it):
+
+```bash
+npm run briefings:due                            # which pages are out of date, and the news since the last run
+npm run briefings:renew -- france germany        # new source texts, a draft from the live page, and only what is new
+npm run briefings:changes                        # what differs from the live site (origin/master)
+```
+
+`due` compares the leaders and the election dates on Wikipedia with `scripts/briefings/watch.json` (in git, the last look).
+A run has at most 10 pages: the wrong ones first, then the oldest, so that each page gets its turn about every 24 weeks.
+To write pages from nothing (all, or only some ids):
 
 ```bash
 npm run briefings:figures                        # figures.json
