@@ -1,0 +1,224 @@
+{
+ "id": "guyana",
+ "name": "Guyana",
+ "asOf": "2026-12-22",
+ "summary": "Guyana is governed by President Irfaan Ali, whose party won the 2025 election with a majority of seats. Offshore oil makes its economy grow faster than almost any other, while a new opposition party and a border dispute with Venezuela mark politics.",
+ "system": "Parliamentary republic with an executive president",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Irfaan Ali",
+   "party": "People's Progressive Party/Civic"
+  },
+  {
+   "role": "Prime Minister and First Vice President",
+   "name": "Mark Phillips",
+   "party": "People's Progressive Party/Civic"
+  },
+  {
+   "role": "Second Vice President",
+   "name": "Bharrat Jagdeo",
+   "party": "People's Progressive Party/Civic"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Ali's People's Progressive Party/Civic (PPP/C) won the election of 1 September 2025 and holds 36 of the 65 seats in the National Assembly. A new party, We Invest in Nationhood (WIN), founded in June 2025 by the US-sanctioned businessman Azruddin Mohamed, came second with 16 seats. For the first time the long-time opposition party PNCR did not lead the opposition. Mohamed became Leader of the Opposition in January 2026. Politics is divided along ethnic lines: the PPP/C draws its base from Indo-Guyanese voters and the PNCR mainly from Afro-Guyanese voters. The newspaper Stabroek News, in print since 1986, stopped publishing on 15 March. King Charles III made a state visit on 30 and 31 October.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Offshore oil, produced since 2019, has changed the economy. The World Bank says real GDP grew 43.8% in 2024, and it forecasts 16.3% in 2026. The country produced 261.1 million barrels of oil in 2025, and the non-oil economy also grew fast. The Natural Resource Fund held $3.25 billion at the end of 2025. The World Bank names overheating, falling oil prices and weaker non-oil competitiveness as the main risks. The United States put a 12.5% tariff on Guyana in July.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Guyana and Venezuela dispute their border. On the Cuyuni River, which marks it, a soldier was injured in a shooting during a patrol in May, and unidentified gunmen fired on a Guyana Defence Force boat on 29 May. In January the government suspended the licences of 107 Brazilian miners who did not declare or sell their gold.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "On 19 July the passenger ferry MV Barima capsized near Charity and at least 73 people died. Unemployment was 12% in 2025 and inflation 3.3%, in a country of about 836,000 people.",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays very fast but uneven. The World Bank forecasts 16.3% in 2026, 23.5% in 2027 and 21.2% in 2028, driven by oil.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due in September 2030. The PPP/C has a majority of 36 of 65 seats until then.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More clashes happen on the Cuyuni River border with Venezuela, after the shootings in May 2026.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the government deals with WIN's proposal to renegotiate terms with ExxonMobil for a larger share of oil money. This depends on how strong WIN's 16 seats make it, and on what oil prices do.",
+   "refs": [
+    5,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-09",
+   "text": "Latest date for the next general election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-09",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 65
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "People's Progressive Party/Civic",
+   "short": "PPP/C",
+   "role": "government",
+   "position": "Social democratic, multi-ethnic",
+   "seats": 36,
+   "aims": [
+    "Double electricity production and halve its cost to consumers through the gas-to-energy build-out",
+    "Bring offshore gas ashore to supply cheap cooking gas and a domestic fertiliser plant",
+    "Distribute more than one million high-yielding coconut seedlings in five years"
+   ],
+   "refs": [
+    2,
+    4,
+    9
+   ]
+  },
+  {
+   "name": "We Invest in Nationhood",
+   "short": "WIN",
+   "role": "opposition",
+   "position": "Populist, grassroots",
+   "seats": 16,
+   "aims": [
+    "Lower value-added tax (VAT)",
+    "Higher civil servants' wages and more welfare spending",
+    "A possible renegotiation with ExxonMobil to get more oil revenue",
+    "Fairer access to housing and opportunities"
+   ],
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "name": "People's National Congress Reform",
+   "short": "PNCR",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 12,
+   "aims": [
+    "Pay every adult a G$100,000 (Guyanese dollars) cash transfer and raise the tax-free threshold to G$400,000 a month in its first 100 days (APNU Coalition manifesto, 2025)",
+    "Raise the old-age pension to G$100,000 a month and public sector pay by up to 35%",
+    "Engage ExxonMobil to increase Guyana's benefits from the Stabroek Block contract, publish all oil and gas contracts, and set up an independent Petroleum Commission"
+   ],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Guyana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383139137",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "National Assembly (Guyana)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747278",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Guyanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390441063",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "People's Progressive Party/Civic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978297",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "We Invest in Nationhood",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040110",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Guyana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391524400",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Budget Speech 2026",
+   "url": "https://finance.gov.gy/wp-content/uploads/2026/01/Budget_Speech_2026.pdf",
+   "date": "2026-01-28",
+   "publisher": "Ministry of Finance, Guyana"
+  },
+  {
+   "title": "People's National Congress Reform",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979253",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "APNU Coalition Manifesto 2025",
+   "url": "https://pncreform.com/wp-content/uploads/2025/08/APNU-Manifesto-2025.pdf",
+   "date": "2025-08",
+   "publisher": "People's National Congress Reform / APNU Coalition"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "ethiopia",
+ "name": "Ethiopia",
+ "asOf": "2026-12-22",
+ "summary": "Ethiopia's ruling Prosperity Party won the June 2026 election with a huge majority, while fighting goes on in Tigray and Amhara and armed groups formed an alliance to overthrow the government. In December parliament approved constitutional amendments.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Abiy Ahmed",
+   "party": "Prosperity Party"
+  },
+  {
+   "role": "President",
+   "name": "Taye Atske Selassie",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Prosperity Party of Prime Minister Abiy Ahmed won 438 of the 547 seats in the election of 1 June 2026. Conflict kept many people from voting, and the whole of Tigray did not vote. Before the vote there were concerns about government pressure on the opposition and about a plan to move to a presidential system. On 3 December the House of Peoples' Representatives approved constitutional amendments that include abolishing the office of prime minister and the right of regions to secede. In February the media authority withdrew the licence of the outlet Addis Standard, on charges of harming national interests.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Fighting returned to Tigray in 2026. Flights stopped in January after clashes between federal forces and the TPLF. The TPLF said in April that it retook the regional government, and clashes began again in September. On 4 October it left the capital, Mekelle. On 20 September seven armed groups, among them Fano, the TPLF and the OLA, formed an alliance that says it aims to overthrow the federal government. The Fano insurgency in Amhara continues, and in October drone strikes on a displacement camp in Amhara killed at least 15 people. Ethnic clashes in Moyale and attacks on Orthodox Christians in Oromia also killed people.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Eritrea cut diplomatic relations on 1 October, after Ethiopia had said in February that Eritrean forces took part in the Tigray war and killed many civilians. Relations with Sudan are tense: Sudan recalled its ambassador in May, accusing Ethiopia of a drone attack on Khartoum airport, and Ethiopia closed the Sudanese consulate in Asosa in November.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth has been among the fastest in the world, and the World Bank puts it at 9.8% in 2025. The government is slowly privatising and opening the financial sector, but it keeps telecoms, insurance, transport and retail as strategic sectors. About half of the people are under 18, and job creation does not keep pace with the number of graduates. Inflation was 13.2% in 2025.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "How the approved amendments change the system of government is undecided. They end the office of prime minister, and observers feared before the vote that Abiy would move to a presidential system to stay in power. The result depends on what office replaces it.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The fighting in Tigray and Amhara continues. Armed groups have joined in an alliance to overthrow the government, clashes with federal forces went on through the autumn, and Eritrea cut its relations with Ethiopia amid the fighting.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong: the World Bank forecasts 8% in 2026 and 6.9% in 2027.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-10",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2031-06",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Peoples' Representatives",
+  "seats": 547
+ },
+ "partiesNote": {
+  "text": "Many seats in the House are vacant, because voting could not take place in conflict areas, including all of Tigray. The Prosperity Party formed in 2019 from the old ruling coalition and most ethnic regional parties. The armed groups of the alliance EPFAS sit outside parliament and say they want to overthrow the federal government.",
+  "refs": [
+   1,
+   3,
+   6,
+   7
+  ]
+ },
+ "parties": [
+  {
+   "name": "Prosperity Party",
+   "short": "PP",
+   "role": "government",
+   "position": "Civic nationalist, economic liberal",
+   "seats": 438,
+   "aims": [
+    "Carry out the constitutional amendments approved on 3 December 2026: five federal working languages and an independent Federal Constitutional Court",
+    "Give clearer protection and compensation for property and land"
+   ],
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Ethiopian Citizens for Social Justice",
+   "short": "EZEMA",
+   "role": "government",
+   "position": "Liberal",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "National Movement of Amhara",
+   "short": "NaMA",
+   "role": "opposition",
+   "position": "Amhara nationalist",
+   "seats": 6,
+   "aims": [
+    "Wants those behind the killings during the June 2019 coup attempt in Amhara Region held accountable (2019)"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Ethiopian Peoples' Forces Alliance for Survival",
+   "short": "EPFAS",
+   "role": "outside",
+   "position": "Alliance of armed groups",
+   "seats": null,
+   "aims": [
+    "Overthrow the federal government",
+    "Set up a provisional government"
+   ],
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Ethiopia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390042648",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Ethiopian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384403662",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Economy of Ethiopia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392628383",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Peoples' Representatives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390310585",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Prosperity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029110",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ethiopia's Constitutional Amendments: Grounds, Key Revisions and National Significance",
+   "url": "https://www.ena.et/web/eng/w/eng_10125940",
+   "date": "2026-12-21",
+   "publisher": "Ethiopian News Agency (ENA)"
+  },
+  {
+   "title": "Ethiopian Citizens for Social Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028818",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Movement of Amhara",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030744",
+   "date": "2026-12-01"
+  }
+ ]
+}

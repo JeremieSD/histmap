@@ -1,0 +1,264 @@
+{
+ "id": "bolivia",
+ "name": "Bolivia",
+ "asOf": "2026-12-22",
+ "summary": "Bolivia has a centre-right government under President Rodrigo Paz, who ended two decades of rule by the socialist MAS in 2025. The economy is shrinking, there was a wave of protests in 2026, and an IMF loan was approved in September.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Rodrigo Paz",
+   "party": "Christian Democratic Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Edmand Lara",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Rodrigo Paz won the runoff of 19 October 2025 with 55.0% of the vote and took office on 8 November 2025. It was the first time that the presidency changed hands through a runoff, and it ended two decades of MAS dominance. In the Chamber of Deputies, his Christian Democratic Party and the Unity alliance hold 75 of 130 seats. Libre and APB Súmate, with 44 seats, support them. The old ruling party MAS kept only two seats. Regional elections took place in March and April 2026.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is shrinking: the World Bank estimates growth of minus 1.6% in 2025 and minus 3.2% in 2026, with inflation of 19.5% in 2025. Shortages of fuel, food and medicine hurt the previous government in 2024 and 2025. In September 2026 the Assembly approved an IMF loan of $1.9 billion. On 31 October Paz declared a national state of emergency because of damage from El Niño.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Protests grew in 2026. In May Paz repealed a law that allowed the mortgaging of land, after widespread protests. In June he signed a law that makes it easier to declare a state of emergency, and on 20 June he declared one in answer to nationwide antigovernment protests and road blockades. A minister survived two ambushes by protesters on 23 May.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Drug trafficking made the news twice. On 13 March police arrested Sebastián Marset, a suspected Uruguayan cartel leader, in Santa Cruz de la Sierra. On 7 December police repelled an attack by 32 gunmen on a hospital in the same city, an attempt to free a Brazilian trafficker who awaits extradition.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy shrinks again in 2026 and then recovers. The World Bank forecasts a fall of 3.2% in 2026 and growth of 4% in 2027 and 3.2% in 2028.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Paz has a working majority in the Chamber of Deputies: his party and Unity hold 75 of 130 seats, and supporting parties hold 44 more. The next general election is due by November 2030.",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the protests of 2026 return. The government repealed one law and gave itself easier emergency powers. The outcome depends on how it handles an economy that is shrinking, with inflation near 20%.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-11",
+   "text": "Latest date for the next general election",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-11",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 130
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Christian Democratic Party",
+   "short": "PDC",
+   "role": "government",
+   "position": "Centre-right, conservative",
+   "seats": 49,
+   "aims": [
+    "Cut the share of public resources run by the central state from 80% to 50% (“Agenda 50/50”)",
+    "Lift the fuel subsidy, with exceptions for vulnerable groups",
+    "Make credit easier and cut taxes and tariffs (“capitalism for all”)",
+    "Reform the judiciary and digitalise state purchasing"
+   ],
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Unity",
+   "short": "Unity",
+   "role": "government",
+   "position": "Economic liberal, populist",
+   "seats": 26,
+   "aims": [
+    "Cut 40 to 60% of state spending lines such as advertising, travel and consultancies, saving 2,483 million bolivianos a year (2025 plan)",
+    "Close the state newspaper and suspend state TV and radio for 60 days while a public media law is drafted"
+   ],
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Libre",
+   "short": "Libre",
+   "role": "support",
+   "position": "Right-wing, conservative liberal",
+   "seats": 39,
+   "aims": [
+    "Run a small state that spends only what it earns",
+    "Make citizens direct owners of strategic state companies",
+    "Digitalise the state, reform the justice system and give more power to the regions"
+   ],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "APB Súmate",
+   "short": "APB",
+   "role": "support",
+   "position": "Conservative, regional",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Popular Alliance",
+   "short": "AP",
+   "role": "opposition",
+   "position": "Left-wing populist, indigenist",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Movimiento al Socialismo",
+   "short": "MAS",
+   "role": "opposition",
+   "position": "Democratic socialist, left-wing populist",
+   "seats": 2,
+   "aims": [
+    "A plurinational state based on the autonomy of indigenous peoples",
+    "Buen vivir (living well) as an alternative to capitalist development, in its 2006 development plan"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Bolivia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390148378",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Chamber of Deputies (Bolivia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744951",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Bolivian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378208893",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Christian Democratic Party (Bolivia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979697",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Los 3 cambios clave que Rodrigo Paz planea implementar como nuevo presidente de Bolivia",
+   "url": "https://www.latercera.com/tendencias/noticia/los-3-cambios-clave-que-rodrigo-paz-planea-implementar-como-nuevo-presidente-de-bolivia/",
+   "date": "2025-10-20",
+   "publisher": "La Tercera"
+  },
+  {
+   "title": "Unity (Bolivia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039880",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Doria Medina presentó “Se acabó la fiesta”, su primer decreto si gana las elecciones",
+   "url": "https://www.lostiempos.com/actualidad/pais/20250708/doria-medina-presento-se-acabo-fiesta-su-primer-decreto-si-gana-elecciones",
+   "date": "2025-07-08",
+   "publisher": "Los Tiempos"
+  },
+  {
+   "title": "Libre (Bolivia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039808",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Tuto presenta los 7 pilares de su propuesta en el Salar",
+   "url": "https://correodelsur.com/politica/20250617/tuto-presenta-los-7-pilares-de-su-propuesta-en-el-salar.html",
+   "date": "2025-06-17",
+   "publisher": "Correo del Sur"
+  },
+  {
+   "title": "APB Súmate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039309",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Popular Alliance (Bolivia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390124748",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Movimiento al Socialismo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391152203",
+   "date": "2026-12-12"
+  }
+ ]
+}

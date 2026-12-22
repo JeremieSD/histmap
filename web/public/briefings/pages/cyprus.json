@@ -1,0 +1,296 @@
+{
+ "id": "cyprus",
+ "name": "Cyprus",
+ "asOf": "2026-12-22",
+ "summary": "Cyprus is run by President Nikos Christodoulides, an independent whose supporters lost seats in the May 2026 election. The island is still divided, and the country faced a missile and drone scare in March after strikes on Iran. The next presidential election is due in 2028.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Nikos Christodoulides",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Nikos Christodoulides is an independent who has held office since 2023. In the parliamentary election of 24 May 2026 the Democratic Rally and the left-wing AKEL kept their seats, but the centrist parties that back the president lost ground: EDEK and DIPA lost all their seats. The far-right ELAM gained four seats and became joint third. Two new parties entered: ALMA, which stands on anti-corruption, and Direct Democracy, founded by a social media personality. In January the head of the president's office resigned amid allegations that he used his position to win favours for would-be investors in return for cash.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Services employ about 82% of workers, and tourism is the largest single sector, with 14% of output. Growth was 4.8% in 2025, while prices rose by only 0.1% and unemployment was 4.9%. Financial services and shipping also matter, and large offshore natural gas finds are a factor for the future.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 1 March 2026 Iran fired two ballistic missiles towards Cyprus after Israeli and US strikes on Iran. Both were intercepted before they reached the island. A drone also hit the British base at Akrotiri. The UK, Greece, France, Italy, Spain and the Netherlands sent warships or aircraft to protect the island.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. Parliament has 24 seats reserved for Turkish Cypriots, vacant since 1964. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
+   "refs": [
+    1,
+    4,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place in 2028, probably in February. Christodoulides is allowed to run for a second term.",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open who wins in 2028. The president's centrist backers lost all their seats in 2026, and new parties and the far right gained votes.",
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The division of the island remains unsettled. The Cyprus dispute is still ongoing, the Turkish army still holds the north, and AKEL supports a federal solution.",
+   "refs": [
+    1,
+    4,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-02",
+   "text": "Presidential election",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2031-05",
+   "text": "Next parliamentary election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-02",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 56
+ },
+ "partiesNote": {
+  "text": "The House has 56 working seats. The 24 seats set aside for Turkish Cypriots have been vacant since 1964. The president is an independent. DIKO is the only party in the government group; EDEK and DIPA, which also backed the president, lost all their seats in 2026. Direct Democracy won 4 seats in May, and the latest list of the House shows 3.",
+  "refs": [
+   2,
+   3,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Party",
+   "short": "DIKO",
+   "role": "government",
+   "position": "Centrist, Greek Cypriot nationalist",
+   "seats": 8,
+   "aims": [
+    "Invest future natural gas revenues through a link with the Social Insurance Fund, to strengthen pensions",
+    "Press in parliament on the government's pension reform"
+   ],
+   "refs": [
+    7,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Rally",
+   "short": "DISY",
+   "role": "opposition",
+   "position": "Centre-right, liberal-conservative",
+   "seats": 17,
+   "aims": [
+    "Bring public debt below 40% of GDP by 2031",
+    "Cut electricity costs and build affordable housing",
+    "Reform pensions with an emphasis on adequacy, strengthen the National Health System, and introduce all-day schooling"
+   ],
+   "refs": [
+    2,
+    7,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Progressive Party of Working People",
+   "short": "AKEL",
+   "role": "opposition",
+   "position": "Left-wing, communist",
+   "seats": 15,
+   "aims": [
+    "A federal solution to the division of the island, with closer ties to Turkish Cypriots",
+    "Strong welfare benefits and nationalisation"
+   ],
+   "refs": [
+    7,
+    10
+   ]
+  },
+  {
+   "name": "National People's Front",
+   "short": "ELAM",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 8,
+   "aims": [
+    "Support the EastMed pipeline to Israel",
+    "Ask the EU to back Cyprus against Turkey as it backs Ukraine against Russia"
+   ],
+   "refs": [
+    7,
+    15
+   ]
+  },
+  {
+   "name": "ALMA – Citizens for Cyprus",
+   "short": "ALMA",
+   "role": "opposition",
+   "position": "Centrist, reformist",
+   "seats": 4,
+   "aims": [
+    "Institutional reform, transparency, accountability and the rule of law",
+    "A socially responsible but competitive economy"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Direct Democracy Cyprus",
+   "short": "ADK",
+   "role": "opposition",
+   "position": "Direct democracy",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389887666",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "2026 Cypriot legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391173177",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2023 Cypriot presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388198790",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392563872",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515604",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Cyprus)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391994592",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Cypriot presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391173166",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Progressive Party of Working People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391932504",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Democratic Party (Cyprus)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391930055",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "The Big Issues for the Next Parliament",
+   "url": "https://en.politis.com.cy/news/politics/1009187/the-big-issues-for-the-next-parliament",
+   "date": "2026-05-31",
+   "publisher": "Politis (English edition)"
+  },
+  {
+   "title": "Democratic Rally",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391930307",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Integrated Economic Programme of the Democratic Rally (DISY)",
+   "url": "https://disy.org.cy/wp-content/uploads/2026/05/18-Μέρες-Το-Ολοκληρωμένο-Οικονομικό-Πρόγραμμα-του-Δημοκρατικού-Συναγερμού-1.pdf",
+   "date": "2026-05",
+   "publisher": "Democratic Rally (DISY)"
+  },
+  {
+   "title": "ELAM (Cyprus)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011329",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "ALMA – Citizens for Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041095",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Direct Democracy Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391688032",
+   "date": "2026-12-15"
+  }
+ ]
+}

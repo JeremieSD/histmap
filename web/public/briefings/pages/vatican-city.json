@@ -1,0 +1,105 @@
+{
+ "id": "vatican-city",
+ "name": "Vatican City",
+ "asOf": "2026-12-22",
+ "summary": "Vatican City is an absolute monarchy ruled by Pope Leo XIV, who was elected in May 2025. In October 2026 the Vatican said he had surgery for lung cancer. It has no political parties or elections.",
+ "system": "Elective absolute monarchy (theocracy)",
+ "leaders": [
+  {
+   "role": "Pope and sovereign",
+   "name": "Leo XIV",
+   "party": null
+  },
+  {
+   "role": "President of the Governorate",
+   "name": "Raffaella Petrini",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The pope holds all legislative, executive and judicial power over the city-state. He is chosen by the cardinals under the age of 80, who vote in a conclave and need a two-thirds majority. Raffaella Petrini, appointed in 2025, runs the state day to day as President of the Governorate. In 2026 Leo XIV made changes in the leadership of the Church. He named a new head of the office for charity in March and a new head of the office for communication in June, and in October the cardinals elected Luis Antonio Tagle as their Dean. In May he issued his first encyclical, Magnifica Humanitas, which expresses concern about artificial intelligence.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The small state lives on income from stamps, coins, medals and souvenirs, museum fees and publication sales. It uses the euro under an agreement with the EU. Italy gives it subsidies, such as free water and tax exemptions. The Vatican Bank, the IOR, runs worldwide financial business. A financial case against Cardinal Giovanni Angelo Becciu was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Holy See, not the city-state, acts abroad. It has formal diplomatic relations with 179 nations, can sign treaties like a state and is a permanent observer at the United Nations, without a vote. Vatican City itself does not send or receive diplomats.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "The pope's health is the main unknown. On 13 October the Vatican said surgery had confirmed lung cancer and removed the lower lobe of his right lung. How he recovers, and whether his treatment limits his duties, will decide how long he can lead the Church at full strength.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Cardinal Becciu is convicted of financial misconduct is undecided. The first case was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "Pontifical Commission for Vatican City State",
+  "seats": 7
+ },
+ "partiesNote": {
+  "text": "There are no political parties and no elections. The pope is chosen by cardinals in a conclave, and the commission that makes the state's laws has seven members appointed by the pope for five years. Its laws must be approved by the pope before they take effect.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392080571",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380228488",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "Pontifical Commission for Vatican City State",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746521",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Politics of Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390142983",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Economy of Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386485980",
+   "date": "2026-11-18"
+  }
+ ]
+}

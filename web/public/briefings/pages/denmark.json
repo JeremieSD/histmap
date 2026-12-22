@@ -1,0 +1,407 @@
+{
+ "id": "denmark",
+ "name": "Denmark",
+ "asOf": "2026-12-22",
+ "summary": "Denmark is led by Prime Minister Mette Frederiksen, whose Social Democrats lost seats in the March 2026 election and now govern with three other centre and left parties. Pressure from the United States over Greenland and higher defence costs shape the agenda.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Mette Frederiksen",
+   "party": "Social Democrats"
+  },
+  {
+   "role": "Monarch",
+   "name": "Frederik X",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Frederiksen called an early election, held on 24 March 2026, after a crisis over Greenland gave her a boost. The Social Democrats stayed the largest party with 38 seats but won 21.9% of the vote, their lowest since 1903. Their old partners Venstre and the Moderates also lost seats, and no bloc had a majority. The Green Left became the second-largest party. Frederiksen now leads a government of the Social Democrats, the Green Left, the Moderates and the Social Liberals, which has 82 of 179 seats and relies on support from the Red–Green Alliance and others.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The United States raised the idea of taking over Greenland, a self-ruling part of the Danish realm. In January the US government refused to rule out military action, and thousands of people protested in Copenhagen and Nuuk. On 19 September the US and Denmark agreed on security guarantees over Greenland. Denmark also agreed with France on strategic nuclear deterrence, though French nuclear weapons will not be placed on Danish soil. In September it sanctioned products from Israeli settlements in the West Bank and summoned the Russian ambassador after a Russian frigate fired flares at a Danish helicopter.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Denmark is a rich economy with high taxes and generous public services. Growth was 3.5% in 2025, and the OECD expects 4.2% in 2026. Inflation was 1.9% and unemployment 5.5%. Defence costs are a new strain: in November students protested against a government proposal to cut student subsidies to free money for defence.",
+   "refs": [
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth is strong in 2026 and then slows: the OECD forecasts 4.2% in 2026, 1.9% in 2027 and 2.1% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election must take place on or before 23 March 2030, unless the prime minister calls one earlier, as she did in 2026.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how stable the four-party government is. It has 82 of 179 seats and needs the Red–Green Alliance and other supporting parties to pass laws, and it must pay for higher defence costs, which already led to student protests over cuts to subsidies.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The future of Greenland in the dispute with the United States is not settled. In January the US government refused to rule out military action to take control of the island, and in September the two countries agreed on security guarantees for Greenland.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-08",
+   "text": "Ban on mink farming takes effect",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "date": "2030-03-23",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-03-23",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Folketing",
+  "seats": 179
+ },
+ "partiesNote": {
+  "text": "The Folketing has 179 seats: 175 for Denmark itself and two each for Greenland and the Faroe Islands. Parties from those two territories hold four seats, and they also support the government. Five members sit as independents.",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Social Democrats",
+   "short": "A",
+   "role": "government",
+   "position": "Social-democratic, strict on immigration",
+   "seats": 38,
+   "aims": [
+    "Solidarity with the poorest and social welfare for those in need, and a role in the European Union",
+    "Strict immigration control, including a cap on non-Western immigration",
+    "Require immigrants to work at least 37 hours a week before they can claim welfare benefits"
+   ],
+   "refs": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "Green Left",
+   "short": "F",
+   "role": "government",
+   "position": "Democratic socialist, green",
+   "seats": 20,
+   "aims": [
+    "Recognise a Palestinian state",
+    "Environmental protection and a reform of the World Trade Organization",
+    "Feminism, human rights and rights for minorities"
+   ],
+   "refs": [
+    1,
+    10
+   ]
+  },
+  {
+   "name": "Moderates",
+   "short": "M",
+   "role": "government",
+   "position": "Liberal, centrist",
+   "seats": 14,
+   "aims": [
+    "Introduce a part-time pension so people can retire gradually",
+    "Keep the pension age rising with life expectancy under the 2006 welfare agreement"
+   ],
+   "refs": [
+    1,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Danish Social Liberal Party",
+   "short": "B",
+   "role": "government",
+   "position": "Social-liberal, green-liberal",
+   "seats": 10,
+   "aims": [
+    "Renegotiate the upper-secondary education reform (epx) that abolishes HF and 10th grade",
+    "More electrification, new offshore wind tenders and a better power grid",
+    "Convert Danish farming and secure clean drinking water"
+   ],
+   "refs": [
+    1,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Red–Green Alliance",
+   "short": "Ø",
+   "role": "support",
+   "position": "Eco-socialist, left-wing",
+   "seats": 11,
+   "aims": [
+    "Expand the welfare state and the public sector",
+    "Double foreign aid, and take Denmark out of NATO",
+    "Raise the lowest wages, and extend insurance-based unemployment benefit to at least four years"
+   ],
+   "refs": [
+    1,
+    16
+   ]
+  },
+  {
+   "name": "The Alternative",
+   "short": "Å",
+   "role": "support",
+   "position": "Green, social-liberal",
+   "seats": 5,
+   "aims": [
+    "Question economic growth, which it views as unsustainable"
+   ],
+   "refs": [
+    1,
+    17
+   ]
+  },
+  {
+   "name": "Venstre",
+   "short": "V",
+   "role": "opposition",
+   "position": "Centre-right, conservative-liberal",
+   "seats": 17,
+   "aims": [
+    "A free-market economy with a 'tax stop' that halts rising taxes",
+    "A restrictive stance on immigration and asylum"
+   ],
+   "refs": [
+    1,
+    18
+   ]
+  },
+  {
+   "name": "Danish People's Party",
+   "short": "O",
+   "role": "opposition",
+   "position": "Nationalist, right-wing populist",
+   "seats": 16,
+   "aims": [
+    "Cut non-Western immigration sharply and favour cultural assimilation",
+    "Oppose more EU integration and the euro, and keep the krone",
+    "Scale back Danish military support for Ukraine (2025)"
+   ],
+   "refs": [
+    1,
+    19
+   ]
+  },
+  {
+   "name": "Liberal Alliance",
+   "short": "I",
+   "role": "opposition",
+   "position": "Classical liberal, libertarian",
+   "seats": 15,
+   "aims": [
+    "Tax cuts and a reduction of welfare programmes",
+    "More nuclear power",
+    "A slimmed-down EU based on free trade, and no euro"
+   ],
+   "refs": [
+    1,
+    20
+   ]
+  },
+  {
+   "name": "Conservative People's Party",
+   "short": "C",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 13,
+   "aims": [
+    "A free-market economy and respect for private property",
+    "Up-to-date military defence",
+    "A less centralised EU in which member states keep their sovereignty"
+   ],
+   "refs": [
+    1,
+    21
+   ]
+  },
+  {
+   "name": "Denmark Democrats",
+   "short": "Æ",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 10,
+   "aims": [
+    "A strict immigration policy",
+    "More power for regions outside the capital",
+    "More money for the police",
+    "Remove EU influence on Danish pension, tax and maternity leave policy"
+   ],
+   "refs": [
+    1,
+    22
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Folketing",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391317002",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2026 Danish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392100352",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Next Danish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392665227",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Denmark",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392212307",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Denmark",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391915199",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Social Democrats (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391977715",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Green Left (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390529221",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Moderates (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031826",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Lars Løkke Rasmussens tale ved Moderaternes årsmøde 2026",
+   "url": "https://www.dansketaler.dk/tale/lars-lokke-rasmussens-tale-ved-moderaternes-arsmode-2026.pdf",
+   "date": "2026-03-07",
+   "publisher": "Danske Taler"
+  },
+  {
+   "title": "Danish Social Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388975043",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Radikale vil rulle epx-reform tilbage",
+   "url": "https://www.altinget.dk/uddannelse/artikel/radikale-vil-rulle-epx-reform-tilbage",
+   "date": "2026-02-26",
+   "publisher": "Altinget"
+  },
+  {
+   "title": "Lidegaard stiller nyt grønt regeringskrav",
+   "url": "https://www.altinget.dk/klima/artikel/lidegaard-kommer-med-groent-hovedkrav-til-ny-regering-det-vil-vaere-tudetosset-ikke-at-gaa-den-her-vej",
+   "date": "2026-03-20",
+   "publisher": "Altinget"
+  },
+  {
+   "title": "Red–Green Alliance (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392740362",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "The Alternative (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020403",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Venstre (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391461123",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Danish People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391655222",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Liberal Alliance (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390212788",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Conservative People's Party (Denmark)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968434",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Denmark Democrats",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033813",
+   "date": "2026-12-01"
+  }
+ ]
+}

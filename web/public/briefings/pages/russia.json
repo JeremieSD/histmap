@@ -1,0 +1,284 @@
+{
+ "id": "russia",
+ "name": "Russia",
+ "asOf": "2026-12-22",
+ "summary": "Russia is an authoritarian state led by Vladimir Putin, in its fifth year of war against Ukraine. The ruling United Russia party kept a two-thirds majority in the September 2026 election. The US has announced short ceasefires and prisoner exchanges, but no lasting settlement.",
+ "system": "Federal semi-presidential republic, authoritarian",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Vladimir Putin",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mikhail Mishustin",
+   "party": null
+  },
+  {
+   "role": "Chairman of the State Duma",
+   "name": "Vyacheslav Volodin",
+   "party": "United Russia"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Putin won a fifth term in March 2024 with 87.28% of the vote. His main opponent Alexei Navalny had died in prison and the only explicitly anti-war candidate was barred. Most international observers did not expect a free or fair vote. In the Duma election of 18 to 20 September 2026 United Russia kept its supermajority. The Supreme Court annulled the registration of the opposition party Yabloko in August, so it could not run. The independent newspaper Novaya Gazeta announced its closure on 30 October, citing pressure by the authorities. In August a court in Pskov gave Lev Shlosberg 11 years in prison for criticising the war.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Russia has turned into a war economy. High military spending, rising wages and low unemployment have kept it stable despite Western sanctions, but growth fell to 1% in 2025 and inflation was 8.7%. Sanctions have made Russia dependent on China, its largest trading partner. Pressure from outside grew in 2026. On 24 July the United States put a 12.5% tariff on Russia, and in September a US law allowed tariffs of up to 100% on buyers of Russian oil.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The war reaches Russian territory. In September a state of emergency was declared in Krasnodar Krai after Ukrainian drone attacks on transport and farm infrastructure. An explosion at a restaurant in Moscow on 1 August killed five people, among them the bomber. A cyberattack on the air alert app on 1 November gave false warnings. On 29 July the FSB charged the Telegram founder Pavel Durov with assisting Ukraine's \"terrorism\".",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "President Trump has taken a central role. On 23 October the White House announced a ceasefire agreed by Putin and Zelenskyy, and on 11 December it announced short ceasefires for the New Year and Orthodox Christmas and an exchange of 3,404 prisoners. On 19 November Putin agreed to a framework on strategic stability and nuclear risk with Trump and Xi Jinping in Shenzhen. Relations with Europe are tense: the EU and the UK imposed sanctions over cyberattacks, on 12 August Putin said Russia will seize European vessels if European states seize ships that carry Russian cargo, and Estonia closed its border for six months on 30 November.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays close to zero. The OECD forecasts 0.5% in 2026 and 2027 and 0.6% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "United Russia keeps control of the State Duma, with 350 of 450 seats. The next presidential election is due in March 2030, and the next Duma election in September 2031.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The end of the war is undecided. Only temporary ceasefires have been announced, such as one for 31 December to 2 January and one for 6 to 8 January, and no lasting settlement exists. It depends on talks led by the United States.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "text": "Announced temporary ceasefire with Ukraine for the New Year, until 2 January",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "text": "Announced temporary ceasefire with Ukraine for Orthodox Christmas, until 8 January",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2030-03",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2031-09",
+   "text": "Latest date for the next State Duma election",
+   "refs": [
+    2,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-03",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "State Duma",
+  "seats": 450
+ },
+ "partiesNote": {
+  "text": "Most international observers did not expect the 2024 presidential election to be free or fair, and opposition figures say the same of the Duma elections. The parties in the Duma other than United Russia are known as the “systemic opposition”: they are allowed to sit and are generally sympathetic to Putin. The LDPR often votes for government proposals. The Supreme Court annulled the registration of Yabloko, an anti-war party, in 2026.",
+  "refs": [
+   2,
+   3,
+   7,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "United Russia",
+   "short": "UR",
+   "role": "government",
+   "position": "Conservative, pro-Putin, big-tent party of power",
+   "seats": 350,
+   "aims": [
+    "Support President Putin and his policies",
+    "In its 2021 programme: support for families with children, and money for young teachers who work in the countryside"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Liberal Democratic Party of Russia",
+   "short": "LDPR",
+   "role": "support",
+   "position": "Ultranationalist, right-wing populist",
+   "seats": 24,
+   "aims": [
+    "Revive Russia as a great power",
+    "A mixed economy with private ownership and a strong role for the state",
+    "Name the United States and NATO as Russia's main external threats",
+    "Oppose any enlargement of the EU"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Communist Party of the Russian Federation",
+   "short": "CPRF",
+   "role": "opposition",
+   "position": "Communist, left-conservative",
+   "seats": 37,
+   "aims": [
+    "Nationalise the property that was privatised in the 1990s",
+    "Price controls on essential goods and measures against poverty",
+    "Progressive taxation, with low-income citizens exempt from tax"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "New People",
+   "short": "NP",
+   "role": "opposition",
+   "position": "Liberal, centrist to centre-right",
+   "seats": 20,
+   "aims": [
+    "Fewer state structures and officials, and less power for police and security bodies",
+    "Double the salaries of ordinary police officers",
+    "Raise the income limit of the special tax regime for the self-employed to 5 million rubles a year"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "A Just Russia",
+   "short": "SR",
+   "role": "opposition",
+   "position": "Democratic socialist, socially conservative",
+   "seats": 17,
+   "aims": [
+    "A welfare state with less inequality and a market economy",
+    "Raise spending on employment programmes to 1% of GDP",
+    "Move away from the West and strengthen ties among the former Soviet states",
+    "Oppose LGBT rights"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392495014",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "State Duma",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744351",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Russian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392252072",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2024 Russian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387377510",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821789",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Liberal Democratic Party of Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968244",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "A Just Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392740595",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "United Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391787463",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Communist Party of the Russian Federation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389403404",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "New People (Russia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392372103",
+   "date": "2026-12-19"
+  }
+ ]
+}

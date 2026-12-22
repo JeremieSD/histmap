@@ -1,0 +1,236 @@
+{
+ "id": "south-sudan",
+ "name": "South Sudan",
+ "asOf": "2026-12-22",
+ "summary": "South Sudan has not held an election since independence in 2011. The vote planned for 22 December 2026 moved to 11 February 2027, while rebels fight in several states, the economy has shrunk for two years and the post of first vice-president is empty.",
+ "system": "Presidential republic under a transitional government",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Salva Kiir",
+   "party": "Sudan People's Liberation Movement"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Salva Kiir has ruled since independence in 2011. Elections were due in 2015 and have been postponed six times. The latest postponement came on 14 November 2026, when the National Elections Commission moved the votes from 22 December 2026 to 11 February 2027. On 21 September Kiir signed a law that dissolved the transitional government before the vote. He also changed many senior posts in 2026, among them the interior minister in January, the Speaker in April, the army chief in May and the central bank governor in July. The post of first vice-president is vacant.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The government faces armed groups in several regions. The rebel SPLA-IO took Panyume in January, and the SPLM-IO retook Akobo from government forces in April. In July rebels took Walgak Payman after killing 44 soldiers. Violence between communities is also deadly: at least 169 people died in an attack on Abiemnom County in March and 49 in a cattle camp in Warrap State in August. In October a Sudanese drone strike on a market in the disputed Abyei region killed at least 153 people. In April the UN Security Council cut the size of its peacekeeping mission, UNMISS, from 17,000 to 12,000.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "South Sudan is one of the poorest countries in the world, and oil gives more than 90% of state revenue. The economy shrank by 7.4% in 2024 and 7.7% in 2025, and inflation was 91.4% in 2024. The World Bank forecasts a jump of 20.3% in 2026. In March the government announced rotating power cuts in Juba because of the international energy crisis. Most cities lack electricity and running water.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "possible",
+   "text": "The first general election since independence takes place on 11 February 2027 as now planned. Past delays, six since 2015, and the fighting in several states are reasons that the date may move again.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Armed conflict continues in Jonglei, Central Equatoria and other states, as the clashes in 2026 show, and the UN mission has fewer staff than before.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The World Bank forecasts that output grows by 20.3% in 2026 after three years of contraction, then by only 2.4% in 2027. South Sudan depends heavily on oil, so the result is uncertain.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-11",
+   "text": "General election (president and legislature), moved from 22 December 2026",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-11",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Legislative Assembly",
+  "seats": 550
+ },
+ "partiesNote": {
+  "text": "Seats are those of the 550-member legislature set up under the 2018 peace deal. It was not elected: the last election was in 2010. Independents hold 30 seats and former detainees 10. Kiir's SPLM and the SPLM-IO of Riek Machar split in 2013 and fought a civil war. The SPLM-IO is both a party and an armed group. A new group, the Hope and Salvation Front/Army, began in January 2026.",
+  "refs": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Sudan People's Liberation Movement",
+   "short": "SPLM",
+   "role": "government",
+   "position": "Social democratic, nationalist",
+   "seats": 332,
+   "aims": [
+    "Revive the 'taking towns to the villages' policy, bringing development to rural areas, if it wins the February 2027 elections",
+    "Lead the government alone after the February 2027 elections, with other parties in opposition"
+   ],
+   "refs": [
+    6,
+    7,
+    10
+   ]
+  },
+  {
+   "name": "Sudan People's Liberation Movement-in-Opposition",
+   "short": "SPLM-IO",
+   "role": "opposition",
+   "position": "Social democratic, Nuer interests",
+   "seats": 128,
+   "aims": [
+    "Democratic reforms, according to the party",
+    "Carrying out the reforms agreed in the peace process, which it says the government obstructs"
+   ],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "South Sudan Opposition Alliance",
+   "short": "SSOA",
+   "role": "opposition",
+   "position": "Federalist, anti-corruption",
+   "seats": 50,
+   "aims": [
+    "Introduce federalism in South Sudan (its 2018 founding statement)",
+    "Fight corruption in the state, according to its 2018 founding statement"
+   ],
+   "refs": [
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Change",
+   "short": "DC",
+   "role": "opposition",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Hope and Salvation Front/Army",
+   "short": "HSF/A",
+   "role": "outside",
+   "position": "Insurgent",
+   "seats": 0,
+   "aims": [
+    "Challenge the government of Salva Kiir"
+   ],
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391897293",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 in South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386973418",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "2027 South Sudanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734612",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391626641",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Legislature (South Sudan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390523142",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Sudan People's Liberation Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391324309",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Sudan People's Liberation Movement-in-Opposition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390204973",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Hope and Salvation Front/Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040715",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "SPLM to revive 'taking towns to the villages' policy after elections, Makuei",
+   "url": "https://www.sudanspost.com/splm-to-revive-taking-towns-to-the-villages-policy-after-elections-makuei/",
+   "date": "2026-12-21",
+   "publisher": "Sudans Post"
+  },
+  {
+   "title": "South Sudan Opposition Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027960",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "South Sudan Opposition Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960",
+   "date": "2026-12-01",
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Democratic Change (South Sudan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515067",
+   "date": "2026-12-09"
+  }
+ ]
+}

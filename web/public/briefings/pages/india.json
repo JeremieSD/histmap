@@ -1,0 +1,339 @@
+{
+ "id": "india",
+ "name": "India",
+ "asOf": "2026-12-22",
+ "summary": "Narendra Modi's BJP leads a coalition government in India, and the opposition INDIA alliance is in the minority. In December 2026 parliament passed an amendment that will enlarge the Lok Sabha and reserve a third of seats for women. The economy grows at over 7% a year.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Narendra Modi",
+   "party": "Bharatiya Janata Party"
+  },
+  {
+   "role": "President (ceremonial)",
+   "name": "Droupadi Murmu",
+   "party": null
+  },
+  {
+   "role": "Vice-President",
+   "name": "C. P. Radhakrishnan",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Modi has been prime minister since 2014. His Bharatiya Janata Party (BJP) lost its single-party majority in 2024 and now rules with allies in the National Democratic Alliance (NDA), which holds 319 of 543 seats in the Lok Sabha; the opposition INDIA alliance has 183. The Trinamool Congress of Mamata Banerjee, a former chief minister of West Bengal, split in 2026, and 20 of its MPs merged into another party that backs the NDA. In December Parliament passed, and President Murmu signed, the 107th Amendment. It starts a redrawing of constituencies in 2027, lets the Lok Sabha grow to 850 seats after the next election, and enables a reservation of a third of seats for women. An earlier version failed in April. In October the central government put Delhi under lockdown ahead of protests against the Chief Election Commissioner.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "India is the sixth-largest economy by nominal output, and nearly 70% of GDP comes from domestic consumption. The OECD expects growth of 7.5% in 2026, after 7.8% in 2025. Inflation was low at 2.4% in 2025. In October a trade pact with New Zealand took effect, and on 14 December India and the United States signed an interim trade deal that aims at $500 billion of yearly trade by 2030.",
+   "refs": [
+    1,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Security forces killed two Lashkar-e-Taiba commanders in Jammu and Kashmir, one of them the planner of the 2025 Pahalgam attack. An attack by militants on a checkpoint in Kulgam in November injured three CRPF (federal paramilitary) personnel. Clashes continue in Manipur, where three people died on 19 October. After an attempted hijacking of a Flydubai flight, the National Investigation Agency, the national anti-terror body, opened a case in October.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "India hosted the BRICS summit in New Delhi in September. The 30-year Ganges water treaty with Bangladesh expired on 12 December without renewal. In September a Pakistani and an Indian navy ship collided in the Arabian Sea, and both states protested. In November the United States put new sanctions on Indian firms and people with ties to Iran.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The redrawing of constituencies begins in 2027. After it, a third of seats in the Lok Sabha and state assemblies are to be reserved for women, and the Lok Sabha is to grow to 850 seats after the next general election, due by May or June 2029.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays high: the OECD forecasts 7.5% in 2026 and 6.9% in 2027.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how far the interim US trade deal leads to its aim of $500 billion in yearly trade by 2030. That depends on later talks between the two governments.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07",
+   "text": "Next presidential election, by members of parliament and state assemblies",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "date": "2027",
+   "text": "Delimitation of constituencies begins under the 107th Amendment",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2029-06",
+   "text": "Latest date for the next Lok Sabha election",
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Lok Sabha",
+  "seats": 543
+ },
+ "partiesNote": {
+  "text": "Seat counts are for the Lok Sabha now: 4 seats are vacant. The Trinamool Congress split in 2026 into two factions, Mamata Banerjee's party and the Democratic Trinamool Congress, and 20 of its MPs merged into the Nationalist Citizens Party of India, which joined the NDA. Smaller parties of the NDA and of the INDIA alliance are not all listed.",
+  "refs": [
+   2,
+   4,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Bharatiya Janata Party",
+   "short": "BJP",
+   "role": "government",
+   "position": "Right-wing, Hindu nationalist",
+   "seats": 240,
+   "aims": [
+    "Privatisation and liberalisation of the economy, with more foreign investment in sectors such as defence and railways (policy of Modi's governments)",
+    "A harder line on defence and terrorism than Congress"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Nationalist Citizens Party of India",
+   "short": "NCPI",
+   "role": "government",
+   "position": "Regional, centre-right",
+   "seats": 20,
+   "aims": [
+    "Represent Bengali-speaking communities in West Bengal, Tripura and Assam"
+   ],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Telugu Desam Party",
+   "short": "TDP",
+   "role": "government",
+   "position": "Telugu regional, centre to centre-right",
+   "seats": 16,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Shiv Sena (Eknath Shinde)",
+   "short": "SHS",
+   "role": "government",
+   "position": "Right-wing to far-right, Marathi regional",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Janata Dal (United)",
+   "short": "JD(U)",
+   "role": "government",
+   "position": "Centre-left",
+   "seats": 12,
+   "aims": [
+    "Promote social justice and lift up marginalised people"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Indian National Congress",
+   "short": "INC",
+   "role": "opposition",
+   "position": "Centre",
+   "seats": 98,
+   "aims": [
+    "Disarmament, both conventional and nuclear",
+    "With its INDIA allies, to protect democratic values and promote welfare, in the words of party president Kharge"
+   ],
+   "refs": [
+    2,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Samajwadi Party",
+   "short": "SP",
+   "role": "opposition",
+   "position": "Left-wing",
+   "seats": 37,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Dravida Munnetra Kazhagam",
+   "short": "DMK",
+   "role": "opposition",
+   "position": "Centre-left, Tamil regional",
+   "seats": 22,
+   "aims": [
+    "More powers for the states and a more federal system",
+    "Promote the state languages without other languages dominating",
+    "Overcome poverty and provide for the well-being of all on an equitable basis"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Mamata All India Trinamool Congress",
+   "short": "MAITC",
+   "role": "opposition",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392792086",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Lok Sabha",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391456541",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Next Indian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392188141",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Nationalist Citizens Party of India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392419449",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Mamata All India Trinamool Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392206332",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392374587",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bharatiya Janata Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392732401",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Telugu Desam Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388353306",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Shiv Sena (Eknath Shinde)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391501658",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Janata Dal (United)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392432926",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Indian National Developmental Inclusive Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391568721",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Indian National Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392831459",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Samajwadi Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389091813",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Dravida Munnetra Kazhagam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388351438",
+   "date": "2026-11-27"
+  }
+ ]
+}

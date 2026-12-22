@@ -1,0 +1,280 @@
+{
+ "id": "sri-lanka",
+ "name": "Sri Lanka",
+ "asOf": "2026-12-22",
+ "summary": "Sri Lanka has a strong left-wing government under President Anura Kumara Dissanayake, with a two-thirds majority in parliament since 2024. In 2026 it faces rising inflation, slow recovery from cyclone damage and a string of corruption cases against former politicians.",
+ "system": "Unitary semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Anura Kumara Dissanayake",
+   "party": "National People's Power"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Harini Amarasuriya",
+   "party": "National People's Power"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The National People's Power (NPP), a left-wing alliance led by the Janatha Vimukthi Peramuna, took the presidency in September 2024 and won 159 of 225 seats in the November 2024 election. It was the first single-party supermajority since 1977. In 2026 the authorities have arrested or sentenced several people from earlier governments. Former first lady Shiranthi Rajapaksa was arrested in October over the alleged misuse of charity donations. Former state minister Nalaka Godahewa was arrested in December over corruption allegations, and ex-minister Diana Gamage was sentenced to a year in prison for forgery.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy grew 5.0% in both 2024 and 2025 after the default and crisis of 2022, with help from the IMF. The World Bank forecasts 3.6% for 2026. Prices now rise again: on 20 November the central bank raised its policy rate from 8.75% to 9% and said headline inflation could reach 9% by the end of November. Rebuilding after Cyclone Ditwah in 2025 is slow: by December only Rs. 87.6 billion of a Rs. 500 billion budget had been spent. On 16 December a New York court ordered Sri Lanka to pay 370 million US dollars on unpaid bonds.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Weather has hit the island. Cyclone Kaani and monsoon rains affected more than 40,000 people through floods and landslides in December, and a flash flood hit Colombo in November. An island-wide power cut lasted most of an afternoon on 17 October. In December police arrested 120 foreign nationals in a raid on a suspected scam centre in Colombo.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Sri Lanka deals with several large powers. India invited President Dissanayake to be chief guest at its Republic Day on 26 January 2027, and officials from the United States, China, Russia and Thailand visited in late 2026. On 19 October China Merchants Port and its partners dropped a 392 million US dollar logistics hub project at the Port of Colombo. In December Sri Lanka signed a 100 million US dollar digital identity deal with India's Infosys.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The NPP keeps its large majority and governs until the next elections. The presidential vote is due in September 2029 and the parliamentary vote by February 2030; no early election has been announced.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows from 5.0% in 2025 to 3.6% in 2026, then edges up to 3.8% in 2027 and 3.9% in 2028, according to World Bank forecasts.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More arrests and trials of former ministers follow, since cases against Godahewa and other figures of earlier governments are open.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether inflation can be held down. The central bank raised its rate in November 2026 and projected inflation near 9%. The result depends on prices after the cyclone damage and on the bank's further moves.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "text": "Former state minister Nalaka Godahewa stays in remand until this date",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "text": "President Dissanayake is chief guest at India's Republic Day celebrations in Delhi",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-09",
+   "text": "Latest time for the next presidential election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2030-02-21",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-09",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 225
+ },
+ "partiesNote": {
+  "text": "The NPP won 159 of 225 seats in 2024 and holds them still. The Samagi Jana Balawegaya, led by Sajith Premadasa, is the largest opposition group. The Jaffna independent MP Ramanathan Archchuna resigned on 5 December, and Kowsalya Narenthiran took the seat on 9 December.",
+  "refs": [
+   1,
+   2,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "National People's Power",
+   "short": "NPP",
+   "role": "government",
+   "position": "Left-wing, socialist",
+   "seats": 159,
+   "aims": [
+    "Develop a Sri Lankan economic model on socialist principles, which it says neoliberalism and classical socialism have both failed",
+    "Oppose excessive privatisation and keep a state role in energy, financial markets and national security sectors"
+   ],
+   "refs": [
+    4
+   ]
+  },
+  {
+   "name": "Samagi Jana Balawegaya",
+   "short": "SJB",
+   "role": "opposition",
+   "position": "Centrist, social democratic",
+   "seats": 40,
+   "aims": [],
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Ilankai Tamil Arasu Kachchi",
+   "short": "ITAK",
+   "role": "opposition",
+   "position": "Tamil nationalist",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "New Democratic Front",
+   "short": "NDF",
+   "role": "opposition",
+   "position": "Economic liberal; alliance loyal to Ranil Wickremesinghe",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    8,
+    11
+   ]
+  },
+  {
+   "name": "Sri Lanka Podujana Peramuna",
+   "short": "SLPP",
+   "role": "opposition",
+   "position": "National conservative, Sinhalese Buddhist nationalist",
+   "seats": 3,
+   "aims": [
+    "Oppose federalism in Sri Lanka"
+   ],
+   "refs": [
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Sri Lanka Muslim Congress",
+   "short": "SLMC",
+   "role": "opposition",
+   "position": "Muslim minority politics",
+   "seats": 3,
+   "aims": [
+    "Represent the Muslim community of Sri Lanka"
+   ],
+   "refs": [
+    8,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Sri Lanka",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392707289",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2024 Sri Lankan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387653526",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "2024 Sri Lankan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387653540",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "National People's Power",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389053149",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Sri Lanka",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390861812",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Parliament of Sri Lanka",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391077933",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Samagi Jana Balawegaya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029168",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ilankai Tamil Arasu Kachchi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008800",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "New Democratic Front (Sri Lanka)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390197193",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Sri Lanka Podujana Peramuna",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389867792",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Sri Lanka Muslim Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982603",
+   "date": "2026-12-01"
+  }
+ ]
+}

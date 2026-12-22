@@ -1,0 +1,214 @@
+{
+ "id": "sao-tome-and-principe",
+ "name": "Sao Tome and Principe",
+ "asOf": "2026-12-22",
+ "summary": "São Tomé and Príncipe re-elected President Carlos Vila Nova in July 2026, and its September parliamentary election left no party with a majority. The small island state has weak growth, high inflation and a divided government.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Carlos Vila Nova",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Américo Ramos",
+   "party": "Independent Democratic Action"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Vila Nova won a second term in the first round on 19 July 2026 with about 56% of the vote. He ran as an independent with the support of the MLSTP–PSD against Nito Abreu, the candidate of the Independent Democratic Action party (ADI), his former party. Turnout was a record low of 41%. In the parliamentary election of 27 September no party won a majority: the MLSTP–PSD took 24 of 55 seats and the ADI 23. The ADI is split between a faction of former prime minister Patrice Trovoada and one of the current prime minister Américo Ramos. Vila Nova had dismissed Trovoada in January 2025, which the Supreme Court called unconstitutional, although its ruling had no retroactive effect. On 10 November 2026 the new Assembly chose Nilda Borges da Mata of the ADI as its president.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The islands live from cocoa, fishing and a small tourism sector, and import most of their food. Growth was only 1% in 2025 and inflation was 11%. The World Bank expects growth to rise to 2.9% in 2026, and unemployment is above 9%.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Portugal and Angola are the closest partners, and Portugal is the largest investor. The country recognised the People's Republic of China in 2016. In July 2026 UNESCO listed two former plantation estates, the Roças of Agostinho Neto and São João dos Angolares, as World Heritage Sites.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "Whether the government holds is undecided. The ADI, with 23 seats, relies on the 6 seats of the MCI–PS for a majority of 29 in the 55-seat Assembly, and its split between the Trovoada and Ramos factions, or a deal between the MLSTP–PSD and others, could change that.",
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth improves modestly: the World Bank forecasts 2.9% for 2026 and 3.9% for 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due around September 2030 and the next presidential election in July 2031.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-09",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2031-07",
+   "text": "Next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-09",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 55
+ },
+ "partiesNote": {
+  "text": "No party won a majority in September 2026. The ADI governs with the support of the MCI–PS, and the MLSTP–PSD, the largest party, is in opposition. Counts of the seats differ a little: the election result gives the MLSTP–PSD 24 seats, while a later list of the Assembly's groups gives it 26.",
+  "refs": [
+   2,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Independent Democratic Action",
+   "short": "ADI",
+   "role": "government",
+   "position": "Centre-right, Christian democratic",
+   "seats": 23,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "name": "MCI–PS",
+   "short": "MCI–PS",
+   "role": "support",
+   "position": "Democratic socialist",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "name": "MLSTP–PSD",
+   "short": "MLSTP–PSD",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 24,
+   "aims": [],
+   "refs": [
+    3,
+    4,
+    10
+   ]
+  },
+  {
+   "name": "Basta Movement",
+   "short": null,
+   "role": "opposition",
+   "position": null,
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377466408",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "National Assembly (São Tomé and Príncipe)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388861859",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "2026 São Toméan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385587707",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "2026 São Toméan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378008658",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "São Tomé and Príncipe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391515186",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Independent Democratic Action",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388975795",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027454",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972473",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Basta Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034592",
+   "date": "2026-12-01"
+  }
+ ]
+}

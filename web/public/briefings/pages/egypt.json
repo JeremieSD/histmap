@@ -1,0 +1,362 @@
+{
+ "id": "egypt",
+ "name": "Egypt",
+ "asOf": "2026-12-22",
+ "summary": "Egypt is ruled by President Abdel Fattah el-Sisi, who said in October 2026 that he will step down in 2030. Parties that back the government hold almost all seats in parliament, while the economy grows but is hit by high inflation and the effects of the Iran war.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Abdel Fattah el-Sisi",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mostafa Madbouly",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Sisi has led Egypt since 2014 and was re-elected in December 2023 with about 90% of the vote against no serious rival. Freedom House rates the country \"Not Free\", and scholars and human rights groups call the system authoritarian. In the parliamentary election of November 2025, the pro-government Nation's Future Party won 231 of 596 seats. The vote in 50 constituencies was annulled for violations and held again. On 17 October 2026 Sisi announced that he will step down in 2030. In 2026 authorities held about 60 people over a Discord server that opposed Sisi, held six journalists of the outlet Matsaddash, and a court ordered the closing of Mada Masr.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Egypt is recovering from the crisis of 2023–2024, helped by a currency float in 2024, an IMF programme of $8 billion and aid from partners. Money sent home by Egyptians abroad, $41.5 billion in 2025, is a main source of foreign currency. Prices are the pressure point: inflation was 14.1% in 2025, and in March the war with Iran pushed the government to raise fuel prices by 30% and to cap the price of bread. On 24 July the United States put a 12.5% tariff on Egypt, while China lifted its tariffs on Egyptian goods until 2028.",
+   "refs": [
+    1,
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Rafah, the crossing to Gaza, was closed by Israel on 28 February at the start of the Iran war and reopened on 19 March in a limited way for patients. A drone attack on 29 July damaged two tankers at Damietta port, among them one owned by a US firm. The army fights illegal gold mining on the border with Sudan, and two officers died in November. Road and rail accidents killed many people: two trains collided at El Ayyat on 8 November, and a fuel tanker fire killed 31 in Giza on 25 November.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 17 December Egypt and US President Donald Trump's Board of Peace signed an agreement with Gaza's National Committee for the Administration of Gaza to train a new police force of 3,000 Palestinians for Gaza. On 26 October parliament allowed Sisi to use all necessary measures to help Saudi Arabia against the Houthis. In November Egypt reopened its embassy in Tripoli after twelve years. In January the United States listed the Egyptian branch of the Muslim Brotherhood as a terrorist group.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Sisi leaves office in 2030. He said so on 17 October, and the next presidential election is due by December 2029.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays solid. The World Bank forecasts 4.6% for 2026, 4% for 2027 and 4.6% for 2028.",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who will follow Sisi is undecided. The presidential vote is due by December 2029; in 2023 he faced no serious challengers, and parties that back him hold almost all the seats in parliament.",
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-12",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2030",
+   "text": "Sisi has said he will step down; parliamentary election due",
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-12",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 596
+ },
+ "partiesNote": {
+  "text": "The Nation's Future Party is often described as a party of power created to back Sisi. Of the 596 seats, 28 were filled by presidential appointment. Independents hold 109 seats. Parliament counts the first six parties below as government parties; the Justice Party and the others are in opposition.",
+  "refs": [
+   5,
+   6,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Nation's Future Party",
+   "short": "Mostaqbal Watan",
+   "role": "government",
+   "position": "Pro-government party of power",
+   "seats": 231,
+   "aims": [
+    "Back the Egyptian Armed Forces and police in the fight against terrorism",
+    "Support the IMF-backed economic reform programme"
+   ],
+   "refs": [
+    5,
+    8
+   ]
+  },
+  {
+   "name": "Homeland Defenders Party",
+   "short": "Homeland Defenders",
+   "role": "government",
+   "position": "Centrist",
+   "seats": 91,
+   "aims": [
+    "Pass laws that improve health and education services and widen social protection for the poorest",
+    "Pass local administration laws that give more power and oversight to local councils"
+   ],
+   "refs": [
+    5,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "National Front Party",
+   "short": "National Front",
+   "role": "government",
+   "position": "Pragmatist",
+   "seats": 70,
+   "aims": [
+    "Finish the rural \"Decent Life\" project, with a central follow-up room and public timetables",
+    "Interest-free instalment schemes and a 6-month waiver of late fines",
+    "Publish guide prices for basic goods and inspect markets more",
+    "Fixed deadlines for investment licences and new industrial land"
+   ],
+   "refs": [
+    5,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Republican People's Party",
+   "short": "Republican People's",
+   "role": "government",
+   "position": "Centrist",
+   "seats": 28,
+   "aims": [
+    "Pass the local administration law, its top priority",
+    "Amend the social insurance (pension) law"
+   ],
+   "refs": [
+    5,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Egyptian Wafd Party",
+   "short": "Wafd",
+   "role": "government",
+   "position": "Nationalist liberal, centrist",
+   "seats": 12,
+   "aims": [
+    "A more balanced relation between the private and public sectors",
+    "Political, economic and social reforms, and ending the emergency law",
+    "Fix unemployment and housing, and improve health and education"
+   ],
+   "refs": [
+    5,
+    17
+   ]
+  },
+  {
+   "name": "Al-Nour Party",
+   "short": "Al-Nour",
+   "role": "government",
+   "position": "Salafist, Islamist",
+   "seats": 6,
+   "aims": [
+    "Islamic Sharia as the main source of legislation, with separate laws for Christians' internal matters",
+    "Oppose normalisation with Israel"
+   ],
+   "refs": [
+    5,
+    18
+   ]
+  },
+  {
+   "name": "Egyptian Social Democratic Party",
+   "short": "Social Democratic",
+   "role": "opposition",
+   "position": "Social democratic, social liberal",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    6,
+    19
+   ]
+  },
+  {
+   "name": "Reform and Development Party",
+   "short": "Reform and Development",
+   "role": "opposition",
+   "position": "Liberal, nationalist",
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    6,
+    20
+   ]
+  },
+  {
+   "name": "Justice Party",
+   "short": "Justice",
+   "role": "opposition",
+   "position": null,
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    5,
+    21
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Egypt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392054533",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Egypt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392725661",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Egypt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386594130",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "House of Representatives (Egypt)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745256",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Egyptian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379344091",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "2023 Egyptian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382290722",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Nation's Future Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021339",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Egypt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392796183",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Homeland Defenders Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023799",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "«حماة الوطن» يكشف تفاصيل أجندته التشريعية",
+   "url": "https://www.elwatannews.com/news/details/8205760",
+   "date": "2026-01-12",
+   "publisher": "Al-Watan"
+  },
+  {
+   "title": "National Front Party (Egypt)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039285",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "«الجبهة الوطنية» تطرح رؤية متكاملة أمام الحكومة لضبط الأسواق وتخفيف الأعباء وتحفيز الاستثمار",
+   "url": "https://www.dostor.org/5478646",
+   "date": "2026-03-28",
+   "publisher": "Al-Dostor"
+  },
+  {
+   "title": "Republican People's Party (Egypt)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389016190",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "أمين تنظيم حزب الشعب الجمهوري في حوار لـ\"برلمانى\"",
+   "url": "https://www.parlmany.com/News/2/594961/أمين-تنظيم-حزب-الشعب-الجمهوري-في-حوار-لـ-برلمانى-قانون",
+   "date": "2026-01-06",
+   "publisher": "Parlmany"
+  },
+  {
+   "title": "Egyptian Wafd Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968885",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Al-Nour Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011884",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Egyptian Social Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011845",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Reform and Development Party (Egypt)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389012876",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice Party (Egypt)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011527",
+   "date": "2026-12-01"
+  }
+ ]
+}

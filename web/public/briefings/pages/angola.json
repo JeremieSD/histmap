@@ -1,0 +1,254 @@
+{
+ "id": "angola",
+ "name": "Angola",
+ "asOf": "2026-12-22",
+ "summary": "Angola is led by President João Lourenço and the MPLA, which has ruled since independence in 1975. Growth is slowing, inflation is above 20%, and the next general election is due by August 2027.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "João Lourenço",
+   "party": "MPLA"
+  },
+  {
+   "role": "Vice President",
+   "name": "Esperança da Costa",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The People's Movement for the Liberation of Angola (MPLA) has ruled since independence in 1975, and power sits with the presidency. Under the 2010 constitution there is no separate presidential vote: the leader of the winning party list becomes president. João Lourenço took office after the 2017 election. In 2022 the MPLA won 124 of 220 seats with 51% of the vote, and UNITA won 90 seats with 44%. These were the closest results ever. Angola is described as a dominant-party system, and UNITA accused the ruling party of fraud after the 2017 vote. In July 2026 a court jailed two Russian nationals for plotting a coup and trying to influence the 2027 election.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy depends on oil: in 2017 it gave over 90% of export value and 64% of government revenue, and the economy contracted after the oil boom ended around 2015. Growth was 3.1% in 2025 and the World Bank expects 2.4% in 2026. Inflation was 20.2% and unemployment 14.1% in 2025. In July the United States put a 12.5% tariff on Angola, citing alleged forced labour in the supply chain. Corruption is widespread.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Floods from late March to mid-April 2026 killed 71 people and displaced almost 2,000. In May a landslide at an illegal gold mine in Bengo Province killed at least 28 people. Pope Leo XIV visited the country from 18 to 21 April.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election is held by 24 August 2027 and decides both the National Assembly and the president, since the winning list's leader becomes head of state.",
+   "refs": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the World Bank forecasts 2.4% in 2026, 2.7% in 2027 and 2.9% in 2028, with the economy still tied to oil.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How close the 2027 vote is, is undecided. The MPLA's majority fell to 124 seats against 90 for UNITA in 2022, and UNITA accused the ruling party of fraud in 2017, so trust in the count matters.",
+   "refs": [
+    3,
+    4,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-08-24",
+   "text": "Latest date for the general election, for the National Assembly and the president",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-08-24",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 220
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "MPLA",
+   "short": "MPLA",
+   "role": "government",
+   "position": "Social democratic, nationalist",
+   "seats": 124,
+   "aims": [
+    "Continue the structural reforms, with incentives for national production and economic diversification (Strategic Motion 2027-2031)",
+    "Keep fighting corruption and tackle weak jobs, family income and access to essential services",
+    "Invest in infrastructure"
+   ],
+   "refs": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "UNITA",
+   "short": "UNITA",
+   "role": "opposition",
+   "position": "Conservative, big tent",
+   "seats": 90,
+   "aims": [
+    "Agree a National Stability Pact before the 2027 election: peace, rule of law, economic stability, social justice and decentralisation",
+    "Liberalise the economy and let foreign investors repatriate profits",
+    "Guarantee a fully independent judiciary"
+   ],
+   "refs": [
+    4,
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "National Liberation Front of Angola",
+   "short": "FNLA",
+   "role": "opposition",
+   "position": "Conservative, Christian democratic",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Social Renewal Party",
+   "short": "PRS",
+   "role": "opposition",
+   "position": "Federalist, progressive; based among the Chokwe people",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "Humanist Party of Angola",
+   "short": "PHA",
+   "role": "opposition",
+   "position": "Humanist, feminist",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392233606",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 in Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372884008",
+   "date": "2026-09-02"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2022 Angolan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386390726",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Economy of Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381606251",
+   "date": "2026-10-23"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Angolan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391130792",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly (Angola)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746906",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "MPLA",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392718186",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "MPLA presidential candidate promises to continue ongoing reforms",
+   "url": "https://www.verangola.net/va/en/122026/Politics/50994/MPLA-presidential-candidate-promises-to-continue-ongoing-reforms.htm",
+   "date": "2026-12-07",
+   "publisher": "VerAngola"
+  },
+  {
+   "title": "UNITA",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966932",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "UNITA proposes a National Stability Pact for political change in Angola",
+   "url": "https://www.verangola.net/va/en/112026/Politics/50925/UNITA-proposes-a-National-Stability-Pact-for-political-change-in-Angola.htm",
+   "date": "2026-11-30",
+   "publisher": "VerAngola"
+  },
+  {
+   "title": "Unita leader is sure of election victory in Angola, promises to pardon president",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-07-unita-leader-is-sure-of-election-victory-in-angola-promises-to-pardon-president.md",
+   "date": "2026-12-07",
+   "publisher": "Daily Maverick"
+  },
+  {
+   "title": "National Liberation Front of Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388975643",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Renewal Party (Angola)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392718295",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Humanist Party of Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389292571",
+   "date": "2026-12-02"
+  }
+ ]
+}

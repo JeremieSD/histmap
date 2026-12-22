@@ -1,0 +1,319 @@
+{
+ "id": "albania",
+ "name": "Albania",
+ "asOf": "2026-12-22",
+ "summary": "Albania is led by Prime Minister Edi Rama, whose Socialist Party won a fourth term in 2025 with a large majority. Opposition protests have turned violent in 2026, and parliament must choose a president in 2027.",
+ "system": "Unitary parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Edi Rama",
+   "party": "Socialist Party"
+  },
+  {
+   "role": "President",
+   "name": "Bajram Begaj",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Socialist Party of Prime Minister Edi Rama won a fourth term in the election of 11 May 2025. The OSCE found the vote competitive and well run, but said the ruling party misused state resources and that there was no level playing field. Opposition leader Sali Berisha accused the party of fraud and vote buying. In 2026 anti-government protests followed. In February, clashes in Tirana injured 16 police officers. On 28 and 29 November, student-led protesters and police clashed, and more than 70 people were injured.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is an open market with a large service sector. Tourism is a large sector: more than 12 million tourists came in 2025. The World Bank expects growth of 3.4% in 2026. Corruption and distorted competition are named as main weak points. In June 2026, thousands of people protested in Tirana against a coastal development that would intrude on protected areas near the Vjosa and Narta rivers.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Rama's Socialist Party promised in 2025 to bring Albania into the European Union by 2030. The two main parties, the Socialists and the Democrats, both support EU accession and NATO. In October 2026 Albania signed a wider cooperation agreement with Israel and finalised its agreement to join the International Stabilization Force in Gaza.",
+   "refs": [
+    1,
+    3,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Parliament chooses a president between April and June 2027, because the term of Bajram Begaj ends on 24 July 2027. He may seek one more term. The vote needs a three-fifths majority.",
+   "refs": [
+    8,
+    11
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Protests continue. Violent clashes took place in February and November 2026, and the opposition says the 2025 election was unfair.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Albania joins the EU by 2030, as Rama promised, is undecided. It depends on progress in the courts, media freedom and the fight against corruption, which the EU process asks for.",
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04",
+   "text": "Presidential election by parliament, planned between April and June 2027",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2027-07-24",
+   "text": "End of the five-year term of President Bajram Begaj",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2029",
+   "text": "Parliamentary election due no later than mid-2029",
+   "refs": [
+    9,
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-06",
+  "what": "Presidential election (by parliament)",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 140
+ },
+ "partiesNote": {
+  "text": "The seats of the Democratic Party are those of the opposition group Democratic Party – Alliance for a Magnificent Albania, a coalition that Sali Berisha leads. The Social Democratic Party votes with the government but has no ministers. Two members of parliament are independents.",
+  "refs": [
+   9,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Socialist Party of Albania",
+   "short": "PS",
+   "role": "government",
+   "position": "Centre-left, social-democratic",
+   "seats": 81,
+   "aims": [
+    "Bring Albania into the European Union by 2030",
+    "Support NATO membership and treat Kosovo as Albania's main strategic partner",
+    "Replace the flat tax with a progressive tax and support universal health care (platform of 2013)"
+   ],
+   "refs": [
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Social Democratic Party of Albania",
+   "short": "PSD",
+   "role": "support",
+   "position": "Social-democratic",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Democratic Party of Albania",
+   "short": "PD",
+   "role": "opposition",
+   "position": "Conservative, centre-right",
+   "seats": 49,
+   "aims": [
+    "Bring Albania into the European Union",
+    "Support NATO",
+    "Says the 2025 election was marked by fraud and vote buying"
+   ],
+   "refs": [
+    3,
+    9,
+    12,
+    14
+   ]
+  },
+  {
+   "name": "Opportunity Party",
+   "short": "MUNDËSIA",
+   "role": "opposition",
+   "position": "Centre-right, liberal",
+   "seats": 2,
+   "aims": [
+    "Replace the progressive income tax with an 8% flat tax",
+    "Cut administration costs by 1 billion euros a year",
+    "Remove state control checks on new businesses in their first 3 years"
+   ],
+   "refs": [
+    9,
+    15
+   ]
+  },
+  {
+   "name": "Lëvizja Shqipëria Bëhet",
+   "short": "SHB",
+   "role": "opposition",
+   "position": "Populist, direct democracy",
+   "seats": 1,
+   "aims": [
+    "Pass a referendum law",
+    "Open candidate lists and term limits for elected posts",
+    "Take party politics out of the public administration"
+   ],
+   "refs": [
+    9,
+    16
+   ]
+  },
+  {
+   "name": "Lëvizja Bashkë",
+   "short": "BASHKË",
+   "role": "opposition",
+   "position": "Left-wing",
+   "seats": 1,
+   "aims": [
+    "A more progressive tax system, with higher taxes on wealth and monopoly profits",
+    "Higher pensions and social aid, and more spending on health and education",
+    "More state role in strategic sectors such as agriculture and oil"
+   ],
+   "refs": [
+    9,
+    17
+   ]
+  },
+  {
+   "name": "Party for Justice, Integration and Unity",
+   "short": "PDIU",
+   "role": "opposition",
+   "position": "Cham interests",
+   "seats": 1,
+   "aims": [
+    "Promote the Cham national issue",
+    "Draw attention to Albanians in North Macedonia, Montenegro and the Presevo Valley"
+   ],
+   "refs": [
+    9,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388827094",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2025 Albanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391131520",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392253910",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688884",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Socialist Party of Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968335",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2027 Albanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392674771",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Parliament of Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392725342",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next Albanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391604277",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2022 Albanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392582784",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Alliance for a Magnificent Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039169",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Party of Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968346",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party of Albania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390102897",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Opportunity Party (Albania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389958491",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Lëvizja Shqipëria Bëhet",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392667261",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Lëvizja Bashkë",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392668839",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Party for Justice, Integration and Unity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391128219",
+   "date": "2026-12-12"
+  }
+ ]
+}

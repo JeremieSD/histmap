@@ -1,0 +1,273 @@
+{
+ "id": "south-korea",
+ "name": "South Korea",
+ "asOf": "2026-12-22",
+ "summary": "South Korea's Democratic Party holds the presidency under Lee Jae Myung and a majority in parliament. Courts have jailed former president Yoon Suk Yeol for the 2024 martial law crisis, and in December parliament impeached the Chief Justice.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Lee Jae Myung",
+   "party": "Democratic Party of Korea"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Han Seong-sook",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Lee Jae Myung has been president since June 2025, after Yoon Suk Yeol was removed over his martial law declaration of December 2024. His Democratic Party holds 161 of 300 seats. Courts have convicted many people over the martial law crisis: on 19 February 2026 Yoon was sentenced to life in prison for insurrection, and former prime minister Han Duck-soo got 23 years. Other sentences against Yoon followed. After the local elections of 3 June, a ballot shortage led to protests, and in July investigators raided the National Election Commission. On 11 December parliament impeached Chief Justice Cho Hee-dae by 169 votes to 4, the first such impeachment. Prime Minister Kim Min-seok resigned on 30 June, and Han Seong-sook replaced him.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Trade drives the economy: semiconductors and other AI-related equipment make up about 40% of exports, and exports are equal to 46% of output. Growth is concentrated in a few technology firms, and smaller firms, which employ 60% of workers, grow more slowly. In March President Lee ordered a ₩100 trillion stabilisation fund because the Iran war disturbed financial markets. In July the state launched a state-run artificial intelligence company, K-AGI.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 17 August US President Donald Trump ordered the Pentagon to reduce joint military exercises with South Korea, saying that Seoul refused to help in the Iran war. In July parliament passed a bill to abolish the Ministry of Unification as part of a change in policy towards North Korea. South Korea recalled its ambassador to Ukraine in October after Ukraine announced the transfer of two captured North Korean soldiers to Seoul. In November the defence ministry planned to extend its anti-piracy unit to waters near the Strait of Hormuz.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The National Assembly election takes place by 12 April 2028. The Assembly cannot be dissolved early, so no earlier vote is expected. The Democratic Party holds 161 of the 300 seats until then.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers: the OECD forecasts 3.8% in 2026 and 3.1% in 2027, after only 1.1% in 2025.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place on 27 March 2030. Lee Jae Myung cannot run again.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the impeachment of Chief Justice Cho Hee-dae ends. His powers are suspended, and Chun Daeyup acts as Chief Justice.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-04-12",
+   "text": "Latest date for the next National Assembly election",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "2030-03-27",
+   "text": "Presidential election",
+   "refs": [
+    6,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-04-12",
+  "what": "National Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 300
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Democratic Party of Korea",
+   "short": "DPK",
+   "role": "government",
+   "position": "Liberal",
+   "seats": 161,
+   "aims": [
+    "More public spending to raise welfare gradually, within a market economy with state intervention",
+    "Carbon neutrality by 2050, as it pledged in 2020",
+    "Oppose Japan's military build-up and any change of its constitution",
+    "Oppose cutting the minimum wage for migrant workers"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "People Power Party",
+   "short": "PPP",
+   "role": "opposition",
+   "position": "Conservative, right-wing",
+   "seats": 109,
+   "aims": [
+    "Pro-business, economically liberal policy with fiscal conservatism",
+    "Traditional family values and national patriotism",
+    "A hard line against North Korea",
+    "Compensation for victims of Japanese forced labour through voluntary donations from Korean companies, with no direct demand on Japan"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Rebuilding Korea Party",
+   "short": "RKP",
+   "role": "opposition",
+   "position": "Left of the Democratic Party",
+   "seats": 12,
+   "aims": [
+    "Reform and depoliticise the public prosecutor's office",
+    "More government intervention in the economy through environmental and science investment, balanced regional development and a wider safety net",
+    "Make the National Assembly Budget Office independent from the finance ministry"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Progressive Party",
+   "short": "PP",
+   "role": "opposition",
+   "position": "Left-wing to far-left",
+   "seats": 4,
+   "aims": [
+    "Reunification with North Korea and an official end to the Korean War",
+    "Remove sanctions on North Korea and return to the Sunshine Policy of reconciliation",
+    "Direct democracy and opposition to neoliberalism"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Reform Party",
+   "short": "RP",
+   "role": "opposition",
+   "position": "Conservative, libertarian",
+   "seats": 3,
+   "aims": [
+    "Protect liberty and oppose authoritarianism and statism"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Basic Income Party",
+   "short": "BIP",
+   "role": "opposition",
+   "position": "Centre-left, socially liberal",
+   "seats": 1,
+   "aims": [
+    "A universal basic income; in 2019 it proposed ₩600,000 a month for every citizen"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392214948",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Assembly (South Korea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392693217",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2025 South Korean presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392389611",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392640979",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next South Korean legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388696556",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2030 South Korean presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392222911",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Party of Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392689993",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "People Power Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390887056",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Rebuilding Korea Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390566169",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Progressive Party (South Korea, 2017)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389026165",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Reform Party (South Korea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036770",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Basic Income Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029461",
+   "date": "2026-12-01"
+  }
+ ]
+}

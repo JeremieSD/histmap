@@ -1,0 +1,228 @@
+{
+ "id": "belarus",
+ "name": "Belarus",
+ "asOf": "2026-12-22",
+ "summary": "Belarus is an authoritarian state led by Alexander Lukashenko, president since 1994, who won a seventh term in January 2025 in a vote that monitors and critics call unfair. The country depends on Russia and trades prisoner releases for relief from US sanctions.",
+ "system": "Semi-presidential republic, authoritarian",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Alexander Lukashenko",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Alexander Turchin",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Power is concentrated in President Alexander Lukashenko. He won the vote of 26 January 2025 with over 87%. Critics call it a sham, and international monitors have judged all his elections since 1994, except the first, neither free nor fair. The parliament elected in February 2024 has no opposition members: every candidate came from four pro-government parties or was a pro-government independent. Opposition leader Sviatlana Tsikhanouskaya lives in exile and leads exile bodies. In 2026 courts still sentenced journalists for treason, while the state also pardoned and released political prisoners.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The state keeps control of key industries and has avoided large-scale privatisation. Russia is by far the main trade partner, with 66% of trade in 2024, against 11% for the EU, which has imposed sanctions since 2020 and 2022. Growth fell from 4.3% in 2024 to 1.3% in 2025, and inflation reached 6.6%. Unemployment is low, at 3.4%.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Belarus is closely tied to Russia: in June 2026 the two states signed a memorandum to harmonise their judicial systems. At the same time it deals with the United States. On 19 March it released 250 political prisoners after the US lifted sanctions on the potash industry and several banks, and on 16 September it freed and exiled 25 more in exchange for partial sanctions relief. A border crisis with Poland and the EU continues. The International Criminal Court opened an investigation in March into the forced deportation of critics to Lithuania.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the World Bank forecasts 1.1% in 2026, 0.8% in 2027 and 0.7% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More prisoner releases follow. In March and September 2026 the state released prisoners in return for relief from US sanctions.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How far Belarus joins itself to Russia is undecided. The memorandum on the legal systems of June 2026 points in that direction, but contacts with the United States run alongside, and Belarus trades prisoner releases for relief from US sanctions.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-03-22",
+   "text": "Latest date for the next election to the House of Representatives",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2030-03-25",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-03-22",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 110
+ },
+ "partiesNote": {
+  "text": "Elections are not free, and the 2024 vote had no opposition candidates. All members of the House support Lukashenko, and 40 seats belong to independents. The opposition works from exile, led by Sviatlana Tsikhanouskaya, who set up a Coordination Council and a United Transitional Cabinet.",
+  "refs": [
+   3,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Belaya Rus",
+   "short": "BR",
+   "role": "government",
+   "position": "Pro-Lukashenko, state nationalist",
+   "seats": 51,
+   "aims": [
+    "Preserve and develop the ideas of President Lukashenko and build a sovereign Belarusian state",
+    "Closer integration with Russia",
+    "Belarusian energy independence as a long-term goal"
+   ],
+   "refs": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Republican Party of Labour and Justice",
+   "short": "RPTS",
+   "role": "support",
+   "position": "Democratic socialist, pro-government",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Communist Party of Belarus",
+   "short": "KPB",
+   "role": "support",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "Liberal Democratic Party of Belarus",
+   "short": "LDPB",
+   "role": "support",
+   "position": "Right-wing populist",
+   "seats": 4,
+   "aims": [
+    "Closer ties with Russia, even a union",
+    "Opposes NATO, the European Union and what it calls international monopolies"
+   ],
+   "refs": [
+    9,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382290209",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Politics of Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383293486",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "2024 Belarusian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377655638",
+   "date": "2026-09-30"
+  },
+  {
+   "title": "2025 Belarusian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390934460",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745573",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391113868",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Belarus)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392664277",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Belaya Rus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392429824",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Republican Party of Labour and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981861",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Communist Party of Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969106",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liberal Democratic Party of Belarus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981849",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "palau",
+ "name": "Palau",
+ "asOf": "2026-12-22",
+ "summary": "Palau is a small, party-free republic led by President Surangel Whipps Jr., who won a second term in 2024. It relies on tourism and US aid, and in February 2026 the United States sanctioned the president of its Senate.",
+ "system": "Presidential republic with no political parties",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Surangel Whipps Jr.",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Raynold Oilouch",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Palau has no political parties, though no law bans them. Political life depends largely on clan ties and the relations between clans. Whipps beat the former president Tommy Remengesau Jr. in November 2024, with 5,626 votes to 4,103. The next national election is in November 2028. In February 2026 the United States imposed sanctions on Hokkons Baules, the president of the Senate, citing corruption and support for Chinese interests.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism, mostly diving, is the main industry, and the government is the largest employer. It relies heavily on US financial help. The World Bank reports growth of 12% in 2024 and 6% in 2025, and expects it to slow to 3% in 2026. Palau has a 10% goods and services tax since 2023.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Palau is in free association with the United States, which is responsible for its defence, and it has no army of its own. Taiwan has given money to support Palau's presence in international bodies. Taiwan's president Lai Ching-te congratulated Whipps in 2024.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Palau holds general elections for president and Congress on 7 November 2028.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows to about 3% in 2026 and 2.7% in 2027, according to World Bank forecasts.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the US sanctions on the Senate president, imposed in February 2026, affect relations inside Congress and with the United States. That depends on how Palau's leaders respond.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-11-07",
+   "text": "General election for president and National Congress",
+   "refs": [
+    6,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-11-07",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "House of Delegates",
+  "seats": 16
+ },
+ "partiesNote": {
+  "text": "Palau has no political parties, and the House of Delegates has 15 independents among its 16 members. Clan ties and relations between clans play the role of parties. Congress has two houses, the House of Delegates and the Senate.",
+  "refs": [
+   3,
+   4,
+   7
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "2026 in Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373213075",
+   "date": "2026-09-04"
+  },
+  {
+   "title": "2024 Palauan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392290039",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "List of political parties in Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1314165759",
+   "date": "2025-09-30"
+  },
+  {
+   "title": "Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391523837",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Delegates of Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389552686",
+   "date": "2026-12-04"
+  }
+ ]
+}

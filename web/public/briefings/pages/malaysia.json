@@ -1,0 +1,385 @@
+{
+ "id": "malaysia",
+ "name": "Malaysia",
+ "asOf": "2026-12-22",
+ "summary": "Anwar Ibrahim's unity government lost a main partner on 21 December 2026, when Barisan Nasional withdrew its support. Anwar says that 126 of 218 members of parliament still back him. A general election is due by February 2028.",
+ "system": "Federal parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Anwar Ibrahim",
+   "party": "People's Justice Party"
+  },
+  {
+   "role": "King (head of state)",
+   "name": "Ibrahim Iskandar",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No bloc won a majority in 2022, so Anwar Ibrahim formed a unity government of Pakatan Harapan, Barisan Nasional and parties from Sarawak and Sabah. The two main partners drifted apart in 2026: Barisan Nasional ran alone in Johor and won by a landslide on 11 July, and joined the opposition Perikatan Nasional to win Negeri Sembilan on 1 August. On 21 December Anwar replaced UMNO president Ahmad Zahid Hamidi as deputy prime minister with another UMNO politician. UMNO, the main party of Barisan Nasional, then refused all cabinet posts, and the bloc withdrew its support. Some of its ministers want to stay, so Anwar has put off a new cabinet. In the opposition, PAS broke with Bersatu in June.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Malaysia lives on trade and manufacturing, with exports from semiconductors to palm oil and liquefied natural gas. On 24 July 2026 the United States imposed a 10% tariff, citing alleged forced labour in supply chains. In April the government agreed with Australia that Petronas supplies fuel to Australia, while Australia gives Malaysia priority for its gas exports. Growth was 5.2% in 2025, and the World Bank expects 4.4% in 2026. Inflation was low in 2025 at 1.4%.",
+   "refs": [
+    1,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Smoke from Indonesian fires brought heavy haze in August to October 2026. Schools closed in several states, and a state of emergency began in Serian, Sarawak. The government blocked the apps Grindr and Blued in February in a move against LGBTQ activities. In September it began to send about 5,000 Rohingya refugees back to Myanmar, which had agreed to take them. From December the Online Safety Act requires age checks for users of social media under 16.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Malaysia bans Israelis from entering the country. In July the US State Department summoned the Malaysian ambassador over this policy, and in October civil servants were told to stop using the Israeli app Waze. Anwar said in March that Iran let Malaysian oil tankers pass the Strait of Hormuz during the Iran war. In December he alleged that Israeli agents operate in southern Thailand, and border security rose.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "It is open whether Anwar's government lasts until the end of its term. It depends on the parties from Sarawak and Sabah, independents and some Bersatu members, and on how many Barisan Nasional members stay with him. An early election is possible.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A general election takes place by 17 February 2028. The World Bank expects growth of 4.4% in 2026 and 2027, and 4.1% in 2028.",
+   "refs": [
+    2,
+    3,
+    9,
+    10
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The opposition stays divided. PAS and Bersatu have ended cooperation, and Bersatu members around Hamzah Zainudin, now Leader of the Opposition, formed a new party, Wawasan, which is friendly to PAS.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-02-17",
+   "text": "Latest date for the next general election",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-02-17",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Dewan Rakyat",
+  "seats": 222
+ },
+ "partiesNote": {
+  "text": "Parties sit in coalitions, and the balance is changing now. UMNO leads Barisan Nasional, which withdrew its support on 21 December 2026, but some of its ministers want to stay. Bersatu has split: 6 members loyal to Muhyiddin Yassin support the government, and 13 follow Hamzah Zainudin. Seven People's Justice Party members of the Rafizi group have unclear status.",
+  "refs": [
+   2,
+   3,
+   5,
+   6,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Action Party",
+   "short": "DAP",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 40,
+   "aims": [
+    "Abolish the Universities and University Colleges Act (AUKU), the law that governs universities and their students",
+    "Equal access to public universities for all races",
+    "Cut business costs and ease living costs"
+   ],
+   "refs": [
+    2,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "People's Justice Party",
+   "short": "PKR",
+   "role": "government",
+   "position": "Reformist, centre-left",
+   "seats": 27,
+   "aims": [
+    "Fight political corruption",
+    "Promote social and economic justice and human rights within a non-ethnic framework"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "UMNO",
+   "short": "UMNO",
+   "role": "opposition",
+   "position": "Conservative",
+   "seats": 26,
+   "aims": [
+    "Bring back the Goods and Services Tax at a \"more reasonable\" rate, if it returns to lead the government",
+    "Pursue the Blue Malaysia Agenda: make Malaysia a \"Creator Nation\" that owns and produces technology"
+   ],
+   "refs": [
+    2,
+    5,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Parti Pesaka Bumiputera Bersatu",
+   "short": "PBB",
+   "role": "government",
+   "position": "Sarawak regionalist",
+   "seats": 14,
+   "aims": [
+    "Put Sarawak's autonomy and its rights under the Malaysia Agreement 1963 first, in the 2026 manifesto of the GPS coalition",
+    "Pursue energy transition, rural transformation and food security in Sarawak"
+   ],
+   "refs": [
+    4,
+    17
+   ]
+  },
+  {
+   "name": "National Trust Party",
+   "short": "AMANAH",
+   "role": "government",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2
+   ]
+  },
+  {
+   "name": "Gabungan Rakyat Sabah",
+   "short": "GRS",
+   "role": "government",
+   "position": "Sabah regionalist",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Parti Rakyat Sarawak",
+   "short": "PRS",
+   "role": "government",
+   "position": "Sarawak regionalist",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Malaysian Islamic Party",
+   "short": "PAS",
+   "role": "opposition",
+   "position": "Islamist",
+   "seats": 43,
+   "aims": [
+    "Cooperate with any party on matters that benefit the country, without giving up its principles",
+    "Strengthen Muslim unity and extend religious outreach and welfare work (agenda for the next election)"
+   ],
+   "refs": [
+    3,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "National Vision Party",
+   "short": "WAWASAN",
+   "role": "opposition",
+   "position": null,
+   "seats": 6,
+   "aims": [
+    "Work with PAS, to which the party is friendly"
+   ],
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Malaysian United Indigenous Party",
+   "short": "BERSATU",
+   "role": "opposition",
+   "position": "Nationalist, socially conservative",
+   "seats": null,
+   "aims": [
+    "Give cash aid to many groups, such as RM250 for new mothers and RM300 a year for people aged 60 and over, in its 2026 Negeri Sembilan state manifesto",
+    "Give equal allocations to all state assemblymen"
+   ],
+   "refs": [
+    2,
+    3,
+    21,
+    22
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392684329",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Dewan Rakyat",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836674",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Malaysian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392721954",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Gabungan Parti Sarawak",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392807140",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "DAP To Continue Backing Anwar, MADANI Gov't Until End Of Term – Loke",
+   "url": "https://www.bernama.com/en/politics/news.php?id=2650946",
+   "date": "2026-12-22",
+   "publisher": "Bernama"
+  },
+  {
+   "title": "PM Anwar Postpones Decision On Cabinet Lineup, To Wait For Clarification From BN Ministers, Deputy Ministers",
+   "url": "https://www.bernama.com/en/news.php?id=2650857",
+   "date": "2026-12-22",
+   "publisher": "Bernama"
+  },
+  {
+   "title": "BN Withdrawal Does Not End Anwar's Mandate - Analysts",
+   "url": "https://www.bernama.com/en/politics/news.php?id=2650544",
+   "date": "2026-12-21",
+   "publisher": "Bernama"
+  },
+  {
+   "title": "Economy of Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392357790",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Justice Party (Malaysia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688321",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democratic Action Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688261",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "DAP backs Anwar's plan to abolish AUKU, urges wider reforms",
+   "url": "https://www.nst.com.my/amp/news/nation/2026/08/1512225/dap-backs-anwars-plan-abolish-auku-urges-wider-reforms",
+   "date": "2026-08-16",
+   "publisher": "New Straits Times"
+  },
+  {
+   "title": "Barisan Nasional",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392817996",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Umno to restore GST if returns to power, says Ahmad Zahid",
+   "url": "https://www.thestar.com.my/news/nation/2026/09/11/umno-to-restore-gst-if-returns-to-power-says-ahmad-zahid",
+   "date": "2026-09-11",
+   "publisher": "The Star"
+  },
+  {
+   "title": "Umno proposes Blue Malaysia Agenda if it returns to Putrajaya",
+   "url": "https://www.nst.com.my/amp/news/nation/2026/09/1530327/updated-umno-proposes-blue-malaysia-agenda-if-it-returns-putrajaya",
+   "date": "2026-09-11",
+   "publisher": "New Straits Times"
+  },
+  {
+   "title": "Sarawak polls: GPS launches 10-point election manifesto",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/03/sarawak-polls-gps-launches-10-point-election-manifesto",
+   "date": "2026-12-03",
+   "publisher": "The Star"
+  },
+  {
+   "title": "Gabungan Rakyat Sabah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390666222",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Malaysian Islamic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392840141",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Pas outlines seven strategic agendas ahead of GE16",
+   "url": "https://www.nst.com.my/amp/news/nation/2026/09/1525488/pas-outlines-seven-strategic-agendas-ahead-ge16",
+   "date": "2026-09-04",
+   "publisher": "New Straits Times"
+  },
+  {
+   "title": "Malaysian United Indigenous Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392689234",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Negri polls: Bersatu unveils 76-pledge manifesto",
+   "url": "https://thestar.com.my/news/nation/2026/07/25/negri-polls-bersatu-unveils-76-pledge-manifesto",
+   "date": "2026-07-25",
+   "publisher": "The Star"
+  }
+ ]
+}

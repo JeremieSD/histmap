@@ -1,0 +1,278 @@
+{
+ "id": "congo",
+ "name": "Congo",
+ "asOf": "2026-12-22",
+ "summary": "President Denis Sassou Nguesso won a fifth term in March 2026 with 94.82% of the vote, after major opposition parties boycotted the election. The oil economy grows modestly, and a parliamentary election is due by July 2027.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Denis Sassou Nguesso",
+   "party": "Congolese Party of Labour"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Anatole Collinet Makosso",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Denis Sassou Nguesso has ruled since 1997, and before that from 1979 to 1992. In the presidential election of 15 March 2026 he won 94.82% of the vote, and he was sworn in on 16 April for five years. Major opposition parties boycotted the vote, human rights activists were arrested before it, and the internet was cut across the country on election day. He was the only candidate allowed to travel the country to campaign. The reported turnout of 85% contrasted with short or empty queues in Brazzaville. The research group BTI reports that the rule of law exists only on paper, and Freedom House gave the country 2 out of 40 for political rights in its 2024 report.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil is the mainstay of the economy and gives much of government revenue and exports. The state has budget problems and too many staff. Growth was 3.1% in 2025 and the World Bank expects 3.7% in 2026. Unemployment was 19.9% in 2025. In January two executives of Hemla Africa Holding, a subsidiary of the Norwegian firm PetroNor, were charged with paying $25 million in bribes to the president and his family.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In August the charity African Parks admitted human rights abuses by its rangers against the Baka community in Odzala-Kokoua National Park, and Prince Harry left its board. In May the government announced visa-free entry for citizens of all African states from 2027. In March a court sentenced the head of the football federation, in absentia, to life for embezzling FIFA funds.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election is held by July 2027. The ruling party holds 112 of 151 seats, and its dominance of politics makes a large change unlikely.",
+   "refs": [
+    2,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the World Bank forecasts 3.7% in 2026 and 3.4% in 2027 and 2028, with oil still dominant.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether opposition parties take part in the 2027 vote is undecided. Major ones boycotted the 2026 presidential election, and the UPADS also boycotted in 2021.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "date": "2027",
+   "text": "Visa-free entry for citizens of all African countries starts",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2031-03",
+   "text": "Next presidential election",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 151
+ },
+ "partiesNote": {
+  "text": "The ruling Congolese Party of Labour governs with several small allied parties. The seats shown are those won in the 2022 election. Six members of the Assembly are independents. The upper house, the Senate, has 72 seats, and 52 of them belong to the ruling party.",
+  "refs": [
+   8,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Congolese Party of Labour",
+   "short": "PCT",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 112,
+   "aims": [
+    "Raise agriculture to at least 20% of GDP within three to five years, with a new farming law and support for family farms",
+    "Extend universal health insurance and social cover to all occupations, with health mutuals and complementary pensions",
+    "Give everyone access to drinking water and electricity, including solar mini-grids"
+   ],
+   "refs": [
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Action and Renewal Movement",
+   "short": "MAR",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 4,
+   "aims": [
+    "Back the presidency of Denis Sassou Nguesso"
+   ],
+   "refs": [
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Club 2002 – Party for the Unity and the Republic",
+   "short": "Club 2002",
+   "role": "government",
+   "position": "Personalist",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Rally for Democracy and Social Progress",
+   "short": "RDPS",
+   "role": "government",
+   "position": "Liberal, anti-communist",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Pan-African Union for Social Democracy",
+   "short": "UPADS",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "Union of Humanist Democrats-Yuki",
+   "short": "UDH-Yuki",
+   "role": "opposition",
+   "position": "Liberal, conservative",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    8,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391193861",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Politics of the Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369820099",
+   "date": "2026-08-17"
+  },
+  {
+   "title": "2026 Republic of the Congo presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374861614",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Economy of the Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379530360",
+   "date": "2026-10-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Republic of the Congo parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1331254837",
+   "date": "2026-01-05"
+  },
+  {
+   "title": "National Assembly (Republic of the Congo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391515594",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2022 Republic of the Congo parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374858419",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Congolese Party of Labour",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976571",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Programme du Parti Congolais du Travail (VIe Congrès ordinaire)",
+   "url": "https://www.pct.cg/documents/21/telecharger",
+   "date": "2026-01-27",
+   "publisher": "Parti Congolais du Travail"
+  },
+  {
+   "title": "Action and Renewal Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000942",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Club 2002 – Party for the Unity and the Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000946",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rally for Democracy and Social Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000950",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Pan-African Union for Social Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977008",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union of Humanist Democrats-Yuki",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034786",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": "czechia",
+ "name": "Czechia",
+ "asOf": "2026-12-22",
+ "summary": "Czechia has been governed since December 2025 by Prime Minister Andrej Babiš and a coalition of ANO, SPD and the Motorists. A plan to cut public media funding has caused large protests and strikes, and the government is in conflict with President Petr Pavel.",
+ "system": "Unitary parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Andrej Babiš",
+   "party": "ANO 2011"
+  },
+  {
+   "role": "President",
+   "name": "Petr Pavel",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "ANO won the election of October 2025, and Andrej Babiš became prime minister on 9 December with the far-right SPD and the Motorists for Themselves (AUTO). The three parties hold 107 of 200 seats, and the government survived confidence votes in January and October 2026. On 5 March the Chamber refused to lift Babiš's immunity in a fraud case about EU subsidies. The government is in open conflict with President Petr Pavel. He said in January that text messages from Foreign Minister Petr Macinka were blackmail, and in June he took the government to court over his exclusion from the Czech delegation to the NATO summit.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A government plan to end the licence fees for Czech Television and Czech Radio and pay for them from the state budget has set off large protests. Between 200,000 and 250,000 people demonstrated in Prague in March, and hundreds of thousands did so again on 15 November. Staff of the two broadcasters held one-day strikes on 22 June and 3 November. Students also took part.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is built on exports, mainly cars, machinery and electronics, and Germany is the largest market. Unemployment is the lowest in the EU, at 2.8%, but employers lack workers. Growth reached 2.7% in 2025 and is forecast to slow to 1.7% in 2026. On 2 December the Chamber passed the 2027 budget, with a deficit of 386 billion koruna.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Government figures differ on Ukraine. Speaker Tomio Okamura of the SPD opposed further weapons for Ukraine in his New Year speech and removed the EU flag from his office. Babiš, though, confirmed in 2026 that the ammunition initiative for Ukraine would continue. In March the country boycotted the opening of the Winter Paralympics because Russian athletes could compete under their flag.",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place by January 2028. Pavel can run again, and said in January 2026 that he would if he has enough public support and good health.",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows in 2026 and then recovers a little: the OECD forecasts 1.7% in 2026, 2.1% in 2027 and 2.3% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Protests and strikes about public media continue, as long as the plan to move funding to the state budget stays on the table.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who the government parties back for president is open. Babiš wants a joint candidate and does not plan to run himself, while Macinka said a candidate from civil society would be better.",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-01",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2029-10",
+   "text": "Latest date for the next election to the Chamber of Deputies",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-01",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 200
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "ANO 2011",
+   "short": "ANO",
+   "role": "government",
+   "position": "Right-wing populist",
+   "seats": 79,
+   "aims": [
+    "Oppose immigration quotas and 'Brussels bureaucracy'",
+    "Against adopting the euro, though Babiš has said he is open to it once the budget is balanced",
+    "Oppose Ukraine's EU membership",
+    "Continue the ammunition initiative for Ukraine, as Babiš confirmed in 2026"
+   ],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Freedom and Direct Democracy",
+   "short": "SPD",
+   "role": "government",
+   "position": "Far-right, nationalist",
+   "seats": 15,
+   "aims": [
+    "Take the Czech Republic out of the European Union",
+    "A more restrictive immigration policy, especially towards Islamic countries",
+    "More direct democracy and national sovereignty",
+    "Oppose civil weddings for same-sex couples"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Motorists for Themselves",
+   "short": "AUTO",
+   "role": "government",
+   "position": "Right-wing populist, national conservative",
+   "seats": 13,
+   "aims": [
+    "Oppose the EU phase-out of combustion engines and the European Green Deal",
+    "Oppose the euro and the EU, and support a free market and nuclear energy",
+    "Abolish bicycle lanes"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Civic Democratic Party",
+   "short": "ODS",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 27,
+   "aims": [
+    "Low taxes, debt-free public finances, less bureaucracy and support for families",
+    "A safe state with transatlantic links",
+    "Fundamental reform of the EU, and no compulsory migrant quotas"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Mayors and Independents",
+   "short": "STAN",
+   "role": "opposition",
+   "position": "Liberal, localist",
+   "seats": 22,
+   "aims": [
+    "Decentralisation, less bureaucracy and anti-corruption measures",
+    "Adopt the euro and deepen European integration",
+    "Better education, more investment in science, and support for rural areas",
+    "Same-sex marriage"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Czech Pirate Party",
+   "short": "Pirates",
+   "role": "opposition",
+   "position": "Liberal, progressive",
+   "seats": 18,
+   "aims": [
+    "A lobby register, a bank tax and measures against tax avoidance by multinationals",
+    "Same-sex marriage and LGBT rights",
+    "Adopt the euro only if specific conditions are met"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "KDU-ČSL",
+   "short": "KDU-ČSL",
+   "role": "opposition",
+   "position": "Christian-democratic, socially conservative",
+   "seats": 16,
+   "aims": [
+    "Raise the maximum parental allowance from 350,000 to 400,000 crowns",
+    "Raise the child tax credits for working parents",
+    "Extend sick-leave care for a child to up to 16 days and make paternity leave more flexible"
+   ],
+   "refs": [
+    2,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "TOP 09",
+   "short": "TOP 09",
+   "role": "opposition",
+   "position": "Liberal-conservative",
+   "seats": 9,
+   "aims": [
+    "Closer European integration"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the Czech Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391310384",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Chamber of Deputies of the Czech Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746874",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Czech parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390266027",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Czech Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390775835",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ANO 2011",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017150",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Czech presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836762",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Czech parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392117360",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Freedom and Direct Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391334192",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Motorists for Themselves",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390728085",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Civic Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969707",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mayors and Independents",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391104348",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Czech Pirate Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391293715",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "KDU-ČSL",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969696",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rodičák 400 tisíc, vyšší slevy na děti i rušení přežitků ve školkách. Lidovci jdou do boje za rodiny",
+   "url": "https://cnn.iprima.cz/rodicak-400-tisic-vyssi-slevy-na-deti-i-ruseni-prezitku-ve-skolkach-lidovci-vytahli-do-boje-za-rodiny-502047",
+   "date": "2026-01-21",
+   "publisher": "CNN Prima NEWS"
+  },
+  {
+   "title": "TOP 09",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390086516",
+   "date": "2026-12-07"
+  }
+ ]
+}

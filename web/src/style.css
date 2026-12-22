@@ -75,6 +75,13 @@ body[data-era='pictorial'] #map {
 h2 { font-family: var(--display); font-weight: 600; color: var(--parchment); letter-spacing: 0.02em; }
 
 #top { top: 12px; left: 12px; z-index: 5; display: flex; gap: 10px; align-items: center; font-variant: small-caps; letter-spacing: 0.06em; }
+/* The two views of the site, on the map and on countries.html. */
+.tabs { display: flex; gap: 14px; font-variant: normal; letter-spacing: 0; font-size: 17px; line-height: 1.5; }
+.tabs a, .countries-page .tabs a { color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; }
+.tabs a:hover { color: var(--parchment); }
+.tabs a[aria-current] { color: var(--parchment); border-bottom-color: var(--gilt); }
+.tabs a:focus-visible { outline: 1px solid var(--gilt); outline-offset: 3px; }
+#top .tabs { padding-right: 12px; border-right: 1px solid rgba(201, 165, 74, 0.35); }
 #top select {
   font: inherit; font-variant: normal; color: var(--parchment); background: transparent;
   border: 0; border-bottom: 1px solid var(--gilt); padding: 2px 4px;
@@ -356,6 +363,11 @@ body[data-globe-kind='planet'] #play-toggle { display: none; }
 }
 
 @media (max-width: 640px) {
+  /* The bar stays left of the zoom buttons. */
+  #top { gap: 8px; }
+  #top > label { display: none; }
+  #top .tabs { gap: 10px; padding-right: 8px; font-size: 16px; }
+  #top select { max-width: 86px; }
   #panel-toggle { display: block; }
   #panel-collapse { display: none; }
   #filters { display: none; top: 108px; max-height: calc(100% - 290px); }

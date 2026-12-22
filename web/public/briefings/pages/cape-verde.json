@@ -1,0 +1,232 @@
+{
+ "id": "cape-verde",
+ "name": "Cape Verde",
+ "asOf": "2026-12-22",
+ "summary": "Cape Verde is a stable democracy where power changed hands in 2026. The opposition PAICV won parliament in May by a narrow margin, and President José Maria Neves of the same party was re-elected in November. The economy grows fast.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "José Maria Neves",
+   "party": "African Party for the Independence of Cape Verde"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Francisco Carvalho",
+   "party": "African Party for the Independence of Cape Verde"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Politics has been a contest between two parties since 1991: the PAICV and the Movement for Democracy (MpD). In the election of 17 May 2026 the PAICV won 37 of 72 seats, against 33 for the MpD, and ended the MpD government of Ulisses Correia e Silva. Its leader Francisco Carvalho, the former mayor of Praia, became prime minister. On 15 November President José Maria Neves, also of the PAICV, won a second five-year term with 63.8% of the vote against Joana Rosa of the MpD. From 2021 to 2026 a president from the PAICV and a prime minister from the MpD shared power; both now come from the PAICV.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy rests on services, mainly commerce, transport and tourism, and imports most of its food. Money sent home by emigrants is about 20% of GDP. Growth was 6.3% in 2025 and the World Bank expects 4.8% in 2026. Inflation was 2.3% in 2025. Unemployment was 11.9%, and for young people 28.4%.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A bus fell into a ravine on Fogo island on 5 September 2026 and killed 25 people. In February the United Kingdom issued a travel warning after dozens of British tourists fell ill with stomach infections. Cape Verde is joint second most democratic country in Africa, with Mauritius and South Africa, on the V-Dem electoral democracy score.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The PAICV governs with a thin majority of 37 of 72 seats and holds the presidency. The next parliamentary election is due in 2031.",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong: the World Bank forecasts 4.8% in 2026, 5% in 2027 and 5.1% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How the MpD recovers is undecided. It lost the government and the presidential vote in 2026 and now sits in opposition under its leader Paulo Veiga.",
+   "refs": [
+    4,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-06",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2031-11",
+   "text": "Next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-06",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 72
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "African Party for the Independence of Cape Verde",
+   "short": "PAICV",
+   "role": "government",
+   "position": "Social democratic, democratic socialist",
+   "seats": 37,
+   "aims": [
+    "End tuition fees at public universities from the 2026/2027 academic year, and make health care and vocational training free",
+    "Build an affordable inter-island transport system",
+    "Reform public administration and justice, and fight corruption and illicit enrichment",
+    "Set up community policing and support municipal police forces"
+   ],
+   "refs": [
+    2,
+    3,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Movement for Democracy",
+   "short": "MpD",
+   "role": "opposition",
+   "position": "Liberal, Christian democratic",
+   "seats": 33,
+   "aims": [
+    "Negotiate with the government and the PAICV on the heads of the media regulator, the elections commission and the data protection commission (2026)",
+    "Keep the Public Finance Commission and make the government give data on transport subsidies, free university tuition and the health fee in the 2027 budget"
+   ],
+   "refs": [
+    2,
+    9,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Democratic and Independent Cape Verdean Union",
+   "short": "UCID",
+   "role": "opposition",
+   "position": "Conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386247330",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "National Assembly (Cape Verde)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746433",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Cape Verdean parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390371875",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2026 Cape Verdean presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388040691",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391179274",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Economy of Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389348242",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Movement for Democracy (Cape Verde)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974676",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "African Party for the Independence of Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976474",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Governo cabo-verdiano apresenta programa com foco em serviços básicos e confiança política",
+   "url": "https://www.rtp.pt/noticias/mundo/governo-cabo-verdiano-apresenta-programa-com-foco-em-servicos-basicos-e-confianca-politica_n1754137",
+   "date": "2026-07-17",
+   "publisher": "RTP (Lusa)"
+  },
+  {
+   "title": "Cabo Verde terá universidade pública gratuita em 2026/2027 diz Governo",
+   "url": "https://www.rtp.pt/noticias/mundo/cabo-verde-tera-universidade-publica-gratuita-em-20262027-diz-governo_n1754170",
+   "date": "2026-07-17",
+   "publisher": "RTP (Lusa)"
+  },
+  {
+   "title": "MpD preocupado com decisões do Governo sobre o Procurador e órgãos de fiscalização",
+   "url": "http://www.mpd.cv/noticias/mpd-preocupado-com-decisoes-do-governo-sobre-o-procurador-e-orgaos-de-fiscalizacao",
+   "date": "2026-11-30",
+   "publisher": "Movimento para a Democracia (MpD)"
+  },
+  {
+   "title": "Líder do MpD garante disponibilidade para acordo sobre nomeação dos órgãos externos à Assembleia Nacional",
+   "url": "http://www.mpd.cv/noticias/lider-do-mpd-garante-disponibilidade-para-acordo-sobre-nomeacao-dos-orgaos-externos-a-assembleia-nacional",
+   "date": "2026-11-30",
+   "publisher": "Movimento para a Democracia (MpD)"
+  },
+  {
+   "title": "Democratic and Independent Cape Verdean Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985722",
+   "date": "2026-12-01"
+  }
+ ]
+}

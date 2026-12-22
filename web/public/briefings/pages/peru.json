@@ -1,0 +1,298 @@
+{
+ "id": "peru",
+ "name": "Peru",
+ "asOf": "2026-12-22",
+ "summary": "Keiko Fujimori became president on 28 July 2026 after a runoff won by fewer than 50,000 votes. She is the third person to lead the country in 2026. Her party has the most seats in the new two-chamber Congress, but it does not have a majority.",
+ "system": "Unitary semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Keiko Fujimori",
+   "party": "Popular Force"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Luis Galarreta",
+   "party": "Popular Force"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Peru went through several presidents in 2026. Congress removed José Jerí on 17 February for failing to disclose meetings with Chinese businessmen, and elected José María Balcázar as interim president. Fujimori won the runoff of 7 June with 50.135% of the vote, against the left-wing Roberto Sánchez, and took office on 28 July. Rafael López Aliaga, who came third in the first round, accused the count of fraud, but EU observers and Peruvian authorities denied any irregularities. Congress is again in two chambers, a Senate and a Chamber of Deputies. Fujimori's Popular Force has 41 of the 130 deputies, and Popular Renewal supports it with 15.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The OECD expects growth of 3.1% in 2026 after 3.5% in 2025. Inflation rose from 2.21% in February 2026 to 3.91% in May, driven by transport and fuel costs, and is projected at 3.8% for the year. Unemployment fell to 4.7% in mid-2026. In 2025 about 25.7% of Peruvians lived in poverty. The economy depends on commodity exports, which makes it vulnerable to price swings. The United States put a 12.5% tariff on Peru in July.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Floods and landslides led to a state of emergency in more than 700 districts in February, and a mudslide killed at least 13 people in Huancavelica on 16 December. A nightclub bombing in Trujillo on 7 March injured at least 44. Peru held regional and municipal elections on 4 October.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Peru cut diplomatic ties with Iran on 2 September, accusing Tehran of escalating the 2026 Iran war. In April the defence and foreign ministers resigned in protest when interim president Balcázar put off a purchase of 24 F-16 fighter jets from the United States until after the election. Pope Leo XIV visited in November.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due in April 2031, because the president serves five years and cannot be re-elected right away.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 3%: the OECD forecasts 3.1% in 2026, 2.9% in 2027 and 3.3% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how long the government lasts. Popular Force has 41 of 130 seats and needs allies, Congress can remove ministers and presidents, and Peru has been called one of the most politically unstable countries in Latin America.",
+   "refs": [
+    2,
+    4,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-04-13",
+   "text": "Latest date for the next presidential and congressional elections",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-04-13",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 130
+ },
+ "partiesNote": {
+  "text": "Parties in Peru are weak and tied to leaders. The political scientist Lucía Dammert calls them \"agglomerations of individual and group interests more than solid and representative parties\".",
+  "refs": [
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Popular Force",
+   "short": "FP",
+   "role": "government",
+   "position": "Right-wing, Fujimorist",
+   "seats": 41,
+   "aims": [
+    "Build four maximum-security mega-prisons and a prison for young offenders, run for a time by the armed forces",
+    "Cut the budget deficit to 1% of GDP and the approval time for investment projects by at least 40%",
+    "Cut the national homicide rate by 20% by 2031"
+   ],
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Popular Renewal",
+   "short": "RP",
+   "role": "support",
+   "position": "Far-right, ultraconservative",
+   "seats": 15,
+   "aims": [
+    "Oppose abortion, LGBT rights and \"gender ideology\"",
+    "Let US troops help arrest criminals in Peru and send prisoners to El Salvador's terrorism prison"
+   ],
+   "refs": [
+    2,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Together for Peru",
+   "short": "JP",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 32,
+   "aims": [
+    "Equality of all Peruvians and a multicultural society",
+    "Decentralisation, with more authority for regional governments",
+    "Sustainability and respect for nature"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Party of Good Government",
+   "short": "PBG",
+   "role": "opposition",
+   "position": "Centre to centre-left",
+   "seats": 18,
+   "aims": [
+    "Same-sex marriage and looser rules on abortion",
+    "A social market economy and international economic integration"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Civic Party OBRAS",
+   "short": "OBRAS",
+   "role": "opposition",
+   "position": "Nationalist, populist, centre-left",
+   "seats": 14,
+   "aims": [
+    "Answer crime with a \"hugs, not bullets\" policy, copied from Mexico",
+    "Hold morning press conferences like Mexico's \"Mañaneras\"",
+    "Pardon former president Pedro Castillo"
+   ],
+   "refs": [
+    2,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "Ahora Nación",
+   "short": "AN",
+   "role": "opposition",
+   "position": "Social democratic, left-wing nationalist",
+   "seats": 10,
+   "aims": [
+    "Keep Peru in the American Convention on Human Rights"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392218751",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Chamber of Deputies (Peru)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388772795",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "2026 Peruvian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385611832",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389269315",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Economy of Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392060097",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374727282",
+   "date": "2026-09-13"
+  },
+  {
+   "title": "Popular Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389165016",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Plan de Gobierno 2026–2031: Perú con Orden",
+   "url": "https://fuerzapopular.com.pe/wp-content/uploads/2026/02/Plan-de-Gobierno-Reforzado_V2.pdf",
+   "date": "2026-02",
+   "publisher": "Fuerza Popular"
+  },
+  {
+   "title": "Popular Renewal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030742",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2026 Peruvian general election",
+   "url": "https://en.wikipedia.org/wiki/2026_Peruvian_general_election",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Together for Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030299",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Good Government",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038190",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Civic Party OBRAS",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041025",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Partido Cívico Obras",
+   "url": "https://es.wikipedia.org/w/index.php?oldid=176413741",
+   "date": "2026-11-22",
+   "publisher": "Wikipedia (Spanish)"
+  },
+  {
+   "title": "Ricardo Belmont",
+   "url": "https://es.wikipedia.org/wiki/Ricardo_Belmont_Cassinelli",
+   "date": null,
+   "publisher": "Wikipedia (Spanish)"
+  },
+  {
+   "title": "Ahora Nación",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040836",
+   "date": "2026-12-01"
+  }
+ ]
+}

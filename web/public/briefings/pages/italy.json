@@ -1,0 +1,365 @@
+{
+ "id": "italy",
+ "name": "Italy",
+ "asOf": "2026-12-22",
+ "summary": "Italy has the longest-serving government in its post-war history, a centre-right coalition led by Giorgia Meloni. It lost a referendum on the judiciary in March 2026 and faces an election by December 2027 under a new law.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Giorgia Meloni",
+   "party": "Brothers of Italy"
+  },
+  {
+   "role": "Deputy Prime Minister and Foreign Minister",
+   "name": "Antonio Tajani",
+   "party": "Forza Italia"
+  },
+  {
+   "role": "President",
+   "name": "Sergio Mattarella",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Meloni's coalition of Brothers of Italy, Lega and Forza Italia has governed since October 2022, and in September 2026 it became the longest-serving government in the history of the republic. In March 2026 voters rejected, with 54%, its reform to separate the careers of judges and prosecutors, which was a political setback for Meloni. A new electoral law of 2026 gives a bonus of seats to the largest coalition with at least 42% of the vote. The parties are moving into two blocs, with the Democratic Party and the Five Star Movement in an emerging centre-left bloc.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is slow: 0.6% in 2025, and the OECD forecasts 0.8% in 2026. Unemployment was 6.4% and consumer prices rose by 1.5% in 2025. Italy relies on export-oriented manufacturing by small and medium-sized firms. The government has kept measures against high energy costs, cut taxes for households and firms, and replaced the Citizens' Income with stricter welfare schemes.",
+   "refs": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "The government follows a conservative line on migration and security. In September 2026 Meloni announced a limit on the number of foreign pupils per class and a ban on burqas and niqabs in schools. In March the Constitutional Court upheld a 2025 decree that sharply restricted Italian citizenship by descent. Nineteen Libyan migrants drowned off Lampedusa on 18 December. Bomb threats hit more than 300 schools on 11 November; all proved false.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Iran war of 2026 reached Italian forces: an Iranian missile struck the base in Erbil, Iraq, in March and an Italian drone was destroyed in Kuwait. Italy sent naval assets to Cyprus, denied the US the use of the Sigonella base for the war, and in September sent warships to protect shipping through the Bab al-Mandeb. In June Meloni and Donald Trump were in a public row, and Tajani cancelled a visit to the United States. In July Italy suspended Schengen agreements with Spain after a border incident between Morocco and Spain.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election takes place by 22 December 2027, the first under the 2026 law. Meloni says she will seek a second term.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays weak: the OECD forecasts growth of 0.8% in 2026, 0.6% in 2027 and 0.9% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The seat bonus gives one coalition a clear majority. A coalition needs at least 42% in both chambers to win a bonus of up to 17.5% of the seats.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the Democratic Party and the Five Star Movement form one united centre-left coalition is undecided. The bloc is still emerging, and the seat bonus rewards a single large coalition.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-12-22",
+   "text": "Latest date for the general election",
+   "refs": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2029-01",
+   "text": "Presidential election, expected date",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-12-22",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 400
+ },
+ "partiesNote": {
+  "text": "Seats are those of the parliamentary groups. Us Moderates, a small centrist party, and Italia Viva sit in groups with other small parties; Us Moderates votes with the government but has no group in it. National Future, formed in February 2026 by Roberto Vannacci, has 9 deputies who sit in the Mixed group.",
+  "refs": [
+   2,
+   8,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Brothers of Italy",
+   "short": "FdI",
+   "role": "government",
+   "position": "Right-wing, national conservative",
+   "seats": 116,
+   "aims": [
+    "Tax cuts and workfare schemes",
+    "Zero tolerance of illegal immigration, including stopping migrants from reaching Italian ports",
+    "Support for the traditional family and a higher birth rate, and opposition to abortion and euthanasia"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Lega",
+   "short": "Lega",
+   "role": "government",
+   "position": "Right-wing populist",
+   "seats": 55,
+   "aims": [
+    "Stop illegal immigration, especially from the sea, and deport irregular immigrants",
+    "Regional autonomy and federalism"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Forza Italia",
+   "short": "FI",
+   "role": "government",
+   "position": "Centre-right",
+   "seats": 50,
+   "aims": [
+    "Lower taxes, less red tape and lower public spending, with a flat tax as a recent proposal",
+    "Free trade, and support for the EU, NATO and a close relationship with the United States"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Us Moderates",
+   "short": "NM",
+   "role": "support",
+   "position": "Centrist, liberal conservative",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "PD",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 68,
+   "aims": [
+    "Progressive taxation, green policy and a pro-European line",
+    "Action on social and economic inequality and workers' rights",
+    "A broad centre-left coalition against the government"
+   ],
+   "refs": [
+    2,
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Five Star Movement",
+   "short": "M5S",
+   "role": "opposition",
+   "position": "Populist, progressive",
+   "seats": 48,
+   "aims": [
+    "Legalise cannabis and pass a law on euthanasia (a vote of its members in December 2024)",
+    "Improve public healthcare and continue the ecological transition",
+    "Create a common European army"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Action",
+   "short": "AZ",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Greens and Left Alliance",
+   "short": "AVS",
+   "role": "opposition",
+   "position": "Left-wing, red–green",
+   "seats": 9,
+   "aims": [
+    "A universal basic income and pensions from age 62, with at least €1,000 a month",
+    "Lower taxes for people who earn under €90,000 and a wealth tax on net assets above €5.4 million (its plan for 2027)",
+    "Stronger public education, with smaller classes"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "National Future",
+   "short": "FN",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 9,
+   "aims": [
+    "Lower the tax burden, with a single flat rate for small and medium-sized firms",
+    "Reserve social benefits mainly for Italian citizens",
+    "Monetary sovereignty and criticism of the EU Stability and Growth Pact"
+   ],
+   "refs": [
+    10
+   ]
+  },
+  {
+   "name": "Italia Viva",
+   "short": "IV",
+   "role": "opposition",
+   "position": "Liberal, reformist",
+   "seats": 7,
+   "aims": [
+    "Closer European integration, with direct election of the President of the European Commission (its 2019 charter)",
+    "Opposition to protectionism and sovereigntism (its 2019 charter)"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Italy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392687101",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Chamber of Deputies (Italy)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391773687",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2027 Italian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392820375",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Italy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392111548",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Us Moderates",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034080",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Italia Viva",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390539343",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "National Future",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391931591",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Brothers of Italy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392141582",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Lega (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391911458",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Forza Italia (2013)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392704959",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democratic Party (Italy)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390516122",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Five Star Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391906430",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Action (Italian political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391377197",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Greens and Left Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033887",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "lesotho",
+ "name": "Lesotho",
+ "asOf": "2026-12-22",
+ "summary": "Lesotho is a monarchy with a parliament, led by Prime Minister Sam Matekane and a coalition around his Revolution for Prosperity party. A general election is due by October 2027, and the economy is forecast to slow sharply.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Sam Matekane",
+   "party": "Revolution for Prosperity"
+  },
+  {
+   "role": "King",
+   "name": "Letsie III",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Matekane, a businessman, founded the Revolution for Prosperity in March 2022 and became prime minister after the election of October 2022, in which it won 57 of 120 seats. It leads a coalition of seven parties that holds 76 seats in the National Assembly. The Democratic Congress, with 26 seats, leads an opposition of 44 seats. King Letsie III is head of state, but his role is largely ceremonial.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Lesotho is surrounded by South Africa and closely tied to it: it is in the Southern African Customs Union, and its currency, the loti, is at par with the South African rand. Most people farm for their own needs, and the economy relies on garments, mining, water and money sent home by workers abroad. The World Bank forecasts that growth falls to 1.3% in 2026, from 3.9% in 2025. Unemployment was 16.3% in 2025.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election takes place by October 2027. The Revolution for Prosperity enters it as the largest party, with 57 seats, and has a coalition of 76 seats.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays weak: the World Bank forecasts growth of 1.3% in 2026 and 1.5% in 2027 and 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Matekane's coalition keeps its majority is undecided. The coalition has seven partners, most of them small, and the result depends on how voters judge the government at the 2027 vote.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-10",
+   "text": "Latest date for the general election of the National Assembly",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 120
+ },
+ "partiesNote": {
+  "text": "The government is a coalition of seven parties; the largest are listed. The seats shown are those held in the chamber now, which differ slightly from the 2022 election result: the Democratic Congress won 29 seats then and holds 26 now.",
+  "refs": [
+   3,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Revolution for Prosperity",
+   "short": "RFP",
+   "role": "government",
+   "position": "Social liberal",
+   "seats": 57,
+   "aims": [
+    "Map the country's mineral assets and sell prospecting rights at public auction",
+    "Set up a Sovereign Development Fund",
+    "Create a national procurement authority and a whistle-blowing law, and require officials to declare their assets",
+    "Raise energy self-sufficiency and the capacity to export energy"
+   ],
+   "refs": [
+    3,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Basotho Action Party",
+   "short": "BAP",
+   "role": "government",
+   "position": "Social democratic, left-wing populist",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Alliance of Democrats",
+   "short": "AD",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Movement for Economic Change",
+   "short": "MEC",
+   "role": "government",
+   "position": "Anti-corruption",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Lesotho Congress for Democracy",
+   "short": "LCD",
+   "role": "government",
+   "position": "Pan-Africanist, social democratic",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Congress",
+   "short": "DC",
+   "role": "opposition",
+   "position": "Pan-Africanist, social democratic",
+   "seats": 26,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "All Basotho Convention",
+   "short": "ABC",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    3,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lesotho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392777825",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Lesotho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1330983063",
+   "date": "2026-01-03"
+  },
+  {
+   "title": "National Assembly (Lesotho)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746570",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2022 Lesotho general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374858103",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Economy of Lesotho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391180638",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Lesotho general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372853422",
+   "date": "2026-09-02"
+  },
+  {
+   "title": "Democratic Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013550",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Revolution for Prosperity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034522",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Manifesto (2022)",
+   "url": "https://rfp.org.ls/2022/07/12/the-manifesto/",
+   "date": "2022-07",
+   "publisher": "Revolution for Prosperity"
+  },
+  {
+   "title": "Basotho Action Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034549",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance of Democrats (Lesotho)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389288033",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Movement for Economic Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025732",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Lesotho Congress for Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388973949",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "All Basotho Convention",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388995184",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "united-kingdom",
+ "name": "United Kingdom",
+ "asOf": "2026-12-22",
+ "summary": "Andy Burnham became Labour prime minister in July 2026, replacing Keir Starmer, and has just set out a ten-year plan that includes abolishing the House of Lords. Growth is weak, inflation is 3.6%, and the next general election is due by August 2029.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Andy Burnham",
+   "party": "Labour"
+  },
+  {
+   "role": "Monarch",
+   "name": "Charles III",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Labour won a large majority in the 2024 election, with 411 seats. In 2026 Andy Burnham won a by-election in Makerfield in June, won the Labour leadership on 17 July and became prime minister on 20 July, replacing Keir Starmer. On 17 December he published \"Hope for Britain\", a plan for the decade to 2036. It includes replacing the House of Lords with an elected Senate of about 400 members by 2030. After an unusual intervention by Buckingham Palace, he promised to consult King Charles III. On 19 December he called for an end to anonymous briefings against the King, and Conservative leader Kemi Badenoch asked for an inquiry into the leaks.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is weak: the economy did not grow in October, and inflation was 3.6% in November. On 17 December the Bank of England left its interest rate at 4% after a 5–4 vote. The retailer Poundland went into administration in November and was bought in a rescue deal that is expected to protect up to 10,500 jobs. Burnham's plan promises a £60 billion council housing fund, a cap of 60p per mile on long-distance rail fares, and moving failing English water companies into mutual, not-for-profit or public ownership.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Cyberattacks are a main concern. The government says it is almost certain that Russia's security service FSB was behind a June attack on the energy sector, and sanctioned one of its units. It says Iranian state actors were highly likely behind an attack in July. In December the UK Atomic Energy Authority suspended operations after a breach. The Information Commissioner reports 3,270 cyberattacks involving personal data in the first nine months of 2026. The government has launched a cyber action plan with £60 million for a defence system.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Burnham condemned the Russian invasion of Ukraine at the G20 summit in Miami. Downing Street then rejected US President Donald Trump's claim that \"it takes two to tango\", saying there is only one aggressor. On 10 December the Home Office stopped issuing visitor visas to Eritreans because Eritrea refuses to take back migrants, the first blanket suspension of its kind.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by 15 August 2029 at the latest. Labour won a 172-seat majority in 2024, but it has already changed leader once this term.",
+   "refs": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The television licence is replaced. The government plans a £150 National Media Licence for every household, with £100 for some, and a permanent Royal Charter for the BBC from 1 January 2028.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The House of Lords is abolished by 2030. The government wants to bring a bill in this Parliament, and the new Senate's members would be chosen at the next general election. After an unusual intervention by Buckingham Palace, Burnham has promised to consult the King first.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How the economy develops is open. The OECD forecasts growth of 1.6% in 2026, 1.2% in 2027 and 1.3% in 2028, while inflation is still 3.6% and the central bank was split 5–4 on rates.",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-01-01",
+   "text": "Permanent Royal Charter for the BBC starts",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-08-15",
+   "text": "Latest date for the next general election",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-08-15",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Commons",
+  "seats": 650
+ },
+ "partiesNote": {
+  "text": "Sinn Féin's seven MPs do not take their seats at Westminster. The remaining seats are held by smaller parties from Northern Ireland, by four members of the Independent Alliance and by independents. The Speaker does not vote.",
+  "refs": [
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Labour Party",
+   "short": "Lab",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 405,
+   "aims": [
+    "A £60 billion council housing fund and free bus travel for 16- and 17-year-olds in England",
+    "Bring failing English water companies into mutual, not-for-profit or public ownership",
+    "Replace the House of Lords with an elected Senate of the Nations and Regions by 2030"
+   ],
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Conservative Party",
+   "short": "Con",
+   "role": "opposition",
+   "position": "Centre-right to right-wing",
+   "seats": 118,
+   "aims": [
+    "Keep taxes low, as the party has long done",
+    "NATO as the main security alliance, and the Trident nuclear weapons",
+    "An inquiry into leaks against King Charles III"
+   ],
+   "refs": [
+    1,
+    8
+   ]
+  },
+  {
+   "name": "Liberal Democrats",
+   "short": "LD",
+   "role": "opposition",
+   "position": "Liberal, social liberal, pro-European",
+   "seats": 72,
+   "aims": [
+    "Raise the tax-free personal allowance from £12,750 to £15,000 and the 40p tax threshold to £56,000 (announced September 2026)",
+    "Rejoin the EU customs union and single market, with a youth mobility scheme",
+    "Write a new constitution (a \"Magna Carta\") that protects rights and brings in proportional representation"
+   ],
+   "refs": [
+    5,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Reform UK",
+   "short": "Reform",
+   "role": "opposition",
+   "position": "Right-wing populist, Eurosceptic",
+   "seats": 8,
+   "aims": [
+    "Raise the income tax threshold to £20,000 and cut corporation tax from 25% to 20%, then 15%",
+    "Scrap net zero and drill for more gas and oil",
+    "Abolish indefinite leave to remain (said in September 2025)"
+   ],
+   "refs": [
+    5,
+    12
+   ]
+  },
+  {
+   "name": "Scottish National Party",
+   "short": "SNP",
+   "role": "opposition",
+   "position": "Scottish nationalist, social democratic",
+   "seats": 8,
+   "aims": [
+    "Scottish independence, with an independent Scotland in the EU and NATO",
+    "Replace the House of Lords with a body elected by proportional representation",
+    "A codified constitution"
+   ],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Sinn Féin",
+   "short": "SF",
+   "role": "opposition",
+   "position": "Irish republican, democratic socialist",
+   "seats": 7,
+   "aims": [
+    "Immigration to fill job vacancies and to protect people fleeing persecution and war, but not \"open borders\""
+   ],
+   "refs": [
+    5,
+    14
+   ]
+  },
+  {
+   "name": "Green Party of England and Wales",
+   "short": "Green",
+   "role": "opposition",
+   "position": "Green, left-wing",
+   "seats": 5,
+   "aims": [
+    "An annual wealth tax of 1% on assets above £10 million and 2% above £1 billion (2024 manifesto)",
+    "Public ownership and well-funded, locally controlled public services",
+    "Proportional representation"
+   ],
+   "refs": [
+    5,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Unionist Party",
+   "short": "DUP",
+   "role": "opposition",
+   "position": "Unionist, national conservative",
+   "seats": 4,
+   "aims": [
+    "Keep Northern Ireland in the United Kingdom and oppose a united Ireland",
+    "Fly the Union Flag from government buildings all year",
+    "Oppose any extension of abortion rights in Northern Ireland"
+   ],
+   "refs": [
+    16
+   ]
+  },
+  {
+   "name": "Plaid Cymru",
+   "short": "Plaid",
+   "role": "opposition",
+   "position": "Welsh nationalist, centre-left",
+   "seats": 4,
+   "aims": [
+    "Welsh independence, with no referendum planned in its first term of government",
+    "Oppose new nuclear power plants and the Trident nuclear weapons"
+   ],
+   "refs": [
+    5,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the United Kingdom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392757356",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next United Kingdom general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392209871",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Labour Party (UK)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836426",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Commons of the United Kingdom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391278471",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2024 United Kingdom general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386015269",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Conservative Party (UK)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836221",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Liberal Democrats (UK)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836586",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ed Davey says Lib Dems will cut income tax to tackle cost of living",
+   "url": "https://www.itv.com/news/2026-09-22/ed-davey-says-lib-dems-will-cut-income-tax-to-tackle-cost-of-living",
+   "date": "2026-09-22",
+   "publisher": "ITV News"
+  },
+  {
+   "title": "A new Magna Carta to save our country from Farage",
+   "url": "https://www.libdems.org.uk/news/article/ed-davey-speech-spring-2026",
+   "date": "2026",
+   "publisher": "Liberal Democrats"
+  },
+  {
+   "title": "Reform UK",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836707",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Scottish National Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390314051",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Sinn Féin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392165783",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Green Party of England and Wales",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836872",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Unionist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389696683",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Plaid Cymru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392728062",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "philippines",
+ "name": "Philippines",
+ "asOf": "2026-12-22",
+ "summary": "The Philippines has no vice president after the Senate removed Sara Duterte on 17 December 2026. President Marcos has named Tito Sotto as her successor, Congress votes on 23 December, and corruption cases and Rodrigo Duterte's ICC trial dominate politics.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Bongbong Marcos",
+   "party": "Partido Federal ng Pilipinas"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The feud between President Bongbong Marcos and the Duterte family shapes politics. The House impeached Vice President Sara Duterte for a second time on 11 May 2026, and on 17 December the Senate convicted her, by 15 votes to 4 with 1 abstaining, of unexplained wealth. The vice presidency is vacant. Marcos nominated Senator Tito Sotto on 21 December. The Senate presidency changed hands twice in 2026, with a dispute in June, and Sherwin Gatchalian has held it since 17 June. A flood control scandal led to protests from September 2025, and courts now charge or suspend lawmakers: Leyte representative Martin Romualdez faces a 90-day suspension in a plunder case. Rodrigo Duterte's trial at the ICC began on 30 November.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy lives on services, money sent home by overseas Filipinos and outsourcing of business work, with electronics as the main export. Growth was 4.4% in 2025 and the World Bank forecasts 3.7% for 2026. Drought linked to El Niño has led several places, among them Isabela, Bohol and Basilan, to declare a state of calamity. Inflation was low, at 1.7% in 2025.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Police arrested almost 300 people during protests at the opening of the ASEAN Summit on 15 November, and many criticised the arrests. In Bangsamoro, the Muslim-majority region in the south, the first regular regional parliament met and elected Abdulraof Macacua chief minister on 30 October. Calamities hit people in 2026: drought, an African swine fever outbreak, a dengue outbreak in Eastern Samar and a record die-off of sea turtles.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Manila hosted the 49th ASEAN Summit on 15 to 17 November and a summit of the Quad group of countries. The Philippines signed an upgraded defence agreement with Australia on 15 November, a logistics agreement with Vietnam on 9 December, its first with an ASEAN member, and a trade agreement with Chile on 19 November. Brazil's president made a state visit.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "Congress votes on 23 December on Tito Sotto as vice president. The outcome depends on both houses. In the House, Marcos's allies hold 286 of 318 seats, and the Senate is more mixed after the 2025 election.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The presidential election on 8 May 2028 is for an open seat, because Marcos cannot run again. The president and vice president are elected separately, so they may come from different camps.",
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Corruption cases and Rodrigo Duterte's ICC trial go on. In December a representative surrendered over flood control projects, and a court convicted Janet Lim-Napoles in the Malampaya fund scam. The ICC trial began on 30 November.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers after a weaker 2026: the World Bank forecasts 5.6% in 2027 and 2028.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-23",
+   "text": "Congress votes on whether to confirm Tito Sotto as vice president",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2028-05-08",
+   "text": "Presidential and general election",
+   "refs": [
+    3,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05-08",
+  "what": "Presidential and general election",
+  "by": false
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 318
+ },
+ "partiesNote": {
+  "text": "Party switching is common, and political families and celebrities dominate politics. House seat counts here are party totals, including members in the majority, the minority and the independents. Vice President Sara Duterte, now removed, came from the Davao regional party Hugpong ng Pagbabago, and the Duterte camp has allies in the Senate. The six Liberal Party members are split: three sit in the majority and three in the minority.",
+  "refs": [
+   1,
+   3,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Lakas–CMD",
+   "short": "Lakas",
+   "role": "government",
+   "position": "Centre-right",
+   "seats": 75,
+   "aims": [
+    "Replace the presidential system with a parliamentary government through constitutional amendments",
+    "Hold peace talks with Muslim separatists and communist rebels"
+   ],
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "National Unity Party",
+   "short": "NUP",
+   "role": "government",
+   "position": "Christian democratic, socially conservative",
+   "seats": 56,
+   "aims": [
+    "Ban all public officials and their close relatives from taking part in government procurement (Anti-Cong-tractor Bill, 2026)",
+    "Release health-programme budget funds automatically when the budget law takes effect, with no cuts or impoundment"
+   ],
+   "refs": [
+    7,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Partido Federal ng Pilipinas",
+   "short": "PFP",
+   "role": "government",
+   "position": "Federalist, populist",
+   "seats": 52,
+   "aims": [
+    "Replace the unitary system of government with a federal one",
+    "Support for overseas Filipino workers: skills training, retirement plans, health insurance and scholarships"
+   ],
+   "refs": [
+    7,
+    13
+   ]
+  },
+  {
+   "name": "Nationalist People's Coalition",
+   "short": "NPC",
+   "role": "government",
+   "position": "Conservative, nationalist",
+   "seats": 36,
+   "aims": [],
+   "refs": [
+    7,
+    14
+   ]
+  },
+  {
+   "name": "Nacionalista Party",
+   "short": "NP",
+   "role": "government",
+   "position": "Conservative, nationalist",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    7,
+    15
+   ]
+  },
+  {
+   "name": "Liberal Party",
+   "short": "LP",
+   "role": "opposition",
+   "position": "Social liberal",
+   "seats": 6,
+   "aims": [
+    "A 1% wealth tax on individuals with assets above ₱1 billion",
+    "Equal participation of women in the economy and in decision-making posts",
+    "Universal health care and public education access",
+    "Cleaner air and water and programmes against climate change"
+   ],
+   "refs": [
+    7,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392816180",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392635753",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2028 Philippine presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392756275",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392624544",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives of the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388742028",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Philippine general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383741805",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Lakas–CMD",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392184626",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Unity Party (Philippines)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390092863",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "NUP files 'Anti-Cong-tractor' bill to ban officials from procurement",
+   "url": "https://tribune.net.ph/2026/02/24/nup-files-anti-cong-tractor-bill-to-ban-officials-from-procurement",
+   "date": "2026-02-24",
+   "publisher": "Daily Tribune"
+  },
+  {
+   "title": "NUP pushes budget reforms to resolve delays in fund distribution",
+   "url": "https://tribune.net.ph/2026/09/30/nup-pushes-budget-reforms-to-resolve-delays-in-fund-distribution",
+   "date": "2026-09-30",
+   "publisher": "Daily Tribune"
+  },
+  {
+   "title": "Partido Federal ng Pilipinas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391601877",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nationalist People's Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392756623",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Nacionalista Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389895491",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Liberal Party (Philippines)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392187872",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "qatar",
+ "name": "Qatar",
+ "asOf": "2026-12-22",
+ "summary": "Qatar is ruled by Emir Tamim bin Hamad with no elections or parties. In 2026 Iranian attacks halted its liquefied natural gas production for a time and state revenue fell 42% in the first half, and the economy is forecast to shrink.",
+ "system": "Hereditary monarchy",
+ "leaders": [
+  {
+   "role": "Emir",
+   "name": "Tamim bin Hamad Al Thani",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mohammed bin Abdulrahman Al Thani",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The emir holds nearly all executive, legislative and judicial power and appoints the prime minister and ministers. Political parties and trade unions are banned. The Shura Council, with 45 members, can approve the budget and general policy but has no say on defence, security or economic policy. Qatar held its only Shura election in 2021, and a 2024 referendum ended future elections, so the emir again appoints all members. Observers call the system autocratic or an absolute monarchy.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "After the Israeli-US strikes on Iran on 28 February, Iran fired missiles and drones at Qatar. It hit the Al Udeid Air Base, the largest US base in the region, and the Ras Laffan gas complex. Qatar shot down two Iranian jets, arrested ten people on suspicion of spying for Iran, and on 19 March expelled Iranian military and security diplomats. Maritime trade between Iran and Qatar resumed in July after almost five months. An explosion at a Ras Laffan gas plant on 21 June killed at least 13 people.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Gas and oil provide over 70% of state revenue, and Qatar is a leading exporter of liquefied natural gas (LNG). QatarEnergy stopped LNG production on 2 March after a drone attack, and in July it suspended plans to restore the Ras Laffan plant after an attack on an LNG tanker near Hormuz. The emir said in October that revenue fell 42% in the first half of 2026. The World Bank forecasts a fall of 5.7% in 2026.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Qatar has strengthened its defence ties: it signed the Badr defence agreement with Indonesia, Pakistan and Turkey in October and a mutual defence agreement with Turkey in November. In August Israel halted all weapons exports to Qatar, citing its hosting of Hamas leaders for years. The United States approved a $4.5 billion aircraft sale. Qatar also pledged to pay for rebuilding in southern Lebanon.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Output falls in 2026 and then recovers. The World Bank forecasts a fall of 5.7% followed by growth of 5.7% in 2027 and 6.4% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not known how fast gas exports come back. The Ras Laffan plant was damaged by attacks in March, and restoration was suspended in July after another attack on shipping in the Strait of Hormuz.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Qatar adds more defence partners. Since October it has signed the Badr agreement and a mutual defence deal with Turkey, and the United States has approved a $4.5 billion aircraft sale to it.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "Shura Council",
+  "seats": 45
+ },
+ "partiesNote": {
+  "text": "Qatari law does not permit political parties, and the 45 members of the advisory Shura Council are appointed by the emir. There are no parties to list.",
+  "refs": [
+   1,
+   2,
+   3
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391461041",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Politics of Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391211827",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Shura Council of Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747416",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2021 Qatari general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369041282",
+   "date": "2026-08-12"
+  },
+  {
+   "title": "2026 in Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390239896",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Economy of Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376464281",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  }
+ ]
+}

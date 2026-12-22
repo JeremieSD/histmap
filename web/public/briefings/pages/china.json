@@ -1,0 +1,191 @@
+{
+ "id": "china",
+ "name": "China",
+ "asOf": "2026-12-22",
+ "summary": "China is a one-party state led by Xi Jinping, who is general secretary of the Communist Party and president. In 2026 Xi hosted Trump, Putin and Kim Jong Un, the US put a new tariff on China, and courts punished many corrupt officials.",
+ "system": "Unitary one-party communist state",
+ "leaders": [
+  {
+   "role": "General Secretary of the Communist Party and President",
+   "name": "Xi Jinping",
+   "party": "Chinese Communist Party"
+  },
+  {
+   "role": "Premier",
+   "name": "Li Qiang",
+   "party": "Chinese Communist Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Chinese Communist Party (CCP) has about 101 million members and holds absolute leadership over the state, the army and the police. Elections to the National People's Congress are indirect, and the party controls the nominations. Many scholars describe the system as authoritarian, though some dispute the label. Political opposition is suppressed and religious activity is controlled by the party. Courts keep punishing senior officials and business leaders for corruption. In 2026 two former provincial leaders received death sentences with a two-year reprieve, and the founder of the property firm Evergrande, Hui Ka Yan, received a life sentence.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "China is the second largest economy by nominal output and the largest by purchasing power. It makes about 28% of global manufacturing, and it is shifting towards electric vehicles, renewable energy and IT equipment. The OECD expects growth of 4.6% in 2026. Consumer prices rose only 0.1% in 2025. In July the United States put a 12.5% tariff on Chinese goods, and in the same month China halted helium exports. In December China extended visa-free entry to 49 countries until the end of 2028.",
+   "refs": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Xi hosted US President Trump in May and Russian President Putin days later. In November he hosted both at the APEC summit in Shenzhen. North Korea's leader Kim Jong Un visited Beijing in December, the first visit by a North Korean leader since 1982. Relations with the Philippines are tense: China sanctioned its defence secretary in June, and a Philippine officer was struck by a China Coast Guard baton at Second Thomas Shoal in July. In October China tested an orbital anti-satellite weapon, according to the US Department of Defense.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Accidents and natural disasters caused many deaths in 2026. An explosion at a coal mine in Shanxi killed at least 82 people in May. A fire at a shoe factory in Jinjiang killed 28 in July, and a landslide in Chongqing left 61 dead or missing. A magnitude 5.4 earthquake in Gansu on 14 December killed at least 62 people.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The party keeps full control. The National People's Congress is next elected in late 2027 or early 2028, and in March 2028 it elects the president and other top officials, whom the party leadership chooses.",
+   "refs": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows slowly: the OECD forecasts 4.6% in 2026, 4.3% in 2027 and 4.1% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether relations with the United States improve or worsen. Trump made a state visit in May and met Xi again in November, yet Washington imposed a 12.5% tariff in July.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027",
+   "text": "Elections of deputies to the National People's Congress, expected between late 2027 and early 2028",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2028-03",
+   "text": "National People's Congress session that elects the president and other state posts",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2028-12-31",
+   "text": "End of the visa-free programme for 49 countries, unless extended",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-03",
+  "what": "Presidential election by the National People's Congress",
+  "by": true
+ },
+ "chamber": {
+  "name": "National People's Congress",
+  "seats": 2977
+ },
+ "partiesNote": {
+  "text": "The CCP is the only ruling party. Eight minor \"democratic parties\" exist. They accept the leadership of the CCP and are not in opposition. Each holds roughly 14 to 60 of the 2,977 seats in the National People's Congress, and reported counts differ a little, so only the CCP figure is given here.",
+  "refs": [
+   1,
+   7,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Chinese Communist Party",
+   "short": "CCP",
+   "role": "government",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 2040,
+   "aims": [
+    "Pursue what it calls socialism with Chinese characteristics, an adapted Marxism–Leninism with a market economy as its primary stage",
+    "Keep the party's absolute leadership over the state"
+   ],
+   "refs": [
+    1,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392761132",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391645827",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Politics of China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391010208",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Economy of China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392441508",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National People's Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389778334",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Chinese Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392560602",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Jiusan Society",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389010988",
+   "date": "2026-12-01"
+  }
+ ]
+}

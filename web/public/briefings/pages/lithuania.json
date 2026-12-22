@@ -1,0 +1,304 @@
+{
+ "id": "lithuania",
+ "name": "Lithuania",
+ "asOf": "2026-12-22",
+ "summary": "Lithuania changed its coalition in mid-2026: the Social Democrats dropped Dawn of Nemunas and Mindaugas Sinkevičius became prime minister in July. The next parliamentary election is due in October 2028. A drone from Belarusian airspace and a data leak blamed on a foreign state have tested security.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Gitanas Nausėda",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mindaugas Sinkevičius",
+   "party": "Social Democratic Party of Lithuania"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "On 23 June 2026 Prime Minister Inga Ruginienė resigned with her cabinet after the Social Democrats (LSDP) ended their coalition agreement with Dawn of Nemunas. On 14 July Mindaugas Sinkevičius, the LSDP chair, was sworn in as prime minister, with a new coalition of the LSDP, the Union of Democrats \"For Lithuania\" and the Lithuanian Farmers, Greens and Christian Families Union. The coalition has 75 of the 141 seats in the Seimas. President Gitanas Nausėda, who won a second term in 2024 with 75% in the runoff, leads foreign and security policy.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Lithuania has the largest economy of the three Baltic states and uses the euro. Growth was 3.0% in 2024 and again in 2025, and the OECD expects 2.7% in 2026. Prices rose by 3.8% in 2025 and unemployment was 6.7%. One in five Lithuanians emigrated between 2004 and 2016, and the loss of workers has raised wages faster than productivity.",
+   "refs": [
+    1,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In April 2026 authorities arrested nine people over an international plot to kill two anti-Russian activists in Lithuania. In May the head of the State Enterprise Centre of Registers resigned after a leak of more than 600,000 entries from national data registers, which was blamed on a foreign state. On 15 September NATO fighter jets shot down a drone from Belarusian airspace near Kaunas.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In October 2026 the government dropped plans for a commercial rebuilding of the Vilnius Palace of Concerts and Sports, which stands on the Šnipiškės Jewish Cemetery, after protests from Jewish organisations and the US State Department. It will study turning the site into a memorial. A by-election was held on 8 November in Northern Nalšia, after the death of a Liberals' Movement member of the Seimas.",
+   "refs": [
+    2,
+    9
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Seimas election takes place on 8 October 2028, with a second round two weeks later.",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A new president is elected on 13 May 2029. Gitanas Nausėda cannot run, because presidents are limited to two terms.",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays solid: the OECD forecasts 2.7% in 2026, 2.3% in 2027 and 2.7% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More drones or other threats from the east may test Lithuania's security. In September 2026 NATO jets shot down a drone from Belarusian airspace, and in May a data leak was blamed on a foreign state.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How long the new coalition holds together is undecided. The previous one fell apart in June 2026 within two years of the election.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-10-08",
+   "text": "Parliamentary election, first round; a second round follows two weeks later",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "date": "2029-05-13",
+   "text": "Presidential election",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-10-08",
+  "what": "Parliamentary election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Seimas",
+  "seats": 141
+ },
+ "partiesNote": {
+  "text": "The seats are those of the Seimas groups. The Lithuanian Farmers, Greens and Christian Families Union is a group of two parties, the Farmers and Greens Union and the Electoral Action of Poles in Lithuania. Ten members of the Seimas are not attached to any group. Dawn of Nemunas was in the previous coalition and is now in opposition.",
+  "refs": [
+   2,
+   3,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Social Democratic Party of Lithuania",
+   "short": "LSDP",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 53,
+   "aims": [
+    "Progressive taxation and worker cooperatives",
+    "Women's rights and LGBT rights, with support for NATO and the EU and opposition to European austerity policies (its programme of 2017)",
+    "A lower voting age of 16 in local elections"
+   ],
+   "refs": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "Union of Democrats \"For Lithuania\"",
+   "short": "DSVL",
+   "role": "government",
+   "position": "Centre-left, green, moderately socially conservative",
+   "seats": 13,
+   "aims": [
+    "A guaranteed minimum income",
+    "Strengthen the traditional family",
+    "Climate neutrality by 2045 and decentralisation"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Lithuanian Farmers, Greens and Christian Families Union",
+   "short": "LVŽKŠS",
+   "role": "government",
+   "position": "Socially conservative, agrarian",
+   "seats": 9,
+   "aims": [
+    "Represent traditional values and the policy of the natural family",
+    "Fight poverty and the gap between regions and cities"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Homeland Union",
+   "short": "TS–LKD",
+   "role": "opposition",
+   "position": "Centre-right, Christian democratic",
+   "seats": 28,
+   "aims": [
+    "A free-market economy",
+    "A values-based foreign policy that treats Russia and China as enemies of Lithuania"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Dawn of Nemunas",
+   "short": "NA",
+   "role": "opposition",
+   "position": "Right-wing populist; calls itself centre-left",
+   "seats": 17,
+   "aims": [
+    "A state-owned bank and a road fund",
+    "Tax breaks for large families",
+    "State control of the shares of the energy company Ignitis",
+    "Stop education reforms for four years and reject the EU's green farm programmes"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Liberals' Movement",
+   "short": "LS",
+   "role": "opposition",
+   "position": "Conservative liberal",
+   "seats": 11,
+   "aims": [
+    "Lower taxes",
+    "Gender-neutral partnerships (its 2020 platform)",
+    "Stronger EU security and defence policy, and more use of qualified majority voting in the Council of the EU"
+   ],
+   "refs": [
+    3,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392724230",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392218234",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Seimas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389911571",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "2024 Lithuanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377789964",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Social Democratic Party of Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389657017",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Economy of Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392301697",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Lithuanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392131573",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2029 Lithuanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388887016",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Lithuanian Farmers, Greens and Christian Families Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392643696",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Union of Democrats \"For Lithuania\"",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390529881",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Homeland Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389666675",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Dawn of Nemunas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389816159",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Liberals' Movement (Lithuania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389230647",
+   "date": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+/* The Countries tab (countries.html). The tokens and .tabs come from ../style.css. */
+.countries-page {
+  height: auto; min-height: 100%; background: var(--space); font-size: 18px; line-height: 1.5;
+  --rule: rgba(201, 165, 74, 0.35);
+  --government: #b8892c; --opposition: #6a7fd8; --other: #5d5f6b; /* the two hues: checked for colour blindness on --space */
+}
+.countries-page a { color: var(--parchment); text-decoration-color: var(--gilt); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.countries-page a:hover { color: #fff; }
+.countries-page :focus-visible { outline: 2px solid var(--gilt); outline-offset: 3px; }
+.countries-page main:focus, .countries-page h1:focus { outline: none; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+#bar { position: sticky; top: 0; z-index: 2; background: var(--space); border-bottom: 1px solid var(--rule); padding: 12px 24px; }
+#layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 0 64px; padding: 0 24px; }
+
+/* The list */
+#index { position: sticky; top: 51px; height: calc(100vh - 51px); overflow-y: auto; box-sizing: border-box; padding: 24px 12px 48px 0; scrollbar-width: thin; scrollbar-color: rgba(201, 165, 74, 0.45) transparent; }
+#find {
+  box-sizing: border-box; width: 100%; font: inherit; font-size: 16px; color: var(--parchment); background: var(--lapis);
+  border: 1px solid var(--rule); border-radius: 2px; padding: 6px 10px;
+}
+#find::placeholder { color: rgba(216, 204, 176, 0.7); }
+#found { margin: 8px 0 0; font-size: 15px; font-style: italic; }
+#found:empty { display: none; }
+#list h2 { font-size: 17px; line-height: 1.2; margin: 22px 0 6px; color: var(--gilt); }
+#list ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 16px; line-height: 1.3; }
+#list li a { display: block; padding: 3px 8px; margin-left: -8px; color: var(--ink); text-decoration: none; }
+#list li a:hover { color: #fff; background: var(--lapis); }
+#list li a[aria-current] { color: var(--space); background: var(--gilt); }
+#list .via { display: block; padding: 0 0 4px; font-size: 14px; font-style: italic; color: rgba(216, 204, 176, 0.8); }
+
+/* The page: one column for reading */
+#page { max-width: 42rem; padding: 40px 0 96px; }
+#page h1 { font-family: var(--display); font-weight: 600; font-size: clamp(40px, 6vw, 64px); line-height: 1; letter-spacing: -0.01em; color: var(--parchment); margin: 0; }
+#page h1 .local { font-size: 0.45em; font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: 0; color: var(--ink); }
+.country h1 { padding-left: 18px; border-left: 8px solid var(--country, var(--gilt)); }
+#page h2 { font-size: 30px; line-height: 1.15; margin: 56px 0 12px; }
+#page h3 { font-family: var(--serif); font-weight: 600; font-size: 19px; color: var(--gilt); margin: 24px 0 4px; }
+#page h4 { font-family: var(--serif); font-weight: 600; font-size: 19px; color: var(--parchment); margin: 0; }
+#page h4 .short { font-weight: 400; color: var(--ink); }
+#page p { margin: 0 0 12px; }
+#page .back { display: none; }
+#page .written { margin: 12px 0 0; font-size: 16px; }
+#page .summary { font-size: 23px; line-height: 1.4; color: var(--parchment); margin: 24px 0; }
+#page .notice { margin: 20px 0 0; padding: 10px 14px; color: var(--parchment); background: rgba(184, 137, 44, 0.2); border: 1px solid var(--gilt); }
+.refs { white-space: nowrap; }
+.refs a { font-size: 13px; line-height: 1; vertical-align: 0.45em; margin-left: 4px; color: var(--gilt); text-decoration: none; padding: 4px 1px; }
+.refs a:hover { text-decoration: underline; }
+
+.facts { margin: 0; border-top: 1px solid var(--rule); }
+.facts div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 16px; padding: 5px 0; border-bottom: 1px solid rgba(201, 165, 74, 0.16); font-size: 17px; }
+.facts dt { color: var(--ink); }
+.facts dd { margin: 0; color: var(--parchment); font-variant-numeric: lining-nums tabular-nums; }
+
+.expected { list-style: none; margin: 0; padding: 0; }
+.expected li { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 16px; padding: 8px 0; }
+.expected b { font-weight: 600; color: var(--parchment); }
+.expected .possible b, .expected .open b { font-weight: 400; }
+.expected .open b { font-style: italic; }
+
+.calendar { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 4px 16px; margin: 8px 0 0; }
+.calendar dt { grid-column: 1; color: var(--ink); font-variant-numeric: lining-nums; }
+.calendar dd { grid-column: 2; margin: 0; }
+.calendar .day { white-space: nowrap; margin-left: 8px; font-style: italic; color: rgba(216, 204, 176, 0.85); font-variant-numeric: lining-nums; }
+.home .calendar dt:not(:first-child), .home .calendar dt:not(:first-child) + dd { margin-top: 12px; }
+
+#page figure { margin: 28px 0 0; }
+figcaption { font-size: 16px; line-height: 1.4; }
+figcaption strong { font-weight: 600; color: var(--parchment); }
+.columns { display: flex; list-style: none; margin: 34px 0 0; padding: 0; max-width: 34rem; }
+.columns li { flex: 1; display: flex; flex-direction: column-reverse; }
+.columns .plot { position: relative; height: 110px; }
+.columns .plot::after { content: ''; position: absolute; left: 0; right: 0; bottom: var(--zero); height: 1px; background: rgba(216, 204, 176, 0.5); }
+.columns .column { position: absolute; bottom: var(--zero); left: 50%; width: 22px; transform: translateX(-50%); box-sizing: border-box; background: var(--government); border-radius: 4px 4px 0 0; }
+.columns .column.below { bottom: auto; top: calc(100% - var(--zero)); border-radius: 0 0 4px 4px; }
+.columns .forecast .column { background: none; border: 1.5px solid var(--government); }
+.columns .value { position: absolute; left: 0; right: 0; text-align: center; font-size: 14px; line-height: 1.4; color: var(--parchment); font-variant-numeric: lining-nums; }
+.columns .year { text-align: center; font-size: 14px; margin-top: 4px; font-variant-numeric: lining-nums; }
+.credit { font-size: 14px; margin-top: 8px !important; }
+
+/* The balance of the chamber */
+.strip { position: relative; display: flex; height: 24px; margin: 16px 0 14px; }
+.strip .seats { box-sizing: border-box; border-right: 2px solid var(--space); }
+.strip .seats:nth-last-child(2) { border-right: 0; }
+.government { background: var(--government); }
+.support { background: repeating-linear-gradient(135deg, var(--government) 0 3px, transparent 3px 7px); }
+.other { background: var(--other); }
+.opposition { background: var(--opposition); }
+.strip .half { position: absolute; left: 50%; top: -7px; bottom: -7px; border-left: 1.5px dashed var(--parchment); }
+.key { display: flex; flex-wrap: wrap; gap: 4px 22px; list-style: none; margin: 0 0 20px; padding: 0; font-size: 16px; }
+.key b { font-weight: 600; color: var(--parchment); font-variant-numeric: lining-nums; }
+.swatch-box { display: inline-block; width: 12px; height: 12px; margin-right: 7px; }
+
+.role { margin-top: 28px; }
+.party { padding: 12px 0 14px; border-top: 1px solid rgba(201, 165, 74, 0.2); }
+#page .party .meta { margin: 0 0 6px; font-size: 16px; font-style: italic; font-variant-numeric: lining-nums; }
+.party ul { margin: 0; padding-left: 20px; }
+.party li { margin: 2px 0; }
+.party li::marker { color: var(--gilt); }
+
+.sources ol { padding-left: 26px; font-size: 16px; font-variant-numeric: lining-nums; }
+.sources li { margin: 3px 0; }
+.sources li:focus { outline: none; background: rgba(184, 137, 44, 0.25); }
+#page .about { margin-top: 28px; font-size: 16px; color: rgba(216, 204, 176, 0.9); }
+
+@media (max-width: 860px) {
+  #bar { padding: 10px 18px; }
+  #layout { display: block; padding: 0 18px; }
+  #index { position: static; height: auto; padding: 20px 0 0; }
+  /* A small screen shows the list or the country, not the two. */
+  body[data-view='country'] #index { display: none; }
+  #page { padding-top: 28px; }
+  #page .back { display: block; font-size: 16px; }
+  /* The start page: the search box, its results, the page, then the full list. */
+  body[data-view='home'] #layout { display: flex; flex-direction: column; }
+  body[data-view='home'] #index { display: contents; }
+  body[data-view='home'] #find { margin-top: 20px; }
+  body[data-view='home'] #page { order: 1; padding-bottom: 32px; }
+  body[data-view='home'] #list { order: 2; padding-bottom: 64px; }
+  body[data-view='home'] #index.searching #list { order: 0; padding: 0; }
+}
+@media (max-width: 480px) {
+  .facts div { grid-template-columns: 8rem minmax(0, 1fr); }
+  .expected li, .calendar { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .calendar dt, .calendar dd { grid-column: 1; }
+  .calendar dd + dt { margin-top: 10px; }
+  .home .calendar dt:not(:first-child) + dd { margin-top: 0; }
+  .columns .column { width: 16px; }
+}
+@media print {
+  #bar, #index, .back { display: none; }
+  .countries-page { background: none; --parchment: #000; --ink: #222; --gilt: #6b5210; }
+}

@@ -1,0 +1,221 @@
+{
+ "id": "burundi",
+ "name": "Burundi",
+ "asOf": "2026-12-22",
+ "summary": "Burundi is a dominant-party state: the CNDD-FDD of President Évariste Ndayishimiye holds almost every seat after a 2025 vote that shut out the main opposition. Poverty is deep, inflation is above 30%, and a presidential election is expected in May 2027.",
+ "system": "Dominant-party presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Évariste Ndayishimiye",
+   "party": "CNDD-FDD"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Nestor Ntahontuye",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Prosper Bazombanza",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The CNDD-FDD, a former rebel group, has dominated politics since 2005, and its rule has been described as authoritarian. Ndayishimiye became president in 2020. In the parliamentary election of 5 June 2025 the main opposition party, the National Congress for Liberty (CNL), was in effect excluded, and the CNDD-FDD won 100 elected seats and 8 co-opted ones. The CNL had 32 seats before and none now. In March 2026 the former prime minister Alain-Guillaume Bunyoni, jailed for life in 2023 for conspiring against the president, was given provisional release from a hospital on medical grounds.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Burundi is among the poorest countries in the world. Most people farm for their own needs, and coffee and tea are the main exports. Inflation was 34.1% in 2025 and growth was 4.3%, while GDP per person was only $254. Foreign aid is a large share of income, and corruption holds back the private sector. In January a scandal over billions of francs of misused fertiliser funds became public.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The war in the neighbouring Democratic Republic of Congo reaches Burundi. M23 offensives closed the Kavimvira border crossing for two months until 23 February 2026, and eight people were accused of spying for M23. Burundi shelters Congolese refugees, and at least 25 died in a cholera outbreak in January. On 30 September it agreed to accept third-country deportees from the United States.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election is expected on 3 May 2027. The CNDD-FDD holds nearly every seat in parliament, and the main opposition party was excluded from the 2025 vote.",
+   "refs": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4–5%: the World Bank forecasts 4.1% in 2026, 4.8% in 2027 and 4.9% in 2028. High inflation continues to cut people's buying power.",
+   "refs": [
+    1,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How far the war in eastern Congo affects Burundi is undecided. M23 offensives have already closed a border crossing, and the number of refugees depends on the fighting.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-05-03",
+   "text": "Presidential election, expected",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "date": "2030-07",
+   "text": "Next parliamentary election",
+   "refs": [
+    6,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-05-03",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 111
+ },
+ "partiesNote": {
+  "text": "The CNDD-FDD holds 108 of the 111 seats, and three Twa members hold the rest. The CNL and the Union for National Progress hold none. The constitution sets the Assembly at 118 to 123 members, 100 of them elected and the others co-opted. The parties below that hold no seats are the best known of 21 registered parties.",
+  "refs": [
+   1,
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+   "short": "CNDD-FDD",
+   "role": "government",
+   "position": "Hutu nationalist, socially conservative",
+   "seats": 108,
+   "aims": [
+    "Make Burundi an emerging country by 2040 and a developed one by 2060, under a national vision with 22 strategic objectives",
+    "Process mining and farm resources inside the country, and cut dependence on foreign aid step by step",
+    "Improve the management of public projects and strengthen health services, hygiene and sanitation"
+   ],
+   "refs": [
+    3,
+    4,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "National Congress for Liberty",
+   "short": "CNL",
+   "role": "outside",
+   "position": "Hutu interests",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Union for National Progress",
+   "short": "UPRONA",
+   "role": "outside",
+   "position": "Nationalist, Tutsi interests, economic interventionist",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    3,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Burundi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392681805",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Burundi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380834183",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "2025 Burundian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390537170",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "National Council for the Defense of Democracy – Forces for the Defense of Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977452",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Burundian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388233014",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "National Assembly (Burundi)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391504100",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Vision Burundi Pays Emergent en 2040 et Pays Développé en 2060",
+   "url": "https://vision-burundi.gov.bi/",
+   "date": null,
+   "publisher": "Government of Burundi"
+  },
+  {
+   "title": "Le Chef de l'Etat réaffirme l'impératif de préserver la paix et de mobiliser tous les citoyens pour la concrétisation de la Vision nationale",
+   "url": "https://presidence.gov.bi/2026/12/le-chef-de-letat-reaffirme-limperatif-de-preserver-la-paix-et-de-mobiliser-tous-les-citoyens-pour-la-concretisation-de-la-vision-nationale/",
+   "date": "2026-12-10",
+   "publisher": "Présidence de la République du Burundi"
+  },
+  {
+   "title": "National Congress for Liberty",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029740",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union for National Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390872588",
+   "date": "2026-12-11"
+  }
+ ]
+}

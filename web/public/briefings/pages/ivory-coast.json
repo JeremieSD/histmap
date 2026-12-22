@@ -1,0 +1,199 @@
+{
+ "id": "ivory-coast",
+ "name": "Ivory Coast",
+ "asOf": "2026-12-22",
+ "summary": "Ivory Coast is governed by President Alassane Ouattara, re-elected in October 2025 with 91% of the vote. His party holds about three quarters of the National Assembly, and the economy grows by roughly 6% a year.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Alassane Ouattara",
+   "party": "Rally of Houphouëtists for Democracy and Peace"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Robert Beugré Mambé",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Ouattara has led the country since 2010. He won a fourth term on 25 October 2025 with 91% of the vote. In the parliamentary election of 27 December 2025 his Rally of Houphouëtists for Democracy and Peace (RHDP) took 196 of 255 seats, and the Democratic Party of Ivory Coast took 32. The cabinet resigned on 7 January 2026, and Ouattara named Robert Beugré Mambé prime minister again on 21 January. He made the defence minister, Téné Birahima Ouattara, vice prime minister on 23 January. On 6 May the government dissolved the Independent Electoral Commission, after criticism from opposition parties and civil society about its independence.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Ivory Coast is the largest economy of the West African monetary union and the world's largest exporter of cocoa beans. Growth has stayed between 6% and 7% in recent years, and inflation was only 0.1% in 2025. The economy depends on farming, which employs almost 70% of people, and on the price of cocoa and coffee. China lifted tariffs on imports from Ivory Coast until 2028. About 46% of people are in multidimensional poverty, in the most recent survey of 2016.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Floods and landslides in Abidjan and Ghana killed at least 59 people on 30 June 2026. A bus plunged into the Bafing River on 13 July and 24 people died. In December a climate fund granted $19 million in aid to the country for damage from climate change. In March France gave back a drum looted in 1916, the first time that it returned a cultural object to Ivory Coast.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The RHDP keeps control of government and parliament. The next votes are due in December 2030 for the president and January 2031 for parliament, and the party holds 196 of 255 seats.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays high: the World Bank forecasts 5.8% in 2026, 6.5% in 2027 and 7% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the opposition accepts the next elections is undecided. It depends on how the new electoral commission is built after the government dissolved the old one in May, following criticism of its independence.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-12",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2031-01",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-12",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 255
+ },
+ "partiesNote": {
+  "text": "The RHDP was a coalition formed in 2005 and became one party in 2018. It governs with a very large majority. Twenty-four deputies are independents.",
+  "refs": [
+   2,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Rally of Houphouëtists for Democracy and Peace",
+   "short": "RHDP",
+   "role": "government",
+   "position": "Liberal conservative",
+   "seats": 196,
+   "aims": [],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Democratic Party of Ivory Coast",
+   "short": "PDCI-RDA",
+   "role": "opposition",
+   "position": "Centre-right",
+   "seats": 32,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Ivorian Popular Front",
+   "short": "FPI",
+   "role": "opposition",
+   "position": "Centre-left, democratic socialist",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392219520",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Assembly (Ivory Coast)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747166",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Ivorian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373773508",
+   "date": "2026-09-07"
+  },
+  {
+   "title": "Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392525144",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378463360",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2025 Ivorian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373773519",
+   "date": "2026-09-07"
+  },
+  {
+   "title": "Rally of Houphouëtists for Democracy and Peace",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021718",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party of Ivory Coast – African Democratic Rally",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391449706",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Ivorian Popular Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977013",
+   "date": "2026-12-01"
+  }
+ ]
+}

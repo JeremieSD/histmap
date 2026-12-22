@@ -1,0 +1,271 @@
+{
+ "id": "east-timor",
+ "name": "East Timor",
+ "asOf": "2026-12-22",
+ "summary": "East Timor, also called Timor-Leste, is a multi-party democracy led by Prime Minister Xanana Gusmão. It elects a president in March 2027, and it is not clear whether President José Ramos-Horta can or will run for a third term.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Xanana Gusmão",
+   "party": "National Congress for Timorese Reconstruction"
+  },
+  {
+   "role": "President",
+   "name": "José Ramos-Horta",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "A coalition of the National Congress for Timorese Reconstruction (CNRT) and the Democratic Party has governed since the 2023 election, with Xanana Gusmão as prime minister. It holds 37 of 65 seats. Changes of government have been peaceful, and V-Dem gave the country the highest democracy scores in Southeast Asia in 2026. In March President Ramos-Horta said he is considering a re-election run and that candidates should be loyal to Gusmão. Civil society groups criticised this, and some question whether the constitution allows a third term. The presidency has limited formal powers, but past presidents have had great informal influence.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy depends on a few commodity exports and a large public sector, and it uses the US dollar. After sharp falls in 2022, 2023 and 2024, growth returned in 2025 at 6.9%. About 40% of people live below the national poverty line, mostly in rural areas, and the country imports more than it exports and does not grow enough food for itself.",
+   "refs": [
+    1,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "The murder of Palomita Gusmão on 18 November 2026 caused wide outcry and demonstrations against violence against women. On 6 November, at a National Women's Day event, the prime minister said he would support a female candidate for president in 2027.",
+   "refs": [
+    4,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In February 2026 Myanmar expelled East Timor's chargé d'affaires, in response to investigations in Timor-Leste against the Burmese military junta for war crimes and crimes against humanity.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place in March 2027. The electoral bodies began registering voters and building a biometric voter database in June 2026.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "A woman becomes the main candidate backed by the government. Prime Minister Gusmão said in November 2026 that he would support a female candidate for president.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether Ramos-Horta runs for a third term. The constitution says a president may renew the term only once, and he has said only that he is considering it. Six other candidates have so far said they will stand.",
+   "refs": [
+    4,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-03",
+   "text": "Presidential election",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "date": "2028-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-03",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Parliament",
+  "seats": 65
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "National Congress for Timorese Reconstruction",
+   "short": "CNRT",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 31,
+   "aims": [
+    "Develop the Greater Sunrise gas field, finishing a production sharing contract, petroleum mining code and fiscal regime and then choosing an operator",
+    "Diversify the economy and strengthen public services under the 2027 budget of about US$2.57 billion"
+   ],
+   "refs": [
+    4,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "PD",
+   "role": "government",
+   "position": "Social liberal",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Fretilin",
+   "short": "FRETILIN",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 19,
+   "aims": [
+    "Give priority to agriculture, fisheries and tourism, with irrigation, mechanisation and storage",
+    "Raise domestic revenue to depend less on Petroleum Fund withdrawals above the sustainable level",
+    "Attach public, measurable result targets to every main budget programme and make direct-award contracts the exception"
+   ],
+   "refs": [
+    3,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "KHUNTO",
+   "short": "KHUNTO",
+   "role": "opposition",
+   "position": "Youth-based, anti-corruption, traditionalist",
+   "seats": 5,
+   "aims": [
+    "Support the country, the people and Timorese traditions, its central principle",
+    "Run Armanda Berta dos Santos for president in 2027"
+   ],
+   "refs": [
+    4,
+    16
+   ]
+  },
+  {
+   "name": "People's Liberation Party",
+   "short": "PLP",
+   "role": "opposition",
+   "position": "Developmentalist, fiscally conservative",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Timor-Leste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389419859",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Politics of Timor-Leste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389716291",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "National Parliament of Timor-Leste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746353",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2027 East Timorese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385592182",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Timor-Leste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387313199",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 East Timorese parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389827074",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2022 East Timorese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389705057",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "National Congress for Timorese Reconstruction",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389827159",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Governu Austrália prontu apoiu proposta dezenvolvimentu projetu Greater Sunrise",
+   "url": "https://tatoli.tl/2026/12/16/governu-australia-prontu-apoiu-proposta-dezenvolvimentu-projetu-greater-sunrise/",
+   "date": "2026-12-16",
+   "publisher": "Tatoli (Timor-Leste news agency)"
+  },
+  {
+   "title": "Parlamentu aprova proposta OJE 2027 iha finál globál",
+   "url": "https://tatoli.tl/2026/12/04/parlamentu-aprova-proposta-oje-2027-iha-final-global/",
+   "date": "2026-12-04",
+   "publisher": "Tatoli (Timor-Leste news agency)"
+  },
+  {
+   "title": "Democratic Party (Timor-Leste)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389827462",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Fretilin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389827095",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "FRETILIN rekomenda Governu tenke demonstra rekursu públiku uza ho efisiénsia",
+   "url": "https://tatoli.tl/2026/12/04/fretilin-rekomenda-governu-tenke-demonstra-rekursu-publiku-uza-ho-efisiensia/",
+   "date": "2026-12-04",
+   "publisher": "Tatoli (Timor-Leste news agency)"
+  },
+  {
+   "title": "KHUNTO",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389712149",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "People's Liberation Party (Timor-Leste)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025955",
+   "date": "2026-12-01"
+  }
+ ]
+}

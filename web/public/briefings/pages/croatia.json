@@ -1,0 +1,357 @@
+{
+ "id": "croatia",
+ "name": "Croatia",
+ "asOf": "2026-12-22",
+ "summary": "Croatia is governed by Prime Minister Andrej Plenković and his Croatian Democratic Union, which has no majority of its own. The opposition is forming two blocs before the parliamentary election due by April 2028, and growth is slowing after strong years.",
+ "system": "Unitary parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Andrej Plenković",
+   "party": "Croatian Democratic Union"
+  },
+  {
+   "role": "President",
+   "name": "Zoran Milanović",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Croatian Democratic Union (HDZ) has led the country since 2016. Andrej Plenković began his third term as prime minister after the election of April 2024, when his party won the most seats but not a majority. In the parliament it has 58 seats and depends on the votes of smaller groups. President Zoran Milanović, who comes from the Social Democratic Party, won a second term in January 2025 with a record 75% of the vote. The opposition is regrouping. On 20 December 2026 the Social Democrats and the green We Can! signed a coalition agreement. Four right-wing parties agreed in 2025 to run together as the 'Vukovar coalition'.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth was 3.5% in 2025 and the OECD expects it to slow to 2.2% in 2026. Inflation was 3.7% and unemployment 5%. Tourism is a main source of income and often makes up 10% to 15% of output. Croatia is investing in liquefied natural gas. In April 2026 it signed an agreement with Bosnia and Herzegovina for a gas pipeline from the LNG terminal on Krk.",
+   "refs": [
+    1,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "On 5 September 2026 tens of thousands of people marched in Zagreb to protest against the illegal dumping of toxic waste in the Lika region. In August a wildfire near Split and Omiš killed one person, injured 43 and displaced about 2,500. On 21 November there were demonstrations in Zagreb, Rijeka and Zadar over the killing of Kristian Josip Periš in a psychiatric clinic in Zagreb.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Croatia hosted several European meetings in 2026: the Three Seas summit in Dubrovnik in April and a summit of the MED9 group of Mediterranean EU states in Split in October, with the presidents of the European Commission and the European Council. Its trade is mainly with other EU states, led by Germany, Italy and Slovenia.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election takes place by 30 April 2028. The Social Democrats and We Can! signed a coalition agreement on 20 December 2026, and four right-wing opposition parties plan to run together.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows: the OECD forecasts 2.2% in 2026, 2.3% in 2027 and 2.4% in 2028, after 3.5% in 2025.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open who leads the next government. In 2024 the HDZ won the most seats but needed other groups to govern, and in 2028 the opposition is split between a centre-left bloc and a right-wing coalition.",
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-04-30",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    4,
+    9
+   ]
+  },
+  {
+   "date": "2030-01",
+   "text": "Next presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-04-30",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Croatian Parliament (Sabor)",
+  "seats": 151
+ },
+ "partiesNote": {
+  "text": "Lists differ on the Homeland Movement: one table shows it governing with the HDZ, while the latest list of the parliament shows its 8 seats in the opposition. The HDZ relies on the support of several small groups and independents.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Croatian Democratic Union",
+   "short": "HDZ",
+   "role": "government",
+   "position": "Centre-right, conservative",
+   "seats": 58,
+   "aims": [
+    "Raise the average wage to 1,600 euros and the gross minimum wage to 1,250 euros by 2028",
+    "Raise pensions to at least 750 euros",
+    "Create conditions for 125,000 new jobs, with a 75% employment rate"
+   ],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Croatian Social Liberal Party",
+   "short": "HSLS",
+   "role": "support",
+   "position": "Classical liberal",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Social Democratic Party of Croatia",
+   "short": "SDP",
+   "role": "opposition",
+   "position": "Centre-left, social-democratic",
+   "seats": 34,
+   "aims": [
+    "Change the electoral units law so every vote counts equally, and adopt a law on the origin of assets",
+    "Transform the economy towards production and energy cooperatives, away from reliance on tourism",
+    "Build public housing and strengthen public health care",
+    "End party-card and patronage appointments in public companies"
+   ],
+   "refs": [
+    2,
+    4,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "We Can!",
+   "short": "Možemo",
+   "role": "opposition",
+   "position": "Green, centre-left to left-wing",
+   "seats": 10,
+   "aims": [
+    "Invest 900 million euros over four years in public housing and restrict short-term tourist rentals",
+    "A progressive tax model in place of the consumption tax system",
+    "Raise average pensions to 67% of the average wage and give universal access to kindergarten",
+    "Climate neutrality and renewable energy"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Homeland Movement",
+   "short": "DP",
+   "role": "opposition",
+   "position": "Right-wing populist, nationalist",
+   "seats": 8,
+   "aims": [
+    "Spend at least 4% of GDP on measures to raise the birth rate",
+    "Oppose abortion and same-sex marriage, and withdraw from the Istanbul Convention",
+    "Create a National Guard and enforce strict border controls",
+    "Membership of the EU and the Schengen Area, with Serbia to settle missing-person cases and pay war reparations before it joins the EU"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "The Bridge",
+   "short": "Most",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Centre",
+   "short": "Centar",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 5,
+   "aims": [
+    "Replace the 20 counties with 5 regions and cut the government from 20 to 12 ministries",
+    "Lower taxes, fewer fees and less bureaucracy",
+    "Defend civil liberties, including the right to abortion and LGBT rights"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Home and National Rally",
+   "short": "DOMiNO",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 4,
+   "aims": [
+    "Protect Croatian national identity, language and cultural heritage",
+    "Raise the personal income tax allowance to at least 750 euros",
+    "A flat 10% tax on short-term rentals, the same as on long-term leases"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Independent Democratic Serb Party",
+   "short": "SDSS",
+   "role": "opposition",
+   "position": null,
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392537960",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Croatian Parliament",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392529037",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2024 Croatian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389659799",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Next Croatian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392522651",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2024–25 Croatian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385547665",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "2026 in Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392051289",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Croatian Democratic Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114719",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "HDZ party presents election programme and promises an average wage of at least 1,600 euros",
+   "url": "https://n1info.hr/english/news/hdz-party-presents-election-programme-and-promises-an-average-wage-of-at-least-1600-euros",
+   "date": "2024-03",
+   "publisher": "N1"
+  },
+  {
+   "title": "Croatian Social Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391117257",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Social Democratic Party of Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968620",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "SDP i Možemo! predstavili plan za rušenje HDZ-a",
+   "url": "https://dnevnik.hr/vijesti/hrvatska/sdp-i-mozemo-pocinju-programske-pregovore---1002513.html",
+   "date": "2026-09-19",
+   "publisher": "Dnevnik.hr"
+  },
+  {
+   "title": "We Can! (Croatia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392384198",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Homeland Movement (Croatia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391510599",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "The Bridge (Croatia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389229006",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Centre (Croatian political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025526",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Home and National Rally",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390259492",
+   "date": "2026-12-08"
+  }
+ ]
+}

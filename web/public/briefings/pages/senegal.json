@@ -1,0 +1,262 @@
+{
+ "id": "senegal",
+ "name": "Senegal",
+ "asOf": "2026-12-22",
+ "summary": "Senegal's ruling camp has split. President Bassirou Diomaye Faye dismissed Prime Minister Ousmane Sonko in May 2026 amid a debt crisis, and Sonko now leads parliament, where his party PASTEF holds a large majority. Growth is expected to slow sharply.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Bassirou Diomaye Faye",
+   "party": "Kiiraay Republican Patriots"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Ahmadou Al Aminou Lo",
+   "party": null
+  },
+  {
+   "role": "President of the National Assembly",
+   "name": "Ousmane Sonko",
+   "party": "PASTEF"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Faye won the presidential election of March 2024 with 54% of the vote, and his party PASTEF won 130 of 165 seats in the snap parliamentary election of November 2024. On 23 May 2026 Faye dismissed Prime Minister Ousmane Sonko and dissolved the government, after a debt crisis and stalled talks with the International Monetary Fund. Sonko became president of the National Assembly three days later. On 25 May Faye named Ahmadou Al Aminou Lo prime minister. On 1 June Sonko said PASTEF would not join the new government, and on 26 July Faye launched his own party, the Kiiraay Republican Patriots.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy grew 6.5% in 2025, but the World Bank expects only 2.2% in 2026. A debt crisis and stalled talks with the IMF weigh on the state. In April the government banned non-essential foreign travel for ministers and senior officials because of higher oil prices linked to the Strait of Hormuz crisis. Fishing, mining, tourism and agriculture are main sources of work, and oil and gas are new resources. Fish stocks are under pressure: 57% are in a state of collapse.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In March the National Assembly passed, and in the same month Faye signed, a law that doubles the maximum prison term for same-sex acts to 10 years and makes the promotion or financing of homosexuality a crime. The first conviction followed in April, with six years in prison. In February a student died in protests over delayed financial aid at Cheikh Anta Diop University in Dakar. Boats carrying migrants to the Canary Islands sank in November, killing at least 39 people in one case.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth slows: the World Bank forecasts 2.2% in 2026 and 2.6% in 2027, down from 6.5% in 2025.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The relationship between President Faye and Sonko is unresolved. It depends on how the 130 PASTEF deputies, whose party declined to join the new government, vote on the budget and on Faye's laws, and on whether a deal with the IMF can be reached.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next presidential election is due around April 2029 and the next parliamentary election around the end of 2029. Faye now has his own party, and Sonko leads PASTEF.",
+   "refs": [
+    1,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-04",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2029-12",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-04",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 165
+ },
+ "partiesNote": {
+  "text": "PASTEF, the party of Assembly president Ousmane Sonko, declined to join the new government in June 2026 and is listed here as opposition. President Faye launched his own party in July 2026, and its strength in the Assembly is unclear. Prime Minister Lo is an independent.",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Kiiraay Republican Patriots",
+   "short": null,
+   "role": "government",
+   "position": null,
+   "seats": null,
+   "aims": [
+    "Grow enough food in the country to feed Senegal",
+    "Train young people for new kinds of jobs",
+    "Make sure Senegalese get the first share of income from the country's energy and resources"
+   ],
+   "refs": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "PASTEF",
+   "short": "PASTEF",
+   "role": "opposition",
+   "position": "Left-wing nationalist",
+   "seats": 130,
+   "aims": [
+    "Reform the Family Code to advance women's rights"
+   ],
+   "refs": [
+    1,
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Takku Wallu Sénégal",
+   "short": "TWS",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 16,
+   "aims": [
+    "Restore governance \"away from amateurism\"",
+    "Keep the achievements of the presidents Abdoulaye Wade and Macky Sall"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Jàmm ak Njariñ",
+   "short": null,
+   "role": "opposition",
+   "position": "Centre-left",
+   "seats": 7,
+   "aims": [
+    "Promote peace, democracy, respect for institutions, calm and tranquility"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Sàmm Sa Kàddu",
+   "short": "SSK",
+   "role": "opposition",
+   "position": "Populist",
+   "seats": 3,
+   "aims": [
+    "Offer an \"anti-Sonko third way\" as a constructive opposition",
+    "Renew and rejuvenate the political class"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Senegal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391097266",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly (Senegal)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746646",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Senegalese parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390726877",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2024 Senegalese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390064257",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Senegal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391351990",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Economy of Senegal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390592697",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Kiiraay – Les Patriotes républicains",
+   "url": "https://fr.wikipedia.org/wiki/Kiiraay",
+   "date": "2026-07-25",
+   "publisher": "Wikipedia (French)"
+  },
+  {
+   "title": "PASTEF",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033710",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "PASTEF",
+   "url": "https://fr.wikipedia.org/wiki/Pastef",
+   "date": "2026-12",
+   "publisher": "Wikipedia (French)"
+  },
+  {
+   "title": "Takku Wallu Sénégal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038695",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jàmm ak Njariñ",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038705",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sàmm Sa Kàddu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038698",
+   "date": "2026-12-01"
+  }
+ ]
+}

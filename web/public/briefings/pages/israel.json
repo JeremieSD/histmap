@@ -1,0 +1,451 @@
+{
+ "id": "israel",
+ "name": "Israel",
+ "asOf": "2026-12-22",
+ "summary": "Israel has a new prime minister, Gadi Eisenkot, who took office on 10 December 2026 with a narrow coalition after Benjamin Netanyahu lost power. His government is undoing Netanyahu-era laws while pro-Netanyahu protests grow.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Gadi Eisenkot",
+   "party": "Yashar"
+  },
+  {
+   "role": "President",
+   "name": "Isaac Herzog",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The election of 27 October 2026 gave no bloc a majority. Eisenkot, a former army chief whose new Yashar party won 21 seats, formed a coalition with the left, the centre, Yisrael Beiteinu and United Torah Judaism, and Ra'am backs it from outside. It holds 52 of 120 seats, plus 8 from Ra'am. Netanyahu is now in opposition and wants to topple the government. Parliament has already repealed laws on the judicial selection committee, the attorney general and broadcasting that the Netanyahu government passed.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Dueling rallies took place in Tel Aviv on 13 December, followed by pro-Netanyahu protests across the country on 16, 17 and 19 December. Police made dozens of arrests, 43 officers were injured on 19 December, and protesters chanted anti-Arab slogans and targeted Arab drivers. Itamar Ben-Gvir, leader of the far-right Otzma Yehudit, has called for a \"paralysis of the country\", which some describe as a call for civil war. The cabinet approved a framework for draft exemptions for full-time Haredi (ultra-Orthodox) yeshiva students and a committee to draft a conscription law.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Foreign Minister Yair Lapid rules out Palestinian statehood in the coming years. He says the government will carry out Donald Trump’s Gaza peace plan, widen the Abraham Accords and improve West Bank living conditions. Morocco has named its first ambassador to Israel and Israel its first ambassador to Morocco. France told Lapid it will stop pushing for sanctions on Israel. The government approved over 3,000 housing units in West Bank settlements and ordered the removal of unauthorised outposts in Areas A and B.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is strong: the OECD forecasts 5.9% in both 2026 and 2027, and unemployment was 3.5% in 2025. Public finances are sensitive to war because of high defence spending. The new government restored 299 million shekels of rebuilding money for the Gaza border area and the north, and signed a $5 billion defence deal with Germany.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "It is not clear that this coalition lasts. It joins left-wing Zionist, right-wing Zionist, Haredi and, from outside, Arab parties with opposing interests, and there is speculation that it could fall early and force a new election.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A state commission of inquiry into the 7 October attacks goes ahead. The cabinet approved it on 14 December, with members to be named by the Supreme Court president.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The draft of Haredi men may split the coalition. The cabinet approved a framework for exemptions for full-time yeshiva students and a committee to draft a law. The Democrats, Bennett and Lapid support drafting Haredi men, while United Torah Judaism sits in the government.",
+   "refs": [
+    1,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Street protests grow worse. Netanyahu's supporters have blocked roads for several days, and the opposition says it wants to bring down the government quickly.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-07",
+   "text": "Presidential election by the Knesset (end of Herzog's seven-year term)",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2030-10-29",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10-29",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Knesset",
+  "seats": 120
+ },
+ "partiesNote": {
+  "text": "The B’Yachad alliance of Naftali Bennett and Yair Lapid broke up after the election. Bennett expects to sit alone and his Bennett 2026 party has one seat now; Lapid said his group will sit again as Yesh Atid. Six of Bennett’s MKs plan to join Yashar. So the 11 seats shown for B’Yachad and the other counts may change.",
+  "refs": [
+   2,
+   4,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Yashar",
+   "short": "Yashar",
+   "role": "government",
+   "position": "Centrist to centre-right, liberal",
+   "seats": 21,
+   "aims": [
+    "Protect minority rights, human rights and the rule of law; keep legislature and courts independent and set term limits for the prime minister",
+    "Strengthen aliyah (Jewish immigration), with a goal of 1 million immigrants in 10 years",
+    "Reduce social polarisation and keep Israel a Jewish and democratic state"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "B’Yachad",
+   "short": "B’Yachad",
+   "role": "government",
+   "position": "Liberal Zionist, centrist to centre-right",
+   "seats": 11,
+   "aims": [
+    "Cut food prices by 30% in three years by promoting competition",
+    "End \"coalition funds\", the large sums promised to special interests for coalition votes",
+    "Require Haredi men to serve in the army",
+    "Link state retirement benefits to the average wage and double low pensions"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "The Democrats",
+   "short": "Dem",
+   "role": "government",
+   "position": "Social democratic, Zionist left",
+   "seats": 8,
+   "aims": [
+    "Repeal the Nation State Law because it discriminates against non-Jews",
+    "A two-state solution; oppose occupation of the West Bank and the Gaza Strip",
+    "Universal military conscription, including for ultra-Orthodox men",
+    "Affordable housing and no privatisation of health care and education"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Yisrael Beiteinu",
+   "short": "Yisrael Beiteinu",
+   "role": "government",
+   "position": "Right-wing, secular",
+   "seats": 7,
+   "aims": [
+    "Support Jewish settlement and a hard line on the peace process, with a two-state outcome that swaps some territory",
+    "Raise the minimum pension to 70% of the minimum wage",
+    "Oppose the \"Supermarket law\" that bans business on Shabbat"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "United Torah Judaism",
+   "short": "UTJ",
+   "role": "government",
+   "position": "Haredi, non-Zionist",
+   "seats": 5,
+   "aims": [
+    "Keep the \"status quo\" between religion and state",
+    "Pass a law that exempts ultra-Orthodox yeshiva students from military service, the demand behind its 2025 break with the Netanyahu coalition"
+   ],
+   "refs": [
+    2,
+    12,
+    15
+   ]
+  },
+  {
+   "name": "Ra'am",
+   "short": "Ra'am",
+   "role": "support",
+   "position": "Conservative, Arab",
+   "seats": 8,
+   "aims": [
+    "Improve life for Arab Israelis on crime, jobs, housing and infrastructure through taking part in government",
+    "Socially conservative positions, for example against civil marriage"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Likud",
+   "short": "Likud",
+   "role": "opposition",
+   "position": "Right-wing to far-right",
+   "seats": 27,
+   "aims": [
+    "Free enterprise and nationalism",
+    "Bring down Eisenkot's government as soon as possible (a stated aim of leader Netanyahu)",
+    "As of 2018, most members supported West Bank settlements and opposed Palestinian statehood"
+   ],
+   "refs": [
+    2,
+    4,
+    17
+   ]
+  },
+  {
+   "name": "Joint List",
+   "short": "Joint List",
+   "role": "opposition",
+   "position": "Arab, left-wing, anti-Zionist",
+   "seats": 11,
+   "aims": [
+    "An independent Palestinian state along the pre-1967 borders with East Jerusalem as its capital",
+    "Higher taxes on the rich, VAT cut to 10%, and housing as a right",
+    "Free education, rent control and less military spending"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Otzma Yehudit",
+   "short": "OY",
+   "role": "opposition",
+   "position": "Far-right, Kahanist",
+   "seats": 7,
+   "aims": [
+    "Oppose freezing settlement building and negotiating with the Palestinian Authority",
+    "Deport people it calls \"Arab extremists\"",
+    "Ease the army's rules of engagement"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Shas",
+   "short": "Shas",
+   "role": "opposition",
+   "position": "Haredi, Sephardic and Mizrahi",
+   "seats": 6,
+   "aims": [
+    "Protect the religious and cultural heritage of Sephardic Jewry",
+    "More influence for Jewish religious law in Israeli society",
+    "Keep Jerusalem united"
+   ],
+   "refs": [
+    2,
+    20
+   ]
+  },
+  {
+   "name": "Religious Zionist Party",
+   "short": "Religious Zionist",
+   "role": "opposition",
+   "position": "Far-right, religious Zionist",
+   "seats": 5,
+   "aims": [
+    "Oppose territorial concessions to Palestinian or Syrian claims",
+    "Back annexation of West Bank settlements; some members want the whole West Bank",
+    "More funding for Torah study and religious education"
+   ],
+   "refs": [
+    2,
+    21
+   ]
+  },
+  {
+   "name": "Homat Torat Yisrael",
+   "short": "Homat",
+   "role": "opposition",
+   "position": "Haredi",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    22
+   ]
+  },
+  {
+   "name": "Bennett 2026",
+   "short": "Bennett 2026",
+   "role": "opposition",
+   "position": "Liberal Zionist, economic liberal",
+   "seats": 1,
+   "aims": [
+    "Lower the cost of living by breaking monopolies and cartels and cutting regulation",
+    "Allow civil marriage and let cities set their own Shabbat public transport policy",
+    "Benefits for IDF veterans and reservists under the \"Servants Law\" proposal"
+   ],
+   "refs": [
+    2,
+    23
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739904",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Knesset",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392702979",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Israeli legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392640241",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next Israeli legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392687328",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392684475",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2021 Israeli presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375978049",
+   "date": "2026-09-21"
+  },
+  {
+   "title": "B'Yachad (political alliance)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391896175",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "The Democrats (Israel)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391575210",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "United Torah Judaism",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392463399",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Yashar (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392174446",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Yisrael Beiteinu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391527974",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Ultra-Orthodox conscription dispute pushes Israeli government to brink",
+   "url": "https://www.aljazeera.com/news/2026/5/16/how-ultra-orthodox_recruitment_could_unseat_netanyahu_in_israeli_elections",
+   "date": "2026-05-16",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Ra'am",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392230911",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Likud",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392740419",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Joint List",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391558957",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Otzma Yehudit",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391811013",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Shas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391810818",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Religious Zionist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390783634",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Homat Torat Yisrael",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392561756",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Bennett 2026",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392664748",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "palestine",
+ "name": "Palestine",
+ "asOf": "2026-12-22",
+ "summary": "Palestine is divided: the Palestinian Authority of President Mahmoud Abbas runs parts of the West Bank, and Gaza has been devastated by war and winter storms. No national election has been held since 2006, and the next is set for September 2027.",
+ "system": "Semi-presidential republic (Palestinian Authority, under Israeli occupation)",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Mahmoud Abbas",
+   "party": "Fatah"
+  },
+  {
+   "role": "Vice President",
+   "name": "Hussein al-Sheikh",
+   "party": "Fatah"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mohammad Mustafa",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Abbas was elected in 2005 for four years and has stayed in office since 2009. The last parliamentary election, in 2006, was won by Hamas, and the Palestinian Legislative Council has not functioned since 2007, when Hamas took Gaza from Fatah. Abbas postponed the election planned for 28 November 2026 and set both parliamentary and presidential votes for 11 September 2027. In July 2026 Hamas announced the resignation of its civilian administration in Gaza under the Gaza peace plan. On 13 December Israeli Foreign Minister Yair Lapid ruled out Palestinian statehood for the coming years.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation west of the Yellow Line in central Gaza, which Hamas called a breach. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In Gaza, storms in November and December flooded tens of thousands of tents, and authorities declared over 1,000 displacement sites disaster areas. At least four infants have died of cold since November. In October the World Food Programme said it would stop monthly aid to 500,000 people in Gaza for lack of money. A German aid body signed an agreement with the National Committee for the Administration of Gaza to support rebuilding.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy shrank by 22.9% in 2024 and grew by 4.3% in 2025. Inflation was 9.8% in 2025. The economy depends on foreign aid, on money sent home by workers abroad, and on Israeli controls over goods entering Gaza. About 100,000 Palestinians work for Israeli firms. Palestine has no oil or gas and buys most of its electricity from Israel.",
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "It is not certain that the vote of 11 September 2027 takes place. Planned elections were postponed in 2021 and again in October 2026, and Fatah and Hamas have long disputed the rules.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Hamas gives up power and weapons in Gaza. It announced in July that its civilian administration would resign under the Gaza peace plan, and US President Donald Trump said an agreement to disarm Hamas had been reached.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Settlement growth continues in the West Bank. The new Israeli government approved over 3,000 homes in December, though it also ordered the removal of unauthorised outposts.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-09-11",
+   "text": "Parliamentary and presidential elections, set by Abbas's decree of October 2026",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-09-11",
+  "what": "Parliamentary and presidential elections",
+  "by": false
+ },
+ "chamber": null,
+ "partiesNote": {
+  "text": "No parliament works now: the Legislative Council has not functioned since 2007, so no party holds seats today. The 2006 result gave Hamas 74 of 132 seats and Fatah 45. Fatah leads the Palestinian Authority in the West Bank, and Hamas governed Gaza from 2007 until it announced the end of its civilian administration in July 2026.",
+  "refs": [
+   1,
+   3,
+   6,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Fatah",
+   "short": "Fatah",
+   "role": "government",
+   "position": "Palestinian nationalist, social democratic",
+   "seats": null,
+   "aims": [
+    "Carry out the Palestinian Authority reform measures it has pledged",
+    "Hold new presidential and parliamentary elections, with no date set"
+   ],
+   "refs": [
+    7,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Hamas",
+   "short": "Hamas",
+   "role": "outside",
+   "position": "Sunni Islamist, Palestinian nationalist",
+   "seats": null,
+   "aims": [
+    "Said in 2010 that a state on the 1967 borders could be acceptable if a Palestinian referendum approves it"
+   ],
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "name": "Popular Front for the Liberation of Palestine",
+   "short": "PFLP",
+   "role": "outside",
+   "position": "Marxist-Leninist, secular",
+   "seats": null,
+   "aims": [
+    "A one-state solution; it does not recognise Israel"
+   ],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Palestinian National Initiative",
+   "short": "PNI",
+   "role": "outside",
+   "position": "Social democratic, secular",
+   "seats": null,
+   "aims": [
+    "An independent state on all territory occupied in 1967, with East Jerusalem as its capital",
+    "A national emergency government of all factions, including Hamas",
+    "Peaceful struggle against the occupation"
+   ],
+   "refs": [
+    14
+   ]
+  },
+  {
+   "name": "Democratic Front for the Liberation of Palestine",
+   "short": "DFLP",
+   "role": "outside",
+   "position": "Marxist-Leninist, secular",
+   "seats": null,
+   "aims": [
+    "A \"people's democratic Palestine\" where Arabs and Jews live without discrimination"
+   ],
+   "refs": [
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392715019",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Palestinian Legislative Council",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388758200",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2027 Palestinian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387128704",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "2027 Palestinian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379735790",
+   "date": "2026-10-11"
+  },
+  {
+   "title": "Hamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745604",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392012922",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Economy of Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390643462",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2006 Palestinian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382777629",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Fatah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388965359",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Palestinian President Abbas pledges elections, reform at Fatah conference",
+   "url": "https://www.aljazeera.com/amp/news/2026/5/14/palestinian-president-abbas-pledges-elections-reform-at-fatah-conference",
+   "date": "2026-05-14",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Popular Front for the Liberation of Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389016023",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Palestinian National Initiative",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986529",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Front for the Liberation of Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389016506",
+   "date": "2026-12-01"
+  }
+ ]
+}

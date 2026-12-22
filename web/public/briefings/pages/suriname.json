@@ -1,0 +1,282 @@
+{
+ "id": "suriname",
+ "name": "Suriname",
+ "asOf": "2026-12-22",
+ "summary": "Suriname is led by Jennifer Geerlings-Simons, its first woman president, who heads a six-party coalition built around the NDP after the 2025 election. Gold and oil drive the economy, and the next election is due in 2030.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Jennifer Geerlings-Simons",
+   "party": "National Democratic Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Gregory Rusland",
+   "party": "National Party of Suriname"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No party won a majority in the election of 25 May 2025. The National Democratic Party (NDP) won 18 of the 51 seats and the Progressive Reform Party (VHP) of outgoing president Chan Santokhi won 17. The NDP formed a coalition with five parties, including the General Liberation and Development Party and the National Party of Suriname. The six parties together hold 34 seats. NDP leader Jennifer Geerlings-Simons became the first woman president of the country. The VHP is the opposition. Chan Santokhi stopped being its chairman on 30 March 2026.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Gold makes up 60% to 80% of export earnings, and oil adds about 10% of GDP, with the state company Staatsolie as the main producer. Bauxite ended as a main earner after Alcoa stopped its operations. Inflation was 9.2% in 2025 and unemployment 7.8%. The World Bank estimates growth of 4% in 2025 and forecasts 4% in 2026.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The coalition governs with 34 of 51 seats until the next election, due on 25 May 2030.",
+   "refs": [
+    1,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The World Bank forecasts growth of 4% in 2026 and 4.5% in 2027, followed by a sharp jump to 20.5% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how long the six-party coalition stays together. The NDP has only 18 of its 34 seats, and its partners each represent a different community, such as Maroon or Javanese Surinamese voters.",
+   "refs": [
+    1,
+    8,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-05-25",
+   "text": "Latest date for the next parliamentary election and the election of the president",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-05-25",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 51
+ },
+ "partiesNote": {
+  "text": "The National Assembly elects the president by a two-thirds vote. If it cannot agree, a larger People's Assembly, which adds regional and municipal members, votes by simple majority.",
+  "refs": [
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Democratic Party",
+   "short": "NDP",
+   "role": "government",
+   "position": "Nationalist",
+   "seats": 18,
+   "aims": [
+    "Prepare for oil income in 2027 and bring the budget deficit to 4% of GDP, with debt falling from 2027",
+    "Widen the tax base and improve tax collection and customs instead of raising taxes",
+    "Make gold, timber and fisheries pay more to the state, and close gold-mining firms that break the rules"
+   ],
+   "refs": [
+    1,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "General Liberation and Development Party",
+   "short": "ABOP",
+   "role": "government",
+   "position": "Maroon interests, based in the interior",
+   "seats": 6,
+   "aims": [
+    "Develop farming, tourism, fisheries and renewable energy so that Suriname depends less on mining and oil",
+    "Support start-ups and small businesses with subsidies, credit programmes and training",
+    "Spend oil and gas income on sustainable development and social services, with transparent management"
+   ],
+   "refs": [
+    1,
+    8,
+    12
+   ]
+  },
+  {
+   "name": "National Party of Suriname",
+   "short": "NPS",
+   "role": "government",
+   "position": "Social democratic, Third Way; strongest among Afro-Surinamese voters",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    1,
+    13
+   ]
+  },
+  {
+   "name": "Pertjajah Luhur",
+   "short": "PL",
+   "role": "government",
+   "position": "Javanese Surinamese interests",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "Brotherhood and Unity in Politics",
+   "short": "BEP",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    1,
+    14
+   ]
+  },
+  {
+   "name": "Alternative 2020",
+   "short": "A20",
+   "role": "government",
+   "position": "Christian democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    1,
+    15
+   ]
+  },
+  {
+   "name": "Progressive Reform Party",
+   "short": "VHP",
+   "role": "opposition",
+   "position": "Centre to centre-left; supported mostly by Indo-Surinamese voters",
+   "seats": 17,
+   "aims": [
+    "Make the government give parliament clear budget and debt figures before it takes on new financial commitments",
+    "Hold the government to its promises on corruption, transparency and good governance"
+   ],
+   "refs": [
+    1,
+    3,
+    16,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "National Assembly (Suriname)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746899",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Surinamese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536968",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Progressive Reform Party (Suriname)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982270",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Suriname",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391618344",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Economy of Suriname",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388897248",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "General Liberation and Development Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982306",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Pertjajah Luhur",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978506",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Democratic Party (Suriname)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974317",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Suriname President Simons Uses Annual Address to Set 2027 Deficit at 4% of GDP",
+   "url": "https://www.riotimesonline.com/suriname-president-simons-delivers-second-annual-address-2026/",
+   "date": "2026-09-30",
+   "publisher": "The Rio Times"
+  },
+  {
+   "title": "Standpunten (Issues) and Economie, productie en werkgelegenheid",
+   "url": "https://abop.sr/services/jobs-and-economy/",
+   "date": null,
+   "publisher": "General Liberation and Development Party (ABOP)"
+  },
+  {
+   "title": "National Party of Suriname",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982265",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Brotherhood and Unity in Politics",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982316",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alternative 2020",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039533",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Opposition demands emergency session to discuss debt policy",
+   "url": "https://www.surinametimes.com/artikel/opposition-demands-emergency-session-to-discuss-debt-policy",
+   "date": null,
+   "publisher": "Times of Suriname"
+  },
+  {
+   "title": "VHP-fractie roept kabinet Simons op om vergiftigde polarisatie halt toe te roepen",
+   "url": "https://www.surinametimes.com/artikel/vhp-fractie-roept-kabinet-simons-op-om-vergiftigde-polarisatie-halt-toe-te-roepen",
+   "date": "2025-07",
+   "publisher": "Times of Suriname"
+  }
+ ]
+}

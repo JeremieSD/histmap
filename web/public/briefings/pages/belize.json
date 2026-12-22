@@ -1,0 +1,196 @@
+{
+ "id": "belize",
+ "name": "Belize",
+ "asOf": "2026-12-22",
+ "summary": "Belize is governed by Prime Minister Johnny Briceño's People's United Party, which won a second term in March 2025 with 26 of 31 seats. The opposition United Democratic Party is divided over who leads it. The next election is due by 2030.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Charles III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Johnny Briceño",
+   "party": "People's United Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The People's United Party (PUP) won the election of 12 March 2025 against a divided opposition, and Briceño announced a plan for his second term called \"Plan Belize 2.0\". The United Democratic Party (UDP) split into two factions at the election and now has five seats. Its leader Shyne Barrow lost his seat and resigned, and Hugo Patt took over as interim leader. His position is contested by Tracy Panton, who was sworn in as Leader of the Opposition.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is small and mostly private, and rests on agriculture, tourism and services. Citrus, sugar and bananas are the main exports, and a growing trade deficit follows low sugar and banana prices. Oil from Spanish Lookout is a new source of income. Electricity is the most expensive in the region. The World Bank expects growth of 2.4% in 2026, and unemployment was 8.9% in 2025.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The US State Department has named Belize a major money laundering country since 2014. The Belize dollar is pegged to the US dollar and banks let non-residents open accounts, which attracts drug traffickers and money launderers.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The PUP governs until the next general election, due by 9 August 2030. With 26 of 31 seats it has a large margin.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows a little, with World Bank forecasts of 2.4% in 2026 and 2.2% in 2027 and 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The opposition's leadership is unsettled. Whether the UDP unites behind one leader before the next election is undecided and depends on a party convention.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-08-09",
+   "text": "General election, latest date",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-08-09",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 31
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "People's United Party",
+   "short": "PUP",
+   "role": "government",
+   "position": "Centre-left, Christian democratic",
+   "seats": 26,
+   "aims": [
+    "Raise the minimum wage from 5 to 6 Belize dollars an hour",
+    "Build 500 homes with a budget of 10 million Belize dollars",
+    "Pass laws making GST-free shopping weekends permanent at Christmas and back-to-school",
+    "Finish the National Health Insurance rollout and build hospitals in San Pedro, Belmopan and Punta Gorda"
+   ],
+   "refs": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "United Democratic Party",
+   "short": "UDP",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 5,
+   "aims": [
+    "Fully fund the national university for free tertiary education, and expand free secondary access",
+    "Raise teachers’ salaries by 10% and restore frozen increments",
+    "Upgrade regional hospitals with specialist staff and equipment",
+    "Merge and better fund the Auditor General and Contractor General offices"
+   ],
+   "refs": [
+    2,
+    3,
+    8,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Belize",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383181614",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "2025 Belizean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536509",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "United Democratic Party (Belize)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969229",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Belize",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391833328",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Economy of Belize",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515571",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Belize)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745963",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "People's United Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392065784",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "P.U.P. Launches Plan Belize 2.0 in San Ignacio Town",
+   "url": "https://www.greaterbelize.com/?p=37506",
+   "date": "2025-03-01",
+   "publisher": "Greater Belize Media"
+  },
+  {
+   "title": "PUP’s Manifesto pledges permanent GST-free weekends for Christmas and back-to-school",
+   "url": "https://belizelivenews.com/?p=8239",
+   "date": "2025-02-28",
+   "publisher": "Belize Live News"
+  },
+  {
+   "title": "Shyne UDP presents 30 candidates; supports Elvia",
+   "url": "https://amandala.com.bz/news/?p=358085",
+   "date": "2025-02-26",
+   "publisher": "Amandala"
+  }
+ ]
+}

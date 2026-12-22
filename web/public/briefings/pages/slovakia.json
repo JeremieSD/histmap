@@ -1,0 +1,327 @@
+{
+ "id": "slovakia",
+ "name": "Slovakia",
+ "asOf": "2026-12-22",
+ "summary": "Slovakia is run by a three-party coalition under Prime Minister Robert Fico, with slow growth and a high public debt. A parliamentary election is due by September 2027, and the government is in a dispute with Ukraine and the EU over oil and sanctions on Russia.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Robert Fico",
+   "party": "Direction – Social Democracy"
+  },
+  {
+   "role": "President",
+   "name": "Peter Pellegrini",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Robert Fico leads a coalition of Direction – Social Democracy (Smer), Voice – Social Democracy (Hlas) and the Slovak National Party. It has held power since October 2023 and has about 78 of 150 seats. President Peter Pellegrini, a former Hlas leader and an ally of Fico, was elected in 2024. In June 2026 the government won a confidence vote that was called because the national debt passed the limit in the constitution. In July a referendum on ending lifetime payments to former prime ministers and on restoring the Special Prosecution Office failed because turnout was too low. Local and regional elections took place on 24 October.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Slovakia is a high-income, export-driven economy built on car making, and more than 80% of its exports go to the EU. This leaves it exposed to shocks in supply chains and energy. Growth has been slow since 2022. The government has run a savings plan worth €2.7 billion, which raises some taxes and limits spending, while it protects social payments such as the 13th pension. Debt was 60.5% of output in 2024. The east of the country is much poorer than Bratislava.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Oil from Russia is at the centre of a dispute with Ukraine. After attacks on the Druzhba pipeline, Slovakia stopped diesel and emergency electricity exports to Ukraine in February 2026. With Hungary it blocked the EU's 20th sanctions package against Russia, and Fico linked this to the halt of oil transit. In March the two states agreed to build an oil pipeline from Százhalombatta to Bratislava. Slovakia also imposed a 30-day limit on diesel sales because of shortages. In November it joined the ASEAN Treaty of Amity and Cooperation.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The parliamentary election is held by 25 September 2027. The coalition holds 78 seats and the opposition 72, and the opposition is split into several parties, so the result depends on how well each side keeps its voters together.",
+   "refs": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low. The OECD forecasts 0.7% for 2026, 1.4% for 2027 and 2.0% for 2028, which leaves little room for the government's debt problem.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The opposition tries to avoid splitting its vote. Progressive Slovakia says that parties in opposition must act together to remove Fico.",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear how the oil dispute with Ukraine ends. Slovakia links its stand on Russia sanctions to the Druzhba pipeline, so it depends on whether oil transit through the pipeline resumes.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-09-25",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2029-03",
+   "text": "Next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-09-25",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Council",
+  "seats": 150
+ },
+ "partiesNote": {
+  "text": "Seats are those of the groups in the National Council. Four deputies in the government group and three in the opposition belong to no party. The Slovak National Party and Freedom and Solidarity hold fewer seats as parties (5 and 10) than as groups (8 and 12), because allied deputies sit in their groups. The opposition group Slovakia–For the People (12 seats) is led by the Slovakia Movement.",
+  "refs": [
+   3,
+   11,
+   12,
+   13
+  ]
+ },
+ "parties": [
+  {
+   "name": "Direction – Social Democracy",
+   "short": "Smer",
+   "role": "government",
+   "position": "Left-wing populist, nationalist",
+   "seats": 41,
+   "aims": [
+    "A welfare state, with pension increases, free travel for pensioners and a higher minimum wage tied to average pay",
+    "Higher taxes for top earners and companies, and a progressive income tax",
+    "Cut the deficit and stabilise debt, while keeping the 13th pension"
+   ],
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "name": "Voice – Social Democracy",
+   "short": "Hlas",
+   "role": "government",
+   "position": "Social democratic, populist",
+   "seats": 25,
+   "aims": [
+    "A strong state that helps people, with generous social welfare",
+    "Focus on healthcare and the welfare state",
+    "Slovak membership of the EU and NATO"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Slovak National Party",
+   "short": "SNS",
+   "role": "government",
+   "position": "Ultranationalist, national conservative",
+   "seats": 8,
+   "aims": [
+    "Economic nationalism, with support for domestic production and farming",
+    "Tighter security against illegal immigration and no EU asylum quotas",
+    "Stay in NATO but oppose a NATO base in Slovakia, and oppose Ukraine joining the EU"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Progressive Slovakia",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Liberal, social-liberal, pro-European",
+   "seats": 33,
+   "aims": [
+    "Fight corruption and restore the rule of law",
+    "Build up to 30,000 flats a year and give a targeted housing allowance",
+    "Close cooperation among opposition parties before the 2027 election"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Freedom and Solidarity",
+   "short": "SaS",
+   "role": "opposition",
+   "position": "Centre-right, libertarian",
+   "seats": 12,
+   "aims": [
+    "Economic liberalisation and fiscal conservatism",
+    "Support for same-sex marriage, LGBT rights and drug liberalisation",
+    "Reform of the EU, with membership kept"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Christian Democratic Movement",
+   "short": "KDH",
+   "role": "opposition",
+   "position": "Christian democratic, socially conservative",
+   "seats": 12,
+   "aims": [
+    "Present a large pro-family and pro-social programme",
+    "Make housing more affordable",
+    "Move powers from the state to local governments",
+    "Set up a working group to find money for finishing the new hospitals, and publish the full cost first"
+   ],
+   "refs": [
+    3,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "Slovakia Movement",
+   "short": "OĽaNO",
+   "role": "opposition",
+   "position": "Populist, national conservative",
+   "seats": 12,
+   "aims": [
+    "Fight corruption and elites, with more direct democracy",
+    "In 2015 it backed a referendum against same-sex marriage, adoption by same-sex couples and compulsory sex education",
+    "In September 2025 it voted against conservative constitutional amendments on adoption, surrogacy and the recognition of two sexes"
+   ],
+   "refs": [
+    3,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Slovakia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389521675",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "2026 in Slovakia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390841684",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "National Council of Slovakia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388743157",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Slovak presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388198848",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Economy of Slovakia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390965983",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Direction – Social Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322942",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Slovak parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392834253",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Progressive Slovakia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391631969",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "For the People (Slovakia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028804",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Freedom and Solidarity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389006778",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Slovak National Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977701",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Voice – Social Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391218048",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Christian Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391867706",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "KDH: Ak bude vládnuť opozícia, musí dať kultúrno-etické témy bokom",
+   "url": "https://www.teraz.sk/najnovsie/majerskyak-bude-vladnut-opozicia-m/954678-clanok.html",
+   "date": "2026-04-12",
+   "publisher": "TERAZ.sk (TASR)"
+  },
+  {
+   "title": "KDH Calls for Working Group on Completing Construction of New Hospitals",
+   "url": "https://www.tasr.sk/tasr-clanok/TASR:2026042200000469",
+   "date": "2026-04-22",
+   "publisher": "TASR"
+  },
+  {
+   "title": "Slovakia Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392220165",
+   "date": "2026-12-18"
+  }
+ ]
+}

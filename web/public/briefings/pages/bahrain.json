@@ -1,0 +1,183 @@
+{
+ "id": "bahrain",
+ "name": "Bahrain",
+ "asOf": "2026-12-22",
+ "summary": "Bahrain is a monarchy ruled by the Al Khalifa family, and all 40 elected deputies are independents. In 2026 Iranian missiles and drones struck the island during the war with Iran, and the term of the elected council was extended to December 2027.",
+ "system": "Monarchy with an appointed upper house",
+ "leaders": [
+  {
+   "role": "King",
+   "name": "Hamad bin Isa Al Khalifa",
+   "party": null
+  },
+  {
+   "role": "Crown Prince and Prime Minister",
+   "name": "Salman bin Hamad Al Khalifa",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "King Hamad appoints the prime minister and the ministers, commands the defence force and appoints the 40 members of the Consultative Council, which can block laws passed by the elected 40-member Council of Representatives. Crown Prince Salman has been prime minister since 2020. All 40 elected deputies are independents. After the Arab Spring the monarchy cracked down on political freedoms. Rights groups and the London-based Bahrain Institute for Rights and Democracy called the 2022 election a sham. In April 2026 the term of the council, which should have ended with an election in November 2026, was extended to December 2027. In 2026 courts jailed the activist Ibrahim Sharif for six months over an interview that criticised Arab states, and sentenced a National Security Agency officer to life over the death of a detainee arrested for expressing support for Iran.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil is still central: petroleum gives 60% of export income and 70% of government revenue. Aluminium is the second export, and the state has pushed finance, banking and tourism under its Vision 2030 plan. The country imports much of its food. The war damaged key assets: Iranian strikes hit the Aluminium Bahrain smelter in March, a Bapco Energies storage tank in April and Amazon Web Services servers in April. The World Bank expects growth to fall to 1.3% in 2026 after 3.5% in 2025. On 24 July the United States imposed a 12.5% tariff on Bahrain.",
+   "refs": [
+    1,
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 28 February Iran fired ballistic missiles at the headquarters of the US Fifth Fleet in Bahrain, after Israeli–US strikes on Iran, and its drones hit homes and hotels in Manama, a desalination plant and fuel tanks. On 5 March the defence force said it had destroyed 74 missiles and 117 drones within hours. A night curfew at sea began on 29 March. In November a court sentenced 64 Shia men to life in prison and five to 15 years for running a militant group linked to Iran's Quds Force.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Bahrain took a seat on the UN Security Council on 2 January for two years. On 7 December its prime minister and Greek Prime Minister Kyriakos Mitsotakis launched an informal UN group of more than 20 countries to protect shipping from the Red Sea to the Strait of Hormuz. In November the Gulf Cooperation Council agreed to advance a Gulf railway and set up a Unified Military Command headquarters in Kuwait.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "An election for the Council of Representatives takes place in December 2027, after the extension of its term. The 2022 vote was condemned by rights groups, and all current deputies are independents.",
+   "refs": [
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows in 2026 and then recovers. The World Bank forecasts 1.3% for 2026, 2.8% for 2027 and 3.1% for 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Iranian attacks return depends on how the war with Iran goes. The last attack reported came in June, when the war was still described as ongoing.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-12-12",
+   "text": "Latest date for the election of the Council of Representatives",
+   "refs": [
+    3,
+    5,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-12-12",
+  "what": "Election of the Council of Representatives",
+  "by": true
+ },
+ "chamber": {
+  "name": "Council of Representatives",
+  "seats": 40
+ },
+ "partiesNote": {
+  "text": "There are no party seats: all 40 deputies are independents. Amnesty International says the authorities banned opposition parties. The Progressive Democratic Tribune and the National Justice Movement hold no seats, and the Bahrain Freedom Movement, based in London, and the Haq Movement are opposition groups.",
+  "refs": [
+   5,
+   6,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391098676",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390100646",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391106621",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Council of Representatives (Bahrain)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391653613",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2022 Bahraini general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387209410",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Next Bahraini general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1351822178",
+   "date": "2026-04-30"
+  },
+  {
+   "title": "Economy of Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383772686",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Progressive Democratic Tribune",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979475",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Justice Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388988663",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Haq Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388992898",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Bahrain Freedom Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388987056",
+   "date": "2026-12-01"
+  }
+ ]
+}

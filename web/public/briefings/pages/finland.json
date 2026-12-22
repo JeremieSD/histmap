@@ -1,0 +1,331 @@
+{
+ "id": "finland",
+ "name": "Finland",
+ "asOf": "2026-12-22",
+ "summary": "Finland is governed by a four-party centre-right and right-wing coalition under Prime Minister Petteri Orpo. It votes for a new parliament on 18 April 2027, while unemployment is high and Baltic Sea security incidents continue.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Alexander Stubb",
+   "party": "National Coalition Party"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Petteri Orpo",
+   "party": "National Coalition Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Prime Minister Petteri Orpo has led a coalition of the National Coalition Party, the Finns Party, the Swedish People's Party and the Christian Democrats since June 2023, after the election of April 2023. The coalition holds 108 of the 200 seats. The Social Democrats are the largest opposition party. The president, Alexander Stubb, who won a runoff in February 2024, leads foreign policy. Jussi Halla-aho of the Finns Party is Speaker of Parliament. The next parliamentary election is on 18 April 2027.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Finland is a rich country with a large service sector and a strong manufacturing industry, led by electronics, machinery and forestry. Growth was 0.8% in 2025 and the OECD expects 1.4% in 2026. Unemployment was 9.5% in 2025, while consumer prices rose by only 0.3%. A welfare system that spends about 29% of output on social needs shapes the budget debate.",
+   "refs": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Finland joined NATO in 2023. In 2026 the state faced several incidents near its borders and in the Baltic Sea. Police arrested two people on 1 January over damage to a telecommunications cable in the Gulf of Finland. Two Ukrainian drones strayed into Finnish airspace in March. In November a Russian cargo ship, set on fire after a suspected Ukrainian drone attack, drifted into Finnish waters. In June Parliament voted to loosen the old limits on moving nuclear weapons through the country between NATO members.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Finland boycotted the opening ceremony of the Winter Paralympics in March 2026, because Russian athletes could compete under the Russian flag. In September it put sanctions on products from Israeli settlements in the West Bank. A cyberattack on supermarket refrigeration systems in seven European countries, Finland among them, caused losses in November.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Finns vote for a new parliament on 18 April 2027, the first parliamentary election since Finland joined NATO. The result decides who forms the next government.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy grows slowly: the OECD forecasts growth of 1.4% in 2026, 1.6% in 2027 and 1.3% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Incidents involving cables, drones and ships in the Gulf of Finland continue, as they did through 2026.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Which parties govern after April 2027 is undecided. The outcome depends on the vote and on talks among the parties.",
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04-18",
+   "text": "Parliamentary election",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "date": "2030-03",
+   "text": "Presidential election, latest expected date",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-04-18",
+  "what": "Parliamentary election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Parliament (Eduskunta)",
+  "seats": 200
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "National Coalition Party",
+   "short": "Kok.",
+   "role": "government",
+   "position": "Centre-right, liberal conservative",
+   "seats": 48,
+   "aims": [
+    "A pro-European policy that supports more European integration and a pro-NATO foreign policy",
+    "Work-based immigration and same-sex marriage",
+    "In 2023 it called for a balanced budget, lower spending on unemployment and housing benefits, and more nuclear plants"
+   ],
+   "refs": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Finns Party",
+   "short": "PS",
+   "role": "government",
+   "position": "National conservative, right-wing populist",
+   "seats": 45,
+   "aims": [
+    "Oppose more EU integration and Finland's euro membership",
+    "Support nuclear energy and a pro-industry environmental policy",
+    "Cut foreign aid",
+    "In its 2011 programme: humanitarian immigration only within refugee quotas, and deportation of immigrants who commit serious crimes"
+   ],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Swedish People's Party",
+   "short": "SFP",
+   "role": "government",
+   "position": "Liberal, Swedish-speaking minority",
+   "seats": 10,
+   "aims": [
+    "Protect the rights of Swedish-speaking Finns to their own language",
+    "Keep Swedish as an official language of Finland",
+    "A pro-European policy"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Christian Democrats",
+   "short": "KD",
+   "role": "government",
+   "position": "Centre-right, social conservative",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "SDP",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 43,
+   "aims": [
+    "More state funding for public schools and universities",
+    "Build nuclear power plants and make Finland coal-free by 2030",
+    "More work-based immigration (its goal in 2023)",
+    "Keep earnings-related unemployment benefits and stay close to the trade unions"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Centre Party",
+   "short": "Kesk",
+   "role": "opposition",
+   "position": "Centre, agrarian",
+   "seats": 23,
+   "aims": [
+    "Move power away from the capital to municipalities and spread the population evenly across Finland",
+    "Reject a federal Europe",
+    "Small enterprise and free and fair trade"
+   ],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Green League",
+   "short": "Greens",
+   "role": "opposition",
+   "position": "Centre-left, green",
+   "seats": 13,
+   "aims": [
+    "Replace universal male conscription with a gender-neutral, selective system, and in the end voluntary service",
+    "A universal basic income (its 2019 plan for 2023 to 2027 was a tax-free €600)",
+    "Spend €10 billion on railways, including high-speed lines (a 2018 position)",
+    "Legalise and regulate cannabis (a party motion of 2021)"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Left Alliance",
+   "short": "Left Alliance",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 11,
+   "aims": [
+    "Make democracy stronger than the power of capital",
+    "A more socially just EU",
+    "NATO membership that stays defensive, with no permanent NATO bases or nuclear weapons in Finland (its 2022 position)"
+   ],
+   "refs": [
+    3,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392504158",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Parliament of Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388741867",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2027 Finnish parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392822765",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 Finnish presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378899865",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Economy of Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391167639",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2023 Finnish parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391705023",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "National Coalition Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392227634",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Finns Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966975",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Swedish People's Party of Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966700",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democrats (Finland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390881924",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Social Democratic Party of Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391703135",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Centre Party (Finland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389623100",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Green League",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391473598",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Left Alliance (Finland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966737",
+   "date": "2026-12-01"
+  }
+ ]
+}

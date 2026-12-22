@@ -1,0 +1,273 @@
+{
+ "id": "uruguay",
+ "name": "Uruguay",
+ "asOf": "2026-12-22",
+ "summary": "Uruguay has had a left-wing government under President Yamandú Orsi since March 2025. His Broad Front is the largest party but has no majority in the Chamber of Representatives, and the economy grows slowly.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Yamandú Orsi",
+   "party": "Broad Front"
+  },
+  {
+   "role": "Vice President",
+   "name": "Carolina Cosse",
+   "party": "Broad Front"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Orsi of the Broad Front beat Álvaro Delgado of the Republican Coalition in the runoff of 24 November 2024 and took office on 1 March 2025. The left-wing coalition returned to power after five years in opposition. In the 99-seat Chamber of Representatives the Broad Front has 48 seats, and the right-wing Republican Coalition, which is the opposition, has 49. Two seats belong to the new party Sovereign Identity. In the Senate the Broad Front has 16 of the 30 elected seats, and Vice President Carolina Cosse, who is from the same party, also votes there.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026. Inflation was 4.7% and unemployment 7.5% in 2025. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The EU–Mercosur trade agreement was ratified by Uruguay on 26 February and took effect on 1 May. Montevideo hosted the 69th summit of the Mercosur heads of state on 4 December. Pope Leo XIV arrived in Montevideo on 6 November as part of a 12-day tour of Latin America.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Uruguay votes for president and Parliament on 28 October 2029. Orsi cannot run again, because the constitution bars immediate re-election, so the Broad Front must choose a new candidate.",
+   "refs": [
+    1,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the World Bank forecasts 1.6% in 2026, 1.9% in 2027 and 2.1% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the government passes laws. The Broad Front has 48 of 99 seats in the Chamber, while the Republican Coalition has 49, and Sovereign Identity holds the other 2 seats, so close votes can depend on it.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10-28",
+   "text": "Presidential and parliamentary election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10-28",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Chamber of Representatives",
+  "seats": 99
+ },
+ "partiesNote": {
+  "text": "The National Party, the Colorado Party, Open Cabildo and the Independent Party form the Republican Coalition, which has 49 seats in the Chamber and is led by former president Luis Lacalle Pou. The two seats of Sovereign Identity belong to neither bloc.",
+  "refs": [
+   2,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Broad Front",
+   "short": "FA",
+   "role": "government",
+   "position": "Left-wing, social democratic",
+   "seats": 48,
+   "aims": [
+    "Raise the Tarjeta Uruguay Social and Bono Crianza cash transfers for the poorest households with young children",
+    "Run the Más Barrio programme in excluded urban areas, combining housing, urban and security measures",
+    "Set up a national rental policy"
+   ],
+   "refs": [
+    2,
+    4,
+    11
+   ]
+  },
+  {
+   "name": "National Party",
+   "short": "PN",
+   "role": "opposition",
+   "position": "Centre-right",
+   "seats": 29,
+   "aims": [
+    "Plan Familias: US$200 million for child care, parental leave and support for families with young children (2024 platform)",
+    "Vote against creating a Ministry of Justice, and press the government for a security plan (2026)"
+   ],
+   "refs": [
+    2,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Colorado Party",
+   "short": "PC",
+   "role": "opposition",
+   "position": "Centre-right",
+   "seats": 17,
+   "aims": [
+    "Make public security a central issue and reform the criminal procedure code; opposes the planned Ministry of Justice (2026)",
+    "Close psychiatric hospitals as they exist today and expand mental health prevention and treatment (2024 platform)"
+   ],
+   "refs": [
+    2,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Open Cabildo",
+   "short": "CA",
+   "role": "opposition",
+   "position": "Far-right, national conservative",
+   "seats": 2,
+   "aims": [
+    "State involvement in the economy, instead of the economic liberalism of the two larger right-wing parties",
+    "Public security and social conservatism"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Sovereign Identity",
+   "short": "IS",
+   "role": "opposition",
+   "position": "Far-right, anti-establishment",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391519407",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Chamber of Representatives of Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747445",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Uruguayan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391535922",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Broad Front (Uruguay)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985224",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2026 in Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392604481",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390866095",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2029 Uruguayan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389174415",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Republican Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029233",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Informe de Cumplimiento de los Compromisos de Gobierno (1 March 2026)",
+   "url": "https://medios.presidencia.gub.uy/tav_portal/2026/noticias/AO_926/informe.pdf",
+   "date": "2026-03",
+   "publisher": "Presidency of Uruguay"
+  },
+  {
+   "title": "National Party (Uruguay)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977128",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Álvaro Delgado presentó su programa social: Plan Familias",
+   "url": "https://www.ambito.com/uruguay/alvaro-delgado-presento-su-programa-social-plan-familias-n6062888",
+   "date": "2024",
+   "publisher": "Ámbito"
+  },
+  {
+   "title": "La oposición reclama \"reacción\" al gobierno en tres temas clave: seguridad, economía y agua potable",
+   "url": "https://www.elobservador.com.uy/nacional/la-oposicion-reclama-reaccion-al-gobierno-tres-temas-clave-seguridad-economia-y-agua-potable-n6036239",
+   "date": "2026-03-03",
+   "publisher": "El Observador"
+  },
+  {
+   "title": "Colorado Party (Uruguay)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391566656",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "\"Hay cosas que hay que agarrarlas a tiempo\": Ojeda presentó propuestas sobre salud mental",
+   "url": "https://www.montevideo.com.uy/Archivo/-Hay-cosas-que-hay-que-agarrarlas-a-tiempo--Ojeda-presento-propuestas-sobre-salud-mental-uc902245",
+   "date": "2024",
+   "publisher": "Montevideo Portal"
+  },
+  {
+   "title": "Cabildo Abierto",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028284",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sovereign Identity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038591",
+   "date": "2026-12-01"
+  }
+ ]
+}

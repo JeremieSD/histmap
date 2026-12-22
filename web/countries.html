@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Countries – histmap</title>
+    <meta name="description" content="The current situation, the outlook and the political parties of 197 countries, with sources." />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="./src/countries/countries.css" />
+  </head>
+  <body class="countries-page">
+    <header id="bar">
+      <nav class="tabs" aria-label="Views">
+        <a id="tab-map" href="./">Map</a>
+        <a href="./countries.html" aria-current="page">Countries</a>
+      </nav>
+    </header>
+    <div id="layout">
+      <nav id="index" aria-label="Countries">
+        <input id="find" type="search" placeholder="Country, leader or party" aria-label="Find a country, a leader or a party" autocomplete="off" />
+        <p id="found" role="status"></p>
+        <div id="list"></div>
+      </nav>
+      <main id="page" tabindex="-1"></main>
+    </div>
+    <script type="module" src="./src/countries/main.js"></script>
+  </body>
+</html>

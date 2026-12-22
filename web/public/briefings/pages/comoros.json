@@ -1,0 +1,212 @@
+{
+ "id": "comoros",
+ "name": "Comoros",
+ "asOf": "2026-12-22",
+ "summary": "Comoros is led by President Azali Assoumani, whose party holds 31 of 33 seats. Fuel price rises in May 2026 caused deadly protests, and the president suspended them. Observers no longer consider elections free or fair.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Azali Assoumani",
+   "party": "Convention for the Renewal of the Comoros"
+  },
+  {
+   "role": "President of the Assembly",
+   "name": "Moustadroine Abdou",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Azali Assoumani won the presidential election of 14 January 2024. Officials first announced 63% of the vote with 16% turnout, and the Supreme Court later approved 57% with 56% turnout. Ten days before the campaign he had dismissed the magistrate who monitored the election. His Convention for the Renewal of the Comoros (CRC) won 31 of 33 seats in the parliamentary election of January 2025, which was re-run after the Supreme Court found procedural irregularities. Observers say the country has slid back from democracy, and elections are no longer considered free or fair. The party system is weak, and parties form around leaders.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Comoros is among the poorest countries. Most people farm or fish, and exports are vanilla, cloves and ylang-ylang. Money sent from the large diaspora is about 20% of GDP and has cut poverty. Growth was 3.7% in 2025, and the World Bank expects 4.1% in 2026. On 9 May the government raised diesel prices by 46% and gasoline prices by 35% after global oil prices rose during the 2026 Iran war.",
+   "refs": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Nationwide protests and deadly unrest followed the fuel increase, and on 16 May Assoumani suspended it pending talks. On 19 March the bodies of 17 people, thought to be migrants from Madagascar and Mozambique, were found on a boat that washed ashore. In July six towns of the sultanate era became UNESCO World Heritage Sites.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next presidential election takes place in January 2029, and the next parliamentary election in about April 2030. The CRC dominates parliament until then.",
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4%: the World Bank forecasts 4.1% in 2026 and 4.3% in 2027.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The fuel price rise is on hold, not cancelled. Whether it returns, and whether it brings new protests, depends on the talks and on world oil prices.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-01",
+   "text": "Presidential election",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "date": "2030-04",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-01",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of the Union",
+  "seats": 33
+ },
+ "partiesNote": {
+  "text": "Parties form mainly around leaders. The one lasting ideological split is between supporters of a strong federal government and supporters of autonomous island governments. The Party for the Reform of Institutions holds one seat, and one member is independent.",
+  "refs": [
+   4,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Convention for the Renewal of the Comoros",
+   "short": "CRC",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 31,
+   "aims": [
+    "More infrastructure and a push to make the country a tourist destination, as President Assoumani pledged in his 2024 campaign",
+    "Raise more tax revenue in 2027 and clear external arrears, to put public debt on a falling path under an IMF-backed programme"
+   ],
+   "refs": [
+    3,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Orange Party",
+   "short": null,
+   "role": "outside",
+   "position": "Social democratic",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Juwa Party",
+   "short": null,
+   "role": "outside",
+   "position": "Populist, anti-imperialist, secularist",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Politics of the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390148806",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "2025 Comorian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378251775",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "2024 Comorian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374439161",
+   "date": "2026-09-12"
+  },
+  {
+   "title": "List of political parties in the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379340730",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392817321",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366798536",
+   "date": "2026-07-30"
+  },
+  {
+   "title": "Economy of the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388512378",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Assembly of the Union of the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746500",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Convention for the Renewal of the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390131252",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Comores-FMI/Programme FEC: un accord de principe ouvre la voie à un nouveau financement",
+   "url": "https://alwatwan.net/economie/comores-fmi/programme-fec-i-un-accord-de-principe-ouvre-la-voie-%C3%A0-un-nouveau-financement.html",
+   "date": "2026-11",
+   "publisher": "Al-Watwan"
+  }
+ ]
+}

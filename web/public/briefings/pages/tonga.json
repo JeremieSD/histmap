@@ -1,0 +1,142 @@
+{
+ "id": "tonga",
+ "name": "Tonga",
+ "asOf": "2026-12-22",
+ "summary": "Tonga has had a noble as prime minister, Fatafehi Fakafānua, since December 2025. Pro-democracy campaigners see this as a setback. The country has no parties, depends on money from relatives abroad, and faced a drought in November 2026.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Monarch",
+   "name": "Tupou VI",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Fatafehi Fakafānua",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Fakafānua, a relative of the king, won the vote of parliament on 15 December 2025 against the previous prime minister, ʻAisake Eke. He is only the second noble to lead a government since democratic reform. Many pro-democracy advocates saw his win as a setback. The pro-democracy Democratic Party of the Friendly Islands (PTOA) won no seats for the first time in the November 2025 election, and turnout fell to 49%. In April 2026 the finance minister resigned after a conviction for indirect bribery during the 2025 election. Two by-elections followed on 8 October. In August 2025 parliament passed a bill that placed a new diplomatic service under the monarch's authority; royalists backed it and pro-democracy advocates criticised it.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "A large part of the economy is outside the money system. The country depends heavily on money sent home by Tongans abroad, who number more than the 106,000 at home. The royal family and nobles own much of the money economy. The World Bank reports growth of 4.4% in 2025 and expects 2% in 2026, with inflation of 5.6% in 2025.",
+   "refs": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Cost of living and the influence of the monarchy on government were the main issues in the 2025 election. On 19 November 2026 the government declared a 21-day state of emergency because of a drought caused by El Niño.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due in November 2029. Until then Fakafānua can govern as long as he keeps the support of a majority of members.",
+   "refs": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows, with World Bank forecasts of 2% in 2026, 1.8% in 2027 and 1.5% in 2028.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The balance between the monarchy and elected members remains disputed. Pro-democracy advocates want more accountability and more say for commoners, and whether that changes depends on the next elections and on parliament.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11",
+   "text": "General election, latest date",
+   "refs": [
+    6,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-11",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Legislative Assembly",
+  "seats": 29
+ },
+ "partiesNote": {
+  "text": "Tonga has no party system. All members are independents: 17 people's representatives, 9 nobles' representatives and 3 ex officio members. Members who are not ministers form an informal opposition. The Democratic Party of the Friendly Islands holds no seats.",
+  "refs": [
+   2,
+   7,
+   8
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "2026 in Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390844667",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2025 Tongan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389853717",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392424158",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Economy of Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376636066",
+   "date": "2026-09-25"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Legislative Assembly of Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389116957",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Politics of Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374155681",
+   "date": "2026-09-10"
+  }
+ ]
+}

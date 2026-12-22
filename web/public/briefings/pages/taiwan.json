@@ -1,0 +1,237 @@
+{
+ "id": "taiwan",
+ "name": "Taiwan",
+ "asOf": "2026-12-22",
+ "summary": "Taiwan has a Democratic Progressive Party president, Lai Ching-te, but the opposition Kuomintang and Taiwan People's Party hold most seats in parliament. The economy depends on chips, and presidential and parliamentary elections are due by January 2028.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Lai Ching-te",
+   "party": "Democratic Progressive Party"
+  },
+  {
+   "role": "Premier",
+   "name": "Cho Jung-tai",
+   "party": null
+  },
+  {
+   "role": "President of the Legislative Yuan",
+   "name": "Han Kuo-yu",
+   "party": "Kuomintang"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Democratic Progressive Party has held the presidency since 2016, but lost its majority in parliament in January 2024 and runs a minority government. The Kuomintang and the Taiwan People's Party, which has aligned with it, hold 62 of 113 seats between them. Local elections and a referendum took place on 28 November 2026. The referendum motion to support nuclear power and end the government's nuclear-free policy passed with the support of 25.2% of voters. In March a court sentenced Ko Wen-je, the former Taipei mayor and founder of the People's Party, to 17 years for bribery.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Taiwan's economy is export-driven. Semiconductors and other AI-related equipment make up about 80% of exports, and trade reached a record US$1.12 trillion in 2025. In January 2026 Taiwan and the United States agreed that Taiwanese firms invest US$250 billion in the US, in return for a cut of the US tariff on Taiwanese goods from 20% to 15%. In February Taiwan agreed to remove or lower 99% of its own tariffs. On 24 July the US imposed a 10% tariff, citing alleged forced labour in the supply chain.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "China claims sovereignty over Taiwan, which the Republic of China government has governed since 1949, and the parties disagree on how to deal with that. Courts have convicted people on spying and influence charges: a journalist was detained in January on suspicion of bribing military officials, and in August a court sentenced a woman to seven years for collusion with Beijing. On 1 July the US placed missile and air defence systems in the Luzon Strait and southern Japan as part of a regional plan to defend Taiwan. On 17 November two Russian military aircraft entered Taiwan's air defence zone.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "President Lai's visit to Eswatini on 2 May was marked by several African states refusing to let his plane cross their airspace. On 16 July Papua New Guinea closed the Taipei Economic Office, saying it wanted better relations with mainland China.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Presidential and legislative elections are due by 15 January 2028, and the winner of the presidency is due to take office on 20 May 2028. Lai Ching-te may seek a second term.",
+   "refs": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The government stays a minority until then. The Democratic Progressive Party has 51 seats against 62 for the Kuomintang and Taiwan People's Party, and the next vote is due in 2028.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The rules of the presidential election change. Kuomintang legislators proposed a two-round system for 2028, but Democratic Progressive Party lawmakers call it unconstitutional, and another Kuomintang legislator worried about the cost.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-01-15",
+   "text": "Presidential and legislative elections",
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "date": "2028-05-20",
+   "text": "Inauguration of the president elected in 2028",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-01-15",
+  "what": "Presidential and legislative elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "Legislative Yuan",
+  "seats": 113
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Democratic Progressive Party",
+   "short": "DPP",
+   "role": "government",
+   "position": "Taiwanese nationalist, socially liberal",
+   "seats": 51,
+   "aims": [
+    "Treat Taiwan as already independent and sovereign under the name Republic of China, so a formal declaration of independence is not needed",
+    "Strengthen Taiwanese identity and reject China's claim of sovereignty over Taiwan",
+    "An independent defence and closer ties with the United States and Japan",
+    "Moderate social welfare policy and human rights"
+   ],
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Kuomintang",
+   "short": "KMT",
+   "role": "opposition",
+   "position": "Centre-right to right-wing, Chinese nationalist",
+   "seats": 54,
+   "aims": [
+    "Defend the Republic of China and its constitution, and oppose formal Taiwanese independence",
+    "A closer relationship with the People's Republic of China and the Communist Party, but no unification under 'one country, two systems'",
+    "Accept the 1992 Consensus and oppose non-peaceful ways to settle cross-strait disputes"
+   ],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Taiwan People's Party",
+   "short": "TPP",
+   "role": "opposition",
+   "position": "Centre-left, third force",
+   "seats": 8,
+   "aims": [
+    "Economic policy more left-leaning than that of the Kuomintang and the Democratic Progressive Party",
+    "A neutral civic nationalist line between the pro-unification Kuomintang and the pro-independence Democratic Progressive Party"
+   ],
+   "refs": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "name": "New Power Party",
+   "short": "NPP",
+   "role": "outside",
+   "position": "Left-wing, Taiwanese nationalist",
+   "seats": 0,
+   "aims": [
+    "Rewrite the Republic of China's constitution so that it refers to Taiwan only",
+    "Same-sex marriage, and in general abolition of the death penalty",
+    "A more left-wing line than the Democratic Progressive Party on labour and welfare"
+   ],
+   "refs": [
+    10,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392570547",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390227955",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Legislative Yuan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391313113",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Democratic Progressive Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392697182",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Taiwan People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392478780",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Taiwanese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392820739",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Taiwanese legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392054714",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kuomintang",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392502497",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2024 Taiwanese legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391212652",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "New Power Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021021",
+   "date": "2026-12-01"
+  }
+ ]
+}

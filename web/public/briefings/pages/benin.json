@@ -1,0 +1,228 @@
+{
+ "id": "benin",
+ "name": "Benin",
+ "asOf": "2026-12-22",
+ "summary": "Benin has a new president, Romuald Wadagni, who took office in May 2026 after a vote that observers called neither free nor fair. Parties that back the government hold every seat in parliament, and the economy is growing fast.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Romuald Wadagni",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Mariam Chabi Talata",
+   "party": "Progressive Union Renewal"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Romuald Wadagni, the former finance minister, won the presidential election of 12 April 2026 with over 94% of the vote and took office on 24 May, after Patrice Talon finished his second and last term. International observers called the vote neither free nor fair. No credible opposition candidate reached the ballot, and the main opposition party, The Democrats, did not field one. In the January election the two parties that back Talon and Wadagni won all 109 seats, and The Democrats were not eligible for seats. Observers say democracy has declined since Talon took office in 2016, and that he used the judiciary against the opposition.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "A group of soldiers tried a coup on 7 December 2025 and said on state television that they had removed Talon. Loyal forces stopped it, and Nigeria sent fighter jets and troops at the request of Talon, after ECOWAS asked for its standby troops. In March 2026 the jihadist group JNIM killed 15 soldiers in an attack on a military camp in Kofouno. A crisis with neighbouring Niger is ongoing.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is high: the World Bank puts it at 8.1% in 2025 and expects 7% in 2026, while inflation is low at 1.1%. Cotton is the main export, and the Port of Cotonou, services and telecommunications support growth. The government wants more foreign investment, tourism and food processing.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The government keeps full control of parliament until the next vote in January 2033, since no opposition party holds a seat and the opposition candidate won under 6% for the presidency.",
+   "refs": [
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong: the World Bank forecasts 7% in 2026, 7.2% in 2027 and 7.3% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Jihadist attacks in the north continue, as the attack in Kofouno on 4 March showed, when the group JNIM killed 15 soldiers.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The future of The Democrats is undecided. Its leader Thomas Boni Yayi stepped down after the January election, and the party has no seats. Whether it can return depends on how the electoral rules apply to it.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2033-01-11",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2033-05",
+   "text": "Next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2033-01-11",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 109
+ },
+ "partiesNote": {
+  "text": "The two parties below back the president, and Wadagni ran as an independent. The Democrats won 28 seats in 2023 but none in 2026, because they did not reach 20% of the vote in every constituency. The opposition Cowry Forces for an Emerging Benin, which won no seats, joined the ruling coalition in May.",
+  "refs": [
+   2,
+   4,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Progressive Union Renewal",
+   "short": "UP-R",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 60,
+   "aims": [
+    "Support President Wadagni’s programme: free secondary schooling for all girls from the 2026-2027 school year",
+    "Back automatic care of life-threatening emergencies in public hospitals",
+    "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
+   ],
+   "refs": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Republican Bloc",
+   "short": "BR",
+   "role": "government",
+   "position": "Centre, social liberal",
+   "seats": 49,
+   "aims": [
+    "Support President Wadagni’s programme: free secondary schooling for all girls from the 2026-2027 school year",
+    "Back automatic care of life-threatening emergencies in public hospitals",
+    "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
+   ],
+   "refs": [
+    11,
+    12,
+    13,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391165011",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378214023",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "Politics of Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379350297",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "2026 Beninese parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371794307",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "2026 Beninese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392357637",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Economy of Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390656493",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Benin)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392514232",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Progressive Union Renewal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031456",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of political parties in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1349100345",
+   "date": "2026-04-15"
+  },
+  {
+   "title": "Présidentielle au Bénin : Romuald Wadagni dévoile les grandes lignes de son projet de société",
+   "url": "https://lanouvelletribune.info/2026/03/presidentielle-au-benin-romuald-wadagni-devoile-les-grandes-lignes-de-son-projet-de-societe/",
+   "date": "2026-03-21",
+   "publisher": "La Nouvelle Tribune"
+  },
+  {
+   "title": "Bénin : après le BR, l’UPr salue les mesures sociales du gouvernement Wadagni",
+   "url": "https://lanouvelletribune.info/2026/07/benin-apres-le-br-lupr-salue-les-mesures-sociales-du-gouvernement-wadagni",
+   "date": "2026-07-07",
+   "publisher": "La Nouvelle Tribune"
+  },
+  {
+   "title": "Republican Bloc",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029293",
+   "date": "2026-12-01"
+  }
+ ]
+}

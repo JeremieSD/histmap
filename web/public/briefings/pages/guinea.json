@@ -1,0 +1,224 @@
+{
+ "id": "guinea",
+ "name": "Guinea",
+ "asOf": "2026-12-22",
+ "summary": "Guinea's former coup leader Mamadi Doumbouya is now an elected civilian president, and his coalition holds a large majority after a vote that the main opposition parties could not join. The economy rests on bauxite and is forecast to grow fast.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Mamadi Doumbouya",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Bah Oury",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Doumbouya, a special forces commander, deposed President Alpha Condé in a coup in 2021. A referendum in September 2025 extended the term limits of the presidency, and he won the presidential election of 28 December 2025 by a landslide, as an independent. The United Nations and opposition groups criticised the conduct of the vote. He took office as a civilian president on 17 January 2026 and named Bah Oury prime minister again on 26 January. On 6 March the government dissolved 40 parties, among them the three main opposition parties. The opposition boycotted the parliamentary election of 31 May 2026, and Doumbouya's coalition won 93 of 147 seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Amnesty International has described a \"climate of terror\" under military rule, and more than 220 people had been killed for opposing the government by September 2025. In 2026, ten people died in clashes between protesters and security forces enforcing a ban on small-scale mining in Siguiri in November. A landslide at a landfill in Conakry killed 31 people in August. Two thirds of the people suffer from multidimensional poverty, in the most recent survey of 2018.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Guinea holds about a quarter of the world's known bauxite, the ore of aluminium, and bauxite and alumina are the main exports. The country also has gold, iron ore and diamonds. The economy depends largely on farming and other rural activities. The World Bank forecasts growth to rise to 8.8% in 2026 and above 10% in 2027 and 2028.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Doumbouya and his coalition stay in control. The main opposition parties are dissolved, and the next elections are due in May 2031 for parliament and January 2033 for the president.",
+   "refs": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth is very fast: the World Bank forecasts 8.8% in 2026, 11.6% in 2027 and 10.7% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the dissolved opposition finds a way back into politics is undecided. The exiled leader of the UFDG, Cellou Dalein Diallo, called for \"direct resistance\", and the United Nations rights chief warned that the suppression of parties and media risks the credibility of the process.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2033-01",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 147
+ },
+ "partiesNote": {
+  "text": "Doumbouya's coalition, Generation for Modernity and Development, won 93 of the 147 seats and has more than 100 with its allies. The remaining seats are spread over about twenty small parties, the largest of which won nine. The three main opposition parties were dissolved in March 2026 and sit outside parliament; the opposition boycotted the vote.",
+  "refs": [
+   2,
+   3,
+   8,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Generation for Modernity and Development",
+   "short": null,
+   "role": "government",
+   "position": "Coalition of the president",
+   "seats": 93,
+   "aims": [
+    "Carry out the Simandou 2040 development programme as the base of its economic plan",
+    "Create a sovereign investment fund to manage mining revenue",
+    "Turn Guinea into an industrial and logistics hub of the region with new energy, road and port infrastructure"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Union of Democratic Forces of Guinea",
+   "short": "UFDG",
+   "role": "outside",
+   "position": "Social liberal",
+   "seats": 0,
+   "aims": [
+    "Its exiled leader, Cellou Dalein Diallo, calls for \"direct resistance\" after the dissolution of the party in 2026"
+   ],
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Rally of the Guinean People",
+   "short": "RPG",
+   "role": "outside",
+   "position": "Social democratic",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Union of Republican Forces",
+   "short": "UFR",
+   "role": "outside",
+   "position": "Liberal",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392773232",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386247693",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "2026 Guinean parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371674623",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "2025 Guinean presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389835898",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Economy of Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389125666",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Rally of the Guinean People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985966",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union of Democratic Forces of Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009751",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union of Republican Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009754",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "GMD – Projet de société (Génération pour la modernité et le développement)",
+   "url": "https://gmd-be.gn/wp-content/uploads/2025/12/GMD__PROJET_DE_SOCIETE.pdf",
+   "date": "2025-12",
+   "publisher": "Génération pour la modernité et le développement (GMD)"
+  }
+ ]
+}

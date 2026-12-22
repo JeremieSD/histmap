@@ -1,0 +1,220 @@
+{
+ "id": "nicaragua",
+ "name": "Nicaragua",
+ "asOf": "2026-12-22",
+ "summary": "Nicaragua is ruled by co-presidents Daniel Ortega and Rosario Murillo. In July 2026 Ortega announced that no more elections will be held, so the country has no scheduled vote, and the United States has put new sanctions and a tariff on it.",
+ "system": "Co-presidency under one-party dominance",
+ "leaders": [
+  {
+   "role": "Co-President",
+   "name": "Daniel Ortega",
+   "party": "Sandinista National Liberation Front"
+  },
+  {
+   "role": "Co-President",
+   "name": "Rosario Murillo",
+   "party": "Sandinista National Liberation Front"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Constitutional changes in 2025, passed unanimously by the Assembly, created a co-presidency that coordinates the legislature, courts, electoral bodies and police, and extended the term to six years. On 20 July 2026 Ortega announced the end of the electoral system, saying that this would stop the opposition from seizing power. The vote that was due in 2026, and then pushed to November 2027, will not take place. The OAS, the United States and the EU called the 2021 election a sham. Parties other than the Sandinista Front have faced arrests of candidates and activists.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Nicaragua is one of the poorest countries in the Americas, based on farming, with money sent home by migrants equal to over 15% of GDP. Growth was 4.9% in 2025 and inflation 2.1%. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The United States has imposed several sanctions in 2026. In April it sanctioned two children of the co-presidents, saying they used gold revenues to support the government, and in June it sanctioned more than 100 officials and relatives after the activist Brooklyn Rivera died in custody. On 3 October Nicaragua left the Central American Parliament, after an OAS resolution that called for the release of political prisoners. In February it ended visa-free entry for Cubans.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Ortega and Murillo stay in power with no election. Ortega announced the end of elections, the Assembly has approved every reform, and no vote is planned.",
+   "refs": [
+    2,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Pressure from the United States continues. It imposed sanctions in April and June 2026 and a new tariff in July.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 3.4% a year, according to the World Bank forecast for 2026 to 2028.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 90
+ },
+ "partiesNote": {
+  "text": "Elections were cancelled in 2026, so the Assembly chosen in 2021 stays in place. The Sandinista Front holds 76 of 90 seats and the other seats go to small liberal parties. The OAS, the EU and the United States called the 2021 vote a sham, citing the arrest of opposition candidates before it.",
+  "refs": [
+   3,
+   4,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Sandinista National Liberation Front",
+   "short": "FSLN",
+   "role": "government",
+   "position": "Left-wing, Sandinista",
+   "seats": 76,
+   "aims": [
+    "Hold power without further elections, which Ortega says stops the opposition from seizing power",
+    "Define Nicaragua as a revolutionary socialist state, as the 2025 reform does"
+   ],
+   "refs": [
+    1,
+    4,
+    9
+   ]
+  },
+  {
+   "name": "Constitutionalist Liberal Party",
+   "short": "PLC",
+   "role": "opposition",
+   "position": "Liberal, conservative",
+   "seats": 9,
+   "aims": [],
+   "refs": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "Nicaraguan Liberal Alliance",
+   "short": "ALN",
+   "role": "opposition",
+   "position": "Liberal-conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    11
+   ]
+  },
+  {
+   "name": "Independent Liberal Party",
+   "short": "PLI",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Alliance for the Republic",
+   "short": "APRE",
+   "role": "opposition",
+   "position": "Centre-right, liberal-conservative",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    8,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392701677",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392671309",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2021 Nicaraguan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388355204",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "2026 Nicaraguan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388625540",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 in Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389054380",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Nicaragua)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389304118",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Sandinista National Liberation Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392225204",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Constitutionalist Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968492",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nicaraguan Liberal Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388991765",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Independent Liberal Party (Nicaragua)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388993131",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance for the Republic (Nicaragua)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389285487",
+   "date": "2026-12-02"
+  }
+ ]
+}

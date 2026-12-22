@@ -1,0 +1,249 @@
+{
+ "id": "dominican-republic",
+ "name": "Dominican Republic",
+ "asOf": "2026-12-22",
+ "summary": "The Dominican Republic is stable under President Luis Abinader, whose party holds a large majority in both houses. Growth is expected to pick up after a weak 2025, and the border with Haiti is a main concern.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Luis Abinader",
+   "party": "Modern Revolutionary Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Raquel Peña",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Luis Abinader of the Modern Revolutionary Party won a second term in the first round on 19 May 2024. His party and its allies hold 146 of 190 seats in the Chamber of Deputies and 26 of 32 Senate seats. After the vote he announced a constitutional reform. The main opposition is the People's Force of former president Leonel Fernández, with 28 deputies, and the Dominican Liberation Party, which ruled from 2004 to 2020, with 13.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth slowed to 2.1% in 2025 after 5% in 2024, and the World Bank expects 3.6% in 2026. Tourism, free-trade zones, mining and remittances from the large diaspora support the economy. Informal work and unequal income are long-term problems. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Migration from Haiti is a major issue. On 24 October 2026 the country sent 10,000 soldiers to the border with Haiti, amid a Salvadoran military intervention in Haiti. In May 2026 it agreed with the United States to host migrants that the United States deports. In February a nationwide blackout followed a fault in a transmission line.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers, according to the World Bank forecast: 3.6% in 2026, 4.4% in 2027 and 4.5% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The president and Congress are elected together on 21 May 2028. The ruling party starts with a large majority, but no candidate for the presidency has been named yet.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how far the 12.5% US tariff and the Haiti border situation affect the economy and security. That depends on US trade policy and on events in Haiti.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-05-21",
+   "text": "General election for president, vice president, Senate and Chamber of Deputies",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05-21",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 190
+ },
+ "partiesNote": {
+  "text": "The government bloc in the Chamber is the Modern Revolutionary Party and five small allied parties, which together hold 146 of 190 seats. Several other small parties hold one seat each.",
+  "refs": [
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Modern Revolutionary Party",
+   "short": "PRM",
+   "role": "government",
+   "position": "Liberal, progressive",
+   "seats": 140,
+   "aims": [
+    "Carry out the constitutional reform that Abinader announced after the 2024 election"
+   ],
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Dominicans for Change",
+   "short": "DxC",
+   "role": "support",
+   "position": "Right-wing, conservative nationalist",
+   "seats": 2,
+   "aims": [
+    "Protect the social, cultural, institutional and ecological heritage of the country"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Country Alliance",
+   "short": "ALPAÍS",
+   "role": "support",
+   "position": "Democratic socialist",
+   "seats": 1,
+   "aims": [
+    "Fight corruption and impunity, with the motto \"For an honest government!\"",
+    "Oppose open-pit mining and mega-mining",
+    "Respect and tolerance for Haitian immigrants and LGBT people"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "People's Force",
+   "short": "FP",
+   "role": "opposition",
+   "position": "Progressive",
+   "seats": 28,
+   "aims": [
+    "Withdraw the tax increases in the government's Anti-Crisis Plan and rework the 2026 budget",
+    "Apply the salary indexation in the Tax Code and restore full deduction of education expenses",
+    "Reject the proposed 50% cut in public funding of political parties"
+   ],
+   "refs": [
+    2,
+    3,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Dominican Liberation Party",
+   "short": "PLD",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    2,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dominican Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392111392",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Chamber of Deputies of the Dominican Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391923979",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2024 Dominican Republic general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389279603",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Modern Revolutionary Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391483274",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2026 in the Dominican Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385479572",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Economy of the Dominican Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391195281",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Dominicans for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033944",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Country Alliance (Dominican Republic)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391483900",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "People's Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392425125",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Leonel pide retirar reforma fiscal y replantear Presupuesto 2026",
+   "url": "https://zolfm.com/noticia/leonel-fernandez-pide-retirar-reforma-fiscal-y-ajustar",
+   "date": "2026",
+   "publisher": "ZOL"
+  },
+  {
+   "title": "Leonel Fernández dice que la reducción a los partidos pone en riesgo la democracia",
+   "url": "https://diariolibre.com/politica/partidos/2026/05/12/leonel-fernandez-critica-reduccion-de-recursos-a-partidos-politicos/3531797",
+   "date": "2026-05-12",
+   "publisher": "Diario Libre"
+  },
+  {
+   "title": "Dominican Liberation Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391483652",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "honduras",
+ "name": "Honduras",
+ "asOf": "2026-12-22",
+ "summary": "Honduras has a conservative president, Nasry Asfura, who took office in January 2026 after a narrow and disputed election. His National Party has only 49 of 128 seats, and violence by criminal groups is a main problem.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Nasry Asfura",
+   "party": "National Party of Honduras"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Nasry Asfura of the National Party was sworn in on 27 January 2026, for a term until 2030. He won the November 2025 election over Salvador Nasralla by a narrow margin after a long and disputed count, and Nasralla rejected the result. Outgoing president Xiomara Castro accepted it. The National Party holds a plurality in Congress, 49 of 128 seats, ahead of the Liberal Party with 41 and the left-wing Libre party with 35. Tomás Zambrano of the National Party leads Congress.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Violence is frequent: 19 people died in a shooting at a plantation in May 2026, six police officers were killed in an attack on their convoy the same day, and 12 civilians died in four attacks in Yorito in November, blamed on suspected organised crime groups. In September the government named MS-13, Barrio 18 and the Cártel del Diablo as terrorist organisations. On 10 November Asfura declared a 36-month environmental emergency in the Río Plátano Biosphere Reserve, citing deforestation, organised crime and cattle ranching.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Honduras is a low middle-income country with income around US$3,600 per person. Money sent by Hondurans in the United States is more than a quarter of GDP, which links the economy to the US. Growth was 3.8% in 2025 and inflation 4.6%. In July 2026 the United States put a 10% tariff on Honduras, citing alleged forced labour in supply chains.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The government is working closely with the United States. Asfura met Secretary of State Marco Rubio in November, and Secretary of Defense Pete Hegseth in Honduras the same month, when the US gave a $13.5 million equipment package. In March 2026 Honduras ended a cooperation agreement on Cuban medical staff, and in August it signed a defence agreement with Israel.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The government needs partners in Congress, because the National Party has 49 of 128 seats and 65 are needed for a majority. No fixed ally has been announced.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays solid. The World Bank forecasts 3.4% in 2026, 3.7% in 2027 and 3.8% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How far the new 10% US tariff hurts exports, and how much closer US ties change security, is open. No results are visible yet.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-11",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Congress",
+  "seats": 128
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "National Party of Honduras",
+   "short": "PNH",
+   "role": "government",
+   "position": "Conservative, right-wing",
+   "seats": 49,
+   "aims": [
+    "Cut the number of state institutions from 115 to 74; it had reached 108 after its first 100 days",
+    "Reach two million students enrolled in school and clear the backlog of 10,754 surgery patients"
+   ],
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Liberal Party of Honduras",
+   "short": "PLH",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 41,
+   "aims": [
+    "Keep the ban on the legalisation of abortion"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Liberty and Refoundation",
+   "short": "Libre",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 35,
+   "aims": [
+    "Refound the state through an original, popular National Constituent Assembly, a long-standing aim in its founding statement",
+    "Replace the neoliberal economic model with an alternative one, and run a secular, anti-oligarchic state"
+   ],
+   "refs": [
+    3,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Innovation and Unity Party",
+   "short": "PINU-SD",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 2,
+   "aims": [
+    "Social justice, solidarity and development of Honduras in harmony with the environment",
+    "Govern with transparency"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391498860",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2026 in Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390584920",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "National Congress of Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744988",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Honduran general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382253707",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Economy of Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391330512",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Party of Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978421",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "¿Qué ha hecho Nasry Asfura en los primeros 100 días?: resultados",
+   "url": "https://www.elheraldo.hn/elheraldoplus/data/primeros-100-dias-nasry-asfura-gobierno-presidente-resultados-MO30498235",
+   "date": "2026",
+   "publisher": "El Heraldo (Honduras)"
+  },
+  {
+   "title": "Liberal Party of Honduras",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974858",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liberty and Refoundation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013815",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ideario político Partido Libre",
+   "url": "https://libre.hn/ideario-politico",
+   "date": null,
+   "publisher": "Partido Libertad y Refundación (Libre)"
+  },
+  {
+   "title": "Innovation and Unity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388983738",
+   "date": "2026-12-01"
+  }
+ ]
+}

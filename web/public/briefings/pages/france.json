@@ -1,0 +1,457 @@
+{
+ "id": "france",
+ "name": "France",
+ "asOf": "2026-12-22",
+ "summary": "France has a minority government, a recession and large protests, and it chooses a new president in April 2027. Emmanuel Macron cannot run again, so every large party is fighting for an open post.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Emmanuel Macron",
+   "party": "Renaissance"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Sébastien Lecornu",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No group has had a majority in the National Assembly since the early election of 2024. Prime ministers Michel Barnier and François Bayrou fell in confidence votes, in December 2024 and September 2025. Sébastien Lecornu has led a minority government of the centre and its allies since 2025. It survived further no-confidence votes in January 2026. The left-wing alliance of 2024 has split, and its parties now go separate ways.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The country officially entered a recession in November 2026. The OECD expects growth of only 0.2% for the year. Every budget is a fight in a parliament without a majority. The protests of the autumn were about rising living costs and poor conditions in schools.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "High school students began to protest in the autumn of 2026 about poor funding, missing teachers and long school days. On 17 October the protests turned into riots in several cities, with thousands of shops looted and at least 1,200 arrests. In December the state put 70,000 police officers on the streets and banned demonstrations in the centre of Paris, Marseille and Lyon.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "France promised troops in September to protect a Saudi oil route in the Red Sea. The national cyber agency ANSSI links Iran's Revolutionary Guard to a cyberattack that disabled the refrigerators of hundreds of supermarkets, and the EU answered with sanctions in December. France put sanctions on products from Israeli settlements in the West Bank in September. Burkina Faso broke off relations in June.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The presidential election goes to a second round on 2 May 2027. With 17 or more expected candidates, a win in the first round is very hard.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays weak: the OECD forecasts growth of 0.5% in 2027 and 1.1% in 2028.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The new president dissolves the National Assembly to get a majority, which would bring a parliamentary election around June 2027, two years before the legal date.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Two centrist candidates, Édouard Philippe and Gabriel Attal, split the vote of the centre, and both places in the second round go to the far right and the far left.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not certain that Marine Le Pen can run. An appeal court cleared the way in July 2026, but the highest court must still rule on her conviction for misuse of EU funds.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01",
+   "text": "Latest date for the ruling of the Court of Cassation on Marine Le Pen's conviction",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "text": "Presidential election, first round",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "text": "Presidential election, second round",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2029-06",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-04-18",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 577
+ },
+ "partiesNote": {
+  "text": "Deputies sit in groups, which can hold members of several parties. The seats below are those of the group that each party leads. In the Socialist Party's own primary of 11 October, with Place Publique and the Republican and Socialist Left, Raphaël Glucksmann won with 66% of the vote.",
+  "refs": [
+   1,
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Renaissance",
+   "short": "RE",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 92,
+   "aims": [
+    "Cut 100,000 civil-service posts and save 120 to 150 billion euros without tax rises, mostly in social spending",
+    "Freeze all social benefits for a year in the 2028 budget, except small pensions",
+    "Tax Chinese goods sold at a loss (steel, electric cars, solar panels) at European level"
+   ],
+   "refs": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Democratic Movement",
+   "short": "MoDem",
+   "role": "government",
+   "position": "Centre-right",
+   "seats": 36,
+   "aims": [
+    "Freeze the income tax scale, pensions and most social benefits in 2027, and end automatic indexing of pensions to inflation",
+    "Replace the 10% tax allowance on pensions with a flat 2,000 euro allowance per retiree, or remove it",
+    "Add a wealth tax charge on homes rated F or G for energy use, to push owners to renovate"
+   ],
+   "refs": [
+    5,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Horizons",
+   "short": "HOR",
+   "role": "government",
+   "position": "Centre-right",
+   "seats": 34,
+   "aims": [
+    "Cut 250,000 civil-service posts and limit unemployment benefit to 12 months",
+    "Retirement age of 65 with 45 years of contributions, plus some capitalisation",
+    "Halve the number of residence permits and end the 35-hour week",
+    "Cut production taxes by 50 billion euros and build 8 more nuclear reactors"
+   ],
+   "refs": [
+    5,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "National Rally",
+   "short": "RN",
+   "role": "opposition",
+   "position": "Far-right",
+   "seats": 123,
+   "aims": [
+    "Cut legal immigration sharply and control illegal immigration more strictly",
+    "Lower VAT on energy and basic goods, and tax cuts for people under 30",
+    "Give French law primacy over EU law and reform the EU from within; it dropped the idea of leaving the EU in 2019",
+    "Use referendums on immigration and constitutional change"
+   ],
+   "refs": [
+    5,
+    13
+   ]
+  },
+  {
+   "name": "La France Insoumise",
+   "short": "LFI",
+   "role": "opposition",
+   "position": "Left-wing to far-left",
+   "seats": 71,
+   "aims": [
+    "Raise the minimum wage to 1,700 euros net at once and restore the wealth tax with a climate part",
+    "Restore retirement at 60 with full rate, in the end",
+    "Freeze the share of public debt held by the European Central Bank",
+    "Create a compulsory paid ecological citizen service for under-25s"
+   ],
+   "refs": [
+    5,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Socialist Party",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 69,
+   "aims": [
+    "Repeal the 2023 pension reform and return the legal retirement age to 62",
+    "Raise the minimum wage to 1,690 euros net and tax wealth over 100 million euros at 2% (Zucman tax)",
+    "Give a residence permit to foreigners with a work contract of 6 months or more"
+   ],
+   "refs": [
+    5,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "The Republicans",
+   "short": "LR",
+   "role": "opposition",
+   "position": "Centre-right to right-wing",
+   "seats": 49,
+   "aims": [
+    "Save 197 billion euros in five years and bring the deficit under 3% of GDP in 2031",
+    "Not replace 400,000 retiring public employees",
+    "Let France set aside European law more widely"
+   ],
+   "refs": [
+    5,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "The Ecologists",
+   "short": "LÉ",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 38,
+   "aims": [
+    "Phase out synthetic pesticides and nitrogen fertilisers by 2050, with a farm transition fund",
+    "Ban ultra-processed food in school canteens and PFAS in everyday products",
+    "Campaign for Jean-Luc Mélenchon in 2027 under a coalition agreement with La France insoumise instead of running a candidate"
+   ],
+   "refs": [
+    5,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "name": "LIOT",
+   "short": "LIOT",
+   "role": "opposition",
+   "position": null,
+   "seats": 22,
+   "aims": [],
+   "refs": [
+    5
+   ]
+  },
+  {
+   "name": "UDR",
+   "short": "UDR",
+   "role": "opposition",
+   "position": null,
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    5,
+    24
+   ]
+  },
+  {
+   "name": "French Communist Party",
+   "short": "PCF",
+   "role": "opposition",
+   "position": "Left-wing",
+   "seats": 17,
+   "aims": [
+    "Turn the European Central Bank towards jobs and public services",
+    "Higher taxes on wealth, capital gains and financial income",
+    "Support for same-sex marriage and equal rights"
+   ],
+   "refs": [
+    5,
+    25
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in France",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392635700",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next French legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390000950",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "2027 French presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392577855",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (France)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391934322",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Renaissance (French political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391909797",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Gabriel Attal propose 100 000 fonctionnaires en moins et l'impunité zéro pour les ministres dépensiers",
+   "url": "https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/",
+   "date": "2026-07-03",
+   "publisher": "Acteurs Publics"
+  },
+  {
+   "title": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+   "date": "2026-12-16",
+   "publisher": "Toute l'Europe"
+  },
+  {
+   "title": "Democratic Movement (France)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389316430",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Budget 2027 : dossier de presse du groupe Les Démocrates (Le pacte des générations)",
+   "url": "https://www.mouvementdemocrate.fr/system/files/documents/VBQDossier_de_presse_%C2%B7_Budget_2027_%C2%B7_Le_pacte_des_ge%CC%81ne%CC%81rations.pdf",
+   "date": "2026-10-20",
+   "publisher": "Mouvement démocrate"
+  },
+  {
+   "title": "Horizons (France)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032413",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles, fin des 35 heures, aides pour les familles : Edouard Philippe présente son projet",
+   "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+   "date": "2026-11-18",
+   "publisher": "Public Sénat"
+  },
+  {
+   "title": "National Rally",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392683467",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "La France Insoumise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389900094",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+   "date": "2026-11-06",
+   "publisher": "LCP - Assemblée nationale"
+  },
+  {
+   "title": "Socialist Party (France)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392403541",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Smic, retraites, immigration… le PS présente un projet de 144 pages pour préparer 2027",
+   "url": "https://lcp.fr/actualites/smic-retraites-immigration-le-ps-presente-un-projet-de-144-pages-pour-preparer-2027",
+   "date": "2026-04-22",
+   "publisher": "LCP - Assemblée nationale"
+  },
+  {
+   "title": "The Republicans (France)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392363024",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Présidentielle 2027 : Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+   "date": "2026-10-12",
+   "publisher": "Public Sénat"
+  },
+  {
+   "title": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+   "date": "2026-12-04",
+   "publisher": "Toute l'Europe"
+  },
+  {
+   "title": "The Ecologists",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390529369",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Présidentielle 2027 : que contient l'accord « historique » conclu entre les Écologistes et LFI ?",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
+   "date": "2026-12-01",
+   "publisher": "Public Sénat"
+  },
+  {
+   "title": "Présidentielle : Tondelier dévoile ses mesures pour la santé environnementale",
+   "url": "https://www.terre-net.fr/politique/article/899196/tondelier-devoile-ses-mesures-pour-la-sante-environnementale",
+   "date": null,
+   "publisher": "Terre-net"
+  },
+  {
+   "title": "2024 French legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386753450",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "French Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389984975",
+   "date": "2026-12-06"
+  }
+ ]
+}

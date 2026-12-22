@@ -1,0 +1,354 @@
+{
+ "id": "indonesia",
+ "name": "Indonesia",
+ "asOf": "2026-12-22",
+ "summary": "Indonesia is governed by President Prabowo Subianto with a very large coalition in parliament. In 2026 it saw student protests over fuel prices and government spending, a sharp stock market fall, and a change of vice president in December.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Prabowo Subianto",
+   "party": "Gerindra Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Andi Amran Sulaiman",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Prabowo won the 2024 election in the first round with 96.2 million votes, and the Advanced Indonesia Coalition that backs him holds 470 of 580 seats in the House of Representatives. Only the Indonesian Democratic Party of Struggle (PDI-P) stays outside the government camp. Vice President Gibran Rakabuming Raka said on 10 November that he would resign after controversies about his high-school diploma. On 11 December the People's Consultative Assembly elected Andi Amran Sulaiman as his successor. In November police arrested three senior generals, among them former police chief Listyo Sigit Prabowo, over alleged wiretapping of the president's phone.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The OECD expects growth of 5.4% in 2026. The year had strong shocks: the main stock index fell 11.57% in one day on 16 October, its worst fall since January 1998. The central bank governor Perry Warjiyo resigned in July, and on 16 December the bank raised its main rate to 6.25%. Prabowo replaced the finance minister in September. In July the United States put a 10% tariff on Indonesian goods. About 8% of people lived below the national poverty line in March 2026.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Violence continues in the Papua region: the West Papua National Liberation Army burned a plane and killed its American pilot in July, and gunmen abducted nine women in Mimika in August. In Aceh, soldiers opened fire in November while removing a flag linked to the Free Aceh Movement, which killed one person. Parliament approved an amendment to the Aceh Governance Law on 17 December. On 21 October Indonesia, Pakistan, Turkey and Qatar signed the Badr defence agreement.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Hundreds of students protested in June against a fuel price rise and against the way the government spends money on its Free Nutritious Meals programme. In November police detained 154 people after clashes in Yogyakarta, and the death of a student, Silva Nur Intania Putri, from bullying caused national outrage and local riots. A magnitude 7.7 earthquake on Flores killed 136 people in August. In November parliament passed a law that allows the state to seize assets without a criminal conviction.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next presidential and parliamentary elections take place together no later than 20 October 2029. Prabowo can run for a second term.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays above 5%: the OECD forecasts 5.4% in 2026, 5.3% in 2027 and 5.3% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the market shock of October and the higher interest rate fade. The main stock index fell 11.57% in one day, and the central bank has had an acting governor since July. The outcome depends on how investors and the new governor react.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not decided whether provincial and local councils are elected together with the national vote in 2029. A 2025 court ruling separated national and local elections, and the date for the local vote is unclear.",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10-20",
+   "text": "Latest date for the presidential election and legislative election; the winner is sworn in on this date",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10-20",
+  "what": "Presidential and legislative election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 580
+ },
+ "partiesNote": {
+  "text": "The Advanced Indonesia Coalition, led by Prabowo, holds 470 of 580 seats and controls the government. NasDem and the Prosperous Justice Party back it from outside the cabinet. The Indonesian Democratic Party of Struggle is the only large party in opposition. The United Development Party fell below the 4% threshold in 2024 and has no seats.",
+  "refs": [
+   2,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Golkar",
+   "short": "Golkar",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 102,
+   "aims": [
+    "Choose governors and mayors through regional parliaments instead of direct elections",
+    "Turn election alliances into permanent, binding coalitions in parliament and government",
+    "Use energy security and downstreaming (processing raw materials at home) to reach 8% economic growth"
+   ],
+   "refs": [
+    2,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Gerindra Party",
+   "short": "Gerindra",
+   "role": "government",
+   "position": "Nationalist, right-wing populist",
+   "seats": 86,
+   "aims": [
+    "Overhaul the political system with a democracy aligned with Indonesian culture and strong national leadership, rather than liberal democracy",
+    "Economic populism with more state involvement, no rising foreign debt and no privatisation of state-owned enterprises",
+    "Review laws that favour foreign entities, such as the Oil and Gas Law and the Investment Law"
+   ],
+   "refs": [
+    2,
+    9,
+    12
+   ]
+  },
+  {
+   "name": "National Awakening Party",
+   "short": "PKB",
+   "role": "government",
+   "position": "Centrist, Islam-based",
+   "seats": 68,
+   "aims": [
+    "Spread growth centres across Indonesia to even out development between Java and other islands",
+    "Build roads, airports, ports and railways, and make villages the base of development with measurable use of village funds",
+    "Put ecological justice first, with conservation and a path to net-zero emissions"
+   ],
+   "refs": [
+    2,
+    9,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "National Mandate Party",
+   "short": "PAN",
+   "role": "government",
+   "position": "Religion-based, moderate",
+   "seats": 48,
+   "aims": [
+    "Good and clean governance that protects all people",
+    "Social justice and a prosperous, independent Indonesia that is respected abroad"
+   ],
+   "refs": [
+    2,
+    9,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "PD",
+   "role": "government",
+   "position": "Centre to centre-right, nationalist",
+   "seats": 44,
+   "aims": [
+    "Support President Prabowo's Asta Cita agenda, including food, energy and water sovereignty",
+    "Build integrated infrastructure (roads, dams, industry) that gives all people access to the economy, education and health care"
+   ],
+   "refs": [
+    2,
+    9,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "NasDem Party",
+   "short": "NasDem",
+   "role": "support",
+   "position": "Centre-left, progressive",
+   "seats": 69,
+   "aims": [
+    "National independence, economic sovereignty and cultural dignity",
+    "A prosperous nation built on economic democracy and a law-based state that respects human rights and diversity"
+   ],
+   "refs": [
+    2,
+    9,
+    18
+   ]
+  },
+  {
+   "name": "Prosperous Justice Party",
+   "short": "PKS",
+   "role": "support",
+   "position": "Islamist, socially conservative",
+   "seats": 53,
+   "aims": [
+    "Oppose corruption, a stance for which the party is known",
+    "Reform the political system, bureaucracy, courts and military to strengthen democracy",
+    "Cut poverty and unemployment through a strategy of fairer incomes and growth"
+   ],
+   "refs": [
+    2,
+    9,
+    19
+   ]
+  },
+  {
+   "name": "Indonesian Democratic Party of Struggle",
+   "short": "PDI-P",
+   "role": "opposition",
+   "position": "Centre to centre-left, populist",
+   "seats": 110,
+   "aims": [
+    "A socially just and politically sovereign Indonesia that is economically self-sufficient",
+    "The Trisakti path: political sovereignty, economic self-reliance and cultural identity, set out at its 2015 congress"
+   ],
+   "refs": [
+    2,
+    9,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Indonesia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392642996",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "House of Representatives (Indonesia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392028513",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2024 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389207876",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Advanced Indonesia Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391210880",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Indonesia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391769208",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2029 Indonesian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391115514",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2024 Indonesian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391398197",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Golkar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392789381",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Rapimnas I Golkar 2025 Hasilkan 10 Pernyataan Politik, Ini Lengkapnya",
+   "url": "https://investortrust.id/national/89237/rapimnas-i-golkar-2025-hasilkan-10-pernyataan-politik-ini-lengkapnya",
+   "date": "2025-12-21",
+   "publisher": "InvestorTrust"
+  },
+  {
+   "title": "Gerindra Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390586974",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "National Awakening Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391897465",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Platform Perjuangan Politik PKB 2024-2029",
+   "url": "https://pkb.id/files/download/Platform%20Perjuangan%20Politik%20PKB.pdf",
+   "date": "2024-08",
+   "publisher": "National Awakening Party (PKB)"
+  },
+  {
+   "title": "National Mandate Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371616659",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "Democratic Party (Indonesia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976021",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sampaikan Pidato Politik, AHY Ingin Pembangunan Infrastruktur Berbasis Keadilan",
+   "url": "https://investortrust.id/national/57851/sampaikan-pidato-politik-ahy-ingin-pembangunan-infrastruktur-berbasis-keadilan",
+   "date": "2025-02-25",
+   "publisher": "InvestorTrust"
+  },
+  {
+   "title": "NasDem Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821555",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Prosperous Justice Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388984571",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Indonesian Democratic Party of Struggle",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968266",
+   "date": "2026-12-01"
+  }
+ ]
+}

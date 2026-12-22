@@ -1,0 +1,227 @@
+{
+ "id": "tanzania",
+ "name": "Tanzania",
+ "asOf": "2026-12-22",
+ "summary": "Tanzania is ruled by one party, Chama Cha Mapinduzi, and its president Samia Suluhu Hassan won a second term in October 2025 after the two main opposition parties were barred. Security forces killed hundreds of protesters, and rallies are banned in 2026.",
+ "system": "Dominant-party presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Samia Suluhu Hassan",
+   "party": "Chama Cha Mapinduzi"
+  },
+  {
+   "role": "Vice-President",
+   "name": "Deogratius Ndejembi",
+   "party": "Chama Cha Mapinduzi"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mwigulu Nchemba",
+   "party": "Chama Cha Mapinduzi"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Chama Cha Mapinduzi (CCM) has ruled since independence in 1961 and holds 398 of the 403 seats in the National Assembly. President Samia Suluhu Hassan won the election of 29 October 2025 after the two largest opposition parties, Chadema and ACT, were barred. Foreign observers called the campaign fraudulent. Protests began on election day, and the authorities used lethal force: hundreds of deaths are reported, and Chadema claims 1,000 to 2,000. In June 2026 the interior minister banned all political rallies. In August 2026 Vice-President Emmanuel Nchimbi resigned, and Deogratius Ndejembi replaced him.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The World Bank expects growth of 6.1% in 2026. Farming and mining carry much of the economy: about half of all workers are in agriculture, and gold is among the main exports. Almost nine in ten jobs are informal, so many people have no stable wage. In October 2026 the energy minister announced a new natural gas field at Mnazi Bay. A UN Development Programme report said that growth had helped only a few people: in 2015/16 57.1% of the population were in multidimensional poverty.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The state answers protest with force and arrests. Police arrested 130 people in July 2026, after heavy deployments stopped youth-led protests that asked for democratic reforms and justice for the deaths of 2025. In May 2026 the United States put sanctions on a senior police officer and cited human rights violations by the police.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "CCM keeps full control of government and parliament. The next general election is due by October 2030. The opposition is repressed and CCM holds 398 of 403 seats.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong: the World Bank forecasts 6.1% in 2026 and 6.4% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear if the government will allow open protest and let Chadema and ACT compete again. The rally ban and the arrests of 2026 point to continued control, but protesters still ask for reforms and justice for the deaths of 2025.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-10-29",
+   "text": "General election for president and National Assembly",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10-29",
+  "what": "General election (president and National Assembly)",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 403
+ },
+ "partiesNote": {
+  "text": "One party, CCM, holds 398 of the 403 seats. The two largest opposition parties, Chadema and ACT, were barred from the 2025 election. Chadema has no seats; ACT is credited with 2, although it was barred.",
+  "refs": [
+   3,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Chama Cha Mapinduzi",
+   "short": "CCM",
+   "role": "government",
+   "position": "Dominant party; Tanzanian nationalism",
+   "seats": 398,
+   "aims": [
+    "Raise productivity so that the country earns more revenue",
+    "Open and widen local and international markets for Tanzanian products"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Alliance for Change and Transparency",
+   "short": "ACT",
+   "role": "opposition",
+   "position": "Left-wing; democratic socialism",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    1,
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Chama cha Ukombozi wa Umma",
+   "short": "CHAUMMA",
+   "role": "opposition",
+   "position": null,
+   "seats": 2,
+   "aims": [
+    "More happiness, less unemployment and a stronger economy",
+    "Even conditions for opposition parties in elections: its leader says that this decides whether it takes part"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Chadema",
+   "short": "Chadema",
+   "role": "outside",
+   "position": "Centre-right",
+   "seats": 0,
+   "aims": [
+    "Regional autonomy for self-governing states in Tanzania, a federal system"
+   ],
+   "refs": [
+    4,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tanzania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391144175",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Tanzania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390086987",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "National Assembly (Tanzania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747206",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Tanzanian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387444538",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Economy of Tanzania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379657463",
+   "date": "2026-10-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Tanzania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382718691",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Chadema",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391088795",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Chama Cha Mapinduzi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391509833",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Alliance for Change and Transparency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017922",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Chama cha Ukombozi wa Umma",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389018817",
+   "date": "2026-12-01"
+  }
+ ]
+}

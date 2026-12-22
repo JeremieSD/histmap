@@ -1,0 +1,306 @@
+{
+ "id": "latvia",
+ "name": "Latvia",
+ "asOf": "2026-12-22",
+ "summary": "Latvia has a new two-party government of the United List and the National Alliance, which holds 51 of 100 seats after the election of October 2026. Drones have crashed or been shot down over Latvia several times this year, and a presidential election is due in 2027.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Andris Kulbergs",
+   "party": "United List"
+  },
+  {
+   "role": "President",
+   "name": "Edgars Rinkēvičs",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Prime Minister Evika Siliņa resigned on 14 May 2026 after the Progressives withdrew their support, and the Saeima confirmed Andris Kulbergs of the United List on 28 May. In the election of 3 October the United List won a plurality of 41 of the 100 seats. It governs with the National Alliance, which has 10 seats, so the government has 51 seats in all. The opposition is split among Latvia First, the Sovereign Power–Alliance of Young Latvians group, the Progressives and New Unity.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth recovered to 2.2% in 2025 after 0.5% in 2024, and the OECD expects 3.0% in 2026. Consumer prices rose by 3.7% in 2025 and unemployment was 6.6%. Latvia is a small, open economy that has used the euro since 2014. Transit services, timber, food and machinery are among its main sectors.",
+   "refs": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Drones came into Latvia several times in 2026. A suspected Ukrainian drone crashed in Krāslava in March, and a drone from Russia crashed in Rēzekne in May. Defence Minister Andris Sprūds resigned after that incident. NATO fighter jets shot down a drone over Latvian airspace on 8 June and another on 14 August; the Latvian Army blamed Russian interference both times.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Latvia has held a two-year non-permanent seat on the UN Security Council since 2 January 2026. In March it boycotted the opening ceremony of the Winter Paralympics because Russian athletes could compete under the Russian flag. The United List, the largest governing party, supports a stronger NATO presence in the region and is generally pro-Ukraine.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Saeima is due to elect a president around May 2027, four years after it chose Edgars Rinkēvičs. The date is the latest due date.",
+   "refs": [
+    7,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing: the OECD forecasts growth of 3.0% in 2026, 2.1% in 2027 and 2.3% in 2028.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More drones cross into Latvian airspace. Several did so in 2026, and NATO jets shot two of them down.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How long the new coalition lasts is undecided. It holds 51 of 100 seats, a narrow majority, and the previous government fell in May when a partner withdrew.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-05",
+   "text": "Latest date for the presidential election by the Saeima",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2030-10-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-05",
+  "what": "Presidential election by the Saeima",
+  "by": true
+ },
+ "chamber": {
+  "name": "Saeima",
+  "seats": 100
+ },
+ "partiesNote": {
+  "text": "The United List is an alliance of the Latvian Green Party, the Latvian Association of Regions and the Liepāja Party. The seats of Sovereign Power are those of its group with the Alliance of Young Latvians. The Latvian Russian Union is also part of that group. New Unity is an alliance that includes Unity.",
+  "refs": [
+   2,
+   6,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "United List",
+   "short": "AS",
+   "role": "government",
+   "position": "Conservative, regionalist, green conservative",
+   "seats": 41,
+   "aims": [
+    "National security, a stronger NATO presence in the region and a bigger defence industry",
+    "A green economy based on local renewable energy",
+    "Rural development and a fairer balance between regions, with more accountability to municipalities",
+    "Make referendums easier to start"
+   ],
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "name": "National Alliance",
+   "short": "NA",
+   "role": "government",
+   "position": "National conservative, economically liberal",
+   "seats": 10,
+   "aims": [
+    "Free-market policy and tax cuts, with measures to cut emigration and bring Latvian emigrants home",
+    "Make demographic policy a government priority; in 2016 it asked for a Minister for Demography",
+    "Keep EU membership but oppose European federalism, and defend national control of immigration"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Latvia First",
+   "short": "LPV",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 17,
+   "aims": [
+    "Put Latvia's national interests first while staying in NATO and the EU",
+    "Lower taxes, less regulation and investment in technology and infrastructure",
+    "Stricter border controls and more spending on defence and internal security",
+    "Traditional family values and measures against population decline"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Sovereign Power",
+   "short": "SV/AJ",
+   "role": "opposition",
+   "position": "Christian right, Russian minority politics",
+   "seats": 15,
+   "aims": [
+    "Latvian protectionism, a popularly elected president and less bureaucracy (stated by its ally, the Alliance of Young Latvians)",
+    "Citizenship for all remaining non-citizens and Russian as a co-official language in some municipalities (aims of the Latvian Russian Union, in the same group)"
+   ],
+   "refs": [
+    2,
+    10,
+    12,
+    15
+   ]
+  },
+  {
+   "name": "The Progressives",
+   "short": "PRO",
+   "role": "opposition",
+   "position": "Social democratic, green",
+   "seats": 10,
+   "aims": [
+    "Support for NATO and a common EU army",
+    "State funding for Latvian-language education and free Latvian courses for returning migrants, with minority languages kept in schools",
+    "Dual citizenship for the Latvian diaspora",
+    "A two-state solution for Israel and Palestine, based on the 1967 borders"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "New Unity",
+   "short": "JV",
+   "role": "opposition",
+   "position": "Centre-right, liberal conservative",
+   "seats": 7,
+   "aims": [
+    "A market-driven economy aimed at stable growth",
+    "Greater EU and NATO integration",
+    "Minorities should learn the Latvian language and culture but may keep their own, with no forced assimilation",
+    "Abortion on request up to 12 weeks"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Latvia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390924722",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Saeima",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388743171",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Economy of Latvia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388159048",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "United List",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391093310",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Latvian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392029362",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2023 Latvian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387376877",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Sovereign Power (Latvia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392658674",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "New Unity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392659394",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Latvian Russian Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389945213",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "National Alliance (Latvia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391512315",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Latvia First",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032069",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance of Young Latvians",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389291422",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "The Progressives (Latvia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391954947",
+   "date": "2026-12-17"
+  }
+ ]
+}

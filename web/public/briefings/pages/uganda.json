@@ -1,0 +1,248 @@
+{
+ "id": "uganda",
+ "name": "Uganda",
+ "asOf": "2026-12-22",
+ "summary": "President Yoweri Museveni won a seventh term in a disputed election in January 2026 and was inaugurated in May. Since then opposition figures have been arrested, two media groups were shut down, and the next election is due in 2031.",
+ "system": "Presidential republic, dominant-party system",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Yoweri Museveni",
+   "party": "National Resistance Movement"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Robinah Nabbanja",
+   "party": "National Resistance Movement"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Museveni has ruled since 1986. The election of 15 January 2026 gave him 71.65% of the vote and his party, the National Resistance Movement (NRM), 359 of 529 seats. The US Senate called the vote a \"hollow exercise\", and Human Rights Watch said it was marred by abuses. The government shut down the internet and held thousands of opposition supporters, and no full tally was published. Opposition leader Bobi Wine left the country in March. In June, army chief Muhoozi Kainerugaba ordered the closure of the Daily Monitor and NTV Uganda, and the opposition politician Erias Lukwago was arrested. In December the opposition leader Mugisha Muntu was arrested for \"subversive activities\".",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Uganda is a low-income country. Services now make up the largest share of output and agriculture a smaller share. Large oil reserves have been found in the west, and in July farmers filed a case in the United Kingdom against the East African Crude Oil Pipeline project. In July 2026 at least 16 people died of hunger in Karamoja after a long drought. Uber closed its service in September.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Uganda has taken a role in regional conflicts. In November 2026 it announced that its forces would leave Lubero in eastern Congo, and in August it approved sending soldiers to the stabilisation force in Gaza. In August 2025 it agreed to take asylum seekers deported from the United States, and critics compare this to human trafficking. In May 2026 Museveni signed a law that forbids foreign interference in the country. An Ebola outbreak with 20 cases and two deaths ended in August.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The NRM keeps firm control. It holds 359 of 529 seats, the opposition is split among several parties, and the next general election is due in January 2031.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Pressure on opponents and the press continues. Opposition figures were arrested in June and December 2026, a former deputy army commander in November, and two media groups were closed in June.",
+   "refs": [
+    1,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth speeds up: the World Bank forecasts 6.8% in 2026 and 8.5% in 2027.",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-01-15",
+   "text": "General election for president and Parliament; the legal latest date is May 2031",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-01-15",
+  "what": "General election (president and Parliament)",
+  "by": false
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 529
+ },
+ "partiesNote": {
+  "text": "Parliament also has 63 independents, 20 ex officio members and 10 military representatives. Reports differ on the seat counts of some opposition parties; the figures here are the newest.",
+  "refs": [
+   2,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Resistance Movement",
+   "short": "NRM",
+   "role": "government",
+   "position": "National conservative, economically liberal",
+   "seats": 359,
+   "aims": [
+    "Set up cancer treatment units in all 18 regions of Uganda, under its 2026-2031 manifesto"
+   ],
+   "refs": [
+    2,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "National Unity Platform",
+   "short": "NUP",
+   "role": "opposition",
+   "position": "Progressive, social democratic",
+   "seats": 48,
+   "aims": [
+    "Provide affordable cooking alternatives before restricting charcoal use",
+    "Support tree planting and community-led environmental conservation"
+   ],
+   "refs": [
+    1,
+    2,
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Uganda People's Congress",
+   "short": "UPC",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Forum for Democratic Change",
+   "short": "FDC",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "DP",
+   "role": "opposition",
+   "position": "Christian democratic",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391831117",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Parliament of Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391849656",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 Ugandan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389938525",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391988095",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Economy of Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382466261",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Uganda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384087416",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Unity Platform",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030014",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Forum for Democratic Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391101418",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Resistance Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392516386",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Government Promises Cancer Treatment Units in All Regions",
+   "url": "https://nilepost.co.ug/nrm%20manifesto/382700/government-promises-cancer-treatment-units-in-all-regions",
+   "date": "2026-10-29",
+   "publisher": "Nile Post"
+  },
+  {
+   "title": "NUP Proposes Tree Planting as Alternative to Charcoal Ban",
+   "url": "https://nilepost.co.ug/nup/380374/nup-proposes-tree-planting-as-alternative-to-charcoal-ban",
+   "date": "2026-10-21",
+   "publisher": "Nile Post"
+  },
+  {
+   "title": "Uganda People's Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390593178",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Democratic Party (Uganda)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389539912",
+   "date": "2026-12-04"
+  }
+ ]
+}

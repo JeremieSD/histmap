@@ -1,0 +1,172 @@
+{
+ "id": "monaco",
+ "name": "Monaco",
+ "asOf": "2026-12-22",
+ "summary": "Monaco is a small monarchy ruled by Prince Albert II, with a government led by a Minister of State. One list, the Monegasque National Union, holds all 24 seats in parliament. The next election is due by February 2028.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prince (head of state)",
+   "name": "Albert II",
+   "party": null
+  },
+  {
+   "role": "Minister of State (head of government)",
+   "name": "Christophe Mirmand",
+   "party": null
+  },
+  {
+   "role": "President of the National Council",
+   "name": "Thomas Brezzo",
+   "party": "Priorité Monaco"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Prince is head of state and shares his power of veto with the National Council, a parliament of 24 members. The Minister of State leads the government and is not elected; Freedom House deducted points for this. Christophe Mirmand has held that office since July 2025. In the election of February 2023 the Monegasque National Union won all 24 seats. It is a joint list of three parties. The only other list, New Ideas for Monaco, won none. Parties other than this list play almost no part in the council now.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Monaco is among the richest places in the world, with output per person of 312,317 US dollars in 2025. Its economy rests on tourism and banking. The state has no income tax and low business taxes, and it attracts wealthy residents and foreign companies. It also uses the euro and has a customs union with France. Over 48,000 workers commute each day from France and Italy. Growth was 1.7% in 2025.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Monaco is the most densely populated country in the world and one of the most expensive places to buy property. Pope Leo XIV made a one-day visit on 28 March 2026. On 29 June 2026 an explosion in a residential building injured three people, among them the Ukrainian businessman Vadym Iermolaiev.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Monegasque National Union stays in control of the National Council until the next election. It holds all 24 seats, and the election is due by February 2028.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays tied to tourism and banking. Growth was 1.7% in 2025, much lower than the 8.8% of 2024.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided whether any opposition list wins seats in 2028. The voting system has often given one list far more seats than votes, and in 2023 the opposition won none.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-02",
+   "text": "Latest date for the next election of the National Council",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-02",
+  "what": "National Council election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Council",
+  "seats": 24
+ },
+ "partiesNote": {
+  "text": "Monaco has no party in opposition inside the National Council. The Monegasque National Union is a joint list of three parties: Priorité Monaco has 13 seats, Horizon Monaco 8 and Union Monégasque 3. The Minister of State, who leads the government, is not elected.",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Monegasque National Union",
+   "short": "UNM",
+   "role": "government",
+   "position": "Conservative, liberal, monarchist, Eurosceptic",
+   "seats": 24,
+   "aims": [
+    "Create a state housing agency (Agence Domaniale) with one entry point for all housing requests and more choice for Monegasques",
+    "Plan about 100 new state homes a year over ten years so that no housing shortage returns",
+    "Set up MC Jobs, a body that follows each Monegasque from studies through the whole career and secures priority for nationals in jobs",
+    "Make the fight against addiction a national cause, with a dedicated centre"
+   ],
+   "refs": [
+    1,
+    2,
+    8,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Monaco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392753212",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Council (Monaco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745035",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Monegasque general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382308602",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Economy of Monaco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389513066",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Monaco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379308323",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Monegasque National Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389105527",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Le programme de la liste entière de l'Union (mandature 2023-2028)",
+   "url": "https://www.lunionmc.org/wp-content/uploads/2023/01/programme-de-l-Union.pdf",
+   "date": "2023-01",
+   "publisher": "Union Nationale Monégasque"
+  }
+ ]
+}

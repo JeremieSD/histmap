@@ -1,0 +1,133 @@
+{
+ "id": "burkina-faso",
+ "name": "Burkina Faso",
+ "asOf": "2026-12-22",
+ "summary": "Burkina Faso is ruled by a military junta under Captain Ibrahim Traoré. In 2026 the junta dissolved all political parties and many civic groups, and the jihadist group JNIM keeps attacking soldiers and civilians. No election is planned.",
+ "system": "Military junta",
+ "leaders": [
+  {
+   "role": "Interim President",
+   "name": "Ibrahim Traoré",
+   "party": null
+  },
+  {
+   "role": "Interim Prime Minister",
+   "name": "Jean Emmanuel Ouédraogo",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Military officers have governed since the coup of January 2022. After an internal coup ousted Paul-Henri Sandaogo Damiba later that year, Ibrahim Traoré became transitional president. In January 2026 the government dissolved all political parties, repealed the laws on them and moved their assets to the state. It dissolved 118 associations in April and 205 more in May. The authorities said they foiled a coup plot on 5 January, and Togo handed Damiba over to face charges of plotting a coup. In October parliament, a transitional body, unanimously restored the death penalty for terrorism, espionage and treason.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The jihadist group JNIM carries out frequent attacks. In April it attacked a base at Bagmoussa and killed 28 soldiers and militiamen. In January it killed eleven police officers at Balga, and in March it killed 12 people at Dourtenga. Jihadist violence has killed thousands and displaced more than two million people. In April the government set up a military reserve and aims to train 100,000 reservists by the end of 2026.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Most people live from subsistence farming, and the economy relies on agriculture and services, with gold as a main resource. The World Bank puts growth at 5.3% in 2025 and expects 4.9% in 2026. Prices fell by 0.6% in 2025. The security situation and rainfall affect harvests and incomes.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The government banned United States nationals from the country on 1 January 2026 and banned TV5Monde broadcasts in May, accusing the channel of disinformation. On 26 June it broke off diplomatic relations with France.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The junta stays in power. No election is scheduled, and all political parties are dissolved.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Jihadist attacks continue, as the steady pace of JNIM attacks from January to April 2026 shows. The government is also building a military reserve of 100,000 people.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the junta faces a challenge from inside the army is undecided. Burkina Faso has had 11 successful coups, and the government announced a foiled plot in January 2026.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "No political parties exist. The military government dissolved all of them on 29 January 2026, repealed the laws that governed them and transferred their assets to the state. Among them was the Congress for Democracy and Progress, which ruled from 1996 until 2014. The parliament elected in 2020 was dissolved in the 2022 coup, and a transitional assembly set up by the military sits in its place.",
+  "refs": [
+   2,
+   7,
+   8
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392059508",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382356013",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Politics of Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369195746",
+   "date": "2026-08-13"
+  },
+  {
+   "title": "Economy of Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387238053",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Burkina Faso)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746758",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Congress for Democracy and Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388975465",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "id": "iceland",
+ "name": "Iceland",
+ "asOf": "2026-12-22",
+ "summary": "Iceland has a three-party centre-left and liberal government under Prime Minister Kristrún Frostadóttir. In August 2026 voters rejected a motion to restart EU accession talks, and the next parliamentary election is due by December 2028.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Kristrún Frostadóttir",
+   "party": "Social Democratic Alliance"
+  },
+  {
+   "role": "President",
+   "name": "Halla Tómasdóttir",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Kristrún Frostadóttir has led a coalition of the Social Democratic Alliance, Viðreisn and the People's Party since December 2024. The three parties hold 34 of the 63 seats, and two more members support them on confidence and budget votes. The Independence Party, long the leading party, is now in opposition. On 29 August 2026 a referendum on restarting talks to join the EU ended with 52.8% of voters against. Municipal elections took place on 16 May.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Iceland is a rich country: output per person was about $98,000 in 2025. The economy rests on tourism, fish, aluminium and renewable energy. It shrank by 0.9% in 2024 and grew by 1.1% in 2025. Consumer prices rose by 4.1% in 2025, while unemployment stayed low at 3.6%. Iceland keeps its own currency, the króna.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In February 2026 Europol announced that it had dismantled a network that smuggled cocaine into Iceland, with 24 arrests. In April 2026 the People's Party lost its deputy leader, Guðmundur Ingi Kristinsson, who left the party. The Progressive Party chose a new chair, Lilja Dögg Alfreðsdóttir, in February.",
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In March 2026 Iceland and the Netherlands said they would join South Africa's side in the genocide case against Israel at the International Court of Justice. In September Iceland put sanctions on products from Israeli settlements in the West Bank.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Iceland elects a president in June 2028 and a new parliament by 2 December 2028. The coalition faces voters in both.",
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth picks up: the OECD forecasts 1.4% in 2026, 1.7% in 2027 and 2.8% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The EU question is not settled. Voters rejected restarting accession talks in 2026, but Viðreisn supports joining and the Social Democratic Alliance is pro-European. Whether it returns depends on public opinion and on the next election.",
+   "refs": [
+    2,
+    4,
+    12
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-06",
+   "text": "Presidential election",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "date": "2028-12-02",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    10,
+    11
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-12-02",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Althing",
+  "seats": 63
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Social Democratic Alliance",
+   "short": "S",
+   "role": "government",
+   "position": "Centre-left",
+   "seats": 15,
+   "aims": [
+    "Seek full EU membership after a referendum, and adopt the euro in place of the króna",
+    "Recall a share of fishing quotas every year and put time-limited licences out to tender, so the public gets a full fee for the resource",
+    "Raise social insurance payments every year in line with real wage growth"
+   ],
+   "refs": [
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Viðreisn",
+   "short": "C",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 10,
+   "aims": [
+    "Icelandic membership of the EU",
+    "Peg the króna to another currency, such as the euro, through a currency board, to lower interest rates",
+    "Reform farm subsidies and protective excise taxes on foreign produce",
+    "A publicly financed welfare state, with a smaller patient share of healthcare costs"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "People's Party",
+   "short": "F",
+   "role": "government",
+   "position": "Populist, centre-left",
+   "seats": 9,
+   "aims": [
+    "A tax-free minimum subsistence level of ISK 350,000",
+    "Raise the free income limit for old-age pensions from ISK 25,000 to ISK 100,000",
+    "Bring back the bank tax",
+    "Create incentives to build new housing"
+   ],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Independence Party",
+   "short": "D",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 14,
+   "aims": [
+    "Cut the number of state agencies from 160 to 100 and sell state assets to pay down debt (2024 priorities)",
+    "Abolish stamp duty on home purchases by individuals and halve inheritance tax",
+    "Give a yearly tax credit of 150,000 króna for each child under three",
+    "Add 200 police officers and keep control of the borders"
+   ],
+   "refs": [
+    3,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Centre Party",
+   "short": "M",
+   "role": "opposition",
+   "position": "Right-wing, populist, agrarian",
+   "seats": 8,
+   "aims": [
+    "Oppose Iceland's accession to the EU",
+    "Keep Landsbankinn in state hands, take back the state's stake in Arion Bank and give a third of its shares to Icelanders",
+    "Scrap indexation on debts",
+    "Send asylum seekers to countries outside Europe while their cases are processed (a call from 2021)"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Progressive Party",
+   "short": "B",
+   "role": "opposition",
+   "position": "Centre to centre-right, agrarian",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392675192",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388239301",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Althing",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389710169",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Social Democratic Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373311545",
+   "date": "2026-09-05"
+  },
+  {
+   "title": "Economy of Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384920593",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Party (Iceland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379576517",
+   "date": "2026-10-10"
+  },
+  {
+   "title": "Progressive Party (Iceland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386227017",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Icelandic parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389546416",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Viðreisn",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376303100",
+   "date": "2026-09-23"
+  },
+  {
+   "title": "Stefna Samfylkingarinnar 2025 (policy platform of the Social Democratic Alliance)",
+   "url": "https://samfylkingin.cdn.prismic.io/samfylkingin/aBIwNvIqRLdaBwWU_Stefna_Samfylkingin_2025.pdf",
+   "date": "2025-04",
+   "publisher": "Samfylkingin (Social Democratic Alliance)"
+  },
+  {
+   "title": "Independence Party (Iceland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381561479",
+   "date": "2026-10-23"
+  },
+  {
+   "title": "Kosningaáherslur Sjálfstæðisflokksins 2024 (election priorities)",
+   "url": "https://xd.is/kosningaaherslur/",
+   "date": "2024",
+   "publisher": "Sjálfstæðisflokkurinn (Independence Party)"
+  },
+  {
+   "title": "Centre Party (Iceland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379710327",
+   "date": "2026-10-11"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "mexico",
+ "name": "Mexico",
+ "asOf": "2026-12-22",
+ "summary": "President Claudia Sheinbaum and her Morena-led coalition hold a two-thirds majority in both houses and have changed the constitution 27 times. A US tariff, organised crime with US charges against officials, and a scandal at the electoral institute mark 2026; midterm elections come in June 2027.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Claudia Sheinbaum",
+   "party": "Morena"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Claudia Sheinbaum won in 2024 by over 33 points. Her coalition, led by Morena with the Green and Labor parties, won about 73% of the Chamber of Deputies and later a supermajority in the Senate. By September 2026 Congress had approved 27 constitutional reforms in her term, including the election of judges and the end of seven autonomous bodies. The coalition showed cracks: on 11 March 2026 her electoral reform failed, 259 votes to 234, after most Labor and Green deputies voted against it. In October the president of the electoral institute, Guadalupe Taddei, resigned over claims, which she denied, that it favoured some suppliers.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Organised crime remains a main problem. On 29 April 2026 the US Justice Department charged Sinaloa governor Rubén Rocha Moya and nine other Mexican officials with conspiring with the Sinaloa Cartel, and in June a newspaper reported that it was also investigating the governors of Sonora and Tamaulipas. Mexican forces arrested several cartel leaders in 2026, some together with the US drug agency DEA, and in December federal police arrested 13 officials in a corruption inquiry. On 20–21 November the arrest of the cartel leader known as \"El Chapo Isidro\" left four soldiers and seven suspected gunmen dead.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mexico has the 13th largest economy by purchasing power, with strong trade ties to the United States and Canada under the USMCA. Growth was 0.9% in 2025 and the OECD expects 2% a year until 2028. In July 2026 the United States put a 10% tariff on Mexico, citing alleged forced labour in supply chains. Informal work and deep inequality remain: 38.5 million people lived in poverty in 2024.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Trump administration and Mexico have clashed over several matters. In May the US ordered an investigation of all 53 Mexican consulates in the United States, accusing former president López Obrador of using them to monitor political activity. In August it revoked the US visa of his son, who called the move political. In May Sheinbaum said Mexico would host the Iran team at the World Cup, after the United States refused to. At home the government is in a feud with the media: in May she urged a boycott of TV Azteca, and in August the government published a list of outlets it says spread disinformation.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "All 500 deputies are elected on 6 June 2027, together with state elections. The governing coalition holds 366 seats against 134 for the opposition, but its parties no longer vote together on every reform.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low. The OECD forecasts 2% a year in 2026, 2027 and 2028, after 0.9% in 2025.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "More US cases against Mexican officials follow, as the Justice Department investigates governors and other officials and some indicted officials are already in custody.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the electoral institute can run the 2027 vote without doubts is open. Its president resigned in October 2026 over contracting allegations, and councilor Blanca Cruz García became provisional president.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06-06",
+   "text": "Election of all 500 members of the Chamber of Deputies, with state elections",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "date": "2028",
+   "text": "Next judicial election, postponed from its earlier date by Congress in 2026",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "date": "2030-06",
+   "text": "Presidential election, for the end of Sheinbaum's six-year term",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-06-06",
+  "what": "Legislative election (Chamber of Deputies)",
+  "by": false
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 500
+ },
+ "partiesNote": {
+  "text": "The governing coalition of Morena, the Green and Labor parties holds 366 of 500 seats. The Green and Labor parties voted against the president's electoral reform in March 2026. The PAN ended its alliance with the PRI in October 2025, and in 2026 the electoral institute approved two new parties, Construyendo Sociedades de Paz and Somos México.",
+  "refs": [
+   2,
+   4,
+   7
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Regeneration Movement",
+   "short": "Morena",
+   "role": "government",
+   "position": "Centre-left to left-wing",
+   "seats": 254,
+   "aims": [
+    "Oppose neoliberal economic policy and expand social welfare programmes",
+    "More public investment in infrastructure",
+    "State control of strategic industries such as energy, oil and electricity"
+   ],
+   "refs": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Ecologist Green Party of Mexico",
+   "short": "PVEM",
+   "role": "government",
+   "position": "Green, conservative",
+   "seats": 62,
+   "aims": [
+    "Ban all hunting of wild animals and punish wildlife traffickers with severe laws",
+    "Require foreign companies in Mexico to meet the environmental rules of their home countries",
+    "Publish correct and timely data on air pollution in cities and industrial zones",
+    "In its 2018 manifesto: remote work, special economic zones and a semi-presidential system of government"
+   ],
+   "refs": [
+    7,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Labor Party",
+   "short": "PT",
+   "role": "government",
+   "position": "Socialist",
+   "seats": 49,
+   "aims": [
+    "Keep the policies of the 4T, the governing movement",
+    "A socialist market economy as an alternative to neoliberalism",
+    "Elect ministers by popular vote",
+    "Formal recognition of the State of Palestine"
+   ],
+   "refs": [
+    7,
+    12
+   ]
+  },
+  {
+   "name": "National Action Party",
+   "short": "PAN",
+   "role": "opposition",
+   "position": "Right-wing, conservative",
+   "seats": 69,
+   "aims": [
+    "Free enterprise, small government and privatisation",
+    "Support free trade agreements"
+   ],
+   "refs": [
+    4,
+    7,
+    13
+   ]
+  },
+  {
+   "name": "Institutional Revolutionary Party",
+   "short": "PRI",
+   "role": "opposition",
+   "position": "Catch-all",
+   "seats": 36,
+   "aims": [
+    "Call for a united opposition front, which the PAN and Citizens' Movement rejected"
+   ],
+   "refs": [
+    4,
+    7,
+    14
+   ]
+  },
+  {
+   "name": "Citizens' Movement",
+   "short": "MC",
+   "role": "opposition",
+   "position": "Centre-left, calls itself social democratic",
+   "seats": 29,
+   "aims": [
+    "A platform that includes demilitarisation and drug regulation"
+   ],
+   "refs": [
+    4,
+    7,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mexico",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392620974",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Mexico",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391842310",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2024 Mexican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390030703",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "2027 Mexican legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389584230",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Economy of Mexico",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391880332",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Chamber of Deputies (Mexico)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388742429",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Morena (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392194086",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ecologist Green Party of Mexico",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390556430",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Programa de Acción del Partido Verde Ecologista de México",
+   "url": "https://www.partidoverde.org.mx/images/2023/PROGRAMA_DE_ACCION_PVEM.pdf",
+   "date": "2023-04",
+   "publisher": "Ecologist Green Party of Mexico"
+  },
+  {
+   "title": "Labor Party (Mexico)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392788217",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Action Party (Mexico)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391809519",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Institutional Revolutionary Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390541284",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Citizens' Movement (Mexico)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392341064",
+   "date": "2026-12-19"
+  }
+ ]
+}

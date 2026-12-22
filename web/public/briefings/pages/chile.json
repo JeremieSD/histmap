@@ -1,0 +1,356 @@
+{
+ "id": "chile",
+ "name": "Chile",
+ "asOf": "2026-12-22",
+ "summary": "José Antonio Kast, a conservative president, took office in March 2026 after a landslide win. His camp has no majority of its own in the Chamber, and the OECD expects the economy to shrink in 2026.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "José Antonio Kast",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Kast beat the Communist Party's Jeannette Jara in the runoff of 14 December 2025 with 58% of the vote, and took office on 11 March 2026. He founded the Republican Party in 2019 and left it to govern as an independent. His government has 67 of the 155 seats in the Chamber of Deputies, with the National Libertarian Party adding 8, and the opposition has 65. The People's Party holds 15 seats and sits as an independent bloc. In the Senate the left and the right each have 25 of the 50 seats.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The OECD expects the economy to shrink by 0.6% in 2026 after growth of 2.6% in 2025. Unemployment was 9% and inflation 4.2% in 2025. Copper makes up about 60% of exports. Kast suspended 43 environmental regulations on 17 March. In July the United States put a 12.5% tariff on Chile. In November Chile signed an economic partnership agreement with the Philippines.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Wildfires in January left at least 18 people dead and more than 50,000 displaced in the Biobío and Ñuble regions. In December a court sentenced seven former firefighters and forestry officials for the fires of 2024. On 18 December a chemical spill from the Los Bronces mine reached a tributary of the Mapocho River, and the authority suspended the mine for 10 days.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy weakens before it recovers. The OECD forecasts a fall of 0.6% in 2026, then growth of 2.3% in 2027 and 2.9% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next presidential and parliamentary elections are due by November 2029. Kast's term runs from 2026 to 2030.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how easily Kast can pass laws. His camp has 67 deputies and the opposition 65, and the Senate is tied at 25 each, so the 15 deputies of the People's Party and the 8 libertarians can decide votes.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11",
+   "text": "Latest date for the next presidential and parliamentary elections",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-11",
+  "what": "Presidential and parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 155
+ },
+ "partiesNote": {
+  "text": "The Party of the People sits as an independent bloc, tied to neither the government nor the opposition; it appears below as opposition only because no other role fits. The National Libertarian Party split from the Republicans and backs the government without joining it.",
+  "refs": [
+   2,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Republican Party of Chile",
+   "short": "REP",
+   "role": "government",
+   "position": "Right-wing, national conservative",
+   "seats": 30,
+   "aims": [
+    "A tough approach to law and order, gang violence and illegal immigration, including a ditch along the border with Bolivia",
+    "A free-market economy with low taxes and lower government spending",
+    "Oppose abortion, same-sex marriage and a new constitution"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Independent Democratic Union",
+   "short": "UDI",
+   "role": "government",
+   "position": "Right-wing, conservative",
+   "seats": 18,
+   "aims": [
+    "Raise the bar for parties to keep legal status: 5 percent of the national vote or four members of Congress (2026 proposal)",
+    "Cut health waiting lists, speed up cancer treatment and give incentives for health staff to work in the regions (2026)"
+   ],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "National Renewal",
+   "short": "RN",
+   "role": "government",
+   "position": "Centre-right",
+   "seats": 16,
+   "aims": [
+    "Set a permanent 12.5 percent tax rate for small firms and a flat monthly payment for micro-firms (2025 proposals)",
+    "Create regional centres for criminal analysis and strengthen police units against drugs and organised crime (2025 proposals)",
+    "Grant requests automatically when the state does not answer in time (positive administrative silence)"
+   ],
+   "refs": [
+    2,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "National Libertarian Party",
+   "short": "PNL",
+   "role": "support",
+   "position": "Libertarian, ultraconservative",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Broad Front",
+   "short": "FA",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 18,
+   "aims": [
+    "Participative democracy, democratic socialism and feminism"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Socialist Party of Chile",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 15,
+   "aims": [
+    "Annul the Justice Ministry decrees that cut sentences for child sex offenders and human-rights criminals (2026)",
+    "Open an independent investigation into the pension funds' losses of about 7.7 billion US dollars and make them repair the damage (2026)"
+   ],
+   "refs": [
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Communist Party of Chile",
+   "short": "PCCh",
+   "role": "opposition",
+   "position": "Communist, reformist",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "name": "Party for Democracy",
+   "short": "PPD",
+   "role": "opposition",
+   "position": "Centre-left, progressive",
+   "seats": 10,
+   "aims": [
+    "Gender parity, as its declaration of principles says"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Christian Democratic Party",
+   "short": "PDC",
+   "role": "opposition",
+   "position": "Christian democratic",
+   "seats": 10,
+   "aims": [
+    "\"Social capitalism\" between socialism and laissez-faire capitalism, shaped by Catholic social teaching",
+    "A strong national government, with more conservative views on social questions"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Party of the People",
+   "short": "PDG",
+   "role": "opposition",
+   "position": "Populist, neither left nor right",
+   "seats": 15,
+   "aims": [
+    "Invest in hospitals and regional telemedicine for equal access to health care",
+    "Reform pensions to reward individual saving and solidarity between generations",
+    "Give the police more technology and fight organised crime and drug trafficking"
+   ],
+   "refs": [
+    2,
+    20,
+    21
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392269598",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Chamber of Deputies of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392467383",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2025 Chilean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377876750",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "2026 in Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392493573",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Libertarian Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039008",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Republican Party of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028453",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Independent Democratic Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392475497",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "UDI intensifica agenda con ministros y pide acelerar propuestas en empleo, salud y reformas políticas",
+   "url": "https://udi.cl/actualidad/udi-intensifica-agenda-con-ministros-y-pide-acelerar-propuestas-en-empleo-salud-y-reformas-politicas/",
+   "date": "2026-11-20",
+   "publisher": "UDI"
+  },
+  {
+   "title": "National Renewal (Chile)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980642",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Propuestas (seguridad pública; crecimiento y pymes; salud)",
+   "url": "https://www.rn.cl/propuestas",
+   "date": "2025",
+   "publisher": "Renovación Nacional"
+  },
+  {
+   "title": "Frente Amplio (Chilean political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038001",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Socialist Party of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968878",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Declaración pública: exigimos la anulación de los decretos que rebajan condenas; rechazamos el actuar de los ejecutivos de las AFP",
+   "url": "https://www.pschile.cl/declaraciones/",
+   "date": "2026-10",
+   "publisher": "Partido Socialista de Chile"
+  },
+  {
+   "title": "Communist Party of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978238",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party for Democracy (Chile)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968854",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democratic Party (Chile)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968849",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of the People (Chile)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032138",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Principios y ejes programáticos",
+   "url": "https://partidodelagente.cl/principios/",
+   "date": null,
+   "publisher": "Partido de la Gente"
+  }
+ ]
+}

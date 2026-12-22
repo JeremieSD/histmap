@@ -1,0 +1,235 @@
+{
+ "id": "mongolia",
+ "name": "Mongolia",
+ "asOf": "2026-12-22",
+ "summary": "Mongolia has an acting president after Ukhnaagiin Khürelsükh resigned in November 2026 over corruption allegations, and voters choose a new one on 25 February 2027. The Mongolian People's Party leads a large coalition government.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "Acting President and Chairman of the State Great Khural",
+   "name": "Sandagiin Byambatsogt",
+   "party": "Mongolian People's Party"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Nyam-Osoryn Uchral",
+   "party": "Mongolian People's Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Mongolian People's Party governs with two small partners, and the Democratic Party leads the opposition. Gombojavyn Zandanshatar resigned as prime minister in March 2026, and Nyam-Osoryn Uchral took over on 31 March. On 17 November President Ukhnaagiin Khürelsükh resigned amid corruption allegations about the Tavantolgoi-Gashuunsukhait railway project. Parliament relieved him on 19 November. He is the first Mongolian president to resign before the end of his term. He resigned to answer the claims, which have not been proven. The speaker, Sandagiin Byambatsogt, is acting president.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mining drives the economy, and minerals are more than 80% of exports. In 2022, 78% of exports went to China, so growth follows Chinese demand and world mining markets. On 17 June 2026 protesters blocked the road for copper exports from the Oyu Tolgoi mine, run by Rio Tinto. They demand a larger domestic share of mining revenue. Inflation was 8.6% in 2025.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election is held on 25 February 2027, and the acting president serves until then. The earlier date follows the resignation. Mongolia's former presidents may not run again, so Khürelsükh is out.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong, with World Bank forecasts of 5% in 2026 and 5.5% in 2027 and 2028, on the back of mining.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who wins the presidency is open, and nothing yet shows a clear favourite. It also depends on whether the corruption claims against the departing president damage the Mongolian People's Party, which holds most of the seats.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The dispute over mining revenue continues. Protesters demanded a larger domestic share in June, and some people in the Democratic Party favour more national control of minerals.",
+   "refs": [
+    2,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-25",
+   "text": "Presidential election",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "date": "2028-06",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-25",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "State Great Khural",
+  "seats": 126
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Mongolian People's Party",
+   "short": "MPP",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 68,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "HUN Party",
+   "short": "HUN",
+   "role": "government",
+   "position": "Centre-right, liberal",
+   "seats": 7,
+   "aims": [
+    "Human-centred policies",
+    "Anti-corruption and more transparency"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "National Coalition",
+   "short": "NC",
+   "role": "government",
+   "position": "Big tent",
+   "seats": 4,
+   "aims": [
+    "End partisan politics and fight political corruption",
+    "Turn Mongolia into an industrialised, manufacturing-based economy with a pragmatic, technocratic approach"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "DP",
+   "role": "opposition",
+   "position": "Centre-right, liberal conservative",
+   "seats": 41,
+   "aims": [
+    "National sovereignty and the preservation of Mongolia's national identity",
+    "Economic liberalism, although populist factions in the party favour more state control of mineral resources",
+    "Sustainable development suited to Mongolian conditions, without a fixed economic doctrine"
+   ],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Civil Will–Green Party",
+   "short": "CWGP",
+   "role": "opposition",
+   "position": "Green liberal",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mongolia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392753242",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Mongolia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389719399",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "State Great Khural",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392659950",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2027 Mongolian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734679",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Mongolia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386786870",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Party (Mongolia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392658688",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Mongolian People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392434489",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "HUN Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030698",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Coalition (Mongolia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037741",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Civil Will–Green Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392659127",
+   "date": "2026-12-21"
+  }
+ ]
+}

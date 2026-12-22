@@ -1,0 +1,261 @@
+{
+ "id": "malawi",
+ "name": "Malawi",
+ "asOf": "2026-12-22",
+ "summary": "Malawi has a new government under President Peter Mutharika, who won back power in September 2025. Inflation of 28% and a fuel price rise of over 40% in January 2026 weigh on people, and growth stays below 3%.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Peter Mutharika",
+   "party": "Democratic Progressive Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Jane Ansah",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Mutharika, a former president, beat the president, Lazarus Chakwera, in September 2025 with 57% of the vote against 33%, and Chakwera conceded. His Democratic Progressive Party (DPP) has 78 of 229 seats, and 73 members are independents, so it has no majority of its own. The Malawi Congress Party of Chakwera leads the opposition with 52 seats. On 5 January 2026 Mutharika reshuffled the cabinet and closed the Ministry of State. On 24 February he ordered a new inquiry into the 2024 plane crash that killed the vice president, Saulos Chilima. The Democracy Index called Malawi a hybrid regime in 2024.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Malawi is one of the poorest countries, and about 80% of people live in rural areas. Inflation reached 28.4% in 2025. On 20 January 2026 the energy regulator raised petrol and diesel prices by more than 40%, which raised worries about transport and living costs. The 2026/2027 budget of nearly K11 trillion was presented on 27 February. The economy depends on aid from the IMF, the World Bank and donors.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A cholera outbreak began in Blantyre in January, and the government declared a polio outbreak in February. Four days of heavy rain in March killed at least 13 people. In September police rescued a British woman who had been abducted, in an operation in which four of the abductors died.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy grows slowly: the World Bank forecasts 2.3% in 2026, 2.7% in 2027 and 3% in 2028, below the rise in population. Inflation and fuel costs are the main pressure.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due on 17 September 2030. Mutharika's party, with 78 seats, needs independents or other parties to pass laws until then.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The finding of the new inquiry into the 2024 crash that killed Saulos Chilima is undecided. The president ordered it in February, and no date for a report is public.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-09-17",
+   "text": "General election: president and National Assembly",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-09-17",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 229
+ },
+ "partiesNote": {
+  "text": "Seventy-three members are independents, and five seats are vacant. The Alliance for Democracy is in government: its leader, Enoch Chihana, is second vice president, a post that must go to someone from another party than the president's.",
+  "refs": [
+   1,
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Progressive Party",
+   "short": "DPP",
+   "role": "government",
+   "position": "Liberal, anti-corruption",
+   "seats": 78,
+   "aims": [
+    "Give every constituency at least 5 billion kwacha a year for development projects",
+    "Introduce free secondary school education",
+    "Stabilise the kwacha and lower the cost of living",
+    "Restructure the civil service for efficiency"
+   ],
+   "refs": [
+    3,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Alliance for Democracy",
+   "short": "AFORD",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    1,
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Malawi Congress Party",
+   "short": "MCP",
+   "role": "opposition",
+   "position": "Conservative, African nationalist",
+   "seats": 52,
+   "aims": [
+    "Make Malawi self-sufficient in food by 2030",
+    "Create three million jobs in five years",
+    "Turn the National Economic Empowerment Fund into a bank for youth and women",
+    "Introduce elected mayors with more power"
+   ],
+   "refs": [
+    3,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "United Transformation Movement",
+   "short": "UTM",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    3,
+    4,
+    15
+   ]
+  },
+  {
+   "name": "United Democratic Front",
+   "short": "UDF",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Malawi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392216464",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Malawi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391106648",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly (Malawi)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747377",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Malawian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390378375",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Economy of Malawi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378438826",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Malawi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392831780",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Progressive Party (Malawi)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391100372",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Funded Babies and K5B Wards: Are 2025 Election Manifestos Realistic?",
+   "url": "https://www.zodiakmalawi.com/politics/funded-babies-and-k5b-wards-are-2025-election-manifestos-realistic",
+   "date": "2025-08-22",
+   "publisher": "Zodiak Online"
+  },
+  {
+   "title": "Mutharika Stages Return: DPP manifesto launch",
+   "url": "https://www.nyasatimes.com/?p=225253",
+   "date": "2025-08-04",
+   "publisher": "Nyasa Times"
+  },
+  {
+   "title": "Alliance for Democracy (Malawi)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389271940",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Malawi Congress Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979509",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Chakwera Unveils 2025-2030 Manifesto, Vows to Finish What He Started",
+   "url": "https://www.nyasatimes.com/chakwera-unveils-2025-2030-manifesto-vows-to-finish-what-he-started",
+   "date": "2025-07-19",
+   "publisher": "Nyasa Times"
+  },
+  {
+   "title": "United Transformation Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031991",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "United Democratic Front (Malawi)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974964",
+   "date": "2026-12-01"
+  }
+ ]
+}

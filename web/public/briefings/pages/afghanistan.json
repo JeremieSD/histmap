@@ -1,0 +1,158 @@
+{
+ "id": "afghanistan",
+ "name": "Afghanistan",
+ "asOf": "2026-12-22",
+ "summary": "The Taliban rule Afghanistan alone. They hold no elections and have no parliament or constitution. In 2026 the country fought an open war with Pakistan, and in October the International Criminal Court issued arrest warrants for Taliban leaders.",
+ "system": "Islamic emirate under Taliban rule",
+ "leaders": [
+  {
+   "role": "Supreme Leader",
+   "name": "Hibatullah Akhundzada",
+   "party": "Taliban"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Hasan Akhund",
+   "party": "Taliban"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Taliban took power in August 2021 and declared an Islamic Emirate. They hold a monopoly on power: all power sits with the supreme leader and his clerical advisers, dissent is not allowed, and there is no constitution. The leader cancelled the 2004 constitution, and parties of the former republic, such as the Republican Party and the National United Party, were dissolved or banned in 2023. Only Russia has recognised the government, as of 2025. Rules on women's dress are enforced by the Ministry for the Propagation of Virtue and the Prevention of Vice. In June 2026 Taliban police fired live rounds at a protest in Herat against the detention of women, and at least two people reportedly died. On 5 October the ICC unsealed arrest warrants for four Taliban leaders, among them Akhundzada, citing their treatment of women.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In late February 2026 Pakistan declared \"open war\" on the Taliban, and Pakistani air strikes hit Kabul, Kandahar and other places. About 100,000 civilians were displaced by early March, and a suspected Pakistani strike on a drug clinic in Kabul killed at least 100 people. A ceasefire in March was short, and Pakistan struck again in September and October. Inside Afghanistan, Islamic State claimed a bombing in Kabul in January, and the Taliban killed a senior commander of the National Resistance Front in August.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Afghanistan is among the least developed countries. About 48% of people live below the poverty line, and 13.4% of workers were unemployed in 2025. Exports are mostly farm, mineral and textile products. A hunger crisis continued in 2025 and 2026. The World Bank expects growth of 4% in 2026. In October 2026 the Taliban opened a gravel road to the Chinese border, but China kept the border closed to trade.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Taliban stay in sole control. They allow no elections or dissent, there is no parliament, and no date for any vote exists.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the World Bank forecasts 4% in 2026 and 3.9% in 2027.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the conflict with Pakistan ends. Ceasefires were short in 2026, and Pakistan answers militant attacks, such as the Karachi attack of June claimed by Jamaat-ul-Ahrar, with air strikes in Afghanistan. Much depends on whether such attacks stop.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "The Taliban hold a monopoly on power, and there is no parliament. Parties that existed under the former republic, such as the Republican Party and the National United Party, were dissolved or banned in August 2023. The National Resistance Front is an armed group that fights the Taliban.",
+  "refs": [
+   2,
+   4,
+   5,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Taliban",
+   "short": "Taliban",
+   "role": "government",
+   "position": "Islamist, Deobandi",
+   "seats": null,
+   "aims": [
+    "Govern under the leader’s reading of Sharia law, through decrees on punishments, public conduct and obedience to the Taliban",
+    "Carry out the five-year development strategy (2025) for ten sectors, including agriculture, natural resources, transport and health"
+   ],
+   "refs": [
+    1,
+    4,
+    9,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392418954",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2026 in Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388654476",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387427242",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Republican Party of Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969409",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391407957",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National United Party of Afghanistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017353",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Taliban Unveils Five-Year Strategy, Downplays Girls’ Education",
+   "url": "https://kabulnow.com/2025/08/taliban-unveils-five-year-strategy-downplays-girls-education/",
+   "date": "2025-08-26",
+   "publisher": "KabulNow"
+  },
+  {
+   "title": "Taliban emir consolidates power as Afghanistan’s economic challenges mount",
+   "url": "https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php",
+   "date": "2026-12-07",
+   "publisher": "FDD Long War Journal"
+  }
+ ]
+}

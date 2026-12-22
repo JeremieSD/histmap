@@ -1,0 +1,225 @@
+{
+ "id": "tajikistan",
+ "name": "Tajikistan",
+ "asOf": "2026-12-22",
+ "summary": "Tajikistan is ruled by President Emomali Rahmon, who has led the country since 1994 in a system without free elections. The economy grows fast but depends on money sent home by workers in Russia, and a presidential election is due by October 2027.",
+ "system": "Presidential republic, authoritarian",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Emomali Rahmon",
+   "party": "People's Democratic Party of Tajikistan"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Qohir Rasulzoda",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Emomali Rahmon has headed an authoritarian regime, with elements of a cult of personality, since 1994. Political opponents are repressed, and elections are not free or fair. The 2025 parliamentary election took place without independent observers, and Rahmon's People's Democratic Party won 49 of 63 seats. Family members hold important posts: his son Rustam Emomali is chairman of the country's parliament and mayor of Dushanbe. Independent media are restricted, and so is some web content.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth has been above 8% a year since 2023, and the World Bank expects 6.5% in 2026. The economy relies on money that migrant workers in Russia send home, which makes up a large part of output, and on exports of aluminium and cotton. For this reason it is open to shocks from abroad. Hydropower is another focus, because the rivers Vakhsh and Panj give the country large potential.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place by October 2027. The last one in 2020 gave Rahmon more than 90% of the vote and elections are not free, so a continuation of his rule is the clear trend.",
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows but stays high: the World Bank forecasts 6.5% in 2026, 5% in 2027 and 4.8% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who rules after Rahmon is undecided. His son Rustam Emomali is chairman of the country's parliament and mayor of the capital, but no succession plan has been announced.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-10",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2030-03",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of Representatives",
+  "seats": 63
+ },
+ "partiesNote": {
+  "text": "The ruling People's Democratic Party has dominated parliament since 2000, and the other 14 seats belong to four small parties. The Socialist Party and the Democratic Party have one seat each. The Socialist Party group that holds legal registration supports the government. Opposition parties were banned from 1993 to 1999, and political opponents are repressed today.",
+  "refs": [
+   3,
+   4,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Democratic Party of Tajikistan",
+   "short": "PDPT",
+   "role": "government",
+   "position": "Centre-right, authoritarian",
+   "seats": 49,
+   "aims": [
+    "Create a sovereign, democratic, secular, socially-oriented and unitary state with a stable economy, as its statute says",
+    "Improve the well-being of society and protect citizens' interests whatever their status, nationality or religion, as its statute says"
+   ],
+   "refs": [
+    4,
+    10
+   ]
+  },
+  {
+   "name": "Agrarian Party of Tajikistan",
+   "short": "APT",
+   "role": "opposition",
+   "position": "Agrarian",
+   "seats": 7,
+   "aims": [
+    "Shift production and trade policy so that Tajikistan exports finished products rather than raw materials"
+   ],
+   "refs": [
+    4,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Party of Economic Reforms",
+   "short": "PERT",
+   "role": "opposition",
+   "position": "Centrist",
+   "seats": 5,
+   "aims": [
+    "An agrarian reform, proposed by its candidate in the 2006 presidential election"
+   ],
+   "refs": [
+    4,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390585609",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379350875",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Assembly of Representatives (Tajikistan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388762006",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "2025 Tajik parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391886301",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Economy of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390258019",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Tajik presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1354906709",
+   "date": "2026-05-18"
+  },
+  {
+   "title": "2020 Tajik presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388156698",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "People's Democratic Party of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970306",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Socialist Party of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985440",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985433",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Agrarian Party of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008681",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Agrarian Party of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?title=Agrarian_Party_of_Tajikistan&oldid=1389008681",
+   "date": "2026-12-01",
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Party of Economic Reforms of Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033036",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": "lebanon",
+ "name": "Lebanon",
+ "asOf": "2026-12-22",
+ "summary": "Lebanon is recovering from a war between Israel and Hezbollah that began on 2 March 2026. The state is trying to take weapons from Hezbollah, UN peacekeepers leave by 2027, and the parliamentary election is put off to 2028.",
+ "system": "Parliamentary republic with power shared by religion",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Joseph Aoun",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Nawaf Salam",
+   "party": null
+  },
+  {
+   "role": "Speaker of Parliament",
+   "name": "Nabih Berri",
+   "party": "Amal Movement"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Joseph Aoun, the former army commander, became president in January 2025 and named Nawaf Salam prime minister. Their rise is seen as a sign of weaker Hezbollah influence. On 9 March 2026 parliament extended its own term by two years, so elections now fall in 2028. The government has banned Hezbollah’s military and security activities since March. In August parliament abolished the death penalty, over the opposition of Hezbollah’s group, and passed an amnesty law. In December protesters objected to the decision to refer a Hezbollah explosives case to the Supreme Council, and Aoun signed the referral on 8 December. On 21 December Judge Tarek Bitar issued arrest warrants for a former prime minister, three former ministers and senior security officers over the 2020 Beirut port explosion.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The war with Israel killed more than 3,000 people by 18 May. The US has mediated ceasefire deals since June, and Hezbollah rejected the June framework deal, which asks it to leave southern Lebanon. Israel said its forces will stay in Lebanon, but it has handed some of its buffer zone to Lebanese control, and the army has deployed there. Lebanon and Israel have agreed on a shortlist of states that could send forces to check Hezbollah’s disarmament. The UN Security Council confirmed that the UNIFIL peacekeeping mandate ends on 31 December, with withdrawal through 2027.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Lebanon has been in a banking and debt crisis since 2019. The economy shrank by more than half between 2019 and 2021, and the UN says three of four people are poor. Inflation was 14.6% in 2025, and the economy grew by 4.2%. Saudi Arabia lifted its ban on Lebanese imports in June. Qatar offered in October to pay for repairs to the power sector and for rebuilding in the south.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The United States mediates between Israel and Lebanon, and in August it imposed sanctions on Hezbollah; in September the UK sanctioned a Hezbollah-affiliated financial association. The European Union created a new support mission for Lebanon in October. Qatar offered to fund the power sector and rebuilding in the south, and Saudi Arabia lifted its import ban in June.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "UNIFIL peacekeepers leave. The mandate ends on 31 December 2026, and limited demining and support tasks continue during a withdrawal through 2027.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The parliamentary election takes place in May 2028 and not before, because parliament voted a two-year extension in March 2026.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether Hezbollah gives up its weapons. It has said it would discuss its arms only if Israel withdraws and stops its strikes, and it rejected the June framework, while a May 2026 poll found 58% of respondents want arms in state hands only.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Israel withdraws further from southern Lebanon. In July it left some pilot zones, but in June it said its forces would stay in Lebanon.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "text": "End of the UNIFIL mandate; withdrawal continues through 2027",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2028-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "date": "2031-01",
+   "text": "Presidential election by parliament",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 128
+ },
+ "partiesNote": {
+  "text": "Seats are split equally between Christians and Muslims, and top offices are shared by religion: a Maronite Christian president, a Sunni prime minister and a Shia speaker. Most MPs sit in loose blocs and many are independents. The blocs are grouped as government, supporters and opposition, and the seats below are bloc counts.",
+  "refs": [
+   4,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Lebanese Forces",
+   "short": "LF",
+   "role": "government",
+   "position": "Christian democratic, right-wing nationalist",
+   "seats": 19,
+   "aims": [],
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Hezbollah",
+   "short": "Hezbollah",
+   "role": "government",
+   "position": "Shia Islamist",
+   "seats": 15,
+   "aims": [
+    "Demands a full truce and a full Israeli withdrawal from Lebanon; it rejected the June 2026 deals",
+    "Has said it would discuss its weapons only if Israel withdraws from southern Lebanon and stops its strikes"
+   ],
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Amal Movement",
+   "short": "Amal",
+   "role": "government",
+   "position": "Shia, Lebanese nationalist",
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "Progressive Socialist Party",
+   "short": "PSP",
+   "role": "government",
+   "position": "Left-wing, Druze",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    8,
+    11
+   ]
+  },
+  {
+   "name": "Kataeb Party",
+   "short": "Kataeb",
+   "role": "government",
+   "position": "Christian democratic, social conservative",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Armenian Revolutionary Federation in Lebanon",
+   "short": "ARF",
+   "role": "government",
+   "position": "Armenian nationalist, democratic socialist",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Forces of Change",
+   "short": "Change",
+   "role": "support",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "National Moderation",
+   "short": "National Moderation",
+   "role": "support",
+   "position": null,
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "National Compatibility",
+   "short": "National Compatibility",
+   "role": "support",
+   "position": null,
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Independent Consultative Gathering",
+   "short": "Consultative",
+   "role": "support",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Free Patriotic Movement",
+   "short": "Free Patriotic Movement",
+   "role": "opposition",
+   "position": "Christian democratic, Lebanese nationalist",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    8,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836985",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Lebanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388707688",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Hezbollah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392732045",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392275233",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392727013",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Parliament of Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392522603",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Lebanese Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982760",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Amal Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391466744",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Progressive Socialist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966428",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kataeb Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388967247",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Armenian Revolutionary Federation in Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389007769",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Free Patriotic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981127",
+   "date": "2026-12-01"
+  }
+ ]
+}

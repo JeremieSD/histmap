@@ -1,0 +1,252 @@
+{
+ "id": "argentina",
+ "name": "Argentina",
+ "asOf": "2026-12-22",
+ "summary": "President Javier Milei, a libertarian who wants a much smaller state, won the 2025 midterm election. In 2026 he faces strikes, a slowdown and a fight over the rules of the 2027 election, in which he plans to run again.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Javier Milei",
+   "party": "La Libertad Avanza"
+  },
+  {
+   "role": "Chief of the Cabinet of Ministers",
+   "name": "Diego Santilli",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Milei's party, La Libertad Avanza, won the midterm election of 26 October 2025 and now has 95 of the 257 seats in the Chamber of Deputies, plus 24 allied deputies. The main opposition is the Peronist coalition Fuerza Patria with 93 seats. Turnout was a record low for modern Argentina. On 16 December 2026 the Chamber voted 139 to 113 to give final approval to a government-backed bill that suspends the open primaries for the 2027 election and ends required televised debates unless there is a runoff. In April Milei sent the whole presidential press corps out of the Casa Rosada, citing unauthorised filming in his office.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth was strong in 2025, but the OECD expects it to slow to 0.8% in 2026. Protests marked the year: a general strike on 19 February against a labour reform bill, and a march on 15 October against Milei's cuts to education spending. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Milei's government sides with the United States and Israel. In February it backed them in the war against Iran. In April it expelled the Iranian chargé d'affaires after Iranian officials made statements that Argentina called false and offensive; this followed Argentina's decision to name the Islamic Revolutionary Guard Corps a terrorist organisation. In March it announced its withdrawal from the World Health Organization. In November a tribunal for the law of the sea rejected an Argentine request to stop the Sea Lion oil project near the Falkland Islands.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Argentina votes for president, Congress and most governors on 24 October 2027. Milei is running for a second term.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest at first. The OECD forecasts 0.8% in 2026, 2.1% in 2027 and 3.3% in 2028.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The 2027 election will probably take place without the mandatory open primaries and without required televised debates, because the Chamber of Deputies gave final approval on 16 December to the government-backed bill that removes them.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody can know if public anger about spending cuts will weaken Milei before 2027. Strikes and protests continued in 2026, but his party won in 2025 and holds the largest bloc in the Chamber.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-10-24",
+   "text": "General election: president, vice president, Congress and most governors",
+   "refs": [
+    5,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10-24",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 257
+ },
+ "partiesNote": {
+  "text": "In the Chamber, 41 deputies sit in independent blocs, mostly from provinces; the largest is Innovación Federal with 7 seats. Republican Proposal ran on the same ballot as La Libertad Avanza in 2025, but the Chamber lists its 12 seats apart, as allies.",
+  "refs": [
+   2,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "La Libertad Avanza",
+   "short": "LLA",
+   "role": "government",
+   "position": "Far-right, libertarian",
+   "seats": 95,
+   "aims": [
+    "Reduce the size and scope of the state, starting with a cut in public spending of 15% of GDP",
+    "Cut the number of ministries from 19 to 8",
+    "Replace state-run public works with private initiatives",
+    "Foreign policy based on free trade and no alliance with dictatorships"
+   ],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Republican Proposal",
+   "short": "PRO",
+   "role": "support",
+   "position": "Conservative liberal",
+   "seats": 12,
+   "aims": [
+    "Lower taxes, deregulation and free trade",
+    "Oppose the nationalisation of the national airline and oil companies"
+   ],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Radical Civic Union",
+   "short": "UCR",
+   "role": "support",
+   "position": "Social liberal",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Fuerza Patria",
+   "short": "FP",
+   "role": "opposition",
+   "position": "Centre-left to left-wing, Peronist",
+   "seats": 93,
+   "aims": [
+    "Redistribution and a bigger role for the state in the economy",
+    "Financial sovereignty, based on rejecting the IMF",
+    "Oppose austerity and neoliberalism"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "United Provinces",
+   "short": "PU",
+   "role": "opposition",
+   "position": "Regional and centrist, federalist",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Workers' Left Front",
+   "short": "FIT-U",
+   "role": "opposition",
+   "position": "Trotskyist, revolutionary socialist",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392217782",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Argentine Chamber of Deputies",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389053446",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2025 Argentine legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391370029",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Argentine general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392509767",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "La Libertad Avanza",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391135823",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Republican Proposal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392728911",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Radical Civic Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969027",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Fuerza Patria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392428163",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "United Provinces (political coalition)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040393",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Workers' Left Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392211604",
+   "date": "2026-12-18"
+  }
+ ]
+}

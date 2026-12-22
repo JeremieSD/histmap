@@ -1,0 +1,305 @@
+{
+ "id": "turkey",
+ "name": "Turkey",
+ "asOf": "2026-12-22",
+ "summary": "Turkey is run by President Recep Tayyip Erdoğan and his AK Party with the nationalist MHP. In 2026 a court removed the leader of the main opposition party, and the government has closed opposition media. Elections are due by May 2028.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Recep Tayyip Erdoğan",
+   "party": "AK Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Cevdet Yılmaz",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Erdoğan has been president since 2014 and was re-elected in 2023. His AK Party governs with the support of the MHP and two small parties. Observers describe Turkey as a competitive authoritarian system, with jailed opposition politicians and repressed protests. In May 2026 an appeals court annulled the 2023 congress of the Republican People's Party (CHP). That removed its chairman, Özgür Özel, in favour of Kemal Kılıçdaroğlu. Özel then founded the New Party (YENİ) in July, and most CHP deputies joined it. The Istanbul mayor, Ekrem İmamoğlu, is in jail. Police raided the opposition channels Halk TV in October and Sözcü TV in November.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Inflation was 34.9% in 2025 and remains the main problem. The OECD expects growth to slow to 2.7% in 2026. Slow productivity growth and high inflation are long-standing limits on growth. Foreign pressure also matters: in July the United States put a 12.5% tariff on Turkey, citing alleged forced labour in supply chains, and in the autumn it sanctioned Turkish banks and firms for dealings with Iran.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Turkey is in a peace process with the Kurdistan Workers' Party (PKK). In August parliament passed a law that gives thousands of PKK members a conditional amnesty once the group gives up all weapons, and in October PKK fighters left four sites in northern Iraq. Other incidents in 2026 include school shootings (12 dead in Kahramanmaraş in April), a gun attack in Afyonkarahisar in November that killed eight, and raids on Islamic State suspects. In September police raided LGBTQ bars and activists' homes in a crackdown that Erdoğan announced.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Turkey hosted the NATO summit in Ankara in July. It signed defence agreements with Saudi Arabia and Pakistan in August, with Indonesia, Pakistan and Qatar in October, and with Qatar in November. It lifted limits on direct trade with Armenia in May, and signed a US-led transit corridor declaration in December. In March it intercepted an Iranian ballistic missile that entered its airspace.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Parliamentary and presidential elections are held by May 2028. Vice President Yılmaz said in November that the governing alliance agrees on Erdoğan as candidate, and that the vote could come one or two months earlier.",
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The governing alliance changes the constitution so that Erdoğan can run again. He is limited to two terms unless a snap election is called, and there is speculation that an amendment could change this.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The PKK peace process moves on to full disarmament and use of the amnesty law, as the August law and the October withdrawals point to.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The opposition is split between the CHP under Kılıçdaroğlu and Özel's New Party, which has more deputies. How that affects the elections, and whether Özel can compete, is undecided.",
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-05",
+   "text": "Latest date for the parliamentary and presidential elections, which may come one or two months earlier",
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05",
+  "what": "Parliamentary and presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Grand National Assembly",
+  "seats": 600
+ },
+ "partiesNote": {
+  "text": "Seats are those in the Assembly now, with nine vacant and 14 independents. The CHP and YENİ split in 2026, and most CHP deputies moved to YENİ. New Path is a joint group of the Felicity Party, the Democracy and Progress Party (DEVA) and the Future Party.",
+  "refs": [
+   3,
+   4,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "AK Party",
+   "short": "AKP",
+   "role": "government",
+   "position": "Right-wing, national conservative",
+   "seats": 280,
+   "aims": [
+    "A strong, centralised leadership under the presidential system",
+    "Erdoğan as its candidate again in 2028, according to Vice President Yılmaz"
+   ],
+   "refs": [
+    3,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Nationalist Movement Party",
+   "short": "MHP",
+   "role": "support",
+   "position": "Far-right, ultranationalist",
+   "seats": 46,
+   "aims": [
+    "A peace process with the PKK: its leader Devlet Bahçeli opened talks with the DEM Party in 2025",
+    "In September 2025 Bahçeli proposed an alliance of Turkey, China and Russia against the US–Israel alliance"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "YENİ Party",
+   "short": "YENİ",
+   "role": "opposition",
+   "position": "Social democratic, Kemalist",
+   "seats": 89,
+   "aims": [
+    "Democratic reforms to overturn what it calls authoritarian Erdoğanist policies",
+    "Turkish accession to the European Union, and a bigger role in NATO",
+    "Unite conservatives, liberals, nationalists, Kurds and socialists around the values of Atatürk and the Republic"
+   ],
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Peoples' Equality and Democracy Party",
+   "short": "DEM",
+   "role": "opposition",
+   "position": "Pro-Kurdish, left-wing",
+   "seats": 56,
+   "aims": [
+    "A peaceful solution to the Kurdish question through democratic confederalism",
+    "End the isolation of imprisoned PKK leader Abdullah Öcalan, which it calls the biggest obstacle to democracy",
+    "Replace what it calls the current one-man regime with a democratic republic"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Republican People's Party",
+   "short": "CHP",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 43,
+   "aims": [
+    "Turkish membership of the EU and NATO",
+    "Release of the jailed Selahattin Demirtaş and Osman Kavala, which its leaders have called for"
+   ],
+   "refs": [
+    2,
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Good Party",
+   "short": "İYİ",
+   "role": "opposition",
+   "position": "Nationalist, Kemalist",
+   "seats": 26,
+   "aims": [
+    "A new constitution and a parliamentary system of government",
+    "Closer EU integration, but no \"privileged partnership\"",
+    "Turkey stays in NATO"
+   ],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "New Path",
+   "short": "YY",
+   "role": "opposition",
+   "position": "Joint group of three parties",
+   "seats": 20,
+   "aims": [
+    "Act as one effective opposition bloc in parliament, while its member parties keep their own programmes"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391109118",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392550245",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Grand National Assembly of Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392803445",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "New Party (Turkey, 2026)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392677230",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Turkish parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387784766",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Next Turkish presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390715390",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "New Path",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038955",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice and Development Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391907616",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nationalist Movement Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981051",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Peoples' Equality and Democracy Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389379582",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Republican People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391690074",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Good Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391549027",
+   "date": "2026-12-14"
+  }
+ ]
+}

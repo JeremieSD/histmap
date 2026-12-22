@@ -1,0 +1,165 @@
+{
+ "id": "laos",
+ "name": "Laos",
+ "asOf": "2026-12-22",
+ "summary": "Laos is a one-party communist state. The Lao People's Revolutionary Party renewed its hold in a party congress in January and an election in February 2026, and in November the country left the UN list of least developed countries.",
+ "system": "One-party communist state",
+ "leaders": [
+  {
+   "role": "General Secretary and President",
+   "name": "Thongloun Sisoulith",
+   "party": "Lao People's Revolutionary Party"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Saleumxay Kommasith",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Lao People's Revolutionary Party is the only legal party, and the constitution gives it the leading role in the state. At its 12th Congress, on 8 January 2026, it re-elected Thongloun Sisoulith as general secretary. The parliamentary election of 22 February 2026 gave the party 169 of 175 seats, and six independents, vetted by the party, took the rest. Observers do not consider the vote free or fair, and independent monitoring is not permitted. No organised opposition exists.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Laos is a lower-middle income economy that mixes market practice with state control and depends on foreign investment. Subsistence farming gives a large share of output and most jobs. The country sells hydroelectric power to Thailand and Vietnam, and it hopes to attract investment in mining. Inflation was 7.7% in 2025. On 24 November 2026 the UN trade body confirmed that Laos graduates from Least Developed Country status.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 1 October 2026 police at Luang Prabang International Airport stopped a private jet from Malaysia that planned to fly methamphetamine to the Philippines. Malaysia and the Philippines opened a joint investigation, because a Filipino politician is suspected to have been involved.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The party keeps sole control. No other party is legal, and the next parliamentary election is due only in February 2031.",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays moderate: the World Bank forecasts 3.8% for 2026 and 3.7% in both 2027 and 2028, after 4.8% in 2025.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how far Laos can use its hydropower, mining and rail link to raise incomes. The government wants foreign investment for these, while subsistence farming still gives most of the jobs. The result depends on how much investment arrives.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-02",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-02",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 175
+ },
+ "partiesNote": {
+  "text": "The Lao People's Revolutionary Party is the sole legal party. The other six members of the National Assembly are independents whom the party vets. The party also leads the Lao Front for National Development, which organises mass groups and handles religious affairs.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Lao People's Revolutionary Party",
+   "short": "LPRP",
+   "role": "government",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 169,
+   "aims": [
+    "Keep its monopoly on state power, which the constitution guarantees",
+    "Use market relations in the economy, with a major role for state and collective enterprises, as steps in a long transition to socialism"
+   ],
+   "refs": [
+    1,
+    4,
+    6
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392612883",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Assembly of Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747365",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Laotian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382268973",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Lao People's Revolutionary Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389756485",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2026 in Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389307313",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Economy of Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390188870",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Lao Front for National Development",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391318591",
+   "date": "2026-12-13"
+  }
+ ]
+}

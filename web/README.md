@@ -21,6 +21,37 @@ npm run e2e        # end-to-end tests (Playwright, offline base map)
 `public/sample/` is made from the builder's real sample fixture:
 `wsl -e bash -lc 'bash /mnt/c/Users/Jerem/Projects/histmap/scripts/build-sample-tiles.sh'`.
 
+## Countries tab
+
+`countries.html` (`src/countries/`) shows for 197 countries the current situation, the outlook, and the political
+parties with their aims. It is a page of its own that loads no map code. A country name of the today map opens its
+page; "Show on the map" goes back. The texts are static files in `public/briefings/` (in git):
+
+| File | Contents |
+|---|---|
+| `pages/<id>.json` | One country: texts, parties, seats, sources, and `asOf`, the day it was written |
+| `index.json` | The list, the search words and the next votes (made from the pages) |
+| `figures.json` | Population, GDP per person, inflation, unemployment, growth with forecast (World Bank, OECD) |
+
+The page says so when its text is more than 180 days old, or when the vote that it calls the next one is over. To
+write pages again (all, or only some ids):
+
+```bash
+npm run briefings:figures                        # figures.json
+npm run briefings:dossiers -- france germany     # source text from English Wikipedia -> briefings-work/ (not in git)
+# an AI agent (or a person) writes briefings-work/drafts/<id>.json by the rules of scripts/briefings/WRITING.md
+# a second one checks each draft by scripts/briefings/REVIEWING.md
+# parties with too few aims: scripts/briefings/RESEARCHING.md (web search, party programmes, local Wikipedia);
+#   the sources that it finds are in scripts/briefings/programmes/<id>.json (in git)
+npm run briefings:finish -- france germany       # checks the drafts, writes the pages and index.json
+```
+
+`briefings:finish` refuses a draft with a leader, a party or a number that is not in its source text, a wrong seat sum,
+or a text that is too long. It cannot check the meaning: a second reader must compare each draft with its dossier.
+All countries at once take about 40 minutes of requests, because Wikipedia limits clients with no contact address (do
+not put a personal address in `fetch.mjs`). The texts are based on Wikipedia (the aims of
+many parties on programmes and news reports): they are under CC BY-SA 4.0.
+
 ## Build for production
 
 The Cloudflare site is built by `npm run deploy` (see "Deploy" below): mode `data` with `VITE_SEARCH_API=/api`. To

@@ -1,0 +1,337 @@
+{
+ "id": "algeria",
+ "name": "Algeria",
+ "asOf": "2026-12-22",
+ "summary": "Algeria is led by President Abdelmadjid Tebboune, re-elected in 2024. The National Liberation Front won the most seats in the July 2026 election. A cost-of-living squeeze, a new US tariff and a break with the United Arab Emirates mark the year.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Abdelmadjid Tebboune",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Sifi Ghrieb",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Abdelmadjid Tebboune, an independent, won a second term in September 2024, and opponents challenged the result. On 2 July 2026 the National Liberation Front (FLN) won the most seats in parliament's lower house, followed by the Democratic National Rally. Analysts classify the system as a dominant-party one. Observers describe the government as authoritarian, with real power held by unelected civilian and military figures. In November prosecutors asked for a two-year sentence for an editor accused of defaming imams. The president dismissed the central bank governor in January.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Algeria has the largest economy in the Maghreb and almost no foreign debt, but it lives on oil and gas, which gave 38% of state revenue in 2021. Efforts to diversify have done little for youth unemployment, which was 29.4% in 2025, or for housing shortages. In March 2026, during Ramadan, a cost-of-living crisis hit, with higher food prices after the fall of the dinar. On 24 July the United States imposed a 12.5% tariff on Algeria, while China removed its tariffs on Algerian goods until 2028.",
+   "refs": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The army fights armed militants. In March it killed seven militants in two operations in Tebessa Province, and three soldiers died. In April two bombers died in a suicide attack near a police station in Blida. On 25 October parliament authorised sending military forces to Niger to protect assets of the state oil firm Sonatrach.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Algeria cut diplomatic relations with the United Arab Emirates on 10 September, citing \"provocative or hostile\" acts. Mali restored relations on 11 July after a year-long rift. In 2025 Algeria had rows with the Sahel states, over a downed Malian drone, and with France, over the expulsion of diplomats. Pope Leo XIV made the first papal visit to Algeria in April.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next presidential election is held by September 2029. President Tebboune is limited to two five-year terms, so he cannot run again.",
+   "refs": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays steady. The World Bank forecasts 3.7% for 2026, then 3.1% for 2027 and 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Algeria sends forces into Niger is not yet clear. Parliament authorised a deployment on 25 October to protect the oil assets of the state firm Sonatrach, and the president, who commands the army, decides if and when troops go.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-09",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2031",
+   "text": "Next parliamentary election",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-09",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "People's National Assembly",
+  "seats": 407
+ },
+ "partiesNote": {
+  "text": "The FLN and the Democratic National Rally form the government group in parliament. The Future Front and the National Construction Movement are also named among the parties in power, but parliament counts them in its opposition group; they are shown here as supporters. Independents hold 33 seats.",
+  "refs": [
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Liberation Front",
+   "short": "FLN",
+   "role": "government",
+   "position": "Nationalist",
+   "seats": 90,
+   "aims": [
+    "Put social justice and purchasing power first, in a 13-axis programme (2026)",
+    "Diversify the economy around small and medium firms and agriculture"
+   ],
+   "refs": [
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Democratic National Rally",
+   "short": "RND",
+   "role": "government",
+   "position": "Nationalist, liberal conservative",
+   "seats": 74,
+   "aims": [
+    "Continue the reform projects of the President and support his economic reforms (2026 programme)",
+    "Consolidate state institutions, with stability and job security first"
+   ],
+   "refs": [
+    8,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Future Front",
+   "short": "FM",
+   "role": "support",
+   "position": "Nationalist, developmentalist",
+   "seats": 56,
+   "aims": [
+    "Elect a parliament of competent members to back national reforms and protect social gains (2026)",
+    "Give youth a central place, as leaders in creativity and technology"
+   ],
+   "refs": [
+    3,
+    8,
+    11,
+    13
+   ]
+  },
+  {
+   "name": "National Construction Movement",
+   "short": "El Binaa",
+   "role": "support",
+   "position": "Islamist, populist",
+   "seats": 40,
+   "aims": [
+    "Political reform against corruption and authoritarianism, toward a strong state under the control of the people (2026)",
+    "Update the legal system through its deputies and follow local projects for citizens"
+   ],
+   "refs": [
+    3,
+    8,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Movement of Society for Peace",
+   "short": "MSP",
+   "role": "opposition",
+   "position": "Sunni Islamist",
+   "seats": 43,
+   "aims": [
+    "Build national sovereignty in economic, food and social terms (2026 programme)",
+    "Take targeted measures for vulnerable groups and youth, and shift the economy step by step through entrepreneurship and new technology"
+   ],
+   "refs": [
+    8,
+    11,
+    16
+   ]
+  },
+  {
+   "name": "Voice of the People",
+   "short": "PVP",
+   "role": "opposition",
+   "position": "Economic liberal, nationalist",
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    8,
+    17
+   ]
+  },
+  {
+   "name": "Socialist Forces Front",
+   "short": "FFS",
+   "role": "opposition",
+   "position": "Social democratic, secularist",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    8,
+    18
+   ]
+  },
+  {
+   "name": "Rally for Culture and Democracy",
+   "short": "RCD",
+   "role": "opposition",
+   "position": "Liberal, secularist",
+   "seats": 4,
+   "aims": [
+    "Secularism (laïcité)"
+   ],
+   "refs": [
+    8,
+    19
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392531985",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392357976",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Algerian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391981247",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2024 Algerian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391310873",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Economy of Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392691097",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2029 Algerian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1308173217",
+   "date": "2025-08-27"
+  },
+  {
+   "title": "People's National Assembly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392824748",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Liberation Front (Algeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968563",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Pouvoir d’achat, emploi, économie… Ce que proposent les partis",
+   "url": "https://www.horizons.dz/2026/06/pouvoir-dachat-emploi-economie-ce-que-proposent-les-partis/",
+   "date": "2026-06-16",
+   "publisher": "Horizons"
+  },
+  {
+   "title": "Democratic National Rally",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968397",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Future Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392721601",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Construction Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031813",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "حركة البناء تكشف الخطوط العريضة لبرنامجها الانتخابي وتراهن على التعبئة",
+   "url": "https://www.awras.com/?p=496992",
+   "date": "2026-05-14",
+   "publisher": "Awras"
+  },
+  {
+   "title": "Movement of Society for Peace",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968517",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Voice of the People (Algeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392725709",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Socialist Forces Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976595",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rally for Culture and Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968533",
+   "date": "2026-12-01"
+  }
+ ]
+}

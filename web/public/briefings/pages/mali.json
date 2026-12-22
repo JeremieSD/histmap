@@ -1,0 +1,138 @@
+{
+ "id": "mali",
+ "name": "Mali",
+ "asOf": "2026-12-22",
+ "summary": "Mali is ruled by a military junta under Assimi Goïta, who holds a renewable five-year term from 2025. All political parties are dissolved, and no election is planned. Jihadists blockade fuel, and an April 2026 offensive killed the defence minister.",
+ "system": "Military junta",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Assimi Goïta",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Abdoulaye Maïga",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Goïta took power in the coups of 2020 and 2021. A new constitution of 2023 made the system presidential, and in May 2025 he dissolved all 297 political parties after pro-democracy protests. In July 2025 a law gave him a five-year term that can be renewed without limit, and there are no immediate plans for elections. A National Transitional Council of 133 members, appointed by the president, acts as legislature. In 2026 the junta arrested a newspaper editor in February on a charge of insulting a foreign head of state, and a critic, the former education minister Mountaga Tall, was abducted on 2 May by unidentified people.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The jihadist group JNIM attacks mines, villages and army posts. On 25 April 2026 JNIM and the Azawad Liberation Front carried out coordinated attacks across the country and killed the defence minister, Sadio Camara, and Goïta took the post himself on 4 May. JNIM blocks fuel supplies, and the government began nationwide fuel rationing in January. More than 50 soldiers and Russian Africa Corps personnel died in an ambush in the Gao region in July. Human Rights Watch attributes an airstrike that killed civilians in Mopti Region to the Russian Africa Corps.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mali is one of the poorest countries. Gold made up 80% of exports in 2024, and 80% of people work in farming, fishing or herding. The state set up a body in July 2026 to centralise the trade in artisanal gold, and the junta created a new ministerial post for mining in January. Donors cut back their activity during the instability of the 2020s, and the state borrows on regional financial markets.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In April Mali withdrew its recognition of the Sahrawi Arab Democratic Republic and backed Morocco's autonomy plan for Western Sahara. In July it restored relations with Algeria after a year of tension. The United States lifted sanctions on three officials over their links to the Wagner Group in February. In August Goïta pardoned a French man who had been given 20 years for an alleged plot to destabilise the government.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The junta stays in power with no election: Goïta's term runs for five years from 2025 and can be renewed, and there are no immediate plans for a vote.",
+   "refs": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The war with JNIM and rebels continues. Attacks went on through April, July and August 2026, and the fuel blockade led to rationing from January.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 5%: the World Bank forecasts 5% in 2026 and 5.2% in 2027. Gold made up 80% of exports in 2024.",
+   "refs": [
+    1,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the junta keeps control after the loss of its defence minister is undecided. It depends on whether it can contain the JNIM and rebel offensive.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "National Transitional Council",
+  "seats": 133
+ },
+ "partiesNote": {
+  "text": "All 297 political parties were dissolved by decree on 13 May 2025, so none is listed. The junta rules through the National Committee for the Salvation of the People, chaired by Goïta. JNIM and the Azawad Liberation Front are armed groups that fight the state.",
+  "refs": [
+   2,
+   5
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Mali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392191045",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 in Mali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380072754",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "National Transitional Council (Mali)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388777805",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Next Malian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1348293167",
+   "date": "2026-04-11"
+  },
+  {
+   "title": "List of political parties in Mali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366262503",
+   "date": "2026-07-27"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  }
+ ]
+}

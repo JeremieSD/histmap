@@ -1,0 +1,339 @@
+{
+ "id": "papua-new-guinea",
+ "name": "Papua New Guinea",
+ "asOf": "2026-12-22",
+ "summary": "Papua New Guinea is led by Prime Minister James Marape, whose coalition holds almost all seats. It faces a general election in 2027, a dispute over Bougainville's independence vote and a turn towards China.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Charles III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "James Marape",
+   "party": "Pangu Pati"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Marape has led the government since 2019. His coalition has 102 of the 118 seats, and only the People's National Congress, with 13 seats, sits in opposition. Parties in the country have few ideological differences, and governments are unstable because members change parties. On 2 December 2026 parliament voted 81 to 25 not to ratify the result of the 2019 Bougainville referendum, in which the island voted for independence. In April soldiers blocked roads in Port Moresby to protest army recruitment practices linked to the former defence minister Billy Joseph, who is under investigation.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mining, oil and gas earn most export income, while farming and forestry employ most people. The World Bank reports growth of 6.2% in 2025 and expects 3.8% in 2026. Inflation was 4.4% in 2025. In August the cabinet approved money for provinces for a drought forecast by the weather service.",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In July 2026 the government said it would close Taiwan's representative office in Port Moresby, as part of a move to strengthen relations with China. In the same month the defence ministers of Papua New Guinea and New Zealand signed an agreement on defence cooperation.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "On 18 July two passenger boats sank on the way from the Duke of York Islands to Kokopo, and 27 of the 29 people on board died.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election is due in or before 2027, as the five-year term of parliament ends. No party won a majority in 2022, which is common, so another coalition is the usual result.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays steady, with World Bank forecasts of 3.8% in 2026 and 2027 and 3.1% in 2028.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The status of Bougainville is undecided. Parliament has refused to ratify the 2019 referendum, in which the island voted for independence, and the next step depends on how Bougainville's leaders respond.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07",
+   "text": "General election due in or before 2027",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Parliament",
+  "seats": 118
+ },
+ "partiesNote": {
+  "text": "More than 20 parties sit in parliament, and many have one to four seats. Parties reflect alliances between members more than ideas, and members often move between them. Eight members are independents. Only the main parties are listed.",
+  "refs": [
+   1,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Pangu Pati",
+   "short": "Pangu",
+   "role": "government",
+   "position": "Nationalist, developmentalist",
+   "seats": 42,
+   "aims": [
+    "Secure at least 55% total national benefit from major mining and petroleum projects",
+    "Reach a balanced budget in 2027 and 70% electricity access by 2030",
+    "Publish a national housing policy to make land and homes accessible, starting with formal-sector workers"
+   ],
+   "refs": [
+    3,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "United Resources Party",
+   "short": "URP",
+   "role": "government",
+   "position": "Resource nationalist",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "National Alliance Party",
+   "short": "NA",
+   "role": "government",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "People's Party",
+   "short": "PP",
+   "role": "government",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "People's First Party",
+   "short": "People's First",
+   "role": "government",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "SDP",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Papua New Guinea Party",
+   "short": "PNG Party",
+   "role": "government",
+   "position": null,
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "United Labour Party",
+   "short": "United Labour",
+   "role": "government",
+   "position": "Labourist",
+   "seats": 3,
+   "aims": [
+    "Defend the interests of workers"
+   ],
+   "refs": [
+    3,
+    18
+   ]
+  },
+  {
+   "name": "National Party",
+   "short": "NP",
+   "role": "government",
+   "position": null,
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    19
+   ]
+  },
+  {
+   "name": "People's National Congress",
+   "short": "PNC",
+   "role": "opposition",
+   "position": "Populist",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    3,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391805706",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 in Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389712977",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "National Parliament of Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390379608",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Economy of Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384437538",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Papua New Guinean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1342082654",
+   "date": "2026-03-06"
+  },
+  {
+   "title": "Pangu Pati",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969269",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Prime Minister Marape Says PNG Entering New Era Of Resource Development With Stronger National Returns",
+   "url": "https://www.pmnec.gov.pg/?p=5156",
+   "date": "2026-12-21",
+   "publisher": "Department of Prime Minister and NEC"
+  },
+  {
+   "title": "Prime Minister Marape Defends 2026 Budget, Outlines Security, Economic Reset and Long-Term Vision",
+   "url": "https://www.pmnec.gov.pg/?p=4126",
+   "date": "2026-12-21",
+   "publisher": "Department of Prime Minister and NEC"
+  },
+  {
+   "title": "Marape sets 90-day deadline for new national housing policy",
+   "url": "https://www.nbc.com.pg/post/31458/marape-sets-90-day-deadline-for-new-national-housing-policy",
+   "date": "2026-01-14",
+   "publisher": "NBC PNG"
+  },
+  {
+   "title": "United Resources Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000893",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Alliance Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388998958",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's Party (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000178",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's First Party (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979990",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Party (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009618",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Papua New Guinea Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000889",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "United Labour Party (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033828",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Party (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979960",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's National Congress (Papua New Guinea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979985",
+   "date": "2026-12-01"
+  }
+ ]
+}

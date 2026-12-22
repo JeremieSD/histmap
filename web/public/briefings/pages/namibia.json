@@ -1,0 +1,342 @@
+{
+ "id": "namibia",
+ "name": "Namibia",
+ "asOf": "2026-12-22",
+ "summary": "Namibia is led by President Netumbo Nandi-Ndaitwah, its first woman in the post, and SWAPO, which has governed since 1990 but now has only a bare majority. Unemployment is high and growth is expected to pick up slowly.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Netumbo Nandi-Ndaitwah",
+   "party": "SWAPO"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Elijah Ngurare",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Lucia Witbooi",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "SWAPO, the former independence movement, has governed since 1990 and is still dominant. In the election of November 2024 its candidate Netumbo Nandi-Ndaitwah won the presidency, but SWAPO fell to 51 of 104 seats, its weakest result since independence. The opposition parties criticised the extension of voting in some areas to 30 November because of poor planning, boycotted the declaration of results and said they would go to court. The Independent Patriots for Change (IPC) of Panduleni Itula is now the official opposition with 20 seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mining is the largest sector, followed by public administration and manufacturing, and the economy is closely tied to South Africa. Unemployment is about 19%, and it is higher among young people. Poverty remains significant, and income inequality is among the highest in the world. Growth fell to 1.7% in 2025, and the World Bank expects it to recover to 2.7% in 2026.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "SWAPO seems to be losing support among young voters, who are unhappy with low employment: its vote share fell from 87% in 2014 to 56% in 2019. Land reform is a central theme of several opposition parties. In May 2026 a minibus and a truck crashed on the B1 highway near Otjiwarongo and 11 people died.",
+   "refs": [
+    3,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Namibia keeps ties with states that backed its independence struggle, such as Cuba, and it works for closer links within the Southern African Development Community. Observers say SWAPO's relationship with China goes beyond ordinary diplomacy, and the party has aligned with Russia: in 2026 the Russian foreign ministry said that United Russia and SWAPO are cooperating against colonialism and neocolonialism. In March 2026 the government denied Starlink a telecommunications licence.",
+   "refs": [
+    1,
+    4,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth improves slowly: the World Bank forecasts 2.7% in 2026 and 3.4% in both 2027 and 2028, but high unemployment remains a pressure on the government.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due by about 2029 to 2030. SWAPO enters it with a bare majority, and the 2019 and 2024 results show the vote falling.",
+   "refs": [
+    2,
+    3,
+    4,
+    10
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The size of the SWAPO majority in the next election is not known. It depends on whether the party wins back young voters, who left it over joblessness, or whether the IPC and other new parties keep growing.",
+   "refs": [
+    3,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-03",
+   "text": "Latest date for the next general election; the Assembly's five-year term points to 2029",
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-03",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 104
+ },
+ "partiesNote": {
+  "text": "The National Assembly has 96 elected members and 8 appointed by the president. The government group of 59 seats is SWAPO's 51 elected members plus the 8 appointed members. Several small parties have one seat each.",
+  "refs": [
+   2,
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "SWAPO",
+   "short": "SWAPO",
+   "role": "government",
+   "position": "Left-wing nationalist",
+   "seats": 51,
+   "aims": [
+    "A \"just and equitable society\", as its 1989 manifesto said, and in 1998 a fairer spread of national income and a more varied economy",
+    "A restrictive abortion law and a rule that half of its list candidates are women"
+   ],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Independent Patriots for Change",
+   "short": "IPC",
+   "role": "opposition",
+   "position": "Grassroots democracy, anti-corruption",
+   "seats": 20,
+   "aims": [
+    "Halve the youth unemployment rate within five years",
+    "Cut the number of ministries from 24 to 13",
+    "Charge no income tax on company profits under N$2 million, cap the non-mining corporate rate at 22% and raise the VAT threshold to N$2 million of turnover",
+    "Create a red-tape committee to move Namibia into the top 25% of the world business ranking by 2030"
+   ],
+   "refs": [
+    2,
+    5,
+    11
+   ]
+  },
+  {
+   "name": "Affirmative Repositioning",
+   "short": "AR",
+   "role": "opposition",
+   "position": "Leftist",
+   "seats": 6,
+   "aims": [
+    "Land reform",
+    "Youth empowerment and social reform"
+   ],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Popular Democratic Movement",
+   "short": "PDM",
+   "role": "opposition",
+   "position": "Conservative, economically liberal",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    12
+   ]
+  },
+  {
+   "name": "Landless People's Movement",
+   "short": "LPM",
+   "role": "opposition",
+   "position": "Social democratic, land reform",
+   "seats": 4,
+   "aims": [
+    "Return land to landless Namibians, including indigenous communities that lost it",
+    "Agrarian reform and a federal system"
+   ],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "All People's Party",
+   "short": "APP",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Namibian Economic Freedom Fighters",
+   "short": "NEFF",
+   "role": "opposition",
+   "position": "Anti-capitalist, pan-Africanist",
+   "seats": 1,
+   "aims": [
+    "Land and natural resources owned by indigenous people",
+    "An end to foreign exploitation of the country's natural resources"
+   ],
+   "refs": [
+    14
+   ]
+  },
+  {
+   "name": "SWANU",
+   "short": "SWANU",
+   "role": "opposition",
+   "position": "Democratic socialist",
+   "seats": 1,
+   "aims": [
+    "State action to speed up land reform",
+    "An end to Namibian trade and diplomatic ties with Israel, as it called for in 2009"
+   ],
+   "refs": [
+    15
+   ]
+  },
+  {
+   "name": "Republican Party",
+   "short": "RP",
+   "role": "opposition",
+   "position": "Socially conservative, Christian democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    16
+   ]
+  },
+  {
+   "name": "National Unity Democratic Organisation",
+   "short": "NUDO",
+   "role": "opposition",
+   "position": "Herero minority politics",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Namibia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391094801",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly (Namibia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746457",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Namibian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387072062",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "SWAPO",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392075589",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Independent Patriots for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030375",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Namibia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387795164",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Affirmative Repositioning",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020464",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Landless People's Movement (Namibia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027801",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "IPC Abridged Manifesto 2024: Strengthening democracy and building the future",
+   "url": "https://www.ipc-namibia.com/_files/ugd/d77694_d4c44cd2a5584012a3a176cc82f7a817.pdf",
+   "date": "2024-09",
+   "publisher": "Independent Patriots for Change"
+  },
+  {
+   "title": "Popular Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979831",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "All People's Party (Namibia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389003446",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Namibian Economic Freedom Fighters",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389019244",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "SWANU",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388994018",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Republican Party (Namibia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979850",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Unity Democratic Organisation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391173963",
+   "date": "2026-12-12"
+  }
+ ]
+}

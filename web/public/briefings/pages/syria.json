@@ -1,0 +1,205 @@
+{
+ "id": "syria",
+ "name": "Syria",
+ "asOf": "2026-12-22",
+ "summary": "Syria is run by a transitional government under President Ahmed al-Sharaa, two years after the fall of the Assad regime. Sanctions are easing and the economy is recovering, but attacks, a Druze-held region in the south and Israeli strikes remain.",
+ "system": "Transitional presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Ahmed al-Sharaa",
+   "party": null
+  },
+  {
+   "role": "Speaker of the People's Assembly",
+   "name": "Abdul Hamid al-Awak",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Assad regime fell on 8 December 2024. Ahmed al-Sharaa, who led the rebel group Hayat Tahrir al-Sham, became transitional president in January 2025. A Constitutional Declaration of March 2025 set a five-year transition and ended the post of prime minister. The People's Assembly has 210 members: 140 chosen by committees that the government appointed, and 70 appointed by the president. No member is elected by direct vote. No law on political parties exists yet, and major parties have not emerged. The Druze-led Administrative Council of Jabal Bashan controls most of Suwayda governorate, and the government holds part of the north.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is recovering. Growth is projected at nearly 10% in 2026, and the improvement is credited to the easing of sanctions, better security and the return of skilled workers. Regional partners invest in energy and infrastructure. In October Syria and the World Bank agreed to set up a fund for recovery and reconstruction. Prices are a problem: the state news agency reports rises of 12% to 20% for food and oil during the 2026 Iran war, and fuel price rises in September caused the largest protests since the fall of Assad.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Attacks continue. Islamic State fighters carried out a suicide attack on a security headquarters in Al-Hasakah in November, and bombs and arms depot explosions killed people in several places. In August the leader of the Syrian Democratic Forces, Mazloum Abdi, announced the group's dissolution, and Syrian Kurds declared their integration into state institutions complete. Clashes between government forces and the Druze armed group of Hikmat al-Hijri in Suwayda continued in August. Christian leaders denounced kidnappings of Christians in November.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ties with the West and the Gulf improved. The United States removed Syria from its list of state sponsors of terrorism in August. The European Union decided in November to revive a cooperation agreement. Saudi Arabia and Syria signed a defence pact, and Syria sent soldiers to Saudi Arabia against the Houthis. Israel keeps striking targets in Syria, including an air base in August. In December an Israeli shell killed four UN peacekeepers in southern Syria.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The transition continues under al-Sharaa. The Constitutional Declaration sets five years from December 2024, and a presidential election is planned before December 2029.",
+   "refs": [
+    1,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong in the short term, as sanctions ease and reconstruction money arrives. High prices for food and fuel remain a risk for public anger, as the protests of September showed.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Syria gets competitive politics is undecided. No law on parties exists, and no one is elected by direct vote. It depends on whether the government passes a party law and holds direct elections.",
+   "refs": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The status of Suwayda is undecided. A Druze-led council holds most of the governorate and clashes with government forces continue. It depends on talks or on force.",
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-12",
+   "text": "Latest date for the next presidential election, at the end of the five-year transition",
+   "refs": [
+    6,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-12",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "People's Assembly",
+  "seats": 210
+ },
+ "partiesNote": {
+  "text": "No law regulates political parties, and major parties have not emerged. The Ba'athist-era National Progressive Front is banned. Of the 210 seats, about 171 are held by independents. Other members belong to or are linked to the Muslim Brotherhood and to Kurdish, Assyrian and Turkmen groups; a few seats are vacant.",
+  "refs": [
+   1,
+   2,
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Muslim Brotherhood in Syria",
+   "short": null,
+   "role": "opposition",
+   "position": "Sunni Islamist",
+   "seats": 25,
+   "aims": [
+    "Adopt a permanent constitution that is put to a popular referendum",
+    "Set up a transitional-justice process that reveals the truth, compensates victims and holds offenders to account",
+    "Build a plural system under the rule of law, with political freedoms and regulated party activity",
+    "Keep Syria united, with equal citizenship, and reject partition and demographic change"
+   ],
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Kurdish National Council",
+   "short": "ENKS",
+   "role": "opposition",
+   "position": "Kurdish nationalist, federalist",
+   "seats": 6,
+   "aims": [
+    "Kurdish autonomy within Syria",
+    "A federal system for Syria"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Syria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392787553",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Assembly of Syria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390074344",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "2025 Syrian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389434837",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "2026 in Syria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392626597",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Syria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392771076",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Syrian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392735299",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Muslim Brotherhood in Syria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391617440",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Statement of the Shura Council of the Muslim Brotherhood in Syria, fifth regular session 2026",
+   "url": "https://ikhwansyria.com/%d8%a8%d9%8a%d8%a7%d9%86-%d9%85%d8%ac%d9%84%d8%b3-%d8%b4%d9%88%d8%b1%d9%89-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a5%d8%ae%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%b3%d9%84%d9%85%d9%8a%d9%86-3/",
+   "date": "2026-09-27",
+   "publisher": "Muslim Brotherhood in Syria (ikhwansyria.com)"
+  },
+  {
+   "title": "Kurdish National Council",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013855",
+   "date": "2026-12-01"
+  }
+ ]
+}

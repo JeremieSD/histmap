@@ -1,0 +1,143 @@
+{
+ "id": "marshall-islands",
+ "name": "Marshall Islands",
+ "asOf": "2026-12-22",
+ "summary": "The Marshall Islands is led by President Hilda Heine, whom parliament chose by one vote in 2024. The economy rests on US payments, and the next election is due by November 2027. There are no legal parties.",
+ "system": "Parliamentary republic with an executive president",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Hilda Heine",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Parliament, the Nitijela, elects the president from among its 33 members. In January 2024 it chose Hilda Heine over the former president David Kabua by 17 votes to 16. Elections are officially nonpartisan, and there are no legal parties. Members still form loose, unofficial groups, and the 2024 vote for president was 17 to 16. In February 2026 the United States put sanctions on a former mayor, Anderson Jibas. It accused him of stealing from a trust for the resettlement of Bikini islanders and of supporting Chinese interests.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The islands have few resources and import far more than they export. Payments from the United States under the Compact of Free Association make up most of national income, and direct US aid has made up about 60% of a budget of US$90 million. The government is the largest employer. In November 2025 the finance ministry announced a universal basic income called ENRA, paid partly through a digital wallet and a digital bond backed by US Treasuries. The World Bank sees growth of about 2% in 2026.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Under the Compact, citizens can live and work in the United States without a visa. This has helped cut the population by more than 22% between 2000 and 2021.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election is due by November 2027, followed by a vote in parliament for the president. The 2023 result was very close, so the outcome is hard to foresee.",
+   "refs": [
+    2,
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low, with World Bank forecasts of 2% in 2026 and 2.4% in 2027.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how long the economy keeps depending on US payments under the Compact. The government is the largest employer, and direct US aid has made up most of the budget.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-11-15",
+   "text": "General election, latest date; parliament then elects the president",
+   "refs": [
+    2,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-11-15",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Nitijela",
+  "seats": 33
+ },
+ "partiesNote": {
+  "text": "No party is legally registered, and elections are officially nonpartisan. Most members of the Nitijela still belong to one of four informal groups: Aelon̄ Kein Ad, Kien Eo Am, the United People's Party and the United Democratic Party.",
+  "refs": [
+   2,
+   4,
+   5
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "2026 in the Marshall Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382309221",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Nitijela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747383",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Marshallese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375213601",
+   "date": "2026-09-16"
+  },
+  {
+   "title": "List of political parties in the Marshall Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1327975925",
+   "date": "2025-12-17"
+  },
+  {
+   "title": "Marshall Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392749571",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of the Marshall Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379918493",
+   "date": "2026-10-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Marshallese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1343916201",
+   "date": "2026-03-17"
+  }
+ ]
+}

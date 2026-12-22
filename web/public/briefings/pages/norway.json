@@ -1,0 +1,346 @@
+{
+ "id": "norway",
+ "name": "Norway",
+ "asOf": "2026-12-22",
+ "summary": "Norway is led by Prime Minister Jonas Gahr Støre's Labour minority government, which relies on four left and centre parties in parliament. King Harald V died in August 2026 and his son Haakon VIII became king. Energy prices and a US tariff weigh on the economy.",
+ "system": "Constitutional monarchy, parliamentary democracy",
+ "leaders": [
+  {
+   "role": "Monarch",
+   "name": "Haakon VIII",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Jonas Gahr Støre",
+   "party": "Labour"
+  },
+  {
+   "role": "President of the Storting",
+   "name": "Masud Gharahkhani",
+   "party": "Labour"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Labour won the election of 8 September 2025 with 53 of 169 seats, and Jonas Gahr Støre continued as prime minister with a minority government. He needs votes from the Socialist Left, Centre, Red and Green parties, which together hold 35 seats. The Progress Party gained 26 seats to reach 47 and is now the largest opposition party. Budget talks show the strain: the Green Party said it would vote against the 2027 budget until a deal was reached on 7 December 2026.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Norway is a rich economy that lives on oil income and a large state role in key companies. In 2026 surging energy costs linked to the Strait of Hormuz crisis hit households and firms. In March the Storting temporarily cut petrol and diesel taxes, and in November the airline Norse Atlantic's operating unit went bankrupt, citing fuel costs. On 24 July the United States put a 12.5% tariff on Norway, citing alleged forced labour in supply chains.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "King Harald V died on 28 August 2026, and his son Haakon VIII became king. Crown Princess Mette-Marit had a lung transplant in June. Her son Marius Borg Høiby was convicted in June of 34 charges, including two counts of rape, and sentenced to four years in prison. In July the largest residential fire in modern Norwegian history destroyed more than 100 homes in Drammen.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In September Norway put sanctions on products from Israeli settlements in the West Bank and pledged 125 million kroner more in aid to Palestine. Security incidents in 2026 include an explosion at the US embassy in Oslo on 8 March, which led to the arrest of three brothers, and a cyberattack claimed by pro-Russian hackers on several government agencies on 24 August.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays weak. The OECD forecasts 1.3% in 2026, then 0.6% in 2027 and 0.4% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Labour minority government keeps governing by budget deals with the Socialist Left, Centre, Red and Green parties. The next election is due in September 2029.",
+   "refs": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how stable these deals are. The Green Party opposed the 2027 budget until 7 December, and Labour has no majority without all its supporting parties.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-09",
+   "text": "Parliamentary election",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-09",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Storting",
+  "seats": 169
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Labour Party",
+   "short": "Ap",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 53,
+   "aims": [
+    "Keep total taxes and duties from rising under a Labour-led government (2025-2029 pledge)",
+    "Build 130,000 new homes by 2029 and at least 3,000 student homes a year",
+    "Cut health waiting times and carry out a large health reform",
+    "Crack down on gangs and take a tougher line on youth crime"
+   ],
+   "refs": [
+    1,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Socialist Left Party",
+   "short": "SV",
+   "role": "support",
+   "position": "Left-wing, eco-socialist",
+   "seats": 9,
+   "aims": [
+    "A strong public sector and stronger social welfare programmes",
+    "Stronger environmental protection",
+    "Keep Norway outside the EU and the EEA",
+    "Replace the monarchy with a republic"
+   ],
+   "refs": [
+    1,
+    11
+   ]
+  },
+  {
+   "name": "Centre Party",
+   "short": "Sp",
+   "role": "support",
+   "position": "Agrarian, centre",
+   "seats": 9,
+   "aims": [
+    "Protect Norwegian farmers with tariffs and protectionist policy",
+    "Decentralisation of power"
+   ],
+   "refs": [
+    1,
+    12
+   ]
+  },
+  {
+   "name": "Red Party",
+   "short": "R",
+   "role": "support",
+   "position": "Far-left, socialist",
+   "seats": 9,
+   "aims": [
+    "Replace capitalism with socialism and nationalise large enterprises",
+    "High taxes on the wealthy and a strong welfare state",
+    "Replace the EEA agreement with a trade agreement"
+   ],
+   "refs": [
+    1,
+    13
+   ]
+  },
+  {
+   "name": "Green Party",
+   "short": "MDG",
+   "role": "support",
+   "position": "Centre-left, green",
+   "seats": 8,
+   "aims": [
+    "Stop Norwegian petroleum extraction by 2040",
+    "A tax on wasteful consumption and a reform of agriculture towards organic crops",
+    "Replace the monarchy with a republic"
+   ],
+   "refs": [
+    1,
+    14
+   ]
+  },
+  {
+   "name": "Progress Party",
+   "short": "FrP",
+   "role": "opposition",
+   "position": "Right-wing populist, national conservative",
+   "seats": 47,
+   "aims": [
+    "Lower taxes, including removal of inheritance tax and property tax",
+    "Spend more of the oil fund on roads, hospitals and other infrastructure",
+    "A strict immigration policy",
+    "A smaller bureaucracy and public sector"
+   ],
+   "refs": [
+    1,
+    15
+   ]
+  },
+  {
+   "name": "Conservative Party",
+   "short": "H",
+   "role": "opposition",
+   "position": "Centre-right, liberal conservative",
+   "seats": 24,
+   "aims": [
+    "Free-market policy with tax cuts and less public spending",
+    "Keep a large welfare state and the Nordic model",
+    "Support for the monarchy, the armed forces and the Church of Norway"
+   ],
+   "refs": [
+    1,
+    16
+   ]
+  },
+  {
+   "name": "Christian Democratic Party",
+   "short": "KrF",
+   "role": "opposition",
+   "position": "Christian democratic",
+   "seats": 7,
+   "aims": [
+    "Cut carbon emissions by at least 55% by 2030 from 1990 levels",
+    "Spend 1% of national income on development aid",
+    "Stay in NATO and the EEA but outside the EU"
+   ],
+   "refs": [
+    1,
+    17
+   ]
+  },
+  {
+   "name": "Liberal Party",
+   "short": "V",
+   "role": "opposition",
+   "position": "Centre to centre-right, social liberal",
+   "seats": 3,
+   "aims": [
+    "Higher taxes on activities that damage the environment",
+    "More labour immigration",
+    "Norwegian EU membership, after a national referendum"
+   ],
+   "refs": [
+    1,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Storting",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392686253",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2025 Norwegian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391874134",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2029 Norwegian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391873468",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Norway",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392832968",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Norway",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392439870",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Economy of Norway",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392419342",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Labour Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391526586",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Gir skatteløfte",
+   "url": "https://www.dagbladet.no/nyheter/gir-skattelofte/82007420",
+   "date": "2024-09-30",
+   "publisher": "Dagbladet"
+  },
+  {
+   "title": "Socialist Left Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391626285",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Centre Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391611399",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Red Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391935021",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Green Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390530723",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Progress Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389228924",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Conservative Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977292",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democratic Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391522546",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Liberal Party (Norway)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389853537",
+   "date": "2026-12-06"
+  }
+ ]
+}

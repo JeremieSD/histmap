@@ -1,0 +1,282 @@
+{
+ "id": "nepal",
+ "name": "Nepal",
+ "asOf": "2026-12-22",
+ "summary": "Nepal has a new government led by Prime Minister Balendra Shah. His Rastriya Swatantra Party won a landslide in March 2026, six months after youth protests brought down the old government. Many older parties lost badly.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Balendra Shah",
+   "party": "Rastriya Swatantra Party"
+  },
+  {
+   "role": "President",
+   "name": "Ram Chandra Paudel",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Youth protests in September 2025, sparked by a ban on 26 social media platforms and by anger at corruption and the children of politicians, forced Prime Minister K. P. Sharma Oli to resign. An interim government under Sushila Karki called an early election. On 5 March 2026 the Rastriya Swatantra Party (RSP) won 182 of 275 seats, the first one-party majority since 1999. Balendra Shah, known as Balen Shah, became prime minister on 27 March. The next day Oli was arrested over the crackdown on the 2025 protests.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is expected to slow to 2.3% in 2026 after 4.4% in 2025. Unemployment is 10.5%. Many workers leave to find jobs abroad, and money they send home has been a large part of the economy: 28% of output in 2018. In April 2026 the government moved to a two-day weekend in public offices and schools to save fuel.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Disasters and unrest marked 2026. A flash flood on the border with Tibet killed at least 1,451 people in August. Riots between Hindus and Muslims in the south in July left at least three people dead. In September an earthquake of magnitude 4.9 damaged houses in Mustang District. Road accidents killed many people, for example 20 pilgrims in Rolpa in April.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The RSP governs alone until the next election, due by March 2031. It has a clear majority and does not need coalition partners, and the opposition is split among five parties.",
+   "refs": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers slowly: the World Bank forecasts 4.2% for 2027 and 4.6% for 2028 after 2.3% in 2026.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The government pushes for changes to the political system that the RSP has long supported, such as a directly elected prime minister and recall elections. With 182 of 275 seats it has a strong position in the House.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the case against former prime minister Oli ends. He was arrested in March over the crackdown on the 2025 protests, and it depends on what the courts decide.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-03",
+   "text": "Latest date for the next presidential election, held by an electoral college of national and provincial lawmakers",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "date": "2031-03",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-03",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 275
+ },
+ "partiesNote": {
+  "text": "The speaker and the prime minister both come from the RSP. The governing group has 183 members, 182 of them from the RSP and one independent. The Nepali Communist Party was formed in November 2025 by a merger of ten leftist parties and groups, including the Maoist Centre; its coordinator is former prime minister Pushpa Kamal Dahal.",
+  "refs": [
+   7,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Rastriya Swatantra Party",
+   "short": "RSP",
+   "role": "government",
+   "position": "Centrist, liberal",
+   "seats": 182,
+   "aims": [
+    "Elect the prime minister and the chief ministers of the seven provinces directly",
+    "Introduce recall elections, a right to reject all candidates, and absentee ballots",
+    "Fight corruption with a whistleblower law and an anti-corruption police",
+    "Give the private sector a larger role in services and end income tax for the lowest earners"
+   ],
+   "refs": [
+    1,
+    8
+   ]
+  },
+  {
+   "name": "Nepali Congress",
+   "short": "NC",
+   "role": "opposition",
+   "position": "Social democratic, centrist",
+   "seats": 38,
+   "aims": [
+    "Non-alignment and good relations with India",
+    "Limit terms: one for the President, two for the prime minister and chief ministers, and one for party-list MPs",
+    "Introduce a right to reject candidates and a right to recall elected officials",
+    "Exempt income up to NPR 1,000,000 from tax and give private investors incentives"
+   ],
+   "refs": [
+    1,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Communist Party of Nepal (Unified Marxist–Leninist)",
+   "short": "CPN (UML)",
+   "role": "opposition",
+   "position": "Left-wing, Marxist–Leninist",
+   "seats": 25,
+   "aims": [
+    "A socialist economy within a parliamentary system",
+    "A welfare system that gives social security to all citizens"
+   ],
+   "refs": [
+    12
+   ]
+  },
+  {
+   "name": "Nepali Communist Party",
+   "short": "NCP",
+   "role": "opposition",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Shram Sanskriti Party",
+   "short": "SSP",
+   "role": "opposition",
+   "position": "Anti-establishment, localist",
+   "seats": 7,
+   "aims": [
+    "Village-centric rather than Kathmandu-centric development, with sustainable industries in rural areas",
+    "A directly elected president with a five-year term and at most two terms",
+    "Recognise all indigenous languages as national languages, and a secular state",
+    "A three-day school week with more practical knowledge"
+   ],
+   "refs": [
+    7,
+    13
+   ]
+  },
+  {
+   "name": "Rastriya Prajatantra Party",
+   "short": "RPP",
+   "role": "opposition",
+   "position": "Hindu nationalist, monarchist",
+   "seats": 5,
+   "aims": [
+    "A ceremonial monarch and a directly elected prime minister",
+    "A fully proportional parliament",
+    "Scrap the provincial governments and strengthen local governments"
+   ],
+   "refs": [
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Nepal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392585010",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Nepal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392216235",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 Nepalese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387968698",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Nepal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375558991",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "House of Representatives (Nepal)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389209079",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rastriya Swatantra Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390713793",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Nepali Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391913925",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nepali Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389751032",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2026 Nepalese general election",
+   "url": "https://en.wikipedia.org/wiki/2026_Nepalese_general_election",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Communist Party of Nepal (Unified Marxist–Leninist)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391484883",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Shram Sanskriti Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040291",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rastriya Prajatantra Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976466",
+   "date": "2026-12-01"
+  }
+ ]
+}

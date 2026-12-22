@@ -1,0 +1,258 @@
+{
+ "id": "hungary",
+ "name": "Hungary",
+ "asOf": "2026-12-22",
+ "summary": "Péter Magyar and his Tisza party won a two-thirds majority in April 2026 and ended Viktor Orbán's 16 years in power. The new government is changing the constitution, prosecuting figures of the old order and unlocking frozen EU funds.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Péter Magyar",
+   "party": "Tisza"
+  },
+  {
+   "role": "President",
+   "name": "András Baka",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Tisza won 141 of 199 seats on 12 April 2026, and Orbán conceded defeat. Magyar became prime minister on 9 May. With its two-thirds majority Tisza has changed the Fundamental Law: a limit of two four-year terms for prime ministers, and in July an amendment that ended the term of President Tamás Sulyok, who had Fidesz's backing. Parliament elected András Baka, a former Supreme Court president, on 11 August. Fidesz and its supporters protested against the removal. Parliament also abolished the Sovereignty Protection Office. Two Orbán-era ministers, Miklós Seszták and Balázs Hankó, were taken into custody in September, and György Matolcsy in October.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth was 0.7% in both 2024 and 2025, and the OECD expects 1.7% in 2026. Consumer prices rose 4.4% in 2025. The main change is the end of the dispute with the EU: in October the EU Council closed its conditionality procedure and released €4.2 billion, after Parliament passed anti-corruption laws. In November Parliament approved a 1% wealth tax, and the 2027 budget bill was submitted on 30 October.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In October Parliament repealed most of the 2021 child protection law that limited LGBTQ content. In November Magyar announced a package of women's rights laws, including ratification of the Istanbul Convention. The government is overhauling public broadcasting: the state media agency MTVA was closed in July. The state also began to publish communist-era security files online in November.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Magyar's government is pro-EU, and Magyar has voiced support for adopting the euro. Tisza does not support arming Ukraine or sending troops there. In June the government lifted a ban on 12 Ukrainian newspapers, and in September it expelled ten Russian diplomats for \"unacceptable activities\". In June Fidesz and Our Homeland Movement supporters protested against the EU migration pact, and the government limited residence permits for guest workers.",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy picks up: the OECD forecasts growth of 1.7% in 2026, 2.1% in 2027 and 2.4% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due in April or May 2030. Orbán cannot be prime minister again under the new term limit, unless a future majority changes the rule.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Hungary adopts a new constitution. Magyar has proposed that a referendum approve one, and the present changes were made to the Fundamental Law as an interim step.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How far the investigations of Orbán-era officials go is undecided. Prosecutors have seized Fidesz servers, and a relative of Orbán has been arrested. Whether charges reach the top of the former government depends on the courts and the new prosecutor general.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-01",
+   "text": "The Budapest transport company BKK becomes a regional transport authority for the whole Budapest area",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2030-05",
+   "text": "Latest date for the next parliamentary election; it is planned for April or May",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "date": "2031-08",
+   "text": "Next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 199
+ },
+ "partiesNote": {
+  "text": "Fidesz and the Christian Democratic People's Party (KDNP) contest elections as an alliance and hold 52 seats together. Orbán and the KDNP leader Zsolt Semjén chose not to take up their seats; Fidesz's group leader in parliament is János Bóka. The other parties did not reach the 5% threshold.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Tisza",
+   "short": "TISZA",
+   "role": "government",
+   "position": "Centre-right, pro-European, populist",
+   "seats": 141,
+   "aims": [
+    "Recover the €20 billion of EU funds withheld from Hungary, to restart the economy and help small businesses; €4.2 billion was released in October 2026",
+    "End the system that it says Fidesz used to control society, and make the president directly elected in future",
+    "Strict migration rules, and adopt the euro",
+    "No arming of Ukraine, no troops there, and no faster EU accession for Ukraine"
+   ],
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Fidesz",
+   "short": "Fidesz",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 52,
+   "aims": [
+    "Oppose the EU migration pact and multiculturalism",
+    "Promote higher birth rates",
+    "Criticise EU sanctions on Russia",
+    "Return Orbán to power; its group leader says a new mandate could open further possibilities for this"
+   ],
+   "refs": [
+    1,
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Christian Democratic People's Party",
+   "short": "KDNP",
+   "role": "opposition",
+   "position": "Social conservative, Christian",
+   "seats": null,
+   "aims": [
+    "Defend traditional marriage",
+    "Oppose abortion and immigration"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Our Homeland Movement",
+   "short": "MH",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 6,
+   "aims": [
+    "Hold a referendum on leaving the EU",
+    "Autonomy for Hungarian communities abroad",
+    "Bring back the death penalty and conscription",
+    "End immunity for officials, and set up a Hungarian anti-corruption prosecutor instead of joining the European Public Prosecutor's Office"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Hungary",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391330771",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "National Assembly (Hungary)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391885502",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2030 Hungarian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388565634",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "2026 Hungarian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389933937",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Tisza Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390544714",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Hungarian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387372002",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Fidesz",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392749062",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Christian Democratic People's Party (Hungary)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390295962",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Our Homeland Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391933632",
+   "date": "2026-12-16"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "id": "austria",
+ "name": "Austria",
+ "asOf": "2026-12-22",
+ "summary": "Austria is governed by a three-party coalition of the People's Party, the Social Democrats and NEOS under Chancellor Christian Stocker. The far-right Freedom Party won the 2024 election but sits in opposition, and the economy is growing only slowly.",
+ "system": "Federal semi-presidential republic",
+ "leaders": [
+  {
+   "role": "Chancellor",
+   "name": "Christian Stocker",
+   "party": "Austrian People's Party"
+  },
+  {
+   "role": "President",
+   "name": "Alexander Van der Bellen",
+   "party": "Independent (The Greens)"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The far-right Freedom Party (FPÖ) won the election of 29 September 2024 with 28.8% of the vote, its best result ever. It did not enter the government. Since 3 March 2025 the country has been run by a coalition of the People's Party, the Social Democrats and NEOS under Chancellor Christian Stocker. The three parties hold 109 of the 183 seats in the National Council. The FPÖ, with 57 seats, is the largest opposition party. Walter Rosenkranz, a member of the FPÖ, is the speaker of the National Council.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy shrank in 2023 and 2024 and grew by only 0.7% in 2025. Austria relies on industry and tourism, and Germany is its main trade partner, so a weak German economy hurts it. Inflation stood at 3.5% in 2025 and unemployment at 5.6%.",
+   "refs": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In 2026 Austria took a rotating seat on the UN Security Council. In April it refused US aircraft the use of its airspace for military operations against Iran. In May it expelled three staff of the Russian embassy for spying, and in September it kept the head of Iran's atomic energy agency from a conference in Vienna, because of US sanctions against him.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "A 21-year-old man was sentenced to 15 years in prison in May 2026 for taking part in a terror plot in Vienna in 2024. In November, several passenger aircraft were searched in Vienna after bomb threats, which proved false.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy recovers only slowly: the OECD forecasts growth of 0.8% in 2026, 1.0% in 2027 and 1.2% in 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A new president is elected in 2028. Alexander Van der Bellen has served two terms and cannot run again.",
+   "refs": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the three-party coalition lasts until the election of 2029. It has 109 of 183 seats. The FPÖ, which won the 2024 vote, stays outside the government.",
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-10-17",
+   "text": "Presidential election, expected date",
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "date": "2029-10-24",
+   "text": "Latest date for the next election to the National Council",
+   "refs": [
+    4,
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-10-17",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Council",
+  "seats": 183
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Austrian People's Party",
+   "short": "ÖVP",
+   "role": "government",
+   "position": "Christian-democratic, liberal-conservative",
+   "seats": 51,
+   "aims": [
+    "Ban the headscarf in schools for girls up to age 14, in a law drafted by its integration minister in 2025",
+    "Reform social assistance: full benefit only after six months of paying in, and cuts for people who refuse integration (bill of 2026)",
+    "Put a quota on family reunification for refugees, possibly close to zero, and set up return centres, including one in Rwanda"
+   ],
+   "refs": [
+    2,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Social Democratic Party of Austria",
+   "short": "SPÖ",
+   "role": "government",
+   "position": "Centre-left, social-democratic",
+   "seats": 41,
+   "aims": [
+    "Raise corporate tax to 24 percent, extend the bank levy by three years and raise the tax on real estate gains (budget 2027/28)",
+    "Put 2.5 billion euros of the 5 billion euro consolidation into care, health, education, child care and jobs"
+   ],
+   "refs": [
+    2,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "NEOS",
+   "short": "NEOS",
+   "role": "government",
+   "position": "Liberal, centrist",
+   "seats": 17,
+   "aims": [
+    "Lower taxes, less bureaucracy and less public spending (2019 programme)",
+    "A carbon tax, pension reform and more autonomy and funding for schools (2019 programme)",
+    "A federal Europe with a joint defence union",
+    "A prospect of EU membership for Ukraine once the war ends"
+   ],
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "name": "Freedom Party of Austria",
+   "short": "FPÖ",
+   "role": "opposition",
+   "position": "Far-right, populist",
+   "seats": 57,
+   "aims": [
+    "Present itself as guardian of Austrian identity and the Heimat (under Heinz-Christian Strache, 2005–2019)",
+    "Cut taxes, with qualified support for the welfare state",
+    "Oppose Turkey's accession to the EU and say Austria would then have to leave the EU"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "The Greens",
+   "short": "Grüne",
+   "role": "opposition",
+   "position": "Green, progressive",
+   "seats": 16,
+   "aims": [
+    "Expand the KlimaTicket public transport pass and night trains, and move freight from road to rail",
+    "Limit land use to 2.5 hectares a day with a binding soil protection strategy",
+    "Cut the working week step by step to 35 hours",
+    "Pass a lobbying transparency law and set up citizens' councils"
+   ],
+   "refs": [
+    2,
+    20,
+    21
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384075766",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "National Council (Austria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388741906",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Austrian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387627982",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Next Austrian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392202805",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "NEOS (Austria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392513424",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392311199",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Economy of Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392557801",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Austrian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383504114",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "2022 Austrian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374858140",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Austrian People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392446688",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Bundesregierung Stocker",
+   "url": "https://de.wikipedia.org/wiki/Bundesregierung_Stocker",
+   "date": null,
+   "publisher": "Wikipedia (German)"
+  },
+  {
+   "title": "Gstöttner: Die Österreichische Volkspartei setzt Meilensteine für mehr Gerechtigkeit, Sicherheit und einen starken Standort",
+   "url": "https://www.ots.at/presseaussendung/OTS_20261118_OTS0030/gstoettner-die-oesterreichische-volkspartei-setzt-meilensteine-fuer-mehr-gerechtigkeit-sicherheit-und-einen-starken-standort",
+   "date": "2026-11-18",
+   "publisher": "APA-OTS (press release of the ÖVP)"
+  },
+  {
+   "title": "Weitere Verschärfung des Asylrechts",
+   "url": "https://www.dievolkspartei.at/Weitere-Verschaerfung-des-Asylrechts",
+   "date": "2026",
+   "publisher": "Die Volkspartei (ÖVP)"
+  },
+  {
+   "title": "Social Democratic Party of Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390720787",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Wir ordnen die Finanzen (Doppelbudget 2027/28)",
+   "url": "https://www.spoe.at/regierung-doppelbudget-2027-2028/",
+   "date": "2026",
+   "publisher": "SPÖ"
+  },
+  {
+   "title": "Freedom Party of Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390261137",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "The Greens (Austria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390528808",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Partei / Programm",
+   "url": "https://www.gruene.at/partei",
+   "date": null,
+   "publisher": "Die Grünen"
+  }
+ ]
+}

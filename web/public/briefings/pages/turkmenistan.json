@@ -1,0 +1,228 @@
+{
+ "id": "turkmenistan",
+ "name": "Turkmenistan",
+ "asOf": "2026-12-22",
+ "summary": "Turkmenistan is an authoritarian state in which the Democratic Party dominates and no real opposition is allowed. President Serdar Berdimuhamedow holds office, but his father Gurbanguly chairs the People's Council, which holds the highest political authority. The economy lives on natural gas sold mainly to China.",
+ "system": "Presidential republic, authoritarian",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Serdar Berdimuhamedow",
+   "party": "Democratic Party of Turkmenistan"
+  },
+  {
+   "role": "National leader, Chairman of the People's Council",
+   "name": "Gurbanguly Berdimuhamedow",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Serdar Berdimuhamedow became president in 2022, after his father Gurbanguly, who had ruled since 2007, stepped down. He won 73% of the vote in an election that many international observers called neither free nor fair. Since January 2023 a \"national leader\" chairs the People's Council, which can amend the constitution, and holds the supreme political authority; the father is the chairman of that council. No real opposition party is allowed, and every registered party supports the president. Opposition groups, such as the Republican Party, operate in exile, because all opposition inside the country is banned.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The state dominates the economy, which relies on natural gas, oil and cotton. China has replaced Russia as the main buyer of gas, and the government has tried to find other export routes and to build up its own petrochemical industry. Growth has stayed around 6% a year, but changes in the prices of oil and gas and in export markets strongly affect results. In January 2026 the country legalised cryptocurrency mining and exchanges.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next votes bring no change of power. A parliamentary election is due around April 2028 and a presidential election by March 2029, and all registered parties back the president.",
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays tied to gas exports, mostly to China, so energy prices and Chinese demand decide its path.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How power is shared between the president and his father is unsettled for the long term. The father chairs the council that holds supreme authority, and nothing shows how the two roles will develop.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-04",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2029-03",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-04",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly",
+  "seats": 125
+ },
+ "partiesNote": {
+  "text": "Only three parties are legal, and all of them support the president. In practice the parties in parliament work together under the direction of the Democratic Party. No Turkmen election has been judged free and fair. The Agrarian Party holds 24 seats and the Party of Industrialists and Entrepreneurs 18; independents hold 18 more.",
+  "refs": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Party of Turkmenistan",
+   "short": "TDP",
+   "role": "government",
+   "position": "Authoritarian, Turkmen nationalist",
+   "seats": 65,
+   "aims": [
+    "Central planning of the economy, the basis of government services"
+   ],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Agrarian Party of Turkmenistan",
+   "short": "TAP",
+   "role": "support",
+   "position": "Agrarian, statist",
+   "seats": 24,
+   "aims": [
+    "Develop the agro-industrial sector, strengthen food security and carry out agricultural reforms"
+   ],
+   "refs": [
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "name": "Party of Industrialists and Entrepreneurs of Turkmenistan",
+   "short": "TSTP",
+   "role": "support",
+   "position": "Industrialist, statist",
+   "seats": 18,
+   "aims": [
+    "Develop private entrepreneurship and market relations, with more investment and new jobs",
+    "Secure the inviolability of property and protect the rights of industrialists and entrepreneurs"
+   ],
+   "refs": [
+    9,
+    12,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392025502",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Politics of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391546191",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2022 Turkmenistan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1351641945",
+   "date": "2026-04-29"
+  },
+  {
+   "title": "Republican Party of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388994575",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2026 in Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367000697",
+   "date": "2026-07-31"
+  },
+  {
+   "title": "Economy of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382699571",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Assembly of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747568",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Turkmen parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392716602",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Agrarian Party of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031259",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Industrialists and Entrepreneurs of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389016166",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390936620",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Türkmenistanyň Agrar partiýasy (home page)",
+   "url": "https://tap.gov.tm/",
+   "date": null,
+   "publisher": "Agrarian Party of Turkmenistan"
+  },
+  {
+   "title": "Türkmenistanyň Senagatçylar we Telekeçiler Partiýasy (about the party)",
+   "url": "https://tstp.gov.tm/",
+   "date": null,
+   "publisher": "Party of Industrialists and Entrepreneurs of Turkmenistan"
+  }
+ ]
+}

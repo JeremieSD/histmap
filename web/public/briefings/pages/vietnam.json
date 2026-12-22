@@ -1,0 +1,172 @@
+{
+ "id": "vietnam",
+ "name": "Vietnam",
+ "asOf": "2026-12-22",
+ "summary": "Vietnam is a one-party state, and Tô Lâm now holds both the top party post and the presidency after the party congress of January 2026. Growth is fast, exports to the US face a 12.5% tariff, and Hanoi is deepening ties with its neighbours.",
+ "system": "One-party communist state",
+ "leaders": [
+  {
+   "role": "General Secretary and President",
+   "name": "Tô Lâm",
+   "party": "Communist Party of Vietnam"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Lê Minh Hưng",
+   "party": "Communist Party of Vietnam"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Communist Party of Vietnam is the only legal party. At its 14th Congress, on 23 January 2026, it re-elected Tô Lâm as general secretary for five years. In the National Assembly election of 15 March, only candidates tied to the Fatherland Front, the party-led umbrella group, could run, and the party won 482 of 500 seats; independents won 18. The new Assembly made Tô Lâm president on 7 April, with all 495 deputies present voting yes, and appointed Lê Minh Hưng prime minister. On 19 March, days after the election, police arrested and beat an independent journalist who had posted critical comments about it.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Vietnam runs a mixed, socialist-oriented market economy with five-year plans, and it is an attractive destination for foreign investment and a leading agricultural exporter. Growth was 8% in 2025. On 24 July the United States imposed a 12.5% tariff on Vietnam, citing alleged forced labour in supply chains, and on 14 December the two countries signed an interim trade agreement. A law on artificial intelligence took effect on 1 March and requires labels on AI-generated content.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Tô Lâm toured the region in 2026: China in April, India, Sri Lanka, Thailand, Singapore and the Philippines in May. South Korea's president and Japan's prime minister visited Vietnam. On 9 December Vietnam and the Philippines signed a military logistics agreement, and in February Vietnam signed a US$250 million deal with an Israeli firm, Rafael, to make anti-tank missiles locally.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Party rule continues without a change. The leaders chosen in 2026 are due to serve five-year terms; the next Assembly election is due in March 2031.",
+   "refs": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays fast: the World Bank forecasts 6.8% in 2026, 7.1% in 2027 and 7.4% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Ties with Asian neighbours grow further, as the visits of 2026 and the logistics agreement with the Philippines suggest.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-03",
+   "text": "Latest date for the next National Assembly election",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-03",
+  "what": "National Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 500
+ },
+ "partiesNote": {
+  "text": "The Communist Party of Vietnam is the only legal party, and only groups tied to it may contest elections. Other parties exist abroad or work in secret; many of their members have been jailed for 'attempt to overthrow the government'. All candidates, independents included, are expected to belong to the Fatherland Front.",
+  "refs": [
+   1,
+   3,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Communist Party of Vietnam",
+   "short": "CPV",
+   "role": "government",
+   "position": "Communist",
+   "seats": 482,
+   "aims": [
+    "Put more emphasis on nationalism, development and protecting tradition, as Marxism–Leninism has become less prominent",
+    "A socialist-oriented market economy, the line since the Đổi Mới reforms of 1986",
+    "Keep the party's leading role in the state, which Article 4 of the constitution guarantees"
+   ],
+   "refs": [
+    1,
+    6,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392774272",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392217049",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Assembly of Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391935358",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 Vietnamese legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387194790",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "2026 Vietnamese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384473106",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Economy of Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390941000",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of political parties in Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383887088",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "Communist Party of Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392214438",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "cuba",
+ "name": "Cuba",
+ "asOf": "2026-12-22",
+ "summary": "Cuba is a one-party state in a deep energy and economic crisis. A US oil blockade since January 2026 has caused fuel shortages and island-wide blackouts, and the government has started new market reforms.",
+ "system": "One-party socialist republic",
+ "leaders": [
+  {
+   "role": "President and First Secretary of the Communist Party",
+   "name": "Miguel Díaz-Canel",
+   "party": "Communist Party of Cuba"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Manuel Marrero Cruz",
+   "party": "Communist Party of Cuba"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Communist Party of Cuba is the only legal party, and the constitution calls it the leading force of society and state. Each seat in the National Assembly has one candidate, and observers do not consider the elections democratic. Opposition and dissent are banned and repressed, and censorship is wide. Miguel Díaz-Canel is both president and first secretary. In March 2026 protesters set fire to a party office in Morón during demonstrations over blackouts, and five people were arrested.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "In January 2026 the United States put sanctions on oil sent to Cuba, after its strikes in Venezuela, and US president Donald Trump ordered tariffs on countries that export oil to the island. Mexico stopped its shipments. The energy minister said in May that diesel and fuel oil stocks were exhausted. Island-wide blackouts followed in July, August and September. Airlines stopped flights and Meliá closed 15 hotels. In June the party approved reforms with more private business, more autonomy for state firms and municipalities, and efforts to attract foreign investment.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Relations with the United States are tense. It put sanctions on Díaz-Canel in June and filed charges against the former party leader Raúl Castro in May over the 1996 shootdown of Brothers to the Rescue aircraft. Díaz-Canel said in March that Cuba was in talks with the Trump administration on the oil problem. Costa Rica broke relations in March, Ecuador expelled the Cuban ambassador, and Honduras and Jamaica ended agreements on Cuban medical staff. A Russian tanker brought oil in March.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Fuel shortages and blackouts continue in the near term. Island-wide blackouts recurred through September 2026, and oil supply depends on the US blockade.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next National Assembly election is due by March 2028, with one candidate per seat. The Assembly then chooses the president.",
+   "refs": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided whether the talks between Cuba and the United States bring any easing of the oil blockade. That depends on both governments.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided how far the June 2026 market reforms improve supply of goods. They depend on private business and foreign investment, while the energy crisis continues.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-03",
+   "text": "Latest date for the National Assembly election",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-03",
+  "what": "National Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly of People's Power",
+  "seats": 470
+ },
+ "partiesNote": {
+  "text": "Only the Communist Party is active in practice. No other party may campaign or nominate candidates on the island, and the small groups abroad cannot compete in elections. The party holds 442 of the 470 seats, and deputies stand with one candidate per seat. The Christian Liberation Movement, led by Eduardo Cardet, is one of the groups that call for democratic reform.",
+  "refs": [
+   1,
+   4,
+   7,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Communist Party of Cuba",
+   "short": "PCC",
+   "role": "government",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 442,
+   "aims": [
+    "Keep the one-party socialist system, with the party as leading force of state",
+    "Accept some market measures, and in 2019 the constitution recognised private property and foreign investment",
+    "Oppose US imperialism and the US embargo",
+    "Send doctors and other professionals to developing countries"
+   ],
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Christian Liberation Movement",
+   "short": "MCL",
+   "role": "outside",
+   "position": "Centre-right, Christian democratic",
+   "seats": null,
+   "aims": [
+    "A peaceful, non-violent move to democratic government",
+    "Political pluralism and respect for human rights",
+    "National reconciliation through dialogue among Cubans"
+   ],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391770561",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2026 in Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392490632",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Politics of Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392098535",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Communist Party of Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392213724",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Next Cuban parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381507246",
+   "date": "2026-10-23"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly of People's Power",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641834",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Christian Liberation Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388991095",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Social-Revolutionary Party of Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980360",
+   "date": "2026-12-01"
+  }
+ ]
+}

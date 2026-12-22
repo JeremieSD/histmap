@@ -1,0 +1,177 @@
+{
+ "id": "somalia",
+ "name": "Somalia",
+ "asOf": "2026-12-22",
+ "summary": "Somalia is in a constitutional crisis: the four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026 with no election planned. The federal government is also in conflict with regional states, and al-Shabaab holds much of the rural south.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "President (term ended 15 May 2026, disputed)",
+   "name": "Hassan Sheikh Mohamud",
+   "party": "Union for Peace and Development Party"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Hamza Abdi Barre",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The constitutional term of President Hassan Sheikh Mohamud formally ended on 15 May 2026, with no plan for the next election. Talks between the federal government and the opposition Somali Future Council, mediated by the United Kingdom and the United States, collapsed that day over the electoral process. Puntland's government said federal mandates have ended and that the institutions are in a transitional phase. Reports differ on who holds the presidency: Aden Madobe is named acting president since 15 May, while Hassan Sheikh Mohamud is still called president, with his status disputed. In March the Federal Parliament voted for a new constitution that allows direct election of MPs.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The Somali Civil War continues. The Al-Shabaab group controls much of the rural south. In April the defence ministry said security forces killed 27 al-Shabaab fighters in Jubaland. Pirates hijacked several ships off Puntland from April to October. In the south-west, the army took Baidoa on 30 March after the regional president Abdiaziz Laftagareen cut ties with the federal government two weeks earlier, and at least 40 fighters died there in clashes on 6 December. In August Puntland forces seized a federal military camp near Galkayo.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Most people herd animals or farm, and money sent home by Somalis abroad is a main source of income. Growth was 3.1% in 2025 and the World Bank expects 2.8% in 2026. Unemployment is about 19%. Hunger is severe: close to 6 million people, one third of the population, face serious food shortages. In January the United States suspended all aid to the federal government after allegations of theft of food aid.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Relations with the United Arab Emirates have broken down: Somalia cancelled all bilateral agreements in January and expelled the Emirati ambassador in November, accusing the UAE of backing armed forces outside federal control. In February it signed a military cooperation agreement with Saudi Arabia. In January Israel recognised Somaliland, which declared itself a country and has been effectively independent since the early 1990s, and its foreign minister visited the territory.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "How the crisis over the mandate ends is undecided. It depends on whether the government and the opposition Somali Future Council agree on an electoral process, which they could not do in May 2026.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Fighting between the federal government and regional forces continues in the south-west and in Puntland, as the clashes at Baidoa in December and at Galkayo in August show.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low at about 3%: the World Bank forecasts 2.8% in 2026 and 3.1% in 2027.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "House of the People",
+  "seats": 275
+ },
+ "partiesNote": {
+  "text": "Somalia has had no direct multi-party election since 1969: the parliament is chosen indirectly and then elects the president. The mandate of the federal institutions is disputed. Al-Shabaab, which is not a party, controls much of the rural south.",
+  "refs": [
+   2,
+   3,
+   6
+  ]
+ },
+ "parties": [
+  {
+   "name": "Union for Peace and Development Party",
+   "short": "UPD",
+   "role": "government",
+   "position": "Conservative, moderate Islamist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "CAHDİ Party",
+   "short": "CAHDI",
+   "role": "opposition",
+   "position": "Liberal, federalist",
+   "seats": null,
+   "aims": [
+    "Opposed the electoral changes of President Hassan Sheikh Mohamud in 2023, among them a longer term limit from four to five years"
+   ],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Tayo Political Party",
+   "short": "Tayo",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392572359",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392219578",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388360700",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Economy of Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390586123",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2022 Somali presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340805078",
+   "date": "2026-02-27"
+  },
+  {
+   "title": "Union for Peace and Development Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027471",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "CAHDİ Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020353",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Tayo Political Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039206",
+   "date": "2026-12-01"
+  }
+ ]
+}

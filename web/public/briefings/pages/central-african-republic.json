@@ -1,0 +1,209 @@
+{
+ "id": "central-african-republic",
+ "name": "Central African Republic",
+ "asOf": "2026-12-22",
+ "summary": "President Faustin-Archange Touadéra won a third term in the election of December 2025, after term limits were removed. The country is among the poorest in the world, and armed groups have held large areas in recent years.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Faustin-Archange Touadéra",
+   "party": "United Hearts Movement"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Félix Moloua",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Touadéra has been president since 2016. A referendum in 2023, which the opposition boycotted, removed the two-term limit and lengthened the term from five to seven years. In the election of 28 December 2025 he won with over 70% of the vote, ahead of the former prime minister Anicet-Georges Dologuélé. The Constitutional Court confirmed the result on 19 January 2026. Human Rights Watch accuses his party of repressing the opposition and trying to keep opposition candidates off the ballot. The second round of the parliamentary vote took place on 26 April 2026. The V-Dem democracy indices described the country as autocratising in 2024.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Armed groups have held large areas of the country since the civil war that began in 2013, and in 2018 the government did not control much of it. In 2023 the Wagner Group gave security and logistical support for the referendum. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
+   "refs": [
+    1,
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The country is landlocked and among the least developed in the world, with income per person of $874 in 2025. Most people farm for their own needs, and diamonds, timber and gold bring in export money. Growth was 5.5% in 2025, and the World Bank expects 2.3% in 2026. On 19 August a landslide at an artisanal gold mine at Zamboye killed at least 100 people.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Touadéra stays in power. The seven-year term runs to about January 2033, and the next general election is listed for then.",
+   "refs": [
+    4,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows after a strong 2025: the World Bank forecasts 2.3% in 2026, 3.1% in 2027 and 3.2% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the state gains control of areas held by armed groups is undecided. Courts are dealing with crimes of the past: the trial of the former president Bozizé in absentia began in June 2026.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2033-01",
+   "text": "Next presidential and parliamentary elections",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2033-01",
+  "what": "Presidential and parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 140
+ },
+ "partiesNote": {
+  "text": "Seat counts are incomplete: the parties and independents with known seats hold fewer than 140 seats between them, and 15 seats are held by independents. Another count gives the United Hearts Movement 40 seats instead of 50. The party of former president Bozizé, Kwa Na Kwa, has no known seat count.",
+  "refs": [
+   3,
+   5,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "United Hearts Movement",
+   "short": "MCU",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 50,
+   "aims": [
+    "Build 2,500 classrooms, open 20 vocational training centres and hire 6,000 teachers during 2026-2032",
+    "Rehabilitate health facilities and build regional hospitals",
+    "Raise the army from 26,000 to 50,000 soldiers",
+    "Bring safe drinking water to 65% of the population with 2,000 public fountains and 500 water towers"
+   ],
+   "refs": [
+    3,
+    4,
+    5,
+    10
+   ]
+  },
+  {
+   "name": "Union for Central African Renewal",
+   "short": "URCA",
+   "role": "opposition",
+   "position": "Social liberal",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Movement for the Liberation of the Central African People",
+   "short": "MLPC",
+   "role": "outside",
+   "position": "Social democratic, democratic socialist",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Central African Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391597546",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2026 in the Central African Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386249462",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "National Assembly (Central African Republic)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391506431",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2025–26 Central African general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392439395",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "United Hearts Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030752",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of the Central African Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376646589",
+   "date": "2026-09-25"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Convergence \"Kwa Na Kwa\"",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986303",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Centrafrique – Présidentielle 2025 : Faustin-Archange Touadéra présente sa vision 2026–2032",
+   "url": "https://africa24tv.com/?p=179752",
+   "date": "2025-12-16",
+   "publisher": "Africa24 TV"
+  },
+  {
+   "title": "Union for Central African Renewal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023260",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Movement for the Liberation of the Central African People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986013",
+   "date": "2026-12-01"
+  }
+ ]
+}

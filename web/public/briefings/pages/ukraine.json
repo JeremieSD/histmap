@@ -1,0 +1,317 @@
+{
+ "id": "ukraine",
+ "name": "Ukraine",
+ "asOf": "2026-12-22",
+ "summary": "Ukraine is in its fifth year of war with Russia under martial law, so no elections are held. In 2026 President Zelenskyy changed his prime minister and army chief, and short Christmas and New Year truces were announced for the end of the year.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Volodymyr Zelenskyy",
+   "party": "Servant of the People"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Serhii Koretskyi",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Martial law has been in force since Russia's invasion in February 2022. The law bans presidential, parliamentary and local elections, so the last national votes were in 2019, and Zelenskyy and the parliament stay in office. Parliament has extended martial law 21 times, most recently until 29 January 2027. In 2026 Zelenskyy reshuffled his team: prime minister Yulia Svyrydenko resigned in July and Serhii Koretskyi replaced her, defence minister Mykhailo Fedorov was dismissed, which set off protests, and army chief Oleksandr Syrskyi was replaced by Mykhailo Drapatyi on 21 July. Corruption cases continued, and the prosecutor general resigned in September. The V-Dem Institute reports democratic backsliding.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Ukraine is among the poorest countries in Europe. Growth was 1.8% in 2025, and the World Bank expects 1.2% in 2026 and a faster recovery after that. Inflation was 12.7% in 2025. Much of the growth comes from the war industry. Foreign money keeps the state running: in April the EU approved a loan package of 90 billion euros. Russian attacks on energy led Zelenskyy to declare an energy emergency in January, and corruption remains an obstacle to joining the EU.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Russian air attacks continue; one destroyed the National Chernobyl Museum in Kyiv in May. In December a car bomb in Kyiv killed four people, among them Brigadier General Serhiy Sirchenko. On 11 December US President Donald Trump announced that Russia's president Vladimir Putin agreed to a ceasefire for the New Year (31 December to 2 January) and Orthodox Christmas (6 to 8 January), and a prisoner exchange of 3,404 people agreed in Abu Dhabi was confirmed. In September Russia held legislative elections in the occupied areas it seized in 2022 for the first time.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ukraine depends on Western money and arms. The US approved a $2.68 billion air defence sale in September, and 36 countries and the EU joined the Special Tribunal for the Crime of Aggression in May. Ties with neighbours are strained: Hungary and Slovakia stopped diesel exports in February, and Slovakia stopped emergency electricity, citing attacks on the Druzhba pipeline, Bulgaria said in June it would stop weapons supplies, and Poland's president stripped Zelenskyy of a state honour. South Korea recalled its ambassador in October after Ukraine revealed the transfer of North Korean prisoners of war to Seoul.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Martial law stays and elections wait. Parliament extends it in 90-day periods, now until 29 January 2027, and the law bans elections while it lasts. The election process would start within a month of its end.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers only after 2026. The World Bank forecasts 1.2% for 2026, 4% for 2027 and 4.5% for 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the war ends or the fighting is paused for long is not known. Short truces were announced for the New Year and Orthodox Christmas. In October Zelenskyy proposed a ceasefire so that an election could be held, and Russia refused; later that month the White House announced a ceasefire agreed by Zelenskyy and Putin.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Zelenskyy stands again is undecided. In December 2025 he said he would run if the next election were held during the war, and he was unsure about peacetime.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "text": "New Year truce announced by Trump, until 2 January; an Orthodox Christmas truce follows from 6 to 8 January",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "text": "Martial law runs out unless parliament extends it again",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "next": null,
+ "chamber": {
+  "name": "Verkhovna Rada",
+  "seats": 450
+ },
+ "partiesNote": {
+  "text": "No election has been held since 2019, and 60 of 450 seats are vacant. Several groups are parliamentary groups, not parties with a programme: Dovira, For the Future and Restoration of Ukraine back the government. The Opposition Platform – For Life, the pro-Russian party that held 43 seats after 2019, was banned after the invasion of 2022, and its former deputies sit in the Platform for Life and Peace. Smaller blocs of independents and others hold 38 seats.",
+  "refs": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Servant of the People",
+   "short": "SN",
+   "role": "government",
+   "position": "Centrist, liberal, pro-European",
+   "seats": 229,
+   "aims": [
+    "Direct democracy and anti-corruption proposals (2019 programme)",
+    "More cooperation with the EU and NATO"
+   ],
+   "refs": [
+    1,
+    7,
+    13
+   ]
+  },
+  {
+   "name": "Platform for Life and Peace",
+   "short": "PZZhM",
+   "role": "support",
+   "position": "Social democratic, claimed pro-European",
+   "seats": 21,
+   "aims": [
+    "Says it supports Ukrainian accession to the EU and NATO",
+    "Protect the Russian language and oppose the ban on the Ukrainian Orthodox Church (Moscow Patriarchate)"
+   ],
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Dovira",
+   "short": "Dovira",
+   "role": "support",
+   "position": "Regionalist",
+   "seats": 19,
+   "aims": [],
+   "refs": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "For the Future",
+   "short": "ZM",
+   "role": "support",
+   "position": "Liberal, populist",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    7,
+    10
+   ]
+  },
+  {
+   "name": "Restoration of Ukraine",
+   "short": "Restoration",
+   "role": "support",
+   "position": null,
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    7,
+    11
+   ]
+  },
+  {
+   "name": "European Solidarity",
+   "short": "ES",
+   "role": "opposition",
+   "position": "Liberal conservative, pro-European",
+   "seats": 26,
+   "aims": [
+    "Reform of law enforcement and an independent judiciary",
+    "Privatise Ukrainian coal mines, with social support for the workers"
+   ],
+   "refs": [
+    7,
+    14
+   ]
+  },
+  {
+   "name": "Batkivshchyna",
+   "short": "Batkivshchyna",
+   "role": "opposition",
+   "position": "Populist, social democratic",
+   "seats": 24,
+   "aims": [
+    "Social guarantees, a luxury tax and protection for national industry",
+    "No privatisation of state enterprises and strategic objects",
+    "Stronger anti-corruption bodies and an independent judiciary"
+   ],
+   "refs": [
+    7,
+    15
+   ]
+  },
+  {
+   "name": "Holos",
+   "short": "Holos",
+   "role": "opposition",
+   "position": "Liberal, pro-European",
+   "seats": 20,
+   "aims": [
+    "Fight corruption by de-oligarchisation and modern technology in the state",
+    "A land market and privatisation of state-owned enterprises",
+    "Replace constituency seats with open-list proportional representation"
+   ],
+   "refs": [
+    7,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391023712",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2026 in Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392687889",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next Ukrainian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392327351",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Next Ukrainian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390114349",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Economy of Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392534948",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Verkhovna Rada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391316605",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Platform for Life and Peace",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392592111",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Dovira",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030691",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "For the Future (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389014182",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Restoration of Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033891",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Opposition Platform – For Life",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392663456",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Servant of the People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391787195",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "European Solidarity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981247",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Batkivshchyna",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392573341",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Holos (Ukraine)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028331",
+   "date": "2026-12-01"
+  }
+ ]
+}

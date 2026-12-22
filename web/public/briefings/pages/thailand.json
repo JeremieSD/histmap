@@ -1,0 +1,316 @@
+{
+ "id": "thailand",
+ "name": "Thailand",
+ "asOf": "2026-12-22",
+ "summary": "Thailand has a conservative government under Anutin Charnvirakul, whose Bhumjaithai Party won the February 2026 election and rules with Pheu Thai. Voters also backed a new constitution, growth is slow, and a border dispute with Cambodia continues.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Anutin Charnvirakul",
+   "party": "Bhumjaithai Party"
+  },
+  {
+   "role": "King (head of state)",
+   "name": "Vajiralongkorn",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Two prime ministers fell in court rulings in 2024 and 2025 before Anutin took office with the support of the People's Party, which asked him to call an election. On 8 February 2026 his Bhumjaithai Party won 192 of 500 seats, and was seen as helped by nationalist feeling after the clash with Cambodia. The People's Party came second with 120. Bhumjaithai formed a coalition with Pheu Thai, and the House re-elected Anutin on 19 March by 293 votes. Voters also backed, by two-thirds, a motion to replace the 2017 constitution. Thaksin Shinawatra left prison on 11 May. On 15 December a court raised the lese majeste sentence of lawyer Arnon Nampa to 36 years.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Exports drive the economy, so US trade policy matters: on 24 July the United States imposed a 12.5% tariff, citing alleged forced labour in supply chains. Low productivity, poor education and high household debt hold back growth, and prices fell slightly in 2025. In 2026 the government cut visa-free stays for citizens of dozens of countries.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "An insurgency continues in the south: bomb and arson attacks hit Narathiwat, Yala and Pattani, and militants killed five paramilitary soldiers at a checkpoint in Narathiwat on 22 July. On the Cambodian border, soldiers were hurt by landmines and unexploded munitions in January and February, and Thailand revoked a 2001 maritime agreement with Cambodia on 5 May. Cambodia then asked for compulsory conciliation under the UN law of the sea convention, and Thailand agreed on 5 June to send representatives.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due by 25 March 2030. Until then the Bhumjaithai-Pheu Thai coalition holds 287 seats and the Kla Tham Party adds 57 supporting seats, out of 500.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the OECD forecasts 2.4% in 2026, 2.0% in 2027 and 2.5% in 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open what replaces the 2017 constitution and when. Voters backed a new one in February 2026, and what a new text contains and how fast it comes is undecided.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The maritime dispute with Cambodia goes through the conciliation process under the UN law of the sea convention that Cambodia requested in June and Thailand accepted.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-03-25",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-03-25",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 500
+ },
+ "partiesNote": {
+  "text": "The government has 287 seats. The Kla Tham Party, with 57 seats, supports it without holding ministries. Small parties are not listed. A Constitutional Court ruling on whether codes printed on the ballots broke the rules was due in September 2026.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Bhumjaithai Party",
+   "short": "BJT",
+   "role": "government",
+   "position": "Conservative, populist",
+   "seats": 192,
+   "aims": [],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Pheu Thai Party",
+   "short": "PT",
+   "role": "government",
+   "position": "Populist, liberal conservative",
+   "seats": 75,
+   "aims": [
+    "Scrap military conscription",
+    "Keep the lese majeste laws and oppose reform of the monarchy",
+    "Pro-business, economically liberal policy; it cut corporate tax under the Yingluck government (2011–2014)"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Palang Pracharath Party",
+   "short": "Palang Pracharath",
+   "role": "government",
+   "position": "Right-wing, national conservative",
+   "seats": 5,
+   "aims": [
+    "The Pracharat scheme begun under the 2014–2019 military government: cheap housing, debt relief for workers and farmers, payments for newborns and mothers"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Economic Party",
+   "short": "ECO",
+   "role": "government",
+   "position": "Libertarian, nationalist",
+   "seats": 3,
+   "aims": [
+    "Free markets, free trade and lower taxes",
+    "A smaller state and an end to cronyism"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Kla Tham Party",
+   "short": "Kla Tham",
+   "role": "support",
+   "position": null,
+   "seats": 57,
+   "aims": [],
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "People's Party",
+   "short": "PP",
+   "role": "opposition",
+   "position": "Progressive, social democratic",
+   "seats": 120,
+   "aims": [
+    "Abolish or simplify unnecessary business licences within 18 months, with a decision guaranteed within 30 days",
+    "Write off all debts of farmers over 70 and speed up land title deeds in undisputed areas",
+    "Replace blanket farm aid with targeted help, a public price board and target prices announced three months ahead"
+   ],
+   "refs": [
+    3,
+    4,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Democrat Party",
+   "short": "DP",
+   "role": "opposition",
+   "position": "Conservative-liberal, pro-market, royalist",
+   "seats": 21,
+   "aims": [],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "Prachachat Party",
+   "short": "Prachachat",
+   "role": "opposition",
+   "position": "Social democratic, Malay minority interests",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389651107",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "2026 in Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392687349",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "House of Representatives (Thailand)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392234416",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 Thai general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391216855",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Economy of Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390326471",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Thai general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392819593",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bhumjaithai Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392180791",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Pheu Thai Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389005232",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Palang Pracharath Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027108",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economic Party (Thailand)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389310464",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "People's Party (Thailand)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038121",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Opening the modern state-reform policy of the People's government",
+   "url": "https://peoplesparty.or.th/articles/23587/",
+   "date": "2026-01-18",
+   "publisher": "People's Party (peoplesparty.or.th)"
+  },
+  {
+   "title": "Agriculture mission: solving land problems and building new-era farming",
+   "url": "https://peoplesparty.or.th/articles/23598/",
+   "date": "2026-01-18",
+   "publisher": "People's Party (peoplesparty.or.th)"
+  },
+  {
+   "title": "Democrat Party (Thailand)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392020029",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Prachachat Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392179451",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "seychelles",
+ "name": "Seychelles",
+ "asOf": "2026-12-22",
+ "summary": "Seychelles has a new president, Patrick Herminie of United Seychelles, who beat the incumbent in a second round in October 2025, and his party has a majority in parliament. Growth is expected to slow sharply in 2026 in this tourism-based economy.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Patrick Herminie",
+   "party": "United Seychelles"
+  },
+  {
+   "role": "Vice-President",
+   "name": "Sebastien Pillay",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Patrick Herminie of United Seychelles won the presidential election of 2025 in a second round, with 53% of the vote against the incumbent, Wavel Ramkalawan of the Linyon Demokratik Seselwa (LDS), who had 47%. Ramkalawan had won in 2020, the first time the opposition took the presidency. United Seychelles, which ruled from 1977 to 2020, now holds 19 of 34 seats in the National Assembly, and the LDS holds 15. The speaker, Azarel Ernesta, comes from United Seychelles.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism is the main driver of the economy and employs about 30% of workers, while fishing and processing of fish are the main exports. Growth was 5.8% in 2025, but the World Bank expects only 1.1% in 2026. Income per person is high for the region, at about 19,400 US dollars. The state is present in many parts of the economy through public enterprises.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 6 November 2026 the United States cut off MEXC, a money exchanger registered in Seychelles, because of transactions involving Iran, North Korea and Russia.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due in autumn 2030, not before 30 September. Until then the government has a working majority of 19 of 34 seats.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth falls to about 1.1% in 2026 and recovers to 4.5% in 2027, according to the World Bank.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-10",
+   "text": "Latest date for the presidential and parliamentary elections",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10",
+  "what": "Presidential and parliamentary elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 34
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "United Seychelles",
+   "short": "US",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 19,
+   "aims": [
+    "Introduce a living wage",
+    "Cut the proportional-representation threshold for the National Assembly from 10% to 5%, and make the Speaker independent of any party",
+    "Re-establish the Department of Poverty Alleviation and double the housing repair budget to SR 20 million",
+    "Destroy drug-smuggling boats and their cargo at sea"
+   ],
+   "refs": [
+    2,
+    4,
+    9
+   ]
+  },
+  {
+   "name": "Linyon Demokratik Seselwa",
+   "short": "LDS",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 15,
+   "aims": [
+    "Stop the proposed joint Seychelles–India coast guard facility on Assomption Island, to protect sovereignty and neutrality",
+    "Bar defence force and presidential security personnel from showing any party affiliation on duty"
+   ],
+   "refs": [
+    2,
+    5,
+    10,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Seychelles",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390980524",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "National Assembly (Seychelles)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746559",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Seychellois general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374256136",
+   "date": "2026-09-10"
+  },
+  {
+   "title": "United Seychelles",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972574",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Linyon Demokratik Seselwa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389026240",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Seychelles",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391187298",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Maiden Address of President Dr. Patrick Herminie before the National Assembly",
+   "url": "https://statehouse.gov.sc/speeches/6626/maiden-address-of-president-dr-patrick-herminie-before-the-national-assembly-english-version",
+   "date": "2025-11",
+   "publisher": "State House Seychelles"
+  },
+  {
+   "title": "Former President Ramkalawan opposes proposed joint military facility on Assomption Island",
+   "url": "https://nation.sc/articles/29605/former-president-ramkalawan-opposes-proposed-joint-military-facility-on-assomption-island",
+   "date": "2026-02-28",
+   "publisher": "Nation (Seychelles)"
+  },
+  {
+   "title": "SDF personnel must not show political affiliation",
+   "url": "https://www.ldssesel.com/post/sdf-personnel-must-not-show-political-affiliation",
+   "date": "2026-09-04",
+   "publisher": "Linyon Demokratik Seselwa (LDS)"
+  }
+ ]
+}

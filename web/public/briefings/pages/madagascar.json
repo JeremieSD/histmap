@@ -1,0 +1,213 @@
+{
+ "id": "madagascar",
+ "name": "Madagascar",
+ "asOf": "2026-12-22",
+ "summary": "Madagascar is run by Colonel Michael Randrianirina, who took power in October 2025 after protests and a military takeover, and who has set a presidential election for September 2027. A cyclone, fuel shortages and a prosecution of the old leaders mark 2026.",
+ "system": "Military-led transitional government",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Michael Randrianirina",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mamitiana Rajaonarison",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Protests over power and water cuts began in September 2025. Soldiers of the CAPSAT unit, led by Randrianirina, joined them, and President Andry Rajoelina fled the country. The National Assembly impeached him, and Randrianirina suspended the constitution, the Senate and other bodies, and was sworn in on 17 October 2025 as head of the Council of the Presidency for the Re-Foundation of the Republic. In March 2026 he dismissed the prime minister and named the anti-corruption chief Mamitiana Rajaonarison. In May the High Constitutional Court rejected a petition to remove him. On 4 December an anti-corruption court issued Interpol warrants for Rajoelina and the former prime minister Christian Ntsay.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The authorities say that they face plots. In March a former senator and presidential candidate, Sylvain Rabetsaroana, was arrested on charges that include trying to assassinate the president. In April they detained a former French soldier over an alleged plan to cause a military mutiny and sabotage key infrastructure. In September a court gave the former Senate president Richard Ravalomanana ten years of hard labour for complicity in the killing of protesters in 2025.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Madagascar is one of the poorest countries: about 80% of people live in poverty. Two cyclones hit in early 2026, and Gezani destroyed about 75% of the city of Toamasina and killed at least 59 people. In April fuel shortages linked to the 2026 Iran war led to a 15-day energy emergency. In January the government lifted a 16-year ban on new mining permits, except for gold.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election takes place in September 2027, a date that the junta's own council set. Until then the transitional government under Randrianirina governs the country.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Randrianirina keeps this timetable, and whether he stands, is undecided. He promised a referendum on a new order in 2025, and the constitution has been suspended since then.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy recovers slowly: the World Bank forecasts growth of 3.8% in 2026 and 4.5% in 2027, after 3% in 2025.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-09",
+   "text": "Presidential election, as set by the Council of the Presidency",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "date": "2029-07",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-09",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 163
+ },
+ "partiesNote": {
+  "text": "The Assembly dates from the election of May 2024, and the Senate is suspended. Where the Assembly's groups stand towards the junta is unclear. The bloc of the former president, Andry Rajoelina, holds 84 of the 163 seats, and 50 members are independents.",
+  "refs": [
+   3,
+   6,
+   7
+  ]
+ },
+ "parties": [
+  {
+   "name": "Council of the Presidency for the Re-Foundation of the Republic",
+   "short": null,
+   "role": "government",
+   "position": "Military-led",
+   "seats": null,
+   "aims": [
+    "Hold a presidential election in September 2027",
+    "A referendum on a new democratic order, which Randrianirina promised in 2025"
+   ],
+   "refs": [
+    2
+   ]
+  },
+  {
+   "name": "Together with President Andry Rajoelina",
+   "short": "IRMAR",
+   "role": "opposition",
+   "position": "Centre-left, Young Malagasies Determined",
+   "seats": 84,
+   "aims": [],
+   "refs": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Tiako i Madagasikara",
+   "short": "TIM",
+   "role": "opposition",
+   "position": "Liberal conservative, populist",
+   "seats": 22,
+   "aims": [
+    "Open Madagascar more to the countries of Southern Africa and build development through regional cooperation",
+    "Create wealth through work, production and innovation"
+   ],
+   "refs": [
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Fiovana Ivoaran'ny eny Ifotony",
+   "short": "FIVOI",
+   "role": "opposition",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    6,
+    7
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Madagascar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391323458",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2027 Malagasy presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386958117",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "Madagascar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391513102",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Madagascar)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747508",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Malagasy parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377799492",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Young Malagasies Determined",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390063299",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Tiako i Madagasikara",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970163",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Madagascar: Vie de parti - Le TIM lance son jubilé d'argent",
+   "url": "https://fr.allafrica.com/stories/202607060542.html",
+   "date": "2026-07-06",
+   "publisher": "L'Express de Madagascar (via allAfrica)"
+  }
+ ]
+}

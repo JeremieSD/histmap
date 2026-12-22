@@ -1,0 +1,200 @@
+{
+ "id": "dominica",
+ "name": "Dominica",
+ "asOf": "2026-12-22",
+ "summary": "Dominica held an election on 16 December 2026, and the Dominica Labour Party won again, which gives Prime Minister Roosevelt Skerrit a seventh term. The opposition United Workers' Party returned to the House with four seats.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Roosevelt Skerrit",
+   "party": "Dominica Labour Party"
+  },
+  {
+   "role": "President",
+   "name": "Sylvanie Burton",
+   "party": "Dominica Labour Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Dominica Labour Party won its sixth election in a row on 16 December 2026, with 16 of 21 elected seats, and Roosevelt Skerrit began a seventh term as prime minister. The United Workers' Party, led by Thomson Fontaine, won four seats. It had no seats since 2022, when it boycotted the vote. It did better than some polls expected: the vote swung one point away from the government party. One independent was also elected. The president, Sylvanie Burton, was chosen by Parliament in 2023.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is small and depends on tourism, farming and financial services, including a scheme that sells citizenship to investors. Farming, especially bananas, is open to weather and price shocks. The World Bank counts growth of 3.7% in 2025 and forecasts about 2.8% a year for 2026 to 2028.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In January 2026 Dominica agreed with the United States to accept migrants that the United States deports. In 2025 it signed a free movement agreement with Barbados, Belize and Saint Vincent and the Grenadines. It is a member of CARICOM and of the Organisation of Eastern Caribbean States.",
+   "refs": [
+    5,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Skerrit governs with a clear majority for the new term. The Labour Party holds 16 of 21 elected seats, and the government also has five appointed senators.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Moderate growth continues: the World Bank forecasts 2.8% in 2026, 2.9% in 2027 and 2.8% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the United Workers' Party can build on its better than expected result. It has four seats and gained a one-point swing; the next general election is due by December 2031.",
+   "refs": [
+    2,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-09",
+   "text": "Latest date for the next presidential election, by Parliament",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "date": "2031-12",
+   "text": "Latest date for the next general election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-12",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Assembly",
+  "seats": 32
+ },
+ "partiesNote": {
+  "text": "The House has 21 elected members, nine appointed senators, the Attorney General and the Speaker. Five senators are on the government side and four on the opposition side. One independent was elected in December 2026.",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Dominica Labour Party",
+   "short": "DLP",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 16,
+   "aims": [
+    "Set aside EC$100 million of citizenship-by-investment revenue for a tourism marketing and development fund",
+    "Raise visitor rooms from over 1,200 to 3,000 by 2030, and review stalled hotel projects within 90 days",
+    "Give low-interest loans to guest houses and small hotels"
+   ],
+   "refs": [
+    2,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "United Workers' Party",
+   "short": "UWP",
+   "role": "opposition",
+   "position": "Centrist",
+   "seats": 4,
+   "aims": [
+    "Restore agriculture as a major pillar of the economy, with support for small farmers",
+    "Build a fish canning industry",
+    "Fund development without relying on citizenship-by-investment money"
+   ],
+   "refs": [
+    2,
+    4,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "House of Assembly of Dominica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392087700",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 Dominican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641122",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2023 Dominican presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377041419",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "United Workers' Party (Dominica)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392213187",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Dominica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392715411",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Dominica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381547822",
+   "date": "2026-10-23"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Dominica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392213146",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Dominica Labour Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641151",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Dominica Election: Labour Pledges EC$100 Million of CBI Money to Tourism",
+   "url": "https://www.imidaily.com/program-updates/dominica-election-cbi-tourism-fund/",
+   "date": "2026-12-14",
+   "publisher": "IMI Daily"
+  }
+ ]
+}

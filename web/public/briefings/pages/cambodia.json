@@ -1,0 +1,225 @@
+{
+ "id": "cambodia",
+ "name": "Cambodia",
+ "asOf": "2026-12-22",
+ "summary": "Cambodia is led by Prime Minister Hun Manet, but his father Hun Sen, who ruled from 1985 to 2023, remains the de facto ruler through his party and the Senate. In 2026 the country faced a maritime dispute with Thailand, cases against scam-centre networks and a new US tariff.",
+ "system": "Constitutional monarchy, dominant-party system",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Hun Manet",
+   "party": "Cambodian People's Party"
+  },
+  {
+   "role": "President of the Senate and party president",
+   "name": "Hun Sen",
+   "party": "Cambodian People's Party"
+  },
+  {
+   "role": "King",
+   "name": "Norodom Sihamoni",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Cambodian People's Party (CPP) holds 120 of 125 seats in the National Assembly and 55 of 62 in the Senate. Hun Sen was prime minister from 1985 to 2023, when his son Hun Manet took over after an election that independent media and foreign politicians judged neither free nor fair. Hun Sen now leads the Senate and the CPP. Observers describe the state as authoritarian: civil society, independent media and opposition parties are repressed. The main opposition party, the CNRP, was banned in 2017. In 2026 the opposition politician Sun Chanthy was freed by royal pardon in February, and Kem Sokha, who had a 27-year sentence for treason, was pardoned in May.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth was 5.3% in 2025, and the World Bank forecasts 3.9% for 2026. Textiles and tourism are the two largest industries. Scam centres were estimated at up to 40% of official GDP in 2024. In January the central bank ordered the liquidation of Prince Bank after its founder Chen Zhi was indicted in the United States and then extradited to China. In July the United States put a 10% tariff on Cambodian goods and cited alleged forced labour.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The maritime border with Thailand is disputed. In February the Thai navy seized a Cambodian fishing boat. On 5 May Thailand revoked a 2001 agreement for settling the maritime dispute, and on 2 June Cambodia asked for compulsory conciliation under the UN Convention on the Law of the Sea. A conscription law of 23 May requires two years of military service from men aged 18 to 25.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The CPP wins the next general election in July 2028. It won 120 of 125 seats in 2023, the CNRP is banned, the Candlelight Party was disqualified in 2023, and elections are not free and fair.",
+   "refs": [
+    3,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth is weaker in 2026 and then recovers: the World Bank forecasts 3.9% in 2026, 4.9% in 2027 and 5.1% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the maritime dispute with Thailand ends. Cambodia seeks conciliation under the UN Convention on the Law of the Sea, but Thailand cancelled the 2001 agreement for settling the dispute. The outcome depends on whether Thailand takes part.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-07",
+   "text": "General election, on 23 or 30 July",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-07",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 125
+ },
+ "partiesNote": {
+  "text": "The CPP dominates. The Cambodia National Rescue Party, the former main opposition, was banned by the Supreme Court in 2017. The Candlelight Party, the largest opposition party, was disqualified from the 2023 election by the National Election Committee. No international observers attended that vote.",
+  "refs": [
+   3,
+   5,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Cambodian People's Party",
+   "short": "CPP",
+   "role": "government",
+   "position": "Nationalist, conservative",
+   "seats": 120,
+   "aims": [
+    "Make Cambodia a high-income country by 2050, starting with a first phase that puts roads, people, water, electricity and technology first",
+    "Reform public institutions so they are capable, smart and clean, and improve public services",
+    "Help the informal economy, small businesses and startups, and promote public-private partnerships"
+   ],
+   "refs": [
+    4,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "FUNCINPEC",
+   "short": "FUNCINPEC",
+   "role": "support",
+   "position": "Royalist, conservative",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    9,
+    14
+   ]
+  },
+  {
+   "name": "Candlelight Party",
+   "short": null,
+   "role": "outside",
+   "position": "Liberal",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392756188",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390091102",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Politics of Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387740947",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Cambodian People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391995011",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Cambodia National Rescue Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013934",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384935193",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Cambodia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390198181",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "2023 Cambodian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380528025",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "Candlelight Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974644",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Introducing the Royal Government's Political Platform to the first National Assembly meeting",
+   "url": "https://pressocm.gov.kh/wp-content/uploads/2023/08/230823-EN-HE_Hun_Manet_Introducing_RGC_P_Platform_to_the_First_NA_Meeting.pdf",
+   "date": "2023-08-22",
+   "publisher": "Office of the Council of Ministers (Cambodia)"
+  },
+  {
+   "title": "New Government Sets Pentagon Strategy in Key Areas",
+   "url": "https://cambodianess.com/index.php/article/new-government-sets-pentagon-strategy-in-key-areas",
+   "date": null,
+   "publisher": "Cambodianess"
+  },
+  {
+   "title": "FUNCINPEC",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968859",
+   "date": "2026-12-01"
+  }
+ ]
+}

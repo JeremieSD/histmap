@@ -1,0 +1,307 @@
+{
+ "id": "bulgaria",
+ "name": "Bulgaria",
+ "asOf": "2026-12-22",
+ "summary": "Prime Minister Rumen Radev and his new party, Progressive Bulgaria, won 131 of 240 seats in April 2026, after a five-year crisis of repeated elections. The country adopted the euro on 1 January 2026.",
+ "system": "Unitary parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Rumen Radev",
+   "party": "Progressive Bulgaria"
+  },
+  {
+   "role": "President",
+   "name": "Iliana Iotova",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Bulgaria went through seven snap elections since April 2021. The last government under Rosen Zhelyazkov resigned in December 2025 after anti-corruption protests. Rumen Radev quit as president in January 2026, founded Progressive Bulgaria and won the election of 19 April with 44% of the vote and 131 of 240 seats. He became prime minister on 8 May. Iliana Iotova took over the presidency and won a full term on 1 November, with 57.6% against Andrey Gurov. The first round had the lowest turnout in Bulgarian history. Observers link this to distrust in the government and political apathy.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Bulgaria replaced the lev with the euro on 1 January 2026 and is now a member of the eurozone. Growth was 3.0% in 2025 and prices rose by 4.6%, while unemployment was 3.5%. The new government plans left-leaning economic policy, with higher pensions and more state healthcare, and has proposed price controls, which Revival criticises.",
+   "refs": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Radev's government said on 9 June 2026 that it would stop supplying weapons to Ukraine. In July parliament allowed a US aerial refuelling tanker to be stationed at Bezmer Air Base. Drones have also hit the country: attacks on Bulgarian ships in the Black Sea have an unknown source, which is suspected to be Russia, and in August a drone from Romania exploded near the Trans-Balkan pipeline. Analysts called the April result a win for Eurosceptic and pro-Russian feeling, but Progressive Bulgaria says it does not question membership of the EU and NATO.",
+   "refs": [
+    1,
+    2,
+    4,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The government has a stable majority for now. Progressive Bulgaria holds 131 of 240 seats, which observers saw as a chance to end the long political crisis. The next parliamentary election is due by 30 June 2030.",
+   "refs": [
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows a little: the OECD forecasts 2.7% in 2026, 2.3% in 2027 and 2.5% in 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how far Bulgaria turns away from the EU line on Russia and Ukraine. The government ended weapons deliveries to Ukraine, but says it keeps EU and NATO membership and wants a more assertive stance on energy and climate.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-06-30",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2031-10",
+   "text": "Next presidential election",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-06-30",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 240
+ },
+ "partiesNote": {
+  "text": "We Continue the Change (PP) and Democratic Bulgaria (DB) ran together in 2026 but sit in separate groups in the new parliament. The Bulgarian Socialist Party failed to enter parliament for the first time since 1990.",
+  "refs": [
+   2,
+   3,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Progressive Bulgaria",
+   "short": "PB",
+   "role": "government",
+   "position": "Left-wing populist, socially conservative",
+   "seats": 131,
+   "aims": [
+    "Dismantle the oligarchic system, with anti-corruption and judicial reform",
+    "Higher pensions and more state-owned healthcare, with conservative fiscal policy",
+    "Keep Bulgaria in the EU and NATO, but with a more assertive stance on energy and climate"
+   ],
+   "refs": [
+    2,
+    6,
+    11
+   ]
+  },
+  {
+   "name": "GERB–SDS",
+   "short": "GERB",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 39,
+   "aims": [
+    "Finish the Hemus motorway and other started motorways and transport corridors (2024 programme)",
+    "Reach a GDP of 120 billion euros by the end of a full term (2024 programme)",
+    "Support dual vocational training, with tax relief for employers who offer it (2024 programme)"
+   ],
+   "refs": [
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Bulgaria",
+   "short": "DB",
+   "role": "opposition",
+   "position": "Liberal-conservative",
+   "seats": 21,
+   "aims": [
+    "Cut public spending to one third of GDP",
+    "Cut VAT from 20% to 18% and add a tax-free minimum for income tax"
+   ],
+   "refs": [
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Movement for Rights and Freedoms",
+   "short": "DPS",
+   "role": "opposition",
+   "position": "Liberal-conservative, minority interests",
+   "seats": 21,
+   "aims": [
+    "Raise the budget of the commission that keeps the state-security files by 5 percent, to keep documenting the 1980s forced assimilation of Muslims (2027 budget)",
+    "Fund a national programme for year-round tourism with 5 million euros, and give children, young families and disabled people preferential access to culture (2027 budget)"
+   ],
+   "refs": [
+    11,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "We Continue the Change",
+   "short": "PP",
+   "role": "opposition",
+   "position": "Centrist, liberal",
+   "seats": 16,
+   "aims": [
+    "Create a favourable environment for small and medium businesses and attract high-tech investment",
+    "Stop corruption and misuse of state funds and uphold the rule of law",
+    "Quality education and healthcare for all"
+   ],
+   "refs": [
+    11,
+    18
+   ]
+  },
+  {
+   "name": "Revival",
+   "short": "Revival",
+   "role": "opposition",
+   "position": "Far-right, nationalist, pro-Russian",
+   "seats": 12,
+   "aims": [
+    "Replace the flat tax with a progressive tax of up to 20% and no income tax at the minimum wage",
+    "Abolish VAT on food, medicines and books",
+    "Oppose the EU Migration Pact and deport refugees who do not meet the criteria",
+    "Work towards unification with North Macedonia"
+   ],
+   "refs": [
+    7,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390290353",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "2026 Bulgarian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392658563",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next Bulgarian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391731269",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2026 Bulgarian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387573609",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Economy of Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390429237",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Progressive Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040855",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Revival (Bulgaria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392669550",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Bulgaria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745389",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Democratic Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029144",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392026992",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "GERB–SDS",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034649",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Управленска програма на ГЕРБ-СДС",
+   "url": "https://gerb.bg/front/media/files/GERB-Programa_102024_1269940.pdf",
+   "date": "2024-10",
+   "publisher": "ГЕРБ (GERB)"
+  },
+  {
+   "title": "Movement for Rights and Freedoms",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390554148",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Proposals of the Movement for Rights and Freedoms in the 2027 state budget debate",
+   "url": "https://www.dps.bg/aktualno/nikolay-zlatarski-pri-obsazhdaneto-na-darzhavniya-byudzhet-za-2027-predstavi-predlozheniya-na-dps-v-chastta-za-kultura-i-turizam.html",
+   "date": "2026-12-18",
+   "publisher": "ДПС България (Movement for Rights and Freedoms)"
+  },
+  {
+   "title": "We Continue the Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032237",
+   "date": "2026-12-01"
+  }
+ ]
+}

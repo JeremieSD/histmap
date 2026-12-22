@@ -1,0 +1,341 @@
+{
+ "id": "colombia",
+ "name": "Colombia",
+ "asOf": "2026-12-22",
+ "summary": "President Abelardo de la Espriella, from the right, took office in August 2026 after a very close runoff against the left. He ended peace talks with armed groups, which keep up drone and bomb attacks, and he is cutting ties with Iran, Cuba and Nicaragua.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Abelardo de la Espriella",
+   "party": "Defenders of the Homeland"
+  },
+  {
+   "role": "Vice President",
+   "name": "José Manuel Restrepo",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "De la Espriella won the runoff of 21 June 2026 with 49.66% of the vote against Iván Cepeda, the candidate of former president Gustavo Petro's Historic Pact, who got 48.70%. Petro alleged fraud and foreign interference but accepted the result. De la Espriella took office on 7 August. In the March election the Historic Pact won the most seats in both houses of Congress. Even so, right-wing and centre parties form the government's bloc, with 120 of the 183 seats in the Chamber, while the Historic Pact has 43.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Armed groups remain active. On 29 August the president formally ended the talks that Petro's Total Peace policy had begun. The army killed a leader of a FARC dissident faction in August and bombed FARC dissidents in Guaviare, and he sent the army into Santa Marta in September after attacks blamed on an armed group. On 25 April a bomb on a bus in Cauca killed 20 people. On 13 December a drone attack killed six soldiers, and on 9 December a drone crashed into a house in Pasto in what the president says was an attack on his helicopter. The president lifted a suspension of firearm permits on 8 September.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The OECD expects growth of 2.0% in 2026 after 2.6% in 2025. Inflation was 5.1% and unemployment 8.3% in 2025. Fuels and mining make up about 38% of exports. In July the United States imposed a 12.5% tariff on Colombia, but in September the two countries signed a memorandum on cooperation on critical minerals and rare earths. A magnitude 7.4 earthquake on 10 August in Chocó killed 331 people.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The new government moved towards the United States and Israel. It opened an embassy in Jerusalem on 14 October and lifted visa rules with Israel. It cut ties with Iran on 25 September, saying Iran has links to \"narco-terrorist groups\", and on 14 December de la Espriella announced that Colombia will cut ties with Cuba and Nicaragua. Earlier in January, under Petro, a tariff dispute with Ecuador began, and in March Petro accused Ecuador of an airstrike on the border that killed 27 people.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The hard line against armed groups continues, as the government has ended peace talks and uses army operations and airstrikes. Violence against the state, including drone attacks, is likely to go on in the near term.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays moderate: the OECD forecasts 2.0% in 2026, 1.8% in 2027 and 2.5% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Colombia votes for Congress in March 2030 and for president in May 2030. The president serves one four-year term, so de la Espriella cannot run again.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how long the government's large bloc holds together. It combines five parties, and the Liberal Party and the Party of the U supported Petro in earlier years.",
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-03",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2030-05",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-03",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Representatives",
+  "seats": 183
+ },
+ "partiesNote": {
+  "text": "The president won as the candidate of Defenders of the Homeland, a group that holds no bloc in the Chamber. The Green Alliance sits as an independent bloc, tied to neither the government nor the opposition; it appears below as opposition only because no other role fits. Civil Conflict Victims holds seats that only victims of the conflict or their organisations may contest.",
+  "refs": [
+   2,
+   3,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Centre",
+   "short": "CD",
+   "role": "government",
+   "position": "Right-wing",
+   "seats": 30,
+   "aims": [
+    "Lower corporate taxes and a more open economy to attract foreign investors",
+    "Domestic security, including an end to terrorist threats"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Colombian Liberal Party",
+   "short": "PLC",
+   "role": "government",
+   "position": "Centrist to centre-left",
+   "seats": 24,
+   "aims": [
+    "A progressive and mixed economy"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Colombian Conservative Party",
+   "short": "C",
+   "role": "government",
+   "position": "Conservative",
+   "seats": 20,
+   "aims": [
+    "A reform of the 1991 constitution to modernise the state",
+    "Fight unemployment, poverty and lack of security",
+    "Extend and defend property rights"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Union Party for the People",
+   "short": "U",
+   "role": "government",
+   "position": "Liberal, centrist",
+   "seats": 13,
+   "aims": [
+    "A market-based economy and a welfare state",
+    "More decentralisation and autonomy for the regions"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Radical Change",
+   "short": "CR",
+   "role": "government",
+   "position": "Conservative liberal",
+   "seats": 12,
+   "aims": [
+    "Make the Mi Casa Ya social-housing subsidy a permanent State policy with multi-year funding",
+    "Cut public spending and shrink the State, backing the president's extraordinary powers for this"
+   ],
+   "refs": [
+    2,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Civil Conflict Victims",
+   "short": "Victims",
+   "role": "government",
+   "position": "Seats for victims of the armed conflict",
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Historic Pact",
+   "short": "PH",
+   "role": "opposition",
+   "position": "Left-wing, progressive",
+   "seats": 43,
+   "aims": [
+    "Deepen the Petro government's reforms and protect the labour and pension reforms from legal challenges",
+    "Turn agrarian reform into an 'agrarian revolution', with access to water as a central element",
+    "Recover stolen public funds through the special assets agency and spend them on public works and services"
+   ],
+   "refs": [
+    1,
+    2,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "Green Alliance",
+   "short": "AV",
+   "role": "opposition",
+   "position": "Centre-left, green",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    2,
+    19
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Colombia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391990318",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Chamber of Representatives of Colombia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391877134",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 Colombian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390545134",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Economy of Colombia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391195929",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Colombia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389890713",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Colombian Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391928668",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Union Party for the People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388989025",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2026 Colombian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391507345",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Democratic Centre (Colombia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017960",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Colombian Conservative Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390803322",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Radical Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390833552",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Aprobado en primer debate el proyecto de ley que busca que los programas de vivienda liderados por Germán Vargas Lleras se conviertan en política de Estado",
+   "url": "https://www.partidocambioradical.org/aprobado-en-primer-debate-el-proyecto-de-ley-que-busca-que-los-programas-de-vivienda-liderados-por-german-vargas-lleras-se-conviertan-en-politica-de-estado/",
+   "date": "2026-12-09",
+   "publisher": "Partido Cambio Radical"
+  },
+  {
+   "title": "Cambio Radical anuncia su respaldo a la ley de rescate económico del Gobierno nacional",
+   "url": "https://www.partidocambioradical.org/cambio-radical-anuncia-su-respaldo-a-la-ley-de-rescate-economico-del-gobierno-nacional/",
+   "date": "2026-12-15",
+   "publisher": "Partido Cambio Radical"
+  },
+  {
+   "title": "Historic Pact",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392513852",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Programa de Gobierno 2026-2030: El poder de la verdad",
+   "url": "https://www.movimientopactohistorico.co/programa-gobierno",
+   "date": "2026",
+   "publisher": "Pacto Histórico"
+  },
+  {
+   "title": "Green Alliance (Colombia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389891724",
+   "date": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "slovenia",
+ "name": "Slovenia",
+ "asOf": "2026-12-22",
+ "summary": "Slovenia has a right-wing government under Janez Janša since May 2026, after a very close election in March in which the former prime minister's coalition lost its majority. The economy is expected to grow faster in 2026, and a presidential election is due by October 2027.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Janez Janša",
+   "party": "Slovenian Democratic Party"
+  },
+  {
+   "role": "President",
+   "name": "Nataša Pirc Musar",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The election of 22 March 2026 was very close. Robert Golob's liberal Freedom Movement came first with 29 seats, one more than Janez Janša's Slovenian Democratic Party (SDS), but Golob's coalition lost its majority and he could not form a government. Janša, who had been prime minister three times before, was confirmed by parliament on 22 May, and his cabinet on 4 June. His government is made up of the SDS, the alliance Together in Action and the Democrats, with 44 of 90 seats. It relies on votes from Resni.ca and the two minority deputies. Zoran Stevanović of Resni.ca became speaker in April.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Slovenia is a high-income euro-area economy in which services employ nearly two-thirds of workers. Growth was 1.5% in 2025, and the OECD expects a rise to 3.9% in 2026. Unemployment is low, at 3.2% in 2025. Wealth differs between regions: the area around Ljubljana and the west is richer than the east. The new government's partners put cuts in taxes on labour and a simpler tax system at the centre of their plans.",
+   "refs": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Janša government on 11 June lifted the sanctions on Israeli prime minister Benjamin Netanyahu and other measures against Israel which the Golob government had imposed over the war in Gaza. In April the public broadcaster said it would not show the Eurovision Song Contest because of Israel's taking part. In May Slovenia handed over to Croatia the remains of about 500 Croatian victims of the Second World War and the years after it. In November it signed the ASEAN Treaty of Amity and Cooperation.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A presidential election is held by October 2027. President Nataša Pirc Musar, who won in 2022, finishes her five-year term then.",
+   "refs": [
+    5,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays solid. The OECD forecasts 3.9% for 2026, 2.3% for 2027 and 2.5% for 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How stable the government is cannot be known now. It holds 44 of 90 seats and relies on six deputies from outside the coalition to pass laws, and the next parliamentary election is not due until March 2030.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-10",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "date": "2030-03-22",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 90
+ },
+ "partiesNote": {
+  "text": "Resni.ca won five seats in March 2026 but has three in the chamber now. Two deputies of the Hungarian and Italian minorities and one independent also back the government. The seat count for the SDS differs by one between the election result (28) and the chamber now (29).",
+  "refs": [
+   2,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Slovenian Democratic Party",
+   "short": "SDS",
+   "role": "government",
+   "position": "Right-wing, national conservative",
+   "seats": 29,
+   "aims": [
+    "Lower taxes and faster privatisation",
+    "Strong opposition to immigration and to EU asylum quotas",
+    "Keep Slovenia in NATO and the EU",
+    "The legal right to bear arms"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Skupaj v Akcijo",
+   "short": "SA",
+   "role": "government",
+   "position": "Centre-right to right-wing, Christian democratic",
+   "seats": 9,
+   "aims": [
+    "Lower the tax burden on labour: raise the income tax allowance from €5,620 to €8,000, then €10,500 by 2029",
+    "A simple lump-sum tax scheme for entrepreneurs",
+    "Tax relief for families with children and a tax holiday for the first 12 months of a job",
+    "Protect fertile farmland from building"
+   ],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Democrats",
+   "short": "Democrats",
+   "role": "government",
+   "position": "Centre-right, conservative liberal",
+   "seats": 6,
+   "aims": [
+    "Set up a special prosecutor's office and a unit to prosecute corruption and organised crime",
+    "Give business a stable tax system, with the first changes in the government's first week",
+    "Put the patient at the centre of the health system",
+    "Start a pilot 200-euro culture voucher for people turning 18"
+   ],
+   "refs": [
+    2,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Resni.ca",
+   "short": "Resni.ca",
+   "role": "support",
+   "position": "Right-wing populist",
+   "seats": 3,
+   "aims": [
+    "Fight corruption and defend national sovereignty",
+    "Lower taxes, with a flat tax and no climate taxes",
+    "Replace welfare payments with a €300 universal basic income",
+    "Direct democracy, including e-referendums"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Freedom Movement",
+   "short": "GS",
+   "role": "opposition",
+   "position": "Social-liberal, pro-European",
+   "seats": 29,
+   "aims": [
+    "Publicly available health care",
+    "Reform of the education system and digital schools"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Social Democrats",
+   "short": "SD",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "The Left",
+   "short": "Levica",
+   "role": "opposition",
+   "position": "Democratic socialist, eco-socialist",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    2,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Slovenia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392604847",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Assembly (Slovenia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544973",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 Slovenian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391447802",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Next Slovenian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390260834",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Slovenia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392495077",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Slovenia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390456610",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Skupaj v Akcijo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392520876",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Slovenian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392675763",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2022 Slovenian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387287639",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Slovenian Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391885124",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Democrats (Slovenia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392416963",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Demokrati Anžeta Logarja",
+   "url": "https://www.rtvslo.si/enostavno/parlamentarne-volitve-2026/demokrati-anzeta-logarja/775067",
+   "date": "2026-03",
+   "publisher": "RTV Slovenija"
+  },
+  {
+   "title": "Koalicijska pogodba: Projekt JEK2 se nadaljuje",
+   "url": "https://www.delo.si/gospodarstvo/novice/koalicijska-pogodba-gradbeni-posegi-na-avtocestah-tudi-ponoci",
+   "date": "2026-05",
+   "publisher": "Delo"
+  },
+  {
+   "title": "Resni.ca",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032546",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Freedom Movement (Slovenia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031820",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democrats (Slovenia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388973272",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Left (Slovenia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392417523",
+   "date": "2026-12-19"
+  }
+ ]
+}

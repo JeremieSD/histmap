@@ -1,0 +1,148 @@
+{
+ "id": "brunei",
+ "name": "Brunei",
+ "asOf": "2026-12-22",
+ "summary": "Brunei is an absolute monarchy. Sultan Hassanal Bolkiah is head of state and prime minister, and in 2026 he put two of his sons into the cabinet. Oil and gas pay for a welfare state, and no national election is planned.",
+ "system": "Absolute monarchy",
+ "leaders": [
+  {
+   "role": "Sultan and Prime Minister",
+   "name": "Hassanal Bolkiah",
+   "party": null
+  },
+  {
+   "role": "Crown Prince and Senior Minister",
+   "name": "Al-Muhtadee Billah",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Sultan holds full executive power under the constitution of 1959. He is also prime minister, finance minister and defence minister. Emergency powers, in place since the revolt of 1962, are renewed every two years. The last election was in 1965. The Legislative Council has 34 members, all appointed by the Sultan, and its role is mostly to advise. On 4 June 2026 the Sultan reshuffled the cabinet and gave his sons Prince Abdul Malik a post as minister in the Prime Minister's Office and Prince Abdul Mateen the post of foreign minister.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil and gas make up most of the economy, and overseas investments add more income. The state provides free health care and education and heavily subsidises housing, food, fuel and electricity. The country imports about 60% of its food, so the government pushes for more domestic rice. Growth was only 1% in 2025 after 4.1% in 2024. Moves into petrochemicals and other fields are advancing slowly.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 15 April 2026 the Sultan and Australian Prime Minister Anthony Albanese signed an agreement for Brunei to supply oil and fertilisers to Australia. Until 1979 Britain managed Brunei's foreign relations. Brunei is a member of the OPEC+ group of oil producers.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The system does not change. The Sultan keeps full power, the Legislative Council stays appointed, and no election is planned.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Oil and gas stay the base of the economy while diversification moves slowly, as the long-term development plan of the government aims at a broader economy.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how much the energy and fertiliser supply deal with Australia, signed in April 2026, will change Brunei's trade. No volumes or start dates are public.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "Legislative Council",
+  "seats": 34
+ },
+ "partiesNote": {
+  "text": "Political parties play no role in government. All members of the Legislative Council are appointed by the Sultan: 14 serve as ministers and 20 are non-partisan. Since 2008 the National Development Party has been the only legally registered party.",
+  "refs": [
+   4,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Development Party",
+   "short": "NDP",
+   "role": "outside",
+   "position": "Ultra-royalist, Islamist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391405585",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2026 in Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1357922483",
+   "date": "2026-06-05"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Legislative Council of Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745633",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "1965 Bruneian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371206898",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Economy of Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391009573",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Development Party (Brunei)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388999312",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Brunei National Solidarity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388984565",
+   "date": "2026-12-01"
+  }
+ ]
+}

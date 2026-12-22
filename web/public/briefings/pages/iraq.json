@@ -1,0 +1,406 @@
+{
+ "id": "iraq",
+ "name": "Iraq",
+ "asOf": "2026-12-22",
+ "summary": "Iraq has a new government under Prime Minister Ali al-Zaidi, and US troops left in September 2026. He is now pushing Iran-backed armed groups and the Kurdistan Region to accept federal control, while the economy is forecast to shrink.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Ali al-Zaidi",
+   "party": null
+  },
+  {
+   "role": "President",
+   "name": "Nizar Amidi",
+   "party": "Patriotic Union of Kurdistan"
+  },
+  {
+   "role": "Speaker",
+   "name": "Haibat al-Halbousi",
+   "party": "Progress Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Parliament was elected in November 2025, but the largest bloc, the Coordination Framework, could not agree on a prime minister, and the presidential vote slipped to April 2026. Nizar Amidi became president; the Kurdistan Democratic Party says it does not recognise the result. Ali al-Zaidi replaced Mohammed Shia’ al-Sudani as prime minister on 14 May. Since then he has pressed an anti-corruption campaign. In June counterterrorism and army units raided the Green Zone to arrest politicians in corruption cases.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The World Bank forecasts that the economy will shrink by 8.9% in 2026 and grow by 12.2% in 2027. Unemployment was 15.5% in 2025. The state depends on oil. The central bank devalued the dinar in October, and Iraq began to import gasoline through Syria during the Strait of Hormuz crisis. In November a drone attack halted the Khor Mor gas field in the Kurdistan Region.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The last US soldiers left on 30 September. Iraq gave Iran-backed armed groups until 30 June 2027 to disarm. In November, Zaidi acted against Kata’ib Hezbollah in Jurf al-Sakhar after an oil-smuggling probe. In December he dissolved three of its brigades, and security forces took control of the town on 18 December, but the militia rejects demands to give up its weapons. On 21 December a suspected drone strike killed one of its commanders. Saudi and US air strikes hit PMF bases in July after drone attacks on Saudi oil sites from Iraq. Islamic State still attacks police sites.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Baghdad has taken more control of the Kurdistan Region. In November it ordered the federal Oil Ministry to manage oilfields under Kurdish security control and placed the region’s border crossings under federal authority. On 1 December the two governments settled three of four old disputes. Muqtada al-Sadr, who boycotted the 2025 election, held a rally on 4 December in support of the anti-corruption campaign. The government banned the messaging app Telegram in November and will ban the navigation app Waze from 2027.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The deadline for Iran-backed armed groups to disarm falls on 30 June 2027. Kata’ib Hezbollah rejected demands to surrender its weapons in December, so a new clash with Baghdad is possible before then.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Baghdad and the Kurdistan Region settle their last big dispute. They agreed on three of four issues on 1 December and set up a joint committee.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Output rebounds in 2027. The World Bank forecasts 12.2% growth after a fall of 8.9% in 2026, but the forecast depends on oil and on the Strait of Hormuz crisis.",
+   "refs": [
+    1,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether Zaidi can hold his coalition together. He has made a deal with Kata'ib Hezbollah to stay in Jurf al-Sakhar under oversight, then dissolved its brigades, and the ruling alliance's parties have their own armed allies.",
+   "refs": [
+    1,
+    8,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06-30",
+   "text": "Deadline for Iran-backed armed groups to disarm",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-12",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-12",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Council of Representatives",
+  "seats": 329
+ },
+ "partiesNote": {
+  "text": "No party has a majority. The cabinet rests on a wide coalition of Shia, Sunni and Kurdish blocs. By custom the president is a Kurd, the speaker a Sunni and the prime minister a Shia. The Reconstruction and Development Coalition has lost members since the election: two blocs left it in May and many members were arrested on corruption charges, so counts of its seats differ.",
+  "refs": [
+   2,
+   3,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Reconstruction and Development Coalition",
+   "short": "RDC",
+   "role": "government",
+   "position": "Nationalist, reformist",
+   "seats": 46,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "State of Law Coalition",
+   "short": "SoL",
+   "role": "government",
+   "position": "Shia Islamist",
+   "seats": 29,
+   "aims": [],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Al-Sadiqoun Bloc",
+   "short": "Sadiqoun",
+   "role": "government",
+   "position": "Shia Islamist",
+   "seats": 27,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Progress Party",
+   "short": "Takadum",
+   "role": "government",
+   "position": "Liberal, Sunni interests",
+   "seats": 27,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Kurdistan Democratic Party",
+   "short": "KDP",
+   "role": "government",
+   "position": "Kurdish nationalist",
+   "seats": 26,
+   "aims": [
+    "Settle oil and gas disputes with Baghdad under constitutional Articles 111 and 112, with revenues shared fairly",
+    "Apply the constitution's federal system in full, so that authority is no longer centralised in Baghdad",
+    "Reform the electoral law, which the party calls unfair"
+   ],
+   "refs": [
+    2,
+    3,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Badr Organization",
+   "short": "Badr",
+   "role": "government",
+   "position": "Shia Islamist",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Patriotic Union of Kurdistan",
+   "short": "PUK",
+   "role": "government",
+   "position": "Centre-left, Kurdish regionalist",
+   "seats": 15,
+   "aims": [
+    "Win a stronger Kurdish voice in Baghdad and a lasting settlement of disputes between Erbil and Baghdad",
+    "Apply the constitution in full, not selectively, to settle disputes"
+   ],
+   "refs": [
+    1,
+    3,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "Azem Alliance",
+   "short": "Azem",
+   "role": "government",
+   "position": "Sunni Islamist, nationalist",
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Alliance of Nation State Forces",
+   "short": "ANSF",
+   "role": "support",
+   "position": "Centrist, Shia",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Al-Asas",
+   "short": "Asas",
+   "role": "support",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2
+   ]
+  },
+  {
+   "name": "Tasmim Alliance",
+   "short": "Tasmim",
+   "role": "support",
+   "position": "Shia Islamist",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    20
+   ]
+  },
+  {
+   "name": "Ishraqat Kanoon",
+   "short": "IK",
+   "role": "opposition",
+   "position": "Islamic democratic, moderate",
+   "seats": 8,
+   "aims": [
+    "Combine Islamic principles with civil and reform-oriented values"
+   ],
+   "refs": [
+    2,
+    21
+   ]
+  },
+  {
+   "name": "Al-Siyadah",
+   "short": "Siyadah",
+   "role": "opposition",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392720698",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Council of Representatives (Iraq)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390484992",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2026 Iraqi presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379266855",
+   "date": "2026-10-08"
+  },
+  {
+   "title": "Economy of Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390539073",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2025 Iraqi parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390021672",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Badr Organization",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977910",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance of Nation State Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040709",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Reconstruction and Development Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039925",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "State of Law Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389005692",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Al-Sadiqoun Bloc",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390494924",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Progress Party (Iraq)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032442",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kurdistan Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008219",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "President Masoud Barzani Launches KDP Campaign, Calls for Unity and Democratic Partnership in Iraq",
+   "url": "https://www.kurdistan24.net/en/opinion/868940/president-masoud-barzani-launches-kdp-campaign-calls-for-unity-and-democratic-partnership-in-iraq",
+   "date": "2025-10-12",
+   "publisher": "Kurdistan24"
+  },
+  {
+   "title": "KDP pushes on, Sudani bloc hit by candidate fallout with vote 8 days away",
+   "url": "https://www.rudaw.net/english/middleeast/iraq/031120251",
+   "date": "2025-11-03",
+   "publisher": "Rudaw"
+  },
+  {
+   "title": "Patriotic Union of Kurdistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966040",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "PUK leader Talabani urges Kurds to strengthen role in Baghdad elections",
+   "url": "https://www.rudaw.net/english/categories/iraq/903124/puk-leader-talabani-urges-kurds-to-strengthen-role-in-baghdad-elections",
+   "date": "2025-10-06",
+   "publisher": "Rudaw"
+  },
+  {
+   "title": "Azem Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033621",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Tasmim Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035968",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ishraqat Kanoon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035965",
+   "date": "2026-12-01"
+  }
+ ]
+}

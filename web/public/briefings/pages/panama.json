@@ -1,0 +1,286 @@
+{
+ "id": "panama",
+ "name": "Panama",
+ "asOf": "2026-12-22",
+ "summary": "President José Raúl Mulino governs with a patchwork of support in a divided National Assembly. In 2026 the state took over two Panama Canal ports after the Supreme Court ended a Hong Kong firm's concession, and the United States and Panama disagree over who controls the canal.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "José Raúl Mulino",
+   "party": "Realizing Goals"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "José Raúl Mulino took office on 1 July 2024 after winning with 34.2% of the vote as the candidate of Realizing Goals, a party founded by former president Ricardo Martinelli. The vice presidency is vacant. His party holds only 15 of 71 seats in the National Assembly, with 2 more from its ally, the Alliance Party. A further 25 deputies, mostly from the Democratic Revolutionary Party and Democratic Change, support him. The old parties lost ground in 2024: the Democratic Revolutionary Party had its worst result. The anti-corruption coalition Vamos is the largest opposition group, with 16 seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy rests on services, which are nearly 80% of GDP, and on the canal, which gave 7.7% of GDP in 2025. The state counts at least 20% of its income from canal dividends. Growth was 4.4% in 2025, among the fastest in Latin America, and prices fell slightly. Unemployment is 8.4%, and public debt is 59.6% of GDP.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The canal is the main issue. On 29 January 2026 the Supreme Court ruled that the concession of Panama Ports Company, owned by CK Hutchison of Hong Kong, was unconstitutional, and on 23 February the government took over the Balboa and Cristóbal terminals. On 7 December the foreign ministry said that the canal \"is and will remain exclusively Panamanian\", after US Secretary of Defense Pete Hegseth claimed the United States had taken back control. In October the United States put sanctions on a law firm that it says helped Iran's shadow fleet.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A magnitude 7.7 earthquake hit near Tonosí on 9 October 2026 and injured 27 people. On 14 November a bomb damaged the house of the investigative reporter Rolando Rodríguez, without casualties.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong, according to the World Bank forecasts of 3.9% in 2026, 4.1% in 2027 and 4.1% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The dispute over the canal stays open. Panama says it is exclusively Panamanian, while the United States says it took back control, and how the two claims are settled is not yet clear.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place in May 2029. Before it, Vamos plans to become a registered party, which could change the opposition.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-05",
+   "text": "General election: president, National Assembly and local governments",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-05",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 71
+ },
+ "partiesNote": {
+  "text": "The Assembly splits its members into government (17), support (25) and opposition (29). Some independents sit in each group. Vamos is a coalition of independent candidates that decided in August 2026 to become a registered party.",
+  "refs": [
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Realizing Goals",
+   "short": "RM",
+   "role": "government",
+   "position": "Conservative, right-wing populist",
+   "seats": 15,
+   "aims": [
+    "Decide the future of the closed Cobre Panamá copper mine, with no new contract law through the National Assembly",
+    "End irregular migration through the Darién Gap"
+   ],
+   "refs": [
+    4,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Alliance Party",
+   "short": null,
+   "role": "government",
+   "position": "Centre-right, national liberal",
+   "seats": 2,
+   "aims": [
+    "Gender equality",
+    "Defend a secular state"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Revolutionary Party",
+   "short": "PRD",
+   "role": "support",
+   "position": "Centre-left",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Democratic Change",
+   "short": "CD",
+   "role": "support",
+   "position": "Centre-right, populist",
+   "seats": 8,
+   "aims": [
+    "A strong welfare state, with programs like Cien a los Setenta and Beca Universal",
+    "Tax incentives and infrastructure investment to attract tourism and business"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Coalición Vamos",
+   "short": null,
+   "role": "opposition",
+   "position": "Anti-corruption, independents",
+   "seats": 16,
+   "aims": [
+    "Government transparency and the fight against corruption",
+    "Become a registered political party, with signatures collected since August 2026"
+   ],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Panameñista Party",
+   "short": "PP",
+   "role": "opposition",
+   "position": "National conservative, populist",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Another Way Movement",
+   "short": "MOCA",
+   "role": "opposition",
+   "position": "Anti-corruption",
+   "seats": 3,
+   "aims": [
+    "Fight corruption"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Panama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392799745",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Panama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391054099",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly (Panama)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388743622",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Panamanian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388634835",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Economy of Panama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391251212",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Coalición Vamos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038010",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Realizing Goals",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031964",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mulino: 'En el primer trimestre habrá anuncios sobre la mina' y promete fuerte impulso al empleo",
+   "url": "https://www.prensa.com/economia/mulino-en-el-primer-trimestre-habra-anuncios-sobre-la-mina-y-promete-fuerte-impulso-al-empleo/",
+   "date": "2025-11-27",
+   "publisher": "La Prensa (Panamá)"
+  },
+  {
+   "title": "José Raúl Mulino",
+   "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Mulino",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Alliance Party (Panama)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389265704",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Democratic Revolutionary Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972661",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Change (Panama)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985192",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Panameñista Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390120076",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Another Way Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389255614",
+   "date": "2026-12-02"
+  }
+ ]
+}

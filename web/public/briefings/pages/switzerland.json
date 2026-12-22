@@ -1,0 +1,306 @@
+{
+ "id": "switzerland",
+ "name": "Switzerland",
+ "asOf": "2026-12-22",
+ "summary": "Switzerland is governed by a seven-member council of the four largest parties. In 2026 voters rejected a cap on population and a stricter neutrality, loosened arms export rules, and faced a new 12.5% US tariff. A federal election is due in October 2027.",
+ "system": "Federal republic with direct democracy",
+ "leaders": [
+  {
+   "role": "President of the Confederation (to 31 December 2026)",
+   "name": "Guy Parmelin",
+   "party": "Swiss People's Party"
+  },
+  {
+   "role": "Federal Councillor-elect (from 1 January 2027)",
+   "name": "Marco Chiesa",
+   "party": "Swiss People's Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Switzerland has no single head of government. A Federal Council of seven members, elected by parliament, governs as a group, and the presidency rotates each year. Since 1959 it has been a coalition of the four largest parties. The Swiss People's Party and the Free Democrats have two seats each, as do the Social Democrats, and the Centre has one. Guy Parmelin announced in October that he would resign on 31 December, and on 9 December parliament elected Marco Chiesa, of his party, to take his seat. Voters decide many questions directly in referendums.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Switzerland is one of the richest countries in the world, with a high-tech, export-driven economy built on pharmaceuticals and finance, among others. Inflation was only 0.2% in 2025. The main new burden is trade: on 24 July the United States put a 12.5% tariff on Swiss goods, citing alleged forced labour in the supply chain.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Voters decide many questions in referendums, and several were held in 2026. In June they rejected a proposal to cap the population at 10 million. In March they rejected a cut in the licence fee for public broadcasting from 335 to 200 francs. On 1 January a fire at a bar in Crans-Montana killed at least 41 people.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Neutrality is the central issue. On 20 March Switzerland halted weapons exports to the United States over its role in the Iran war. On 27 September voters rejected, with more than 70% against, a stricter reading of neutrality. On 29 November they passed, with 54.3% in favour, a motion to loosen arms export limits for 36 Western countries, even when these are at war. In November Switzerland sanctioned a children's camp in North Korea over the transfer of children from Russian-occupied Ukraine, and North Korea expelled the head of the Swiss diplomatic office.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The federal election is held on 24 October 2027. After it, parliament elects the whole Federal Council again, and since 1959 the four largest parties have shared the seats.",
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays moderate. The OECD forecasts 1.9% for 2026, 1.4% for 2027 and 1.6% for 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The effect of the US tariff of 12.5% on Swiss exports is not yet known. It depends on whether the United States keeps it and on how Swiss firms react.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-01",
+   "text": "Marco Chiesa joins the Federal Council, and the new President of the Confederation for 2027 takes office",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-10-24",
+   "text": "Federal election for the National Council and the Council of States",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "date": "2027-12",
+   "text": "Parliament elects the whole Federal Council",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10-24",
+  "what": "Federal election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Council",
+  "seats": 200
+ },
+ "partiesNote": {
+  "text": "The Federal Council is a permanent coalition of the four largest parties: the SVP, SP, Centre and FDP. The other parties are in opposition. Seats are those won in 2023. Smaller right-wing parties, such as the Ticino League, sit in the group of the Swiss People's Party.",
+  "refs": [
+   3,
+   5,
+   9,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Swiss People's Party",
+   "short": "SVP",
+   "role": "government",
+   "position": "National conservative, right-wing populist",
+   "seats": 62,
+   "aims": [
+    "Stricter asylum laws and lower immigration",
+    "No carbon tax, and support for nuclear energy",
+    "More motorways, and no preference for public transport over cars"
+   ],
+   "refs": [
+    5,
+    12
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "SP",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 41,
+   "aims": [
+    "No higher retirement age; publicly financed maternity leave and universal health care",
+    "Swiss membership of the EU",
+    "Keep military neutrality and stay out of NATO"
+   ],
+   "refs": [
+    5,
+    13
+   ]
+  },
+  {
+   "name": "The Centre",
+   "short": "Centre",
+   "role": "government",
+   "position": "Centrist to centre-right, Christian democratic",
+   "seats": 29,
+   "aims": [
+    "Compromise between left and right, and less polarisation",
+    "A competitive yet socially responsible economy",
+    "Support for families in all their forms"
+   ],
+   "refs": [
+    5,
+    14
+   ]
+  },
+  {
+   "name": "FDP.The Liberals",
+   "short": "FDP",
+   "role": "government",
+   "position": "Liberal",
+   "seats": 28,
+   "aims": [
+    "Low taxes, tax competition between cantons and a lean state",
+    "Close ties with the EU through bilateral treaties, but no accession",
+    "A strong militia and neutrality"
+   ],
+   "refs": [
+    5,
+    15
+   ]
+  },
+  {
+   "name": "Green Party",
+   "short": "GPS",
+   "role": "opposition",
+   "position": "Left-wing, green",
+   "seats": 23,
+   "aims": [
+    "Environmental protection and green transport",
+    "Phase out nuclear power",
+    "Higher energy and fuel prices, with the revenue for social security"
+   ],
+   "refs": [
+    5,
+    16
+   ]
+  },
+  {
+   "name": "Green Liberal Party",
+   "short": "GLP",
+   "role": "opposition",
+   "position": "Green liberal",
+   "seats": 10,
+   "aims": [
+    "End the use of nuclear energy",
+    "A balanced federal budget, and stronger rules for large banks such as UBS",
+    "Closer EU–Swiss relations, and lifting the ban on weapons exports to Ukraine"
+   ],
+   "refs": [
+    5,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Switzerland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392588674",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Switzerland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392212365",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 Swiss Federal Council election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391692423",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Council (Switzerland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390996454",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2027 Swiss federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388720428",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2023 Swiss federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388720296",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Geneva Citizens' Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389007718",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ticino League",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1336734621",
+   "date": "2026-02-05"
+  },
+  {
+   "title": "Swiss People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968004",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Party of Switzerland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390545119",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "The Centre (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030768",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Liberals (Switzerland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389149727",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Green Party of Switzerland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391690828",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Green Liberal Party of Switzerland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388999622",
+   "date": "2026-12-01"
+  }
+ ]
+}

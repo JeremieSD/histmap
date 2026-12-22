@@ -1,0 +1,204 @@
+{
+ "id": "barbados",
+ "name": "Barbados",
+ "asOf": "2026-12-22",
+ "summary": "Barbados is governed by Prime Minister Mia Mottley, whose Labour Party won all 30 seats in February 2026 for the third election in a row. The opposition has no seat in the lower house, and the next election is due by 2031.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Jeffrey Bostic",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mia Mottley",
+   "party": "Barbados Labour Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Barbados Labour Party won every seat in the House of Assembly on 11 February 2026, and Mottley began a third term the next day. The Democratic Labour Party, the only other major party, won 28,000 votes against 71,000 for Labour, and its leader Ralph Thorne lost his own seat. The party split into factions in 2024, and its leadership has been unsettled since. Jeffrey Bostic became president in November 2025 after he was the only candidate. The House has no opposition members, though one Democratic Labour senator and one from the small Friends of Democracy sit in the Senate.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism, the international business sector and foreign investment drive the economy. The World Bank expects growth of 2.7% in 2026 and 3% in 2027. Inflation was low at 0.8% in 2025, while unemployment was 6.5%. The government defaulted on its bonds in 2018, when its debt was among the highest in the world compared with output.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 27 April 2026 Venezuela's acting president, Delcy Rodríguez, made an official visit to Barbados. The country keeps close ties with Trinidad and Tobago and Guyana.",
+   "refs": [
+    1,
+    9
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Labour governs until the next general election, which must come by 21 May 2031. With all 30 seats it can pass any law in the House.",
+   "refs": [
+    2,
+    3,
+    10
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays steady, with World Bank forecasts of 2.7% in 2026, 3% in 2027 and 3.1% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the opposition can recover. The Democratic Labour Party lost every seat in 2026 after a leadership struggle, and no other party has won a seat; a comeback depends on whether it can unite.",
+   "refs": [
+    3,
+    5,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10",
+   "text": "Parliament is due to elect the next president",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "date": "2031-05-21",
+   "text": "General election, latest date",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-05-21",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Assembly",
+  "seats": 30
+ },
+ "partiesNote": {
+  "text": "Barbados has a two-party system. Labour holds all 30 seats and 12 of 21 Senate seats. The Democratic Labour Party has one senator and the small Friends of Democracy has one. Neither holds a seat in the House.",
+  "refs": [
+   3,
+   5,
+   6
+  ]
+ },
+ "parties": [
+  {
+   "name": "Barbados Labour Party",
+   "short": "BLP",
+   "role": "government",
+   "position": "Centre-left",
+   "seats": 30,
+   "aims": [
+    "Expand the Queen Elizabeth Hospital by 40 percent at a cost of 400 million dollars",
+    "Build new Eunice Gibson and Randall Philips polyclinics and refurbish the other seven",
+    "Create a pipeline of lots, houses and apartments, built with modern methods that cut build time"
+   ],
+   "refs": [
+    2,
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Labour Party",
+   "short": "DLP",
+   "role": "outside",
+   "position": "Centre-left",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    3,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Barbados",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387069241",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "House of Assembly of Barbados",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746598",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Barbadian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391798300",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2025 Barbadian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388857073",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Democratic Labour Party (Barbados)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389596374",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "List of political parties in Barbados",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378922019",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "Economy of Barbados",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385473380",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Barbados",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392242177",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Barbados Labour Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389591700",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "The Manifesto of the Barbados Labour Party 2026",
+   "url": "https://www.blp.org.bb/wp-content/uploads/2026/01/BLP-Manifesto-2026.pdf",
+   "date": "2026-01",
+   "publisher": "Barbados Labour Party"
+  }
+ ]
+}

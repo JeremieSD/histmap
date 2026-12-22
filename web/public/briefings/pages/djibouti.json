@@ -1,0 +1,227 @@
+{
+ "id": "djibouti",
+ "name": "Djibouti",
+ "asOf": "2026-12-22",
+ "summary": "Djibouti is a dominant-party state. President Ismaïl Omar Guelleh, in power since 1999, won a sixth term in April 2026 with 97.81% of the vote after parliament lifted the age limit. The economy lives from its Red Sea port.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Ismaïl Omar Guelleh",
+   "party": "People's Rally for Progress"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Abdoulkader Kamil Mohamed",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Guelleh has led Djibouti since 1999. An age limit of 75 would have barred him from running again. In October and November 2025 all 65 members of the National Assembly voted to lift that limit. The head of the Djiboutian League for Human Rights said that this prepared a presidency for life. In the election of 10 April 2026 most opposition parties boycotted or supported him, and he won 97.81%. He was sworn in on 9 May and named a new cabinet on 17 May. The Economist Democracy Index rated the country authoritarian in 2024.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy rests on services, above all the port of Djibouti, which handles most of the trade of neighbouring Ethiopia and serves as a refuelling and transshipment hub. The World Bank expects growth of about 6% a year to 2028. Even so, unemployment is very high, at 26% in 2025, and job creation and poverty reduction remain the main challenges.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In March 2026 a migrant boat carrying 320 people was wrecked near Obock, with at least nine dead and 45 missing. In October another boat capsized off the coast and 139 people died. In September the interior minister said that more than 2,500 refugees from the war in Yemen had arrived.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Guelleh stays in power. Parliament removed the age limit, and the next presidential election is due only in 2031.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The ruling coalition wins the parliamentary election due by March 2028 again. It holds 58 of 65 seats, and the main opposition parties boycotted the last vote.",
+   "refs": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing fast: the World Bank forecasts 5.9% in 2026 and 6.3% in 2027. Port trade drives this growth, and unemployment stays high.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-03",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "date": "2031-05",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-03",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 65
+ },
+ "partiesNote": {
+  "text": "The People's Rally for Progress has ruled since 1979. It sits in the Union for the Presidential Majority with the FRUD and other parties. The two largest opposition parties, the ARD and the MRD, boycotted the 2023 election and hold no seats. The MRD said that elections in the country are not free, not transparent and not democratic.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Rally for Progress",
+   "short": "RPP",
+   "role": "government",
+   "position": "Social welfarist, socialist",
+   "seats": 45,
+   "aims": [
+    "Strengthen internal security and border control",
+    "Diversify the economy into light industry, the digital economy, tourism, renewable energy and fisheries",
+    "Invest in education, training and health, and act against youth unemployment",
+    "Digitalise public services and hold a national forum on artificial intelligence"
+   ],
+   "refs": [
+    3,
+    8,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Front for the Restoration of Unity and Democracy",
+   "short": "FRUD",
+   "role": "government",
+   "position": "Regional, Afar interests",
+   "seats": 12,
+   "aims": [],
+   "refs": [
+    1,
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Djibouti Union for Democracy and Justice",
+   "short": "UDJ",
+   "role": "opposition",
+   "position": "Political liberties",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    8,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Djibouti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392784648",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Djibouti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380177075",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "2026 Djiboutian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388859802",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Economy of Djibouti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388842551",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Djiboutian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392713701",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Djibouti)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745758",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Djiboutian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392716107",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Union for the Presidential Majority",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389015882",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's Rally for Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972533",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Djibouti – 2026 Government work programme: Omar Guelleh sets out his key priorities",
+   "url": "https://africa24tv.com/djibouti-2026-government-work-programme-omar-guelleh-sets-out-his-key-priorities/",
+   "date": "2026-09-06",
+   "publisher": "Africa24 TV"
+  },
+  {
+   "title": "Front for the Restoration of Unity and Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972564",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Djibouti Union for Democracy and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986166",
+   "date": "2026-12-01"
+  }
+ ]
+}

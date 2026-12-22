@@ -1,0 +1,383 @@
+{
+ "id": "mauritania",
+ "name": "Mauritania",
+ "asOf": "2026-12-22",
+ "summary": "Mauritania is ruled by President Mohamed Ould Ghazouani, whose Equity Party holds a large majority. The economy rests on iron ore, gold and fishing. Two MPs were jailed in 2026 for insulting the president, and migrant boat disasters killed many off the coast.",
+ "system": "Semi-presidential Islamic republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Mohamed Ould Ghazouani",
+   "party": "El Insaf"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mokhtar Ould Djay",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Ghazouani won a second and final term in the presidential election of June 2024 with a large lead over the anti-slavery campaigner Biram Dah Abeid. Dah Abeid refused to accept the result. Protests followed, three people died in clashes in Kaédi and the authorities blocked mobile internet across the country. The Equity Party (El Insaf) holds 107 of 176 seats in the National Assembly. In May 2026 a court in Nouakchott sentenced two MPs, Marieme Cheikh Dieng and Ghamou Achour, to four years in prison for insulting the president and claiming that he discriminates by race.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Iron ore makes up almost half of exports, and the country also has gold, copper and rich fishing waters. A majority of people still depend on farming and herding. The World Bank expects growth of about 4.4% in 2026, after 3.6% in 2025. Unemployment is above 10%, and income per person is low.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Divisions between ethnic groups remain a political issue: between white Moors, black Moors and non-Moor groups, over language, land and other matters. Several parties speak for the Haratine, who are black Moors, or for the black minorities of the south along the Senegal River. Migrant boats have ended in disaster off Nouadhibou: in July, 143 people were found dead on a boat from Gambia, and in December between 100 and 224 migrants died when a boat from Senegal capsized.",
+   "refs": [
+    2,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election is due by 2028. The Equity Party won 107 of 176 seats in 2023, far ahead of the next party with 11, so it starts as the favourite to stay the largest party.",
+   "refs": [
+    3,
+    11,
+    13
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Ghazouani cannot stand in the presidential election due by June 2029, because he is in his second and final term. His successor is not known.",
+   "refs": [
+    4,
+    12,
+    14
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4.5% a year, according to World Bank forecasts of 4.4% for 2026 and 4.5% for 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether tension between the government and the opposition grows is undecided. It depends on whether the sentences against the two MPs stand and on how the authorities treat critics before the 2028 election. The 2024 presidential vote was followed by claims of fraud and deadly protests.",
+   "refs": [
+    2,
+    4,
+    14
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "date": "2029-06",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    12
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 176
+ },
+ "partiesNote": {
+  "text": "The Assembly has a government group of 129 seats, a group of 19 that backs the government without ministers, and an opposition of 28. The Democratic Alternation Pole is a coalition of Sawab and the Refoundation for a Global Action (RAG), a party that the state does not recognise as legal.",
+  "refs": [
+   3,
+   9,
+   13
+  ]
+ },
+ "parties": [
+  {
+   "name": "El Insaf",
+   "short": "EI",
+   "role": "government",
+   "position": "Populist",
+   "seats": 107,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Union for Democracy and Progress",
+   "short": "UDP",
+   "role": "government",
+   "position": null,
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "National Democratic Alliance",
+   "short": "AND",
+   "role": "government",
+   "position": "Centrist, social democratic",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "El Islah",
+   "short": "El Islah",
+   "role": "government",
+   "position": null,
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    3,
+    18
+   ]
+  },
+  {
+   "name": "El Karama",
+   "short": "EK",
+   "role": "support",
+   "position": "Social democratic",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    19
+   ]
+  },
+  {
+   "name": "Nida El Watan",
+   "short": "NEW",
+   "role": "support",
+   "position": "Bidhani nationalist",
+   "seats": 5,
+   "aims": [
+    "Build a national state and strengthen the Arab Bidhani identity",
+    "Treat the other ethnic groups as protected national minorities",
+    "Oppose Biram Dah Abeid's anti-slavery movement, which it calls extremist"
+   ],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Mauritanian Party of Union and Change",
+   "short": "HATEM",
+   "role": "support",
+   "position": "Right, nationalist",
+   "seats": 3,
+   "aims": [
+    "Keep Arabic as the only national language and teach Wolof, Pulaar and Soninké in schools",
+    "Build national unity on Islam and on the Arab and African roots of the country"
+   ],
+   "refs": [
+    3,
+    20
+   ]
+  },
+  {
+   "name": "National Rally for Reform and Development",
+   "short": "Tewassoul",
+   "role": "opposition",
+   "position": "Sunni Islamist",
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    3,
+    21
+   ]
+  },
+  {
+   "name": "Hope Mauritania",
+   "short": "HM",
+   "role": "opposition",
+   "position": "Reformist, anti-establishment",
+   "seats": 5,
+   "aims": [
+    "End slavery in all its forms, modern and traditional",
+    "Equal access to civil status, education, jobs and the wealth of the country",
+    "Oppose the government, which it says rests on discrimination and political exclusion"
+   ],
+   "refs": [
+    3,
+    22
+   ]
+  },
+  {
+   "name": "Democratic Alternation Pole",
+   "short": "Sawab-RAG",
+   "role": "opposition",
+   "position": "Anti-establishment, anti-slavery",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    3,
+    9,
+    23
+   ]
+  },
+  {
+   "name": "Alliance for Justice and Democracy/Movement for Renewal",
+   "short": "AJD/MR",
+   "role": "opposition",
+   "position": "Fulani interests",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mauritania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392145839",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Mauritania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389162461",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "National Assembly (Mauritania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746654",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Mauritanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338942318",
+   "date": "2026-02-18"
+  },
+  {
+   "title": "Economy of Mauritania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390436739",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Mauritania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377473204",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "Nida El Watan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038003",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Alternation Pole",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037869",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance for Justice and Democracy/Movement for Renewal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389938202",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Next Mauritanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376704722",
+   "date": "2026-09-25"
+  },
+  {
+   "title": "2029 Mauritanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1344316215",
+   "date": "2026-03-19"
+  },
+  {
+   "title": "2023 Mauritanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377178352",
+   "date": "2026-09-28"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Equity Party (Mauritania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033881",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union for Democracy and Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982453",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Democratic Alliance (Mauritania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034998",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "El Islah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389018419",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "El Karama",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389018441",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mauritanian Party of Union and Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000381",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Rally for Reform and Development",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389014702",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Hope Mauritania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034845",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Refoundation for a Global Action",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037873",
+   "date": "2026-12-01"
+  }
+ ]
+}

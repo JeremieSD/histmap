@@ -1,0 +1,239 @@
+{
+ "id": "trinidad-and-tobago",
+ "name": "Trinidad and Tobago",
+ "asOf": "2026-12-22",
+ "summary": "Trinidad and Tobago has had a single-party majority government under Prime Minister Kamla Persad-Bissessar since May 2025. Crime, a weak economy tied to oil and gas, and a new US tariff are the main issues.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Kamla Persad-Bissessar",
+   "party": "United National Congress"
+  },
+  {
+   "role": "President",
+   "name": "Christine Kangaloo",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The United National Congress (UNC) won the election of 28 April 2025 with 26 of the 41 seats, and its leader Kamla Persad-Bissessar became prime minister for the second time. The People's National Movement (PNM), in power before, won 13 seats and is now the opposition. The Tobago People's Party won both seats on the island of Tobago. Stuart Young, the PNM prime minister before the vote, served only 43 days. In January 2026 Tobago held its own election for the Tobago House of Assembly, the island's separate local government, which the Tobago People's Party leads.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A rise in violent crime led the government to declare a state of emergency on 3 March 2026. It extended the emergency in March and ended it on 17 September. In April the bodies of 56 people, 50 of them infants, were found dumped at a cemetery in Cumuto. The newspaper Trinidad and Tobago Newsday stopped publishing in January 2026.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil and gas make up about 40% of GDP and 80% of exports, but only 5% of jobs. Income per person has stagnated and then fallen over the last ten years, and the country ranked 15th of 17 Caribbean states for its investment climate in 2024. The World Bank saw a contraction in 2025 and expects slow growth in 2026, with a faster recovery after that. On 24 July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in a supply chain.",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The country won a rotating seat on the United Nations Security Council in June 2026. After the 2025 election, an analyst at the University of the West Indies expected a different response from the Trump administration, because Persad-Bissessar is favourable to Trump, while the PNM was close to Maduro's government in Venezuela.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The UNC keeps its majority in the House of Representatives for now. The next general election is due by April 2030, and the government holds 26 of 41 seats.",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth returns slowly. The World Bank forecasts 0.7% in 2026, 3.2% in 2027 and 3.5% in 2028, but the economy still depends on oil and gas.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The members of both houses of Parliament elect a president in January 2028, when the term of the present president ends.",
+   "refs": [
+    6,
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the new US tariff will last or grow, and how much it hurts exports, is unknown. It depends on talks with Washington, and none have been reported.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-01",
+   "text": "Latest date for the next presidential election, by both houses of Parliament",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "date": "2030-04",
+   "text": "Latest date for the next general election",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-04",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 41
+ },
+ "partiesNote": {
+  "text": "The UNC won through an electoral alliance, the Coalition of Interests, with three small parties and four trade unions; only the UNC won seats. Party support has long followed ethnic lines: most Afro-Trinidadians back the PNM and most Indo-Trinidadians back the UNC.",
+  "refs": [
+   3,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "United National Congress",
+   "short": "UNC",
+   "role": "government",
+   "position": "Centre-left",
+   "seats": 26,
+   "aims": [
+    "Restore natural gas output with an Energy Accelerator Hub that fast-tracks the approvals for energy projects",
+    "Apply VAT to digital services sold by non-resident providers",
+    "Launch a Government Savings Bond Programme so ordinary citizens can buy government securities",
+    "Hold the fiscal 2027 deficit to TT$3.639 billion, 2.1% of GDP"
+   ],
+   "refs": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "People's National Movement",
+   "short": "PNM",
+   "role": "opposition",
+   "position": "Centre to centre-left",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Tobago People's Party",
+   "short": "TPP",
+   "role": "opposition",
+   "position": "Tobago autonomist",
+   "seats": 2,
+   "aims": [
+    "Constitutional autonomy for Tobago within the unitary state",
+    "Turn the Tobago House of Assembly into an island government with full power over taxes and local resources",
+    "Share power with the national Parliament on immigration, foreign relations and security"
+   ],
+   "refs": [
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389427905",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "2026 in Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377142463",
+   "date": "2026-09-28"
+  },
+  {
+   "title": "2025 Trinidad and Tobago general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536662",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Economy of Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388828939",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Trinidad and Tobago)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744849",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Trinidad and Tobago presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377305211",
+   "date": "2026-09-28"
+  },
+  {
+   "title": "Politics of Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371432977",
+   "date": "2026-08-26"
+  },
+  {
+   "title": "Coalition of Interests",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039375",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "United National Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388971812",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Budget Statement 2027: A People-Centred Approach",
+   "url": "https://www.finance.gov.tt/wp-content/uploads/2026/10/Budget-Statement-2027.pdf",
+   "date": "2026-10-14",
+   "publisher": "Ministry of Finance, Trinidad and Tobago"
+  },
+  {
+   "title": "People's National Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392224504",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Tobago People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389082586",
+   "date": "2026-12-01"
+  }
+ ]
+}

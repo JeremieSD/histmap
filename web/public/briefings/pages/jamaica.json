@@ -1,0 +1,187 @@
+{
+ "id": "jamaica",
+ "name": "Jamaica",
+ "asOf": "2026-12-22",
+ "summary": "Prime Minister Andrew Holness won a third term in September 2025 with a smaller majority. Jamaica is recovering from Hurricane Melissa, its economy is forecast to shrink in 2026, and both big parties back a move to a republic.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Andrew Holness",
+   "party": "Jamaica Labour Party"
+  },
+  {
+   "role": "Governor-General (for King Charles III)",
+   "name": "Patrick Allen",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Jamaica Labour Party won a third term on 3 September 2025 with 35 of 63 seats. It lost 14 seats to the People's National Party, which now has 28 and leads the opposition under Mark Golding. The vote was close: the two parties had about 412,700 and 401,400 votes. The Economist rated Jamaica a flawed democracy in 2023. In May 2026 the police killing of a woman who helped organise protests against police killings caused protests in Granville.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism, mining and services drive the economy, and the island is exposed to hurricanes and floods. Growth was only 0.2% in 2025, the year Hurricane Melissa hit, and the World Bank expects a fall of 1% in 2026. In December 2026 the Fund for Responding to Loss and Damage gave $20 million for recovery. Inflation was 4% and unemployment 3.3% in 2025. All of Jamaica lost power on 5 June 2026.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Jamaica cancelled in March 2026 an agreement that let Cuban medical staff work in the country. In 2018 it spoke for the Caribbean Community at the G20 and G7 meetings. The final court of appeal is still the Privy Council in London, and a proposal would replace it with the Caribbean Court of Justice.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy shrinks in 2026 and recovers in 2027, as the World Bank forecasts: -1% in 2026, then 3.2% in 2027 and 1.6% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Jamaica moves towards becoming a republic. Both main parties support it, and a bill was tabled in December 2024. A referendum comes only after Parliament votes, and none was held before the 2025 election.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Labour Party governs until the next general election, due on 3 September 2030, with a majority of 35 of 63 seats.",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-09-03",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-09-03",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 63
+ },
+ "partiesNote": {
+  "text": "The Senate has 21 appointed members: 13 on the advice of the prime minister, 8 on the advice of the opposition leader. The Labour Party holds 13 of them and the People's National Party 8. Two small parties and independents won no seats in 2025.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Jamaica Labour Party",
+   "short": "JLP",
+   "role": "government",
+   "position": "Conservative, centre-right",
+   "seats": 35,
+   "aims": [
+    "Move Jamaica to a republic, after a referendum",
+    "Reach its development goals as an independent, developed country, as Holness says"
+   ],
+   "refs": [
+    5,
+    8
+   ]
+  },
+  {
+   "name": "People's National Party",
+   "short": "PNP",
+   "role": "opposition",
+   "position": "Social democratic, centre-left",
+   "seats": 28,
+   "aims": [
+    "Replace the British monarch with a Jamaican president and make the Caribbean Court of Justice the final appeal court",
+    "Cut the time to claim Crown land by long occupation from 60 to 25 years",
+    "Set up a National Housing Trust rent-to-own programme and a J$1 billion deposit fund for young buyers",
+    "Remove tax on overtime pay for people earning up to J$6 million a year"
+   ],
+   "refs": [
+    5,
+    9,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392219372",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387345495",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Parliament of Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389791579",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2025 Jamaican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378520444",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616610",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Jamaica Labour Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969196",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's National Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966559",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jamaica Love: PNP 2025 Manifesto",
+   "url": "https://pnp.org.jm/wp-content/uploads/2025/08/PNP-2025-Manifesto-reduced.pdf",
+   "date": "2025-08",
+   "publisher": "People's National Party"
+  }
+ ]
+}

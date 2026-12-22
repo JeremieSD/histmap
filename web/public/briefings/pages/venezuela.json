@@ -1,0 +1,253 @@
+{
+ "id": "venezuela",
+ "name": "Venezuela",
+ "asOf": "2026-12-22",
+ "summary": "After United States forces captured President Nicolás Maduro on 3 January 2026, Delcy Rodríguez leads Venezuela as interim president. She works with Washington on oil and ties, and she has freed political prisoners, but no date for a new presidential election is set.",
+ "system": "Presidential republic, described as authoritarian, with an interim president",
+ "leaders": [
+  {
+   "role": "Interim President",
+   "name": "Delcy Rodríguez",
+   "party": "Great Patriotic Pole"
+  },
+  {
+   "role": "President of the National Assembly",
+   "name": "Jorge Rodríguez",
+   "party": "United Socialist Party of Venezuela"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "On 3 January 2026 the United States struck targets in Venezuela and captured Maduro and his wife, who were flown to New York to face drug-trafficking charges. The Supreme Tribunal of Justice named Vice President Delcy Rodríguez acting president and the armed forces backed her. Experts in international law and speakers at the United Nations questioned the legality of the operation. On 7 March US President Donald Trump said the United States formally recognises her government; the US has also called for a transition to free and fair elections. The ruling alliance holds 256 of the 285 seats in the National Assembly, after a May 2025 vote that many opposition politicians boycotted and that was not expected to be free or fair. International monitors called the 2024 presidential election, which the official count gave to Maduro, neither free nor fair.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Rodríguez released political prisoners in stages: 112 on 12 January, and she signed an amnesty law on 20 February. About 214 prisoners at the Rodeo I prison went on hunger strike for release under it. Opposition leader Juan Pablo Guanipa was arrested on 8 February hours after his release from prison. On 15 December she pardoned about 1,000 people held for acts of violence and political destabilisation. Opposition leader María Corina Machado came back from exile on 25 October, and Edmundo González, who says he won the 2024 election, returned on 3 December. A pair of earthquakes on 24 June killed at least 2,295 people.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy depends on oil, and GDP fell by about 80% in less than a decade after 2013. The World Bank estimates growth of 1.6% in 2025, and inflation was 252% that year. On 29 January Rodríguez signed a law that lets private companies produce and sell Venezuelan oil. On 29 August Trump said the two countries agreed that the US would control 65 billion barrels of Venezuela's oil reserves. In July the United States put a 12.5% tariff on Venezuela.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ties with Washington returned fast: the two states agreed on 5 March to restore diplomatic relations, the US embassy reopened on 14 March, and flights resumed on 30 April. In June Trump said a US strike, coordinated with Rodríguez, killed the leader of the Tren de Aragua crime group. In July Venezuela withdrew from the International Criminal Court, citing \"geographical bias\". It also resumed consular ties with Israel in August.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "When a new presidential election takes place is not set. Machado spoke in February of an election within 9 to 10 months, but Jorge Rodríguez ruled out one in the near future, and Delcy Rodríguez said a free and fair vote would be part of a \"political dialogue\". The outcome depends on that dialogue and on pressure from Washington.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Venezuela is due to elect its National Assembly in May 2030.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The United States keeps a large role in Venezuelan oil. Rodríguez opened oil to private companies, and Trump says the US agreed to control 65 billion barrels of reserves.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-05",
+   "text": "Latest date for the next National Assembly election",
+   "refs": [
+    2,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-05",
+  "what": "National Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 285
+ },
+ "partiesNote": {
+  "text": "The government bloc, the Great Patriotic Pole, is led by the United Socialist Party of Venezuela (PSUV). Opposition parties have often been banned from elections, and many opposition politicians boycotted the 2025 vote. The 28 minority seats are held by several small parties; Un Nuevo Tiempo and Union and Change ran on a joint list and hold 11 seats between them.",
+  "refs": [
+   2,
+   3,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Great Patriotic Pole",
+   "short": "GPP",
+   "role": "government",
+   "position": "Left-wing, Chavista",
+   "seats": 253,
+   "aims": [
+    "Restructure the external debt, which equals 242% of GDP, through an agreement with creditors",
+    "Unify the exchange rate, reform subsidies gradually and let private firms take part in public services (Venezuela Renace plan, 2026)",
+    "Create a sovereign wealth fund for oil income and raise wages regularly",
+    "Pardon people jailed for political violence and for poverty-related offences (announced for December 2026)"
+   ],
+   "refs": [
+    1,
+    2,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Un Nuevo Tiempo",
+   "short": "UNT",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 11,
+   "aims": [
+    "Reduce presidential powers and stop the use of public resources in campaigns",
+    "State economic planning together with social markets, and a fund for diversified development paid from oil surplus",
+    "A better trained and better paid police force, and better prison conditions"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Democratic Action",
+   "short": "AD",
+   "role": "opposition",
+   "position": "Social democratic, centre-left",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Neighborhood Force",
+   "short": "FV",
+   "role": "opposition",
+   "position": "Centrist, localist",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391836876",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "National Assembly of Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390395031",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2025 Venezuelan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536984",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2024 Venezuelan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390921677",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Next Venezuelan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391410067",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Economy of Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388120066",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390471389",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Union and Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040488",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Great Patriotic Pole",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013429",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Plan Venezuela Renace: estabilizar la economía, acelerar el crecimiento y resolver la deuda",
+   "url": "https://www.telesurtv.net/plan-venezuela-renace-economia-crecimiento/",
+   "date": "2026-11-24",
+   "publisher": "teleSUR"
+  },
+  {
+   "title": "Delcy Rodríguez anuncia indultos a presos políticos y plan para reestructurar deuda externa de Venezuela",
+   "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690",
+   "date": "2026-12-02",
+   "publisher": "La República"
+  },
+  {
+   "title": "Un Nuevo Tiempo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389408032",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Democratic Action (Venezuela)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976517",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Neighborhood Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032737",
+   "date": "2026-12-01"
+  }
+ ]
+}

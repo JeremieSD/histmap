@@ -1,0 +1,212 @@
+{
+ "id": "united-states",
+ "name": "United States",
+ "asOf": "2026-12-22",
+ "summary": "President Donald Trump, a Republican, will face a Democratic Congress after the November 2026 midterm election, in which Democrats won both houses. The vote was dominated by high prices, tariffs and the Iran war.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Donald Trump",
+   "party": "Republican Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "JD Vance",
+   "party": "Republican Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Republicans hold the presidency and both houses of Congress until the new Congress starts. In the midterm election of 3 November 2026, Democrats won a majority in the House and the Senate and flipped six governorships. Analysts called the result a rejection of Trump, his tariffs and the Iran war. Democrats have won 260 House seats, their largest majority since 1992. On 16 December Trump vetoed a bill on the release of Epstein files; Congress overrode the veto the next day by large majorities. On 1 December Senate Democrats chose Chuck Schumer as their leader, 38 votes to 12. He has said he will retire in 2028.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Prices were the main theme of the election. Inflation rose, helped by Trump's tariffs and by the Strait of Hormuz crisis that came from the 2026 Iran war. The Federal Reserve raised its interest rate on 9 December, for the second time this year, to a range of 4% to 4.25%, to ease inflation. Federal debt passed $40 trillion in August. Voters also voiced fears about job losses and other harms from artificial intelligence.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Iran war is a main dispute at home: on 20 December the Senate failed to advance the annual defence bill, for the first time in 65 years, amid a fight over limits on US operations in the war. Trump hosted the G20 summit in Miami on 14 December. India and the US signed an interim trade deal, and Trump says President Putin agreed to short ceasefires with Ukraine at New Year and Orthodox Christmas.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next Congress, the 120th, gives Democrats control of both houses while Trump stays president. This means a divided government, and Democrats can use their majority to investigate the administration.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Trump cannot run in 2028 because of the term limit, so the presidential election of November 2028 has no incumbent on the ballot. The new president takes office on 20 January 2029.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The OECD expects growth of 2.5% in 2026 and 2.4% in 2027, which is steady but not fast.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether inflation falls is open. Prices rose amid tariffs and the Hormuz crisis, and the Federal Reserve has raised rates twice in 2026. The outcome depends on the Iran war and on tariff policy.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-11-07",
+   "text": "Presidential election and elections for the House of Representatives and at least 35 Senate seats",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "date": "2029-01-20",
+   "text": "Inauguration of the next president",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-11-07",
+  "what": "Presidential and congressional election",
+  "by": false
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 435
+ },
+ "partiesNote": {
+  "text": "Seats are those of the present 119th Congress: one House member in the Republican group is independent, and four seats are vacant. Democrats take control of both houses with the 120th Congress. The Senate now has 52 Republicans and 46 Democrats. The Green Party and the Libertarian Party hold no seats in Congress.",
+  "refs": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Republican Party",
+   "short": "GOP",
+   "role": "government",
+   "position": "Right-wing",
+   "seats": 217,
+   "aims": [
+    "Mass deportation of illegal immigrants, as in its 2024 platform",
+    "Greatly increased import tariffs, as the 2024 Trump campaign proposed",
+    "An \"America First\" foreign policy, with support of Israel in the Gaza war and doubt about Ukraine",
+    "Mid-decade redistricting in Republican-led states, which Trump called for before the 2026 vote"
+   ],
+   "refs": [
+    2,
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "Dem",
+   "role": "opposition",
+   "position": "Centre to left-wing",
+   "seats": 213,
+   "aims": [
+    "An \"all of the above\" energy policy with more renewable power, and higher taxes on oil companies",
+    "Easier voting, an end to gerrymandering, abolition of the electoral college and campaign finance reform",
+    "More border security, which a majority of its voters support"
+   ],
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392822384",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 United States elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836855",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392697736",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2028 United States elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392719719",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2028 United States presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392799705",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "United States House of Representatives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392824403",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Republican Party (United States)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392813383",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Party (United States)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392837788",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Green Party of the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836430",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Libertarian Party (United States)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392262719",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2024 United States presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392546873",
+   "date": "2026-12-20"
+  }
+ ]
+}

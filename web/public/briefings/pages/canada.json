@@ -1,0 +1,263 @@
+{
+ "id": "canada",
+ "name": "Canada",
+ "asOf": "2026-12-22",
+ "summary": "Canada has a Liberal majority government under Prime Minister Mark Carney since April 2026. It faces US tariffs and a weak economy. Quebec's new government wants independence, though not before 2029.",
+ "system": "Federal parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Charles III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Mark Carney",
+   "party": "Liberal Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Carney led the Liberals to a minority government in the April 2025 election, and the party gained a majority in April 2026 through by-election wins and floor-crossings. The Conservatives under Pierre Poilievre are the official opposition. In October 2026 the separatist Parti Québécois won a minority government in Quebec. Its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, 76% of voters rejected moves to hold a referendum on leaving Canada. On 16 December the ethics commissioner fined Carney C$100 for not disclosing a friendship with the head of the company Telesat.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is closely tied to the United States, which supplies most of its imported goods. The OECD expects growth of only 0.9% in 2026. Inflation is given as 3.2% for 2026, unemployment was 6.6% in May, and youth unemployment 13.4%. Housing affordability and income growth are weak. In October Carney announced C$1.6 billion for the AI company Cohere to build computing capacity. The Bank of Canada governor Tiff Macklem will step down in June.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The United States put a 10% tariff on Canada on 24 July 2026, citing alleged forced labour in supply chains, after a trade war since 2025 that included US talk of annexing Canada. In November Carney met Xi Jinping at the APEC summit and pledged to raise exports to China by 50% by 2030. In June Canada and Australia signed a $1.75 billion export deal for a radar system. Canada also sanctioned goods from Israeli settlements in September.",
+   "refs": [
+    1,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Wildfires hit the country in summer. In British Columbia the Bald Range fire forced 20,000 people to leave and the province declared an emergency on 8 August. Shootings in Toronto and Montréal killed several people. On 27 November the Supreme Court upheld Quebec's ability to shield its law banning religious symbols for public workers from most court challenges.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Liberals hold a majority, so the next federal election is due by 15 October 2029, though it can be called earlier.",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays weak, with OECD forecasts of 0.9% in 2026, 1.5% in 2027 and 1.9% in 2028, as US tariffs weigh on trade.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Quebec's Parti Québécois holds an independence referendum in its first term. Its leader has said it will not come before 20 January 2029, the day Donald Trump is due to leave office.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether trade with China can offset the US tariffs. Carney has set a target of 50% more exports to China by 2030, and whether it is met depends on Chinese demand and on how long the US tariffs stay.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06",
+   "text": "Tiff Macklem ends his term as governor of the Bank of Canada",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-01-20",
+   "text": "Earliest date for a Quebec independence referendum, according to the Parti Québécois leader",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-10-15",
+   "text": "Federal election, latest date",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10-15",
+  "what": "Federal election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Commons",
+  "seats": 343
+ },
+ "partiesNote": {
+  "text": "The Bloc Québécois runs candidates only in Quebec. The Green Party has one seat, and one seat in the House is vacant.",
+  "refs": [
+   2,
+   4,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Liberal Party of Canada",
+   "short": "Liberal",
+   "role": "government",
+   "position": "Centre to centre-left",
+   "seats": 176,
+   "aims": [
+    "In its 2025 platform: cut income tax in the lowest bracket and remove the GST on new homes under $1 million for first-time buyers",
+    "Raise defence spending to the NATO 2% of GDP target by 2030",
+    "Cap immigration and cut the number of temporary workers and international students"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Conservative Party of Canada",
+   "short": "Conservative",
+   "role": "opposition",
+   "position": "Centre-right to right",
+   "seats": 137,
+   "aims": [
+    "Cut personal and business taxes and control government spending",
+    "Cut new permanent residents to 250,000 a year and cap foreign workers",
+    "Oppose Quebec separatism and support federalism"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Bloc Québécois",
+   "short": "Bloc",
+   "role": "opposition",
+   "position": "Quebec nationalist, social democratic",
+   "seats": 21,
+   "aims": [
+    "Quebec sovereignty, up to independence",
+    "Support the Quebec secularism law",
+    "Abolish the monarchy and the Senate"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "New Democratic Party",
+   "short": "NDP",
+   "role": "opposition",
+   "position": "Centre-left to left",
+   "seats": 7,
+   "aims": [
+    "A national, universal, public pharmacare programme",
+    "Add dental, mental health, eye and hearing care to public health care",
+    "Support a Palestinian state"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392492588",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "House of Commons of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392701871",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Next Canadian federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392743542",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392815775",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392356880",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2025 Canadian federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392443822",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bloc Québécois",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389877382",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Green Party of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392511390",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Liberal Party of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392128892",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Conservative Party of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391779737",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "New Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392355143",
+   "date": "2026-12-19"
+  }
+ ]
+}

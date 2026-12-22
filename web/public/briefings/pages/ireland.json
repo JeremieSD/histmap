@@ -1,0 +1,384 @@
+{
+ "id": "ireland",
+ "name": "Ireland",
+ "asOf": "2026-12-22",
+ "summary": "Ireland is run by a coalition of Fianna Fáil, Fine Gael and independents under Taoiseach Micheál Martin. The next election is due by January 2030. In 2026 Ireland held the EU presidency, faced a large public sector strike and saw several bomb scares.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Taoiseach",
+   "name": "Micheál Martin",
+   "party": "Fianna Fáil"
+  },
+  {
+   "role": "Tánaiste",
+   "name": "Simon Harris",
+   "party": "Fine Gael"
+  },
+  {
+   "role": "President",
+   "name": "Catherine Connolly",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Fianna Fáil and Fine Gael govern with independents. Micheál Martin has been Taoiseach since January 2025, and Fine Gael's Simon Harris is Tánaiste and Minister for Finance. The government has 90 of the 174 seats in the Dáil, plus three supporters. Sinn Féin, with 39 seats, leads the opposition. Catherine Connolly, an independent, won the presidency in October 2025 with 63.4% of the vote; a record 12.9% of ballots were spoiled. In July 2026 Sinn Féin brought forward laws for a Citizens' Assembly on a United Ireland.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Foreign multinationals, mostly American, drive the economy and pay 80% of corporate taxes. Because so much of the income of these firms leaves the country, the government also uses a narrower measure of domestic activity. Growth was 8.1% in 2025, and the OECD expects a fall of 2% in 2026. The 2027 budget was presented on 6 October. On 14 October more than 300,000 public sector workers, including teachers and nurses, held a 24-hour strike over delays in a new pay deal, the largest in almost 20 years. Aer Lingus staff plan strikes on 23 and 26 December.",
+   "refs": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Several bomb incidents marked 2026. In July police stopped a car with a bomb in County Monaghan that they believed was meant for dissident republicans in Northern Ireland. Bomb threats forced the evacuation of RTÉ, and on 13 November the army made safe a crude device in a Dublin office building. In August the suspected crime boss Daniel Kinahan was extradited from Dubai. After a crash that killed five teenagers in a stolen car, the justice minister said he was preparing a law on police pursuits.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ireland held the Presidency of the Council of the EU from July to December 2026 and hosted the European Political Community summit in Dublin on 12 November. In September it put sanctions on products from Israeli settlements in the West Bank. President Donald Trump of the United States visited for two days in September, and protests took place. On 13 December Israel restored full diplomatic ties with Ireland. In November the justice minister approved 48 student visas for scholarship recipients from Gaza after a High Court order.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next Dáil election must be held by January 2030. The government has 90 of 174 seats and three supporters, so it can last until then if those supporters stay.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Measured growth swings widely. The OECD forecasts a fall of 2% in 2026, then growth of 4.4% in 2027 and 3.2% in 2028, after 8.1% in 2025.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Celtic Interconnector, a 700 MW cable to continental Europe, enters commercial use in the last quarter of 2028. It will be Ireland's first direct electricity link to the continent.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The government goes further on e-scooters. It has banned riders under 18 and plans licensing, and the Taoiseach said that a complete ban remains possible.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the dispute with public sector workers ends without more strikes is undecided. It depends on agreement of a new public sector pay deal.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-23",
+   "text": "12-hour strike by Aer Lingus cabin crew and office staff; a one-day strike follows on 26 December",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "text": "End of Ireland's six-month Presidency of the Council of the EU",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2028",
+   "text": "Celtic Interconnector expected to start commercial operation in the fourth quarter",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2030-01",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2032-10",
+   "text": "Next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-01",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Dáil Éireann",
+  "seats": 174
+ },
+ "partiesNote": {
+  "text": "Four independents sit in the government's group, and three more independents support it. Several other independents sit in technical groups, which exist only to give members speaking rights, or sit alone. The seats below are the parties' seats in the Dáil now.",
+  "refs": [
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Fianna Fáil",
+   "short": "FF",
+   "role": "government",
+   "position": "Centre to centre-right, conservative-liberal",
+   "seats": 48,
+   "aims": [
+    "Stay a supporter of the European Union",
+    "Work with the SDLP on public services, unity and cooperation on the island, and arrangements for a future poll on Irish reunification"
+   ],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Fine Gael",
+   "short": "FG",
+   "role": "government",
+   "position": "Centre-right, liberal conservative",
+   "seats": 38,
+   "aims": [
+    "Deeper European integration, including taking part in common European defence",
+    "Support for NATO"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Sinn Féin",
+   "short": "SF",
+   "role": "opposition",
+   "position": "Irish republican, democratic socialist",
+   "seats": 39,
+   "aims": [
+    "A Citizens' Assembly on a United Ireland",
+    "Immigration to fill job vacancies, but not open borders",
+    "Faster processing of refugee applications and an end to the direct provision system",
+    "Critical engagement with the EU, with opposition to a European superstate"
+   ],
+   "refs": [
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Social Democrats",
+   "short": "SD",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 12,
+   "aims": [
+    "The Nordic model and Sláintecare, the plan to reform healthcare",
+    "Universal access to affordable housing",
+    "An independent anti-corruption agency",
+    "A tax on assets over €1 million (its 2023 alternative budget)"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Labour Party",
+   "short": "Lab",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 11,
+   "aims": [
+    "Build 80,000 social and affordable homes and freeze rents (its 2020 and 2021 plans)",
+    "Legalise cannabis",
+    "Halve emissions by 2030 (its 2020 climate manifesto)"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Independent Ireland",
+   "short": "Independent Ireland",
+   "role": "opposition",
+   "position": "Right-wing, populist",
+   "seats": 4,
+   "aims": [
+    "Stricter immigration policy and no open borders",
+    "Freeze and reform the carbon tax, and end the property tax",
+    "Abolish the Universal Social Charge for people over 65",
+    "Planning reform and emergency modular housing"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "People Before Profit–Solidarity",
+   "short": "PBP–S",
+   "role": "opposition",
+   "position": "Socialist, Trotskyist",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Aontú",
+   "short": "Aontú",
+   "role": "opposition",
+   "position": "Social conservative, left-wing on economics",
+   "seats": 2,
+   "aims": [
+    "Oppose abortion",
+    "A united Ireland",
+    "End zero hours contracts and spend more on public housing",
+    "Oppose the 2024 EU Asylum and Migration Pact"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Green Party",
+   "short": "Green",
+   "role": "opposition",
+   "position": "Green, pro-European",
+   "seats": 1,
+   "aims": [
+    "More renewable energy and a carbon dividend",
+    "Invest in public transport, walking and cycling",
+    "20% of Irish farms to be organic"
+   ],
+   "refs": [
+    3,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Republic of Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390206491",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "2026 in Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392373073",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Dáil Éireann",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391347204",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2024 Irish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392110867",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2025 Irish presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390476600",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Irish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389812634",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Fianna Fáil",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391708607",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Fine Gael",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388965367",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sinn Féin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392165783",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Social Democrats (Ireland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020931",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Labour Party (Ireland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392563738",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Independent Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389055081",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People Before Profit–Solidarity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391293764",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Aontú",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390339402",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Green Party (Ireland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390529468",
+   "date": "2026-12-09"
+  }
+ ]
+}

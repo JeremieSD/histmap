@@ -6,6 +6,9 @@ era (from a Ptolemaic map to a modern strategy map), with the historical borders
 
 **Live site:** https://histmap-1nn.pages.dev
 
+The **Countries** tab shows for each of 197 countries the current situation, what is likely to come next, and what each
+political party wants, with sources ([`web/README.md`](web/README.md), "Countries tab").
+
 ## How it works
 
 - The data comes from an offline import of the Wikidata JSON dump (English Wikipedia articles with coordinates).
@@ -43,4 +46,6 @@ and "Map data of the era styles" in [`web/README.md`](web/README.md). To deploy,
 ## Data and licences
 
 - Items: Wikidata (CC0) and English Wikipedia article titles.
+- Countries tab: texts written by an AI model from English Wikipedia (CC BY-SA 4.0); figures from the World Bank and the
+  OECD (CC BY 4.0).
 - Historical borders, provinces and base maps: see the README of each script folder for the sources and licences.

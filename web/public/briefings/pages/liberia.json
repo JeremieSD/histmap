@@ -1,0 +1,221 @@
+{
+ "id": "liberia",
+ "name": "Liberia",
+ "asOf": "2026-12-22",
+ "summary": "Liberia is led by President Joseph Boakai, who won narrowly in 2023, and no party holds a majority in the House. In 2026 it took a seat on the UN Security Council, made a deportation deal with the United States and seized one of its largest cocaine shipments.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Joseph Boakai",
+   "party": "Unity Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Jeremiah Koung",
+   "party": "Unity Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Boakai, an opposition leader, beat the president, George Weah, in the closest runoff in Liberian history in November 2023, and Weah conceded peacefully. No party holds a majority in the House of Representatives. The Congress for Democratic Change of Weah has 25 of 73 seats, the Unity Party 11, and 19 members are independents. In August 2026 the former vice president, Jewel Taylor, was detained at Monrovia airport and charged with drug trafficking and money laundering. The next general election is due by October 2029.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 21 July 2026 authorities seized cocaine worth $317 million at Duazon, in one of the largest drug seizures that the country has reported. The shipment was believed to be for Europe, and two foreigners were arrested. The charges against Jewel Taylor link her to a transnational cocaine network.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Liberia took a two-year non-permanent seat on the United Nations Security Council on 2 January 2026, for the first time since 1961. On 20 August the first 20 deportees from the United States arrived, under an agreement to send up to 1,200 migrants together with $124 million in assistance. Sweden ended its aid programme to Liberia on 31 August after 18 years.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Liberia is one of the poorest countries in the world. Most people live from subsistence farming, and exports are mostly raw materials such as rubber and iron ore. Growth is held back by a small domestic market, weak infrastructure and heavy use of the US dollar alongside the Liberian dollar. Inflation was 8.3% in 2025.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 5%: the World Bank forecasts 5% in 2026, 5.4% in 2027 and 5.6% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "General elections take place by October 2029, and Senate elections by December 2029. Boakai is eligible to run again.",
+   "refs": [
+    4,
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How the case against Jewel Taylor, the former vice president, ends is undecided. She is charged with drug trafficking and money laundering in connection with a cocaine network, and the outcome depends on the courts.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10",
+   "text": "Latest date for the general election: president and House of Representatives",
+   "refs": [
+    4,
+    8
+   ]
+  },
+  {
+   "date": "2029-12",
+   "text": "Latest date for the Senate election",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 73
+ },
+ "partiesNote": {
+  "text": "No party has a majority. The Unity Party holds 11 seats and the Congress for Democratic Change 25, though counts of Unity Party seats differ. Smaller groups include the Liberty Party with 6 seats, the Movement for Democracy and Reconstruction with 4 and the People's Unification Party with 2. Nineteen members are independents.",
+  "refs": [
+   2,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "parties": [
+  {
+   "name": "Unity Party",
+   "short": "UP",
+   "role": "government",
+   "position": "Christian democratic, economic liberal",
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Congress for Democratic Change",
+   "short": "CDC",
+   "role": "opposition",
+   "position": "Populist",
+   "seats": 25,
+   "aims": [
+    "Apply affirmative action policies to bring more women into leadership and decision-making",
+    "Strengthen vocational, technical and professional training and use merit-based systems in education and public service",
+    "Provide social protection for the elderly, disabled and vulnerable, and expand affordable community-based health care"
+   ],
+   "refs": [
+    2,
+    3,
+    9,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Liberia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388304555",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "House of Representatives (Liberia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746098",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Liberian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387376888",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "2029 Liberian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1350749947",
+   "date": "2026-04-23"
+  },
+  {
+   "title": "Liberia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392514559",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Liberia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391714379",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Congress for Democratic Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388984362",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Unity Party (Liberia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979529",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liberty Party (Liberia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986426",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Movement for Democracy and Reconstruction",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036339",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's Unification Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390396536",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Our Policies",
+   "url": "https://cdcliberia.org/policy-positions/",
+   "date": null,
+   "publisher": "Congress for Democratic Change"
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "id": "south-africa",
+ "name": "South Africa",
+ "asOf": "2026-12-22",
+ "summary": "South Africa is run by a coalition of the ANC, the DA and smaller parties under President Cyril Ramaphosa. Growth is weak, a third of workers have no job, violent crime is high, and the president still faces an inquiry over the 2020 Phala Phala robbery.",
+ "system": "Parliamentary republic with an executive president",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Cyril Ramaphosa",
+   "party": "African National Congress"
+  },
+  {
+   "role": "Deputy President",
+   "name": "Paul Mashatile",
+   "party": "African National Congress"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The African National Congress (ANC) lost its majority in the election of May 2024 for the first time since apartheid ended and formed a Government of National Unity with the Democratic Alliance (DA) and several smaller parties. In April 2026 the DA chose Geordin Hill-Lewis as its leader. In May the Constitutional Court ruled that parliament's 2022 block on impeachment proceedings against Ramaphosa over the 2020 Phala Phala robbery was unconstitutional. In July the High Court gave Ramaphosa an interim order that halts the inquiry until a court reviews the report of an independent panel. Municipal elections took place on 4 November.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "South Africa has the largest and most diverse economy in Africa, but it grows slowly: the OECD expects 1.2% in 2026. Official unemployment was 33.6% in the second quarter of 2026, and about 38% of people live below the lower poverty line. Higher fuel prices linked to the 2026 Iran war led the government to cut the fuel levy for a month in April. Low rainfall led to water rationing in the Western Cape from 1 December.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Mass shootings happen often: 12 people died in the Jumpers informal settlement near Johannesburg in June, 18 in a bar in Wadela in September and nine near Pretoria in November. In February Ramaphosa announced military support for the police against crime, gang violence in the Western Cape and illegal mining in Gauteng. In April he suspended the national police chief, General Fannie Masemola, during an inquiry into a health contract. In June anti-immigrant marches took place across the country on a deadline that groups set for undocumented migrants to leave, and police made more than 900 arrests.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In April Julius Malema, the leader of the Economic Freedom Fighters (EFF), was sentenced to five years in prison for unlawful possession and discharge of a firearm. Before the municipal elections, an organiser of the MK party was shot dead in KwaZulu-Natal on 2 November. In December the Constitutional Court struck down parts of the anti-rape law.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due by 12 September 2029. Ramaphosa cannot stand for president again because of the two-term limit, so the ANC will need a new presidential candidate.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the OECD forecasts 1.2% in 2026, 1.4% in 2027 and 1.7% in 2028, too little to cut unemployment of about a third.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The Phala Phala inquiry is undecided. It depends on the court review of the independent panel's report, which has halted the parliamentary inquiry for now, and on how that affects Ramaphosa and the coalition.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-09-12",
+   "text": "Latest date for the general election",
+   "refs": [
+    4,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-09-12",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 400
+ },
+ "partiesNote": {
+  "text": "Seats are those won in the May 2024 election. Several opposition parties, among them the MK party and the EFF, work together in the Progressive Caucus, which holds about 100 seats. The ACDP and ActionSA turned down an offer to join the Government of National Unity.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "African National Congress",
+   "short": "ANC",
+   "role": "government",
+   "position": "Centrist, social democratic, African nationalist",
+   "seats": 159,
+   "aims": [
+    "Create 3.5 million work opportunities in five years, 2.5 million of them through the state employment programme",
+    "Direct financial institutions to invest part of their funds in infrastructure through prescribed assets",
+    "Implement National Health Insurance within five years"
+   ],
+   "refs": [
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Democratic Alliance",
+   "short": "DA",
+   "role": "government",
+   "position": "Centre to centre-right, liberal",
+   "seats": 87,
+   "aims": [
+    "A mixed economy in which the state acts only to widen opportunity and choice",
+    "Inflation targeting and an independent central bank",
+    "A universal old age pension without means tests"
+   ],
+   "refs": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Inkatha Freedom Party",
+   "short": "IFP",
+   "role": "government",
+   "position": "Conservative, Zulu regionalist",
+   "seats": 17,
+   "aims": [
+    "Autonomy for traditional African communities and their leaders",
+    "More power and recognition for the Zulu monarchy",
+    "Strong law and order, with harsher penalties for violence against women and children"
+   ],
+   "refs": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "Patriotic Alliance",
+   "short": "PA",
+   "role": "government",
+   "position": "Right-wing populist",
+   "seats": 9,
+   "aims": [
+    "Life sentences for corruption in government",
+    "Mass deportation of illegal foreigners (promised in its 2024 campaign)",
+    "A state-owned bank for people who cannot afford private bank rates"
+   ],
+   "refs": [
+    8,
+    16
+   ]
+  },
+  {
+   "name": "Freedom Front Plus",
+   "short": "FF+",
+   "role": "government",
+   "position": "Right-wing, Afrikaner nationalist",
+   "seats": 6,
+   "aims": [
+    "Self-determination for Afrikaner and Coloured Afrikaans-speaking communities, with Cape independence as official party position",
+    "Replace affirmative action with merit-based appointments",
+    "Support a federal system of government"
+   ],
+   "refs": [
+    8,
+    17
+   ]
+  },
+  {
+   "name": "United Democratic Movement",
+   "short": "UDM",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 3,
+   "aims": [
+    "An anti-separatist, pro-diversity platform"
+   ],
+   "refs": [
+    8,
+    18
+   ]
+  },
+  {
+   "name": "Al Jama-ah",
+   "short": "AJ",
+   "role": "government",
+   "position": "Islamic democratic, socially conservative",
+   "seats": 2,
+   "aims": [
+    "Rights and interests of Muslims, with laws on Muslim marriages",
+    "No value-added tax on basic foods such as bread, milk and eggs",
+    "National health insurance and free textbooks at all levels of education"
+   ],
+   "refs": [
+    8,
+    19
+   ]
+  },
+  {
+   "name": "uMkhonto weSizwe Party",
+   "short": "MK",
+   "role": "opposition",
+   "position": "Left-wing populist",
+   "seats": 58,
+   "aims": [
+    "Nationalise the Reserve Bank, large banks, insurers and strategic mines",
+    "Replace the Constitution with parliamentary sovereignty and an upper house of traditional leaders",
+    "Expropriate all land without compensation, to be held by the state under traditional leaders",
+    "Cut the provinces from nine to four"
+   ],
+   "refs": [
+    3,
+    8,
+    9,
+    20
+   ]
+  },
+  {
+   "name": "Economic Freedom Fighters",
+   "short": "EFF",
+   "role": "opposition",
+   "position": null,
+   "seats": 39,
+   "aims": [
+    "Nationalise mines, banks and other strategic sectors without compensation",
+    "Expropriate land without compensation and transfer 50% of it to black people within five years",
+    "Set a national minimum wage of R6,000 a month",
+    "Scrap the provinces and strengthen local government"
+   ],
+   "refs": [
+    8,
+    9,
+    21
+   ]
+  },
+  {
+   "name": "ActionSA",
+   "short": "ActionSA",
+   "role": "opposition",
+   "position": "Classical liberal",
+   "seats": 6,
+   "aims": [
+    "A tougher immigration policy, but simpler legal entry for skilled workers",
+    "Fight corruption and build a \"non-racial\" country"
+   ],
+   "refs": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "African Christian Democratic Party",
+   "short": "ACDP",
+   "role": "opposition",
+   "position": "Christian right",
+   "seats": 3,
+   "aims": [
+    "Apply Biblical principles to politics",
+    "Oppose abortion and support the death penalty for certain crimes"
+   ],
+   "refs": [
+    8,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in South Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392216415",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of South Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376102526",
+   "date": "2026-09-22"
+  },
+  {
+   "title": "2024 South African general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392269119",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Next South African general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389277392",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "South Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391547163",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (South Africa)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744778",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Progressive Caucus (South Africa)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037840",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "ActionSA",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391128184",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "African Christian Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970297",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "African National Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392476470",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "ANC manifesto promises 'prescribed assets', NHI in five years, 3.5m new state job opportunities",
+   "url": "https://www.dailymaverick.co.za/article/2024-02-24-anc-manifesto-promises-prescribed-assets-nhi-in-five-years-3-5m-new-state-job-opportunities/",
+   "date": "2024-02-24",
+   "publisher": "Daily Maverick"
+  },
+  {
+   "title": "Democratic Alliance (South Africa)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391751334",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Inkatha Freedom Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392058774",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Patriotic Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389017391",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Freedom Front Plus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391680547",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "United Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970458",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Al Jama-ah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390753095",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "MK party manifesto and Zuma 2.0 — nationalise it all and scrap the Constitution",
+   "url": "https://www.dailymaverick.co.za/article/2024-04-28-mk-party-manifesto-nationalise-it-all-and-scrap-the-constitution/",
+   "date": "2024-04-28",
+   "publisher": "Daily Maverick"
+  },
+  {
+   "title": "EFF manifesto's main points — nationalise stuff, scrap provinces and legalise dope",
+   "url": "https://www.dailymaverick.co.za/article/2024-02-18-eff-manifestos-main-points-nationalise-stuff-scrap-provinces-and-legalise-dope/",
+   "date": "2024-02-18",
+   "publisher": "Daily Maverick"
+  }
+ ]
+}

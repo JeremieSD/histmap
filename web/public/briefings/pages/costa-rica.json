@@ -1,0 +1,243 @@
+{
+ "id": "costa-rica",
+ "name": "Costa Rica",
+ "asOf": "2026-12-22",
+ "summary": "Costa Rica has a new president, Laura Fernández, whose party won a majority in the Assembly in February 2026. Drug-linked violence is the main worry of voters, and a new US tariff adds pressure on trade.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Laura Fernández",
+   "party": "Sovereign People's Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Laura Fernández of the Sovereign People's Party won the presidency in the first round on 1 February 2026 with about 48.5% of the vote. Her party also won 31 of 57 seats, the first single-party majority since 1990. She took office on 8 May and named her predecessor, Rodrigo Chaves, as minister of the presidency and minister of finance. In 2025 the electoral court had asked the Assembly to lift Chaves' immunity over complaints of political interference in elections, and the Assembly refused.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Violence linked to drug trafficking and organised crime rose strongly, and it became the main concern of citizens. A 2024 change to the constitution allows the extradition of traffickers. In March 2026 a former Supreme Court justice and a suspected trafficker were sent to the United States. In January the United States put sanctions on 10 Costa Rican people and entities for a cocaine network.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy grew 4.6% in 2025, according to the OECD, and the World Bank counted the country as high-income that year. Prices fell slightly in 2025. Free trade zones that give incentives to manufacturing and services are a main engine of the economy. In July 2026 the United States put a 12.5% tariff on Costa Rica, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In March 2026 Costa Rica broke diplomatic relations with Cuba and closed its embassy in Havana. In November the government refused entry to the UN Special Rapporteur Francesca Albanese and cited an international alert about alleged links to terrorism. The Constitutional Court gave an interim order that blocked her removal.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The government can pass laws with its own votes, because its party holds 31 of 57 seats. The next national elections are due in 2030.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong. The OECD forecasts 3% for 2026, 3.2% for 2027 and 3.4% for 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided how far the new US tariff of 12.5% hurts exports. That depends on whether Washington keeps the tariff, which it justified with alleged forced labour in supply chains.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030",
+   "text": "Next presidential and Assembly elections are due; the new term starts in May 2030",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030",
+  "what": "Presidential and Assembly elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "Legislative Assembly",
+  "seats": 57
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Sovereign People's Party",
+   "short": "PPSO",
+   "role": "government",
+   "position": "Right-wing populist, conservative",
+   "seats": 31,
+   "aims": [
+    "Pass six anti-crime laws, including tougher treatment of repeat offenders, 'zero idleness' in prisons and penalties for belonging to criminal organisations",
+    "Raise the threshold for prosecuting smuggling as a crime from US$5,000 to US$20,000"
+   ],
+   "refs": [
+    1,
+    3,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "National Liberation Party",
+   "short": "PLN",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    11
+   ]
+  },
+  {
+   "name": "Broad Front",
+   "short": "FA",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 7,
+   "aims": [
+    "Stronger social protection",
+    "Environmental sustainability",
+    "Oppose neoliberal economic policy"
+   ],
+   "refs": [
+    12
+   ]
+  },
+  {
+   "name": "Social Christian Unity Party",
+   "short": "PUSC",
+   "role": "opposition",
+   "position": "Centre-right, Christian democratic",
+   "seats": 1,
+   "aims": [
+    "Social solidarity and representative democracy",
+    "A market economy tempered by social responsibility"
+   ],
+   "refs": [
+    13
+   ]
+  },
+  {
+   "name": "Citizens' Action Party",
+   "short": "PAC",
+   "role": "opposition",
+   "position": "Social democratic, progressive",
+   "seats": 1,
+   "aims": [
+    "Fight corruption and strengthen democratic institutions",
+    "A more progressive tax system"
+   ],
+   "refs": [
+    8,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388345332",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "2026 Costa Rican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390753790",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Sovereign People's Party (Costa Rica)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040635",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389425696",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Legislative Assembly of Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745124",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Presidente Laura Fernández presenta paquete de leyes de mano dura contra el crimen",
+   "url": "https://www.presidencia.go.cr/noticias/presidente-laura-fernandez-presenta-paquete-de-leyes-de-mano-dura-contra-el-crimen",
+   "date": "2026-06-15",
+   "publisher": "Presidencia de la República de Costa Rica"
+  },
+  {
+   "title": "Reforma busca que contrabando se considere delito penal a partir de los $20.000",
+   "url": "https://www.crhoy.com/economia/reforma-busca-que-contrabando-se-considere-delito-penal-a-partir-de-los-20-000/",
+   "date": "2026-12-21",
+   "publisher": "CRHoy"
+  },
+  {
+   "title": "National Liberation Party (Costa Rica)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392224798",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Broad Front (Costa Rica)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388989170",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Christian Unity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388983598",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Citizens' Action Party (Costa Rica)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976738",
+   "date": "2026-12-01"
+  }
+ ]
+}

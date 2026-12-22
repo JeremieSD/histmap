@@ -1,0 +1,299 @@
+{
+ "id": "moldova",
+ "name": "Moldova",
+ "asOf": "2026-12-22",
+ "summary": "Moldova is a candidate for EU membership and is governed by the pro-European Party of Action and Solidarity, which holds a majority in parliament. A new prime minister took office in July 2026. Russian influence and the breakaway region of Transnistria remain central issues.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Maia Sandu",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Vasile Tofan",
+   "party": null
+  },
+  {
+   "role": "President of the Parliament",
+   "name": "Igor Grosu",
+   "party": "Party of Action and Solidarity"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Party of Action and Solidarity (PAS) won the election of 28 September 2025 with just over 50% of the vote and 55 of 101 seats, a smaller majority than in 2021. Two pro-Russian parties were banned from running two days before the vote because of alleged illegal financing linked to Russia. Reports described Russian interference in the campaign. Prime Minister Alexandru Munteanu resigned on 3 July 2026, and parliament elected Vasile Tofan on 22 July. President Maia Sandu was re-elected in 2024. In April 2026 she signed a law to leave the Commonwealth of Independent States.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Moldova is an upper-middle income economy but remains among the poorest in Europe. It depends on money sent home by workers abroad, on exports to the EU and the Commonwealth of Independent States, and on donor support. Russia's invasion of Ukraine raised inflation and energy prices, because Moldova long relied on Russian oil and gas. Growth was 2.4% in 2025, and inflation was 7.8%. An ageing population and emigration weigh on growth.",
+   "refs": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The war in Ukraine reaches into Moldova. Drones believed to come from Russia crashed in Moldova in January and February 2026. In March the government declared an environmental alert on the Dniester river after a Russian attack on a power station in Ukraine caused an oil leak. In May Russia issued a law that eases citizenship rules for people in Transnistria. On 13 December Vitali Neagu was elected president of the breakaway region of Transnistria with more than 76% of the vote.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Moldova is a candidate for EU membership, and the main political debates concern the EU, Russia, Romania and Transnistria. In 2024 a narrow majority of voters, 50.4%, backed a change to the constitution to add the aim of EU membership. In April 2026 President Sandu signed a law withdrawing Moldova from the Commonwealth of Independent States, a group of former Soviet states. In Gagauzia, an autonomous region, voters chose Alexandr Stoianoglo as governor in November.",
+   "refs": [
+    1,
+    3,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing at a moderate pace. The World Bank forecasts growth of 1.9% in 2026 and 2.9% in 2027.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "PAS governs alone until the next parliamentary election, which must be held by September 2029. It has 55 of 101 seats.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Russia deepens its links with Transnistria, for example through citizenship, which would add to tension with the government in Chișinău.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The speed of EU accession is undecided. It depends on reforms by the government and on the EU. The opposition bloc Alternative says membership is possible only after Transnistria is reintegrated, but the EU says it is not a condition.",
+   "refs": [
+    7,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-11",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2029-09",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-11",
+  "what": "Presidential election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 101
+ },
+ "partiesNote": {
+  "text": "Two pro-Russian parties, the Heart of Moldova Party and the Greater Moldova Party, were banned from the 2025 election over alleged illegal financing linked to Russia. Alternative is a bloc: two of its member parties left it in April 2026.",
+  "refs": [
+   3,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Party of Action and Solidarity",
+   "short": "PAS",
+   "role": "government",
+   "position": "Liberal, pro-European",
+   "seats": 55,
+   "aims": [
+    "Join the European Union",
+    "An economy based on private initiative, with much less bureaucracy for business",
+    "A strategic partnership with the United States and a non-confrontational relationship with Russia",
+    "Closer ties with Romania, without explicit support for unification"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Party of Socialists of the Republic of Moldova",
+   "short": "PSRM",
+   "role": "opposition",
+   "position": "Democratic socialist, socially conservative, pro-Russian",
+   "seats": 17,
+   "aims": [
+    "Oppose Moldova's membership of the EU and NATO",
+    "Promote family values and oppose LGBT rights",
+    "Call the state language Moldovan"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Party of Communists of the Republic of Moldova",
+   "short": "PCRM",
+   "role": "opposition",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 8,
+   "aims": [
+    "Support the existence of a Moldovan language and ethnicity"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Alternative",
+   "short": "BA",
+   "role": "opposition",
+   "position": "Social democratic bloc",
+   "seats": 7,
+   "aims": [
+    "Pro-Europeanism, economic liberalisation, neutrality and national reunification",
+    "Strong social welfare for families, the elderly and children",
+    "Its manifesto says EU membership is only possible after Transnistria is reintegrated and neutrality is consolidated"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Our Party",
+   "short": "PN",
+   "role": "opposition",
+   "position": "Left-wing populist",
+   "seats": 6,
+   "aims": [
+    "Radical reforms to root out corruption",
+    "Redistribute funds towards poor areas",
+    "Opposes the government's EU integration policy, although its leader now supports joining the Schengen Area"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Democracy at Home Party",
+   "short": "PPDA",
+   "role": "opposition",
+   "position": "Right-wing populist, unionist",
+   "seats": 6,
+   "aims": [
+    "Union of Moldova and Romania",
+    "Acts as a pro-European opposition to the government",
+    "Join the European Conservatives and Reformists Party"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392535519",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Parliament of Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745878",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Moldovan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379361722",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392693808",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369531899",
+   "date": "2026-08-15"
+  },
+  {
+   "title": "Economy of Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392347747",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Moldovan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387601623",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Alternative (political bloc)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039126",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Action and Solidarity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023425",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Socialists of the Republic of Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390770373",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Party of Communists of the Republic of Moldova",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391464601",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Our Party (Moldova)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980762",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democracy at Home Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030466",
+   "date": "2026-12-01"
+  }
+ ]
+}

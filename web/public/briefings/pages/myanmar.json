@@ -1,0 +1,273 @@
+{
+ "id": "myanmar",
+ "name": "Myanmar",
+ "asOf": "2026-12-22",
+ "summary": "Myanmar's army, which took power in a 2021 coup, now rules through a civilian-style government after elections that analysts call a sham. Army leader Min Aung Hlaing became president in April 2026, and a civil war goes on.",
+ "system": "Military-dominated republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Min Aung Hlaing",
+   "party": null
+  },
+  {
+   "role": "Commander-in-Chief",
+   "name": "Ye Win Oo",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The army overthrew the elected government on 1 February 2021 and ruled through a junta. It then held elections in three phases from 28 December 2025 to 25 January 2026. The party that backs the army, the Union Solidarity and Development Party, won most elected seats. The National League for Democracy, which won in 2020, was dissolved in 2023 after it refused to register under a new law. Parliament met on 16 March 2026. On 3 April it chose Min Aung Hlaing as president by 247 votes to 10, and he took office on 10 April. Aung San Suu Kyi is under house arrest in Naypyidaw, with a shorter sentence.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The civil war that began after the coup goes on. The army retook the town of Tagaung in March and Mawdaung from the Karen National Union in May. Its air strikes keep killing civilians: 50 people died in Kyauktaw in September, and 21 died at a wedding in Shan State in November. In March the opposition National Unity Government, the Kachin Independence Organisation, the Karen National Union and others formed a joint steering council.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Myanmar has had an economic crisis since the 2021 coup. The economy shrank by about 2% in 2025, and the World Bank forecasts growth of 2% in 2026. Decades of war and weak infrastructure hold back growth. A large informal economy is linked to smuggling, and Shan State is believed to be the biggest area for methamphetamine production in the world.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 19 November 2026 the International Court of Justice ruled, by nine votes to six, that Myanmar committed genocide against the Rohingya. The United Kingdom then recognised the genocide and sanctioned five senior officers. The United States began direct talks with the army government on 8 October, while it keeps sanctions on Min Aung Hlaing. ASEAN still bars Myanmar from top-level meetings but set conditions for a gradual return. Myanmar signed a five-year military cooperation agreement with Russia in February.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The war continues. The army kept up air strikes on villages in November, and the opposition groups formed a joint steering council in March. No talks to end the fighting have been reported.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays weak: after a fall of about 2% in 2025, the World Bank forecasts growth of only 2% in 2026.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Foreign contacts grow. ASEAN has set conditions for a gradual return of Myanmar's government to top-level meetings, and the United States is talking to it directly. The genocide ruling and new British sanctions work against this.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether Aung San Suu Kyi and other political prisoners are freed. The UN secretary-general called for their release in November. So far the government cut her sentence and moved her to house arrest.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04-04",
+   "text": "By-election for vacant parliamentary seats",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2031-01",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-01",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Pyithu Hluttaw",
+  "seats": 440
+ },
+ "partiesNote": {
+  "text": "The army appoints 110 of the 440 members of this chamber, and 67 seats are vacant. The National League for Democracy is dissolved. Analysts call the 2025–26 election, held under army rule and without that party, a sham. The opposition National Unity Government, formed after the 2021 coup, works outside the country's institutions and still recognises the 2020 election.",
+  "refs": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Union Solidarity and Development Party",
+   "short": "USDP",
+   "role": "government",
+   "position": "Pro-military, nationalist",
+   "seats": 231,
+   "aims": [
+    "Support military leadership of the country"
+   ],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Tatmadaw",
+   "short": null,
+   "role": "government",
+   "position": "Army-appointed members",
+   "seats": 110,
+   "aims": [],
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Pa-O National Organisation",
+   "short": "PNO",
+   "role": "support",
+   "position": "Pa-O ethnic party",
+   "seats": 5,
+   "aims": [
+    "Represent the Pa-O people and run agricultural and work programmes, schools and hospitals in the Pa-O area of Shan State"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Shan and Nationalities Democratic Party",
+   "short": "SNDP",
+   "role": "opposition",
+   "position": "Shan interests, conservative",
+   "seats": 7,
+   "aims": [
+    "Represent Shan interests",
+    "Keep the present structure of seven states and seven regions, not a federal system of eight states"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Mon Unity Party",
+   "short": "MUP",
+   "role": "opposition",
+   "position": "Mon interests",
+   "seats": 5,
+   "aims": [
+    "Represent the interests of the Mon people"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "National Unity Party",
+   "short": "NUP",
+   "role": "opposition",
+   "position": "Nationalist, populist",
+   "seats": 4,
+   "aims": [
+    "A federal state, as the party says; critics note that most members are former officials of the old one-party state and soldiers who opposed federalism",
+    "A social market economy modelled on Germany's"
+   ],
+   "refs": [
+    3,
+    5,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Myanmar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392123868",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Myanmar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391706486",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Pyithu Hluttaw",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392664482",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2025–26 Myanmar general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384761612",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "2026 Myanmar presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384926502",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "Economy of Myanmar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390374248",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Union Solidarity and Development Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392518455",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Pa-O National Organisation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011997",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Shan and Nationalities Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021894",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mon Unity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030328",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Unity Party (Myanmar)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388984561",
+   "date": "2026-12-01"
+  }
+ ]
+}

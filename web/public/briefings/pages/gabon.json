@@ -1,0 +1,224 @@
+{
+ "id": "gabon",
+ "name": "Gabon",
+ "asOf": "2026-12-22",
+ "summary": "Gabon is led by Brice Oligui Nguema, the general who took power in a 2023 coup and won the 2025 election with 90% of the vote. His new party holds 101 of 145 seats. The state asked the IMF for a programme in March 2026.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Brice Oligui Nguema",
+   "party": "Democratic Union of Builders"
+  },
+  {
+   "role": "Vice President",
+   "name": "Alexandre Barro Chambrier",
+   "party": "Rally for the Fatherland and Modernity"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Oligui led the army coup of August 2023 that ended 56 years of rule by the Bongo family. He won the presidential election of April 2025 with 90% of the vote and founded the Democratic Union of Builders (UDB). The UDB won 101 of 145 seats in the election of September 2025, and the former ruling Gabonese Democratic Party fell to a small group. On 1 January 2026 he named Alexandre Barro Chambrier vice president. In February an authority blocked social media nationwide, with no end date. Former prime minister Alain Claude Bilie By Nze, his main rival in 2025, was arrested in April on fraud charges.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil gives 43% of output, 81% of exports and about 46% of the government budget. In March 2026 the government asked the IMF for a financial programme, to stabilise its finances and improve fiscal transparency. Since mid-2025 the president has backed economic nationalism and nationalisation. The 2026 budget sets aside 3,204 billion CFA francs for public investment in energy and housing. Unemployment was 20.2% in 2025.",
+   "refs": [
+    1,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "About 30% of the population lives under the poverty line, although income per person is high for Africa. In May 2026 a court convicted the ferry company and eight others over the 2023 Esther Miracle ferry disaster, which killed 34 people, with sentences of 38 months. In October an offshore drilling rig sank off Mayumba, with three workers dead and two missing.",
+   "refs": [
+    1,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Oligui keeps a firm hold on power. His party holds 101 of 145 seats, and the next votes are due in 2030 for parliament and in 2032 for the president.",
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Gabon may agree an IMF programme. It asked for one in March 2026 to stabilise its finances. Its terms could clash with the president's turn to economic nationalism.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 3%: the World Bank forecasts 3% in 2026 and 3.3% in 2027.",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-11",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "date": "2032-05",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-11",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 145
+ },
+ "partiesNote": {
+  "text": "Oligui ran in 2025 as an independent and founded the UDB the same year. Eight members of the National Assembly are independents. Four more were elected on a joint list of the Gabonese Democratic Party and the UDB, and counts of the Democratic Party's seats therefore differ between 17 and 21. The Rally for the Fatherland and Modernity is led by Vice President Alexandre Barro Chambrier.",
+  "refs": [
+   2,
+   3,
+   7,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democratic Union of Builders",
+   "short": "UDB",
+   "role": "government",
+   "position": "Developmentalist, economic nationalist",
+   "seats": 101,
+   "aims": [
+    "A state-led economy in which the state drives infrastructure, such as the Belinga iron ore railway and dams",
+    "Resource nationalism: reclaim the economy from foreign dominance and end the \"rentier\" economy",
+    "Public investment in energy independence and housing, as in the 2026 budget"
+   ],
+   "refs": [
+    7
+   ]
+  },
+  {
+   "name": "Rally for the Fatherland and Modernity",
+   "short": "RPM",
+   "role": "government",
+   "position": "Anti-corruption",
+   "seats": 3,
+   "aims": [
+    "Bring about a \"profound transformation of the political class\""
+   ],
+   "refs": [
+    1,
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Gabonese Democratic Party",
+   "short": "PDG",
+   "role": "opposition",
+   "position": "Conservative, economic liberal",
+   "seats": 17,
+   "aims": [
+    "Stay an independent party instead of merging into the president's Democratic Union of Builders, while still backing President Oligui Nguema",
+    "Rebuild the party under new leader Edgard Anicet Mboumbou Miyakou to contest the local and legislative elections of 2030"
+   ],
+   "refs": [
+    2,
+    3,
+    10,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Gabon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383367967",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "National Assembly of Gabon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747357",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Gabonese parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387444986",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "2025 Gabonese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536572",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Gabon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392511168",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Gabon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376461786",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "Democratic Union of Builders",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039363",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Gabonese Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968953",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rally for the Fatherland and Modernity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040571",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "«Le PDG ne mourra pas»: au Gabon, l'ex-parti au pouvoir rejette une fusion avec la formation présidentielle",
+   "url": "https://www.rfi.fr/fr/afrique/20261130-le-pdg-ne-mourra-pas-au-gabon-l-ex-parti-au-pouvoir-rejette-une-fusion-avec-la-formation-pr%C3%A9sidentielle",
+   "date": "2026-11-30",
+   "publisher": "RFI"
+  }
+ ]
+}

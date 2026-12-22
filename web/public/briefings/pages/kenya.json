@@ -1,0 +1,270 @@
+{
+ "id": "kenya",
+ "name": "Kenya",
+ "asOf": "2026-12-22",
+ "summary": "Kenya holds general elections on 10 August 2027, and President William Ruto is seeking a second term against a divided opposition. Anger over the cost of living, taxes and police abuse, shown in youth protests since 2024, shapes the campaign.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "William Ruto",
+   "party": "United Democratic Alliance"
+  },
+  {
+   "role": "Deputy President",
+   "name": "Kithure Kindiki",
+   "party": "United Democratic Alliance"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Ruto won the 2022 election with 50.49% of the vote against Raila Odinga, who died in 2025. Protests that began against the Finance Bill of 2024 go on: in June 2026 the government announced compensation for 2,000 victims of abuses linked to protests, while 355 people were reportedly arrested without cause at memorial marches. On 30 June the High Court ordered a new cabinet because it broke the two-thirds gender rule. On 3 September the High Court ruled that former presidents may not lead parties, and Uhuru Kenyatta left the leadership of Jubilee. The opposition is split.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Kenya has the largest economy in East Africa and grows by 4% to 5% a year. Remittances from Kenyans abroad make up over 3.4% of output. Around 30% of workers are in farming. In September Ruto ordered a crackdown on foreigners working in small shops and ordered Tata Chemicals to leave, accusing it of exporting soda ash and not processing it at home. The groundbreaking of the planned Ksh.2 trillion Dangote East Africa Refinery took place on 30 September.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Kenya reported its first Ebola case on 6 October, in a patient who had travelled to the DR Congo and Uganda; the last patient left hospital on 11 November. In June two people were shot dead in protests against a US-backed Ebola quarantine centre at Nanyuki. Nurses were on strike from 28 July to 9 September, and a nationwide strike hit public universities in October. In October the cult leader Paul Mackenzie was convicted of murder over the deaths of 190 children in the Shakahola Forest, and in November of manslaughter over 123 more deaths.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The general election takes place on 10 August 2027, and Ruto runs for a second term. The slogans \"Wantam\" (one term) and \"Tutam\" (two terms) reflect competing positions on whether he should serve again. The campaign is expected to turn on the cost of living, taxation, unemployment and corruption.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the fragmented opposition agrees on one candidate is undecided. Kalonzo Musyoka, Rigathi Gachagua and Fred Matiang'i are named as contenders, and talks on alliances continue.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays around 4% to 5%: the World Bank forecasts 4.4% in 2026 and 5% in 2027 and 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Street protests may grow again in the run-up to the vote. They returned in June and July 2026 around the anniversary of the 2024 protests and on Saba Saba day, which police declared unlawful, and youth activism is expected to be a main feature of the campaign.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-08-10",
+   "text": "General election: president, National Assembly, Senate, governors",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-08-10",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 349
+ },
+ "partiesNote": {
+  "text": "Parties sit in two coalitions: Kenya Kwanza, led by the president, and Azimio la Umoja. Counts of the roles differ: one count places all of Azimio in government, while other accounts call it the main opposition. The roles below follow the most recent reports. Rigathi Gachagua's party, the DCP, has one seat, won in a by-election in July.",
+  "refs": [
+   1,
+   3,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "United Democratic Alliance",
+   "short": "UDA",
+   "role": "government",
+   "position": "Conservative",
+   "seats": 143,
+   "aims": [
+    "Implement the NADCO national dialogue report in full, together with ODM",
+    "Protect devolution and uphold the right to peaceful assembly",
+    "Improve debt management and curb waste of public money"
+   ],
+   "refs": [
+    3,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Orange Democratic Movement",
+   "short": "ODM",
+   "role": "government",
+   "position": "Centre-left, populist",
+   "seats": 89,
+   "aims": [
+    "Implement the NADCO national dialogue report in full, together with UDA",
+    "Protect devolution and uphold the right to peaceful assembly",
+    "Fight corruption and improve debt management"
+   ],
+   "refs": [
+    8,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Amani National Congress",
+   "short": "ANC",
+   "role": "government",
+   "position": "Social liberal",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Forum for the Restoration of Democracy – Kenya",
+   "short": "FORD–K",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Jubilee Party",
+   "short": null,
+   "role": "opposition",
+   "position": "Conservative",
+   "seats": 30,
+   "aims": [],
+   "refs": [
+    1,
+    8,
+    15
+   ]
+  },
+  {
+   "name": "Wiper Patriotic Front",
+   "short": "WPF",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 26,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392256066",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2022 Kenyan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391117494",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2027 Kenyan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392354909",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392776181",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391960902",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Kenya)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392072246",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Wiper Patriotic Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388999994",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "United Democratic Alliance (Kenya)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390670053",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The 10-point agenda: What UDA and ODM have agreed to do",
+   "url": "https://www.the-star.co.ke/news/infographics/2026-03-11-the-10-point-agenda-what-uda-and-odm-have-agreed-to-do",
+   "date": "2026-03-11",
+   "publisher": "The Star (Kenya)"
+  },
+  {
+   "title": "Orange Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388988313",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Amani National Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389940082",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Forum for the Restoration of Democracy – Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388983543",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jubilee Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389024360",
+   "date": "2026-12-01"
+  }
+ ]
+}

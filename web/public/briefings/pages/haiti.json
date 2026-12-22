@@ -1,0 +1,170 @@
+{
+ "id": "haiti",
+ "name": "Haiti",
+ "asOf": "2026-12-22",
+ "summary": "Haiti has no president and no working parliament, and an acting prime minister runs the executive. Gangs kill people and hold ground. A vote planned for 2026 was not held; elections are now set for 18 July 2027.",
+ "system": "Semi-presidential republic (in law only)",
+ "leaders": [
+  {
+   "role": "Acting Prime Minister, sole executive",
+   "name": "Alix Didier Fils-Aimé",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No elected official has held office in Haiti since January 2023, and the presidency is vacant. The Transitional Presidential Council dismissed Prime Minister Alix Didier Fils-Aimé on 22 January 2026, but when its mandate ended on 7 February it left him in sole charge. Several parties and civil groups signed a \"National Pact for Stability and the Organization of Elections\" to back him until a vote. The electoral council had planned a first round on 30 August 2026; the vote is now set for July 2027.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Gangs control much of Port-au-Prince and attack other areas. Gangs killed at least 47 people in Kenscoff in August 2026, and at least 16 (rights activists say over 30) in Petite-Rivière-de-l'Artibonite in March. Kenya's police finished its withdrawal in April. In October El Salvador launched a military intervention after gangs abducted four Salvadorans who worked for the Gang Suppression Force. At least 297 people were killed in a security operation against gangs in Carrefour from 2 to 10 December.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Haiti is the poorest country in the Western Hemisphere, and about 90% of employment is informal. The economy has shrunk every year since 2019. It fell 2.7% in 2025 after 4.2% in 2024. Prices rose 28.6% in 2025 and unemployment stood at 14.9%. Corruption, political instability and poor infrastructure are named as main causes of the poverty.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Foreign forces and courts play a large role. In September 2026 Haiti sent 18 suspects to the United States for trial over the 2021 killing of President Jovenel Moïse, and a US court convicted four people in May. The United States is the largest aid donor and the main trading partner.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "Whether elections happen on 18 July 2027 is undecided. They have been delayed again and again since 2019, and in October 2025 the electoral council called a vote before February 2026 impossible because of gang violence and a lack of funds.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Gang violence continues in the near term. Mass killings were reported through December 2026, and the Kenyan police have left.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays weak. The World Bank forecasts growth of only 0.6% in 2026, 1.9% in 2027 and 2.2% in 2028, after years of decline.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07-18",
+   "text": "Planned general election: president, all of the Senate and the Chamber of Deputies, and local offices",
+   "refs": [
+    3,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07-18",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": null,
+ "partiesNote": {
+  "text": "Parliament has been empty since January 2023, so no party holds a seat. In March 2026 the electoral council approved 282 parties for the planned election. The two parties below are among them; they are listed by outlook, not by a programme for 2027.",
+  "refs": [
+   1,
+   3,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Haitian Tèt Kale Party",
+   "short": "PHTK",
+   "role": "outside",
+   "position": "Liberal, anti-Duvalierist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Struggling People's Organization",
+   "short": "OPL",
+   "role": "outside",
+   "position": "Social democratic, populist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Haiti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392663370",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Haiti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391829375",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2027 Haitian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391989685",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Haiti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384604544",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Haitian Tèt Kale Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389159866",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Struggling People's Organization",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388988370",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "November 2016 Haitian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383443281",
+   "date": "2026-11-02"
+  }
+ ]
+}

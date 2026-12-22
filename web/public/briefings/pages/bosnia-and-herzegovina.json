@@ -1,0 +1,408 @@
+{
+ "id": "bosnia-and-herzegovina",
+ "name": "Bosnia and Herzegovina",
+ "asOf": "2026-12-22",
+ "summary": "Bosnia and Herzegovina is a divided state in which an international High Representative still holds wide powers. After the election of 4 October 2026, with record-low turnout, the parties must form new governments, and a new High Representative is due.",
+ "system": "Federal parliamentary republic with a three-member presidency",
+ "leaders": [
+  {
+   "role": "Chair of the Presidency",
+   "name": "Željka Cvijanović",
+   "party": "Alliance of Independent Social Democrats"
+  },
+  {
+   "role": "Chair of the Council of Ministers",
+   "name": "Borjana Krišto",
+   "party": "Croatian Democratic Union of Bosnia and Herzegovina"
+  },
+  {
+   "role": "High Representative (acting)",
+   "name": "Louis Crishock",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The state is split under the Dayton Agreement of 1995 into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and power is shared among Bosniaks, Serbs and Croats. A High Representative chosen by an international council supervises peace and has wide powers, including the dismissal of officials. Christian Schmidt announced his resignation in May 2026, and an acting High Representative, Louis Crishock, now holds the post. General elections took place on 4 October 2026, with the lowest turnout ever, about 43%. Denis Bećirović and Željka Cvijanović were re-elected to the three-member presidency, and Darijana Filipović replaced Željko Komšić as Croat member. The Party of Democratic Action and the SNSD again won the most seats in the House of Representatives.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is a developing one that depends on its trade with the European Union and its neighbours. Growth was 2.4% in 2025. Inflation was 4%, and unemployment 11%. A trade deficit is financed by money sent home by emigrants, and the country relies on foreign aid. Complex politics strains economic and fiscal policy. In April 2026 Bosnia and Croatia signed an agreement to build a gas pipeline that links Bosnia to the LNG terminal on the island of Krk.",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "A tram derailment in Sarajevo on 12 February 2026 killed one person. After protests about how the authorities handled it, Nihad Uk resigned as prime minister of Sarajevo Canton. In January, truck drivers blocked border crossings to protest against the EU's Entry/Exit System.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The country seeks to join the European Union, and several parties name EU or NATO membership as a goal. The Alliance of Independent Social Democrats, which governs Republika Srpska, wants special parallel relations with Serbia and says that NATO is no longer a guarantor of peace. On 29 November 2026 Bosnia expelled four Iranian nationals, three of them diplomats, on suspicion of spying.",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A new High Representative takes office, because Christian Schmidt announced in May 2026 that he would resign. The post is now held by an acting officeholder.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open which parties form the next state government. The Troika alliance said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, and the new House of Representatives has 16 parties and no clear majority bloc.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Southern Interconnection gas pipeline from the Krk terminal in Croatia goes ahead under the agreement signed in April 2026.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-10-06",
+   "text": "Next general election, including the presidency",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10-06",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 42
+ },
+ "partiesNote": {
+  "text": "Most parties speak for one of the three peoples: Bosniaks, Serbs or Croats. The Troika alliance (SDP BiH, People and Justice, Our Party) said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, yet some lists still count its parties in the ruling bloc. Krišto still leads the Council of Ministers.",
+  "refs": [
+   1,
+   3,
+   7
+  ]
+ },
+ "parties": [
+  {
+   "name": "Alliance of Independent Social Democrats",
+   "short": "SNSD",
+   "role": "government",
+   "position": "Serb nationalist, left on economy",
+   "seats": 6,
+   "aims": [
+    "Special parallel relations with Serbia and a more unified space with it",
+    "Military neutrality for Republika Srpska and a demilitarised Bosnia and Herzegovina",
+    "Describes Kosovo as a false state"
+   ],
+   "refs": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "Croatian Democratic Union of Bosnia and Herzegovina",
+   "short": "HDZ BiH",
+   "role": "government",
+   "position": "Christian-democratic, Croat nationalist",
+   "seats": 4,
+   "aims": [
+    "Revise the Election Law and the Constitution so that Croats cannot be outvoted in choosing their Presidency member and the House of Peoples",
+    "Limit the executive powers of the High Representative and adapt the office to the EU path",
+    "Pass the judicial laws needed to open EU accession talks"
+   ],
+   "refs": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Democratic People's Alliance",
+   "short": "DNS",
+   "role": "government",
+   "position": "Centre-right, Serbian nationalist",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    7,
+    12
+   ]
+  },
+  {
+   "name": "Party of Democratic Action",
+   "short": "SDA",
+   "role": "opposition",
+   "position": "Bosniak nationalist, conservative",
+   "seats": 9,
+   "aims": [
+    "Replace the Dayton constitution with a regionalised state, with a single electoral unit and a Supreme Court",
+    "NATO membership as the main foreign policy goal, and EU accession",
+    "Promote Bosniak identity and the Bosnian language"
+   ],
+   "refs": [
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Social Democratic Party of Bosnia and Herzegovina",
+   "short": "SDP BiH",
+   "role": "opposition",
+   "position": "Centre-left, social-democratic",
+   "seats": 5,
+   "aims": [
+    "A functional, decentralised state with strong local self-government, within the Dayton order",
+    "Oppose austerity, and support progressive taxation and active industrial policy",
+    "No privatisation of public goods"
+   ],
+   "refs": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Party for Bosnia and Herzegovina",
+   "short": "SBiH",
+   "role": "opposition",
+   "position": "Centre to centre-right, unitarist",
+   "seats": 3,
+   "aims": [
+    "Oppose splitting political power along ethnic lines through the two entities"
+   ],
+   "refs": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "Serb Democratic Party",
+   "short": "SDS",
+   "role": "opposition",
+   "position": "Serb nationalist, conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    16
+   ]
+  },
+  {
+   "name": "People and Justice",
+   "short": "NiP",
+   "role": "opposition",
+   "position": "Centre-right, liberal-conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    17
+   ]
+  },
+  {
+   "name": "Democratic Front",
+   "short": "DF",
+   "role": "opposition",
+   "position": "Multi-ethnic, social-liberal",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    8,
+    18
+   ]
+  },
+  {
+   "name": "Croatian Five",
+   "short": "H5",
+   "role": "opposition",
+   "position": "Conservative, Croat nationalist",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    8,
+    19
+   ]
+  },
+  {
+   "name": "People's European Union of Bosnia and Herzegovina",
+   "short": "NES",
+   "role": "opposition",
+   "position": "Centre to centre-right, Bosniak nationalist",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    8,
+    20
+   ]
+  },
+  {
+   "name": "Our Party",
+   "short": "NS",
+   "role": "opposition",
+   "position": "Social-liberal, multi-ethnic",
+   "seats": 1,
+   "aims": [
+    "Break the dominance of nationalist parties and end ethnically based decisions",
+    "Abolish the House of Peoples and let the Constitutional Court protect vital ethnic interests",
+    "Lower taxes for companies, and progressive taxation",
+    "Membership of the EU and of NATO"
+   ],
+   "refs": [
+    8,
+    21
+   ]
+  },
+  {
+   "name": "For Justice and Order",
+   "short": "ZPR",
+   "role": "opposition",
+   "position": "Anti-corruption, Republika Srpska",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    8,
+    22
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392024312",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392217960",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 Bosnian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388571824",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Economy of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385323910",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Alliance of Independent Social Democrats",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821823",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389387792",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Croatian Democratic Union of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390939322",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Covic calls for revision of Dayton Agreement and constitutional reform in Bosnia",
+   "url": "https://n1info.ba/english/news/covic-calls-for-revision-of-dayton-agreement-and-constitutional-reform-in-bosnia",
+   "date": "2026",
+   "publisher": "N1"
+  },
+  {
+   "title": "Čović očekuje deblokadu parlamenta, vjeruje u brzo usvajanje europskih zakona",
+   "url": "https://www.tportal.hr/vijesti/clanak/covic-ocekuje-deblokadu-parlamenta-vjeruje-u-brzo-usvajanje-europskih-zakona-20260616",
+   "date": "2026-06-16",
+   "publisher": "tportal.hr"
+  },
+  {
+   "title": "Democratic People's Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981162",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Democratic Action",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392758184",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Social Democratic Party of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392253476",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Party for Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390929302",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Serb Democratic Party (Bosnia and Herzegovina)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392291775",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "People and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688370",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democratic Front (Bosnia and Herzegovina)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688429",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Croatian Five",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391472461",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "People's European Union of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392687819",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Our Party (Bosnia and Herzegovina)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688516",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "For Justice and Order",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390939857",
+   "date": "2026-12-11"
+  }
+ ]
+}

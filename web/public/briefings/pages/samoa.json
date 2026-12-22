@@ -1,0 +1,199 @@
+{
+ "id": "samoa",
+ "name": "Samoa",
+ "asOf": "2026-12-22",
+ "summary": "Samoa has been led since September 2025 by Prime Minister La'auli Leuatea Schmidt and his FAST party, which has a large majority. The next election is due by 2030, and the government's main opponent is the old ruling party, the HRPP.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Laʻauli Leuatea Schmidt",
+   "party": "FAST"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Schmidt became prime minister on 16 September 2025 after FAST won the snap election of 29 August 2025. Prime Minister Fiamē Naomi Mataʻafa had called it after parliament rejected her budget. FAST had split in 2025, and Mataʻafa then founded the Samoa Uniting Party with her ministers. The party won three seats. In 2026 voters returned to the polls in six by-elections. In October Schmidt apologised for making a Nazi salute in 2007.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy depends on aid, money sent home by Samoans abroad, and farm exports such as coconut products. Tourism makes up about 20% of output. The islands are exposed to storms, earthquakes and tsunamis. The World Bank expects growth of 4% in 2026, and inflation was 2.2% in 2025. In July the government and the UN development programme held a dialogue on climate resilience and economic pressure.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In May, police in Vietnam charged two Samoan nationals with killing Lorenzo Lemalu, the leader of the Australian Coconut Cartel, in Ho Chi Minh City. Police in Apia opened their own investigation.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due by August 2030, and FAST has a clear majority until then. The 2025 vote was held early only because the budget failed.",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows slowly, with World Bank forecasts of 4% in 2026, 3.3% in 2027 and 2.4% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "FAST split once in 2025, when Mataʻafa and her ministers left. Whether the party stays united under Schmidt is undecided and depends on its members and on how the government handles its large majority.",
+   "refs": [
+    3,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-08",
+   "text": "Parliament is due to elect the head of state, whose last election was in August 2022",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2030-08",
+   "text": "General election, latest date",
+   "refs": [
+    2,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-08",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Legislative Assembly",
+  "seats": 52
+ },
+ "partiesNote": {
+  "text": "The seats below are the current ones, after the by-elections of 2026. At the August 2025 election FAST won 30 seats, the HRPP 14 and the Samoa Uniting Party three. Two members are independents. Only chiefs, called matai, may stand for the 49 Samoan seats.",
+  "refs": [
+   2,
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Faʻatuatua i le Atua Samoa ua Tasi",
+   "short": "FAST",
+   "role": "government",
+   "position": "Christian democratic, socially conservative",
+   "seats": 34,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Human Rights Protection Party",
+   "short": "HRPP",
+   "role": "opposition",
+   "position": "Christian democratic, socially conservative",
+   "seats": 13,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Samoa Uniting Party",
+   "short": "SUP",
+   "role": "opposition",
+   "position": "Christian democratic",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Samoa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379311648",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Legislative Assembly of Samoa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747212",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Samoan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388290130",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Samoa Uniting Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389612992",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Samoa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391515792",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Economy of Samoa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382437829",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Faʻatuatua i le Atua Samoa ua Tasi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030205",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Human Rights Protection Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974355",
+   "date": "2026-12-01"
+  }
+ ]
+}

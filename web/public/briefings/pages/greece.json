@@ -1,0 +1,389 @@
+{
+ "id": "greece",
+ "name": "Greece",
+ "asOf": "2026-12-22",
+ "summary": "Greece is governed by Prime Minister Kyriakos Mitsotakis and his New Democracy party, which has a one-party majority. An election is due by 25 July 2027, and Mitsotakis has said he plans to call it in the spring.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Kyriakos Mitsotakis",
+   "party": "New Democracy"
+  },
+  {
+   "role": "President",
+   "name": "Konstantinos Tasoulas",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "New Democracy has governed alone since the election of June 2023 and holds 156 of the 300 seats. The opposition is split: PASOK is the official opposition with 38 seats, 43 members of parliament are independents, and Syriza, the old main opposition party, has 14 seats and no president now. In April 2026 Mitsotakis reshuffled his cabinet after criticism that MPs had misused EU farm subsidies. The Tempi train crash case remains a major scandal and a source of protests.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism and shipping drive the economy. In 2025 Greece set records of 38 million visitors and €23.6 billion of tourism revenue. Growth was 2.1% in 2025 and the OECD expects about 2% a year to 2028. Public debt was 145.4% of output in 2025, the highest in the EU, and unemployment was 8.5%.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Migrant boat disasters continued in 2026. 15 people died after a collision with a coast guard vessel off Chios in February, 12 died off Lesbos and Samos in October, and twenty were found dead near Crete in November. Wildfires hit Crete and Salamis in the summer. In April the government announced a ban on social media for children under 15, to start in 2027.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "During the Iran war of 2026, Greece sent two frigates and two F-16 jets to Cyprus after Iranian drone strikes on the island. In August it signed a €3 billion weapons agreement with Israel. In December Mitsotakis and Bahrain's prime minister set up an informal UN group of over 20 countries to protect shipping from the Red Sea to the Strait of Hormuz.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election takes place by 25 July 2027. Mitsotakis has said he intends to call it in the spring, so it may come before the legal deadline.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing at about 2% a year, as the OECD forecasts for 2026, 2027 and 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The ban on social media for children under 15 starts in 2027, as the government has announced.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether New Democracy keeps its majority is undecided. The election uses a majority bonus system that usually produces one-party governments, but the opposition is split among many parties.",
+   "refs": [
+    2,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07-25",
+   "text": "Latest date for the parliamentary election. Mitsotakis says he plans to call it in the spring",
+   "refs": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "date": "2030-01",
+   "text": "Next presidential election by Parliament, latest expected date",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07-25",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Hellenic Parliament",
+  "seats": 300
+ },
+ "partiesNote": {
+  "text": "New Democracy won 158 seats in 2023 and now holds 156. 43 members of parliament are independents, and 3 seats are vacant. New Left and Democrats – Progressive Centre have broken away from Syriza; their members are among the independents.",
+  "refs": [
+   2,
+   3,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "New Democracy",
+   "short": "ND",
+   "role": "government",
+   "position": "Centre-right, liberal conservative",
+   "seats": 156,
+   "aims": [
+    "Revise the Constitution: one six-year term for the President, evaluation of civil servants instead of permanent tenure, and a fiscal-balance rule",
+    "Ban social media for children under 15 from 2027"
+   ],
+   "refs": [
+    1,
+    2,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "PASOK – Movement for Change",
+   "short": "PASOK",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 38,
+   "aims": [
+    "Restore the 13th salary for public employees and gradually the 13th pension",
+    "Abolish the 13-hour working day and pilot a four-day week",
+    "Run a housing programme on public property, to lower rents"
+   ],
+   "refs": [
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Communist Party of Greece",
+   "short": "KKE",
+   "role": "opposition",
+   "position": "Communist, Marxist–Leninist",
+   "seats": 21,
+   "aims": [
+    "Take Greece out of the EU and out of NATO",
+    "Never take part in or support what it calls bourgeois governments",
+    "Keep drug use and trafficking illegal"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Syriza",
+   "short": "SYRIZA",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 14,
+   "aims": [
+    "Stay in the EU and the euro",
+    "Secularism and LGBT rights",
+    "Alter-globalisation, a different kind of globalisation"
+   ],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Greek Solution",
+   "short": "EL",
+   "role": "opposition",
+   "position": "Right-wing to far-right, nationalist",
+   "seats": 11,
+   "aims": [
+    "An electric fence on the border with Turkey, and detention of illegal immigrants on uninhabited islands until deportation",
+    "Shut down NGOs that it calls trafficking companies",
+    "Declare an exclusive economic zone and use Greece's mineral wealth for heavy industry",
+    "Reject the Prespa agreement and the word Macedonia in the name of North Macedonia"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Niki",
+   "short": "Niki",
+   "role": "opposition",
+   "position": "Far-right, religious",
+   "seats": 8,
+   "aims": [
+    "Policy built on \"Faith, Fatherland, Family\" and support for the Greek Orthodox Church",
+    "A radical restructuring of school education and a change to the nationality law for immigrants and refugees",
+    "Neutrality on the war in Ukraine",
+    "Referendums on critical issues"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Course of Freedom",
+   "short": "PE",
+   "role": "opposition",
+   "position": "Left-wing to far-left, sovereigntist",
+   "seats": 6,
+   "aims": [
+    "Cancel the national debt",
+    "Claim German war reparations and loans of up to €350 billion",
+    "Strict taxation of banks' excess profits",
+    "Oppose privatisations and tax rises, and criticise the euro, which it calls \"against the people\""
+   ],
+   "refs": [
+    2,
+    20
+   ]
+  },
+  {
+   "name": "New Left",
+   "short": "NEAR",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": null,
+   "aims": [
+    "Control prices and cap them along the whole supply chain, and set zero VAT on basic goods",
+    "Cap retail and wholesale electricity prices",
+    "Double doctors’ pay and hire to fill 20,000 posts in public health"
+   ],
+   "refs": [
+    11,
+    21
+   ]
+  },
+  {
+   "name": "Democrats – Progressive Centre",
+   "short": "Democrats",
+   "role": "opposition",
+   "position": "Pro-European",
+   "seats": null,
+   "aims": [
+    "Cut VAT from 24% to 15% and company tax from 22% to 17% for firms with profits up to 220,000 euros",
+    "Abolish the solidarity levy and restore the Christmas and Easter bonuses"
+   ],
+   "refs": [
+    12,
+    22
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Greece",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392535228",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Hellenic Parliament",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392732413",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2027 Greek parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391603413",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Syriza",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392225686",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Greece",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391486584",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Greece",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392638037",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "June 2023 Greek parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387408985",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "New Left (Greece)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391494590",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Democrats – Progressive Centre",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038736",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "New Democracy (Greece)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391685472",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "The proposal of New Democracy for constitutional revision was submitted to Parliament",
+   "url": "https://en.protothema.gr/2026/06/02/the-proposal-of-new-democracy-for-constitutional-revision-was-submitted-to-parliament-on-the-afternoon-of-tuesday/",
+   "date": "2026-06-02",
+   "publisher": "ProtoThema English"
+  },
+  {
+   "title": "PASOK – Movement for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392548729",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Ομιλία Ανδρουλάκη στη ΔΕΘ: Το πρόγραμμα του ΠΑΣΟΚ",
+   "url": "https://www.skai.gr/news/politics/omilia-androulaki-sti-deth-to-programma-tou-pasok",
+   "date": "2026-09-12",
+   "publisher": "Skai.gr"
+  },
+  {
+   "title": "Communist Party of Greece",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391921352",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Greek Solution",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389120475",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Niki (Greek political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392548597",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Course of Freedom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023537",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Αλέξης Χαρίτσης στη ΔΕΘ: Οι έξι προτάσεις για ένα Λαϊκό Μέτωπο",
+   "url": "https://www.parapolitika.gr/politiki/article/1451305/alexis-haritsis-sti-deth-oi-exi-protaseis-gia-ena-laiko-metopo-ti-proteinei-gia-akriveia-ugeia-ergasia-energeia-stegi-ergasia/",
+   "date": "2024-09-13",
+   "publisher": "Parapolitika"
+  },
+  {
+   "title": "Κασσελάκης: «6+1 προτάσεις» για την οικονομία",
+   "url": "https://www.naftemporiki.gr/politics/1937633/kasselakis-61-protaseis-gia-tin-oikonomia/",
+   "date": "2025-03-26",
+   "publisher": "Naftemporiki"
+  }
+ ]
+}

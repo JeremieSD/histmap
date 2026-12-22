@@ -1,0 +1,327 @@
+{
+ "id": "morocco",
+ "name": "Morocco",
+ "asOf": "2026-12-22",
+ "summary": "Morocco has a new government led by Fatima Ezzahra El Mansouri, its first woman prime minister, after the September 2026 election. The king still chairs the Council of Ministers and names the prime minister. The economy is growing, and Morocco and Israel have named their first ambassadors.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "King",
+   "name": "Mohammed VI",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Fatima Ezzahra El Mansouri",
+   "party": "Authenticity and Modernity Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Authenticity and Modernity Party won the most seats, 97 of 395, in the election of 23 September 2026. The National Rally of Independents, which governed from 2021, came second and moved to the opposition. The king named the party's leader, Fatima Ezzahra El Mansouri, prime minister on 29 September. The new coalition has 210 seats. The Economist Democracy Index calls Morocco a hybrid regime, and V-Dem calls it a closed autocracy. Journalist Ali Lmrabet was arrested in July over defamation claims and released two days later.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs 26.6% of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment was 9% in 2025.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Morocco and Israel named their first ambassadors in December: King Mohammed VI appointed Zineb Bentahila on 14 December, and Israel appointed Meir Cohen on 21 December. Morocco signed up in July to join the International Stabilization Force in Gaza. Mali withdrew its recognition of the Sahrawi Arab Democratic Republic in April and backed Morocco’s autonomy plan for Western Sahara. On 30 July a mass crossing of about 50,000 people towards Ceuta left at least 72 migrants dead. Spain’s defence minister rejected Moroccan claims to Ceuta and Melilla.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays solid. The World Bank forecasts 4.2% in 2026, 4% in 2027 and 4.3% in 2028, though rainfall can move the figures.",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The first Moroccan and Israeli ambassadors, named on 14 and 21 December, take up their posts, which gives the two countries full diplomatic representation.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Tension with Spain over Ceuta and Melilla continues. A mass crossing of migrants in July brought a Spanish military reinforcement, and Spain has rejected Morocco's sovereignty claims.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-09",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    4,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-09",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 395
+ },
+ "partiesNote": {
+  "text": "After the 2026 election the National Rally of Independents, which led the previous government and won 102 seats in 2021, went into opposition with 66 seats. The Constitutional Union sits in a group of 25 seats that backs the government on critical terms; the party itself won 17. The Party of Progress and Socialism sits in a group of 22.",
+  "refs": [
+   4,
+   5,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Authenticity and Modernity Party",
+   "short": "PAM",
+   "role": "government",
+   "position": "Centre-left, social liberal, monarchist",
+   "seats": 97,
+   "aims": [
+    "Reform and modernisation inside the constitutional monarchy",
+    "A social market economy that balances individual freedom with social justice and the welfare state",
+    "Stronger use of the Amazigh language: it put forward a draft organic law in 2016"
+   ],
+   "refs": [
+    4,
+    10
+   ]
+  },
+  {
+   "name": "Istiqlal Party",
+   "short": "PI",
+   "role": "government",
+   "position": "Conservative, nationalist, monarchist",
+   "seats": 65,
+   "aims": [
+    "\"Istiqlalism\", its own nationalist and reformist egalitarian ideology",
+    "A modern, authentic Islamic and egalitarian society"
+   ],
+   "refs": [
+    4,
+    11
+   ]
+  },
+  {
+   "name": "Socialist Union of Popular Forces",
+   "short": "USFP",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 26,
+   "aims": [
+    "Democratic reform with a stronger parliament and government and an independent judiciary",
+    "Criticism of excess deregulation and unrestricted privatisation",
+    "An independent Palestinian state"
+   ],
+   "refs": [
+    4,
+    12
+   ]
+  },
+  {
+   "name": "Party of Progress and Socialism",
+   "short": "PPS",
+   "role": "government",
+   "position": "Left-wing, socialist",
+   "seats": 22,
+   "aims": [
+    "A socialism adapted to Moroccan conditions",
+    "Democratic transformation, economic development and social justice (its historical programme)"
+   ],
+   "refs": [
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Constitutional Union",
+   "short": "UC",
+   "role": "support",
+   "position": "Centre-right, monarchist",
+   "seats": 25,
+   "aims": [
+    "Support for the constitutional monarchy and political stability",
+    "Economic liberalism, private investment and competitiveness"
+   ],
+   "refs": [
+    4,
+    5,
+    14
+   ]
+  },
+  {
+   "name": "National Rally of Independents",
+   "short": "RNI",
+   "role": "opposition",
+   "position": "Centre-right, liberal, pro-business",
+   "seats": 66,
+   "aims": [
+    "A market economy with a stronger private sector and support for entrepreneurs",
+    "A better business climate, more investment and fewer administrative barriers"
+   ],
+   "refs": [
+    4,
+    9
+   ]
+  },
+  {
+   "name": "Justice and Development Party",
+   "short": "PJD",
+   "role": "opposition",
+   "position": "Islamic democratic, conservative",
+   "seats": 54,
+   "aims": [
+    "Defend Morocco's Islamic identity by legislative means",
+    "Support the monarchy and reject violence and terrorism"
+   ],
+   "refs": [
+    4,
+    15
+   ]
+  },
+  {
+   "name": "Popular Movement",
+   "short": "MP",
+   "role": "opposition",
+   "position": "Conservative liberal, monarchist, rural",
+   "seats": 29,
+   "aims": [
+    "Represent rural and Amazigh voters and develop less urbanised regions",
+    "Support the monarchy and pluralism"
+   ],
+   "refs": [
+    4,
+    16
+   ]
+  },
+  {
+   "name": "Left Alliance",
+   "short": "AG",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 8,
+   "aims": [
+    "Constitutional reform towards a parliamentary monarchy",
+    "Freedom of expression, the right to strike and equality between men and women",
+    "Progressive taxation and more public investment and social protection"
+   ],
+   "refs": [
+    4,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392476427",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392671185",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389109540",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "House of Representatives (Morocco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392664024",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Moroccan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385872813",
+   "date": "2026-11-15"
+  },
+  {
+   "title": "Economy of Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391847128",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Rally of Independents",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389102237",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Authenticity and Modernity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392461500",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Istiqlal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391073670",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Socialist Union of Popular Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968537",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party of Progress and Socialism",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985609",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Constitutional Union (Morocco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974985",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice and Development Party (Morocco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974533",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Popular Movement (Morocco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389102048",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Left Alliance (Morocco)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041202",
+   "date": "2026-12-01"
+  }
+ ]
+}

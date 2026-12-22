@@ -1,0 +1,248 @@
+{
+ "id": "sudan",
+ "name": "Sudan",
+ "asOf": "2026-12-22",
+ "summary": "Sudan is in the fourth year of a civil war between the army-led government of Abdel Fattah al-Burhan and the Rapid Support Forces, which run a rival government. Drone strikes kill civilians every month, hunger is severe, and no election is planned.",
+ "system": "Military-led transitional government",
+ "leaders": [
+  {
+   "role": "Chairman of the Transitional Sovereignty Council",
+   "name": "Abdel Fattah al-Burhan",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Kamil Idris",
+   "party": null
+  },
+  {
+   "role": "Deputy Chairman of the Sovereignty Council",
+   "name": "Malik Agar",
+   "party": "SPLM–N (Agar)"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Sudan is governed by a military-led Sovereignty Council headed by General al-Burhan, with Kamil Idris as prime minister. Since April 2023 the army (the Sudanese Armed Forces, SAF) has fought the Rapid Support Forces (RSF). In April 2025 the RSF and allied groups set up a rival Government of Peace and Unity to administer the areas that they control. In May 2026 it formed a parallel central bank in Nyala. The planned Transitional Legislative Council does not work, and plans for an election have stalled because of the war and the opposition of several factions. In July a court in Port Sudan sentenced the RSF leader Hemedti to death in absentia for war crimes and genocide. In August the SAF-led government lifted the curfew and state of emergency in Khartoum.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Drone strikes are frequent. A strike on the Ed Daein teaching hospital in East Darfur killed at least 70 people in March, one on a market in the disputed Abyei region killed at least 153 in October, and strikes on a market and a football pitch in Nyala killed at least 43 on 19 December. The RSF attacks villages in Kordofan, where at least 58 people died near Bara in May. Tribal clashes also kill dozens in Darfur. The SPLM–N (al-Hilu) fights the army and governs a quasi-state in the south. Shelling and strikes on gold mines in 2026 were blamed on Egyptian forces.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The war has wrecked the economy, which shrank by 29.4% in 2023 and 14% in 2024. The Sudanese pound fell to a record low in June 2026, and in April the government banned the import of more than 40 categories of goods it called luxurious. In July the EU banned the import of gold from Sudan, saying that the trade helps to finance the war. More than 800,000 children face severe malnutrition. A cholera outbreak was declared in West Kordofan in June.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Outside powers are involved. In May Sudan recalled its ambassador to Ethiopia, accusing it of a drone attack on Khartoum airport, and in November the two countries closed each other's consulates. Chad closed its border with Sudan twice, in February and March. In December the United Arab Emirates left the diplomatic group with Egypt, Saudi Arabia and the United States that seeks to end the war. The United Kingdom placed sanctions on commanders of both sides, and Australia on al-Burhan, Hemedti and other RSF officials.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The war continues. Fighting and drone strikes went on through 2026, the diplomatic group that seeks a ceasefire lost the UAE in December, and no ceasefire is reported.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "No national election takes place soon. Plans for one have stalled since 2023, and no date is set.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The economy recovers a little. The World Bank forecasts growth of 5.5% in 2026 and 4.4% in 2027, after growth of 3.1% in 2025 and falls of 29.4% in 2023 and 14% in 2024. This depends on the war.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The country could split in practice. The army-led government and the RSF-aligned government each run their own territory, and some leaders of the SPLA–N warn of a second partition of Sudan.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "There is no working parliament. The Transitional Legislative Council is planned but not yet operational. The war is between two armed forces, not parties. The National Congress Party of the former ruler Omar al-Bashir was banned after the revolution of 2019. The roles below are those of the groups that govern or hold ground.",
+  "refs": [
+   1,
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Sudanese Armed Forces",
+   "short": "SAF",
+   "role": "government",
+   "position": "Military",
+   "seats": null,
+   "aims": [
+    "Defeat the Rapid Support Forces unless they lay down their weapons and gather in designated areas",
+    "Refuse any peace deal that gives Dagalo and his militia a share of power",
+    "Let displaced civilians return home, with basic services and security restored"
+   ],
+   "refs": [
+    1,
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Rapid Support Forces",
+   "short": "RSF",
+   "role": "outside",
+   "position": "Paramilitary",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Sudan People's Liberation Movement–North",
+   "short": "SPLM–N",
+   "role": "outside",
+   "position": "Secular, democratic",
+   "seats": null,
+   "aims": [
+    "Change the policies of the centre in Khartoum and build a new centre for all Sudanese regardless of religion, gender or ethnicity",
+    "A secular state with a constitution (the al-Hilu faction, which fights the army)",
+    "A ceasefire and negotiations"
+   ],
+   "refs": [
+    5
+   ]
+  },
+  {
+   "name": "National Umma Party",
+   "short": "NUP",
+   "role": "outside",
+   "position": "Islamic democratic",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    10
+   ]
+  },
+  {
+   "name": "Sudanese Congress Party",
+   "short": "SCoP",
+   "role": "outside",
+   "position": "Centre-left, social democratic",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    11
+   ]
+  },
+  {
+   "name": "Sudanese Communist Party",
+   "short": "SCP",
+   "role": "outside",
+   "position": "Marxist-Leninist",
+   "seats": null,
+   "aims": [
+    "A return to democratic rule in Sudan"
+   ],
+   "refs": [
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391143436",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392834475",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Transitional Legislative Council (Sudan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388765413",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Next Sudanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362793576",
+   "date": "2026-07-06"
+  },
+  {
+   "title": "Sudan People's Liberation Movement–North",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011077",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Congress Party (Sudan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978242",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Burhan says Sudan army open to 'genuine' peace but vows to defeat RSF",
+   "url": "https://saudigazette.com.sa/article/663748",
+   "date": "2026-08-15",
+   "publisher": "Saudi Gazette"
+  },
+  {
+   "title": "National Umma Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392412815",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Sudanese Congress Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028979",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sudanese Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392670029",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "oman",
+ "name": "Oman",
+ "asOf": "2026-12-22",
+ "summary": "Oman is an absolute monarchy ruled by Sultan Haitham bin Tariq, with no political parties. In 2026 it hosted US-Iran talks but was also hit by Iranian strikes and by attacks on ships off its coast.",
+ "system": "Absolute monarchy",
+ "leaders": [
+  {
+   "role": "Sultan and Prime Minister",
+   "name": "Haitham bin Tariq",
+   "party": null
+  },
+  {
+   "role": "Crown Prince",
+   "name": "Theyazin bin Haitham",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "All power rests with the hereditary sultan, who is head of state and prime minister, appoints ministers and judges, and issues laws by decree. Haitham bin Tariq took the throne on 11 January 2020. In 2021 he created the post of Crown Prince and named Theyazin bin Haitham to it. The elected Consultative Assembly is only an advisory body and has no say on foreign affairs, defence or security. Freedom House rates Oman \"Not Free\". Deputy Prime Minister Fahd bin Mahmoud Al Said died on 12 March at age 85.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Oman held indirect talks between Iran and the United States in Muscat on 6 February. After the Israeli-US strikes on Iran, Iran hit the port of Duqm on 1 March and an oil tanker near Khasab. A drone strike killed two people in Sohar on 13 March. On 30 October a tanker burned off Musandam after an attack, and Oman's navy rescued 25 crew. On 11 November Iranian forces attacked ship navigation systems on Didamar Island.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil provides about half of output, 64% of exports and 45% of state income, though Oman is more diversified than some neighbours and works to its 2040 Vision to diversify further. The World Bank forecasts growth of 2.4% in 2026. Unemployment was 3.3% in 2025. In July the United States set a 12.5% tariff on Omani goods.",
+   "refs": [
+    1,
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "An election to the advisory Consultative Assembly takes place by October 2027. Parties are banned, so all candidates will run as independents.",
+   "refs": [
+    4,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth is modest: the World Bank forecasts 2.4% in 2026, 3% in 2027 and 3.4% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether Iranian attacks near Oman’s coast continue. Strikes in March, ship attacks in October and an incident in November show the risk, while Oman hosted indirect US-Iran talks in Muscat in February.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-10",
+   "text": "Latest date for the next Consultative Assembly election",
+   "refs": [
+    4,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10",
+  "what": "Consultative Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Consultative Assembly",
+  "seats": 90
+ },
+ "partiesNote": {
+  "text": "Oman does not allow political parties. All 90 members of the Consultative Assembly were elected as independents in October 2023, and the assembly only advises the sultan. The Council of State, the upper house, is appointed by the sultan.",
+  "refs": [
+   3,
+   4,
+   5,
+   9
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544617",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385417967",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Consultative Assembly (Oman)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392663446",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2027 Omani general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392150373",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369877464",
+   "date": "2026-08-17"
+  },
+  {
+   "title": "Economy of Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386936948",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2023 Omani general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392150372",
+   "date": "2026-12-18"
+  }
+ ]
+}

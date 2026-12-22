@@ -1,0 +1,258 @@
+{
+ "id": "singapore",
+ "name": "Singapore",
+ "asOf": "2026-12-22",
+ "summary": "Singapore is governed by the People's Action Party, which won a 16th straight term in 2025 under Prime Minister Lawrence Wong. In 2026 the opposition leader Pritam Singh lost his official post, and the government is working on AI and energy security.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Lawrence Wong",
+   "party": "People's Action Party"
+  },
+  {
+   "role": "President",
+   "name": "Tharman Shanmugaratnam",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The People's Action Party has governed since 1959. In the 2025 election, the first under Lawrence Wong, it won 87 of 97 elected seats and 65.57% of the vote, and the Workers' Party kept its seats. In January 2026 parliament declared Workers' Party leader Pritam Singh unsuitable as Leader of the Opposition after he was convicted of false testimony to a parliamentary committee, and Wong removed him. The Workers' Party refused to name another MP, so the post is vacant. In July one governing MP, Muhammad Faishal Ibrahim, resigned over his conduct with a member of the public, and Wong reshuffled the cabinet.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Singapore is a highly open trading economy with large state-linked companies. The government's Economic Strategy Review set eight themes with 32 recommendations, which include faster use of artificial intelligence and stronger energy and supply security after shocks from the Iran war. In July the trade ministry was renamed Ministry of Energy, Trade and Industry. On 24 July the United States put a 12.5% tariff on Singapore, citing alleged forced labour in supply chains. Growth was 5.0% in 2025 and inflation was 0.9%.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Stricter laws took effect in 2026: a vape and tobacco law with fines up to S$10,000 for vape users and mandatory caning for importers and traffickers of some vapes, and a ban on holding a phone while driving in December. Political office-holders and MPs received their first pay rise in 15 years from 15 October. In December the authorities said a cyberattack on Changi Airport stole the data of about 1.7 million passengers.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by 5 December 2030, and the presidential election by September 2029.",
+   "refs": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The government pursues the Economic Strategy Review: more use of artificial intelligence and stronger energy and supply security.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open who becomes Leader of the Opposition. The Prime Minister appoints the post, and it stays vacant until the Workers' Party names someone, while the party backs Pritam Singh as its leader.",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-26",
+   "text": "Sushil Sukumaran Nair replaces Sundaresh Menon as Chief Justice",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-09",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2030-12-05",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-12-05",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 108
+ },
+ "partiesNote": {
+  "text": "Parliament has 108 seats: 86 for the People's Action Party, 12 for the Workers' Party (10 elected and 2 'best loser' seats), 9 nominated members and 1 vacancy. Several small opposition parties outside parliament contest elections; only the best known are listed.",
+  "refs": [
+   3,
+   4,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Action Party",
+   "short": "PAP",
+   "role": "government",
+   "position": "Centre-right, pragmatic conservative",
+   "seats": 86,
+   "aims": [
+    "A united Singaporean identity that is not based on one ethnic group, while recognising the main ethnic groups",
+    "Use state-linked companies in strategic sectors of the economy",
+    "Keep state welfare limited: in 1992 founder Lee Kuan Yew said welfare and subsidies blunt the drive to succeed"
+   ],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "Workers' Party",
+   "short": "WP",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 12,
+   "aims": [
+    "A universal minimum wage and a more flexible Central Provident Fund (CPF) savings scheme",
+    "Means-tested help for healthcare, housing and childcare",
+    "Zero GST (sales tax) on essential items and limited unemployment insurance"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Progress Singapore Party",
+   "short": "PSP",
+   "role": "outside",
+   "position": null,
+   "seats": 0,
+   "aims": [
+    "Stricter controls on immigration, as it argued in the 2025 campaign"
+   ],
+   "refs": [
+    4,
+    11
+   ]
+  },
+  {
+   "name": "Singapore Democratic Party",
+   "short": "SDP",
+   "role": "outside",
+   "position": "Centrist to centre-left, social democratic",
+   "seats": 0,
+   "aims": [
+    "A single-payer healthcare system",
+    "Abolish the Primary School Leaving Examination",
+    "Take public housing out of the market"
+   ],
+   "refs": [
+    12
+   ]
+  },
+  {
+   "name": "National Solidarity Party",
+   "short": "NSP",
+   "role": "outside",
+   "position": null,
+   "seats": 0,
+   "aims": [
+    "A minimum wage and a green transition fund, instead of trickle-down economics",
+    "Independent reviews of government policy",
+    "A Youth Assembly SG platform for young people to table and vote on policy ideas"
+   ],
+   "refs": [
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392215724",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386594000",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "Parliament of Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390918894",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2025 Singaporean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392554032",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Next Singaporean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375674442",
+   "date": "2026-09-19"
+  },
+  {
+   "title": "Economy of Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392651140",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Action Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390286020",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Workers' Party (Singapore)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969365",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Progress Singapore Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027831",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Singapore Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388975175",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Solidarity Party (Singapore)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977603",
+   "date": "2026-12-01"
+  }
+ ]
+}

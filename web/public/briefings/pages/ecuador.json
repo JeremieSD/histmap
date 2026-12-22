@@ -1,0 +1,251 @@
+{
+ "id": "ecuador",
+ "name": "Ecuador",
+ "asOf": "2026-12-22",
+ "summary": "President Daniel Noboa, re-elected in 2025, fights gangs with curfews, mass deployments and joint operations with the United States. His party has 66 of 151 seats and the left-wing opposition 66, so independent groups decide votes.",
+ "system": "Unitary presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Daniel Noboa",
+   "party": "National Democratic Action"
+  },
+  {
+   "role": "Vice President",
+   "name": "Sariha Moya",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Noboa won the runoff of 13 April 2025 with 55.63% of the vote against Luisa González of the Citizen Revolution Movement. International observers called the vote free and fair and rejected her claims of fraud. In the National Assembly his National Democratic Action (ADN) has 66 of 151 seats and the Citizen Revolution Movement, led by former president Rafael Correa, has 65. Independent groups, such as Pachakutik and the Christian Social Party, hold the balance with 19 seats.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Criminal gangs and drug trafficking are the main problem. On 14 March the government began a nightly curfew in four provinces, and on 17 March it sent 75,000 soldiers and police officers to enforce it. On 6 March the United States bombed a camp of FARC dissidents near the Colombian border, at Ecuador's request, after joint anti-drug operations began on 2 March. In February police arrested the mayor of Guayaquil and ten others in a money-laundering investigation.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ecuador has moved closer to the United States and Israel. In August Israel signed deals on counterterrorism and economic ties with Ecuador. In March Ecuador expelled the Cuban ambassador and his staff. A trade fight with Colombia began in January, with a 30% tariff on each side. In March Colombia accused Ecuador of an airstrike on the border that killed 27 people. The United States put a 10% tariff on Ecuador in July.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The World Bank estimates that growth rose to 3.7% in 2025 and forecasts 2.5% a year from 2026. Inflation was 0.7% and unemployment 3.3% in 2025. Oil, bananas and shrimp are main exports; oil gave about a third of export earnings in 2017.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The army and police keep their large role in daily security. The government uses curfews and joint operations with the United States, and gangs still carry out attacks.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays steady near 2.5% a year in 2026, 2027 and 2028, according to the World Bank.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Ecuador votes for president and the National Assembly in 2029; the legal term ends in May 2029.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the government gets laws through an Assembly in which it has 66 of 151 seats. The result depends on the 19 independent members and on how hard the opposition's 66 votes fight the security measures.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-05",
+   "text": "Latest date for the next presidential and National Assembly elections",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-05",
+  "what": "Presidential and parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 151
+ },
+ "partiesNote": {
+  "text": "The Assembly has 19 independent members: Pachakutik (9), the Christian Social Party (4), two provincial movements and four others. They sit in neither the government bloc nor the opposition bloc. Pachakutik and the Christian Social Party appear below as opposition only because no other role fits.",
+  "refs": [
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Democratic Action",
+   "short": "ADN",
+   "role": "government",
+   "position": "Conservative, conservative liberal",
+   "seats": 66,
+   "aims": [
+    "Pass an economic relief law for citizens and producers hit by the 2026 El Niño floods",
+    "Rebuild with a 'Casa 100' safe-housing programme and stop homes being built in risk zones"
+   ],
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Citizen Revolution Movement",
+   "short": "RC",
+   "role": "opposition",
+   "position": "Left-wing, Correist",
+   "seats": 65,
+   "aims": [
+    "Re-create the Ministry of Justice and the Coordinating Ministry of Security, with crime prevention and prisoner reintegration (PROTEGE plan, 2025 campaign)",
+    "Return to the Correa-era model with the State leading the economy (2025 campaign)"
+   ],
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Pachakutik",
+   "short": "MUPP",
+   "role": "opposition",
+   "position": "Indigenist, left-wing",
+   "seats": 9,
+   "aims": [
+    "An alternative, progressive development that respects the rights of the environment, of human beings and of nature"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Christian Social Party",
+   "short": "PSC",
+   "role": "opposition",
+   "position": "Centre-right",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Popular Unity",
+   "short": "UP",
+   "role": "opposition",
+   "position": "Communist, Marxist-Leninist",
+   "seats": 1,
+   "aims": [
+    "A revolutionary socialist programme that opposes imperialism",
+    "Participatory democracy and a plurinational, multicultural state",
+    "Environmental protection"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392495530",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "National Assembly (Ecuador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392569901",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2025 Ecuadorian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378272799",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "Economy of Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392623991",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Democratic Action (Ecuador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035916",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "El presidente Daniel Noboa destacó las acciones ante el fenómeno de El Niño, las proyecciones económicas y los avances en materia eléctrica",
+   "url": "https://www.comunicacion.gob.ec/el-presidente-daniel-noboa-destaco-las-acciones-ante-el-fenomeno-de-el-nino-las-proyecciones-economicas-y-los-avances-en-materia-electrica/",
+   "date": "2026-12-14",
+   "publisher": "Secretaría General de Comunicación de la Presidencia"
+  },
+  {
+   "title": "Citizen Revolution Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028347",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Elecciones presidenciales de Ecuador de 2025",
+   "url": "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Ecuador_de_2025",
+   "date": "2026",
+   "publisher": "Wikipedia (Spanish)"
+  },
+  {
+   "title": "Pachakutik",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388983413",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Social Party (Ecuador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978726",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Popular Unity (Ecuador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025741",
+   "date": "2026-12-01"
+  }
+ ]
+}

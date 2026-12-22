@@ -1,0 +1,343 @@
+{
+ "id": "estonia",
+ "name": "Estonia",
+ "asOf": "2026-12-22",
+ "summary": "Estonia holds a parliamentary election on 7 March 2027 with the Reform Party of Prime Minister Kristen Michal weak in the polls and in government without a majority. Tension with Russia is high: the country closed its border with Russia on 30 November.",
+ "system": "Unitary parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Kristen Michal",
+   "party": "Estonian Reform Party"
+  },
+  {
+   "role": "President",
+   "name": "Ülle Madise",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Kristen Michal has been prime minister since July 2024. His Reform Party governs with Estonia 200, and the two hold 49 of 101 seats, since the Social Democrats left the coalition in March 2025. Reform support has fallen: it lost 7 percentage points in the 2025 municipal elections, which analysts link to confusion over tax policy and manoeuvres in the Tallinn city council. On 14 December 2026 the broadcaster ERR reported that Urmas Paet will be the party's candidate for prime minister. Parliament elected Ülle Madise president on 2 September, and she took office on 12 October after Alar Karis chose not to seek a second term.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Russia is the main concern. A Russian drone hit the Auvere Power Plant near Narva on 25 March, and an arson attack on a facility of the defence firm Milrem Robotics in August was blamed on Russia. Estonia also deported a Russian national for spying in February. On 30 November the government closed the border with Russia for six months, citing 'hostile actions' by Russia. In November a Ukrainian drone briefly entered Estonian airspace during an attack on a Russian port.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is advanced and tied to Finland and Sweden. After falling in 2023, it grew by 1.3% in 2025, and the OECD expects 2.6% in 2026. Inflation was 4.8% in 2025 and unemployment 8.3%. Tax rises were unpopular with the voters of Reform. On 22 September education workers held a strike.",
+   "refs": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election takes place on 7 March 2027, and a new government follows. Reform has lost support since 2023, and in the 2025 municipal elections it came only narrowly ahead of the Social Democrats.",
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The border with Russia stays closed until about the end of May 2027, because the government shut it for six months from 30 November 2026.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth picks up: the OECD forecasts 2.6% in 2026, 2.5% in 2027 and 2.5% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open which parties form the next government. That depends on the March 2027 result and on whether the Social Democrats, Isamaa and the Centre Party, which draws many Russian-speaking voters and joined the European Conservatives and Reformists in November 2026, can agree.",
+   "refs": [
+    2,
+    3,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-03-07",
+   "text": "Parliamentary election",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "date": "2027-05",
+   "text": "Planned end of the six-month closure of the border with Russia",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-03-07",
+  "what": "Parliamentary election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Riigikogu",
+  "seats": 101
+ },
+ "partiesNote": {
+  "text": "Four members of parliament are independents. The governing parties together hold 49 of 101 seats, so the government has no majority of its own.",
+  "refs": [
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Estonian Reform Party",
+   "short": "Reform",
+   "role": "government",
+   "position": "Liberal, centre-right",
+   "seats": 38,
+   "aims": [
+    "A 0% corporate tax on reinvested income and an end to the dividend tax",
+    "Free-market economic policy and low taxes"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Estonia 200",
+   "short": "E200",
+   "role": "government",
+   "position": "Liberal, centrist, pro-European",
+   "seats": 11,
+   "aims": [
+    "Support NATO and the EU, and same-sex marriage",
+    "Mental health lessons in schools",
+    "Reserve 1% of local budgets for projects chosen by residents",
+    "Community-based investment in renewable energy"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "SDE",
+   "role": "opposition",
+   "position": "Centre-left, social-democratic",
+   "seats": 15,
+   "aims": [
+    "Raise the state child-maintenance allowance from 200 to 300 euros a month and have the state take over the risk of collecting the debts from the parent who owes them"
+   ],
+   "refs": [
+    2,
+    5,
+    13
+   ]
+  },
+  {
+   "name": "Isamaa",
+   "short": "Isamaa",
+   "role": "opposition",
+   "position": "National conservative, Christian-democratic",
+   "seats": 12,
+   "aims": [
+    "Cut VAT on food from 24% to 13% and abolish the motor vehicle tax and registration fee",
+    "Reach 5% yearly growth and a 3,000-euro average wage by cutting bureaucracy and state spending and attracting 3 billion euros of investment",
+    "Pay a child-raising allowance that covers half the cost of raising a child",
+    "Admit only qualified, high-wage specialists from outside the EU and do not legalise dual citizenship"
+   ],
+   "refs": [
+    2,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Estonian Centre Party",
+   "short": "Centre",
+   "role": "opposition",
+   "position": "Populist, socially conservative",
+   "seats": 10,
+   "aims": [
+    "A progressive income tax and a stable minimum wage, to reduce inequality",
+    "Social housing and support for single parents",
+    "A strict immigration policy",
+    "Keep fare-free public transport in Tallinn"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Conservative People's Party of Estonia",
+   "short": "EKRE",
+   "role": "opposition",
+   "position": "Nationalist, right-wing populist",
+   "seats": 9,
+   "aims": [
+    "Rule out further mass immigration",
+    "Direct election of the president, recall elections and election of judges",
+    "Deep change of the EU, without leaving it"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Parempoolsed",
+   "short": "PP",
+   "role": "opposition",
+   "position": "Economic liberal, libertarian",
+   "seats": 1,
+   "aims": [
+    "Cut the VAT rate from 24% to 20% and the income tax rate from 22% to 18%",
+    "More privatisation and competition in health care",
+    "Support the EU, NATO, Ukraine and higher defence spending"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "ERK Party",
+   "short": "EERK",
+   "role": "opposition",
+   "position": "Nationalist, conservative",
+   "seats": 1,
+   "aims": [
+    "A flat protection tax on international banks and an income tax linked to the number of children",
+    "A referendum on the concept of marriage",
+    "Direct election of the president, and no online voting",
+    "Support Ukraine's fight for freedom"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389171264",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Riigikogu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390627076",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2027 Estonian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734870",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Estonian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380874199",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "Social Democratic Party (Estonia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392822503",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391479871",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Estonian Centre Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821784",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Estonian Reform Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390147574",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Estonia 200",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027319",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Züleyxa Izmailova: riik elab võlgu, elatisvõlglased aga maksumaksja ja ettevõtjate kulul",
+   "url": "https://www.sotsid.ee/zuleyxa-izmailova-riik-elab-volgu-elatisvolglased-aga-maksumaksja-ja-ettevotjate-kulul/",
+   "date": "2026-12-18",
+   "publisher": "Sotsiaaldemokraadid (SDE)"
+  },
+  {
+   "title": "Isamaa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388990567",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Isamaa 2027 Riigikogu valimiste võiduprogramm",
+   "url": "https://isamaa.ee/rk27/",
+   "date": "2026",
+   "publisher": "Isamaa"
+  },
+  {
+   "title": "Conservative People's Party of Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389244827",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Parempoolsed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389395385",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "ERK Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390136272",
+   "date": "2026-12-07"
+  }
+ ]
+}

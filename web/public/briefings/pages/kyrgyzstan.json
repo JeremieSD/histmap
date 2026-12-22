@@ -1,0 +1,244 @@
+{
+ "id": "kyrgyzstan",
+ "name": "Kyrgyzstan",
+ "asOf": "2026-12-22",
+ "summary": "President Sadyr Japarov dismissed his long-time ally Kamchybek Tashiev, who was later arrested on charges of planning a coup. Parliament is dominated by loyalists, and Japarov seeks a second term in the presidential election on 27 January 2027.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Sadyr Japarov",
+   "party": "Mekenchil"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Adylbek Kasymaliev",
+   "party": "Ar-Namys"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Power is concentrated in the presidency under Japarov, and human rights and democracy groups describe backsliding, with limits on the opposition, civil society and free speech. For years Japarov shared power with Kamchybek Tashiev, the head of the security service. In February 2026 Japarov dismissed him, and on 12 May Tashiev and seven others were arrested on charges of planning a coup. The snap parliamentary election of November 2025 gave loyal candidates a dominant majority; the Social Democrats were disqualified, and the OSCE found the vote efficiently run but said a crackdown on independent media and a lack of transparency limited the choice. On 17 February 2026 the Constitutional Court ruled that Japarov's current term counts as his first, which lets him run again.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy grew very fast in 2024 and 2025, at over 11% a year, and the World Bank expects 6.1% for 2026. Inflation was 8.2% in 2025. Farming, gold and other minerals, and money sent home by workers abroad, mainly in Russia, support the economy. Corruption, low foreign investment and regional instability hold it back. Kyrgyzstan belongs to the Eurasian Economic Union.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Kyrgyzstan won a rotating seat on the UN Security Council on 3 June 2026. It hosted the Shanghai Cooperation Organisation summit in Bishkek from 31 August to 1 September. In April the government sent over 100 tons of humanitarian aid to Iran.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The presidential election takes place on 27 January 2027, and Japarov has said that he will seek a second term. His former partner Tashiev is under arrest, and the parliament is dominated by loyal members.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays strong: the World Bank forecasts 6.1% in 2026 and 5.8% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the break with Tashiev and the changes in the security services will affect stability. Analysts see the split as part of a consolidation of presidential power before the 2027 vote.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-27",
+   "text": "Presidential election",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2030",
+   "text": "Latest date for the next Supreme Council election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-01-27",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Supreme Council",
+  "seats": 90
+ },
+ "partiesNote": {
+  "text": "In the November 2025 election 84 of the 90 seats went to independents and 3 to Yntymak. Candidates loyal to Japarov won a dominant majority, and the OSCE said that media pressure limited the voters' choice. The members now sit in groups: the governing coalition led by Mekenchil, and two other groups, Ala-Too and Adilet Kyrgyzstan (renamed Ishenim in March 2026). Four members are ungrouped and three seats are vacant.",
+  "refs": [
+   2,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Mekenchil",
+   "short": "Mekenchil",
+   "role": "government",
+   "position": "National conservative, populist",
+   "seats": 19,
+   "aims": [
+    "Let the people choose their form of government in a referendum",
+    "Bring back the death penalty, which was abolished in 2007"
+   ],
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Ata-Zhurt",
+   "short": "Ata-Zhurt",
+   "role": "government",
+   "position": "Kyrgyz nationalist, national conservative",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "Eldik",
+   "short": "Eldik",
+   "role": "government",
+   "position": null,
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    8,
+    11
+   ]
+  },
+  {
+   "name": "Yntymak",
+   "short": "Yntymak",
+   "role": "government",
+   "position": "Socially conservative, pro-Japarov",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Ala-Too",
+   "short": "Ala-Too",
+   "role": "opposition",
+   "position": null,
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Adilet Kyrgyzstan",
+   "short": "Adilet",
+   "role": "opposition",
+   "position": null,
+   "seats": 14,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387532231",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "2025 Kyrgyz parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378388947",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "2027 Kyrgyz presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734514",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392679150",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392799331",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Supreme Council (Kyrgyzstan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747512",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Mekenchil",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030795",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ata-Zhurt",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389010184",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Eldik",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034587",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Yntymak (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032821",
+   "date": "2026-12-01"
+  }
+ ]
+}

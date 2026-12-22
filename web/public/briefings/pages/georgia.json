@@ -1,0 +1,290 @@
+{
+ "id": "georgia",
+ "name": "Georgia",
+ "asOf": "2026-12-22",
+ "summary": "Georgian Dream has ruled Georgia since 2012. Its win in the October 2024 election is disputed by the opposition, and the government now faces EU criticism over repression of protesters, media and civil society.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Irakli Kobakhidze",
+   "party": "Georgian Dream"
+  },
+  {
+   "role": "President (largely ceremonial)",
+   "name": "Mikheil Kavelashvili",
+   "party": "People's Power"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Georgian Dream won the election of October 2024 with 89 of 150 seats, and the opposition and then-president Salome Zourabichvili called it rigged. Protests followed, and Amnesty International described the police response as repression. An electoral assembly chose Mikheil Kavelashvili as president in December 2024 in a vote that the opposition boycotted, and Zourabichvili says that she is still the legitimate head of state. In 2025 the V-Dem institute called Georgia an electoral autocracy. In January 2026 the old human rights group Rights Georgia suspended its work, citing a repressive environment, and Euronews Georgia, a TV channel, stopped covering domestic news, citing costs, as new rules banned foreign funding of television channels. Parliament now shows 78 seats held by Georgian Dream, 12 by the opposition party For Georgia, 11 by others, and 49 vacant.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth was strong in recent years, at 8.4% in 2025. Unemployment was 12.1% in 2025. The European Union is the largest trading partner with 22.1% of trade, followed by Turkey, the United States, Russia and China. Georgia depends on trade and tourism, and also on hydropower and wine. A blackout hit the whole country on 24 July 2026.",
+   "refs": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Relations with the West have worsened. In March 2026 the EU suspended visa-free entry for Georgian diplomats and officials for one year, citing concerns about repression. In January the United States stopped immigrant visas for people from Georgia and 74 other countries. Georgian Dream says that it still aims to join the EU, but \"by Georgian rules\", and it seeks \"pragmatic\" relations with Russia. In September Georgia's civil aviation authority said that it would comply with US sanctions on Iranian airlines. Abkhazia and South Ossetia broke away from Georgia in the 1990s, and Tbilisi does not accept this. In July Nauru withdrew its recognition of both as independent.",
+   "refs": [
+    2,
+    4,
+    8,
+    9
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Georgian Dream stays in power. It holds a large majority of the seats that are filled, and the next parliamentary election is due by October 2028.",
+   "refs": [
+    3,
+    5,
+    10
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows but stays strong: the World Bank forecasts 5% in 2026 and 5.5% in 2027.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the EU will go further than the visa limits of 2026. This depends on how the government treats the opposition and civil society, which the EU has called repression.",
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-10",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    5,
+    10
+   ]
+  },
+  {
+   "date": "2029-12",
+   "text": "Latest date for the next presidential election, held by an electoral assembly",
+   "refs": [
+    6,
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-10",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 150
+ },
+ "partiesNote": {
+  "text": "Forty-nine of the 150 seats are vacant. The opposition coalitions that won seats in 2024 (Coalition for Change, Unity – National Movement and Strong Georgia) hold none now, except that For Georgia has 12. People's Power and European Socialists vote with the ruling party, and observers call them its proxies.",
+  "refs": [
+   3,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ "parties": [
+  {
+   "name": "Georgian Dream",
+   "short": "GD",
+   "role": "government",
+   "position": "Conservative, populist",
+   "seats": 78,
+   "aims": [
+    "\"Safeguarding peace\" through a \"pragmatic policy\" with Russia (2024 campaign)",
+    "Socially conservative policy, including a place for the Georgian Orthodox Church in the constitution (2024 campaign)",
+    "To join the EU, but \"playing by Georgian rules\" (2024 campaign)"
+   ],
+   "refs": [
+    4,
+    9
+   ]
+  },
+  {
+   "name": "People's Power",
+   "short": "PP",
+   "role": "support",
+   "position": "National conservative, populist",
+   "seats": 8,
+   "aims": [
+    "Limit foreign funding of NGOs to curb foreign influence",
+    "Defend Georgia's sovereignty against external influence"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "European Socialists",
+   "short": "ES",
+   "role": "support",
+   "position": "Populist, conservative",
+   "seats": 3,
+   "aims": [
+    "\"Western-style social justice\" on the Nordic model, in the words of one leader"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "For Georgia",
+   "short": "For Georgia",
+   "role": "opposition",
+   "position": "Centrist to centre-left, pro-European",
+   "seats": 12,
+   "aims": [
+    "A free-market economy with a social protection system for the most vulnerable",
+    "More rule of law and checks and balances, and action against corruption",
+    "Closer integration with the EU and NATO"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Strong Georgia",
+   "short": "SG",
+   "role": "outside",
+   "position": "Centre to centre-left, pro-European",
+   "seats": 0,
+   "aims": [
+    "A special ministry to push for EU accession (2024 platform)",
+    "A visa regime for Russian citizens and a ban on selling farmland to Russians (2024 platform)",
+    "The Anaklia deepwater port and 200 thousand new jobs (2024 platform)"
+   ],
+   "refs": [
+    15
+   ]
+  },
+  {
+   "name": "Coalition for Change",
+   "short": "Coalition 4 Change",
+   "role": "outside",
+   "position": "Liberal, pro-Western",
+   "seats": 0,
+   "aims": [
+    "Put the Georgian Charter into practice",
+    "Develop the economy, strengthen regional autonomy and reform education"
+   ],
+   "refs": [
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392601150",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388298436",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Parliament of Georgia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392776256",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 Georgian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391905830",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Next Georgian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386267400",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "2024 Georgian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388420738",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392652914",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Georgian Dream",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389044160",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Power (Georgia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034624",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "European Socialists (Georgia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032197",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Coalition for Change (Georgia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038342",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Unity – National Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038355",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Strong Georgia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038350",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "For Georgia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389046815",
+   "date": "2026-12-01"
+  }
+ ]
+}

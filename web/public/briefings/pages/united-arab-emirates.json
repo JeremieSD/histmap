@@ -1,0 +1,159 @@
+{
+ "id": "united-arab-emirates",
+ "name": "United Arab Emirates",
+ "asOf": "2026-12-22",
+ "summary": "The United Arab Emirates is ruled by seven hereditary rulers, led by President Mohamed bin Zayed Al Nahyan. In 2026 it came under missile and drone attack from Iran, and it cut trade with Iran and left OPEC.",
+ "system": "Federation of seven monarchies",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Mohamed bin Zayed Al Nahyan",
+   "party": null
+  },
+  {
+   "role": "Prime Minister and Vice President",
+   "name": "Mohammed bin Rashid Al Maktoum",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The country is a federation of seven emirates. Their rulers form the Federal Supreme Council, the highest body, and they elect the president and vice president. By convention the ruler of Abu Dhabi is president and the ruler of Dubai is prime minister. Observers describe the state as authoritarian, with no democratically elected institutions and no formal commitment to free speech. Political parties are banned. The Federal National Council, with 40 members, only advises. In September the president pardoned a poet who had been sentenced to ten years for criticising the UAE and other governments.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "After Israeli and US strikes on Iran in February 2026, Iran fired missiles and drones at the UAE from 28 February. They hit Dubai, Abu Dhabi and Fujairah, and the Ruwais refinery and an aluminium plant were damaged. People died, and Dubai airport and the stock exchanges closed for some time. The UAE says it repelled further attacks in August. In April authorities announced the arrest of 27 members of what they called an Iranian-linked terrorist cell.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy relies on oil, especially in Abu Dhabi, while Dubai has diversified. The World Bank expects growth to fall from 6.2% in 2025 to 2.4% in 2026, and then to rise to 4.1% in 2027. The UAE left OPEC on 1 May. The United States put a 12.5% tariff on the UAE in July, citing alleged forced labour in supply chains. Unemployment is low because residence depends on a visa.",
+   "refs": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In August the UAE stopped all trade and financial dealings with Iran, and in September it banned Bank Melli Iran and Iranian flights. The United States approved a $1 billion munitions sale in October. The UAE has quarrels in Africa: Somalia expelled its ambassador in November, Algeria cut diplomatic ties in September, and in December the UAE left the group working for peace in Sudan.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Federal National Council is chosen by October 2027. In 2023, 20 of its 40 members were elected and the rulers appointed the rest. All candidates run as independents.",
+   "refs": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Federal Supreme Council elects the president again in May 2027, the end of the five-year term. By convention the post goes to the ruler of Abu Dhabi.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Iranian attacks return is not known. The UAE cut trade with Iran in August, and Iran denied firing the missiles that the UAE reported then. The risk to Gulf trade and growth depends on this.",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-05",
+   "text": "The Federal Supreme Council elects the president, five years after the vote of May 2022",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2027-10",
+   "text": "Latest date for the election of the Federal National Council",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-10",
+  "what": "Federal National Council election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Federal National Council",
+  "seats": 40
+ },
+ "partiesNote": {
+  "text": "Political parties are banned. In the 2023 election of the advisory Federal National Council, all candidates ran as independents, and 20 of the 40 members were elected. The rulers appoint the others. Real power lies with the rulers of the seven emirates.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "United Arab Emirates",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391547168",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2026 in the United Arab Emirates",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836644",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of the United Arab Emirates",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387249013",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "2023 Emirati parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374856954",
+   "date": "2026-09-14"
+  },
+  {
+   "title": "Economy of the United Arab Emirates",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388963850",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Emirati parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338802223",
+   "date": "2026-02-17"
+  }
+ ]
+}

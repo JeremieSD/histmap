@@ -1,0 +1,451 @@
+{
+ "id": "netherlands",
+ "name": "Netherlands",
+ "asOf": "2026-12-22",
+ "summary": "The Netherlands has a new minority government led by Rob Jetten of D66 since February 2026. It follows the fall of the previous cabinet in 2025. The far-right PVV, once the largest party, has split.",
+ "system": "Constitutional monarchy, parliamentary democracy",
+ "leaders": [
+  {
+   "role": "Monarch",
+   "name": "Willem-Alexander",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Rob Jetten",
+   "party": "Democrats 66"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Party for Freedom (PVV) left the Schoof coalition in June 2025 over asylum policy, and the cabinet resigned. In the early election of 29 October 2025, Democrats 66 (D66) and the PVV each won 26 seats, and D66 had more votes. Rob Jetten became prime minister on 23 February 2026, leading a coalition of D66, VVD and CDA with 66 of 150 seats, a minority. In January 2026 seven PVV members left the party's group and formed their own. The Labour Party and GroenLinks merged in July 2026 into Progressief Nederland, which has 20 seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The Netherlands is a rich, open trading economy. Rotterdam is Europe's largest seaport, and Amsterdam is a financial and business centre. It depends heavily on foreign trade. Inflation was 3.2% in 2025 and unemployment 3.9%. The OECD expects growth of 1.8% in 2026, slowing to 1.2% in 2027.",
+   "refs": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Several incidents against Jewish sites took place in March 2026, among them a suspected arson attack on a synagogue in Rotterdam and an explosion at a Jewish school in Amsterdam. In May a man was arrested on suspicion of a bomb attack on the D66 party headquarters in The Hague. New Year's night brought riots across the country. In September, the death of Alfredo Goeloe during a police arrest in Rotterdam led to protests against police brutality.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Netherlands took several steps on the Middle East in 2026. In March its navy joined a European task force that defended Cyprus against Iranian missile strikes, and it said it would join South Africa's side in the genocide case against Israel at the International Court of Justice. A ban on goods from Israeli settlements in the West Bank and the Golan Heights began on 22 September, and Israel answered by revoking diplomatic privileges of Dutch diplomats in Ramallah.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy grows slowly. The OECD forecasts 1.8% growth in 2026, then 1.2% in 2027 and 1.3% in 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election is set for 15 May 2030, unless the cabinet falls first.",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the minority cabinet lasts until 2030. It has 66 of 150 seats, so it needs votes from other parties, and the last cabinet fell in 2025 after only about a year.",
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-05-15",
+   "text": "Date set for the next House of Representatives election",
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-05-15",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 150
+ },
+ "partiesNote": {
+  "text": "In January 2026 seven members left the PVV and formed the Markuszower Group. Its leader founded a new party, De Nederlandse Alliantie, in April 2026. Counts differ: the group has seven members in the chamber, while the new party itself counts five seats. GroenLinks and the Labour Party merged into Progressief Nederland in July 2026.",
+  "refs": [
+   3,
+   6,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democrats 66",
+   "short": "D66",
+   "role": "government",
+   "position": "Social liberal, centre to centre-left",
+   "seats": 26,
+   "aims": [
+    "A mixed economy, more flexible labour markets and tax cuts for lower and middle incomes",
+    "More government spending on education and innovation",
+    "A carbon price and more investment in sustainable energy",
+    "Democratic reform, such as binding referendums and the end of the Senate"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "People's Party for Freedom and Democracy",
+   "short": "VVD",
+   "role": "government",
+   "position": "Centre-right, conservative liberal",
+   "seats": 22,
+   "aims": [
+    "Free markets and economic liberalism",
+    "A directly elected prime minister",
+    "A common EU policy on defence and security",
+    "Less reliance of the Dutch economy on unskilled foreign labour"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Christian Democratic Appeal",
+   "short": "CDA",
+   "role": "government",
+   "position": "Christian democratic, conservative",
+   "seats": 18,
+   "aims": [
+    "Protect the environment as a matter of stewardship while keeping economic growth",
+    "Keep abortion in the Criminal Code with some limits, and a reflection period of five days"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Progressief Nederland",
+   "short": "PRO",
+   "role": "opposition",
+   "position": "Centre-left to left-wing, social democratic and green",
+   "seats": 20,
+   "aims": [
+    "Reduce the mortgage interest deduction (2025 manifesto of GroenLinks–PvdA, its predecessor list)",
+    "Keep the halved deductible in health insurance (2025 manifesto)",
+    "Raise the taxes on wealth and company profits (2025 manifesto)"
+   ],
+   "refs": [
+    3,
+    6,
+    14
+   ]
+  },
+  {
+   "name": "Party for Freedom",
+   "short": "PVV",
+   "role": "opposition",
+   "position": "Far-right, right-wing populist",
+   "seats": 19,
+   "aims": [
+    "Fewer migrants: migration is its main issue, and it wants an opt-out from the EU common asylum policy, as Denmark has",
+    "Critique of Islam; it has proposed a ban on the Quran and the closing of mosques",
+    "Recognise Jerusalem as the capital of Israel and move the Dutch embassy there"
+   ],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "JA21",
+   "short": "JA21",
+   "role": "opposition",
+   "position": "Right-wing populist, conservative liberal",
+   "seats": 9,
+   "aims": [
+    "Less regulation, tax relief and a strict immigration policy",
+    "No further EU integration and a renegotiation of Dutch EU membership",
+    "A referendum on membership of the eurozone"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Forum for Democracy",
+   "short": "FvD",
+   "role": "opposition",
+   "position": "Right-wing populist, national conservative",
+   "seats": 7,
+   "aims": [
+    "Dutch withdrawal from the eurozone and the Schengen area, and an exit from the EU if it cannot be reformed",
+    "An end to EU enlargement",
+    "A binding referendum on EU membership"
+   ],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "De Nederlandse Alliantie",
+   "short": "DNA",
+   "role": "opposition",
+   "position": "Right-wing populist, conservative liberal",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Socialist Party",
+   "short": "SP",
+   "role": "opposition",
+   "position": "Democratic socialist, left-wing populist",
+   "seats": 3,
+   "aims": [
+    "A higher minimum wage and higher benefits and state pension",
+    "A national health insurance with premiums based on income",
+    "Retirement age lowered back to 65",
+    "Return of the Dutch guilder"
+   ],
+   "refs": [
+    3,
+    18
+   ]
+  },
+  {
+   "name": "Party for the Animals",
+   "short": "PvdD",
+   "role": "opposition",
+   "position": "Left-wing, animal rights and ecology",
+   "seats": 3,
+   "aims": [
+    "Animal rights written into the constitution",
+    "Degrowth and a different economic system",
+    "Regular consultative referendums"
+   ],
+   "refs": [
+    3,
+    19
+   ]
+  },
+  {
+   "name": "Farmer–Citizen Movement",
+   "short": "BBB",
+   "role": "opposition",
+   "position": "Agrarian, right-wing populist",
+   "seats": 3,
+   "aims": [
+    "Less EU power and no federal EU, but continued EU membership for trade",
+    "Keep NATO membership and support Ukraine",
+    "Deport illegal immigrants and set strict conditions for permanent residence"
+   ],
+   "refs": [
+    3,
+    20
+   ]
+  },
+  {
+   "name": "Christian Union",
+   "short": "CU",
+   "role": "opposition",
+   "position": "Christian democratic, centrist",
+   "seats": 3,
+   "aims": [
+    "A humane asylum policy and a work permit scheme with integration requirements",
+    "More money for development cooperation",
+    "Keep Dutch EU membership, with more transparency in the EU"
+   ],
+   "refs": [
+    3,
+    21
+   ]
+  },
+  {
+   "name": "Reformed Political Party",
+   "short": "SGP",
+   "role": "opposition",
+   "position": "Christian right, socially conservative",
+   "seats": 3,
+   "aims": [
+    "Opposes abortion and euthanasia",
+    "Supports bringing back the death penalty",
+    "Good diplomatic relations with Israel and secure borders for it"
+   ],
+   "refs": [
+    3,
+    22
+   ]
+  },
+  {
+   "name": "Denk",
+   "short": "DENK",
+   "role": "opposition",
+   "position": "Centre-left, minority interests",
+   "seats": 3,
+   "aims": [
+    "Fight social exclusion and economic inequality among minority groups",
+    "Unilateral Dutch recognition of the State of Palestine",
+    "Reform of the UN and its Security Council, and an independent EU foreign policy"
+   ],
+   "refs": [
+    3,
+    23
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the Netherlands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391880897",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Netherlands)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388741765",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Dutch general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387570415",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Next Dutch general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392665320",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Progressief Nederland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390908769",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Economy of the Netherlands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387568547",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "De Nederlandse Alliantie",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392714022",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democrats 66",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389991034",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "People's Party for Freedom and Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392515388",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Christian Democratic Appeal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392601745",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2025 Dutch general election",
+   "url": "https://en.wikipedia.org/wiki/2025_Dutch_general_election",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Party for Freedom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392515530",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "JA21",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390256001",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Forum for Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392657514",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Socialist Party (Netherlands)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391907822",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Party for the Animals",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980303",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Farmer–Citizen Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389113221",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Union (Netherlands)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388965938",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Reformed Political Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392255786",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Denk (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025327",
+   "date": "2026-12-01"
+  }
+ ]
+}

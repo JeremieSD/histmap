@@ -1,0 +1,148 @@
+{
+ "id": "tuvalu",
+ "name": "Tuvalu",
+ "asOf": "2026-12-22",
+ "summary": "Tuvalu is a tiny, party-free island state led by Prime Minister Feleti Teo since 2024. It faces rising seas, a small economy that depends on fishing fees and remittances, and fuel shortages. The next election is due by January 2028.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Charles III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Feleti Teo",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Tuvalu has no political parties, and all 16 members of parliament are independents: 10 back the government and 6 are in opposition under Enele Sopoaga. Campaigns rest on family ties and personal reputation. Parliament chose Teo as prime minister unopposed on 26 February 2024. Two issues dominated that election: the Falepili Union treaty with Australia, signed in 2023, and Tuvalu's recognition of Taiwan. The treaty gives 280 Tuvaluans a year a path to move to Australia because of climate change, and Tuvalu and Australia must agree on Tuvalu's foreign security arrangements. Sopoaga said it undermines sovereignty. As of 2024 Tuvalu was one of 12 countries with official ties to Taiwan.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tuvalu has the smallest economy of any sovereign state. The government gets money from fishing licences, foreign grants, a trust fund and the .tv internet domain. About 65% of formal jobs are in the public sector. The IMF expects growth to ease to 2.1% in 2026, and the World Bank forecasts 2.5%. The IMF names weak productivity, rising emigration and climate risks as reasons for the slowdown.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "On 14 April 2026 the government announced a two-week state of emergency on Funafuti because of growing fuel and electricity shortages. About 15% of adult men work as seamen on foreign ships, and money sent home by them and by Tuvaluans in Australia and New Zealand is an important source of income.",
+   "refs": [
+    1,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election is due by January 2028, and parliament will then choose the prime minister. The Australia treaty and climate migration were central issues in 2024 and are likely to stay so.",
+   "refs": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the World Bank forecasts 2.5% in 2026, 2.7% in 2027 and 2.3% in 2028. The IMF expects 2.1% in 2026.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the fuel and electricity shortages that led to the April 2026 state of emergency on Funafuti return. That depends on fuel supply to the island.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-01",
+   "text": "General election, latest date",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-01",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 16
+ },
+ "partiesNote": {
+  "text": "There are no political parties. All 16 members are independents, from eight two-seat districts. There is still a distinct government and a distinct opposition, built on clan and family ties.",
+  "refs": [
+   2,
+   4
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392782467",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Parliament of Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747282",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Tuvaluan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387288982",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Elections and political parties in Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388018099",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Economy of Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391201145",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1349404291",
+   "date": "2026-04-17"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Tuvaluan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379361980",
+   "date": "2026-10-09"
+  }
+ ]
+}

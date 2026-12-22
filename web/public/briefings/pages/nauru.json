@@ -1,0 +1,156 @@
+{
+ "id": "nauru",
+ "name": "Nauru",
+ "asOf": "2026-12-22",
+ "summary": "Nauru, which changed its official name to Naoero in August 2026, is a tiny state run by President David Adeang and a parliament of 19 independents. It lives on fishing rights, aid and an Australian detention centre.",
+ "system": "Parliamentary republic with an executive president",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "David Adeang",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Lionel Aingimea",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "All 19 members of parliament won their seats in October 2025 as independents, and parliament elects the president from among its members. In 2026 parliament made several changes by constitutional amendment. In March it extended the parliamentary term from three to four years, after a referendum on the same change failed in October 2025. In April Lionel Aingimea was sworn in as the country's first vice-president. In May it voted to rename the country, and on 3 August the official name became the Republic of Naoero.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The phosphate that once made the country rich is exhausted. In 2020 its main income came from selling fishing rights in its waters and from an Australian immigration detention centre on the island. The country depends on aid, mainly from Australia and New Zealand. It levies no personal taxes. The World Bank sees growth of about 1.9% a year to 2028.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In July 2026 the government withdrew its recognition of Abkhazia and South Ossetia as independent states. On 7 September it inaugurated an embassy in Jerusalem.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due around October 2029, four years after the last one. The new parliament then elects the president.",
+   "refs": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy stays small and slow, with World Bank forecasts of 1.9% growth in 2026 and 2027 and 1.8% in 2028. The government stays dependent on aid.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Groups in parliament are fluid and rest on family ties more than on parties. Whether Adeang keeps a majority for the whole term depends on how those groups hold.",
+   "refs": [
+    1,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10",
+   "text": "Parliamentary election; the president is chosen by the new parliament",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 19
+ },
+ "partiesNote": {
+  "text": "Nauru has no party system, and all 19 members of parliament are independents. Informal groups form and change during each term, often on family ties. Parties such as Nauru First, the Democratic Party and the Centre Party have no seats in parliament.",
+  "refs": [
+   1,
+   3,
+   8,
+   9,
+   10
+  ]
+ },
+ "parties": [],
+ "sources": [
+  {
+   "title": "Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392501768",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373697689",
+   "date": "2026-09-07"
+  },
+  {
+   "title": "Parliament of Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747426",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Nauruan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392294571",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391805512",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of political parties in Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392152341",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Democratic Party of Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978053",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Centre Party (Nauru)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978046",
+   "date": "2026-12-01"
+  }
+ ]
+}

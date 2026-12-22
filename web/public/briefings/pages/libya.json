@@ -1,0 +1,233 @@
+{
+ "id": "libya",
+ "name": "Libya",
+ "asOf": "2026-12-22",
+ "summary": "Libya is still split between a government in Tripoli and a rival one in the east. The two sides agreed in 2026 on a budget and a plan for national elections by 17 February 2027, but Libya has delayed its elections before.",
+ "system": "Transitional republic, split between two governments",
+ "leaders": [
+  {
+   "role": "Chairman of the Presidential Council",
+   "name": "Mohamed al-Menfi",
+   "party": null
+  },
+  {
+   "role": "Prime Minister (Government of National Unity, Tripoli)",
+   "name": "Abdul Hamid Dbeibeh",
+   "party": null
+  },
+  {
+   "role": "Prime Minister (Government of National Stability, east)",
+   "name": "Osama Hammad",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Libya has had two rival authorities since 2014. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability, backed by the House of Representatives and the Libyan Arab Armed Forces of Khalifa Haftar, holds the east. In April the two sides agreed a shared budget of 190 billion dinars, the first since 2013. In June the heads of the House, the High Council of State and the Presidential Council agreed to hold elections by 17 February 2027. In October the House dismissed its speaker, Aguila Saleh Issa. On 21 December it named Saddam Haftar commander of the army, in place of his father.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil provides over 95% of export earnings. In January Libya signed a $20 billion, 25-year oil deal with TotalEnergies and ConocoPhillips, and in February it granted new exploration licences for the first time since 2009. Unemployment was 18.8% in 2025. Protests broke out in Tripoli in July over power cuts and falling living standards. In August a drone attack hit the Zawiya refinery and an attack on a substation cut electricity over a wide area south of Zawiya.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Libya is a main departure point for migrants who cross the Mediterranean. Several boats sank in 2026 off Zuwara and Tobruk, with dozens of people dead or missing each time, and in January a mass grave of at least 21 migrants was found near Ajdabiya. In June the eastern government banned entry for people from Sudan, Eritrea, Ethiopia and Somalia, and in October for people from Iran and Afghanistan.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Egypt, Russia, Turkey and the United Arab Emirates back rival sides, which makes the conflict harder to end. In October the House approved a 2019 maritime border agreement with Turkey, and the International Civil Aviation Organization lifted airspace restrictions on Libya that dated from 2015. Egypt reopened its embassy in Tripoli on 7 November. On 22 November Ukrainian naval drones destroyed the Russian corvette Merkury at Benghazi port and killed two Libyan officers. The US put a 12.5% tariff on Libya in July.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "It is not certain that national elections take place by 17 February 2027. They were first planned for December 2021 and postponed several times. The June 2026 plan rests on the 6+6 electoral rules and the 13th Constitutional Amendment, and earlier UN efforts to organise elections gave no concrete result.",
+   "refs": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The two governments move closer. They agreed a joint budget in April, and in August they reached an initial deal to overhaul the electoral system.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing but stays tied to oil: the World Bank forecasts 4.5% growth in 2026, 4% in 2027 and 6% in 2028.",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-17",
+   "text": "Latest date for the planned parliamentary and presidential elections",
+   "refs": [
+    3,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-17",
+  "what": "Parliamentary and presidential elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 200
+ },
+ "partiesNote": {
+  "text": "No party holds seats in the House of Representatives: all candidates in the 2014 election ran as independents. The parties below mostly took part in the 2012 elections to the General National Congress, so their programmes date from then. The High Council of State is an advisory body of 145 members.",
+  "refs": [
+   7,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Forces Alliance",
+   "short": "National Forces Alliance",
+   "role": "outside",
+   "position": "Liberal",
+   "seats": null,
+   "aims": [
+    "In its 2012 programme: foreign investment, minimum wage and a larger social security system",
+    "Oppose federalism but give regions more say on education, health care and transport"
+   ],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "Justice and Construction Party",
+   "short": "JCP",
+   "role": "outside",
+   "position": "Islamist, tied to the Muslim Brotherhood",
+   "seats": null,
+   "aims": [
+    "Work on the basis of Islamic principles (its spokesman's words in 2012)",
+    "A nationally united government and civil dialogue to end sectarianism"
+   ],
+   "refs": [
+    10
+   ]
+  },
+  {
+   "name": "National Front Party",
+   "short": "NFP",
+   "role": "outside",
+   "position": "Liberal, centre-left",
+   "seats": null,
+   "aims": [
+    "A parliamentary system with some decentralisation but no federalism",
+    "Trials for former Gaddafi officials as a condition for national reconciliation"
+   ],
+   "refs": [
+    11
+   ]
+  },
+  {
+   "name": "Popular Front for the Liberation of Libya",
+   "short": "PFLL",
+   "role": "outside",
+   "position": "Gaddafi loyalist",
+   "seats": null,
+   "aims": [
+    "A sovereign state, free of what it calls terrorist groups that use religion as a cover",
+    "Oppose Turkish military intervention and normal relations with Israel"
+   ],
+   "refs": [
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745982",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388481004",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Next Libyan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360311357",
+   "date": "2026-06-20"
+  },
+  {
+   "title": "Economy of Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389642907",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Libyan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389393242",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "High Council of State (Libya)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388761341",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2014 Libyan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387854222",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "National Forces Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013673",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice and Construction Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013145",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Front Party (Libya)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013730",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Popular Front for the Liberation of Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391000065",
+   "date": "2026-12-11"
+  }
+ ]
+}

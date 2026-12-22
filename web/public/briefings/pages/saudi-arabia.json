@@ -1,0 +1,163 @@
+{
+ "id": "saudi-arabia",
+ "name": "Saudi Arabia",
+ "asOf": "2026-12-22",
+ "summary": "Saudi Arabia is an absolute monarchy ruled in practice by Crown Prince Mohammed bin Salman. Since September 2026 it has faced frequent Houthi missile and drone attacks, and the OECD expects its economy to shrink this year.",
+ "system": "Absolute monarchy",
+ "leaders": [
+  {
+   "role": "King",
+   "name": "Salman",
+   "party": null
+  },
+  {
+   "role": "Crown Prince and Prime Minister",
+   "name": "Mohammed bin Salman",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No political parties or national elections are allowed. Mohammed bin Salman is the de facto ruler: he has centralised policy and removed competing elites. The 150-member Consultative Assembly is appointed by the king and only advises. Politics happens inside the royal family and through consultation with tribal leaders and the business elite. On 25 October the king ordered a support package with a monthly allowance rise of 500 riyals for eligible workers and retirees. Five people were executed on 17 October for terrorism-related crimes.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Since September the Houthis of Yemen have launched missiles and drones at the south and at Riyadh, Mecca, Medina and Yanbu. They have hit oil sites, airports, towers in Riyadh and a refinery in Jizan. The Saudi-led coalition reports that it shoots many of them down, and the Houthis deny some of its claims. On 4 October Yemen’s government began a counteroffensive from Saudi territory to retake Houthi-held land. On 11 September a drone attack from Iraqi territory closed the East-West oil pipeline.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil and gas provide about 55% of state revenue. The OECD forecasts a fall of 2.7% in 2026 and growth of 6% in 2027. In October the government postponed its investment conference to 2027 because of the attacks. Saudi Arabia is trying to diversify under its Vision 2030 plan, though by 2022 dependence on oil had fallen only modestly. In September the state reported a find of about 110 to 114 million tons of ore containing rare earths and uranium.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Allies are sending forces. France said in September it will send soldiers to protect a Red Sea oil route. The UK offers air refuelling and more military help, and Syria confirmed troops in Saudi Arabia in November. Saudi Arabia signed defence deals with Syria on 4 November and with Qatar on 1 December. The United States approved F-35 sales in September and a possible $12 billion missile warning system on 21 December.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Houthi attacks go on in the near term. They were frequent from September to December, and Yemen’s government launched a counteroffensive in October with coalition backing.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy recovers in 2027 if the attacks ease: the OECD forecasts growth of 6% in 2027 and 7.1% in 2028 after a fall in 2026.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether the Yemeni counteroffensive succeeds. Saudi Arabia backs it, but it replaced the head of its coalition in November, and a Houthi strike on 1 December reportedly killed 60 Yemeni government soldiers.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "Consultative Assembly",
+  "seats": 150
+ },
+ "partiesNote": {
+  "text": "Parties are banned and there are no elections. All 150 members of the Consultative Assembly are appointed by the king. The two groups below are opposition parties that are not legal. The National Assembly Party has mostly exiled members, and most co-founders of the Umma Islamic Party were arrested in 2011 and released later under conditions.",
+  "refs": [
+   1,
+   4,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Assembly Party",
+   "short": "NAAS",
+   "role": "outside",
+   "position": "Opposition, mostly in exile",
+   "seats": null,
+   "aims": [
+    "An elected parliament and an independent judiciary under a constitution approved by the people",
+    "Separation of powers; it has not said what should happen to the monarchy"
+   ],
+   "refs": [
+    7
+   ]
+  },
+  {
+   "name": "Umma Islamic Party",
+   "short": "Umma Islamic Party",
+   "role": "outside",
+   "position": "Islamist, reformist",
+   "seats": null,
+   "aims": [
+    "Political representation and an end to absolute monarchy (a demand it made in 2011)"
+   ],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392035474",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392781411",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386156648",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Consultative Assembly of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747405",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Economy of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391920689",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030306",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Umma Islamic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389010868",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "id": "sweden",
+ "name": "Sweden",
+ "asOf": "2026-12-22",
+ "summary": "Ulf Kristersson is prime minister again after the election of September 2026, with a new four-party cabinet that includes the Centre Party and depends on the Sweden Democrats. The left-leaning bloc won a narrow majority of seats but did not form a government.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Ulf Kristersson",
+   "party": "Moderate Party"
+  },
+  {
+   "role": "Monarch",
+   "name": "Carl XVI Gustaf",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "In the election of 13 September 2026 the Social Democrats, Left Party, Centre Party and Greens together won 176 of 349 seats. Magdalena Andersson of the Social Democrats could not form a government because of conflict between the Centre Party and the Left Party. Ulf Kristersson was re-elected prime minister with help from the Centre Party and abstentions from the Sweden Democrats. His second cabinet, in office since 4 December, has the Moderates, Centre Party, Christian Democrats and Liberals, with 136 seats. The Sweden Democrats, with 62 seats, are outside the cabinet but let it take office.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Sweden is a rich, export-driven economy with a large welfare state, led by engineering, vehicles, telecommunications and pharmaceuticals. Inflation was low in 2025, at 0.7%, but unemployment was 8.7%. In July the government made the mining of critical metals and rare earths a national security interest to lessen dependence on China, and Deputy Prime Minister Ebba Busch spoke of a possible state-owned mining investment company.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The campaign dealt mainly with immigration, crime, the economy, healthcare, education and energy. Laws that took effect on 1 July make gun permits and school background checks stricter, and in July the country fitted its migration law to the EU Migration and Asylum Pact and tightened conduct rules for residence permits. In February the army intercepted a suspected Russian drone near a French aircraft carrier in Malmö. In November a cyberattack hit supermarket refrigeration in seven European countries, Sweden among them.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Sweden joined NATO in March 2024, and the 2026 election was its first since. Relations with Iran are poor: Iran executed a Swedish-Iranian dual national in March, and in September the two countries each expelled a diplomat. Sweden sanctioned products from Israeli settlements in the West Bank on 8 September, and in August Israel banned two Swedish members of the European Parliament from entry.",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election is on 8 September 2030. The date does not move, even after a snap election, since the term would not reset.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth picks up in 2026. The OECD forecasts 2.7% for 2026, then 2.3% in 2027 and 2.1% in 2028.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How stable the cabinet is depends on the Sweden Democrats. The cabinet holds 136 of 349 seats and has no majority; it needs the Sweden Democrats to vote with it or abstain, and they wanted a formal role in government.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the left-leaning parties can govern together is undecided. Their four parties won 176 of 349 seats, but the Centre Party and the Left Party did not agree on a government, and the Centre Party now sits in Kristersson's cabinet.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-09-08",
+   "text": "General election",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-09-08",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Riksdag",
+  "seats": 349
+ },
+ "partiesNote": {
+  "text": "The Sweden Democrats have no ministers, but they abstained when parliament elected Kristersson, and they backed the cabinet of the previous term. The Centre Party is in the cabinet, although it belonged to the opposition bloc in the election.",
+  "refs": [
+   1,
+   2,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Moderate Party",
+   "short": "M",
+   "role": "government",
+   "position": "Liberal-conservative, centre-right",
+   "seats": 70,
+   "aims": [
+    "Tax cuts, free markets and a slower growth of the public sector",
+    "Action against violent crime and sex crime",
+    "Border controls and tougher rules for immigrants"
+   ],
+   "refs": [
+    1,
+    10
+   ]
+  },
+  {
+   "name": "Centre Party",
+   "short": "C",
+   "role": "government",
+   "position": "Liberal, agrarian",
+   "seats": 25,
+   "aims": [
+    "Lower taxes and a freer market, and support for small firms and farmers",
+    "A generous immigration policy joined to civic education and contribution requirements",
+    "A smaller, sharper EU, and the krona kept as the currency"
+   ],
+   "refs": [
+    1,
+    11
+   ]
+  },
+  {
+   "name": "Christian Democrats",
+   "short": "KD",
+   "role": "government",
+   "position": "Christian democratic, conservative",
+   "seats": 22,
+   "aims": [
+    "Lower petrol prices and abolishing the property tax",
+    "Controlled immigration at the level of the other Nordic countries, with faster deportations",
+    "A narrower, sharper EU that gives more power back to states"
+   ],
+   "refs": [
+    1,
+    12
+   ]
+  },
+  {
+   "name": "Liberals",
+   "short": "L",
+   "role": "government",
+   "position": "Conservative-liberal, centre-right",
+   "seats": 19,
+   "aims": [
+    "A free market economy and more nuclear power",
+    "Joining the euro and deeper EU integration",
+    "Gender equality and a good school system"
+   ],
+   "refs": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Sweden Democrats",
+   "short": "SD",
+   "role": "support",
+   "position": "National conservative, right-wing populist",
+   "seats": 62,
+   "aims": [
+    "A formal role in government, which it sought in the 2026 campaign",
+    "Stop further EU integration and put EU treaties to a public vote",
+    "Close Nordic cooperation, with NATO membership now accepted"
+   ],
+   "refs": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Social Democrats",
+   "short": "S",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 99,
+   "aims": [
+    "Raise the state grant to healthcare, schools and care in line with inflation, to stop what it calls hidden cuts",
+    "Cut the adult patient share of most dental treatment to 10 percent of the price",
+    "Pass a Swedish mafia law and set up a new authority against organised crime",
+    "Raise the maximum sentence for aggravated economic crime from 6 to 10 years"
+   ],
+   "refs": [
+    1,
+    2,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "Left Party",
+   "short": "V",
+   "role": "opposition",
+   "position": "Socialist, eco-socialist",
+   "seats": 30,
+   "aims": [
+    "No privatisation of public services",
+    "Freeze EU trade agreements with Israel and end arms trade with it",
+    "Refugees get permanent residence and priority for family reunification",
+    "Replace the monarchy with a republic"
+   ],
+   "refs": [
+    1,
+    18
+   ]
+  },
+  {
+   "name": "Green Party",
+   "short": "MP",
+   "role": "opposition",
+   "position": "Green",
+   "seats": 22,
+   "aims": [
+    "Fight climate change, with high taxes on harmful products",
+    "Phase out nuclear power and build no new reactors"
+   ],
+   "refs": [
+    1,
+    19
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Riksdag",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389752179",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2026 Swedish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392311125",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2030 Swedish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392575704",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Liberals (Sweden)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391163528",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392022203",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391082009",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Moderate Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390765791",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Centre Party (Sweden)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390730802",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Christian Democrats (Sweden)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392395243",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Sweden Democrats",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392450329",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Swedish Social Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389526036",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "S presenterar vallöfte: Största principiella förändringen av välfärdens finansiering på över 30 år",
+   "url": "https://via.tt.se/pressmeddelande/4498024/s-presenterar-vallofte-storsta-principiella-forandringen-av-valfardens-finansiering-pa-over-30-ar",
+   "date": "2026-08-14",
+   "publisher": "Socialdemokraterna (press release)"
+  },
+  {
+   "title": "Socialdemokraterna går till val på billigare tandvård för alla vuxna",
+   "url": "https://via.tt.se/pressmeddelande/4524546/socialdemokraterna-gar-till-val-pa-billigare-tandvard-for-alla-vuxna?lang=sv",
+   "date": "2026-09-01",
+   "publisher": "Socialdemokraterna (press release)"
+  },
+  {
+   "title": "Socialdemokraterna går till val på en offensiv mot den organiserade brottsligheten",
+   "url": "https://via.tt.se/pressmeddelande/4522553/socialdemokraterna-gar-till-val-pa-en-offensiv-mot-den-organiserade-brottsligheten?lang=sv",
+   "date": "2026-08-31",
+   "publisher": "Socialdemokraterna (press release)"
+  },
+  {
+   "title": "Left Party (Sweden)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392618936",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Green Party (Sweden)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390530610",
+   "date": "2026-12-09"
+  }
+ ]
+}

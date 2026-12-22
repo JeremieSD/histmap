@@ -1,0 +1,327 @@
+{
+ "id": "mauritius",
+ "name": "Mauritius",
+ "asOf": "2026-12-22",
+ "summary": "Mauritius is a stable democracy led by Prime Minister Navin Ramgoolam, whose alliance won nearly every seat in 2024. In 2026 it faces an energy crisis, a slowing economy and riots after a police shooting.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Navin Ramgoolam",
+   "party": "Labour Party"
+  },
+  {
+   "role": "President",
+   "name": "Dharam Gokhool",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Alliance du Changement, led by Ramgoolam and made up of the Labour Party, the Mauritian Militant Movement (MMM) and two smaller parties, won the election of November 2024 by a landslide. It took all but one of the 21 constituencies and ended the rule of Pravind Jugnauth. The opposition now has only six seats. The election followed a deal with the United Kingdom on the Chagos Archipelago dispute, and the cost of living, crime and corruption were key issues in the campaign. The MMM has lost four members, among them its former leader Paul Bérenger.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mauritius is a high-income economy built on tourism, financial services, textiles and sugar, with newer growth in technology and seafood. It has no oil or gas of its own and relies on imported fuel for most of its energy, so the international energy crisis hit it in March 2026, when the government restricted electricity use. The World Bank expects growth to slow to 2.5% in 2026 before it recovers.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Unrest broke out in October 2026 after police shot Élodie Thomas. On 13 October the prime minister announced an overnight curfew in Port Louis and nearby areas, from 8:30 p.m. to 6:00 a.m. A few seats of parliament go to \"best losers\", unsuccessful candidates picked to balance ethnic and religious groups; the UN Human Rights Committee has criticised this system.",
+   "refs": [
+    1,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In February 2026 Mauritius broke diplomatic relations with the Maldives after a dispute about the Chagos Archipelago. In September, local authorities refused to let an Israeli tourism flight land for political and diplomatic reasons.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by November 2029. Until then the government holds a very large majority, with 59 of 66 seats.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth returns after a weak 2026: the World Bank forecasts 2.5% for 2026, 4.6% for 2027 and 3.1% for 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Public order is unsettled. It depends on how the authorities handle the police shooting of Élodie Thomas and whether the curfew and the anger behind the riots of October 2026 fade.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11",
+   "text": "Latest date for the general election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-11",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 66
+ },
+ "partiesNote": {
+  "text": "The government group of 59 seats holds the Alliance du Changement (55 seats) and two Rodrigues groups. The Alliance du Changement is made up of the Labour Party, the MMM, the New Democrats and Rezistans ek Alternativ. The opposition has six seats. Its largest group, the FMP, has four seats, and its leader, Chetan Baboolall, has been leader of the opposition since August 2026.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Labour Party",
+   "short": "PTr",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 34,
+   "aims": [
+    "In its 2024 alliance manifesto: no income tax for people aged 18 to 28",
+    "In 2024 with its partners: pass electoral reform with a campaign finance law, a one-third quota of women candidates and a ban on switching party in parliament",
+    "In 2024 with its partners: pass a Freedom of Information Act"
+   ],
+   "refs": [
+    2,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Mauritian Militant Movement",
+   "short": "MMM",
+   "role": "government",
+   "position": "Left-wing, democratic socialist",
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "New Democrats",
+   "short": "ND",
+   "role": "government",
+   "position": "Ecological, big tent",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Rezistans ek Alternativ",
+   "short": "ReA",
+   "role": "government",
+   "position": "Democratic socialist, eco-socialist",
+   "seats": 3,
+   "aims": [
+    "End the rule that candidates must declare an ethnic community, and the best-loser seats that go to communities",
+    "Oppose a US military base on the Chagos Archipelago, which Mauritius claims"
+   ],
+   "refs": [
+    2,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Rodrigues People's Organisation",
+   "short": "OPR",
+   "role": "government",
+   "position": "Rodriguan autonomist",
+   "seats": 2,
+   "aims": [
+    "More autonomy for the island of Rodrigues"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Alliance Liberation",
+   "short": "AL",
+   "role": "government",
+   "position": "Regional, conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "FMP",
+   "short": "FMP",
+   "role": "opposition",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2
+   ]
+  },
+  {
+   "name": "Militant Socialist Movement",
+   "short": "MSM",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Parti Mauricien Social Démocrate",
+   "short": "PMSD",
+   "role": "opposition",
+   "position": "Conservative",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    2,
+    18,
+    19
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Mauritius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382784245",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "National Assembly (Mauritius)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747388",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Mauritian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387288758",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Mauritian Militant Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976574",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mauritius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392424802",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Mauritian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1318240169",
+   "date": "2025-10-22"
+  },
+  {
+   "title": "Alliance du Changement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038609",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Labour Party (Mauritius)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977816",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2024 Mauritian general election",
+   "url": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "New Democrats (Mauritius)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389561054",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Rezistans ek Alternativ",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038624",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rezistans ek Alternativ",
+   "url": "https://fr.wikipedia.org/wiki/Rezistans_ek_Alternativ",
+   "date": "2026-07-11",
+   "publisher": "Wikipedia (French)"
+  },
+  {
+   "title": "Rodrigues People's Organisation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979802",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alliance Liberation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038667",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Militant Socialist Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979770",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Politics of Mauritius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391484267",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Parti Mauricien Social Démocrate",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979761",
+   "date": "2026-12-01"
+  }
+ ]
+}

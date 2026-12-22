@@ -1,0 +1,287 @@
+{
+ "id": "kosovo",
+ "name": "Kosovo",
+ "asOf": "2026-12-22",
+ "summary": "Kosovo has a government under Prime Minister Albin Kurti, which won a snap election in June 2026 after a long deadlock over electing a president. Parliament chose a new president, Justina Shiroka Pula, in October, but the opposition disputes the government's legitimacy.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Albin Kurti",
+   "party": "Vetëvendosje"
+  },
+  {
+   "role": "President",
+   "name": "Justina Shiroka Pula",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "A fight over the election of a president caused a constitutional crisis in 2026. The Assembly failed to elect a president in March and again in April. President Vjosa Osmani's term ended on 4 April, and the Speaker, Albulena Haxhiu, became acting president. New elections on 7 June gave Vetëvendosje 53 of 120 seats. On 13 September the Assembly was declared constituted without the PDK's deputy speaker, and Kurti's fourth cabinet was approved. The PDK and AAK challenged the government's legitimacy at the Constitutional Court. On 6 October the Assembly elected Justina Shiroka Pula president. Corruption is a major problem.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Kosovo is an upper-middle income economy and has grown every year since 1999 except 2020: growth was 3.8% in 2025, after 4.6% in 2024, and output per person was about $7,900. Consumer prices rose 3.9% in 2025. The economy depends on money sent home by the diaspora, foreign investment and trade, and it uses the euro. Kosovo is trying to replace its old lignite power plants with wind and solar power.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In April 2026 a court in Pristina sentenced three ethnic Serbs to between 30 years and life in prison for the Banjska attack of 2023. In September the Kosovo Specialist Chambers sentenced former president Hashim Thaçi to 25 years in prison for war crimes. On 5 October protesters clashed with police in Pristina after Parliament did not advance a law that would limit the powers of the Specialist Chambers; 12 people were injured.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In March 2026 Kosovo approved sending troops to the Gaza Strip as part of an international peacekeeping force. Vetëvendosje seeks to join NATO's Partnership for Peace and, in time, NATO itself. The Serb List, the main Serb party, has kept close links with the previous government of Serbia.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due by July 2030, and the next presidential election in October 2031. No early vote is planned.",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The economy keeps growing. It has grown every year since 1999 except 2020, and growth was 3.8% in 2025.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Kurti's government stays secure is undecided. The PDK and AAK have challenged its legitimacy at the Constitutional Court, and it depends on what the Court decides.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the way of electing the president changes is undecided. A March 2026 proposal to elect the president by popular vote did not come to a vote. It needs a two-thirds majority, including two-thirds of the reserved minority seats.",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-07-07",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2031-10",
+   "text": "Next presidential election, by the Assembly",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-07-07",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of the Republic of Kosovo",
+  "seats": 120
+ },
+ "partiesNote": {
+  "text": "The constitutional framework reserves ten seats in the Assembly for Serbs and ten for other minorities. The government is Vetëvendosje with a group of minority parties, with 62 seats in all. Kosovo unilaterally declared independence in 2008.",
+  "refs": [
+   1,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "Vetëvendosje",
+   "short": "LVV",
+   "role": "government",
+   "position": "Social democratic, democratic socialist",
+   "seats": 53,
+   "aims": [
+    "A developmental state that supports certain sectors and protects vital industries from foreign competition",
+    "Progressive taxation, a state-owned development bank and health insurance on the Bismarck model",
+    "A 40-hour working week, parental leave for fathers and severance pay for laid-off workers",
+    "Join NATO's Partnership for Peace and in time NATO"
+   ],
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Democratic Party of Kosovo",
+   "short": "PDK",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 22,
+   "aims": [
+    "Raise public-sector pay by 50 per cent, as a permanent increase",
+    "Lower prices and taxes and raise pensions",
+    "Invest in energy, infrastructure and new technology",
+    "Build an independent justice system"
+   ],
+   "refs": [
+    3,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Democratic League of Kosovo",
+   "short": "LDK",
+   "role": "opposition",
+   "position": "Liberal conservative",
+   "seats": 18,
+   "aims": [
+    "Raise public-sector pay coefficient to 125 on day one and 135 by the end of the term (2023 programme)",
+    "Invest 5 billion euros over four years in roads, hospitals, schools and power plants (2023 programme)",
+    "Remove VAT on electricity and basic products",
+    "Start vetting of the justice system and a national gas plan with a gas power plant (2025 plan)"
+   ],
+   "refs": [
+    3,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Serb List",
+   "short": "SL",
+   "role": "opposition",
+   "position": "Serb minority party, populist",
+   "seats": 9,
+   "aims": [],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Alliance for the Future of Kosovo",
+   "short": "AAK",
+   "role": "opposition",
+   "position": "Right-leaning, national conservative",
+   "seats": 7,
+   "aims": [
+    "Support for a Civil Code that legalises same-sex civil unions"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392816613",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379992957",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "Assembly of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389779989",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2026 Kosovan parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375382974",
+   "date": "2026-09-17"
+  },
+  {
+   "title": "Economy of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390752460",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Vetëvendosje",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392740995",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Serb List (Kosovo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020112",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Kosovan presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392748751",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democratic Party of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977373",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Hamza: Kosova ka nevojë për garë idesh dhe fushatë të ndershme, PDK garon me program konkret për t'i thënë stop krizës",
+   "url": "https://telegrafi.com/hamza-kosova-ka-nevoje-per-gare-idesh-dhe-fushate-te-ndershme-pdk-garon-me-program-konkret-per-ti-thene-stop-krizes/",
+   "date": "2026-05-28",
+   "publisher": "Telegrafi"
+  },
+  {
+   "title": "Democratic League of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388977354",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nga rritja e pagave e deri te përgatitja për zgjedhjet e reja, çfarë parasheh plani i LDK-së për Qeverinë e tranzicionit?",
+   "url": "https://telegrafi.com/nga-rritja-e-pagave-e-deri-te-pergatitja-per-zgjedhjet-e-reja-cfare-parasheh-plani-ldk-se-per-qeverine-e-tranzicionit/",
+   "date": "2025-06-12",
+   "publisher": "Telegrafi"
+  },
+  {
+   "title": "Premtimet e Abdixhikut pas rizgjedhjes në krye të LDK-së",
+   "url": "https://telegrafi.com/premtimet-e-abdixhikut-pas-rizgjedhjes-ne-krye-te-ldk-se/",
+   "date": "2023-11-19",
+   "publisher": "Telegrafi"
+  },
+  {
+   "title": "Alliance for the Future of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389565935",
+   "date": "2026-12-04"
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "id": "solomon-islands",
+ "name": "Solomon Islands",
+ "asOf": "2026-12-22",
+ "summary": "Matthew Wale became prime minister in May 2026 after parliament ousted Jeremiah Manele. In November his government decided not to renew the security pact with China and signed a security agreement with Australia.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Head of state",
+   "name": "Charles III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Matthew Wale",
+   "party": "Solomon Islands Democratic Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Parliament voted out Prime Minister Jeremiah Manele in a no-confidence vote on 7 May 2026, and on 15 May it elected Matthew Wale, leader of the Democratic Party. His party holds 11 of the 50 seats, and 11 more members are independents, so his government depends on support from other groups. Parties are small and often change sides, and no party won a majority in the 2019 or 2024 elections. The Ownership, Unity and Responsibility Party, the largest in parliament with 15 seats, led the government under Manele and now leads the opposition under Manasseh Sogavare.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ties with China were a main issue in the 2024 campaign. On 24 November 2026 the government confirmed it will not renew its 2022 security pact with China, which ends in April 2027. The next day it signed a security agreement with Australia. In July it had signed a shiprider agreement with the United States, under which Solomon Islands police can use US Coast Guard ships.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "More than three-quarters of workers live from subsistence farming and fishing, and the country is among the poorest in the region. Rough timber is two-thirds of exports. The main aid donors are Australia, New Zealand, the EU, Japan and Taiwan. The World Bank forecasts growth of 2.9% in 2026. Cyclone Maila hit the islands on 1 April 2026.",
+   "refs": [
+    1,
+    2,
+    7,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The security pact with China ends in April 2027, and the government has said it will not renew it. A security agreement with Australia was signed the day after that announcement.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 3%, with World Bank forecasts of 2.9% in 2026 and 3.2% in 2027 and 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether Wale's government lasts until the election due in April 2028. Governments here often fall in no-confidence votes, and Wale's own party has only 11 seats.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04",
+   "text": "The 2022 security pact with China expires; the government will not renew it",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "date": "2028-04",
+   "text": "General election, latest date",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-04",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Parliament",
+  "seats": 50
+ },
+ "partiesNote": {
+  "text": "Eleven members are independents. Parties are small and often change sides, so who backs Wale's government is not always clear. Parties with one seat are listed too.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Solomon Islands Democratic Party",
+   "short": "SIDP",
+   "role": "government",
+   "position": "Reformist, anti-corruption",
+   "seats": 11,
+   "aims": [
+    "Make education free, as the flagship policy of the government",
+    "Cut the cost of electricity to about 15 US cents per kilowatt-hour",
+    "Process 100% of tuna onshore, with the Bina Harbour project",
+    "Bring in a Local Content Protection Policy to favour local businesses and cut logging-style failures in mining"
+   ],
+   "refs": [
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "name": "Ownership, Unity and Responsibility Party",
+   "short": "OUR",
+   "role": "opposition",
+   "position": "Socially conservative, Christian nationalist",
+   "seats": 15,
+   "aims": [
+    "Widen ties with China in a \"look north\" policy while keeping relations with Australia (2024 manifesto)",
+    "Fund growth from Australian infrastructure facilities and China's Belt and Road Initiative (2024 manifesto)"
+   ],
+   "refs": [
+    2,
+    3,
+    5,
+    11
+   ]
+  },
+  {
+   "name": "Solomon Islands United Party",
+   "short": "UP",
+   "role": "opposition",
+   "position": null,
+   "seats": 6,
+   "aims": [
+    "Re-establish ties with Taiwan while keeping relations with China (2024 manifesto)",
+    "Make the economy less dependent on logging exports (2024 manifesto)",
+    "Repair the poor roads and bridges (2024 manifesto)"
+   ],
+   "refs": [
+    3,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "People First Party",
+   "short": "PFP",
+   "role": "opposition",
+   "position": null,
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Kadere Party",
+   "short": "Kadere",
+   "role": "opposition",
+   "position": "Shipping and logging workers' interests",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Alliance Party",
+   "short": "DAP",
+   "role": "opposition",
+   "position": "Technocratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "Umi for Change Party",
+   "short": "U4C",
+   "role": "opposition",
+   "position": "Economic liberal",
+   "seats": 1,
+   "aims": [
+    "Support the private sector",
+    "Remove the immunity of public officers"
+   ],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "Solomon Islands Party for Rural Advancement",
+   "short": "SIPRA",
+   "role": "opposition",
+   "position": null,
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    18
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Solomon Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392564843",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in the Solomon Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387873527",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "National Parliament of Solomon Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747399",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Solomon Islands general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383078888",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Ownership, Unity and Responsibility Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008349",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Solomon Islands Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392519377",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Solomon Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378398842",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Statement of National Direction: The GREAT Coalition Government Policy Launch",
+   "url": "https://solomons.gov.sb/wp-content/uploads/2026/07/PMS-POLICY-LAUNCH-REMARKS.pdf",
+   "date": "2026-07-06",
+   "publisher": "Government of Solomon Islands (Prime Minister's Office)"
+  },
+  {
+   "title": "Ownership, Unity and Responsibility Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008349",
+   "date": "2026-12-01",
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Solomon Islands United Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009713",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Solomon Islands United Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009713",
+   "date": "2026-12-01",
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "People First Party (Solomon Islands)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033347",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kadere Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032761",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Alliance Party (Solomon Islands)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389613667",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Umi for Change Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037353",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Solomon Islands Party for Rural Advancement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388990898",
+   "date": "2026-12-01"
+  }
+ ]
+}

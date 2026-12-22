@@ -1,0 +1,170 @@
+{
+ "id": "bahamas",
+ "name": "The Bahamas",
+ "asOf": "2026-12-22",
+ "summary": "Prime Minister Philip Davis won a second term on 12 May 2026 with 33 of 41 seats. The Bahamas is one of the wealthiest countries in the Americas but relies on tourism, and growth is forecast to slow.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Philip Davis",
+   "party": "Progressive Liberal Party"
+  },
+  {
+   "role": "Governor-General (for King Charles III)",
+   "name": "Cynthia A. Pratt",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Philip Davis called an early election, dissolving Parliament on 8 April 2026, and the Progressive Liberal Party won 33 of 41 seats on 12 May. The Free National Movement, led by Michael Pintard, won eight and Pintard conceded four hours after polls closed. Davis is the first prime minister to win a second term since 1997. The 2026 campaign themes of his party were affordability, housing and wages. King Charles III visited on 28 and 29 October.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism is the main driver: estimates put it at between half and 70% of GDP, and it employs a large part of the workforce. A record 11.2 million visitors came in 2024. Growth was 3.8% in 2025 and unemployment 9.2%. The country imports about 80% of its food. In July 2026 the United States put a 12.5% tariff on the Bahamas, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The Progressive Liberal Party governs with a very large majority. The next election is due by May 2031, although the prime minister may call it earlier.",
+   "refs": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows, as the World Bank forecasts 2.2% in 2026, 1.9% in 2027 and 1.8% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How far the 12.5% US tariff hurts an economy that relies on tourism and imported goods is open. No effect has been reported yet.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-05",
+   "text": "Latest date for the next general election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-05",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Assembly",
+  "seats": 41
+ },
+ "partiesNote": {
+  "text": "The Senate has 16 appointed members: nine on the advice of the prime minister, four on the advice of the opposition leader and three after both are consulted. Only the two big parties hold seats. A Coalition of Independents won about 12% of the votes in 2026 but no seat.",
+  "refs": [
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Progressive Liberal Party",
+   "short": "PLP",
+   "role": "government",
+   "position": "Centre-left, populist",
+   "seats": 33,
+   "aims": [
+    "Lower the cost of living and speed up economic recovery",
+    "In 2021: cut value-added tax and raise revenue by taxing the wealthiest",
+    "In 2026: affordability, housing and wages"
+   ],
+   "refs": [
+    4
+   ]
+  },
+  {
+   "name": "Free National Movement",
+   "short": "FNM",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 8,
+   "aims": [
+    "Free enterprise",
+    "Government accountability and administrative reform"
+   ],
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the Bahamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383595887",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Parliament of the Bahamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391304214",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2026 Bahamian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391305050",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Progressive Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969082",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Bahamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390516769",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Economy of the Bahamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392558195",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Free National Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389593970",
+   "date": "2026-12-04"
+  }
+ ]
+}

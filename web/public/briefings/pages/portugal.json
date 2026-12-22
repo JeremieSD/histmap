@@ -1,0 +1,363 @@
+{
+ "id": "portugal",
+ "name": "Portugal",
+ "asOf": "2026-12-22",
+ "summary": "Portugal has a centre-right minority government under Luís Montenegro that must win votes from the opposition, and it lost its labour reform in June 2026. President António José Seguro of the Socialist Party took office in March. The far-right Chega leads the opposition.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "António José Seguro",
+   "party": "Socialist Party"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Luís Montenegro",
+   "party": "Social Democratic Party"
+  },
+  {
+   "role": "President of the Assembly",
+   "name": "José Pedro Aguiar-Branco",
+   "party": "Social Democratic Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Luís Montenegro's Democratic Alliance won the snap election of May 2025 with 91 of 230 seats, short of a majority, so he governs in a minority. Chega became the second party and leads the opposition. In 2026 the president changed: Seguro, supported by the Socialist Party, won the runoff in February with 66.8% and took office on 9 March, in cohabitation with the government. In June parliament rejected the government's labour reform, as Chega and the left voted against it. After the 2027 budget passed with several opposition wins, Montenegro said on 26 November that the government will refuse to enact some of them.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy grows at a moderate pace. Growth was 1.9% in 2025, the budget had a surplus of 0.7% of output, and debt fell to 89.2%. Unemployment was 5.6% in September 2026. Prices bite all the same: housing costs and the cost of living led to protests in October, and the 2026 Iran war pushed up energy prices. In October the government agreed to sell almost half of the airline TAP Air Portugal to Lufthansa for 1.2 billion euros.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Protests over the lack and cost of housing led to clashes with police in Porto on 15 October and in Lisbon on 25 October, with injuries and arrests. Unions called a general strike in June against the labour reforms, the second in six months. Wildfires and a heat wave in July led the government to call for EU help. On 21 December two police officers were sentenced for abuse, torture and rape of homeless people and migrants at a Lisbon station.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Portugal was elected to a rotating seat on the UN Security Council on 3 June 2026. On 8 September it put sanctions on products from Israeli settlements in the West Bank. Construction began on 12 October on a high-speed rail line between Porto and Lisbon.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy grows at a steady rate. The OECD forecasts 2.3% for 2026 and 1.8% for 2027.",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "A snap election comes before the legal deadline of 14 October 2029. The government has no majority, the opposition is blocking its bills, and early elections are more likely under minority governments.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how the government will pass reforms such as the labour law, which parliament rejected. It depends on whether Chega or the Socialist Party works with it, and the cohabitation with the president adds a second check.",
+   "refs": [
+    2,
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10-14",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "date": "2031-01",
+   "text": "Presidential election; President Seguro can run for a second term",
+   "refs": [
+    5,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10-14",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of the Republic",
+  "seats": 230
+ },
+ "partiesNote": {
+  "text": "The Social Democratic Party and the CDS–People's Party ran together as the Democratic Alliance in 2025. Chega won 60 seats then and holds 59 now. The Portuguese Communist Party runs with the Greens in the Unitary Democratic Coalition. In November 2026 two new groups appeared: Fazemos, a centrist party launched by the mayor of Oeiras, and Reconquista, an ultranationalist group that began the process of becoming a party.",
+  "refs": [
+   2,
+   3,
+   4,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Social Democratic Party",
+   "short": "PSD",
+   "role": "government",
+   "position": "Centre-right, liberal conservative",
+   "seats": 89,
+   "aims": [
+    "A labour reform, which parliament rejected in June 2026",
+    "Stricter migration policy, passed with Chega's support"
+   ],
+   "refs": [
+    2,
+    3,
+    6,
+    11
+   ]
+  },
+  {
+   "name": "CDS – People's Party",
+   "short": "CDS-PP",
+   "role": "government",
+   "position": "Conservative, Christian democratic",
+   "seats": 2,
+   "aims": [
+    "Opposition to the legalisation of abortion, as an official anti-abortion party"
+   ],
+   "refs": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Chega",
+   "short": "CH",
+   "role": "opposition",
+   "position": "Far-right, national conservative",
+   "seats": 59,
+   "aims": [
+    "Stronger border controls and less mass and illegal immigration",
+    "Lower taxes and fewer civil servants, with less welfare spending",
+    "More support for the police and a focus on crime",
+    "A “Europe of sovereign nations”, with less EU interference"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Socialist Party",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 58,
+   "aims": [
+    "A mixed economy and Keynesian economic policy",
+    "Closer ties with Europe, as a pro-European party"
+   ],
+   "refs": [
+    3,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "Liberal Initiative",
+   "short": "IL",
+   "role": "opposition",
+   "position": "Liberal, right",
+   "seats": 9,
+   "aims": [
+    "Simplify and reduce the tax burden",
+    "A freer labour market",
+    "Fewer civil servants, and school choice for parents"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "LIVRE",
+   "short": "L",
+   "role": "opposition",
+   "position": "Green, left-wing",
+   "seats": 6,
+   "aims": [
+    "A Green New Deal for Portugal",
+    "In its 2022 manifesto: a universal basic income and a minimum wage of 1,000 euros a month",
+    "A pro-European line"
+   ],
+   "refs": [
+    3,
+    17
+   ]
+  },
+  {
+   "name": "Portuguese Communist Party",
+   "short": "PCP",
+   "role": "opposition",
+   "position": "Communist, far-left",
+   "seats": 3,
+   "aims": [
+    "Replace liberal democracy with “advanced democracy”, which it calls a stage towards socialism",
+    "Strong opposition to the EU, which it calls imperialist and undemocratic",
+    "It blames NATO and the West for the war in Ukraine"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Left Bloc",
+   "short": "BE",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 1,
+   "aims": [
+    "A stronger welfare state and rent controls",
+    "Higher taxes on the wealthy and on big companies",
+    "Legalise cannabis, and limit Airbnb in overburdened areas"
+   ],
+   "refs": [
+    3,
+    18
+   ]
+  },
+  {
+   "name": "People Animals Nature",
+   "short": "PAN",
+   "role": "opposition",
+   "position": "Environmentalist, animal rights",
+   "seats": 1,
+   "aims": [
+    "Invest in the national health service, with public and private sectors working together",
+    "Free transport to fight climate change"
+   ],
+   "refs": [
+    3,
+    19
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392483017",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392713465",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Assembly of the Republic (Portugal)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390936104",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2025 Portuguese legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391121337",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2031 Portuguese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388077488",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Next Portuguese legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392670854",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392707942",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Portuguese Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392387784",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Social Democratic Party (Portugal)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392387430",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "CDS – People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392760504",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Chega",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392676353",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Portuguese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381758164",
+   "date": "2026-10-24"
+  },
+  {
+   "title": "Socialist Party (Portugal)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392387557",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Liberal Initiative",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392387647",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "LIVRE",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392387688",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Left Bloc",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392388025",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "People Animals Nature",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392388162",
+   "date": "2026-12-19"
+  }
+ ]
+}

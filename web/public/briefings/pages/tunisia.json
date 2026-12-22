@@ -1,0 +1,210 @@
+{
+ "id": "tunisia",
+ "name": "Tunisia",
+ "asOf": "2026-12-22",
+ "summary": "Tunisia is ruled by President Kais Saied, who holds most power. Opposition leaders and critics are in prison, living costs and blackouts have brought large protests in 2026, and a parliamentary election is due by December 2027.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Kais Saied",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Sara Zaafarani",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Kais Saied suspended parliament and fired the prime minister on 25 July 2021, and a new constitution of 2022 gave him wide powers. Since then his main opponents have been arrested, and he has dismissed judges. He won a second term in October 2024 with 91% of the vote, in an election that observers and rights groups called unfair; most parties boycotted it and the main opponents were barred or jailed. In 2026 courts jailed Ennahda leader Rached Ghannouchi for life and sentenced journalists and activists. Saied had a heart attack in July. Thousands protested against him in October and December.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is modest: the World Bank expects about 2.5% in 2026. Unemployment is high, at 15.1% in 2025, and youth are most affected. Rising living costs were a main reason for the protest of 17 December. Blackouts in July brought deadly incidents and protests. The country depends on the European Union for most of its trade, and the war in Ukraine has hurt its food supply.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Civil liberties are under pressure. Courts jailed journalists for money laundering, fake news and under Decree-Law 54, and one journalist was sentenced in absentia after she fled to Paris. The authorities suspended the Tunisian Human Rights League for a month in April. The state of emergency lasts until 31 December 2026. In December a boat of sub-Saharan African migrants sank off Mahdia and at least 23 people died.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election is due by December 2027, and a presidential election in October 2029. Without a change in the rules, independents and Saied's supporters will probably dominate, as in 2022, when most parties boycotted the vote.",
+   "refs": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Street protests continue. Thousands marched in October and December about living costs and civil liberties, the largest against Saied in years.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The state of emergency runs until 31 December 2026. Whether Saied extends it again, as he did in January 2026, is not yet known.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "text": "The national state of emergency ends unless the president extends it",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2027-12",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "date": "2029-10",
+   "text": "Presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-12",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of the Representatives of the People",
+  "seats": 161
+ },
+ "partiesNote": {
+  "text": "Over 100 parties are legal, but most deputies elected in 2022–23 were independents, and most opposition parties boycotted that vote. Ennahda holds no seats; its leader is in prison. Deputies sit in blocs, and counts of the seats differ; seven seats are vacant. The pro-Saied movement below reports 80 seats.",
+  "refs": [
+   4,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "25th of July Movement",
+   "short": null,
+   "role": "support",
+   "position": "Populist, pro-Saied",
+   "seats": 80,
+   "aims": [
+    "Reduce the number of deputies to 119, one for every 100,000 inhabitants, elected by individual vote in two rounds",
+    "End the parliamentary system and keep a presidential one",
+    "Oppose Ennahda, which it calls Islamic terrorist"
+   ],
+   "refs": [
+    6,
+    11
+   ]
+  },
+  {
+   "name": "Ennahda",
+   "short": null,
+   "role": "outside",
+   "position": "Islamist, self-described Islamic democratic",
+   "seats": 0,
+   "aims": [
+    "Give Islam a place in public life",
+    "Closer relations with the West and more economic freedom"
+   ],
+   "refs": [
+    1,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Tunisia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392660099",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Tunisia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390753188",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2024 Tunisian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377900318",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Tunisia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391318801",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Tunisian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364826702",
+   "date": "2026-07-18"
+  },
+  {
+   "title": "2029 Tunisian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391694324",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2022–23 Tunisian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376920237",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "Assembly of the Representatives of the People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388759840",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "25th of July Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034826",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ennahda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389228446",
+   "date": "2026-12-02"
+  }
+ ]
+}

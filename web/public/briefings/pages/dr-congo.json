@@ -1,0 +1,239 @@
+{
+ "id": "dr-congo",
+ "name": "DR Congo",
+ "asOf": "2026-12-22",
+ "summary": "The Democratic Republic of the Congo is fighting M23 rebels in the east and an Ebola epidemic, while the Senate has passed a bill that could let President Tshisekedi seek a third term. The government banned thirteen parties in October.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Félix Tshisekedi",
+   "party": "Union for Democracy and Social Progress"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Judith Suminwa",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Félix Tshisekedi won a second term in December 2023 with 73% of the vote. Church observers reported many irregularities. His Sacred Union coalition won more than 90% of the National Assembly seats. In June 2026 the Senate unanimously adopted a bill to amend the constitution, which would allow a referendum that lets Tshisekedi seek a third term. In October the government banned thirteen political parties, among them the PPRD and LGD. Freedom House rated the country \"not free\" in 2025.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The M23 rebels occupy Goma and other ground in the east. In October the former president Joseph Kabila announced a rebel group, the Front for the Refoundation of the Nation, that includes the AFC and M23; the United States sanctioned him in April. The army retook Uvira in January and a drone strike killed the M23 spokesperson in February. The ADF and CODECO armed groups killed dozens of civilians in Ituri and North Kivu. Uganda said in November that it would withdraw its forces from Lubero.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "An Ebola outbreak (Bundibugyo virus) was confirmed in Ituri Province in May 2026. By August it was the deadliest in the history of the country, with at least 2,325 deaths by government figures. Authorities banned gatherings in several provinces, and neighbours closed borders. A vaccine trial began in Bunia in October. Landslides at the Rubaya mines killed more than 400 people in January and at least 200 in March.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In June 2026 the government took Rwanda to the International Court of Justice, saying that Rwanda backs armed groups in the east. The United States and the DRC agreed a $1.2 billion health partnership in February and an April agreement to receive third-country nationals deported from the United States. The United States funds, with the UAE, a new paramilitary unit to protect mines. In September the DRC and Israel said that the DRC will move its embassy to Jerusalem.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "open",
+   "text": "Whether Tshisekedi can stand for a third time is undecided. The Senate has passed the bill that would allow a referendum; it depends on whether and when that referendum is held and approved.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general elections are due in December 2028. The 2023 vote saw alleged fraud, and the insurgency in the east continues.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing fast: the World Bank forecasts growth of 5.2% in 2026 and about 5.1% a year from 2027 to 2028. Growth rests on mining, and most people remain poor.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody can say when the conflict in the east and the Ebola epidemic will end. Both depend on the fighting around Goma and the Ituri region and on how well the health response works.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-12",
+   "text": "Latest date for the next presidential and parliamentary elections",
+   "refs": [
+    4,
+    5
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-12",
+  "what": "Presidential and parliamentary elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 500
+ },
+ "partiesNote": {
+  "text": "Deputies sit in groups, and the seats shown are those of the group of each party, or of the party itself where no group is named. The Sacred Union coalition that backs President Tshisekedi won more than 90% of the seats in 2023. Many more small parties and groups also sit in the Assembly. The government banned thirteen parties, including the PPRD, in October 2026.",
+  "refs": [
+   2,
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Union for Democracy and Social Progress",
+   "short": "UDPS",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 70,
+   "aims": [
+    "Give President Tshisekedi 'additional time' beyond the end of his last term in 2028, because of the war in the east"
+   ],
+   "refs": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Movement for the Liberation of the Congo",
+   "short": "MLC",
+   "role": "opposition",
+   "position": "Christian democratic, nationalist, economic liberal",
+   "seats": 19,
+   "aims": [],
+   "refs": [
+    5,
+    9
+   ]
+  },
+  {
+   "name": "Together for the Republic",
+   "short": "EPR",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 18,
+   "aims": [],
+   "refs": [
+    5,
+    10
+   ]
+  },
+  {
+   "name": "Union for the Congolese Nation",
+   "short": "UNC",
+   "role": "opposition",
+   "position": "Centre-left",
+   "seats": 14,
+   "aims": [
+    "Private sector growth, job creation and poverty reduction",
+    "More transparency and accountability in government"
+   ],
+   "refs": [
+    11
+   ]
+  },
+  {
+   "name": "Unified Lumumbist Party",
+   "short": "PALU",
+   "role": "support",
+   "position": "Lumumbist, left-wing nationalist",
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Democratic Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391898574",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2026 in the Democratic Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392633872",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2023 Democratic Republic of the Congo general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377039087",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Democratic Republic of the Congo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388748831",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Union for Democracy and Social Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986379",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Fin du dernier mandat de Tshisekedi en 2028 : Augustin Kabuya réclame « un temps additionnel »",
+   "url": "https://actualite.cd/2026/12/21/fin-du-dernier-mandat-de-tshisekedi-en-2028-augustin-kabuya-reclame-un-temps-additionnel",
+   "date": "2026-12-21",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "Movement for the Liberation of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388978281",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Together for the Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036562",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Union for the Congolese Nation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389019361",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Unified Lumumbist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388991658",
+   "date": "2026-12-01"
+  }
+ ]
+}

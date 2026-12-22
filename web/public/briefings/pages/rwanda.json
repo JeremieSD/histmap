@@ -1,0 +1,311 @@
+{
+ "id": "rwanda",
+ "name": "Rwanda",
+ "asOf": "2026-12-22",
+ "summary": "Rwanda is a de facto one-party state: the Rwandan Patriotic Front has ruled since 1994, and Paul Kagame has been president since 2000 and won a fourth term in 2024. The economy grows fast, but US sanctions over Rwanda's role in eastern Congo put pressure on the government.",
+ "system": "Semi-presidential republic, dominant-party",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Paul Kagame",
+   "party": "Rwandan Patriotic Front"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Justin Nsengiyumva",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Rwandan Patriotic Front (RPF) has ruled since it ended the genocide of 1994, and Kagame has been president since 2000. Kagame won a fourth term in July 2024 with allegedly more than 99% of the vote, in an election that observers criticised as unfair because serious opposition candidates were barred. Freedom House calls Kagame an autocrat and says the elections are neither free nor fair. Human Rights Watch says the government arrests and threatens political opponents. The constitution bans parties that are based on ethnic group, region or religion, and the authorities do not recognise ethnic identities.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Rwanda's economy has grown fast: growth was 9.4% in 2025, and services make up 52% of output. The government pushes industry with the \"Made in Rwanda\" policy, and Kagame says he wants to make the country the \"Singapore of Africa\". Most people still farm, and about 27% live below the national poverty line. The World Bank expects growth of 7.2% in 2026.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Tension with the Democratic Republic of the Congo (DRC) is the main issue. In March 2026 the United States put sanctions on the Rwandan Defence Force and senior officers for supporting M23 rebels in eastern DRC and for breaking the 2025 peace agreement. In October it sanctioned the Ministry of Defence and the Zigama Credit and Savings Bank. In June Rwanda lost a case against the United Kingdom over the end of the Rwanda asylum plan. In September it renewed relations with Belgium after a break of 18 months, with talks in Doha.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In May Rwanda closed the Goma–Gisenyi border crossing with the DRC during an Ebola epidemic in the Congolese province of Ituri. Courts abroad continue to try suspects for the genocide of 1994, in Germany and the Netherlands in 2026.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The RPF keeps power. The next presidential and parliamentary elections are due in July 2029, and Rwanda's dominant-party system makes a change of government unlikely.",
+   "refs": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays high: the World Bank forecasts 7.2% in 2026 and 7.6% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Relations with the United States and the DRC are unsettled. They depend on whether Rwanda stops its support for M23 and keeps to the 2025 peace agreement, which the US says it has broken.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-07",
+   "text": "Latest date for the presidential and parliamentary elections",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-07",
+  "what": "Presidential and parliamentary elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 80
+ },
+ "partiesNote": {
+  "text": "Twenty-seven of the 80 deputies are chosen indirectly, not on party lists, among them women elected by local officials. The RPF leads a coalition of five parties. The Social Democratic Party, listed here as opposition, is seen as somewhat supportive of Kagame's government.",
+  "refs": [
+   1,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Rwandan Patriotic Front",
+   "short": "RPF",
+   "role": "government",
+   "position": "Civic nationalist, socially conservative",
+   "seats": 37,
+   "aims": [
+    "Industrial growth through the \"Made in Rwanda\" policy",
+    "No recognition of ethnic identities and a ban on \"genocide ideology\""
+   ],
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Centrist Democratic Party",
+   "short": "PDC",
+   "role": "support",
+   "position": "Christian democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Rwandan Socialist Party",
+   "short": "PSR",
+   "role": "support",
+   "position": "Socialist",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "Ideal Democratic Party",
+   "short": "PDI",
+   "role": "support",
+   "position": "Islamic democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Party for Progress and Concord",
+   "short": "PPC",
+   "role": "support",
+   "position": "Social welfare",
+   "seats": 1,
+   "aims": [
+    "Easier access to credit through lower bank guarantees and loan interest rates"
+   ],
+   "refs": [
+    9,
+    14
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": null,
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Liberal Party",
+   "short": "PL",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    9,
+    15
+   ]
+  },
+  {
+   "name": "Democratic Green Party of Rwanda",
+   "short": "DGPR",
+   "role": "opposition",
+   "position": "Green, liberal democratic",
+   "seats": 2,
+   "aims": [
+    "Unity, non-violence, social justice and participatory democracy",
+    "Subsidised prices for agricultural produce"
+   ],
+   "refs": [
+    9,
+    16
+   ]
+  },
+  {
+   "name": "Social Party Imberakuri",
+   "short": "PS-Imberakuri",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    9,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392824543",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369192238",
+   "date": "2026-08-13"
+  },
+  {
+   "title": "2024 Rwandan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381028377",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "Rwandan Patriotic Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392636057",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390366167",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382984067",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Chamber of Deputies (Rwanda)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388745798",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Social Democratic Party (Rwanda)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986090",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Centrist Democratic Party (Rwanda)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986072",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rwandan Socialist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388984203",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ideal Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986098",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Party for Progress and Concord",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986087",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liberal Party (Rwanda)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986081",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Green Party of Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009321",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Party Imberakuri",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009701",
+   "date": "2026-12-01"
+  }
+ ]
+}

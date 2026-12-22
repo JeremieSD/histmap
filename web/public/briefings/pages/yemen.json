@@ -1,0 +1,200 @@
+{
+ "id": "yemen",
+ "name": "Yemen",
+ "asOf": "2026-12-22",
+ "summary": "Yemen is split between an internationally recognised government in Aden and the Houthis in Sanaa, and fighting resumed in July 2026. Saudi air strikes and a government offensive have led to heavy civilian losses and a growing hunger crisis.",
+ "system": "Republic split by civil war",
+ "leaders": [
+  {
+   "role": "Chairman of the Presidential Leadership Council (Aden)",
+   "name": "Rashad al-Alimi",
+   "party": "General People's Congress"
+  },
+  {
+   "role": "Prime Minister (Aden)",
+   "name": "Shaya al-Zindani",
+   "party": null
+  },
+  {
+   "role": "Leader of the Houthis (Ansar Allah)",
+   "name": "Abdul-Malik al-Houthi",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Two rival governments rule. The Houthis, an armed Shia Islamist group, took Sanaa and the west in 2014 and govern through a Supreme Political Council, which no other state recognises. The internationally recognised government sits in Aden, the temporary capital, under the eight-member Presidential Leadership Council led by Rashad al-Alimi since 2022. Shaya al-Zindani became its prime minister on 15 January 2026. No election has taken place since 2012, and the last parliamentary vote was in 2003. In November the House of Representatives voted for a law that labels the Houthis a terrorist organisation and bans their financing.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Fighting resumed in July 2026. In early October Saudi Arabia and the coalition struck Sanaa, and al-Alimi announced a full offensive on 4 October. Government forces retook Dhubab and Mokha, but by 24 November they said Houthi forces were within 60 km of Aden. The Houthis hit Aden, a camp in Shabwa where 73 recruits died, and Saudi targets. Houthi health authorities report many civilian deaths from Saudi strikes; some of these claims are disputed by local authorities. Taiz is under a renewed siege.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "The war has caused a hunger crisis. The FAO and the World Food Programme put Yemen among five countries at highest risk of worse hunger through May 2027. They say 1.8 million people in government-held areas face emergency levels of food insecurity, and more than 300,000 have been displaced since July. Unemployment was 17.3% in 2025. The UN Security Council extended sanctions on Yemen for a year in November.",
+   "refs": [
+    2,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Hunger gets worse through May 2027, as the FAO and the World Food Programme warn. They rank Yemen among five countries at highest risk, and more than 300,000 people have fled their homes since fighting resumed in July.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who holds the south and west coast is undecided. The government retook ground in October but pulled back near Bab-el-Mandeb in November, and the Houthis threaten Aden. It depends on Saudi air support and on supply routes.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "No election is planned. Parliament and president have not been elected for years, and dates are postponed with no fixed term, so rule stays with the two competing authorities.",
+   "refs": [
+    3,
+    4,
+    6
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 301
+ },
+ "partiesNote": {
+  "text": "The seats below come from the last election, in 2003, and 32 seats are vacant. The Houthis hold the capital and govern their territory through the Supreme Political Council. Al-Islah, an Islamist movement that has been described as close to Saudi Arabia, won 44 seats in 2003. The General People's Congress split into factions that back different sides.",
+  "refs": [
+   1,
+   4,
+   7,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "General People's Congress",
+   "short": "GPC",
+   "role": "government",
+   "position": "Arab nationalist, big tent",
+   "seats": 170,
+   "aims": [
+    "Arab unity, as part of its official Arab nationalist ideology"
+   ],
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Yemeni Congregation for Reform",
+   "short": "Al-Islah",
+   "role": "opposition",
+   "position": "Sunni Islamist",
+   "seats": 44,
+   "aims": [
+    "Lift the Houthi siege of Taiz, with international action and more support for the internationally recognised government",
+    "Reform the judiciary and build up the armed forces and security services",
+    "Keep Yemeni unity and the republican system, with peaceful rotation of power",
+    "Build a national economy based on Islamic law with a modern outlook"
+   ],
+   "refs": [
+    4,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Yemeni Socialist Party",
+   "short": "YSP",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 8,
+   "aims": [
+    "Social democracy and pan-Arab nationalism",
+    "Rule of law in Yemen"
+   ],
+   "refs": [
+    4,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yemen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392805931",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Yemen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392635433",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Yemen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389962548",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "House of Representatives (Yemen)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747181",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Yemeni presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386757900",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "General People's Congress (Yemen)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970319",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Al-Islah (Yemen)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389010789",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Al-Islah secretary-general discusses the siege of Taiz with the Chinese chargé d'affaires",
+   "url": "https://alislah-ye.net/news_details.php?sid=13036",
+   "date": "2026-12-15",
+   "publisher": "Al-Islah (alislah-ye.net)"
+  },
+  {
+   "title": "Yemeni Congregation for Reform",
+   "url": "https://ar.wikipedia.org/w/index.php?oldid=78680805",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia (Arabic)"
+  },
+  {
+   "title": "Yemeni Socialist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390201178",
+   "date": "2026-12-08"
+  }
+ ]
+}

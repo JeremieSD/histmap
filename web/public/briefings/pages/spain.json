@@ -1,0 +1,305 @@
+{
+ "id": "spain",
+ "name": "Spain",
+ "asOf": "2026-12-22",
+ "summary": "Spain's right won the snap election of 29 November 2026, and People's Party leader Alberto Núñez Feijóo is expected to become prime minister once he agrees a coalition with Vox. Outgoing prime minister Pedro Sánchez has resigned as Socialist leader.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister (outgoing)",
+   "name": "Pedro Sánchez",
+   "party": "Spanish Socialist Workers' Party"
+  },
+  {
+   "role": "Monarch",
+   "name": "Felipe VI",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Pedro Sánchez led a left-wing coalition of the Socialists (PSOE) and Sumar from 2023, with the support of Catalan and Basque parties. In October 2026 parliament, with the votes of the People's Party (PP), Vox and Junts, defeated his housing plan, and he called a snap election. On 29 November the PP and Vox together won a majority in the Congress of Deputies. Sánchez resigned as PSOE leader and said he would leave politics. A caretaker committee led by Francina Armengol runs the party until a congress chooses a successor. PP leader Alberto Núñez Feijóo is expected to become prime minister once the PP and Vox agree a coalition.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Spain's economy has grown faster than most large advanced economies, and unemployment fell to 9.93% in January 2026, its lowest since 2008. The cost of living and housing are the main strains. In February the government announced a fund, \"Spain Grows\", meant to raise 120 billion euros to ease the housing crisis, and in September the eviction of an 87-year-old tenant in Madrid set off housing protests. On 11 November Spain had its first general strike since 2012. The government also approved a 5-billion-euro relief package against the economic effects of the Iran war.",
+   "refs": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Railway accidents have shaken trust in public services. Two high-speed trains collided near Adamuz in January and killed 43 people. In October two trains collided between Mora and Orgaz and killed at least 69, and the transport minister resigned in November. Migration is a second main issue. On 30 July thousands of migrants crossed into Ceuta from Morocco and at least 34 died, and in November El Hierro declared an emergency after 3,300 arrivals in one month. In December cyberattacks hit government bodies and big companies.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Spain refused the United States the use of its bases for the war against Iran in March and closed its airspace to US planes involved in attacks. It withdrew its ambassador to Israel in March, sanctioned products from Israeli settlements in September, and saw Israel restore full diplomatic relations on 13 December. In July a treaty with the United Kingdom placed Gibraltar in the Schengen Area, and the border fence was removed. After the Ceuta crisis, Italy and Spain each suspended Schengen agreements with the other for a time.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Feijóo becomes prime minister in a coalition of the PP and Vox. The two parties hold 133 and 52 seats, together more than half of the 350, but they have not yet reached an agreement.",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The PSOE chooses a new leader at a party congress, after Sánchez resigned the day after the election. The date is not yet set.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth is likely to slow gradually. The OECD forecasts 2.6% for 2026, 1.9% for 2027 and 1.8% for 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "What a PP–Vox government does is not yet known. Vox wants to abolish the autonomous communities, while the PP supports them, so the coalition agreement shows how far the PP follows Vox. A police raid on Vox's headquarters over alleged misuse of EU funds adds uncertainty.",
+   "refs": [
+    4,
+    9,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-12-29",
+   "text": "Latest date for the next general election",
+   "refs": [
+    2,
+    4,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-12-29",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Congress of Deputies",
+  "seats": 350
+ },
+ "partiesNote": {
+  "text": "Seats are those won on 29 November 2026. The PSOE still leads the outgoing government, which stays in office until a new one forms. The PP and Vox, in opposition now, together hold a majority. Adelante Andalucía and the Galician Nationalist Bloc sit together as AA–BNG with 6 seats.",
+  "refs": [
+   2,
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Spanish Socialist Workers' Party",
+   "short": "PSOE",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 117,
+   "aims": [
+    "A pro-European course",
+    "A federal system of the state, according to its long-held preference"
+   ],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "People's Party",
+   "short": "PP",
+   "role": "opposition",
+   "position": "Centre-right, conservative",
+   "seats": 133,
+   "aims": [
+    "Keep the regional system of autonomous communities and the monarchy of the 1978 constitution",
+    "Restore the crime of sedition and the crime of calling an illegal referendum in the Penal Code",
+    "Create one authority for all migration policy, with more border agents and quick identification and return of irregular entrants",
+    "Cut the political structure: fewer ministries, senior posts and advisers, and an audit of all state spending in the first 100 days"
+   ],
+   "refs": [
+    2,
+    4,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Vox",
+   "short": "Vox",
+   "role": "opposition",
+   "position": "Far-right, nationalist",
+   "seats": 52,
+   "aims": [
+    "Abolish the autonomous communities and make Spain a unitary state",
+    "Ban separatist parties and tighten law and order and border control",
+    "Cut income tax to two levels of 15% and 25% (programme of 2023)",
+    "Keep nuclear plants open and raise military spending"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Republican Left of Catalonia",
+   "short": "ERC",
+   "role": "opposition",
+   "position": "Centre-left to left-wing, Catalan",
+   "seats": 10,
+   "aims": [
+    "Independence for Catalonia and a republic",
+    "A left-wing agenda in politics, economy and society"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Broad Front",
+   "short": "FA",
+   "role": "opposition",
+   "position": "Left-wing alliance",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "EH Bildu",
+   "short": "EH Bildu",
+   "role": "opposition",
+   "position": "Left-wing, Basque nationalist",
+   "seats": 7,
+   "aims": [
+    "An independent Basque Country built on social justice",
+    "A Basque state across the Spanish–French border, in alliance with Euskal Herria Bai"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Together for Catalonia",
+   "short": "Junts",
+   "role": "opposition",
+   "position": "Centre-right, Catalan pro-independence",
+   "seats": 5,
+   "aims": [
+    "The right of Catalonia to self-determination",
+    "Catalan independence"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392537426",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Congress of Deputies",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392834960",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Spanish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392784853",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Spanish general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392382521",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836065",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Spanish Socialist Workers' Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392197910",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Party (Spain)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391591719",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Vox (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836017",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Our electoral programme: The Spain we will build together",
+   "url": "https://programaelectoralpp.com/programa-electoral.pdf",
+   "date": "2026-11-24",
+   "publisher": "People's Party (Partido Popular)"
+  },
+  {
+   "title": "Republican Left of Catalonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391219215",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Broad Front (Spain)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392220045",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "EH Bildu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389933189",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Together for Catalonia (2020)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391530033",
+   "date": "2026-12-14"
+  }
+ ]
+}

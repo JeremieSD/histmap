@@ -1,0 +1,281 @@
+{
+ "id": "cameroon",
+ "name": "Cameroon",
+ "asOf": "2026-12-22",
+ "summary": "Cameroon is ruled by Paul Biya, president since 1982, who won another term in October 2025 with 54% of the vote. A vice president post was created in April 2026 to settle succession, and a parliamentary election is set for 7 February 2027.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Paul Biya",
+   "party": "Cameroon People's Democratic Movement"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Joseph Ngute",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Cameroon is described as an electoral autocracy: the ruling party wins every election, the opposition is repressed and elections are manipulated in its favour. Paul Biya won the presidential election of 12 October 2025 with 54% of the vote, by official results. The runner-up, Issa Tchiroma, got 35%. In March 2026 Théodore Datouo replaced Cavaye Yeguié Djibril, after 34 years, as president of the National Assembly. In April parliament approved the return of a vice president, who would automatically succeed Biya if he dies, resigns or cannot serve. The post is still vacant. On 18 December the Constitutional Council disqualified the parliamentary list of the opposition leader Maurice Kamto in Yaoundé.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Violence continues in two regions. Gunmen killed at least 15 people in Gidado in the Northwest Region in January, where the Anglophone crisis between separatists and the state has run for years. Islamist militants killed 15 people in Madegoua in the Far North in September. In February a court-martial convicted three soldiers for the killing of 21 civilians in the Ngarbuh massacre of 2020.",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is steady and moderate, at 3.5% in 2025, and the World Bank forecasts 3.4% for 2026. Inflation was 3.4% in 2025. Cameroon has oil, cocoa, coffee and cotton exports, and most people farm. In February it signed an agreement with Equatorial Guinea to jointly extract gas from the Yoyo-Yolanda field.",
+   "refs": [
+    1,
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Migrants deported from the United States are a point of dispute. In December the International Organization for Migration ended its aid to them, citing Cameroon's refusal to improve conditions. In March the United Kingdom suspended student visas for Cameroonians to cut asylum claims. Pope Leo XIV visited in April.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Parliamentary and local elections take place on 7 February 2027, as Biya announced on 9 November. The ruling party holds 152 of 180 seats and is the favourite given past results, but the date was moved several times.",
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who becomes vice president, and so successor to Biya, is undecided. Parliament created the post in April 2026, and the president has not filled it.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the opposition can take part is undecided. The Constitutional Council struck Kamto's list in Yaoundé from the 2027 vote.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-07",
+   "text": "Parliamentary and local elections",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "date": "2032-11",
+   "text": "Next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-07",
+  "what": "Parliamentary and local election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 180
+ },
+ "partiesNote": null,
+ "parties": [
+  {
+   "name": "Cameroon People's Democratic Movement",
+   "short": "CPDM",
+   "role": "government",
+   "position": "Nationalist, populist",
+   "seats": 152,
+   "aims": [
+    "Reform the investment code to restart industrialisation, and give public contracts to local products",
+    "Create a rural development bank and make it easier to get farmland",
+    "Control the prices of bread, oil, gas and rice, and keep lower tariffs for water, electricity, housing and transport",
+    "Give a legal statute to political parties in Parliament and a specialised unit against cybercrime"
+   ],
+   "refs": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "National Union for Democracy and Progress",
+   "short": "UNDP",
+   "role": "opposition",
+   "position": "Draws its support mainly from the north",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    10,
+    13
+   ]
+  },
+  {
+   "name": "Cameroonian Party for National Reconciliation",
+   "short": "CPNR",
+   "role": "opposition",
+   "position": null,
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    10,
+    14
+   ]
+  },
+  {
+   "name": "Social Democratic Front",
+   "short": "SDF",
+   "role": "opposition",
+   "position": "Social democratic, federalist",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    10,
+    15
+   ]
+  },
+  {
+   "name": "Cameroon Democratic Union",
+   "short": "UDC",
+   "role": "opposition",
+   "position": "Reformist",
+   "seats": 4,
+   "aims": [
+    "Fight corruption",
+    "Decentralisation of state power"
+   ],
+   "refs": [
+    10,
+    16
+   ]
+  },
+  {
+   "name": "Cameroon National Salvation Front",
+   "short": "FNSC",
+   "role": "opposition",
+   "position": "Economic liberal",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    4,
+    10,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391194770",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392833380",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380469835",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "2025 Cameroonian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388219394",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "2020 Cameroonian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388046460",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Economy of Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378420597",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Cameroonian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734586",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Assembly (Cameroon)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747252",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Cameroon People's Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968893",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Profession de foi de Paul Biya (2025 presidential campaign manifesto)",
+   "url": "https://www.digitalbusiness.africa/wp-content/uploads/2025/10/Profession-de-Foi-Paul-BIYA-FR.pdf",
+   "date": "2025-10-03",
+   "publisher": "Digital Business Africa (text of the candidate's manifesto)"
+  },
+  {
+   "title": "National Union for Democracy and Progress (Cameroon)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389000210",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Cameroonian Party for National Reconciliation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391355468",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Social Democratic Front (Cameroon)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969114",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Cameroon Democratic Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391522578",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Cameroon National Salvation Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040334",
+   "date": "2026-12-01"
+  }
+ ]
+}

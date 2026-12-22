@@ -1,0 +1,258 @@
+{
+ "id": "jordan",
+ "name": "Jordan",
+ "asOf": "2026-12-22",
+ "summary": "Jordan is a monarchy where King Abdullah II holds most power. In 2026 it was hit by Iranian missiles during the Iran war, suffered a deadly church attack in October, and carried out its largest mass execution since 2017.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "King",
+   "name": "Abdullah II",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Jafar Hassan",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Power is centralised in the king, who appoints the government. The elected lower house has little meaningful influence on big decisions. Political scientist Sean Yom calls the system a \"liberalized autocracy\" that tolerates some dissent but represses the loudest critics. In early 2025 Jordan banned the Muslim Brotherhood. Its political wing, the Islamic Action Front, the largest opposition party, was not banned and renamed itself the Umma Party in 2026. In January 2026 the United States named the Jordanian branch of the Brotherhood a terrorist group.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Iran fired missiles at Jordan after the Israeli-US strikes on Iran on 28 February, and Jordan intercepted more attacks in April and June. A strike on Muwaffaq Salti Air Base in September damaged US jets. On 23 October gunmen killed nine people in a church in Karak, and Jordan hit militant sites in southern Syria. Syria says civilians died and closed a border crossing. Nine convicted terrorists were hanged on 20 December, including the three church attackers.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Unemployment was 16.5% in 2025. Jordan is poor in resources and short of water. It relies on natural gas for most of its energy, and its income comes from phosphates, potash, tourism, remittances and foreign aid. In July the US announced a trade agreement with Jordan and also set a 10% tariff on it. The World Bank expects growth of about 2.7% in 2026.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Modest growth continues: the World Bank forecasts 2.7% in 2026, 2.9% in 2027 and 3% in 2028, with unemployment still high.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "A new House of Representatives is due to be elected by September 2028 under rules that give party lists 41 of 138 seats, with that share meant to grow in later elections.",
+   "refs": [
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not known whether the border with Syria stays calm. Jordan and Syria set up a joint committee after the October strikes, but Syria closed a crossing and Jordan stopped armed groups at the border on 31 October.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody can know whether the regional war with Iran touches Jordan again, because its territory holds US bases and Iran has attacked them.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-09",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-09",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 138
+ },
+ "partiesNote": {
+  "text": "The king appoints the government, and the prime minister is not tied to a party. The Umma Party, formerly the Islamic Action Front, is the largest opposition party; the other parties are shown here as supporters. Independents hold 39 seats.",
+  "refs": [
+   1,
+   2,
+   3,
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Charter Party",
+   "short": "National Charter",
+   "role": "support",
+   "position": "Moderate, monarchist",
+   "seats": 21,
+   "aims": [
+    "A social market economy with public and private investment and more trade with neighbours",
+    "Fight corruption",
+    "More women's rights and cooperation between Muslims and Christians",
+    "Palestinian statehood"
+   ],
+   "refs": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Eradah Party",
+   "short": "Eradah",
+   "role": "support",
+   "position": "Centrist",
+   "seats": 19,
+   "aims": [
+    "A social market economy with free private production but state controls on fair competition and working conditions",
+    "Environmental policy; it opposed a tax change that cuts tax on petrol cars and raises it on electric cars"
+   ],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Progress Party",
+   "short": "Progress",
+   "role": "support",
+   "position": null,
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Al-Islah Party",
+   "short": "Al-Islah",
+   "role": "support",
+   "position": null,
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "National Union Movement",
+   "short": "NUM",
+   "role": "support",
+   "position": "Economically liberal",
+   "seats": 5,
+   "aims": [
+    "Private investment instead of a mixed economy",
+    "Jobs, not social programmes, to fight unemployment"
+   ],
+   "refs": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "Umma Party",
+   "short": "Umma",
+   "role": "opposition",
+   "position": "Islamist",
+   "seats": 31,
+   "aims": [
+    "Condemns violence and terrorism",
+    "Supports what it sees as the Palestinian right to self-defence, in the words of MP Dima Tahboub"
+   ],
+   "refs": [
+    3,
+    4,
+    9
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Jordan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392532973",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Politics of Jordan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390769386",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2024 Jordanian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391461788",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Umma Party (Jordan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388985506",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Jordan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391100150",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Jordanian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373006858",
+   "date": "2026-09-03"
+  },
+  {
+   "title": "House of Representatives (Jordan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "National Charter Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038404",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Eradah Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038413",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Union Movement (Jordan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038440",
+   "date": "2026-12-01"
+  }
+ ]
+}

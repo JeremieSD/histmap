@@ -1,0 +1,251 @@
+{
+ "id": "fiji",
+ "name": "Fiji",
+ "asOf": "2026-12-22",
+ "summary": "Fiji is governed by a three-party coalition under Sitiveni Rabuka. A general election and a vote on a new constitution are due on 3 February 2027, and the old ruling party FijiFirst no longer exists.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Naiqama Lalabalavu",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Sitiveni Rabuka",
+   "party": "People's Alliance"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Rabuka leads a coalition of the People's Alliance, the National Federation Party and SODELPA, which took power after the 2022 election and ended Frank Bainimarama's 16 years as prime minister. Bainimarama's party, FijiFirst, split in 2024 and was deregistered. Its former members now sit as independents and form the opposition. They founded new parties, the People First Party and One Nation. In 2026 the government moved to replace the 2013 constitution. The opposition and civil society groups say it is rushing the process, and parliament approved the referendum law on 18 December.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In February 2026 police arrested Bainimarama and a former police commissioner, Sitiveni Qiliho. They are charged with inciting a mutiny against the army commander in 2023, and both pleaded not guilty in March. In June police said over 60 parcels of cocaine had washed up on beaches in several island groups. In July Fiji and Australia signed two treaties, one on defence and one on the economy.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "In September 2026 the health minister declared a national HIV emergency, after the government confirmed that one adult in 60 lives with the virus. In November the prime minister declared a national state of disaster because of a drought linked to El Niño.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism and sugar exports are the main sources of foreign money, and many people still live from subsistence farming. The country has no oil of its own and must import all its refined fuel. The World Bank expects growth of about 2.7% in 2026 after a year of falling prices in 2025.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Voters choose a new parliament on 3 February 2027, on the same day as the vote on the new constitution. The law sets 6 February 2027 as the latest date.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing at a moderate pace: the World Bank forecasts 3.2% in 2027 and 3.3% in 2028.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether voters approve a new constitution on 3 February 2027 and what follows. The government had wanted it in force by 24 December 2026, and the opposition and civil society groups said the timetable was rushed.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody knows who will lead the next government. The old ruling party is gone and its members are split between new parties, while the coalition parties will face the voters after four years in office.",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-03",
+   "text": "General election and constitutional referendum, held on the same day",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-03",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 55
+ },
+ "partiesNote": {
+  "text": "The opposition in parliament is 26 independents, most of them from the deregistered FijiFirst. Ten of them belong to the new People First Party, which says it has no manifesto yet and will write one after hearing the public. Another FijiFirst group formed One Nation, which Bainimarama endorsed and which former Attorney-General Aiyaz Sayed-Khaiyum leads.",
+  "refs": [
+   2,
+   3,
+   6
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Alliance",
+   "short": "PA",
+   "role": "government",
+   "position": "Liberal conservative, Fijian nationalist",
+   "seats": 21,
+   "aims": [
+    "Replace the 2013 constitution with a new one, through a referendum held with the 2027 election",
+    "Change to a mixed-member proportional voting system with 40 elected and 15 list MPs"
+   ],
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "National Federation Party",
+   "short": "NFP",
+   "role": "government",
+   "position": "Social democratic, mostly Indo-Fijian voters",
+   "seats": 5,
+   "aims": [
+    "Change the new constitution's voting system, which it calls unfair, and protect the farm tenancy law (ALTA) with a special parliamentary majority",
+    "Seek visa-free travel across the Pacific and a Closer Economic Relations trade deal with Australia",
+    "Reorganise the Water Authority of Fiji to invest in water and sewerage, and move to renewable energy"
+   ],
+   "refs": [
+    2,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Social Democratic Liberal Party",
+   "short": "SODELPA",
+   "role": "government",
+   "position": "Conservative, Fijian nationalist",
+   "seats": 3,
+   "aims": [
+    "Bring back the Great Council of Chiefs, a condition of the coalition deal",
+    "Give landowners a direct benefit from minerals on their land, with mandatory prior consent and fair benefit-sharing"
+   ],
+   "refs": [
+    2,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "People First Party",
+   "short": "PFP",
+   "role": "opposition",
+   "position": null,
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "name": "One Nation",
+   "short": "One Nation",
+   "role": "outside",
+   "position": null,
+   "seats": null,
+   "aims": [],
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Fiji",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387069809",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "Parliament of Fiji",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390687317",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2027 Fijian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392835449",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Fiji",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390125703",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People First Party (Fiji)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390731781",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "People's Alliance (Fiji)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390107710",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Our focus will be 3 things: Health, Education and the Economy",
+   "url": "https://www.nfpfiji.org/post/our-focus-will-be-3-things-health-education-and-the-economy",
+   "date": "2026-12-19",
+   "publisher": "National Federation Party (Fiji)"
+  },
+  {
+   "title": "National Federation Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390670121",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Time for a Visa-Free Pacific - Opinion by Hon. Professor Biman Prasad",
+   "url": "https://www.nfpfiji.org/post/time-for-a-visa-free-pacific-opinion-by-hon-professor-biman-prasad",
+   "date": "2026-11-13",
+   "publisher": "National Federation Party (Fiji)"
+  },
+  {
+   "title": "Social Democratic Liberal Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389567051",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "SODELPA pushes for direct landowner benefits from minerals",
+   "url": "https://www.fbcnews.com.fj/news/sodelpa-pushes-for-direct-landowner-benefits-from-minerals/",
+   "date": null,
+   "publisher": "Fijian Broadcasting Corporation"
+  }
+ ]
+}

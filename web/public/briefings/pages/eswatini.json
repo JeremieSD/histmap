@@ -1,0 +1,235 @@
+{
+ "id": "eswatini",
+ "name": "Eswatini",
+ "asOf": "2026-12-22",
+ "summary": "Eswatini is an absolute monarchy: King Mswati III holds the real power, political parties are banned and parliament only advises. Economic growth is moderate, but unemployment is very high. The next election is due by October 2028.",
+ "system": "Absolute monarchy",
+ "leaders": [
+  {
+   "role": "King",
+   "name": "Mswati III",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Russell Dlamini",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "King Mswati III has reigned since 1986. He appoints the prime minister, a number of members of both houses of parliament and, with help from an advisory council, other special-interest members. Political parties are banned, so all candidates in elections run as independents, and parliament is mostly advisory. The last election was on 29 September 2023. The House of Assembly has 70 sitting members.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth has been steady, but 34.2% of people were out of work in 2025. About 75% of people work in subsistence farming on land with low productivity. The country sends about 70% of its exports to South Africa. Sugar is its largest export, and exporters of sugar and clothes have relied on trade preferences, the loss of which is a risk.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Eswatini was the only African country that recognised Taiwan as of 2022, and Taiwan's president Lai Ching-te visited on 2 May 2026. In March 2026 the government took four more deportees from the United States, after the United States paid an extra $5.1 million.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "The National AIDS Programme began to give the HIV prevention drug lenacapavir on 17 March 2026. Unemployment was 34.2% in 2025, and about 75% of people work in subsistence farming on Swazi Nation Land.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The monarchy stays in full control after the election due by October 2028. Parties stay banned, so every candidate runs as an independent, and parliament stays advisory.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays moderate: the World Bank forecasts 3.9% in 2026, 3.8% in 2027 and 3.3% in 2028.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the loss of trade preferences for textiles and sugar hits the export sector hard is undecided. It is a known risk to exports, and the damage depends on how fast the preferences end.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-10",
+   "text": "Latest date for the general election",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-10",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Assembly",
+  "seats": 70
+ },
+ "partiesNote": {
+  "text": "Political parties are banned, and all candidates run as independents. The parties below work from outside parliament, some in exile or in secret. Counts of the House of Assembly differ: in one account it has 59 elected members, 10 appointed by the king and the attorney general, and 70 members now sit.",
+  "refs": [
+   1,
+   2,
+   3,
+   6,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's United Democratic Movement",
+   "short": "PUDEMO",
+   "role": "outside",
+   "position": "Democratic socialist, banned as terrorist",
+   "seats": null,
+   "aims": [
+    "\"Total liberation\" of Eswatini, in its Ulibambe Lingashoni campaign"
+   ],
+   "refs": [
+    8
+   ]
+  },
+  {
+   "name": "Communist Party of Swaziland",
+   "short": "CPS",
+   "role": "outside",
+   "position": "Marxist-Leninist",
+   "seats": null,
+   "aims": [
+    "Give all political parties legal status and abolish the absolute monarchy",
+    "A new constitution, freedom of assembly and press, and the right of workers to unionise",
+    "Condemns Eswatini's relations with Taiwan and aims to open relations with China after taking power"
+   ],
+   "refs": [
+    6
+   ]
+  },
+  {
+   "name": "Swazi Democratic Party",
+   "short": "SWADEPA",
+   "role": "outside",
+   "position": "Social democratic",
+   "seats": null,
+   "aims": [
+    "Democratic reforms",
+    "Socio-economic policy for workers, the unemployed and the elderly"
+   ],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "Sive Siyinqaba National Movement",
+   "short": null,
+   "role": "outside",
+   "position": "Liberal conservative",
+   "seats": null,
+   "aims": [
+    "Replace the absolute monarchy with a constitutional monarchy"
+   ],
+   "refs": [
+    10
+   ]
+  },
+  {
+   "name": "African United Democratic Party",
+   "short": null,
+   "role": "outside",
+   "position": "Social liberal",
+   "seats": null,
+   "aims": [
+    "A prime minister as head of government, with the monarch as a traditional figurehead and head of state"
+   ],
+   "refs": [
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Eswatini",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544908",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "House of Assembly of Eswatini",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392128045",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2028 Swazi general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392712563",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Eswatini",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375704045",
+   "date": "2026-09-19"
+  },
+  {
+   "title": "Communist Party of Swaziland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027883",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's United Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980133",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Swazi Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391111350",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Sive Siyinqaba National Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030116",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "African United Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030125",
+   "date": "2026-12-01"
+  }
+ ]
+}

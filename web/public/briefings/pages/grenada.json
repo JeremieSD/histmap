@@ -1,0 +1,211 @@
+{
+ "id": "grenada",
+ "name": "Grenada",
+ "asOf": "2026-12-22",
+ "summary": "Prime Minister Dickon Mitchell called a snap election and won it by a landslide on 5 November 2026. His National Democratic Congress holds 14 of 15 elected seats, and the opposition has one.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Dickon Mitchell",
+   "party": "National Democratic Congress"
+  },
+  {
+   "role": "Governor-General (for King Charles III)",
+   "name": "Cécile La Grenade",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Dickon Mitchell took office in 2022, as a newcomer who had never held elected office. In October 2026 he dissolved the House of Representatives and called an election for 5 November, after an August poll gave the New National Party a slight lead and its leader, Emmalin Pierre, said she would be the first female prime minister. His party won 14 of 15 seats and the New National Party won one. Two new parties, founded by former ministers, together took about 2% of the vote and no seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is small, open and based on tourism, with nutmeg and mace as main exports. Growth reached 5.8% in 2025 and prices rose only 0.6%. The World Bank expects growth of about 3% a year until 2028. Debt is a long-term concern, and the island is exposed to hurricanes, which hurt the economy in the past.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Grenada is a member of CARICOM, the Organisation of Eastern Caribbean States and the Commonwealth. King Charles III is head of state. In April 2026 Venezuela's acting president, Delcy Rodríguez, made an official visit to the island.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Mitchell governs with a very large majority. His party holds 14 of 15 elected seats, and the next election is due in November 2031.",
+   "refs": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Moderate growth continues, as the World Bank forecasts 3.1% in 2026, 3% in 2027 and 2.9% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the New National Party recovers from its one-seat result is undecided. It has a new leader, Emmalin Pierre, and an August poll had it slightly ahead before the vote, but it lost badly in November.",
+   "refs": [
+    3,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-11",
+   "text": "Latest date for the next general election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-11",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 16
+ },
+ "partiesNote": {
+  "text": "The House has 15 elected members and a Speaker who is not elected. The Senate has 13 members, who are appointed on the advice of the government and the opposition. The next election is due by November 2031.",
+  "refs": [
+   1,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Democratic Congress",
+   "short": "NDC",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 14,
+   "aims": [
+    "Keep VAT exemptions on 20 basic items and fuel taxes at EC$3.50 per gallon, to ease the cost of living",
+    "Cut VAT by half for households that use 99 to 150 kWh of power a month",
+    "Return to full compliance with the Fiscal Resilience Act, which caps the wage bill at 13% of GDP, when conditions permit"
+   ],
+   "refs": [
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "New National Party",
+   "short": "NNP",
+   "role": "opposition",
+   "position": "Conservative",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Democratic People's Movement",
+   "short": "DPM",
+   "role": "outside",
+   "position": null,
+   "seats": 0,
+   "aims": [
+    "In its 2026 campaign: grants of $35,000 for first-time homebuyers and $50,000 for couples",
+    "More subsidies for buses and transport, and guaranteed prices for farmers",
+    "\"Citizen Councils\" to hold MPs accountable, and a plan for Grenadians abroad"
+   ],
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Grenada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392174361",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "2026 in Grenada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384069222",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "2026 Grenadian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389441170",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "People's National Party (Grenada)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040360",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic People's Movement (Grenada)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041961",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Grenada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387238384",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Representatives (Grenada)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392310003",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "New National Party (Grenada)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969190",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Democratic Congress (Grenada)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392065484",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Grenada's Government Presents EC$1.9 Billion Budget to Parliament",
+   "url": "https://caribbeantoday.com/sections/politics/grenada-s-government-presents-ec-1-9-billion-budget-to-parliament",
+   "date": "2025-12-03",
+   "publisher": "Caribbean Today"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "bhutan",
+ "name": "Bhutan",
+ "asOf": "2026-12-22",
+ "summary": "Bhutan is a small constitutional monarchy led by Prime Minister Tshering Tobgay, whose People's Democratic Party holds 31 of 47 seats. The economy is growing fast, and the next election is due by January 2029.",
+ "system": "Constitutional monarchy with a parliament",
+ "leaders": [
+  {
+   "role": "King (Druk Gyalpo)",
+   "name": "Jigme Khesar Namgyel Wangchuck",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Tshering Tobgay",
+   "party": "People's Democratic Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Bhutan has been a constitutional monarchy with elected parliaments since 2008. The King is head of state, and the Prime Minister leads the government. Tshering Tobgay and his People's Democratic Party (PDP) came back to power after the election of November 2023 and January 2024. The PDP has 31 of the 47 seats in the National Assembly, and the Bhutan Tendrel Party has the other 16. Bhutan was classed as an electoral democracy for 2024 by the V-Dem institute.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is small: about $3.9 billion in 2026. Agriculture and forestry give a living to more than half of the people, and hydropower sales to India and tourism are other parts of it. Bhutan is closely tied to India by trade and by its currency, which is fixed to the Indian rupee. Growth was 8.5% in 2025 and the World Bank forecasts 7.1% for 2026. Rough mountains make roads and other building costly, and detailed controls and unclear policies hold back foreign investment.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Natural hazards hit the country in 2026. An earthquake of magnitude 5.6 on 7 June damaged 404 households, and on 30 October a glacier lake overflowed and destroyed buildings at the Gasa Tshachu hot springs. In February Bhutan took a loan of $1.2 million from Japan for climate resilience.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Tobgay's government stays in office until the next National Assembly election, due in January 2029.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays high: the World Bank forecasts 7.1% in 2026 and 6.4% in 2027.",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-01",
+   "text": "Latest date for the next National Assembly election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-01",
+  "what": "National Assembly election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 47
+ },
+ "partiesNote": {
+  "text": "Two older parties, the Druk Phuensum Tshogpa and the Druk Nyamrup Tshogpa, lost all their seats in the 2023 election and have none now. The Bhutan Tendrel Party, founded in 2022, is the only opposition party in parliament. Counts of seats differ a little: the vote gave the PDP 30 seats and the Tendrel Party 17, but the Assembly now shows 31 and 16.",
+  "refs": [
+   3,
+   4,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Democratic Party",
+   "short": "PDP",
+   "role": "government",
+   "position": "Liberal, royalist",
+   "seats": 31,
+   "aims": [
+    "Set up an Economic Development Board chaired by the Prime Minister to attract investment (2023 manifesto)",
+    "Develop six mega hydropower projects, including Dorjilung and Sunkosh (2023 manifesto)",
+    "Review the tourism policy and the Sustainable Development Fund levy (2023 manifesto)"
+   ],
+   "refs": [
+    3,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Bhutan Tendrel Party",
+   "short": "BTP",
+   "role": "opposition",
+   "position": null,
+   "seats": 16,
+   "aims": [
+    "Remove the Sustainable Development Fund tourist fee for business, student exchange and conference visits and for Indian tourists at border towns (2023 manifesto)",
+    "Create a National Skills Policy and aim for full employment by 2029",
+    "Pass an Education Bill to reduce political interference in schools"
+   ],
+   "refs": [
+    3,
+    11,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392125173",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382824420",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "National Assembly (Bhutan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388749976",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023–24 Bhutanese National Assembly election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389297055",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Economy of Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392558311",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Druk Phuensum Tshogpa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389001125",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "People's Democratic Party (Bhutan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389001114",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The People’s Democratic Party manifesto",
+   "url": "https://thebhutanese.bt/?p=33872",
+   "date": "2023-11",
+   "publisher": "The Bhutanese"
+  },
+  {
+   "title": "Bhutan Tendrel Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389706658",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "The Bhutan Tendrel Party manifesto",
+   "url": "https://thebhutanese.bt/?p=33885",
+   "date": "2023-11",
+   "publisher": "The Bhutanese"
+  }
+ ]
+}

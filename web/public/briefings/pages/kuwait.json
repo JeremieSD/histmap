@@ -1,0 +1,236 @@
+{
+ "id": "kuwait",
+ "name": "Kuwait",
+ "asOf": "2026-12-22",
+ "summary": "Kuwait is ruled by its emir with no parliament, since the National Assembly was suspended in 2024. In 2026 Iranian drones and missiles hit its airport, refineries and power plants, and the economy is forecast to shrink.",
+ "system": "Emirate (semi-constitutional monarchy)",
+ "leaders": [
+  {
+   "role": "Emir",
+   "name": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Ahmad Al-Abdullah Al-Sabah",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The emir appoints the prime minister, who is always a royal, and the cabinet. Since 10 May 2024 the National Assembly has been suspended for a four-year constitutional review, and the emir exercises legislative power. The stated reasons are frequent inaction, corruption, vote buying and political deadlock. The cabinet was reshuffled on 1 February 2026. In October a court sentenced three people to death in a case involving spying for Iran and Hezbollah and a plot to kill officials.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "After the Israeli-US strikes on Iran on 28 February, Iran fired missiles and drones at Kuwait. They hit the international airport, two oil refineries, power and desalination plants and ministries, and killed six US soldiers at Port Shuaiba on 1 March. Attacks continued to June. On 26 November falling shrapnel from drones killed two Italian technicians; Kuwait and Italy blame Iran, which calls the claim a \"false-flag\" operation. The Gulf Cooperation Council agreed on 10 November to put its unified military command headquarters in Kuwait.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Oil made up about 89% of exports in 2019, and more than 70% of state spending goes on public salaries and subsidies. The state oil company cut output in March because of the attacks and the threat to shipping in the Strait of Hormuz. The World Bank forecasts a fall of 6.4% in 2026 and a rebound of 13.5% in 2027. In July the United States set a 12.5% tariff on Kuwait.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy shrinks in 2026 and then recovers: the World Bank forecasts a fall of 6.4% followed by growth of 13.5% in 2027 and 2.8% in 2028.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether the National Assembly returns. The suspension is set for four years from May 2024, to about May 2028, and no election date for a new assembly has been announced.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not clear whether the Iranian attacks end. They continued into June, and an attack on 26 November killed two foreign technicians, which Kuwait blames on Iran.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-05",
+   "text": "End of the four-year suspension of the National Assembly, counted from 10 May 2024",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "No parliament sits now, so no party holds seats and none has a government role. The groups below are political blocs and movements, most of which won seats in the 2024 election. Independents won 38 of the 50 elected seats then.",
+  "refs": [
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Islamic Salafi Alliance",
+   "short": "Islamic Salafi Alliance",
+   "role": "outside",
+   "position": "Islamist, Salafi",
+   "seats": null,
+   "aims": [
+    "Separation of the sexes at universities and limits on mixed sports, dancing and live music; it has already passed laws of this kind"
+   ],
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "National Islamic Alliance",
+   "short": "National Islamic Alliance",
+   "role": "outside",
+   "position": "Shia Islamist",
+   "seats": null,
+   "aims": [
+    "Promote social justice and fight corruption",
+    "An independent judiciary and an end to political corruption",
+    "Religious unity and the fight against extremism and sectarianism"
+   ],
+   "refs": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Popular Action Movement",
+   "short": "PAM",
+   "role": "outside",
+   "position": "Populist opposition",
+   "seats": null,
+   "aims": [
+    "An elected government (stated when it formed in 2013)",
+    "Legal political parties and a return to the previous voting system (stated in 2013)"
+   ],
+   "refs": [
+    9
+   ]
+  },
+  {
+   "name": "Kuwait Democratic Forum",
+   "short": "KDF",
+   "role": "outside",
+   "position": "Centre-left, secular, Arab nationalist",
+   "seats": null,
+   "aims": [
+    "Women's political rights and reform of electoral districts",
+    "Separate the offices of the Crown Prince and the Prime Minister",
+    "A national convention on economic, social and political issues"
+   ],
+   "refs": [
+    5,
+    10
+   ]
+  },
+  {
+   "name": "Justice and Peace Alliance",
+   "short": "Justice and Peace Alliance",
+   "role": "outside",
+   "position": "Moderate Shia Islamist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    11
+   ]
+  },
+  {
+   "name": "Islamic Constitutional Movement",
+   "short": "Hadas",
+   "role": "outside",
+   "position": "Islamist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    5,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kuwait",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392810328",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Kuwait",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388480973",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "National Assembly (Kuwait)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388742615",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 Kuwaiti general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392286213",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Islamic Salafi Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389005185",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Islamic Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389005178",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Islamic Alliance (Taalof)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389037205",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Popular Action Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028966",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kuwait Democratic Forum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389024498",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice and Peace Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389005189",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Islamic Constitutional Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986656",
+   "date": "2026-12-01"
+  }
+ ]
+}

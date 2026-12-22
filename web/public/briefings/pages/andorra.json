@@ -1,0 +1,275 @@
+{
+ "id": "andorra",
+ "name": "Andorra",
+ "asOf": "2026-12-22",
+ "summary": "Andorra is a small mountain state with two co-princes as heads of state. A centre-right coalition under Xavier Espot holds a majority, and a parliamentary election is due by June 2027, which Espot cannot contest again.",
+ "system": "Parliamentary co-principality",
+ "leaders": [
+  {
+   "role": "Head of government",
+   "name": "Xavier Espot Zamora",
+   "party": "Democrats for Andorra"
+  },
+  {
+   "role": "Co-prince (French president)",
+   "name": "Emmanuel Macron",
+   "party": null
+  },
+  {
+   "role": "Co-prince (Bishop of Urgell)",
+   "name": "Josep-Lluís Serrano Pentinat",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The head of state is shared by two co-princes: the president of France and the Bishop of Urgell. Andorran voters do not choose either of them. Real power sits with the head of government, Xavier Espot, who has led the country since 2019. His party, Democrats for Andorra, and its partner Committed Citizens won an absolute majority in the election of April 2023. Concord, a new party, became the main opposition. Espot cannot stand again because the office has a limit of two terms.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Tourism is the mainstay of the economy. Millions of visitors come each year for duty-free shopping and for the ski resorts in winter and the mountains in summer. Banking and insurance add a large share. Growth was 3.9% in 2025. On 1 December 2026 Andorra Airlines was declared insolvent. Andorra is not in the European Union but has a special trade relationship with it.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election takes place by 5 June 2027. Espot cannot run again, so the governing parties need a new candidate for head of government.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The future link with the European Union is undecided. Concord criticises the association agreement and wants a new approach for micro-states, Andorra Forward is eurosceptic, and Action for Andorra is pro-European. The result of the 2027 election will shape the course.",
+   "refs": [
+    3,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06-05",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-06-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "General Council",
+  "seats": 28
+ },
+ "partiesNote": {
+  "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest list of the General Council, where one independent member sits in the government group. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
+  "refs": [
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Democrats for Andorra",
+   "short": "DA",
+   "role": "government",
+   "position": "Centre-right, liberal-conservative",
+   "seats": 13,
+   "aims": [
+    "Apply to UNESCO so that Andorra becomes the first country fully declared a Biosphere Reserve",
+    "Create a National Tourism Council and study how much tourism the country can carry, to set limits to growth",
+    "Keep building affordable housing and protecting rents (programme of 2024)"
+   ],
+   "refs": [
+    1,
+    5,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Committed Citizens",
+   "short": "CC",
+   "role": "government",
+   "position": "Social liberal, centrist",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    11,
+    14
+   ]
+  },
+  {
+   "name": "Concord",
+   "short": "Concòrdia",
+   "role": "opposition",
+   "position": "Progressive, environmentalist",
+   "seats": 5,
+   "aims": [
+    "Curb foreign investment in real estate and bring housing prices under control",
+    "A new approach to the European single market for micro-states, instead of the present association agreement",
+    "Preserve natural heritage"
+   ],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Social-democratic",
+   "seats": 3,
+   "aims": [
+    "Pass a Law on the right to housing, with a reference price index for homes (2023 programme)",
+    "Reform the tax on empty homes so it works, and bring unused homes onto the rental market",
+    "Create a register of rental contracts and support a tenants' union"
+   ],
+   "refs": [
+    11,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Andorra Forward",
+   "short": "Endavant",
+   "role": "opposition",
+   "position": "Conservative, populist, eurosceptic",
+   "seats": 3,
+   "aims": [
+    "Stop the negotiations with the European Union (2023 programme)",
+    "Restore Andorra's neutrality and lift the sanctions on Russia (2023 programme)",
+    "Curb shell companies of foreign investors and put empty flats on the rental market for 10 years at a government-set price (2023 programme)"
+   ],
+   "refs": [
+    8,
+    11,
+    17
+   ]
+  },
+  {
+   "name": "Action for Andorra",
+   "short": "Acció",
+   "role": "opposition",
+   "position": "Social liberal",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392754327",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2023 Andorran parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376980807",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "2027 Andorran parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388896566",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "2026 in Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390044281",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Economy of Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391500599",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Andorra Forward",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035311",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Concord (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035262",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Action for Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "General Council (Andorra)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836876",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democrats for Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011130",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Programa (Demòcrates per Andorra)",
+   "url": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
+   "date": "2024-01",
+   "publisher": "Demòcrates per Andorra"
+  },
+  {
+   "title": "Committed Citizens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033006",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Party (Andorra)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969008",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Programa EG2023 (PS SDP+)",
+   "url": "https://www.psa.ad/recursos/programa-eg2023.pdf/@@download/file/Programa%20EG2023.pdf",
+   "date": "2023",
+   "publisher": "Partit Socialdemòcrata (PS)"
+  },
+  {
+   "title": "Programa electoral Andorra Endavant (política exterior, habitatge, economia)",
+   "url": "https://www.programaelectoralandorraendavant.info/",
+   "date": "2023-03",
+   "publisher": "Andorra Endavant"
+  }
+ ]
+}

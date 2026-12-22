@@ -1,0 +1,309 @@
+{
+ "id": "germany",
+ "name": "Germany",
+ "asOf": "2026-12-22",
+ "summary": "Germany is governed by a coalition of the conservative CDU/CSU and the Social Democrats under Chancellor Friedrich Merz. Growth is weak, the AfD won two eastern state elections in 2026, and a new president is elected in January 2027.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Chancellor",
+   "name": "Friedrich Merz",
+   "party": "CDU"
+  },
+  {
+   "role": "President",
+   "name": "Frank-Walter Steinmeier",
+   "party": "SPD"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Friedrich Merz has been chancellor since May 2025, with a coalition of the CDU/CSU and the SPD that holds 328 of the 630 seats in the Bundestag. The AfD is the largest opposition party. In 2026 it won 43.8% of the vote in the Saxony-Anhalt state election and became the largest party in Mecklenburg-Vorpommern. The Greens won the Baden-Württemberg election in March, and the Left became the largest party in Berlin in September. On 8 December the AfD's Ulrich Siegmund became Minister-President of Saxony-Anhalt, the first far-right state leader since World War II. On 18 December the Bundesrat voted to set up a study group on the legal grounds for banning the AfD.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Germany is the largest economy in Europe, and exports make up about half of its output. Growth was 0% in 2024 and 0.3% in 2025, and the OECD forecasts 1.0% in 2026. Unemployment is low at 3.7%. Even so, high living costs caused protests across the country, and riots broke out in Frankfurt on 31 October. Lufthansa pilots held a 48-hour strike in March over pensions.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Several violent attacks marked 2026: a car drove into a crowd in Leipzig in May, killing two people, and an attack near a Pride parade in Berlin in July killed one person. In September students held school strikes across the country against the government's plans to bring back conscription. In October SPD co-leader Bärbel Bas resigned.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Germany is building up its forces: the Bundeswehr reached 186,700 soldiers in July, the most in 13 years. Merz said in July that the United States had agreed to sell Tomahawk missiles to Germany. After an attempted drone attack on a Ukrainian aircraft at Leipzig/Halle airport in August, which Germany blames on Russia, it closed the Russian consulate in Berlin. In August it approved a large overhaul of its intelligence agencies to counter Russian hybrid warfare. It signed a defence cooperation agreement with Poland in June.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A new president is elected by the Federal Convention on 30 January 2027. Frank-Walter Steinmeier has served two terms and cannot stand again.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy grows only slowly: the OECD forecasts growth of 1.0% in 2026 and 2027 and 1.1% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The debate on banning the AfD continues. The Bundesrat has only set up a study group on the legal grounds; no ban has been decided.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The government goes ahead with its plan to reintroduce conscription, against the protest of students.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How the other parties deal with the AfD is undecided. It now runs a state government, and in November the BSW said it no longer rules out voting with an AfD government.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-30",
+   "text": "Election of the federal president by the Federal Convention",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2029-03",
+   "text": "Latest date for the next Bundestag election (25 March)",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-01-30",
+  "what": "Presidential election by the Federal Convention",
+  "by": false
+ },
+ "chamber": {
+  "name": "Bundestag",
+  "seats": 630
+ },
+ "partiesNote": {
+  "text": "The CDU and the CSU, which runs only in Bavaria, sit as one group in the Bundestag; their seats are listed apart. The Sahra Wagenknecht Alliance (BSW) missed the 5% threshold in 2025 by a narrow margin and has no seats. The Free Democratic Party (FDP) also lost all its seats.",
+  "refs": [
+   2,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Christian Democratic Union",
+   "short": "CDU",
+   "role": "government",
+   "position": "Centre-right, conservative",
+   "seats": 164,
+   "aims": [
+    "Stricter control of immigration, with language courses to integrate immigrants and dual citizenship only in exceptional cases",
+    "Stronger punishments for crime and a role for the Bundeswehr in domestic anti-terror operations",
+    "Job creation and business growth"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Christian Social Union in Bavaria",
+   "short": "CSU",
+   "role": "government",
+   "position": "Conservative, regional (Bavaria)",
+   "seats": 44,
+   "aims": [
+    "Support small and medium enterprises and oppose tax increases on them",
+    "Limits on immigration and a German \"Leitkultur\" (leading culture)",
+    "A socially more conservative line than the CDU, including opposition to liberalising abortion",
+    "Defend the rights and cultural independence of Bavaria"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Social Democratic Party of Germany",
+   "short": "SPD",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 120,
+   "aims": [
+    "Rules to limit losses for banks and people",
+    "A common European economic and financial policy for sustainable growth"
+   ],
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Alternative for Germany",
+   "short": "AfD",
+   "role": "opposition",
+   "position": "Right-wing populist, national conservative",
+   "seats": 150,
+   "aims": [
+    "End what it calls mass immigration, take in few skilled immigrants, and deport foreign-born criminals",
+    "Restore conscription for able-bodied men from age 18",
+    "Scrap the Renewable Energy Act and oppose the energy transition",
+    "Return powers from Brussels to Germany and leave the common European asylum policy"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Alliance 90/The Greens",
+   "short": "Greens",
+   "role": "opposition",
+   "position": "Centre-left, green",
+   "seats": 85,
+   "aims": [
+    "Progressive taxation and rent regulation",
+    "Legalise and regulate cannabis",
+    "Keep the retirement age at 67, with options for partial retirement",
+    "A stronger common EU foreign policy towards Russia and China"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Die Linke",
+   "short": "Linke",
+   "role": "opposition",
+   "position": "Democratic socialist",
+   "seats": 64,
+   "aims": [
+    "More public spending on investment, education, research and infrastructure",
+    "Higher taxes on large corporations, higher inheritance tax and a new net worth tax",
+    "Heavier state regulation of financial markets",
+    "More development aid and debt cancellation for developing countries"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Germany",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392255932",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Bundestag",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392389526",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Social Democratic Party of Germany",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392100104",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Economy of Germany",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392703017",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 German presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392828168",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next German federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392463890",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2025 German federal election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391905900",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "CDU/CSU",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388997826",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democratic Union of Germany",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392531732",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Christian Social Union in Bavaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388965230",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Alternative for Germany",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392679019",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Alliance 90/The Greens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392525416",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Die Linke",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392100884",
+   "date": "2026-12-17"
+  }
+ ]
+}

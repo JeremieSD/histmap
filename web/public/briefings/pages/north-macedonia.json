@@ -1,0 +1,361 @@
+{
+ "id": "north-macedonia",
+ "name": "North Macedonia",
+ "asOf": "2026-12-22",
+ "summary": "North Macedonia has been governed since 2024 by a coalition led by the conservative VMRO-DPMNE under Prime Minister Hristijan Mickoski, with 74 of 120 seats. The main divide in politics runs between Macedonian and Albanian parties. Slow EU integration and corruption were the main issues in the 2024 campaign.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Gordana Siljanovska-Davkova",
+   "party": "VMRO-DPMNE"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Hristijan Mickoski",
+   "party": "VMRO-DPMNE"
+  },
+  {
+   "role": "Chairman of the Assembly",
+   "name": "Afrim Gashi",
+   "party": "VLEN Coalition"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "In May 2024 the conservative alliance Your Macedonia, led by VMRO-DPMNE, won 58 of 120 seats, and its candidate Gordana Siljanovska-Davkova won the presidency on the same day. The Social Democratic Union, which ruled before, lost 28 seats. Hristijan Mickoski formed a government with the Albanian coalition VLEN and the party For Our Macedonia, and it holds 74 seats. In July 2026 the Democratic Party of Turks of Macedonia joined the Your Macedonia alliance. The main political divide is between parties of the Macedonian majority and those of the Albanian minority. International observers found the 2024 votes competitive but marred by nationalist rhetoric.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "North Macedonia has a developing economy that is open to trade. It depends on imports for almost all its energy and modern infrastructure. Growth was 3.8% in 2025. Unemployment was 12.3% and inflation 4.1%. The country has attracted foreign manufacturing firms, especially from the car industry.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 26 January 2026 truck drivers blocked border crossings nationwide to protest at the EU's Entry/Exit System. On 17 November 2026 the National Security Agency said it had stopped an assassination plot linked to the Iranian regime. The target was a person in neighbouring Greece. The slow pace of EU integration was one of the main issues of the 2024 campaign.",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth continues at about 3%. The World Bank forecasts 2.9% in 2026 and 3% in 2027 and 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Mickoski government has a clear majority of 74 seats, so the next elections follow the legal schedule: parliament by May 2028 and the president by April 2029.",
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the move towards EU membership speeds up is undecided. Its slow pace and corruption were the main issues in the 2024 campaign.",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "date": "2029-04",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly",
+  "seats": 120
+ },
+ "partiesNote": {
+  "text": "Parties run in alliances. The seats shown for VMRO-DPMNE, the Social Democratic Union and the Democratic Union for Integration are those of their alliances: Your Macedonia, For a European Future and European Front. Many parties of the Albanian minority sit in VLEN, the European Front and elsewhere.",
+  "refs": [
+   2,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "VMRO-DPMNE",
+   "short": "VMRO",
+   "role": "government",
+   "position": "Centre-right to right-wing, conservative",
+   "seats": 58,
+   "aims": [
+    "Cut the flat income tax from 10% to 8% (2024 pledge)",
+    "Introduce a profit tax of up to 5% on multinational companies that consolidate profits in the country",
+    "Hold to account people who committed crimes and corruption, as its leader pledged in 2024"
+   ],
+   "refs": [
+    2,
+    3,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "VLEN Coalition",
+   "short": "VLEN",
+   "role": "government",
+   "position": "Albanian minority parties",
+   "seats": 11,
+   "aims": [
+    "Real equality of Albanians in every institution, and full implementation of the Ohrid Agreement",
+    "Quality education in the Albanian language and a digital, efficient public administration",
+    "Fight corruption and support entrepreneurs, family businesses and young people"
+   ],
+   "refs": [
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "For Our Macedonia",
+   "short": "ZNAM",
+   "role": "government",
+   "position": "Social democratic, left-wing populist",
+   "seats": 5,
+   "aims": [
+    "Unite citizens and return the country to the foundations of its statehood, says its leader",
+    "Abolish the Criminal Code adopted under the “European flag”, its leader's first step"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Social Democratic Union of Macedonia",
+   "short": "SDSM",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 18,
+   "aims": [
+    "Cut VAT on fuel from 18% to 5%, scrap VAT on basic foods and halve road tolls",
+    "Guarantee pension rises that track inflation and a wage that allows a dignified living"
+   ],
+   "refs": [
+    2,
+    11,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "name": "Democratic Union for Integration",
+   "short": "EF",
+   "role": "opposition",
+   "position": "Albanian minority interests, pro-European",
+   "seats": 11,
+   "aims": [
+    "Vet all politicians, judges and prosecutors, with international monitoring",
+    "Check the property of public office holders over the past 33 years and investigate privatisation",
+    "Introduce a single national electoral district with a 5% threshold and open lists"
+   ],
+   "refs": [
+    2,
+    12,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "name": "The Left",
+   "short": "LEVICA",
+   "role": "opposition",
+   "position": "Far-left, nationalist, Eurosceptic",
+   "seats": 6,
+   "aims": [
+    "Oppose NATO, which it calls a threat to world peace",
+    "Oppose the Ohrid Framework Agreement and wider use of Albanian in the courts"
+   ],
+   "refs": [
+    2,
+    24
+   ]
+  },
+  {
+   "name": "Alliance for Albanians",
+   "short": "ASh",
+   "role": "opposition",
+   "position": "Albanian minority rights, conservative",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    25
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "North Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392224247",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Assembly of North Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392327417",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2024 North Macedonian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372667460",
+   "date": "2026-09-01"
+  },
+  {
+   "title": "2024 North Macedonian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384086791",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "Democratic Party of Turks of Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981043",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of North Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378400095",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in North Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386255572",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Your Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392263999",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "For a European Future",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392264160",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "European Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389778853",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "VMRO-DPMNE",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389397941",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Mickoski presents VMRO-DPMNE's economic program at Economic Chamber, Azeski says business won't be fooled by political elites",
+   "url": "https://mia.mk/en/story/mickoski-presents-vmrodpmnes-economic-program-at-economic-chamber-azeski-says-business-wont-be-fooled-by-political-elites",
+   "date": "2024-03-27",
+   "publisher": "MIA"
+  },
+  {
+   "title": "VLEN Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392265098",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "VLEN shpalos pikat e platformës politike",
+   "url": "https://telegrafi.com/vlen-shpalos-pikat-e-platformes-politike/",
+   "date": "2026-05-10",
+   "publisher": "Telegrafi"
+  },
+  {
+   "title": "For Our Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036687",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Union of Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969725",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Filipche: While some see Macedonia as a prize, as a territory to rule, we see it as our home",
+   "url": "https://mia.mk/story/filipche-while-some-see-macedonia-as-a-prize-as-a-territory-to-rule-we-see-it-as-our-home",
+   "date": "2026-01-24",
+   "publisher": "MIA"
+  },
+  {
+   "title": "Filipche: SDSM to propose set of laws aimed at reducing fuel and food prices",
+   "url": "https://mia.mk/story/filipche-sdsm-to-propose-set-of-laws-aimed-at-reducing-fuel-and-food-prices",
+   "date": "2026-03-17",
+   "publisher": "MIA"
+  },
+  {
+   "title": "Democratic Union for Integration",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390779561",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Ali Ahmeti called on VLEN to withdraw from the Mickoski government",
+   "url": "https://bgnes.com/politics/ali-ahmeti-called-on-vlen-to-withdraw-from-the-mickoski-government",
+   "date": "2024-10-04",
+   "publisher": "BGNES"
+  },
+  {
+   "title": "Ahmeti: DUI agrees on single electoral district with threshold, EU and US to be consulted about caretaker gov't",
+   "url": "https://mia.mk/story/ahmeti-dui-agrees-on-single-electoral-district-with-threshold-eu-and-us-to-be-consulted-about-caretaker-govt",
+   "date": "2026-01-14",
+   "publisher": "MIA"
+  },
+  {
+   "title": "The Left (North Macedonia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390391112",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Alliance for Albanians",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391178966",
+   "date": "2026-12-12"
+  }
+ ]
+}

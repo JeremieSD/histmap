@@ -1,0 +1,298 @@
+{
+ "id": "luxembourg",
+ "name": "Luxembourg",
+ "asOf": "2026-12-22",
+ "summary": "Luxembourg is a rich financial centre governed since 2023 by a coalition of the Christian Social People's Party and the Democratic Party under Prime Minister Luc Frieden. The next election is due by October 2028, and growth is modest.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Grand Duke",
+   "name": "Guillaume V",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Luc Frieden",
+   "party": "Christian Social People's Party"
+  },
+  {
+   "role": "Deputy Prime Minister",
+   "name": "Xavier Bettel",
+   "party": "Democratic Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Luc Frieden's Christian Social People's Party (CSV) and the Democratic Party (DP), whose former leader Xavier Bettel is deputy prime minister, have governed together since November 2023. They hold 35 of the 60 seats in the Chamber of Deputies. The Socialists, the Alternative Democratic Reform Party, the Greens, the Pirates and The Left are in opposition. The Socialists went into opposition in 2023 for the first time since 1999. The Grand Duke is head of state; sovereignty rests with the nation.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Luxembourg has one of the highest incomes per person in the world, about $147,000 in 2025. Finance drives it: it is the world's second-largest investment fund centre and a leading centre for private banking and reinsurance in Europe. Growth was 1.4% in 2025, and the OECD expects 1.0% in 2026. Unemployment was 6.3% in 2025, which is high for a country where it has traditionally been low.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "A drone sighting closed Luxembourg Airport on 18 September 2026. On 2 November a cyberattack on supermarket refrigeration systems in seven European countries, Luxembourg among them, caused losses from spoiled food.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A general election takes place on or before 8 October 2028. The CSV and DP government can stay in place until then.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the OECD forecasts 1.0% in 2026, 1.2% in 2027 and 1.3% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Drone and cyber incidents occur again, as they did in September and November 2026.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-10-08",
+   "text": "Latest date for the general election",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-10-08",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 60
+ },
+ "partiesNote": {
+  "text": "The seats are those of the parties in the Chamber now. They differ a little from the result of the 2023 election, when the Socialists won 11 seats and the Pirates won 3.",
+  "refs": [
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Christian Social People's Party",
+   "short": "CSV",
+   "role": "government",
+   "position": "Centre-right, Christian democratic",
+   "seats": 21,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Democratic Party",
+   "short": "DP",
+   "role": "government",
+   "position": "Centre to centre-right, liberal",
+   "seats": 14,
+   "aims": [
+    "Private property rights, free trade and the free market",
+    "Civil liberties and the rights of minority groups",
+    "Renewable energy, without opposing nuclear power in principle",
+    "European integration, membership of NATO and a strong role for the United Nations"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Luxembourg Socialist Workers' Party",
+   "short": "LSAP",
+   "role": "opposition",
+   "position": "Centre-left, social democratic",
+   "seats": 12,
+   "aims": [
+    "Replace the government's tax reform with a single tax scale: tax-free up to 28,845 euros a year, then progressive up to 48% above 500,000 euros",
+    "Introduce a child tax credit of 1,200 euros a year per child and a 6,000 euro credit for single-parent households",
+    "Give tax credits to under-30s (up to 2,400 euros) and to people who care for relatives at home (up to 3,600 euros)"
+   ],
+   "refs": [
+    3,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Alternative Democratic Reform Party",
+   "short": "ADR",
+   "role": "opposition",
+   "position": "National conservative",
+   "seats": 5,
+   "aims": [
+    "Economic liberalism, and less waste in the public sector",
+    "Referendums on important issues",
+    "Opposition to euthanasia and assisted suicide",
+    "Criticism of the EU for its democratic deficit and lack of transparency"
+   ],
+   "refs": [
+    3,
+    13
+   ]
+  },
+  {
+   "name": "The Greens",
+   "short": "Greens",
+   "role": "opposition",
+   "position": "Green",
+   "seats": 4,
+   "aims": [
+    "Sustainable development and an ecological tax reform",
+    "Renewable energy and energy efficiency",
+    "More political and social participation of migrants"
+   ],
+   "refs": [
+    3,
+    14
+   ]
+  },
+  {
+   "name": "Pirate Party Luxembourg",
+   "short": "Pirates",
+   "role": "opposition",
+   "position": null,
+   "seats": 2,
+   "aims": [
+    "Data protection, privacy and more transparency of government",
+    "An in-depth overhaul of copyright and patent law, and no censorship",
+    "Grassroots democracy"
+   ],
+   "refs": [
+    3,
+    15
+   ]
+  },
+  {
+   "name": "The Left",
+   "short": "Left",
+   "role": "opposition",
+   "position": "Left-wing to radical left, democratic socialist",
+   "seats": 2,
+   "aims": [
+    "Turn Luxembourg from a constitutional monarchy into a republic"
+   ],
+   "refs": [
+    3,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391975841",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385421190",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Chamber of Deputies (Luxembourg)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392053825",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2023 Luxembourg general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380998104",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Luxembourg general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380533998",
+   "date": "2026-10-16"
+  },
+  {
+   "title": "Christian Social People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969750",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party (Luxembourg)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390119749",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Luxembourg Socialist Workers' Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969950",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jo zur Individualiséierung, nee zu Geschenker fir déi Räichst! (LSAP counter-proposal on tax reform)",
+   "url": "https://lsap.lu/steierreform-propose/",
+   "date": "2026-10-26",
+   "publisher": "LSAP (Luxembourg Socialist Workers' Party)"
+  },
+  {
+   "title": "Alternative Democratic Reform Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392647425",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "The Greens (Luxembourg)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390529936",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Pirate Party Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008233",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Left (Luxembourg)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391970015",
+   "date": "2026-12-17"
+  }
+ ]
+}

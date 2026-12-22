@@ -1,0 +1,284 @@
+{
+ "id": "el-salvador",
+ "name": "El Salvador",
+ "asOf": "2026-12-22",
+ "summary": "President Nayib Bukele and his party Nuevas Ideas hold almost all power in El Salvador. He seeks a third term on 28 February 2027, after a constitutional change that removed term limits and moved the election forward.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Nayib Bukele",
+   "party": "Nuevas Ideas"
+  },
+  {
+   "role": "Vice President",
+   "name": "Félix Ulloa",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Nuevas Ideas won 54 of 60 seats in 2024, and its allies hold three more, so the opposition has three seats. Bukele won re-election in 2024 with 84.65% of the vote, a run that critics called unconstitutional. In July 2025 the Assembly voted to end presidential term limits, extend terms to six years and move the presidential election from 2029 to 2027. Journalists and the V-Dem index describe democratic backsliding under Bukele. In 2026 the Assembly also approved life imprisonment for murder, rape and terrorism, and gave expatriates six seats.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy uses the US dollar and relies on services, exports and money sent home by Salvadorans abroad. Growth has stayed in the low single digits for almost two decades. It reached 3.9% in 2025, and prices rose only 0.3%. The share of people under the poverty line fell from 37.8% in 2015 to 22.5% in 2026. In July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in supply chains.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Since 2022 Bukele has run a nationwide crackdown on gangs, with over 84,200 arrests by 2025, and has opened a prison with room for 40,000 inmates. The crackdown has been accused of human rights violations. Bukele keeps approval ratings in the 80s and 90s. In February 2026 the navy seized 6.6 tonnes of cocaine, the largest seizure in the country's history.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 21 October 2026 El Salvador launched a military intervention in Haiti after gangs abducted four Salvadoran citizens. In March 2026 it signed an agreement with the United States on cooperation to open a nuclear power plant. In 2025 the Assembly voted to leave the Central American Parliament, which it called an inefficient waste.",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Bukele wins re-election on 28 February 2027. He won 84.65% in 2024 and his party holds 54 of 60 seats. The other candidates come from parties that hold at most two seats each.",
+   "refs": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Nuevas Ideas keeps a near-total hold on the Assembly. Elections for all 60 seats take place together with the presidential vote, and six seats now go to voters abroad.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 3%, as the World Bank forecasts 3.2% in 2026, 3% in 2027 and 3.1% in 2028.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "How the intervention in Haiti ends is undecided. It began in October 2026 after gangs took four Salvadorans, and its aim and length are not public.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-02-28",
+   "text": "Presidential, legislative and municipal elections on the same day",
+   "refs": [
+    4,
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-02-28",
+  "what": "Presidential and legislative elections",
+  "by": false
+ },
+ "chamber": {
+  "name": "Legislative Assembly",
+  "seats": 60
+ },
+ "partiesNote": {
+  "text": "Nuevas Ideas has near-total control of the Assembly. For the 2027 vote, 11 parties may take part and several have named a presidential candidate. Vamos says it will not take part, because it views the election as unconstitutional.",
+  "refs": [
+   6,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Nuevas Ideas",
+   "short": "NI",
+   "role": "government",
+   "position": "Populist, conservative",
+   "seats": 54,
+   "aims": [
+    "Fight corruption, clientelism and cronyism, under the phrase \"money is enough when nobody steals\"",
+    "Unite Central America again",
+    "Re-elect Bukele in 2027"
+   ],
+   "refs": [
+    6,
+    10
+   ]
+  },
+  {
+   "name": "National Coalition Party",
+   "short": "PCN",
+   "role": "support",
+   "position": "Nationalist, conservative",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Christian Democratic Party",
+   "short": "PDC",
+   "role": "support",
+   "position": "Christian democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "Nationalist Republican Alliance",
+   "short": "ARENA",
+   "role": "opposition",
+   "position": "Right-wing, conservative",
+   "seats": 2,
+   "aims": [
+    "Defend the democratic and representative system, the social market economy and nationalism"
+   ],
+   "refs": [
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Vamos",
+   "short": null,
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 1,
+   "aims": [
+    "Stay out of the 2027 presidential election, which it views as unconstitutional"
+   ],
+   "refs": [
+    6,
+    9,
+    14
+   ]
+  },
+  {
+   "name": "Farabundo Martí National Liberation Front",
+   "short": "FMLN",
+   "role": "outside",
+   "position": "Left-wing",
+   "seats": 0,
+   "aims": [
+    "Win the presidency with its candidate Rafael Aguirre",
+    "Take part in the new overseas constituency, with candidates ready"
+   ],
+   "refs": [
+    1,
+    4,
+    6,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392024974",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385470307",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Politics of El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369435634",
+   "date": "2026-08-14"
+  },
+  {
+   "title": "2027 Salvadoran legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734713",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2024 Salvadoran presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381066125",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "2027 Salvadoran presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392734745",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390626666",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Legislative Assembly of El Salvador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388744994",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Nuevas Ideas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389777976",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "National Coalition Party (El Salvador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388982048",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democratic Party (El Salvador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388983727",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nationalist Republican Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388971615",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Vamos (El Salvador)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031230",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "2024 Salvadoran legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372666471",
+   "date": "2026-09-01"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "niger",
+ "name": "Niger",
+ "asOf": "2026-12-22",
+ "summary": "Niger is ruled by a military junta under Abdourahamane Tiani, which took power in a coup in July 2023 and dissolved the political parties. Jihadist attacks continue, and the junta looks to Russia instead of France and the West.",
+ "system": "Military junta",
+ "leaders": [
+  {
+   "role": "President and head of the junta (CNSP)",
+   "name": "Abdourahamane Tiani",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Ali Lamine Zeine",
+   "party": null
+  },
+  {
+   "role": "Vice President of the CNSP",
+   "name": "Salifou Modi",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The National Council for the Safeguard of the Homeland (CNSP) overthrew President Mohamed Bazoum in July 2023, and Abdourahamane Tiani now leads the government. The constitution is dissolved and no parliament works. The authorities suspended parties after the coup and dissolved them in March 2025. In 2026 the junta suspended nine French media outlets in May, saying they threatened public order, and in August it put down a coup attempt in Niamey that included attacks on the presidential palace and the state broadcaster. In September Tiani replaced the army chief of staff.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "An Islamist insurgency continues, with many attacks in the Tillabéri region. JNIM militants seized an army position in Makalondi in February, killing at least 36 soldiers, and killed 67 people in an ambush on a military camp at Garbougna in May. Fighters of Islamic State's Sahel Province attacked the airport at Niamey in January, and JNIM militants attacked it in June. In November at least 13 soldiers died in an attack on a National Guard post in Sanam. Village attacks have also killed dozens of people.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Niger is a low-income country that lives from subsistence farming, livestock and exports of uranium and other raw materials. In March 2026 the junta cancelled gold mining concessions held by three companies and refused to extend the licence of a British energy firm, citing breaches of contract. In September a US government agency approved a loan facility of up to 414 million US dollars for the Dasa uranium project of the Canadian company Global Atomic. The World Bank expects growth of 6.7% in 2026.",
+   "refs": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Under Tiani, Niger has moved away from France and towards Russia. It left the Economic Community of West African States (ECOWAS) and joined the Alliance of Sahel States as a founding member. In April 2026 Russian Africa Corps forces freed two employees of a Russian geology company, held by JNIM since 2024. In June, Niger announced its departure from the International Criminal Court, which it accused of selective justice. A crisis between Niger and Benin is ongoing.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The junta stays in power and keeps close ties with Russia. No date has been set for a return to civilian rule or for an election.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Jihadist attacks on soldiers and villages continue: they came in most months of 2026.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing fast, with World Bank forecasts of 6.7% in 2026, 6.4% in 2027 and 6.1% in 2028. Uranium remains a main export, and a US agency approved a loan facility for a uranium project in September.",
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The stability of the junta is not certain. It depends on whether the army stays united after the coup attempt of August 2026 and the heavy losses to jihadist attacks.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "There is no working parliament. After the coup of July 2023 the authorities suspended political parties, and on 26 March 2025 several former parties, among them MODEN/FA-Lumana, the Rally for Democracy and Progress and the Democratic Movement for the Emergence of Niger, were dissolved. The PNDS of the deposed president Bazoum is described as banned. The junta is the only ruling body.",
+  "refs": [
+   5,
+   8,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Council for the Safeguard of the Homeland",
+   "short": "CNSP",
+   "role": "government",
+   "position": "Military junta",
+   "seats": null,
+   "aims": [
+    "Distance Niger from France and seek closer relations with Russia",
+    "Stay outside ECOWAS and work within the Alliance of Sahel States"
+   ],
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Niger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392724243",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Niger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390961178",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Politics of Niger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378168743",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "National Council for the Safeguard of the Homeland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384680302",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Nigerien Party for Democracy and Socialism",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986220",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Economy of Niger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392787719",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Nigerien Democratic Movement for an African Federation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021077",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Rally for Democracy and Progress (Niger)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986214",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Movement for the Emergence of Niger",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390189286",
+   "date": "2026-12-08"
+  }
+ ]
+}

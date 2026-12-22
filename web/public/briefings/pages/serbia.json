@@ -1,0 +1,313 @@
+{
+ "id": "serbia",
+ "name": "Serbia",
+ "asOf": "2026-12-22",
+ "summary": "Serbia's long-ruling Serbian Progressive Party lost the October 2026 election to the Student List, a list born from the protest movement. A caretaker government is in office, and an early presidential election is due on 27 December.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Acting President",
+   "name": "Aleksandar Čupić",
+   "party": "Student List"
+  },
+  {
+   "role": "Prime Minister (caretaker)",
+   "name": "Đuro Macut",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Serbian Progressive Party (SNS) governed from 2012 until 2026. Student-led anti-corruption protests began after the Novi Sad station canopy collapse in November 2024. President Aleksandar Vučić called an early election, resigned in September to lead the SNS list, and lost on 25 October. The Student List won 140 of 250 seats and 53.69% of the vote. Vučić conceded. Aleksandar Čupić of the Student List became speaker and acting president on 19 November. Prime Minister Đuro Macut stays in office as caretaker until a new government is sworn in. Freedom House says the SNS eroded political rights and press freedom, and the V-Dem Institute has called Serbia an electoral autocracy since 2014.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Serbia is an upper-middle-income country with a large services sector. Foreign-owned factories drive industry, above all car assembly and car parts, and exports reached $37.3 billion in 2025. Imports are larger than exports. Belgrade produces about 42% of national income. Unemployment is above 7%, and the 2026 IRI poll lists corruption, polarisation and the cost of living as the main concerns. The new majority promises to reduce fixed-term jobs and medicine prices.",
+   "refs": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Large protests have shaped the country since 2024. Those of March 2025 in Belgrade were the largest in its history, with an estimated 325,000 people. After the election, officials and businesspeople linked to the SNS were arrested, and there were resignations at the public broadcasters. On 12 December explosions at the Prva Iskra explosives plant in Barič killed 14 people and injured more than 2,000. In September thousands attended the funeral of Ratko Mladić, who was convicted of genocide, in Belgrade.",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Student List programme opposes sanctions on Russia, wants cooperation with Russia to continue and proposes bilateral agreements with individual EU states. Its leaders say a new government would stop arms exports to conflict zones. Serbian arms exports to Israel grew about 42-fold since 2023, according to BIRN. In September, Vučić opened a drone assembly plant of the Israeli firm Elbit Systems; the Student List programme does not say what will happen to it.",
+   "refs": [
+    2,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "An early presidential election takes place on 27 December. The SNS does not take part, and the Serbian Radical Party also calls for a boycott. Three candidates are on the ballot, including Radomir Saičić, who is backed by the student movement.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The Student List forms the next government. It holds an absolute majority of 140 seats, so it does not need coalition partners. Macut's caretaker government serves until then.",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Serbia's course towards Russia, the EU and Israel is undecided. The Student List says it will cooperate with Russia and make deals with single EU states, but its programme does not address the Elbit drone plant.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-27",
+   "text": "Presidential election",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "2030-10",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    9,
+    10
+   ]
+  }
+ ],
+ "next": {
+  "date": "2026-12-27",
+  "what": "Presidential election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 250
+ },
+ "partiesNote": {
+  "text": "No new government had been sworn in by 22 December, so the caretaker cabinet of Đuro Macut still serves. The Student List holds an absolute majority and is marked as government because it is set to form the next one. The list led by the SNS won 103 seats. The SNS itself holds 86 of them, and smaller allied parties and independents hold the rest.",
+  "refs": [
+   1,
+   4,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Student List",
+   "short": "SL",
+   "role": "government",
+   "position": "Reformist, anti-corruption",
+   "seats": 140,
+   "aims": [
+    "Fight corruption and organised crime, and end party-based public employment",
+    "Cut the maximum length of fixed-term jobs from 24 to 12 months",
+    "State control and a sharp cut in medicine prices",
+    "Oppose sanctions on Russia and stop arms exports to areas of war"
+   ],
+   "refs": [
+    1,
+    7,
+    10
+   ]
+  },
+  {
+   "name": "Serbian Progressive Party",
+   "short": "SNS",
+   "role": "opposition",
+   "position": "Populist, nationalist",
+   "seats": 86,
+   "aims": [
+    "Market-economy reforms, privatisation and lower public spending",
+    "In its 2012 campaign: lower subsidies and fewer MPs, ministries and agencies"
+   ],
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Serbian Radical Party",
+   "short": "SRS",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 4,
+   "aims": [
+    "Create a Greater Serbia",
+    "Oppose European integration and keep closer ties with Russia"
+   ],
+   "refs": [
+    10,
+    12
+   ]
+  },
+  {
+   "name": "PUPS – Solidarity and Justice",
+   "short": "PUPS",
+   "role": "opposition",
+   "position": "Pensioners' interests, socially conservative",
+   "seats": 3,
+   "aims": [
+    "Defend the interests of pensioners",
+    "Socially conservative views"
+   ],
+   "refs": [
+    10,
+    13
+   ]
+  },
+  {
+   "name": "Alliance of Vojvodina Hungarians",
+   "short": "VMSZ",
+   "role": "opposition",
+   "position": "Regional, Hungarian minority",
+   "seats": 2,
+   "aims": [
+    "Represent the Hungarian minority",
+    "Serbian membership of the EU and NATO"
+   ],
+   "refs": [
+    10,
+    14
+   ]
+  },
+  {
+   "name": "Serbian Party Oathkeepers",
+   "short": "SSZ",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 1,
+   "aims": [
+    "Suspend Serbia's accession to the EU and join BRICS",
+    "Oppose NATO and recognition of Kosovo, and seek closer ties with Russia and China",
+    "Change the immigration system"
+   ],
+   "refs": [
+    10,
+    15
+   ]
+  },
+  {
+   "name": "Workers' Party",
+   "short": "RP",
+   "role": "opposition",
+   "position": "Workers' rights, Eurosceptic",
+   "seats": 1,
+   "aims": [
+    "Wider rights for workers, pensioners, farmers and students",
+    "A new Labour Law with a 35-hour working week",
+    "Keep ties with Russia and China, and oppose recognition of Kosovo"
+   ],
+   "refs": [
+    10,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392730197",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391813846",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Politics of Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390778829",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "2026 Serbian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390431200",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "2026 Serbian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745814",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390965077",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Student List",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392333998",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Serbia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392711325",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Serbian Progressive Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392692249",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Serbian Radical Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389741871",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "PUPS – Solidarity and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392543516",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Alliance of Vojvodina Hungarians",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389291351",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Serbian Party Oathkeepers",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390772046",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Workers' Party (Serbia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391522754",
+   "date": "2026-12-14"
+  }
+ ]
+}

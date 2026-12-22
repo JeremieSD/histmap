@@ -1,0 +1,192 @@
+{
+ "id": "zimbabwe",
+ "name": "Zimbabwe",
+ "asOf": "2026-12-22",
+ "summary": "Zimbabwe changed its constitution in 2026. Terms now last seven years, and Parliament will choose future presidents. President Emmerson Mnangagwa stays in office until 2030, and critics call the change a \"constitutional coup\".",
+ "system": "Republic with a dominant party; parliament elects the president",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Emmerson Mnangagwa",
+   "party": "ZANU–PF"
+  },
+  {
+   "role": "First Vice-President",
+   "name": "Constantino Chiwenga",
+   "party": "ZANU–PF"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "ZANU–PF has ruled since independence in 1980 and holds 194 of 280 seats in the National Assembly. In June 2026 Parliament passed a constitutional amendment, and Mnangagwa signed it on 7 July. It lengthens the terms of the president and Parliament from five to seven years, ends direct election of the president, and lets Parliament choose the president in a joint sitting. Mnangagwa could not run for a third term, but transitional rules let him stay until 2030, and the election due in 2028 moves to 2030. Critics call the change a \"constitutional coup\"; supporters say it brings stability. ZANU–PF is divided between supporters of Mnangagwa and supporters of Vice-President Chiwenga, and this has shaped the debate on succession and term extensions.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Zimbabwe has faced a long crisis with high inflation and an unstable currency, and it plans to phase out the US dollar by 2030. In 2025 over a third of the people lacked enough food. Gold and other minerals and farm goods drive exports. In February 2026 the government stopped the export of raw minerals and lithium concentrate. A nationwide blackout followed a technical fault on the grid in July. The World Bank expects growth to slow after 8.3% in 2025.",
+   "refs": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Deadly transport accidents were frequent in 2026. At least 94 people died on 11 August when an over-capacity ferry capsized on Lake Kariba, and at least 27 died near Chivhu on 28 August when a minibus hit a truck. In February health workers began to give a long-acting HIV prevention drug to over 46,000 people at high risk, and in March the government freed 4,305 prisoners in an amnesty.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Mnangagwa stays president until 2030. The first indirect election of a president by a joint sitting of Parliament follows the general election, which must be held by 5 August 2030.",
+   "refs": [
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows: the World Bank forecasts 4.6% in 2026 and 4.2% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who succeeds Mnangagwa is undecided. ZANU–PF is divided between his supporters and those of Vice-President Chiwenga, and Parliament, where ZANU–PF has a large majority, will now choose the president.",
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-08-05",
+   "text": "Latest date for the general election; Parliament then chooses the president in a joint sitting",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-08-05",
+  "what": "General election; Parliament then chooses the president",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 280
+ },
+ "partiesNote": {
+  "text": "Reports of the opposition's seats differ slightly (85 or 86 for the CCC); one seat is vacant. Observers said the 2023 election was not free and fair. ZANU–PF has won every election since independence.",
+  "refs": [
+   2,
+   7,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "ZANU–PF",
+   "short": "ZANU–PF",
+   "role": "government",
+   "position": "African nationalist, populist",
+   "seats": 194,
+   "aims": [
+    "Stability for national development under Vision 2030, as supporters of the 2026 amendment say",
+    "More production and foreign investment: President Mnangagwa said in 2018 that all foreign investments will be safe"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Citizens Coalition for Change",
+   "short": "CCC",
+   "role": "opposition",
+   "position": "Social democratic, liberal democratic",
+   "seats": 85,
+   "aims": [
+    "Support the \"spirit and intent\" of the 2026 constitutional amendment on terms and elections (the party's parliamentary caucus, February 2026)",
+    "Form a Government of National Consensus with participation from across society to carry out the transition"
+   ],
+   "refs": [
+    2,
+    9,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392651144",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Assembly of Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392667120",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2030 Zimbabwean parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371694817",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "2030 Zimbabwean presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374088319",
+   "date": "2026-09-09"
+  },
+  {
+   "title": "Economy of Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391010435",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391440342",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "2023 Zimbabwean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377367219",
+   "date": "2026-09-29"
+  },
+  {
+   "title": "Citizens Coalition for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392316751",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "ZANU–PF",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391318476",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Zimbabwe: CCC Backs Controversial Constitutional Overhaul",
+   "url": "https://allafrica.com/stories/202602130027.html",
+   "date": "2026-02-13",
+   "publisher": "allAfrica"
+  }
+ ]
+}

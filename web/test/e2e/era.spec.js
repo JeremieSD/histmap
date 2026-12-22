@@ -1134,6 +1134,18 @@ test('missing provinces.json: no province names, no message, no errors', async (
   expect(errors).toEqual([]);
 });
 
+test('a click on a country name of the today map opens its page in the Countries tab', async ({ page }) => {
+  await open(page, '#lat=40&lon=-3.5&z=5&y=2000,2024');
+  await expect.poll(() => era(page)).toBe('today');
+  await expect.poll(() => page.evaluate(() => window.histmap.map.queryRenderedFeatures({ layers: ['country-names'] })
+    .map((f) => f.properties.name))).toContain('Kingdom of Spain');
+  const at = await topPoint(page, 'country-names', { name: 'Kingdom of Spain' });
+  const box = await page.locator('#map canvas').first().boundingBox();
+  await page.mouse.click(box.x + at.x, box.y + at.y);
+  await expect(page).toHaveURL(/countries\.html#spain$/);
+  await expect(page.locator('main h1')).toContainText('Spain');
+});
+
 test('hover on a country name gives the local and the English name; a marker under the pointer wins', async ({ page }) => {
   await open(page, '#lat=40&lon=-3.5&z=5&y=2000,2024');
   await expect.poll(() => era(page)).toBe('today');
@@ -1142,7 +1154,7 @@ test('hover on a country name gives the local and the English name; a marker und
   const country = await topPoint(page, 'country-names', { name: 'Kingdom of Spain' });
   expect(country).not.toBeNull();
   await hoverAt(page, country);
-  await expect(page.locator('#hover')).toHaveText('Espana (Spain)');
+  await expect(page.locator('#hover')).toHaveText('Espana (Spain) · situation and parties');
 
   // A marker: its own hover text, also where a map name lies under it (around Paris, where the sample
   // has markers on names also with the smaller markers of the quiet look).

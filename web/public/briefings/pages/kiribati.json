@@ -1,0 +1,197 @@
+{
+ "id": "kiribati",
+ "name": "Kiribati",
+ "asOf": "2026-12-22",
+ "summary": "Kiribati is led by President Taneti Maamau, whose party holds 33 of 45 seats. The post of vice-president has been vacant since 15 November 2026. The country depends on fishing fees and foreign aid, and faces El Niño weather.",
+ "system": "Presidential republic with a parliament",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Taneti Maamau",
+   "party": "Tobwaan Kiribati Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Maamau's Tobwaan Kiribati Party won 33 of 45 seats in the August 2024 election and used this majority to block opposition candidates from the presidential ballot. The opposition leader, Tessie Lambourne, said Kiribati was now a one-party state. Maamau won the October 2024 vote with about 55%, against a candidate who was also from his own party. Vice-President Teuea Toatu left the post on 15 November 2026, and by December the post was vacant.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Kiribati has few natural resources and spreads over about 5,000 km of ocean, so it relies on fishing licence fees from foreign fleets, aid and money sent home by workers abroad, mainly seafarers. Most manufactured goods and many foods are imported. The World Bank expects growth of 3.1% in 2026 after 5.3% in 2025, and inflation was 6.5% in 2025.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In January 2026 New Zealand renewed its aid to Kiribati. Australia, New Zealand and Japan provide most of the country's aid. In November the government ordered everyone on Canton Island to move to the main island, Tarawa, because of infrastructure upgrades and strong El Niño weather.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due by August 2028 and the next presidential election in October 2028. The ruling party holds a very large majority.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth slows, with forecasts of 3.1% in 2026, 2.4% in 2027 and 2.2% in 2028. The government keeps relying on foreign fishing fees and aid.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided who becomes vice-president, and whether Maamau fills the post soon. Teuea Toatu left it on 15 November 2026.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-08",
+   "text": "Parliamentary election, latest date",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2028-10",
+   "text": "Presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-08",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Assembly",
+  "seats": 45
+ },
+ "partiesNote": {
+  "text": "Party organisation is loose. Opposition groups often form around single issues. The House has 44 elected members and one delegate of the Banaban people of Rabi Island in Fiji. Four members are independents.",
+  "refs": [
+   1,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "Tobwaan Kiribati Party",
+   "short": "TKP",
+   "role": "government",
+   "position": null,
+   "seats": 33,
+   "aims": [
+    "Bring the Reserve Fund (RERF) to 2 billion dollars by 2027",
+    "Double the Island Councils' Trust Fund by 2027",
+    "Give cheap-interest loans for house building through the Housing Corporation and Development Bank",
+    "Add MPs for fast-growing outer islands and amend the constitution to recognise I-Kiribati custom"
+   ],
+   "refs": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Boutokaan Kiribati Moa Party",
+   "short": "BKM",
+   "role": "opposition",
+   "position": "Progressive, feminist, pro-Taiwan",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    8,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kiribati",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392711915",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Kiribati",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388011269",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "2024 Kiribati parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372687473",
+   "date": "2026-09-01"
+  },
+  {
+   "title": "2024 Kiribati presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377775601",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Economy of Kiribati",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376643561",
+   "date": "2026-09-25"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "House of Assembly (Kiribati)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747371",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Tobwaan Kiribati Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389022919",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Maurin Kiribati Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979547",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kiribati presidential candidates release manifestos",
+   "url": "https://www.rnz.co.nz/international/pacific-news/530382/kiribati-presidential-candidates-release-manifestos",
+   "date": "2024-10-10",
+   "publisher": "RNZ"
+  },
+  {
+   "title": "Boutokaan Kiribati Moa Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029650",
+   "date": "2026-12-01"
+  }
+ ]
+}

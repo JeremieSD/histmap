@@ -1,0 +1,218 @@
+{
+ "id": "liechtenstein",
+ "name": "Liechtenstein",
+ "asOf": "2026-12-22",
+ "summary": "Liechtenstein is a small principality where the prince keeps wide powers and a coalition of the two big parties governs under Prime Minister Brigitte Haas. In August 2026 the princely house changed the succession law so that women can become prince.",
+ "system": "Constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prince",
+   "name": "Hans-Adam II",
+   "party": null
+  },
+  {
+   "role": "Regent",
+   "name": "Alois",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Brigitte Haas",
+   "party": "Patriotic Union"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Patriotic Union (VU) and the Progressive Citizens' Party (FBP) govern together, with 17 of the 25 seats in the Landtag. Brigitte Haas, the first woman to be prime minister, has led the government since April 2025. Hereditary Prince Alois acts as regent for his father, Prince Hans-Adam II. The prince can veto laws, dismiss the government and rule by emergency decree, powers that voters confirmed in referendums in 2003 and 2012. The Council of Europe's Venice Commission said that several provisions did not meet European democratic standards, while Freedom House says that rights and freedoms are generally well protected. On 15 August 2026 the House of Liechtenstein changed the succession law: women can become prince, starting with the heirs of Alois.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Liechtenstein is a rich, highly industrial country with a financial services sector. Output per person was about $220,000 in 2024. It has a customs union with Switzerland and uses the Swiss franc. It belongs to the European Economic Area and the Schengen Area but not to the EU. It imports more than 85% of its energy. Hilti, a maker of power tools, is the largest employer.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next Landtag election is held by February 2029. The VU and FBP, which have 17 of 25 seats, are able to govern until then.",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The new succession law lets women become prince, beginning with the heirs of Hereditary Prince Alois.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Citizens use popular initiatives again to change laws against the wish of parliament. The Democrats for Liechtenstein won votes this way in 2022 and 2024.",
+   "refs": [
+    1,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-02",
+   "text": "Landtag election, latest expected date",
+   "refs": [
+    3,
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-02",
+  "what": "Landtag election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Landtag",
+  "seats": 25
+ },
+ "partiesNote": {
+  "text": "A party needs at least 8% of the national vote to win seats. Voters can propose and adopt laws by popular initiative and referendum without the Landtag, and the prince has a veto over laws.",
+  "refs": [
+   1
+  ]
+ },
+ "parties": [
+  {
+   "name": "Patriotic Union",
+   "short": "VU",
+   "role": "government",
+   "position": "Liberal conservative",
+   "seats": 10,
+   "aims": [
+    "A modern liberal market economy with a balanced budget",
+    "A constitutional monarchy with greater democratic governance"
+   ],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Progressive Citizens' Party",
+   "short": "FBP",
+   "role": "government",
+   "position": "Conservative",
+   "seats": 7,
+   "aims": [
+    "Policies based on Christian values such as solidarity, respect and justice",
+    "An economically liberal course within a social market economy",
+    "A dual form of government in which both the monarchy and the people are sovereign"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Democrats for Liechtenstein",
+   "short": "DpL",
+   "role": "opposition",
+   "position": null,
+   "seats": 6,
+   "aims": [
+    "Exempt pensioners from the annual health insurance deductible, a popular initiative that voters accepted in 2022",
+    "Privatise Radio Liechtenstein, which voters accepted in 2024",
+    "Change how the prime minister and government are chosen, a 2023 initiative that voters rejected"
+   ],
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Free List",
+   "short": "FL",
+   "role": "opposition",
+   "position": "Centre-left to left-wing",
+   "seats": 2,
+   "aims": [
+    "A representative monarchy with limits on the veto powers of the monarch",
+    "Sexual equality, social justice and environmental protection",
+    "Good public transport and the integration of foreigners",
+    "Secularism, with a critical view of the link between the state and the Catholic Church"
+   ],
+   "refs": [
+    3,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392728473",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373881285",
+   "date": "2026-09-08"
+  },
+  {
+   "title": "Landtag of Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388889968",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "2025 Liechtenstein general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389910180",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Economy of Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391835335",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democrats for Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030893",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Patriotic Union (Liechtenstein)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970029",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Progressive Citizens' Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970024",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Free List (Liechtenstein)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392566116",
+   "date": "2026-12-20"
+  }
+ ]
+}

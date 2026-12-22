@@ -1,0 +1,206 @@
+{
+ "id": "ghana",
+ "name": "Ghana",
+ "asOf": "2026-12-22",
+ "summary": "Ghana is a two-party democracy. President John Mahama's party holds a large majority since the December 2024 election. The economy is growing, and in May 2026 the country left its IMF programme. Parliament passed an anti-LGBTQ bill in December.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "John Dramani Mahama",
+   "party": "National Democratic Congress"
+  },
+  {
+   "role": "Vice President",
+   "name": "Jane Naana Opoku-Agyemang",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Mahama, a former president, won the election of December 2024 in the first round, and his National Democratic Congress (NDC) won a landslide in parliament: 185 of 276 seats now, against 87 for the New Patriotic Party (NPP). Jane Naana Opoku-Agyemang is the first woman elected vice president. In May 2026 parliament approved a bill that criminalises the promotion, funding and sponsorship of LGBTQ activities and requires people to report prohibited acts, and on 15 December it passed the bill by consensus. Former finance minister Ken Ofori-Atta, wanted on corruption charges, was detained in the United States in January.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth has come from services, a recovery in farming and strong gold exports, and Ghana is Africa's leading gold producer. Gold helped the cedi to rise and the current account to move into surplus in 2025. After a debt crisis in the early 2020s, Ghana left the IMF credit programme on 15 May 2026. Inflation was 14.2% in 2025. A nationwide power cut hit the country on 29 July after a grid fault.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In March the United Nations General Assembly adopted a resolution led by Ghana that calls the Atlantic slave trade the gravest crime against humanity. China lifted tariffs on imports from Ghana until 2028. Ghana left a health deal with the United States over data privacy in May. In June, advocacy groups filed a complaint against ECOWAS on behalf of 27 people deported from the United States under its third-country deportation programme.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next presidential and parliamentary elections take place in December 2028. The NDC has a large majority until then.",
+   "refs": [
+    2,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 5%: the World Bank forecasts 4.8% in 2026 and 4.9% in 2027, after 6% in 2025.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The anti-LGBTQ bill passed parliament on 15 December. Whether and when it takes effect is undecided, and depends on the president's decision and on any reaction from courts or foreign partners.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-12-07",
+   "text": "Presidential and parliamentary elections",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-12-07",
+  "what": "Presidential and parliamentary elections",
+  "by": false
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 276
+ },
+ "partiesNote": {
+  "text": "Two parties dominate parliament. Four members sit as independents.",
+  "refs": [
+   2,
+   3
+  ]
+ },
+ "parties": [
+  {
+   "name": "National Democratic Congress",
+   "short": "NDC",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 185,
+   "aims": [
+    "Run factories, farms and services around the clock under the 24-hour economy policy, to create jobs and exports",
+    "Spend GH¢30 billion in 2026 on the Big Push programme to build roads and bridges",
+    "Reform energy supply with gas-to-power, renewables and rural electrification"
+   ],
+   "refs": [
+    2,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "New Patriotic Party",
+   "short": "NPP",
+   "role": "opposition",
+   "position": "Centre-right, liberal conservative",
+   "seats": 87,
+   "aims": [
+    "Repeal the GH₵1 per litre levy on fuel, and review all taxes and levies in fuel prices",
+    "Open a parliamentary inquiry into major drug trafficking cases linked to Ghana, after the Speaker blocked it",
+    "Order an independent audit of the evacuation of Ghanaians from South Africa and publish its invoices and contracts"
+   ],
+   "refs": [
+    2,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Ghana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391851799",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Parliament of Ghana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392389408",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2024 Ghanaian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377738933",
+   "date": "2026-09-30"
+  },
+  {
+   "title": "Economy of Ghana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389444785",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Democratic Congress (Ghana)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979206",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mahama outlines 8-pillar framework for 24-Hour Economy",
+   "url": "https://www.myjoyonline.com/mahama-outlines-8-pillar-framework-for-24-hour-economy/",
+   "date": "2025-07-02",
+   "publisher": "MyJoyOnline"
+  },
+  {
+   "title": "Gov't unveils Gh¢302.5bn 2026 budget, prioritising Big Push infrastructure and energy reforms",
+   "url": "https://www.myjoyonline.com/govt-unveils-gh%C2%A2302-5bn-2026-budget-prioritising-big-push-infrastructure-and-energy-reforms/",
+   "date": "2025-11-13",
+   "publisher": "MyJoyOnline"
+  },
+  {
+   "title": "New Patriotic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969125",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Scrap GH₵1 levy on fuel now – Minority tells govt",
+   "url": "https://citinewsroom.com/2026/03/scrap-gh%e2%82%b51-levy-on-fuel-now-minority-tells-govt/",
+   "date": "2026-03-18",
+   "publisher": "Citinewsroom"
+  },
+  {
+   "title": "Minority Leader Afenyo-Markin outlines key national issues, calls for stronger parliamentary oversight",
+   "url": "https://news.newpatrioticparty.org/post/minority-leader-afenyo-markin-outlines-key-national-issues-calls-for-stronger-parliamentary-oversight",
+   "date": "2026-11-03",
+   "publisher": "NPP News (New Patriotic Party)"
+  },
+  {
+   "title": "NPP stages 'Yɛgye Yɛ Sika' demonstration, demands accountability and transparency",
+   "url": "https://news.newpatrioticparty.org/post/npp-stages-y%c9%9bgye-y%c9%9b-sika-demonstration-demands-accountability-and-transparency",
+   "date": "2026-11-03",
+   "publisher": "NPP News (New Patriotic Party)"
+  }
+ ]
+}

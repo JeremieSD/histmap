@@ -1,0 +1,267 @@
+{
+ "id": "gambia",
+ "name": "The Gambia",
+ "asOf": "2026-12-22",
+ "summary": "President Adama Barrow won a third term on 5 December 2026 with 39.3% of the vote. Power cuts, unemployment and living costs dominated the campaign, and a parliamentary election follows in April 2027.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Adama Barrow",
+   "party": "National People's Party"
+  },
+  {
+   "role": "Vice-President",
+   "name": "Muhammad B. S. Jallow",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Adama Barrow of the National People's Party (NPP) was re-elected on 5 December 2026 for a third term. He had 39.25% of the vote, and the main challenger, Ousainou Darboe of the United Democratic Party (UDP), had about 34.5%. Barrow governs with a three-party coalition of the NPP, the National Reconciliation Party and the APRC, which holds 29 of 58 seats; the opposition also holds 29. Lawmakers rejected draft constitutions that would have set term limits for the president. Recommendations of the truth commission on abuses under former president Yahya Jammeh were still not enforced at the election.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The country depends on farming: about 75% of people live from crops and livestock, and it has few natural resources. It also depends on foreign aid. Unemployment, the cost of living and poor power supply were the main subjects of the campaign. The World Bank expects growth of about 5% a year, but GDP per person is only about 1,000 US dollars.",
+   "refs": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Power cuts that began in June 2026 led to protests in Banjul on 7 September. Three days later the police chief said that every protest or public gathering needs an approved permit. Migration by sea is also a problem: in January 2026 a boat with over 200 people capsized, and at least seven died.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Voters elect a new National Assembly on 10 April 2027. Barrow's coalition holds half of the seats now, so the result decides how easily he can govern in his third term.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays at about 5%: the World Bank forecasts 5.3% in 2026 and 5.2% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the National Assembly will act on constitutional reform with presidential term limits, and on the truth commission's recommendations about the Jammeh years. Lawmakers rejected earlier drafts, and the UDP leader had promised to apply the recommendations within five years.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04-10",
+   "text": "Parliamentary election for the 58-seat National Assembly",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2031-12",
+   "text": "Next presidential election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-04-10",
+  "what": "Parliamentary election",
+  "by": false
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 58
+ },
+ "partiesNote": {
+  "text": "The National Assembly has 53 elected members and 5 members appointed by the president. Twelve elected members are independents, who form no party and are counted in the opposition. The APRC is the party of former president Yahya Jammeh but now backs Barrow.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "National People's Party",
+   "short": "NPP",
+   "role": "government",
+   "position": "Centre-right, socially conservative",
+   "seats": 22,
+   "aims": [
+    "Make all government procurement digital by 2029, and run an Anti-Corruption Commission that finishes major investigations within 90 days",
+    "Triple renewable-energy generation by 2031",
+    "Cut the student-teacher ratio from 45 to 30 pupils per teacher and put a computer lab in every lower-secondary school by 2029"
+   ],
+   "refs": [
+    2,
+    4,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "National Reconciliation Party",
+   "short": "NRP",
+   "role": "government",
+   "position": "Social conservative, secular",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Alliance for Patriotic Reorientation and Construction",
+   "short": "APRC",
+   "role": "government",
+   "position": "Social conservative",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    9,
+    13
+   ]
+  },
+  {
+   "name": "United Democratic Party",
+   "short": "UDP",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 15,
+   "aims": [
+    "Serve one five-year term as president, with a 20% pay cut, and cut the budget of the Office of the President",
+    "Bring back the draft 2020 constitution for adoption",
+    "Carry out the truth commission's recommendations on the Jammeh years within five years, as its leader Ousainou Darboe pledged in the 2026 campaign",
+    "Reduce the debt-to-GDP ratio by 2031 and make electricity reliable and affordable"
+   ],
+   "refs": [
+    2,
+    4,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "People's Democratic Organisation for Independence and Socialism",
+   "short": "PDOIS",
+   "role": "opposition",
+   "position": "Left-wing, democratic socialist",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392212624",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Assembly of the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746182",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2022 Gambian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391298127",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2026 Gambian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390590480",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Economy of the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385627186",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Gambian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1352867769",
+   "date": "2026-05-06"
+  },
+  {
+   "title": "Alliance for Patriotic Reorientation and Construction",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979147",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National People's Party (The Gambia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392699465",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Manifesto 2027–2031",
+   "url": "https://npp.gm/manifesto",
+   "date": "2026",
+   "publisher": "National People's Party (The Gambia)"
+  },
+  {
+   "title": "National Reconciliation Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979150",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "The Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392543045",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "United Democratic Party (The Gambia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390697937",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "UDP Manifesto 2026: One Term, One Vision, One Mission, National Renewal",
+   "url": "https://udp.gm/wp-content/uploads/2026/10/UDP-Manifesto-Online-2026.pdf",
+   "date": "2026-10",
+   "publisher": "United Democratic Party (The Gambia)"
+  },
+  {
+   "title": "People's Democratic Organisation for Independence and Socialism",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979155",
+   "date": "2026-12-01"
+  }
+ ]
+}

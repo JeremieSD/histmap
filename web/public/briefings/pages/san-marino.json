@@ -1,0 +1,333 @@
+{
+ "id": "san-marino",
+ "name": "San Marino",
+ "asOf": "2026-12-22",
+ "summary": "San Marino is a tiny republic led by two Captains Regent, who change every six months, and a government of four parties with 44 of 60 seats. The next election is due by June 2029.",
+ "system": "Parliamentary republic with two heads of state (Captains Regent)",
+ "leaders": [
+  {
+   "role": "Captain Regent",
+   "name": "Gerardo Giovagnoli",
+   "party": "Party of Socialists and Democrats"
+  },
+  {
+   "role": "Captain Regent",
+   "name": "William Casali",
+   "party": "Sammarinese Christian Democratic Party"
+  },
+  {
+   "role": "Secretary for Foreign and Political Affairs",
+   "name": "Luca Beccari",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Two Captains Regent act as heads of state, and the Grand and General Council elects them every six months from opposing parties. Giovagnoli and Casali took office on 1 October 2026. There is no formal prime minister. The Secretary for Foreign and Political Affairs, Luca Beccari, is in many ways equal to one. A coalition of the Christian Democrats, Libera and the Socialist Party, the Party of Socialists and Democrats, and Reformist Alliance holds 44 of the 60 seats in the council. The opposition holds 16.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "San Marino is a developed economy that uses the euro by agreement with the EU, though it is not a member. Banking, tourism and manufacturing, such as ceramics, are the main sectors, and manufacturing and finance together make up more than half of output. It imports staple goods mainly from Italy. Inflation was 2.3% in 2025.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "San Marino signed an association agreement with the European Union on 19 October 2026, and its parliament ratified it in November by 46 votes to none. The agreement opens the EU single market to San Marino without membership. San Marino has long-standing conventions with Italy, which limit some economic activities. Pope Leo made a pastoral visit on 22 August 2026. On 25 September San Marino became the 76th signatory to the Artemis Accords.",
+   "refs": [
+    1,
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "possible",
+   "text": "The association agreement with the EU starts to apply provisionally in 2027, according to the rating agency DBRS. San Marino must then adapt its rules to the single market.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Two new Captains Regent take office on 1 April 2027, as the council elects the heads of state every six months and the investiture is on 1 April and 1 October.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election is due in June 2029, five years after the vote of 9 June 2024.",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-04-01",
+   "text": "Investiture of the next two Captains Regent",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2029-06",
+   "text": "Latest date for the next general election",
+   "refs": [
+    3,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-06",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Grand and General Council",
+  "seats": 60
+ },
+ "partiesNote": {
+  "text": "Libera San Marino and the Socialist Party ran on a shared list in 2024 and sit together with 10 seats. The Christian Democrats and the Reformist Alliance ran together as Democracy and Freedom. The Socialists and Democrats ran on a joint ticket with Libera and the Socialist Party.",
+  "refs": [
+   3,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Sammarinese Christian Democratic Party",
+   "short": "PDCS",
+   "role": "government",
+   "position": "Christian democratic",
+   "seats": 22,
+   "aims": [
+    "Introduce a value-added tax (VAT) suited to San Marino's economy",
+    "Design, fund and build a new publicly owned State Hospital",
+    "Reform residence permits and add housing support for first-time buyers and young couples"
+   ],
+   "refs": [
+    3,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Libera San Marino",
+   "short": "Libera-PS",
+   "role": "government",
+   "position": "Democratic socialist",
+   "seats": 10,
+   "aims": [
+    "Cut the cost of public debt and turn foreign debt into domestic debt, with borrowing only for investment",
+    "Approve the territorial strategic plan to improve historic centres and the right to housing",
+    "Keep banking and finance policy in line with EU single-market rules"
+   ],
+   "refs": [
+    3,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Party of Socialists and Democrats",
+   "short": "PSD",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 8,
+   "aims": [
+    "Use the EU association agreement for a development plan: attract investment and skills, and invest in training and research",
+    "Make housing more affordable and expand childcare to keep young people and raise births"
+   ],
+   "refs": [
+    3,
+    6,
+    15
+   ]
+  },
+  {
+   "name": "Reformist Alliance",
+   "short": "AR",
+   "role": "government",
+   "position": null,
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "Future Republic",
+   "short": "RF",
+   "role": "opposition",
+   "position": "Centrist, liberal",
+   "seats": 8,
+   "aims": [
+    "Build public housing complexes to ease the housing emergency",
+    "Cut public debt gradually and support small and medium firms",
+    "Allow a tax deduction for veterinary costs up to 500 euros"
+   ],
+   "refs": [
+    3,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "Domani Motus Liberi",
+   "short": "DML",
+   "role": "opposition",
+   "position": "Conservative, Christian-liberal",
+   "seats": 5,
+   "aims": [
+    "Replace the fragmented system of business incentives with one that has clear, measurable goals",
+    "Give the Castle committees more decision-making and financial autonomy",
+    "Update the yacht register rules to attract the luxury boat trade"
+   ],
+   "refs": [
+    3,
+    18,
+    19
+   ]
+  },
+  {
+   "name": "RETE Movement",
+   "short": "RETE",
+   "role": "opposition",
+   "position": "Left, social democratic",
+   "seats": 3,
+   "aims": [
+    "Support for LGBTQ rights"
+   ],
+   "refs": [
+    3,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390994130",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2026 in San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387032717",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "Great and General Council",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392523220",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392019921",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Dalla ratifica dell'Accordo UE a un nuovo progetto di Paese",
+   "url": "https://www.psd.sm/comunicato/108/",
+   "date": null,
+   "publisher": "Party of Socialists and Democrats (PSD)"
+  },
+  {
+   "title": "Due anni e mezzo di governo: risultati concreti, ora certificati anche dall’estero",
+   "url": "https://libera.sm/due-anni-e-mezzo-di-governo-risultati-concreti-ora-certificati-anche-dallestero/",
+   "date": "2026-12-17",
+   "publisher": "Libera San Marino"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 San Marino general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392523106",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Socialist Party (San Marino)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392522894",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Sammarinese Christian Democratic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389594455",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Programma di governo XXXI legislatura (government programme of the 2024 coalition)",
+   "url": "https://pdcs.sm/wp-content/uploads/2024/08/20240709_PROGRAMMA-DI-GOVERNO-XXXI-LEGISLATURA.pdf",
+   "date": "2024-07-09",
+   "publisher": "Partito Democratico Cristiano Sammarinese"
+  },
+  {
+   "title": "Libera San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031930",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Assemblea programmatica 2026",
+   "url": "https://libera.sm/assemblea-programmatica-2026/",
+   "date": "2026-03-28",
+   "publisher": "Libera San Marino"
+  },
+  {
+   "title": "Party of Socialists and Democrats",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392522822",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Future Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389025961",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Conferenza stampa di Repubblica Futura (budget amendments)",
+   "url": "https://www.repubblicafutura.sm/2026/12/15/conferenza-stampa-di-repubblica-futura-2/",
+   "date": "2026-12-15",
+   "publisher": "Repubblica Futura"
+  },
+  {
+   "title": "Domani Motus Liberi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389031923",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Il nostro programma per le Elezioni Politiche 2024",
+   "url": "https://domanimotusliberi.org/wp-content/uploads/2024/07/PROGRAMMA-DI-GOVERNO-DML.pdf",
+   "date": "2024-07",
+   "publisher": "Domani Motus Liberi"
+  },
+  {
+   "title": "RETE Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392272278",
+   "date": "2026-12-18"
+  }
+ ]
+}

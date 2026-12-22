@@ -1,0 +1,375 @@
+{
+ "id": "poland",
+ "name": "Poland",
+ "asOf": "2026-12-22",
+ "summary": "Poland is split between a pro-European government under Donald Tusk and a nationalist president, Karol Nawrocki, who blocks laws with his veto. The opposition on the right is divided, and a parliamentary election is due by 11 November 2027. The economy grows fast.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Karol Nawrocki",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Donald Tusk",
+   "party": "Civic Coalition"
+  },
+  {
+   "role": "Marshal of the Sejm",
+   "name": "Włodzimierz Czarzasty",
+   "party": "The Left"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Donald Tusk leads a coalition of five groups with 237 of 460 seats in the Sejm. President Karol Nawrocki won in 2025 with the support of Law and Justice (PiS) and has used his veto against the government. The coalition does not have the 276 votes needed to override it. On 12 March 2026 he vetoed the EU defence loan scheme SAFE, worth nearly 44 billion euros, citing sovereignty. The right is in turmoil. Former prime minister Mateusz Morawiecki and his allies split from PiS in July and formed Development Plus. Part of the government's own Poland 2050 split off in 2026 as Centre.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Poland is one of the fastest growing economies in the EU. Growth was 3.8% in 2025 and unemployment was 3%. Inflation was 3.8%. Services make up most of the economy, and Germany is the main trading partner. Poland keeps its own currency, the złoty, and has not adopted the euro.",
+   "refs": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Russian military activity reaches Polish ground. A suspected Russian cruise missile landed near Lublin on 30 July, and suspected Russian missiles and drones crashed in three places on 20 November. On 23 September a fire at a state-owned Starlink satellite station was blamed on Russian sabotage. On 7 November a gunman killed six people in the main square of Kraków.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Poland and Germany signed a defence cooperation agreement on 17 June 2026. On 19 June Nawrocki took the Order of the White Eagle from Ukrainian president Volodymyr Zelenskyy, after Zelenskyy honoured a unit named after the Ukrainian Insurgent Army, which Nawrocki's statement links to a genocide of Poles. In March Poland said it would withdraw its troops from Iraq. In September it put sanctions on products from Israeli settlements in the West Bank.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election is held by 11 November 2027, and the economy keeps growing fast. The OECD forecasts growth of 3.5% in 2026 and 2.8% in 2027.",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Tusk's coalition parties run on one joint list in 2027, to win more seats. Media reported in late 2026 that Tusk is trying to build it, perhaps without the New Left.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is undecided which right-wing group leads the opposition. PiS under Przemysław Czarnek, Morawiecki's Development Plus and the Confederation are competing, and PiS has said it will not form a coalition with the Civic Coalition.",
+   "refs": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-11-11",
+   "text": "Latest date for the parliamentary election to the Sejm and Senate",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "date": "2030-05",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-11-11",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Sejm",
+  "seats": 460
+ },
+ "partiesNote": {
+  "text": "Seats are those of the parliamentary groups in the Sejm, such as the Civic Coalition group (154) and the Polish Coalition group around the Polish People's Party (32). Counts for Law and Justice differ (147 or 141 seats), because members left to join Development Plus. Four non-aligned deputies back the government.",
+  "refs": [
+   2,
+   5,
+   10,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Civic Coalition",
+   "short": "KO",
+   "role": "government",
+   "position": "Centre, liberal conservative",
+   "seats": 154,
+   "aims": [
+    "Membership of the EU and NATO, and close cooperation with Germany and France",
+    "Cut taxes and simplify the tax system",
+    "Legal partnerships for same-sex couples"
+   ],
+   "refs": [
+    2,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Polish People's Party",
+   "short": "PSL",
+   "role": "government",
+   "position": "Conservative, Christian democratic",
+   "seats": 32,
+   "aims": [
+    "Oppose same-sex marriage and civil partnerships",
+    "Defend the current abortion law, and keep religion lessons in public schools",
+    "Low taxes and market solutions"
+   ],
+   "refs": [
+    2,
+    11,
+    14
+   ]
+  },
+  {
+   "name": "The Left",
+   "short": "NL",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 21,
+   "aims": [
+    "Abolish the Institute of National Remembrance",
+    "Make church funding open and abolish the Church Fund",
+    "Support membership of the EU"
+   ],
+   "refs": [
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Poland 2050",
+   "short": "PL2050",
+   "role": "government",
+   "position": "Centre to centre-right, Christian democratic",
+   "seats": 15,
+   "aims": [
+    "Support membership of the EU and NATO",
+    "Closer relations with France and Germany"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Centre Union",
+   "short": "Centre",
+   "role": "government",
+   "position": "Centrist liberal",
+   "seats": 15,
+   "aims": [
+    "Deregulation and a lower health insurance contribution for entrepreneurs",
+    "Legalise up to 15 grams of marijuana for personal use",
+    "Raise the cash transaction limit from 15,000 to 25,000 złoty"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Law and Justice",
+   "short": "PiS",
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 147,
+   "aims": [
+    "Extensive state intervention in the economy and a state-guaranteed social safety net",
+    "A large social housing programme",
+    "Oppose foreign ownership of crucial industries",
+    "Never form a coalition with the Civic Coalition (2025 declaration)"
+   ],
+   "refs": [
+    2,
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Development Plus",
+   "short": "R+",
+   "role": "opposition",
+   "position": "Conservative, Christian democratic",
+   "seats": 41,
+   "aims": [
+    "Support President Nawrocki",
+    "A migration policy decided by Poland, and opposition to the EU migration pact and climate policy",
+    "Expand nuclear energy and revive large investment projects such as the Central Communication Port",
+    "A pension for parents of children aged 0 to 3"
+   ],
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "name": "Confederation Liberty and Independence",
+   "short": "KWiN",
+   "role": "opposition",
+   "position": "Far-right, economically liberal",
+   "seats": 16,
+   "aims": [
+    "Lower taxes, and a tax-free threshold of about twelve times the minimum wage",
+    "A hardline stance against the EU and against immigration",
+    "A total ban on abortion",
+    "Aid to Ukraine only if Polish firms get rebuilding contracts"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Confederation of the Polish Crown",
+   "short": "KKP",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 3,
+   "aims": [
+    "Heavy legal limits on immigrants, especially Ukrainians",
+    "Defend Poland's Catholic faith and the sovereignty of the state"
+   ],
+   "refs": [
+    2,
+    4,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Poland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390841201",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Sejm",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391868384",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "2027 Polish parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392414867",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2025 Polish presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390536938",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Development Plus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391868124",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Poland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392799217",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Law and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392212983",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Polish Coalition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389028485",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Civic Coalition (political alliance)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391550870",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Civic Coalition (party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040388",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Polish People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392241213",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "The Left (Poland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389764452",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "New Left (Poland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392366549",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Poland 2050",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390455529",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Centre Union (Poland)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389789379",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Confederation Liberty and Independence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392568323",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Confederation of the Polish Crown",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392323356",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "id": "eritrea",
+ "name": "Eritrea",
+ "asOf": "2026-12-22",
+ "summary": "Eritrea is a one-party state led by President Isaias Afwerki since 1993. It has never held national elections, and its National Assembly has not met since 2002. In October 2026 it cut diplomatic ties with Ethiopia.",
+ "system": "One-party presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Isaias Afwerki",
+   "party": "People's Front for Democracy and Justice"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The People's Front for Democracy and Justice (PFDJ) is the only legal party. Other groups may not organise. The 1997 constitution was never put into force, and no national election has ever been held. The National Assembly last met in 2002, and since then Afwerki has ruled by decree. In 2001 the government closed the private press and arrested eleven critics from the ruling party who had asked for reform. They are reported to remain in prison without charge or trial.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 3 February 2026 the Ethiopian government acknowledged that Eritrean forces took part in the Tigray war and accused them of mass killings. On 1 October Eritrea cut diplomatic relations with Ethiopia amid fighting in Tigray. On 19 September the United States lifted its sanctions on the PFDJ and Eritrean forces, to advance its interests in the Red Sea. On 10 December the United Kingdom banned entry for Eritreans, because Eritrea did not help to take back deported migrants.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The state controls the economy and owns all significant enterprises. Mining, which includes gold and silver, and farming each made up about 20% of output in 2021. Money sent home by Eritreans abroad is a large share of output. Public debt was estimated at 211% of output in 2024, one of the highest ratios in the world.",
+   "refs": [
+    1,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "No national election takes place. Eritrea is a one-party state that does not hold elections, and the president said in 2008 that the country would wait three or four decades or more before holding any.",
+   "refs": [
+    1,
+    6
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy grows slowly: the World Bank forecasts 3.5% in 2026 and 3.6% in 2027.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the break with Ethiopia leads to open war is undecided. Relations ended amid fighting in Tigray, and Ethiopia blames Eritrean forces for past killings there. The outcome depends on how that fighting develops.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [],
+ "next": null,
+ "chamber": null,
+ "partiesNote": {
+  "text": "Eritrea has one legal party, the PFDJ, which grew out of the liberation front that won independence from Ethiopia. Other groups may not organise, and the National Assembly has not worked since 2002.",
+  "refs": [
+   1,
+   3,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "People's Front for Democracy and Justice",
+   "short": "PFDJ",
+   "role": "government",
+   "position": "Left-wing nationalist",
+   "seats": null,
+   "aims": [],
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391535212",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Politics of Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383116831",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "National Assembly (Eritrea)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392533874",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390833450",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Economy of Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385135827",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "People's Front for Democracy and Justice",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968628",
+   "date": "2026-12-01"
+  }
+ ]
+}

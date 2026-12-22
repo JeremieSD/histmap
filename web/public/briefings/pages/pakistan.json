@@ -1,0 +1,312 @@
+{
+ "id": "pakistan",
+ "name": "Pakistan",
+ "asOf": "2026-12-22",
+ "summary": "Pakistan is governed by a coalition of the PML-N and the PPP under Prime Minister Shehbaz Sharif, with the army influential. In 2026 it fought rising militant attacks, struck targets in Afghanistan and put the Khyber Pakhtunkhwa province under direct rule.",
+ "system": "Federal parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Shehbaz Sharif",
+   "party": "Pakistan Muslim League (N)"
+  },
+  {
+   "role": "President",
+   "name": "Asif Ali Zardari",
+   "party": "Pakistan People's Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Shehbaz Sharif has led a coalition of his Pakistan Muslim League (N) and the Pakistan People's Party since March 2024. The 2024 election was widely doubted: the military was accused of rigging it, and the party of former prime minister Imran Khan, who was in jail at the time, lost its symbol and ran its candidates as independents. The leader of the opposition in the National Assembly is Mahmood Khan Achakzai, since January 2026. On 11 October 2026 the federal government declared an emergency in Khyber Pakhtunkhwa and replaced the provincial government of Khan's party with rule by the governor, accusing it of failing to combat the insurgency. In September Khan's sister Aleema Khanum was arrested on suspicion of plotting to mobilise his supporters.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy has been recovering since 2025 from a long period of crisis. The World Bank forecasts growth of 3% in 2026. Public finances were strained by a sustained fall in the value of the rupee, and about 44.7% of people live below the poverty line of 4.20 US dollars a day. In July the United States put a 10% tariff on Pakistani exports and cited alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Attacks by militants are frequent. The Pakistani Taliban (TTP) and other groups hit police and soldiers in Khyber Pakhtunkhwa, and a suicide bomb on a military train in Quetta killed at least 30 people in May. The Balochistan Liberation Army claimed that attack. Separatists also attacked the Reko Diq mine in December. Pakistan answered with air strikes in Afghanistan in June, September and October, and fire was exchanged with the Afghan Taliban in October. In June a court sentenced the human rights activist Mahrang Baloch to life in prison on charges of murder and terrorism.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Pakistan signed defence agreements with Saudi Arabia and Turkey in August, with Kuwait later in August, and with Indonesia, Turkey and Qatar (the Badr agreement) in October. In November it announced troops for Saudi Arabia after Houthi attacks. A Pakistani and an Indian navy ship collided in September, and both states protested. A joint boundary commission with China began work in September.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Militant attacks and Pakistani strikes across the Afghan border continue. Attacks in Khyber Pakhtunkhwa and Balochistan and Pakistani air strikes in Afghanistan have followed each other from May to December 2026, and fire was exchanged with the Afghan Taliban in October.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest: the World Bank forecasts 3.2% for 2027 and 3.7% for 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Pakistan deepens its defence ties with Gulf states and Turkey, which it began with the pacts of August and October 2026 and the troops sent to Saudi Arabia.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how long governor's rule in Khyber Pakhtunkhwa lasts. The federal government gave failure against insurgents as its reason, while the party that lost power is the main force in the province, and no end date has been announced.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-02-28",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "date": "2029-03",
+   "text": "Presidential election, due by this time",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-02-28",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 336
+ },
+ "partiesNote": {
+  "text": "Candidates backed by Imran Khan's Pakistan Tehreek-e-Insaf (PTI) won more seats in 2024 than any other group, but they ran as independents because the party lost its symbol. The opposition in the National Assembly now includes 75 independents. The PTI says it won about 180 seats, and observer groups voiced concern about the fairness of the vote. Seat counts differ a little between reports.",
+  "refs": [
+   2,
+   3,
+   4
+  ]
+ },
+ "parties": [
+  {
+   "name": "Pakistan Muslim League – Nawaz",
+   "short": "PML-N",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 131,
+   "aims": [
+    "Support farming and widen non-farm jobs in the countryside to fight poverty",
+    "Privatise large state industries, as it did in its earlier governments",
+    "Oppose religious extremism and terrorism"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Pakistan People's Party",
+   "short": "PPP",
+   "role": "government",
+   "position": "Social democratic",
+   "seats": 74,
+   "aims": [
+    "Turn Pakistan into a social-democratic state with social justice",
+    "Keep a strong military",
+    "Welfare programmes for farmers, women, clean water, transport and health care"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Muttahida Qaumi Movement – Pakistan",
+   "short": "MQM-P",
+   "role": "government",
+   "position": "Muhajir nationalist, liberal",
+   "seats": 22,
+   "aims": [
+    "Pass a constitutional amendment to empower local governments under Article 140-A",
+    "Create a new province in urban Sindh, backed by a fair census and a referendum on new provinces"
+   ],
+   "refs": [
+    2,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Pakistan Muslim League – Quaid",
+   "short": "PML-Q",
+   "role": "government",
+   "position": "Centre-right, conservative",
+   "seats": 5,
+   "aims": [
+    "Turn Pakistan into a welfare state",
+    "A conservative democracy with a strong tie between civilians and the military"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Istehkam-e-Pakistan Party",
+   "short": "IPP",
+   "role": "government",
+   "position": "Populist",
+   "seats": 4,
+   "aims": [
+    "Build what it calls an \"Islamic society\""
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Pakistan Tehreek-e-Insaf",
+   "short": "PTI",
+   "role": "opposition",
+   "position": "Centrist",
+   "seats": null,
+   "aims": [
+    "Elect the prime minister directly and shorten the National Assembly term to four years (2024 manifesto)",
+    "Set up a Truth and Reconciliation Commission, widen the tax net and expand the Sehat Card free healthcare scheme",
+    "Contest the 2024 result: its chair Gohar Ali Khan alleged rigging"
+   ],
+   "refs": [
+    3,
+    5,
+    15
+   ]
+  },
+  {
+   "name": "Jamiat Ulema-e-Islam – F",
+   "short": "JUI-F",
+   "role": "opposition",
+   "position": "Islamist",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391099255",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "National Assembly of Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392527453",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2024 Pakistani general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391679445",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Next Pakistani general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389108502",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392801877",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Economy of Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390277603",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Pakistan Muslim League – Nawaz",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392529029",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Pakistan People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391176619",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Muttahida Qaumi Movement – Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392528586",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "MQM-P turns up heat for new provinces",
+   "url": "https://tribune.com.pk/story/2629010/mqm-p-turns-up-heat-for-new-provinces",
+   "date": "2026-09-13",
+   "publisher": "The Express Tribune"
+  },
+  {
+   "title": "Pakistan Muslim League – Quaid",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969250",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Istehkam-e-Pakistan Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389934898",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Election 2024: Here's an overview of PPP, PML-N, PTI manifestos",
+   "url": "https://thenews.com.pk/latest/1154541-election-2024-heres-an-overview-of-ppp-pml-n-pti-manifestos",
+   "date": "2024-02-04",
+   "publisher": "The News International"
+  },
+  {
+   "title": "Jamiat Ulema-e-Islam – F",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009175",
+   "date": "2026-12-01"
+  }
+ ]
+}

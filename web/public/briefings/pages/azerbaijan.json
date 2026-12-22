@@ -1,0 +1,213 @@
+{
+ "id": "azerbaijan",
+ "name": "Azerbaijan",
+ "asOf": "2026-12-22",
+ "summary": "Azerbaijan is an authoritarian state led by President Ilham Aliyev, who has ruled since 2003. In December 2026 a court gave opposition leader Ali Karimli 17 years in prison. The economy grows slowly and depends on oil and gas.",
+ "system": "Presidential republic, authoritarian",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Ilham Aliyev",
+   "party": "New Azerbaijan Party"
+  },
+  {
+   "role": "Vice-President",
+   "name": "Mehriban Aliyeva",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Ali Asadov",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Ilham Aliyev has been president since 2003 and won a fifth term in February 2024 with over 92% of the vote. His New Azerbaijan Party holds 68 of 125 seats, and independents hold 44. Since 2010 no real opposition party has held a seat; the other parties in parliament support the government. Freedom House calls the country \"not free\", and Amnesty International and Human Rights Watch say that elections are not free or fair. On 8 December 2026 a Baku court sentenced the opposition leader Ali Karimli to 17 years in prison. In February a court gave Ruben Vardanyan, the former state minister of the Armenian-led breakaway state of Artsakh, which Azerbaijan took in 2023, 20 years in prison. The leading opposition party, the Popular Front, did not take part in the 2024 parliamentary election.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Azerbaijan depends on oil and gas. They make up 90% of export revenue and about 60% of state finances. Growth has slowed since 2014, and the World Bank forecasts only 2% for 2026. State-owned companies dominate, and more than half of the formal workforce works for the government. Corruption and inequality are widespread.",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In February 2026 US Vice President JD Vance visited Baku, and the two countries signed a strategic partnership. Aliyev accused Russia of deliberate attacks on Azerbaijani diplomatic posts and energy sites in Ukraine, but in April Russia agreed to pay compensation for shooting down an Azerbaijan Airlines plane in 2024. In March a suspected Iranian drone attack hit Nakhchivan. On 15 December Azerbaijan, Armenia, Turkey, Kazakhstan and Uzbekistan signed a US-led declaration on a trade route that avoids Russia and Iran.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Aliyev and his party stay in control. The next parliamentary election is due by November 2029 and the next presidential election by February 2031, in an authoritarian system where the opposition is repressed.",
+   "refs": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the World Bank forecasts 2% in 2026 and 1.8% in 2027.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open how far the US-led trade route and the new partnership with Washington change Azerbaijan's position between Russia, Iran and the West. Relations with Russia and Iran were tense in 2026.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11-04",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2031-02-07",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-11-04",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 125
+ },
+ "partiesNote": {
+  "text": "No opposition party has held seats since 2010; the small parties in parliament support the government, and 44 members are independents. The Azerbaijani Popular Front Party, the leading opposition party, did not take part in the 2024 election, and Musavat won no seats.",
+  "refs": [
+   4,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "New Azerbaijan Party",
+   "short": "YAP",
+   "role": "government",
+   "position": "Conservative, nationalist",
+   "seats": 68,
+   "aims": [
+    "Strengthen state independence and build a lawful, secular state",
+    "A \"social-oriented\" economy based on social justice and civil solidarity"
+   ],
+   "refs": [
+    1,
+    4,
+    10
+   ]
+  },
+  {
+   "name": "Civic Solidarity Party",
+   "short": "VHP",
+   "role": "support",
+   "position": "National conservative",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    4,
+    11
+   ]
+  },
+  {
+   "name": "Justice, Law, Democracy Party",
+   "short": "ƏHD",
+   "role": "support",
+   "position": "Social conservative, economically liberal",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    4,
+    12
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392507592",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2026 in Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392217225",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Politics of Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391227342",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "National Assembly (Azerbaijan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746932",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2024 Azerbaijani presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391761413",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Economy of Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392299921",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 Azerbaijani parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391761531",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "New Azerbaijan Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968781",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Civic Solidarity Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979021",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Justice, Law, Democracy Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388989099",
+   "date": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "iran",
+ "name": "Iran",
+ "asOf": "2026-12-22",
+ "summary": "Iran has a new Supreme Leader, Mojtaba Khamenei, after the 2026 war with the United States and Israel. It faces fuel shortages, rolling blackouts, a US naval blockade and new protests.",
+ "system": "Islamic republic with a Supreme Leader",
+ "leaders": [
+  {
+   "role": "Supreme Leader",
+   "name": "Mojtaba Khamenei",
+   "party": null
+  },
+  {
+   "role": "President",
+   "name": "Masoud Pezeshkian",
+   "party": "Reformists"
+  },
+  {
+   "role": "Speaker of Parliament",
+   "name": "Mohammad Bagher Ghalibaf",
+   "party": "Coalition Council of Islamic Revolution Forces"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "The Supreme Leader is head of state and has the last word on foreign policy and the armed forces. Ali Khamenei held the post until 28 February 2026. Mojtaba Khamenei took it on 8 March. The Guardian Council vets all candidates, and observers rate Iran as an electoral autocracy. In the 2024 parliament election most moderate and reformist figures were disqualified, and turnout fell to 41%. Reformist President Masoud Pezeshkian has limited power next to the Leader. Executions of people tied to the anti-government protests continued in November.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Inflation was 42.2% in 2025 and the economy shrank by about 1%. International sanctions weigh on the economy, and the US enforces a naval blockade in the Strait of Hormuz that targets Iran's oil exports. War damage to gas infrastructure and winter fuel shortages led to nationwide rolling blackouts from 22 November. On 9 December the government declared a public holiday because of the shortages and an influenza outbreak. Universities moved classes online in an energy-saving drive.",
+   "refs": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Protests began in January 2026. In November, after a bus crash that killed 13 oil refinery workers, crowds in Ilam province chanted against the Supreme Leader. Reports call it the largest protest since January. Students protested in Tehran and Tabriz on 11 December over campus closures. Authorities also arrest and flog people over hijab rules. In November, 20 people died after drinking bootleg alcohol that contained methanol.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Iran says the US and Israel committed war crimes in the 2026 war and has started court cases against them. The US struck Iranian positions on Qeshm Island in November and keeps adding sanctions. It also set up Task Force Iron Gate to block arms shipments by land and over the Caspian Sea. France blames the Revolutionary Guard for a cyberattack on supermarkets, and the EU imposed sanctions in December. Iraq closed two border crossings with Iran in November.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Fuel shortages and power cuts continue through the winter. Gas infrastructure is damaged by the war, and the November blackouts and December holiday came from that shortage.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The protests could spread. The Ilam protest in November, after a bus crash that killed 13 refinery workers, was the largest since January, and crowds chanted against the Supreme Leader. The authorities have answered anti-government protests with arrests and executions.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody can know whether the confrontation with the US eases or grows. The US keeps its blockade, strikes and sanctions, but on 18 December it also removed some companies and tankers from its sanctions list.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Parliament is due to be elected in 2028 and the president in June 2028, again with candidates approved by the Guardian Council.",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-05",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "date": "2028-06",
+   "text": "Latest date for the next presidential election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-05",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Islamic Consultative Assembly",
+  "seats": 290
+ },
+ "partiesNote": {
+  "text": "Iran has loose political camps, not firm party blocs. All candidates must pass the Guardian Council, and most moderate and reformist figures were disqualified in 2024. The count for the main hardline coalition is 106 seats now and was 107 in the 2024 result. Independents hold 44 seats and 5 seats are vacant. The 79 seats of the Paydari Front are also counted as the People's Alliance of the Islamic Revolution Forces.",
+  "refs": [
+   3,
+   4,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Voice of the Nation",
+   "short": "VNC",
+   "role": "government",
+   "position": "Moderate conservative",
+   "seats": 43,
+   "aims": [
+    "Bring the reformist and principlist camps closer by removing the \"artificial wall\" between them",
+    "More rights for the people and freedom of speech within the constitution"
+   ],
+   "refs": [
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Coalition Council of Islamic Revolution Forces",
+   "short": "CCIRF",
+   "role": "support",
+   "position": "Conservative, hardline",
+   "seats": 106,
+   "aims": [],
+   "refs": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "Combatant Clergy Association",
+   "short": "CCA",
+   "role": "support",
+   "position": "Conservative, clerical",
+   "seats": 13,
+   "aims": [
+    "Preserve the revolution and its achievements",
+    "Support the Guardianship of the Islamic Jurist and the Shia theocracy"
+   ],
+   "refs": [
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Front of Islamic Revolution Stability",
+   "short": "Paydari",
+   "role": "opposition",
+   "position": "Hardline principlist",
+   "seats": 79,
+   "aims": [
+    "Withdraw Iran from the Nuclear Non-Proliferation Treaty (a call made in 2026)",
+    "Refuse negotiations with the United States until the blockade of southern ports or sanctions end",
+    "Impeach Foreign Minister Abbas Araghchi over his 2026 trip to the UN General Assembly"
+   ],
+   "refs": [
+    9,
+    10,
+    14
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392642974",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392737956",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Politics of Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384845365",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "2024 Iranian legislative election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377761301",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Economy of Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392662526",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Iranian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383594007",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Islamic Consultative Assembly",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390406747",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Front of Islamic Revolution Stability",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391019662",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Voice of the Nation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013119",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Coalition Council of Islamic Revolution Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029179",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Combatant Clergy Association",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388986419",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Iran's anti-negotiation hardliners turn against President Pezeshkian",
+   "url": "https://aljazeera.com/news/2026/10/26/irans-anti-negotiation-hardliners-turn-against-president-pezeshkian",
+   "date": "2026-10-26",
+   "publisher": "Al Jazeera"
+  }
+ ]
+}

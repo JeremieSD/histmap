@@ -1,0 +1,289 @@
+{
+ "id": "romania",
+ "name": "Romania",
+ "asOf": "2026-12-22",
+ "summary": "Romania had a half-year government crisis in 2026 that ended in October, when Luca Niculescu became prime minister. The economy is expected to shrink in 2026. Russian drones keep entering the country's territory.",
+ "system": "Semi-presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Nicușor Dan",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Luca Niculescu",
+   "party": null
+  },
+  {
+   "role": "President of the Chamber of Deputies",
+   "name": "Sorin Grindeanu",
+   "party": "Social Democratic Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Nicușor Dan won the presidency in May 2025 against the far-right George Simion, after the vote of 2024 was annulled over alleged Russian meddling. He named Ilie Bolojan prime minister, who led a coalition of the Social Democratic Party (PSD), the National Liberal Party (PNL), the Save Romania Union (USR) and the Hungarian party UDMR. The PSD left it on 23 April 2026. On 5 May the PSD and the far-right AUR toppled the government in a no-confidence vote. Two other nominees, Eugen Tomac and Adrian Veștea, failed to win parliament's support. Luca Niculescu took office on 20 October, which ended the crisis.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Romania has grown quickly in the long run, but growth has slowed to 0.8% in 2025, and the OECD expects a contraction in 2026. Inflation was 7.2% in 2025. The budget deficit was projected at 8.6% of output in 2025. Corruption, weak private investment and the emigration of workers hold the economy back, and foreign investment stays concentrated in Bucharest and its surroundings.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Romania is near the war in Ukraine. On 29 May a Russian drone hit a block of flats in Galați and injured two people, and Romania closed the Russian consulate in Constanța. A stray Ukrainian naval drone exploded in the port of Constanța on 5 June and 1,300 people were evacuated. On 18 December three cargo ships in Romanian waters were damaged in suspected Russian drone attacks.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Romania signed a strategic partnership with Ukraine on 12 March 2026, covering defence and energy. In the same month it let the United States use its air bases for refuelling and monitoring in support of operations linked to the Iran war. Romania joined the Schengen Area fully on 1 January 2025.",
+   "refs": [
+    1,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The economy shrinks in 2026 and recovers slowly. The OECD forecasts -0.5% in 2026, 1.9% in 2027 and 2.3% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election takes place by 30 November 2028, and the next presidential election in May 2030.",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the Niculescu government lasts. The PSD and AUR brought down the previous one, and the budget deficit leaves the government little room for popular spending.",
+   "refs": [
+    3,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-11-30",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "date": "2030-05",
+   "text": "Next presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-11-30",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 331
+ },
+ "partiesNote": {
+  "text": "In the Chamber of Deputies the PSD is the only party counted as part of the government. The PNL, the UDMR and a group of national minority deputies (17 seats) support it from outside. Two more groups sit in the chamber: United for Romania (17 seats) and a group called UPR (16 seats) that also supports the government. Independents hold 14 seats.",
+  "refs": [
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Social Democratic Party",
+   "short": "PSD",
+   "role": "government",
+   "position": "Centre-left, socially conservative",
+   "seats": 92,
+   "aims": [
+    "Opposes the recognition of same-sex marriages and civil partnerships",
+    "In 2016 it called for both tax cuts and higher pensions and wages"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "National Liberal Party",
+   "short": "PNL",
+   "role": "support",
+   "position": "Centre-right, liberal conservative",
+   "seats": 55,
+   "aims": [
+    "Lower taxes and a larger private sector",
+    "More autonomy for the eight development regions",
+    "Opposes same-sex marriage and civil unions"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Democratic Union of Hungarians in Romania",
+   "short": "UDMR",
+   "role": "support",
+   "position": "Hungarian minority interests, Christian democratic",
+   "seats": 21,
+   "aims": [
+    "Represent the Hungarian minority of Romania"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Alliance for the Union of Romanians",
+   "short": "AUR",
+   "role": "opposition",
+   "position": "Far-right, right-wing populist",
+   "seats": 62,
+   "aims": [
+    "Oppose same-sex marriage, abortion and euthanasia, and pass an anti-LGBTQ law like Hungary's",
+    "Defend the family and the Church, and oppose secularism",
+    "Unite Romania and Moldova"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Save Romania Union",
+   "short": "USR",
+   "role": "opposition",
+   "position": "Liberal, pro-European",
+   "seats": 40,
+   "aims": [
+    "Anti-corruption reform and open public administration",
+    "Spend 6% of GDP on health",
+    "Close cooperation with the EU and NATO, and more support for Ukraine"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "S.O.S. Romania",
+   "short": "SOS",
+   "role": "opposition",
+   "position": "Far-right, ultranationalist",
+   "seats": 13,
+   "aims": [
+    "Its leader, Diana Șoșoacă, calls for Romania to leave the EU",
+    "Denounce the 1997 treaty with Ukraine and claim areas of Ukraine",
+    "Support the union of Moldova and Romania"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392493334",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Chamber of Deputies (Romania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389016884",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Next Romanian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745820",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2025 Romanian presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391114434",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Economy of Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392370126",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389346605",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Social Democratic Party (Romania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392749950",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "National Liberal Party (Romania)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390911852",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Democratic Union of Hungarians in Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392064271",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Alliance for the Union of Romanians",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392300354",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Save Romania Union",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391361382",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "S.O.S. Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389214525",
+   "date": "2026-12-02"
+  }
+ ]
+}

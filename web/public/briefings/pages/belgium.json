@@ -1,0 +1,403 @@
+{
+ "id": "belgium",
+ "name": "Belgium",
+ "asOf": "2026-12-22",
+ "summary": "Belgium has a caretaker government. Prime Minister Bart De Wever resigned on 12 December 2026 after his five-party coalition failed to agree a budget, and the country now waits for a new prime minister amid strikes against austerity.",
+ "system": "Federal parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister (caretaker)",
+   "name": "Bart De Wever",
+   "party": "New Flemish Alliance"
+  },
+  {
+   "role": "King",
+   "name": "Philippe",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Bart De Wever became prime minister in February 2025, the first member of a Flemish nationalist party to lead the government. His coalition has five parties: his own N-VA, the liberal MR, Les Engagés, Vooruit and CD&V. On 12 December 2026 he resigned because the five parties could not agree a budget. He stays as a caretaker until a new prime minister is chosen. Unions held a demonstration against the budget plans on 9 October and a strike against austerity on 23 November, which stopped transport across the country. In February, Brussels finally formed a regional government, after a record 20 months of talks.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is weak: 0.9% in 2024 and again in 2025. Belgium depends heavily on world trade, since exports are more than two-thirds of national income. The budget is the central dispute: unions protested against the government's budget plans in October and November, and in December the five coalition parties failed to agree a budget. Inflation was 2.5% in 2025 and unemployment 5.9%.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 9 March 2026 an explosive attack damaged a synagogue in Liège. A group that seems to side with Hezbollah claimed it, and a Belgian counter-terrorism official said it was directly related to calls from Iran. Police raided the European Commission's headquarters in February in an inquiry into a 2024 property sale to the state. In November, a cyberattack on supermarket refrigeration systems hit seven European countries, including Belgium.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Belgian special forces, helped by the French navy, seized a Russian shadow-fleet oil tanker in the North Sea on 1 March. In February the foreign ministry summoned the US ambassador over a social media post that accused Belgian authorities of antisemitism. On 24 September Belgium and Rwanda renewed relations after a break of 18 months.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "De Wever's government stays in office as a caretaker until a new prime minister is chosen.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low: the OECD forecasts 0.8% in 2026, 1.0% in 2027 and 1.2% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open who will lead the next government and whether the five parties can agree a budget. They failed to agree one in December, and the unions have protested against the savings plans.",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-07-10",
+   "text": "Latest date for the next federal election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-07-10",
+  "what": "Federal election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Representatives",
+  "seats": 150
+ },
+ "partiesNote": {
+  "text": "Parties are split along language lines: each community has its own parties. The government is a caretaker one since 12 December 2026. Anders is the new name, since January 2026, of Open VLD. One independent member also supports the government.",
+  "refs": [
+   1,
+   2,
+   8
+  ]
+ },
+ "parties": [
+  {
+   "name": "New Flemish Alliance",
+   "short": "N-VA",
+   "role": "government",
+   "position": "Flemish nationalist, conservative",
+   "seats": 23,
+   "aims": [
+    "Turn Belgium by peaceful, gradual steps into a confederal union",
+    "Reduce national debt and balance the budget",
+    "Welfare reform and limits on benefits, to push people back into work",
+    "Continued Belgian membership of NATO"
+   ],
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Reformist Movement",
+   "short": "MR",
+   "role": "government",
+   "position": "Liberal, French-speaking",
+   "seats": 18,
+   "aims": [
+    "Lower taxes and time-limited unemployment benefits",
+    "Extend the life of the most recent nuclear reactors",
+    "More investment in police, justice and defence",
+    "Belgian unity with a strong federal state"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Les Engagés",
+   "short": "LE",
+   "role": "government",
+   "position": "Centrist, French-speaking",
+   "seats": 15,
+   "aims": [
+    "More citizen-led initiatives and more contact between the public and politicians",
+    "Support for NATO, the EU, secularism and LGBT rights"
+   ],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Vooruit",
+   "short": "Vooruit",
+   "role": "government",
+   "position": "Centre-left, Flemish social democratic",
+   "seats": 13,
+   "aims": [
+    "Higher taxes on those with the highest income and wealth",
+    "Protect the purchasing power of ordinary people",
+    "No cuts in social security, and more investment in education and health care"
+   ],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Christian Democratic and Flemish",
+   "short": "CD&V",
+   "role": "government",
+   "position": "Christian-democratic, Flemish",
+   "seats": 11,
+   "aims": [
+    "Cut taxes on labour for every worker and lower corporate tax for small and medium firms to 15 percent (2024 programme)",
+    "Let people choose a pension age between 62 and 67, with a path to retire from 60 after a 42-year career (2024 programme)",
+    "Create 500,000 extra homes by 2035 (2024 programme)",
+    "Draw up a new Migration Code, with return support for those who cannot stay (2024 programme)"
+   ],
+   "refs": [
+    2,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "name": "Vlaams Belang",
+   "short": "VB",
+   "role": "opposition",
+   "position": "Far-right, Flemish nationalist",
+   "seats": 20,
+   "aims": [
+    "Return Brussels to the full control of the Flemish region and make Dutch the only official language of Flanders",
+    "A freeze on non-essential immigration, and expulsion of unemployed foreign nationals",
+    "Abolish the Belgian Senate",
+    "A policy of zero tolerance towards crime"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Socialist Party",
+   "short": "PS",
+   "role": "opposition",
+   "position": "Social-democratic, French-speaking",
+   "seats": 16,
+   "aims": [
+    "Tax reform and more accessible health care",
+    "A wider social safety net and stronger women's rights"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Workers' Party of Belgium",
+   "short": "PVDA-PTB",
+   "role": "opposition",
+   "position": "Socialist, left to far-left",
+   "seats": 15,
+   "aims": [
+    "Higher pensions and a retirement age of 65",
+    "Higher taxes on the wealthy and on corporations",
+    "Oppose austerity",
+    "Free public transport"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Anders",
+   "short": "Anders",
+   "role": "opposition",
+   "position": "Liberal, Flemish",
+   "seats": 8,
+   "aims": [
+    "Lower taxes, and closing of tax loopholes",
+    "Quicker deportation of illegal immigrants, with a more inclusive society towards immigrants"
+   ],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Groen",
+   "short": "Groen",
+   "role": "opposition",
+   "position": "Green, Flemish",
+   "seats": 6,
+   "aims": [
+    "Climate and environment policy together with social justice",
+    "Good, affordable health care and a fight against poverty, paid for by the richest and the biggest polluters"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Ecolo",
+   "short": "Ecolo",
+   "role": "opposition",
+   "position": "Green, French-speaking",
+   "seats": 3,
+   "aims": [
+    "Sustainable development and action on climate change",
+    "More participatory democracy and citizen participation"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "DéFI",
+   "short": "DéFI",
+   "role": "opposition",
+   "position": "Regionalist, social-liberal",
+   "seats": 1,
+   "aims": [
+    "Extend the bilingual status of Brussels to some municipalities around it in Flanders",
+    "The right to use French with local authorities in Flanders"
+   ],
+   "refs": [
+    2,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391844749",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Chamber of Representatives (Belgium)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391488202",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "New Flemish Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392471709",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391299659",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Anders (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391790589",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Reformist Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391790122",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Les Engagés",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966810",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Vooruit (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966782",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Christian Democratic and Flemish",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544546",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Uw geld (standpunten)",
+   "url": "https://www.cdenv.be/uw_geld",
+   "date": "2024",
+   "publisher": "cd&v"
+  },
+  {
+   "title": "Asiel en Migratie (standpunten)",
+   "url": "https://www.cdenv.be/asiel_en_migratie",
+   "date": "2024-03-27",
+   "publisher": "cd&v"
+  },
+  {
+   "title": "Vlaams Belang",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391639369",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Socialist Party (Belgium)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972205",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Workers' Party of Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389756186",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Groen (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390528959",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Ecolo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391960241",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "DéFI",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388967560",
+   "date": "2026-12-01"
+  }
+ ]
+}

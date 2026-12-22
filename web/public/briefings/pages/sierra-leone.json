@@ -1,0 +1,195 @@
+{
+ "id": "sierra-leone",
+ "name": "Sierra Leone",
+ "asOf": "2026-12-22",
+ "summary": "Sierra Leone is led by President Julius Maada Bio, whose party holds a clear majority in parliament. A poor, farming and mining economy grows at about 4% a year, and the next election is due in June 2028, when Bio cannot run again.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Julius Maada Bio",
+   "party": "Sierra Leone People's Party"
+  },
+  {
+   "role": "Chief Minister",
+   "name": "David Moinina Sengeh",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Bio, a former junta leader, has been president since 2018 and was re-elected in June 2023 with 56% of the vote. His Sierra Leone People's Party (SLPP) won 81 seats in parliament and the All People's Congress (APC) won 54. The APC contested the result and asked for a rerun, citing \"glaring irregularities\". European Union observers noted \"statistical inconsistencies\" in the published results, and the Carter Center and several Western governments voiced similar concerns. Bio is in his second and last five-year term.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy has recovered slowly since the civil war ended in 2002, with growth of 4 to 7% a year, and the World Bank expects 4% in 2026. Agriculture is the largest sector and about two thirds of people farm to feed their families, but unemployment is high among young people and ex-combatants. Mining, especially of diamonds, has long been a base of the economy, and the state depends heavily on minerals. In April 2026 the government gave Shell a permit for offshore surveys. Inflation was 7.5% in 2025.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In February 2026 Guinean forces held 16 Sierra Leonean soldiers at the border for five days. In May Sierra Leone began to accept migrants deported from the United States. In July the member states of ECOWAS signed an agreement in Freetown that supports the planned African Atlantic Gas Pipeline.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by June 2028. Bio is limited to two terms, so the SLPP needs a new presidential candidate.",
+   "refs": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4 to 5%: the World Bank forecasts 4% in 2026 and 4.7% in 2027.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The result of the 2028 election is open. The SLPP and the APC are the two large parties, and the APC disputed the last result. Trust in the vote depends partly on whether the electoral commission publishes results polling station by polling station, as EU observers asked in 2023.",
+   "refs": [
+    3,
+    8,
+    9
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2028-06",
+   "text": "Latest date for the presidential and parliamentary elections",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2028-06",
+  "what": "Presidential and parliamentary elections",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 149
+ },
+ "partiesNote": {
+  "text": "Of the 149 seats, 135 are elected and 14 are held by paramount chiefs, who are traditional rulers from the rural districts.",
+  "refs": [
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Sierra Leone People's Party",
+   "short": "SLPP",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 81,
+   "aims": [
+    "Raise electricity access to 78% and renewable energy to 52% by 2030",
+    "Move toward a broader proportional representation voting system",
+    "Give seed capital to 8,000 young people to start or grow businesses"
+   ],
+   "refs": [
+    2,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "All People's Congress",
+   "short": "APC",
+   "role": "opposition",
+   "position": "Social democratic, African nationalist",
+   "seats": 54,
+   "aims": [
+    "Keep first-past-the-post constituency voting as the main election method, and oppose a broader proportional system",
+    "Carry out the electoral reforms agreed in the Tripartite Committee talks",
+    "Reject executive power-sharing and new districts created without a clear legal basis"
+   ],
+   "refs": [
+    2,
+    3,
+    9,
+    11
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391288902",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Parliament of Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746644",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Sierra Leonean general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377265220",
+   "date": "2026-09-28"
+  },
+  {
+   "title": "2026 in Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366695723",
+   "date": "2026-07-29"
+  },
+  {
+   "title": "Economy of Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380877573",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sierra Leone People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389898792",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "All People's Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388976625",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "President Bio Outlines Progress, Promises More Reforms at State Opening of Parliament",
+   "url": "https://thecalabashnewspaper.com/?p=52639",
+   "date": "2025-08-08",
+   "publisher": "The Calabash Newspaper"
+  },
+  {
+   "title": "APC accuses SLPP of undermining democracy with PR, power-sharing, and district plans",
+   "url": "https://thisdaysl.com/?p=1988",
+   "date": "2025-10-02",
+   "publisher": "This Day"
+  }
+ ]
+}

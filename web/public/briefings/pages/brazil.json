@@ -1,0 +1,370 @@
+{
+ "id": "brazil",
+ "name": "Brazil",
+ "asOf": "2026-12-22",
+ "summary": "President Lula won a new term in the runoff of 25 October 2026 against Flávio Bolsonaro, whose political camp is led by the jailed former president Jair Bolsonaro. He faces a Congress where the right-wing Liberal Party grows, slowing growth and tariffs from the United States.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Luiz Inácio Lula da Silva",
+   "party": "Workers' Party"
+  },
+  {
+   "role": "Vice President",
+   "name": "Geraldo Alckmin",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Lula was re-elected on 25 October 2026 with 51% of the vote against Flávio Bolsonaro. In the first round on 4 October Flávio Bolsonaro had led with 47% to Lula's 45%. The vote also chose a new Congress, where the Liberal Party (PL) gets 121 of 513 seats, the most of any party. Former president Jair Bolsonaro is in prison for the 2022–2023 coup plot. In April Congress overrode Lula's veto of a bill that would cut his sentence from 27 years to two. The Senate also rejected Lula's nominee for the Supreme Federal Court, the first such rejection since 1894.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is slowing: the OECD expects 1.8% in 2026 after 2.3% in 2025, and inflation was 5% in 2025. In September Lula raised Bolsa Familia benefits, the state cash transfer for poor families, by 15%, and banned online gambling and sports betting by provisional order. The United States put a 12.5% tariff on Brazil in July. The EU–Mercosur trade agreement took effect on 1 May. A banking scandal around Banco Master led to the arrest of its former president in March, in a case that may be worth 12 billion reais.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Police raids against the criminal group Comando Vermelho continue in Rio de Janeiro. On 28 May the United States named Comando Vermelho and the Primeiro Comando da Capital terrorist organisations. In June police in Roraima arrested 25 people, among them 18 Venezuelans, in an operation against the Tren de Aragua gang.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Relations with Washington are tense. In March Lula revoked the visa of a US diplomat who tried to visit Jair Bolsonaro in prison. Brazil also signed an agreement with India on critical minerals and rare earths in February.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Lula governs with a Congress where the right is strong. The Liberal Party has the largest group of 121 deputies, and the Progressive Union has 87, while Lula's Brazil of Hope has 92. He will need centre parties for most laws.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays weak: the OECD forecasts 1.6% in 2027 and 2% in 2028.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The fate of Jair Bolsonaro stays a main political fight. Congress already overrode a veto on a bill to cut his sentence, and his health was a concern in November, when he went to intensive care.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether centre parties such as the PSD, the MDB and Republicanos back Lula in the new Congress. The PSD and Republicanos have each served in governments of both the left and the right.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2030-10-04",
+   "text": "General election: president, governors and Congress",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-10-04",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Chamber of Deputies",
+  "seats": 513
+ },
+ "partiesNote": {
+  "text": "Seats are those of the outgoing Chamber, with roles taken from its blocs. The incoming Chamber, elected on 4 October 2026, has PL 121, Brazil of Hope 92, Progressive Union 87, PSD 43 and Republicanos 41. The Chamber lists Republicanos and PDT as independent blocs, tied to neither the government nor the opposition. Brazil of Hope is a federation of the Workers' Party and two smaller parties; PSB, PSOL-REDE, Podemos and PSDB Cidadania also appear here as groups.",
+  "refs": [
+   2,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Brazil of Hope",
+   "short": "FE Brasil",
+   "role": "government",
+   "position": "Centre-left, led by the Workers' Party (PT)",
+   "seats": 81,
+   "aims": [
+    "Fight Congress over the 2027 budget, which sets 68.7 billion reais for lawmakers' amendments; Lula called it the first fight of the new term",
+    "Form a strong South American bloc to negotiate with the Asian and European blocs on equal terms"
+   ],
+   "refs": [
+    2,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "PSD",
+   "role": "government",
+   "position": "Centrist, big tent",
+   "seats": 48,
+   "aims": [],
+   "refs": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Brazilian Democratic Movement",
+   "short": "MDB",
+   "role": "government",
+   "position": "Big tent, centrist",
+   "seats": 38,
+   "aims": [
+    "Its 2015 programme: a reform of the labour code and of the pension system, and privatisation of some public companies"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Brazilian Socialist Party",
+   "short": "PSB",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 17,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "PSOL REDE Federation",
+   "short": "PSOL-REDE",
+   "role": "government",
+   "position": "Progressive, environmentalist",
+   "seats": 16,
+   "aims": [],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Liberal Party",
+   "short": "PL",
+   "role": "opposition",
+   "position": "Far-right, Bolsonarist",
+   "seats": 98,
+   "aims": [
+    "Economic liberalism together with the values of freedom, Christian faith and family",
+    "Defend the interests of agribusiness and push anti-drug policies",
+    "Defend the right to bear arms"
+   ],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Progressive Union",
+   "short": "UPB",
+   "role": "opposition",
+   "position": "Liberal conservative",
+   "seats": 98,
+   "aims": [
+    "Cut waiting times in the public health system (SUS) through better management and technology (União Brasil manifesto, 2024)",
+    "Keep cash-transfer programmes but add structural policies against poverty (União Brasil manifesto, 2024)"
+   ],
+   "refs": [
+    2,
+    16,
+    17
+   ]
+  },
+  {
+   "name": "Podemos",
+   "short": "PODE",
+   "role": "opposition",
+   "position": "Centre, liberal economics",
+   "seats": 27,
+   "aims": [
+    "End legal immunity and other privileges of politicians",
+    "End compulsory voting",
+    "Recall elections to remove elected leaders, and referendums with each election"
+   ],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "PSDB Cidadania Federation",
+   "short": "PSDB",
+   "role": "opposition",
+   "position": "Social liberal, third way",
+   "seats": 20,
+   "aims": [
+    "Says Venezuela's government is a dictatorship and wants Venezuelans themselves to lead democratic change; condemned the capture of Nicolás Maduro as a violation of sovereignty"
+   ],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Republicans",
+   "short": "Republicanos",
+   "role": "opposition",
+   "position": "Conservative, Christian right",
+   "seats": 42,
+   "aims": [],
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Democratic Labour Party",
+   "short": "PDT",
+   "role": "opposition",
+   "position": "Centre-left, labourist and nationalist",
+   "seats": 10,
+   "aims": [],
+   "refs": [
+    2,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Brazil",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392461682",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Chamber of Deputies (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392712341",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Brazilian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389665694",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Social Democratic Party (Brazil, 2011)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389991573",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Republicans (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392541735",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Brazil of Hope",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389033515",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+   "date": "2026-12-20",
+   "publisher": "Agência Brasil"
+  },
+  {
+   "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+   "date": "2026-12-18",
+   "publisher": "Agência Brasil"
+  },
+  {
+   "title": "Brazilian Democratic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389911666",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Brazilian Socialist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389911732",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "PSOL REDE Federation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392715235",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Liberal Party (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392560874",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Progressive Union (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039403",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Manifesto União Brasil",
+   "url": "https://uniaobrasil.org.br/wp-content/uploads/2024/08/BOOK-148x210mm-Manifesto_Uniao_BRASIL.pdf",
+   "date": "2024-08",
+   "publisher": "União Brasil"
+  },
+  {
+   "title": "Podemos (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392538521",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Brazilian Social Democracy Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392580357",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Democratic Labour Party (Brazil)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392735653",
+   "date": "2026-12-21"
+  }
+ ]
+}

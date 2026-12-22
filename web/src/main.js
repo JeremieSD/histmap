@@ -15,6 +15,7 @@ import { BORDER_ROLES, canonicalId, isBorderSource, keepBorders, slotsOf } from 
 import { bordersFor, createBorderStore } from './borders.js';
 import { globeChangeCamera } from './camera.js';
 import { citiesFor, namedQids, parseCities, withoutCityLabels } from './cities.js';
+import { countryPageId } from './countries/ids.js';
 import { CURRENT_YEAR, DATA_BASE, DATA_VERSION, MIN_YEAR, SEARCH_API } from './config.js';
 import { addEraImage, placementsFor, preloadEraImages } from './drawings/index.js';
 import { nameHoverText } from './era-styles/countries.js';
@@ -170,6 +171,8 @@ async function start() {
     const c = map.getCenter();
     Object.assign(state, { lat: c.lat, lon: c.lng, z: map.getZoom() });
     history.replaceState(null, '', formatHash(state));
+    // The Map link of the Countries tab opens this view again (countries/main.js).
+    try { sessionStorage.setItem('histmap:view', location.hash); } catch { /* no storage: it opens the start view */ }
   }, 200);
 
   // Each setFilter reloads all tiles of the source, so filters change at most once per frame.
@@ -1246,9 +1249,15 @@ async function start() {
         showHover(stackCount > 1 ? `${base} (+${stackCount - 1} more)` : base, point.x, point.y);
         return;
       }
-      const name = hits.map((f) => nameHoverText(canonicalId(f.layer.id), f.properties)).find(Boolean);
-      if (name) showHover(name, point.x, point.y);
-      else hideHover();
+      const named = hits.find((f) => nameHoverText(canonicalId(f.layer.id), f.properties));
+      if (!named) {
+        hideHover();
+        return;
+      }
+      const layer = canonicalId(named.layer.id);
+      const page = layer === 'country-names' && countryPageId(named.properties.name);
+      if (page) map.getCanvas().style.cursor = 'pointer';
+      showHover(`${nameHoverText(layer, named.properties)}${page ? ' · situation and parties' : ''}`, point.x, point.y);
     });
     map.on('mousemove', (e) => {
       if (map.isMoving() || e.originalEvent.buttons !== 0) {
@@ -1296,11 +1305,24 @@ async function start() {
     showSummary(model.qid, await fetchSummary(props.title));
   }
 
+  /** The page id of the country whose name is at the point (only the today map has pages), or null. */
+  function countryPageAt(point) {
+    const layers = ['city-labels', 'province-names', 'country-names'].map(liveLayer).filter((id) => map.getLayer(id));
+    if (shownEra !== 'today' || !layers.length) return null;
+    // why all three layers: the topmost name is the one that the reader sees and clicks
+    const [top] = map.queryRenderedFeatures(point, { layers });
+    return top && canonicalId(top.layer.id) === 'country-names' ? countryPageId(top.properties.name) : null;
+  }
+
   map.on('click', (e) => {
     closeWheel();
     if (!map.getLayer(CIRCLE_LAYER) || !pointOnGlobe(map, e.point)) return;
     const { items, more } = pickWheelItems(markersNear(e.point));
-    if (items.length === 0) return;
+    if (items.length === 0) {
+      const id = countryPageAt(e.point);
+      if (id) location.assign(`./countries.html#${id}`);
+      return;
+    }
     if (items.length === 1) {
       openItem(items[0]);
       return;

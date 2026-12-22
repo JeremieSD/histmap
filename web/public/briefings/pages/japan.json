@@ -1,0 +1,345 @@
+{
+ "id": "japan",
+ "name": "Japan",
+ "asOf": "2026-12-22",
+ "summary": "Japan is led by Prime Minister Sanae Takaichi, whose Liberal Democratic Party won a record landslide in February 2026. The opposition is weak and split, while growth is low, public debt is very high and a new US tariff hits exports.",
+ "system": "Parliamentary constitutional monarchy",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Sanae Takaichi",
+   "party": "Liberal Democratic Party"
+  },
+  {
+   "role": "Emperor",
+   "name": "Naruhito",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Sanae Takaichi became prime minister in October 2025 with the support of the Japan Innovation Party (Ishin). She called an early election and won it on 8 February 2026: the Liberal Democratic Party (LDP) took 316 of 465 seats, a postwar record and a two-thirds majority on its own. The main opposition force, the Centrist Reform Alliance, a merger of the Constitutional Democratic Party and Komeito, lost most of its seats and fell apart in September, when former members formed the Democratic Reform Party. In July both houses passed a bill on the rules of imperial succession, and 27,000 people protested in 136 places. The government also approved a new intelligence agency, the first since World War II.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is low: the OECD expects 0.9% in 2026 after 1.2% in 2025. Japan has the highest public debt among advanced economies, estimated at 237% of output in 2026. Consumer prices rose 3.2% in 2025, and unemployment is 2.5%. China and the United States are the main export markets. On 24 July the United States put a 12.5% tariff on Japanese goods and cited alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Japan's main ally is the United States. On 1 June the US deployed missile and air-defence systems in the southern Japanese islands as part of its plan to defend Taiwan and deter China. In November two suspected Russian aircraft briefly entered Japanese airspace, and Japanese fighters were sent up. In August the United States sanctioned the Japanese jurist Tomoko Akane, who is president of the International Criminal Court.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Natural disasters were severe. A magnitude 7.1 earthquake in Kumamoto Prefecture killed 39 people on 28 July. Record rain in Chiba Prefecture killed 13 people in August, and typhoons hit Okinawa, Ibaraki, Chiba and Kanagawa. In October the government raised the fee for permanent foreign residency to 200,000 yen and introduced new requirements for the status. A law against desecration of the Japanese flag took effect in August.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The government is secure for now. The next general election is due by 8 February 2030, and the LDP and Ishin together hold about three-quarters of the seats in the House of Representatives. An earlier election is possible only if the prime minister dissolves the House or it passes a no-confidence motion.",
+   "refs": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays weak: the OECD forecasts 0.8% in 2027 and 0.7% in 2028, so the high debt remains a long-term burden.",
+   "refs": [
+    5,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether the government can agree on a revision of the constitution. The LDP favours naming the Self-Defense Forces in the text, while Ishin wants to delete the second paragraph of Article 9. The result depends on whether the two parties settle on one proposal.",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open who leads the opposition. The Centrist Reform Alliance ended in September 2026, and the Democratic Reform Party, Komeito, the Democratic Party For the People and others each hold few seats.",
+   "refs": [
+    3,
+    4,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-27",
+   "text": "Governor election in Miyazaki Prefecture",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "date": "2030-02-08",
+   "text": "Latest date for the next election of the House of Representatives",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2030-02-08",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 465
+ },
+ "partiesNote": {
+  "text": "The Liberal Democratic Party governs with the Japan Innovation Party (Ishin), which entered the cabinet in September 2026. Komeito, the LDP's partner until 2025, is now in opposition. The Democratic Reform Party, formed in September 2026 from the broken Centrist Reform Alliance, and Komeito sit together in the House as the \"Centrists\" group.",
+  "refs": [
+   3,
+   4,
+   10,
+   11,
+   12
+  ]
+ },
+ "parties": [
+  {
+   "name": "Liberal Democratic Party",
+   "short": "LDP",
+   "role": "government",
+   "position": "Conservative, nationalist",
+   "seats": 315,
+   "aims": [
+    "Keep the alliance with the United States and work more closely with Indo-Pacific allies as a counter to China",
+    "Name the existing Self-Defense Forces in the constitution, according to a Kyodo report of May 2026",
+    "Raise defence spending, with a 2021 aim of going above 2% of GDP"
+   ],
+   "refs": [
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "name": "Japan Innovation Party",
+   "short": "JIP",
+   "role": "government",
+   "position": "Conservative, right-wing populist",
+   "seats": 36,
+   "aims": [
+    "Revise the constitution, deleting the second paragraph of Article 9 and recognising national defence forces",
+    "Stricter immigration controls and tighter rules for naturalisation",
+    "Deregulation, tax cuts and reform of the social-security system",
+    "Make Osaka a second national capital and give regions more autonomy"
+   ],
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Komeito",
+   "short": null,
+   "role": "opposition",
+   "position": "Centrist",
+   "seats": 28,
+   "aims": [
+    "Lower the consumption tax, cut school fees and pay child allowances",
+    "Eliminate nuclear arms and keep the alliance with the United States",
+    "Closer relations with China"
+   ],
+   "refs": [
+    10,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Party For the People",
+   "short": "DPFP",
+   "role": "opposition",
+   "position": "Centrist to centre-right",
+   "seats": 28,
+   "aims": [
+    "Raise take-home pay by tax cuts and lower social insurance contributions",
+    "A conditional cut of the consumption tax to 5%, in its 2026 platform",
+    "Reopen and build nuclear power plants, and raise defence spending"
+   ],
+   "refs": [
+    10,
+    14
+   ]
+  },
+  {
+   "name": "Democratic Reform Party",
+   "short": "DRP",
+   "role": "opposition",
+   "position": "Centrist, liberal",
+   "seats": 18,
+   "aims": [
+    "Reduce economic inequality and expand social security",
+    "Keep the Japan–US alliance and an exclusively defence-oriented security policy",
+    "More public investment in education, health and elderly care"
+   ],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Sanseitō",
+   "short": null,
+   "role": "opposition",
+   "position": "Far-right, ultraconservative",
+   "seats": 15,
+   "aims": [
+    "Raise defence spending to as much as 3% of GDP and end the stationing of US troops and bases",
+    "Withdraw from the Paris Agreement and cut the use of renewable energy",
+    "Limit imperial succession to the male line"
+   ],
+   "refs": [
+    10,
+    15
+   ]
+  },
+  {
+   "name": "Team Mirai",
+   "short": null,
+   "role": "opposition",
+   "position": "Technocratic, digital democracy",
+   "seats": 11,
+   "aims": [
+    "\"Digital Democracy\" and software that makes politics more open",
+    "Income tax cuts for parents by number of children",
+    "Cut social insurance premiums rather than the consumption tax"
+   ],
+   "refs": [
+    10,
+    16
+   ]
+  },
+  {
+   "name": "Japanese Communist Party",
+   "short": "JCP",
+   "role": "opposition",
+   "position": "Left-wing, communist",
+   "seats": 4,
+   "aims": [
+    "Abolish the consumption tax",
+    "Raise the minimum wage quickly to 1,500 yen an hour and later 1,700 yen",
+    "Condemn North Korea's nuclear tests and call for sanctions, but not a military response"
+   ],
+   "refs": [
+    10,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392750761",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Japanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391287683",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Democratic Reform Party (Japan, 2026)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041775",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Centrist Reform Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389373569",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391747226",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Japanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384634132",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "House of Representatives (Japan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391876517",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Japan Innovation Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391410251",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Komeito",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966314",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liberal Democratic Party (Japan)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392459839",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Democratic Party For the People",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392247254",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Sanseitō",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391900496",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Team Mirai",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389039793",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Japanese Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388967821",
+   "date": "2026-12-01"
+  }
+ ]
+}

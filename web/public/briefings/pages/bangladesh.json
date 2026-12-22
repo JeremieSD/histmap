@@ -1,0 +1,253 @@
+{
+ "id": "bangladesh",
+ "name": "Bangladesh",
+ "asOf": "2026-12-22",
+ "summary": "The Bangladesh Nationalist Party won a two-thirds majority in February 2026, the first election since the uprising of 2024 that ended Sheikh Hasina's rule. Tarique Rahman is prime minister. The Awami League is banned, and its supporters clash with the police.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Tarique Rahman",
+   "party": "Bangladesh Nationalist Party"
+  },
+  {
+   "role": "President (ceremonial)",
+   "name": "Mirza Fakhrul Islam Alamgir",
+   "party": "Bangladesh Nationalist Party"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "A student-led uprising in 2024 ended 15 years of rule by Sheikh Hasina's Awami League. An interim government under Muhammad Yunus then held an election on 12 February 2026. The Awami League was banned from it, so the contest was between the Bangladesh Nationalist Party (BNP) and an alliance led by Jamaat-e-Islami. The BNP won two-thirds of the seats, and Tarique Rahman became prime minister on 17 February. A referendum on the July Charter, the reform plan that followed the uprising, passed with 60.26% on the same day. After President Mohammed Shahabuddin resigned in July, parliament elected BNP candidate Mirza Fakhrul Islam Alamgir as president on 20 August, by 255 votes to 88 for Oli Ahmad of the Liberal Democratic Party. It was the first contested presidential election since 1991.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Garments make up over 80% of exports, and remittances from workers abroad are a major source of foreign money. Growth slowed to 3.49% in 2024–25. Low tax revenue, bad bank loans and weak infrastructure hold back the economy, and inflation was 8.8% in 2025. In March 2026 energy shortages from the Iran war led the government to close all universities and ration fuel. In November workers at nearly 150 garment factories struck for a higher minimum wage, and in July the United States imposed a 10% tariff, citing alleged forced labour. Bangladesh is due to leave the UN list of least developed countries on 24 November 2029.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "The Awami League is banned, but its supporters hold protests. One person died in clashes with police on 10 November, and on 19 December six Awami League activists died in clashes with the Border Guard in Gopalganj. Hasina and relatives were sentenced to prison in February over illegal property deals. On 4 December the Kuki-Chin National Front, an armed group, killed four border guards.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Relations with India are tense. The 30-year Ganges Water Sharing Treaty expired on 12 December 2026 without renewal because of disagreement about how to share water in the dry season. On 7 and 8 December the air force said that it acted against nine Indian drones in its airspace. China is the largest trading partner, with 15% of trade, and India is second with 8%. In June the foreign minister, Khalilur Rahman, was elected president of the UN General Assembly.",
+   "refs": [
+    1,
+    4
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "The BNP governs with a large majority until the next election, due by 2031. Jamaat-e-Islami leads an opposition of 87 seats.",
+   "refs": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth recovers slowly: the World Bank forecasts 3.8% in 2026, 4.6% in 2027 and 5.5% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "Unrest around the banned Awami League continues. Its supporters held large protests in November and December 2026, and clashes with security forces killed people.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not settled how Bangladesh and India will share the Ganges water now that the treaty has expired. This depends on talks between the two governments about dry-season allocation at the Farakka Barrage.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-11-24",
+   "text": "Bangladesh is scheduled to graduate from least developed country status",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "date": "2031-03",
+   "text": "Latest date for the next general election",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-03",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Jatiya Sangsad",
+  "seats": 350
+ },
+ "partiesNote": {
+  "text": "The Awami League is banned and has no seats. Jamaat-e-Islami won 68 of the 300 elected seats and holds 75 in total; its 11 Party Alliance has 87. The BNP's government group includes three small allied parties, and seven independents support it. Four members sit on the crossbenches.",
+  "refs": [
+   2,
+   8,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "Bangladesh Nationalist Party",
+   "short": "BNP",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 246,
+   "aims": [
+    "Give a Family Card to 4 million households to support monthly family income, and a Farmer Card with subsidised services",
+    "Create 10 million jobs within 18 months",
+    "Reopen meals in primary schools and give each teacher a tablet",
+    "Opposes writing secularism and pluralism into the constitution; it says that it is not secular"
+   ],
+   "refs": [
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Bangladesh Jamaat-e-Islami",
+   "short": "Jamaat",
+   "role": "opposition",
+   "position": "Islamist, right-wing",
+   "seats": 75,
+   "aims": [
+    "Turn Bangladesh into an \"Islamic welfare state\"",
+    "Extensive tax cuts, lower VAT and interest-free loans",
+    "Public–private ownership of factories with workers' ownership"
+   ],
+   "refs": [
+    2,
+    8,
+    12
+   ]
+  },
+  {
+   "name": "National Citizen Party",
+   "short": "NCP",
+   "role": "opposition",
+   "position": "Reformist, youth-led",
+   "seats": 8,
+   "aims": [
+    "Says secularism has divided people, and wants a \"politics of harmony\"",
+    "Opposes extremism, pro-Pakistan views and extreme Awami League or pro-India views"
+   ],
+   "refs": [
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Awami League",
+   "short": "AL",
+   "role": "outside",
+   "position": "Secular Bengali nationalist",
+   "seats": 0,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392400782",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2026 Bangladeshi general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391730758",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "2026 Bangladeshi presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386582701",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392557546",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390585754",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Jatiya Sangsad",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392691136",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "11 Party Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392691193",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Bangladesh Nationalist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392392139",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2026 Bangladeshi general election",
+   "url": "https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election",
+   "date": null,
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Bangladesh Jamaat-e-Islami",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392839200",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Citizen Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390846135",
+   "date": "2026-12-11"
+  }
+ ]
+}

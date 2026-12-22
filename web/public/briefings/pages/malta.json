@@ -1,0 +1,212 @@
+{
+ "id": "malta",
+ "name": "Malta",
+ "asOf": "2026-12-22",
+ "summary": "Malta's Labour Party under Prime Minister Robert Abela won a fourth term in a snap election on 30 May 2026, though the Nationalist opposition narrowed the gap. The economy grows fast and the next general election is due by 2031.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "Prime Minister",
+   "name": "Robert Abela",
+   "party": "Labour Party"
+  },
+  {
+   "role": "President",
+   "name": "Myriam Spiteri Debono",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Robert Abela called a snap election for 30 May 2026, citing geopolitical instability, and the Labour Party won a fourth consecutive term, a first for any Maltese party. Labour won 52% of first preferences and 42 of the 79 seats; the Nationalist Party under Alex Borg won 45% and 37 seats. The gap between the two parties shrank to 21,721 votes from 39,474 in 2022. The seat totals include extra seats given by corrective mechanisms for proportionality and for gender balance. On 2 September businessman Yorgen Fenech was acquitted on charges linked to the 2017 murder of the journalist Daphne Caruana Galizia. Transparency International ranked Malta 65th in a report of February 2025, a fall from its earlier record of clean governance.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Malta's economy is built on services, including tourism, gaming, finance, aircraft and ship registration, and on foreign trade and electronics manufacturing. Growth was 5.3% in 2024 and 4.7% in 2025. Consumer prices rose by 2.4% in 2025, and unemployment was only 2.9%. Malta produces about 20% of its own food and has no domestic energy source.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "On 3 March 2026 a suspected Ukrainian naval drone attacked the Russian tanker Arctic Metagaz off the coast of Malta, and all 30 crew were rescued. On 7 June a boat carrying migrants capsized southeast of Malta, killing at least 10 people.",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Parliament elects a president in March 2029, when the term of Myriam Spiteri Debono ends. The Labour government has a majority in the vote.",
+   "refs": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by June 2031, unless the prime minister calls it earlier, as Abela did in 2026.",
+   "refs": [
+    4,
+    7
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether the Nationalist Party can overturn Labour's lead is undecided. It closed the gap to 21,721 votes in 2026 but has lost the last four elections.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-03",
+   "text": "Election of the president by Parliament; the term of the present president ends in 2029",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2031-06",
+   "text": "Latest date for the next general election",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-03",
+  "what": "Presidential election by Parliament",
+  "by": true
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 79
+ },
+ "partiesNote": {
+  "text": "Only two parties hold seats. Smaller parties such as AD+PD, a merger of the green Democratic Alternative and the Democratic Party, and Momentum won no seats in 2026. Seat totals include corrective seats.",
+  "refs": [
+   3,
+   4,
+   9,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "Labour Party",
+   "short": "PL",
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 42,
+   "aims": [
+    "Replace the in-work benefit cheque with a tax-free bonus of €1,000 a year for workers",
+    "Exempt young people from income tax on their first €30,000 a year for their first three years at work",
+    "Give businesses a 60% tax credit on investment in digitalisation, automation and AI, with €120 million set aside"
+   ],
+   "refs": [
+    3,
+    4,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Nationalist Party",
+   "short": "PN",
+   "role": "opposition",
+   "position": "Centre-right, Christian democratic",
+   "seats": 37,
+   "aims": [
+    "Keep Malta in the European Union",
+    "Support for divorce and other liberal ideas, a change since the party opposed divorce in 2011"
+   ],
+   "refs": [
+    3,
+    4,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391998657",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 in Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390251600",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Parliament of Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388756614",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Maltese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392091188",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Economy of Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390003096",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2024 Maltese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1302288049",
+   "date": "2025-07-24"
+  },
+  {
+   "title": "Democratic Alternative (Malta)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980708",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Democratic Party (Malta)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023653",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Labour Party (Malta)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388968788",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Int Malta: Labour Party election manifesto 2026",
+   "url": "https://intmalta.com/wp-content/uploads/2026/05/MANIFESTO-INT-MALTA.pdf",
+   "date": "2026-05",
+   "publisher": "Labour Party (Malta)"
+  },
+  {
+   "title": "Nationalist Party (Malta)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389109212",
+   "date": "2026-12-01"
+  }
+ ]
+}

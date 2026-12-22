@@ -1,0 +1,368 @@
+{
+ "id": "montenegro",
+ "name": "Montenegro",
+ "asOf": "2026-12-22",
+ "summary": "Montenegro is a candidate for EU membership, run by a broad coalition led by Prime Minister Milojko Spajić's Europe Now! movement. The coalition stretches from pro-Serbian parties to Albanian and Bosniak minority parties. A parliamentary election is due by 30 June 2027.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Jakov Milatović",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Milojko Spajić",
+   "party": "Europe Now!"
+  },
+  {
+   "role": "President of the Parliament",
+   "name": "Andrija Mandić",
+   "party": "New Serb Democracy"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Milojko Spajić has led the government since 31 October 2023, after the election of June 2023 left his Europe Now! movement as the largest party with 24 of 81 seats. The cabinet has 46 seats from its own parties and four more votes from smaller groups. Its parties include Europe Now!, the pro-Serbian New Serb Democracy, and Bosniak and Albanian parties. The Democratic Party of Socialists, which ruled for decades until 2020, is the largest opposition party. Every government since 2006 has been a coalition of at least three parties.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "The economy is mostly services, and tourism is growing. Montenegro uses the euro without being in the eurozone. Growth was 3.3% in 2025, and unemployment was 13.6%. Public debt is high compared with other countries in the region. Roads are not yet at motorway standard, and building new motorways is a national priority.",
+   "refs": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Montenegro has been a candidate for EU membership since 2010. On 26 January 2026 truck drivers blocked border crossings across the country in protest at the EU's new Entry/Exit System for border checks. In June 2026 the state banned 87 Serbian nationals from entering when they arrived on a chartered flight to Tivat, citing security concerns before a summit between EU and Balkan leaders.",
+   "refs": [
+    7,
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A parliamentary election takes place by 30 June 2027, as the four-year term of the 81-seat parliament ends. A presidential election follows around April 2028.",
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The economy keeps growing at a moderate rate. The World Bank forecasts 2.9% in 2026 and 3.1% in 2027 and 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who leads the next government is undecided. It depends on the 2027 vote and on coalition talks. Every government since 2006 has needed at least three parties, and in 2023 the largest party won only 24 of 81 seats.",
+   "refs": [
+    1,
+    10
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06-30",
+   "text": "Latest date for the parliamentary election",
+   "refs": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "date": "2028-04",
+   "text": "Latest date for the presidential election",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-06-30",
+  "what": "Parliamentary election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 81
+ },
+ "partiesNote": {
+  "text": "Seats are those that each party holds now, not the 2023 list results: For the Future of Montenegro is a coalition whose members sit on both sides. New Serb Democracy is in government with 9 seats, and the Democratic People's Party is in opposition with 3. Four more votes for the government come from smaller groups and independents.",
+  "refs": [
+   2,
+   11
+  ]
+ },
+ "parties": [
+  {
+   "name": "Europe Now!",
+   "short": "PES",
+   "role": "government",
+   "position": "Centre to centre-right",
+   "seats": 19,
+   "aims": [
+    "Free-market economic reforms",
+    "European integration",
+    "Anti-corruption policy"
+   ],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "New Serb Democracy",
+   "short": "NSD",
+   "role": "government",
+   "position": "Right-wing, Serb nationalist",
+   "seats": 9,
+   "aims": [
+    "Montenegro joins the European Union",
+    "Change the national symbols and make Serbian a language of the constitution",
+    "Serbian–Montenegrin unionism",
+    "Keep NATO membership, which its president says benefits Montenegro"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Democratic Montenegro",
+   "short": "DCG",
+   "role": "government",
+   "position": "Conservative liberal, centrist",
+   "seats": 7,
+   "aims": [],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Bosniak Party",
+   "short": "BS",
+   "role": "government",
+   "position": "Conservative, Bosniak minority",
+   "seats": 6,
+   "aims": [
+    "Give Bosniaks their own programmes in the Bosnian language, with their own editorial teams, on the public broadcaster",
+    "Keep majority state ownership of strategic state companies",
+    "Reduce lagging and depopulation in the north of Montenegro",
+    "Build a secular state with equal treatment of all faith communities and fair return of their property"
+   ],
+   "refs": [
+    2,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Socialist People's Party of Montenegro",
+   "short": "SNP",
+   "role": "government",
+   "position": "Centre-left, socially conservative",
+   "seats": 2,
+   "aims": [
+    "Montenegro joins the European Union"
+   ],
+   "refs": [
+    2,
+    17
+   ]
+  },
+  {
+   "name": "Albanian Forum",
+   "short": "FSH",
+   "role": "government",
+   "position": "Conservative, Albanian minority",
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    2,
+    18
+   ]
+  },
+  {
+   "name": "Democratic Party of Socialists of Montenegro",
+   "short": "DPS",
+   "role": "opposition",
+   "position": "Social democratic, populist",
+   "seats": 16,
+   "aims": [
+    "Closer ties with the West and the EU, and an anti-Russian line on the war in Ukraine",
+    "Support for the rights of the Montenegrin Orthodox Church, which it said in 2019 it wants to re-establish",
+    "An emphasis on Montenegrin identity and statehood"
+   ],
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "United Reform Action",
+   "short": "URA",
+   "role": "opposition",
+   "position": "Green liberal, social liberal",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    2,
+    19
+   ]
+  },
+  {
+   "name": "Democratic People's Party",
+   "short": "DNP",
+   "role": "opposition",
+   "position": "Serb interests, socially conservative",
+   "seats": 3,
+   "aims": [
+    "Make Serbian the official language in the constitution",
+    "Serbian–Montenegrin unionism",
+    "Oppose Montenegrin sanctions on Russia"
+   ],
+   "refs": [
+    2,
+    20
+   ]
+  },
+  {
+   "name": "Social Democrats of Montenegro",
+   "short": "SD",
+   "role": "opposition",
+   "position": "Centre-left",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    2,
+    21
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391297905",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Parliament of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392521228",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "2027 Montenegrin parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392817267",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Party of Socialists of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392530075",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Economy of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386761398",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382191466",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Politics of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371599643",
+   "date": "2026-08-27"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2023 Montenegrin parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392505927",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "For the Future of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392559696",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Europe Now!",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392384837",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "New Serb Democracy",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392228915",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Democratic Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392431767",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Bosniak Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392405922",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Program Bošnjačke stranke",
+   "url": "https://www.bscg.me/dokumenti-bosnjacke-stranke/program-bosnjacke-stranke/",
+   "date": null,
+   "publisher": "Bosniak Party"
+  },
+  {
+   "title": "Socialist People's Party of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969816",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Albanian Forum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392505848",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "United Reform Action",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390530664",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Democratic People's Party (Montenegro)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389023369",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democrats of Montenegro",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392267012",
+   "date": "2026-12-18"
+  }
+ ]
+}

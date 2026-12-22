@@ -1,0 +1,310 @@
+{
+ "id": "vanuatu",
+ "name": "Vanuatu",
+ "asOf": "2026-12-22",
+ "summary": "Vanuatu is run by a broad coalition under Prime Minister Jotham Napat, which holds 40 of 52 seats. The country keeps being hit by disasters, and in 2026 it signed a new security agreement with Australia.",
+ "system": "Parliamentary republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Nikenike Vurobaravu",
+   "party": null
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Jotham Napat",
+   "party": "Leaders Party of Vanuatu"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "No party won a majority in the snap election of 16 January 2025, and a coalition government formed on 27 January. Jotham Napat has been prime minister since 11 February 2025. His coalition now holds 40 of 52 seats, and the opposition, led by Ishmael Kalsakau, is made up of the Union of Moderate Parties and the Rural Development Party, six seats each. Governments here are usually coalitions of many small parties, and prime ministers are often ousted in no-confidence votes. The main issues include land rights, the sale of citizenship to foreigners, corruption, and climate change.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Disasters marked 2026. A magnitude 7.3 earthquake hit Penama on 29 March, and the Manaro Voui volcano on Ambae erupted on 25 August. On 11 September the ferry MV Matui sank between Espiritu Santo and Ambae, with one person dead and 30 missing. On 16 December the Fund for Responding to Loss and Damage granted Vanuatu $18.2 million.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "On 29 June 2026 Australia and Vanuatu signed the Nakamal Agreement in Canberra, on security, economic development, climate resilience and the protection of infrastructure. Australia stays Vanuatu's main security and policing partner.",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Most people live from farming, and copra, timber, beef, cocoa and kava are the main exports. The World Bank expects growth to slow to 2.3% in 2026 from 3.7% in 2025. Inflation was only 0.7% in 2025.",
+   "refs": [
+    5,
+    6
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Vanuatu has to choose a president by electoral college around July 2027, as the president's five-year term runs out.",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next parliamentary election is due by January 2029. Until then the coalition's 40 seats make it hard to remove, though changes of side are common in Vanuatu.",
+   "refs": [
+    1,
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays modest, with World Bank forecasts of 2.3% in 2026, 2.7% in 2027 and 2.3% in 2028.",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Natural disasters and their cost are the main risk to the economy. Vanuatu had an earthquake, a volcanic eruption and a ferry sinking in 2026, and the outcome depends on how many more strike and on how much climate aid arrives.",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-07",
+   "text": "Election of the president by an electoral college of members of parliament and regional council presidents",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2029-01",
+   "text": "Parliamentary election, latest date",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-07",
+  "what": "Presidential election by electoral college",
+  "by": true
+ },
+ "chamber": {
+  "name": "Parliament",
+  "seats": 52
+ },
+ "partiesNote": {
+  "text": "Many parties are small and alliances change often. The government list below holds 40 seats in five parties. The opposition has 12 in two parties.",
+  "refs": [
+   1,
+   2
+  ]
+ },
+ "parties": [
+  {
+   "name": "Leaders Party of Vanuatu",
+   "short": "LPV",
+   "role": "government",
+   "position": null,
+   "seats": 12,
+   "aims": [
+    "Create a Santo economic hub with special economic zones and a one-stop shop for investors (plan of the coalition that it leads, 2025)",
+    "Set up a Health Services Commission and a medical insurance scheme for citizens",
+    "Deregister political parties that break the rules, and raise the number of supporters that a candidate needs",
+    "Ban the export of round logs"
+   ],
+   "refs": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Iauko Group",
+   "short": "IG",
+   "role": "government",
+   "position": null,
+   "seats": 9,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Vanua'aku Pati",
+   "short": "VP",
+   "role": "government",
+   "position": "Socialist, nationalist",
+   "seats": 7,
+   "aims": [
+    "Finish the Efate ring road and Santo East Coast Road and upgrade airports and ports (2026 budget)",
+    "Recruit more doctors and specialists and upgrade health facilities",
+    "Implement the National Loss and Damage Policy and the National Adaptation Plan on climate change"
+   ],
+   "refs": [
+    2,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Land and Justice Party",
+   "short": "GJP",
+   "role": "government",
+   "position": "Traditionalist, pro-indigenous",
+   "seats": 6,
+   "aims": [
+    "Stop people from selling land to investors",
+    "Make more use of the customary courts, where chiefs act as mediators",
+    "Bring a generational change in Vanuatu's leadership"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "Reunification Movement for Change",
+   "short": "RMC",
+   "role": "government",
+   "position": "Culturally conservative, Francophone",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Union of Moderate Parties",
+   "short": "UMP",
+   "role": "opposition",
+   "position": "Liberal conservative",
+   "seats": 6,
+   "aims": [
+    "Decentralise power"
+   ],
+   "refs": [
+    2,
+    16
+   ]
+  },
+  {
+   "name": "Rural Development Party",
+   "short": "RDP",
+   "role": "opposition",
+   "position": "Agrarian",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    2,
+    17
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Politics of Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385799279",
+   "date": "2026-11-15"
+  },
+  {
+   "title": "Parliament of Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388747185",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Vanuatuan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381689689",
+   "date": "2026-10-24"
+  },
+  {
+   "title": "2026 in Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392219605",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Economy of Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379636148",
+   "date": "2026-10-11"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544374",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Leaders Party of Vanuatu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389226067",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "100 Day Plan, February 2025: Policy directives for the next 100 days",
+   "url": "https://pmo.gov.vu/images/Governments%20100%20Day%20Plan/Final%20100%20Day%20Plan.pdf",
+   "date": "2025-02",
+   "publisher": "Prime Minister's Office of Vanuatu"
+  },
+  {
+   "title": "Iauko Group",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389226174",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Vanua'aku Pati",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227445",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Vanuatu's 2026 Budget: Building a Stronger, Smarter, and More United Nation",
+   "url": "https://pmo.gov.vu/en/public-information/press-release/1137-vanuatu-s-2026-budget-building-a-stronger,-smarter,-and-more-united-nation.html",
+   "date": "2025-11",
+   "publisher": "Prime Minister's Office of Vanuatu"
+  },
+  {
+   "title": "Land and Justice Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227353",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Reunification Movement for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227950",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Union of Moderate Parties",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227165",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rural Development Party (Vanuatu)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389227585",
+   "date": "2026-12-02"
+  }
+ ]
+}

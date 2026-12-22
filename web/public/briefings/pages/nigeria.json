@@ -1,0 +1,337 @@
+{
+ "id": "nigeria",
+ "name": "Nigeria",
+ "asOf": "2026-12-22",
+ "summary": "Nigeria votes for president and parliament on 16 January 2027, and President Bola Tinubu seeks a second term. His party dominates both houses, and the economy is growing at about 4%. Armed gangs and jihadists kill many people across the north and centre.",
+ "system": "Federal presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Bola Tinubu",
+   "party": "All Progressives Congress"
+  },
+  {
+   "role": "Vice President",
+   "name": "Kashim Shettima",
+   "party": "All Progressives Congress"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "President Tinubu of the All Progressives Congress (APC) took office in May 2023 and says he will run for a second term. The APC holds 242 of 360 seats in the House of Representatives and 88 of 109 in the Senate. The opposition tried to unite behind the African Democratic Congress (ADC), which former vice president Atiku Abubakar joined in 2025. Peter Obi joined it in March 2026 and left in May, citing internal crises and legal disputes. In June a federal court ordered the electoral commission to deregister the ADC and four other parties. The APC rejects the claim that it wants a one-party state. In December Tinubu signed an amendment that creates state police.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth is about 4% a year, and inflation was 23% in 2025. Oil still brings about two thirds of state revenue, even if it is only about 9% of output. Ratings agencies raised Nigeria's rating in 2025 and 2026, FTSE Russell upgraded its status to frontier market in April, and the Dangote Refinery had the largest share offering in African history in September. Problems remain: the national power grid collapsed on 16 and 17 December, Uber left the country in September, and the United States put a 12.5% tariff on Nigerian goods in July.",
+   "refs": [
+    1,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Violence is widespread. In the north-east, Boko Haram and the Islamic State West Africa Province (ISWAP) attack soldiers and convoys, and the army freed 360 hostages in the Mandara Mountains in June. In Zamfara, Plateau, Niger and Benue states, armed bandits and gunmen kill villagers: at least 80 people died in villages in Barkin Ladi on 3 and 4 December. The United States withdrew most of its troops in July after an operation against ISWAP but still gives intelligence support. In November the defence minister launched a counterterrorism programme with the UN.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In July Nigeria evacuated 1,490 citizens from South Africa after apparent xenophobic attacks, and in September the National Assembly told its members to boycott legislative activities hosted by South Africa. In August more than 50 Muslim and Christian leaders signed an interfaith peace accord in Abuja.",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "General elections for president and parliament take place on 16 January 2027, and governors and state assemblies vote on 6 February. Tinubu is a candidate for a second term, and campaigning has been allowed since 19 August 2026.",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4%: the World Bank forecasts 4.1% in 2026 and 4.2% in 2027.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Attacks by armed groups continue in the north-east, north-west and centre: they were reported in every month from May to December 2026.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The constitutional amendment on state police, signed on 8 December after 28 of 36 state legislatures approved it, lets states have their own police. How and when states will set up forces is not yet settled.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The strength of the opposition in the election is open. It depends on whether Atiku Abubakar and other opposition leaders can agree on one vehicle, after the ADC lost Obi and faced a court order to deregister.",
+   "refs": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-16",
+   "text": "Presidential and National Assembly elections",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "text": "Governorship and state assembly elections",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-05",
+   "text": "End of the first term of President Tinubu",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-01-16",
+  "what": "Presidential and National Assembly elections",
+  "by": false
+ },
+ "chamber": {
+  "name": "House of Representatives",
+  "seats": 360
+ },
+ "partiesNote": {
+  "text": "The seats below are those of the House of Representatives. The African Democratic Congress, the main opposition coalition, has eight Senate seats; its one House member moved to the APC in May 2026.",
+  "refs": [
+   2,
+   3,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "All Progressives Congress",
+   "short": "APC",
+   "role": "government",
+   "position": "Big tent, socially conservative",
+   "seats": 242,
+   "aims": [
+    "Controlled market policies and a strong role for government regulation",
+    "National unity, with generally conservative stances on social issues"
+   ],
+   "refs": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Peoples Democratic Party",
+   "short": "PDP",
+   "role": "opposition",
+   "position": "Centre-right",
+   "seats": 72,
+   "aims": [
+    "Free-market policy and limited government regulation",
+    "Social conservatism on moral and religious grounds",
+    "State autonomy and religious freedom for the states"
+   ],
+   "refs": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Labour Party",
+   "short": "LP",
+   "role": "opposition",
+   "position": "Social democratic, populist",
+   "seats": 22,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "New Nigeria People's Party",
+   "short": "NNPP",
+   "role": "opposition",
+   "position": "Populist, welfarist",
+   "seats": 15,
+   "aims": [],
+   "refs": [
+    2,
+    11
+   ]
+  },
+  {
+   "name": "All Progressives Grand Alliance",
+   "short": "APGA",
+   "role": "opposition",
+   "position": "Nationalist, federalist",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Social Democratic Party",
+   "short": "SDP",
+   "role": "opposition",
+   "position": "Centre-left",
+   "seats": 2,
+   "aims": [
+    "Improve welfare and fight for social justice",
+    "Reduce rural poverty through support for community development"
+   ],
+   "refs": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Young Progressives Party",
+   "short": "YPP",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 1,
+   "aims": [
+    "Improve welfare, fight for social justice and give all citizens equal opportunities"
+   ],
+   "refs": [
+    2,
+    14
+   ]
+  },
+  {
+   "name": "African Democratic Congress",
+   "short": "ADC",
+   "role": "opposition",
+   "position": "Big tent",
+   "seats": null,
+   "aims": [
+    "Pass a law that makes federal, state and local governments publish quarterly revenue and spending reports",
+    "Declare a National State of Emergency on Education, with focus on out-of-school children and technical and vocational training",
+    "Set up multi-layered policing with federal, state and community forces, and special units against kidnapping and banditry",
+    "Build a national transport network of rail, roads, ports and airports, with private firms operating rail, ports and airports"
+   ],
+   "refs": [
+    3,
+    5,
+    15,
+    16
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392434839",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "House of Representatives (Nigeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392428736",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2027 Nigerian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392738854",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "All Progressives Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389910565",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "African Democratic Congress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027429",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392398305",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Economy of Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391296235",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Peoples Democratic Party (Nigeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388970051",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Labour Party (Nigeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392419362",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "New Nigeria People's Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389030291",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "All Progressives Grand Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388979856",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Social Democratic Party (Nigeria)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390474516",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Young Progressives Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389492652",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "ADC presents Green Book and Orange Book, defining a new direction for Nigeria",
+   "url": "https://adc.org.ng/news-single/adc-presents-green-book-and-orange-book-defining-a-new-direction-for-nigeria",
+   "date": "2026-12-08",
+   "publisher": "African Democratic Congress"
+  },
+  {
+   "title": "The Green Book: ADC manifesto 2027-2031",
+   "url": "https://adc.org.ng/assets/documents/the-green-book-adc-manifesto.pdf",
+   "date": "2026-12",
+   "publisher": "African Democratic Congress"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "mozambique",
+ "name": "Mozambique",
+ "asOf": "2026-12-22",
+ "summary": "Mozambique is ruled by FRELIMO, which has governed since 1975, and President Daniel Chapo. The disputed election of 2024 left a deep political split, and the economy shrank in 2025 and is expected to grow only slowly.",
+ "system": "Semi-presidential republic, dominant-party",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Daniel Chapo",
+   "party": "FRELIMO"
+  },
+  {
+   "role": "Prime Minister",
+   "name": "Maria Benvinda Levy",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "FRELIMO was declared the winner of the election of October 2024, and its candidate Daniel Chapo became president. Venâncio Mondlane, who ran for the party PODEMOS, disputed the result and said his own data showed 53% of the vote for him. The Episcopal Conference of Mozambique and the European Union also questioned the result. Deadly protests followed, and at least 400 people died, mostly demonstrators killed by police and army forces. The Economist Democracy Index calls the country an authoritarian regime because of election manipulation, and FRELIMO holds 171 of 250 seats.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Mozambique is a low-income country, and most workers farm small plots to feed their families. The economy shrank in 2025 and the World Bank expects growth of only 0.9% in 2026. A big gas project in Cabo Delgado province, run by TotalEnergies, restarted in January 2026 after a pause of five years caused by the Battle of Palma. The country depends on foreign aid for much of its budget.",
+   "refs": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Disasters hit the country in 2026. Floods killed at least 13 people, mostly in Maputo, in January, and Cyclone Gezani killed at least four people in Inhambane province in February. In June unidentified gunmen shot dead the bishop of Quelimane, Osório Citora Afonso, in his residence.",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Mozambique has faced insurgencies from the jihadist group Al-Shabaab and, in the past, from the party RENAMO. Police and army forces killed many demonstrators in the protests after the 2024 election. In Cabo Delgado the gas project restarted in January 2026, five years after the attack on Palma had stopped it.",
+   "refs": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Growth stays low. The World Bank forecasts 0.9% in 2026, 1.6% in 2027 and 2.5% in 2028, after a fall of 0.2% in 2025.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "The next general election takes place by October 2029. FRELIMO, with 171 of 250 seats, goes into it as the dominant party.",
+   "refs": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Political calm is not certain. It depends on whether the opposition, which says the 2024 election was rigged, accepts the system and whether the state again meets protest with force.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-10",
+   "text": "Latest date for the general election (president and parliament)",
+   "refs": [
+    8,
+    9
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-10",
+  "what": "General election",
+  "by": true
+ },
+ "chamber": {
+  "name": "Assembly of the Republic",
+  "seats": 250
+ },
+ "partiesNote": {
+  "text": "FRELIMO has governed since independence in 1975. Observers from the European Union and the Carter Foundation have found irregularities in elections, and the opposition often alleges fraud. Parties need 5% of the national vote to enter parliament.",
+  "refs": [
+   1,
+   2,
+   10
+  ]
+ },
+ "parties": [
+  {
+   "name": "FRELIMO",
+   "short": "FRELIMO",
+   "role": "government",
+   "position": "Democratic socialist, nationalist",
+   "seats": 171,
+   "aims": [],
+   "refs": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "PODEMOS",
+   "short": "PODEMOS",
+   "role": "opposition",
+   "position": "Left-wing populist",
+   "seats": 43,
+   "aims": [],
+   "refs": [
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "name": "RENAMO",
+   "short": "RENAMO",
+   "role": "opposition",
+   "position": "Conservative, economically liberal",
+   "seats": 28,
+   "aims": [],
+   "refs": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Democratic Movement of Mozambique",
+   "short": "MDM",
+   "role": "opposition",
+   "position": "Christian democratic",
+   "seats": 8,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Politics of Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391106656",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Assembly of the Republic (Mozambique)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391282875",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "2024 Mozambican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1359717044",
+   "date": "2026-06-16"
+  },
+  {
+   "title": "Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391173392",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "2026 in Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391096936",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Economy of Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391205991",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Next Mozambican general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385682603",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "FRELIMO",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388969332",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Optimist Party for the Development of Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389038588",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "RENAMO",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392658093",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Democratic Movement of Mozambique",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389006301",
+   "date": "2026-12-01"
+  }
+ ]
+}

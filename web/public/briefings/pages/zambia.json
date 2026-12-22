@@ -1,0 +1,220 @@
+{
+ "id": "zambia",
+ "name": "Zambia",
+ "asOf": "2026-12-22",
+ "summary": "President Hakainde Hichilema won a second term in August 2026 with about 61% of the vote. His main rival, Brian Mundubile, was arrested during the count and is charged with treason. Debt, living costs and power shortages are the main economic issues.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Hakainde Hichilema",
+   "party": "United Party for National Development"
+  },
+  {
+   "role": "Vice-President",
+   "name": "Mutale Nalumango",
+   "party": "United Party for National Development"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Hichilema won the election of 13 August 2026 in the first round with 60.64% of the vote, against 37.72% for Brian Mundubile of the National Reconciliation Party for Unity and Prosperity (NRPUP). International observers said that the vote was free and transparent but not fair, because of the misuse of state resources and limits on opposition campaigns. Mundubile was arrested in a raid during the count, and refused to accept the result. He alleged Tanzanian interference and was charged with treason on 30 August. Hichilema's party, the UPND, holds a majority in the National Assembly. Hichilema was sworn in on 1 September.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Zambia defaulted on its debt in 2020, and Hichilema's government has since restructured it and tried to attract investment and raise copper output. Copper and cobalt are the main exports, so prices decide much of the outlook. Inflation was 13.9% in 2025. The cost of living, unemployment, poverty and electricity shortages remain the main worries, especially for young and low-income voters, and the gains of recovery have not reached all households.",
+   "refs": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Freedom House calls Zambia \"Partly Free\" and notes limits on opposition gatherings and uneven use of public order laws. The government has prosecuted critics for inciting disorder. In February 2026 police arrested the secretary general of the National Democratic Congress over an altered picture of the president.",
+   "refs": [
+    1,
+    4,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "Hichilema governs with a clear majority in the National Assembly until the next general election in August 2031.",
+   "refs": [
+    2,
+    8
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays moderate: the World Bank forecasts 4.4% in 2026 and 4.7% in 2027, and the copper price and electricity supply affect the outcome.",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "The treason case against Mundubile will show how far the government pursues its main opponent. It is not known when a court will rule, and Mundubile has refused to accept the election result.",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2031-08",
+   "text": "Latest date for the next general election",
+   "refs": [
+    2,
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2031-08",
+  "what": "General election (president and National Assembly)",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 280
+ },
+ "partiesNote": {
+  "text": "Reports of the seat counts differ. Right after the election the UPND was credited with 160 and the NRPUP with 76 of 278 seats; the figures here are the newest. Independents hold 20 seats, and 14 more go to the president's nominees and ex officio members. The NRPUP was founded in 2026 and belongs to the Tonse Alliance.",
+  "refs": [
+   2,
+   3,
+   9
+  ]
+ },
+ "parties": [
+  {
+   "name": "United Party for National Development",
+   "short": "UPND",
+   "role": "government",
+   "position": "Centrist, liberal",
+   "seats": 171,
+   "aims": [
+    "Free-market policies, human rights and democratic governance",
+    "Continue the debt restructuring, attract foreign investment and expand copper production"
+   ],
+   "refs": [
+    2,
+    3,
+    10
+   ]
+  },
+  {
+   "name": "National Reconciliation Party for Unity and Prosperity",
+   "short": "NRPUP",
+   "role": "opposition",
+   "position": null,
+   "seats": 67,
+   "aims": [
+    "Repeal the Cyber Crimes and Cyber Security laws, which the party calls repressive (2026 campaign)",
+    "Give copper scavengers mineral rights and equipment, and raise the share of local suppliers in mining",
+    "Expand the Social Cash Transfer payments to all eligible citizens"
+   ],
+   "refs": [
+    2,
+    3,
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Resolute Party",
+   "short": "RP",
+   "role": "opposition",
+   "position": "Socialist",
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    2,
+    13
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "2026 in Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392216519",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "National Assembly of Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388746545",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2026 Zambian general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390090400",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391157462",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Economy of Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392172141",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Politics of Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390989552",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Reconciliation Party for Unity and Prosperity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041487",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "United Party for National Development",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388974544",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Mundubile, Makebu begin presidential race with Kitwe rally",
+   "url": "https://www.zambiamonitor.com/?p=87771",
+   "date": "2026-06-14",
+   "publisher": "Zambia Monitor"
+  },
+  {
+   "title": "Makebi Zulu says UPND's unfulfilled promises will cost it power as Mundubile unveils NRPUP pledges",
+   "url": "https://zambianobserver.com/makebi-zulu-says-upnds-unfulfilled-promises-will-cost-it-power-as-mundubile-unveils-nrpup-pledges/",
+   "date": "2026-07-05",
+   "publisher": "The Zambian Observer"
+  },
+  {
+   "title": "Resolute Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389041502",
+   "date": "2026-12-01"
+  }
+ ]
+}

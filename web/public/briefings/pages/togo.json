@@ -1,0 +1,189 @@
+{
+ "id": "togo",
+ "name": "Togo",
+ "asOf": "2026-12-22",
+ "summary": "Togo is ruled by Faure Gnassingbé, who has held power since 2005 and since 2025 leads the government as President of the Council of Ministers. His party holds 108 of 113 seats, and critics say the opposition faces repression.",
+ "system": "Parliamentary republic, dominant-party system",
+ "leaders": [
+  {
+   "role": "President of the Council of Ministers (head of government)",
+   "name": "Faure Gnassingbé",
+   "party": "Union for the Republic"
+  },
+  {
+   "role": "President (head of state, largely ceremonial)",
+   "name": "Jean-Lucien Savi de Tové",
+   "party": "Pan-African Patriotic Convergence"
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Faure Gnassingbé has led Togo since 2005, when his father died. Constitutional changes in 2024 ended direct elections for the president. In May 2025 the National Assembly chose Jean-Lucien Savi de Tové, aged 86, as the only candidate, and he has a largely ceremonial role. Real power moved to the President of the Council of Ministers, the post that Gnassingbé took. His Union for the Republic (UNIR) won 108 of 113 seats in April 2024. Togo is a dominant-party system, and critics say that this is kept in place through repression of the opposition, election fraud and changes to the constitution.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Togo is a poor country that depends on subsistence farming. Cocoa, coffee, phosphates and cotton are main exports, and Togo serves as a regional trade centre. The IMF has ranked it among the poorest countries in the world. The World Bank expects growth to slow to 5% in 2026, while inflation was only 0.4% in 2025.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "In January 2026 Togo arrested the former president of Burkina Faso, Paul-Henri Sandaogo Damiba, and sent him to Ouagadougou after a request from the Burkinabé government. In May 2026 Togo allowed citizens of all African countries to enter for 30 days without a visa.",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "UNIR keeps control of government and parliament. It holds 108 of 113 seats, and the next votes are far away: the Assembly elects the president in May 2029, and parliamentary elections come in 2030.",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays at about 5% or more: the World Bank forecasts 5% in 2026, 5.8% in 2027 and 6.2% in 2028.",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2029-05",
+   "text": "Latest date for the next election of the president by the National Assembly",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "2030-06",
+   "text": "Latest date for the next parliamentary election",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "next": {
+  "date": "2029-05",
+  "what": "Election of the president by the National Assembly",
+  "by": true
+ },
+ "chamber": {
+  "name": "National Assembly",
+  "seats": 113
+ },
+ "partiesNote": {
+  "text": "Four small opposition parties share five seats: ADDI has 2, and the National Alliance for Change, the Dynamic for the Majority of the People (DMP) and the Democratic Forces for the Republic (FDR) have 1 each. The president, Savi de Tové, belongs to the Pan-African Patriotic Convergence but was nominated by UNIR.",
+  "refs": [
+   3,
+   4,
+   5
+  ]
+ },
+ "parties": [
+  {
+   "name": "Union for the Republic",
+   "short": "UNIR",
+   "role": "government",
+   "position": "Conservative, nationalist",
+   "seats": 108,
+   "aims": [],
+   "refs": [
+    3,
+    9
+   ]
+  },
+  {
+   "name": "National Alliance for Change",
+   "short": "ANC",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Alliance of Democrats for Integral Development",
+   "short": "ADDI",
+   "role": "opposition",
+   "position": null,
+   "seats": 2,
+   "aims": [],
+   "refs": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Togo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392374589",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Togo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389789095",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "2024 Togolese parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372667141",
+   "date": "2026-09-01"
+  },
+  {
+   "title": "2025 Togolese presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389886683",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Economy of Togo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384060307",
+   "date": "2026-11-06"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Togo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391843586",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Union for the Republic (Togo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020194",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Alliance for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389020478",
+   "date": "2026-12-01"
+  }
+ ]
+}

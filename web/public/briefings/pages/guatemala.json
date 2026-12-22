@@ -1,0 +1,370 @@
+{
+ "id": "guatemala",
+ "name": "Guatemala",
+ "asOf": "2026-12-22",
+ "summary": "President Bernardo Arévalo, an anti-corruption reformer, leads a bloc of 25 in the 160-seat Congress and cannot run again in the June 2027 election. His party was cancelled in March 2026. Prison revolts, gang violence and a new US tariff add to the pressure.",
+ "system": "Presidential republic",
+ "leaders": [
+  {
+   "role": "President",
+   "name": "Bernardo Arévalo",
+   "party": null
+  },
+  {
+   "role": "Vice President",
+   "name": "Karin Herrera",
+   "party": null
+  }
+ ],
+ "situation": [
+  {
+   "title": "Politics",
+   "text": "Bernardo Arévalo took office in January 2024 after he won the 2023 runoff with nearly 61%, even though prosecutors had tried to suspend his party, Movimiento Semilla. The party was cancelled in March 2026, but a Semilla bloc of 24 deputies still sits in Congress. The 160-seat Congress is split among many parties, and the largest, Vamos, holds 40 seats. Arévalo named Gabriel Estuardo García Luna as attorney-general in May 2026. Democracy has weakened since 2017.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "In January 2026 inmates rose in three prisons and held 46 guards hostage. Gangs killed seven police officers in retaliation for the rescue efforts, and Arévalo declared a 30-day state of siege on 18 January. In February a judge placed the jailed journalist José Rubén Zamora under house arrest while he awaits trial on money laundering charges.",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Guatemala has the largest economy in Central America, with growth of 4.3% in 2025. Still, 56% of people live in poverty, most jobs are informal, and money sent home from the United States is the largest source of foreign income. In July 2026 the United States put a 10% tariff on Guatemala, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    2,
+    7
+   ]
+  }
+ ],
+ "expected": [
+  {
+   "likelihood": "likely",
+   "text": "A new president will be chosen in 2027, as Arévalo is barred from a second term. The election is in June 2027, with a runoff in August if nobody wins a majority.",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "likelihood": "likely",
+   "text": "Growth stays near 4%, as the World Bank forecasts 3.7% in 2026, 3.8% in 2027 and 3.8% in 2028.",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "likelihood": "possible",
+   "text": "The legislative coalition of President Arévalo is expected to seek a reform of the Electoral Law before the 2027 vote.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Who wins in 2027 is undecided. The president's party, Semilla, was cancelled in March 2026, and Congress is divided among many parties, none with a clear lead.",
+   "refs": [
+    4,
+    6,
+    8
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-06",
+   "text": "General election: president, vice president, all 160 members of Congress and all mayors",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "date": "2027-08",
+   "text": "Presidential runoff, if no candidate wins a majority in June",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-06",
+  "what": "General election",
+  "by": false
+ },
+ "chamber": {
+  "name": "Congress of the Republic",
+  "seats": 160
+ },
+ "partiesNote": {
+  "text": "Congress is split among many parties. A bloc of 25 deputies, 24 of them from Semilla, makes up the government side. Semilla, the party of President Arévalo, was cancelled in March 2026, but its deputies still sit as a group. Vamos was the ruling party before Arévalo and won the most seats in 2023.",
+  "refs": [
+   4,
+   5,
+   6
+  ]
+ },
+ "parties": [
+  {
+   "name": "Movimiento Semilla",
+   "short": null,
+   "role": "government",
+   "position": "Centre-left, social democratic",
+   "seats": 24,
+   "aims": [],
+   "refs": [
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Vamos",
+   "short": "Vamos",
+   "role": "opposition",
+   "position": "Conservative, economic liberal",
+   "seats": 40,
+   "aims": [],
+   "refs": [
+    4,
+    10
+   ]
+  },
+  {
+   "name": "National Unity of Hope",
+   "short": "UNE",
+   "role": "opposition",
+   "position": "Populist, right-wing",
+   "seats": 27,
+   "aims": [
+    "Keep the bans on abortion and same-sex marriage",
+    "Social programmes for the poor"
+   ],
+   "refs": [
+    4,
+    11
+   ]
+  },
+  {
+   "name": "Cabal",
+   "short": null,
+   "role": "opposition",
+   "position": "Liberal, populist",
+   "seats": 18,
+   "aims": [
+    "In its 2023 programme: withdraw Guatemala from the Central American Parliament (Parlacen)",
+    "In its 2023 programme: cap Congress at 80 deputies and elect deputies as named persons, not from party lists"
+   ],
+   "refs": [
+    4,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Valor",
+   "short": null,
+   "role": "opposition",
+   "position": "National conservative, right-wing populist",
+   "seats": 11,
+   "aims": [],
+   "refs": [
+    4,
+    14
+   ]
+  },
+  {
+   "name": "Vision with Values",
+   "short": "ViVa",
+   "role": "opposition",
+   "position": "Christian right",
+   "seats": 9,
+   "aims": [],
+   "refs": [
+    4,
+    15
+   ]
+  },
+  {
+   "name": "Todos",
+   "short": null,
+   "role": "opposition",
+   "position": "Social conservative, Christian humanist",
+   "seats": 6,
+   "aims": [],
+   "refs": [
+    4,
+    16
+   ]
+  },
+  {
+   "name": "PPN",
+   "short": null,
+   "role": "opposition",
+   "position": null,
+   "seats": 5,
+   "aims": [],
+   "refs": [
+    4
+   ]
+  },
+  {
+   "name": "Will, Opportunity and Solidarity",
+   "short": "VOS",
+   "role": "opposition",
+   "position": "Social democratic",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    4,
+    17
+   ]
+  },
+  {
+   "name": "Bienestar Nacional",
+   "short": "BIEN",
+   "role": "opposition",
+   "position": "Liberal, populist",
+   "seats": 4,
+   "aims": [],
+   "refs": [
+    4,
+    18
+   ]
+  },
+  {
+   "name": "Commitment, Renewal and Order",
+   "short": "CREO",
+   "role": "opposition",
+   "position": "Economic liberal, socially conservative",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    4,
+    19
+   ]
+  },
+  {
+   "name": "Victory",
+   "short": "Victoria",
+   "role": "opposition",
+   "position": "Christian",
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    4,
+    20
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392832850",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2026 in Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382096897",
+   "date": "2026-10-26"
+  },
+  {
+   "title": "Politics of Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387486585",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Congress of the Republic of Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388743980",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2023 Guatemalan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389803762",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Movimiento Semilla",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389027259",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2027 Guatemalan general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391335170",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Vamos (Guatemala)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389026985",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "National Unity of Hope",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389803776",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Cabal (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034556",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Edmond Mulet, presidenciable de Cabal, presenta plan de Gobierno",
+   "url": "https://emisorasunidas.com/2023/03/27/edmond-mulet-candidato-presidente-cabal-plan/",
+   "date": "2023-03-27",
+   "publisher": "Emisoras Unidas"
+  },
+  {
+   "title": "Valor (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389026979",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Vision with Values",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391161609",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Todos (Guatemala)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021351",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Will, Opportunity and Solidarity",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034835",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Bienestar Nacional",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389026980",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Commitment, Renewal and Order",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021319",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Victory (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389021327",
+   "date": "2026-12-01"
+  }
+ ]
+}
