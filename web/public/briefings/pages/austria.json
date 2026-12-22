@@ -65,9 +65,9 @@
    "likelihood": "likely",
    "text": "A new president is elected in 2028. Alexander Van der Bellen has served two terms and cannot run again.",
    "refs": [
-    10,
     11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -85,8 +85,8 @@
    "date": "2028-10-17",
    "text": "Presidential election, expected date",
    "refs": [
-    10,
-    11
+    11,
+    12
    ]
   },
   {
@@ -94,7 +94,7 @@
    "text": "Latest date for the next election to the National Council",
    "refs": [
     4,
-    10
+    11
    ]
   }
  ],
@@ -122,10 +122,10 @@
    ],
    "refs": [
     2,
-    13,
-    14,
-    15,
-    16
+    23,
+    24,
+    25,
+    26
    ]
   },
   {
@@ -140,8 +140,8 @@
    ],
    "refs": [
     2,
-    17,
-    18
+    27,
+    28
    ]
   },
   {
@@ -174,7 +174,7 @@
    ],
    "refs": [
     2,
-    19
+    29
    ]
   },
   {
@@ -191,11 +191,53 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    30,
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on Austrian territory. The nearest case is a terrorism plot: in May 2026 a court in Vienna sentenced a 21-year-old man to 15 years in prison for taking part in the 2024 Vienna terrorism plot.",
+  "refs": [
+   1,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Austria's population to shrink from now on unless migration grows again, and almost a third of people will be 65 or older by 2050. Warming in the Alps threatens winter tourism and adds costs while fewer workers must pay for this.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Austria reached 9 million people in 2023, only because migration made up for more deaths than births. About 27.8% of residents had a migrant background in 2024, among the highest shares in the EU. A woman has 1.3 children on average. The UN expects the population to fall from now on, to 8.72 million in 2050 and 7.4 million in 2100, while the share of people aged 65 or more rises from 22% to 31% by 2050 and the working-age share falls from 64% to 57%. Austria will keep its size only as long as people keep arriving, and the pension system and health care depend on that.",
+    "refs": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Austrians use AI more than most: 34% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 37% of workers are in occupations that it can change, and 8.8% in jobs where most tasks could be automated (2025). The International Labour Organization (ILO) expects changed tasks more often than lost jobs, and office work is the most exposed. In an ageing country this may ease the lack of workers more than it removes jobs. The state uses AI itself: the economy ministry gave AI tools to about 1,200 staff. AI Mission Austria 2030 funded research in 2022 and 2023, a programme for AI skills is being developed for older and rural people, and the Labour Ministry plans an observatory to watch the effect on the labour market.",
+    "refs": [
+     14,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Temperatures in Austria have risen 1.8 °C since 1950, and the glaciers have lost much of their volume. The cost to the economy is expected to be 4.2 to 5.2 billion euros a year by mid-century: damage to infrastructure, fewer overnight winter tourists because of less snow, and heat-related illness. Alpine winters could become 4 to 6 °C warmer by the end of the century. Austria makes more than half of its electricity from hydropower, and 87% of its electricity came from renewables in 2023, and nuclear power is banned by law. Austrian parties have set climate neutrality by 2040 at the latest as the goal; the national plan to 2030 is a 36% cut in emissions from 2005, and a rise to 48% has been proposed. Rising energy demand in transport and construction pushed emissions up before 2020.",
+    "refs": [
+     6,
+     21,
+     22
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Austria",
@@ -243,6 +285,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -256,6 +303,51 @@
    "title": "2022 Austrian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1374858140",
    "date": "2026-09-14"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392277877",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Immigration to Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392050291",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Austria",
+   "url": "https://oecd.ai/en/dashboards/national/austria",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386299131",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Renewable energy in Austria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386157473",
+   "date": "2026-11-17"
   },
   {
    "title": "Austrian People's Party",

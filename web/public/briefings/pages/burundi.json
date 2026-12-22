@@ -2,7 +2,7 @@
  "id": "burundi",
  "name": "Burundi",
  "asOf": "2026-12-22",
- "summary": "Burundi is a dominant-party state: the CNDD-FDD of President Évariste Ndayishimiye holds almost every seat after a 2025 vote that shut out the main opposition. Poverty is deep, inflation is above 30%, and a presidential election is expected in May 2027.",
+ "summary": "Burundi is a dominant-party state: the CNDD-FDD of President Évariste Ndayishimiye holds almost every seat after a 2025 vote that shut out the main opposition. Poverty is deep, inflation has fallen from over 30% in 2025 to under 10%, and a presidential election is expected in May 2027.",
  "system": "Dominant-party presidential republic",
  "leaders": [
   {
@@ -34,11 +34,12 @@
   },
   {
    "title": "Economy",
-   "text": "Burundi is among the poorest countries in the world. Most people farm for their own needs, and coffee and tea are the main exports. Inflation was 34.1% in 2025 and growth was 4.3%, while GDP per person was only $254. Foreign aid is a large share of income, and corruption holds back the private sector. In January a scandal over billions of francs of misused fertiliser funds became public.",
+   "text": "Burundi is among the poorest countries in the world. Most people farm for their own needs, and coffee and tea are the main exports. Growth was 4.2% in 2025, and GDP per person was only $254. Inflation averaged 34% in 2025 but fell to 8.4% in August 2026 after good harvests and a halt to central bank financing of the deficit. Foreign aid is a large share of income, and corruption holds back the private sector. In January a scandal over billions of francs of misused fertiliser funds became public.",
    "refs": [
     1,
     2,
-    5
+    5,
+    6
    ]
   },
   {
@@ -55,13 +56,13 @@
    "text": "A presidential election is expected on 3 May 2027. The CNDD-FDD holds nearly every seat in parliament, and the main opposition party was excluded from the 2025 vote.",
    "refs": [
     3,
-    6,
-    7
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 4–5%: the World Bank forecasts 4.1% in 2026, 4.8% in 2027 and 4.9% in 2028. High inflation continues to cut people's buying power.",
+   "text": "Growth stays near 4–5%: the World Bank forecasts 4.1% in 2026, 4.8% in 2027 and 4.9% in 2028. Inflation has fallen sharply, but fuel shortages and a wide gap between official and market exchange rates keep prices under pressure.",
    "refs": [
     1,
     5
@@ -80,16 +81,16 @@
    "date": "2027-05-03",
    "text": "Presidential election, expected",
    "refs": [
-    6,
-    7
+    13,
+    14
    ]
   },
   {
    "date": "2030-07",
    "text": "Next parliamentary election",
    "refs": [
-    6,
-    8
+    13,
+    15
    ]
   }
  ],
@@ -107,7 +108,7 @@
   "refs": [
    1,
    3,
-   8
+   15
   ]
  },
  "parties": [
@@ -125,8 +126,8 @@
    "refs": [
     3,
     4,
-    9,
-    10
+    22,
+    23
    ]
   },
   {
@@ -138,7 +139,7 @@
    "aims": [],
    "refs": [
     3,
-    11
+    24
    ]
   },
   {
@@ -150,10 +151,79 @@
    "aims": [],
    "refs": [
     3,
-    12
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "Fighting inside Burundi is limited: the Uppsala Conflict Data Program counted 62 deaths in 2025 and one in the first three quarters of 2026. Burundi is involved in a war next door, in eastern DR Congo. Its army has intervened in the Kivu conflict there, with about 10,000 troops and 2,500 militia in 2025 by one estimate, and M23 offensives closed a border crossing for two months, until February 2026. Burundian rebels fight in that region too. The FNL, once a Hutu rebel group, is now a political party, though it is still counted among the militias that oppose Burundi in eastern Congo.",
+  "refs": [
+   2,
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Resistance for Rule of Law in Burundi",
+    "short": "RED-Tabara",
+    "stance": "fights",
+    "kind": "Burundian Tutsi rebel militia",
+    "area": "Eastern DR Congo",
+    "strength": null,
+    "aims": [
+     "Oppose the political control of the CNDD-FDD party"
+    ],
+    "now": "Formed in 2015 after the political crisis in Burundi and led by Melchiade Biremba since 2016. It is allied with other opposition groups, including the Popular Forces of Burundi. The Burundian army and the Imbonerakure militia made incursions into DR Congo in 2021 and 2022 to attack it.",
+    "refs": [
+     8,
+     11,
+     12
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Burundi, already crowded, will add about 9 million people by 2050 while 85% of its work is subsistence farming. Whether mining, coffee and the state's development plan make other work decides how they live.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Burundi has 4.6 children on average, and the UN expects 3.0 in 2050. The population grows from 14.7 million now to 24 million in 2050, in a country that already has about 442 people on each square kilometre. The share of working age rises from 54% to 62% by 2050. Around 85% of work is subsistence farming, so most of the growth must be absorbed by farms that are already crowded, or by new kinds of work. Many Burundians left during the civil war.",
+    "refs": [
+     1,
+     6,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Burundi is among the countries least touched by AI: about 8% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. In 2020 only 4% of workers were in jobs that AI can change, and 85% of employment is subsistence farming. The research base is small: six scientific papers per million people, almost all with foreign co-authors. The World Bank sees the use of AI in poor countries in advice for farmers, medical diagnosis and teaching, which also need reliable electricity and internet that many of these countries lack.",
+    "refs": [
+     1,
+     6,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The government's vision aims to make Burundi an emerging country by 2040 and a developed one by 2060. The economy is far from this: growth was 4.2% in 2025, reserves are low, and 85% of employment is low-productivity subsistence farming. Mining and coffee drive exports. Artisanal mining is already a leading source of foreign earnings, and the state is reforming rules to attract large mines.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Burundi has warmed by 0.7 to 0.9 °C since the 1930s, and projections show a further 1.5 to 2.5 °C by 2050. Floods and droughts are more frequent. The risk of water shortage is greatest in the north and north-east, and floods and drought both hit the Imbo plains in the west. Rising water in Lake Tanganyika has flooded the shore and once filled the port of Bujumbura. The country emits almost nothing, but it ranks 22nd among the most climate-vulnerable. Hydropower gives 95% of its electricity, so power depends on rainfall; it imports about 31% of the power it uses.",
+    "refs": [
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Burundi",
@@ -181,6 +251,43 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Burundi: overview",
+   "url": "https://www.worldbank.org/en/country/burundi/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Kivu conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392777354",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Forces of Liberation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388994007",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "RED-Tabara",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389912090",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "RED-Tabara",
+   "url": "https://en.wikipedia.org/wiki/RED-Tabara",
+   "date": "2026-12-06",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -194,6 +301,37 @@
    "title": "National Assembly (Burundi)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391504100",
    "date": "2026-12-14"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Burundi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386298878",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Energy in Burundi",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364077525",
+   "date": "2026-07-14"
   },
   {
    "title": "Vision Burundi Pays Emergent en 2040 et Pays Développé en 2060",

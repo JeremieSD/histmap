@@ -66,7 +66,7 @@
    "text": "It is open whether the United Workers' Party can build on its better than expected result. It has four seats and gained a one-point swing; the next general election is due by December 2031.",
    "refs": [
     2,
-    9
+    10
    ]
   }
  ],
@@ -75,14 +75,14 @@
    "date": "2028-09",
    "text": "Latest date for the next presidential election, by Parliament",
    "refs": [
-    9
+    10
    ]
   },
   {
    "date": "2031-12",
    "text": "Latest date for the next general election",
    "refs": [
-    9
+    10
    ]
   }
  ],
@@ -117,8 +117,8 @@
    "refs": [
     2,
     8,
-    10,
-    11
+    15,
+    16
    ]
   },
   {
@@ -135,10 +135,47 @@
    "refs": [
     2,
     4,
-    11
+    16
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Dominica.",
+  "refs": [
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Dominica's population is already shrinking because people leave and few children are born, and the UN expects it to fall by a quarter by 2100. A small island economy of farming, tourism and financial services will have to run with fewer workers and stronger storms.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Dominica's population has stopped growing, mostly because of emigration: the 2011 census counted 69,325 people, and the UN estimates 65,500 now. A woman has 1.5 children on average, far below the 2.1 that keep a population stable. The UN expects the number of people to fall from there to 63,200 in 2050 and 49,100 in 2100. The median age rises from 37 to 42 in 2050, and the share of people over 65 from 13% to 19%. The share of working age falls from 69% to 66%.",
+    "refs": [
+     5,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The economy rests on tourism, farming and financial services, including the sale of citizenship to investors. Office work, such as in finance, is the kind of work that generative AI can change most, though the ILO expects changed tasks more often than lost jobs. Farming, especially bananas, is open to weather and price shocks. The World Bank warns that countries without reliable electricity, internet and skills can fall further behind with AI, so basic services come first on a small island.",
+    "refs": [
+     8,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Caribbean is expected to see stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100. Dominica's economy has already shown how storms hit: Hurricane Dean in 2007 did significant damage to farming and to the roads. Bananas, once the main crop, are very open to weather and price shocks, and tourism, another main earner, is exposed to storm damage too.",
+    "refs": [
+     8,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "House of Assembly of Dominica",
@@ -181,9 +218,36 @@
    "date": "2026-12-18"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "Dominica Labour Party",

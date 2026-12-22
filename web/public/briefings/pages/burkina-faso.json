@@ -28,19 +28,21 @@
   },
   {
    "title": "Security",
-   "text": "The jihadist group JNIM carries out frequent attacks. In April it attacked a base at Bagmoussa and killed 28 soldiers and militiamen. In January it killed eleven police officers at Balga, and in March it killed 12 people at Dourtenga. Jihadist violence has killed thousands and displaced more than two million people. In April the government set up a military reserve and aims to train 100,000 reservists by the end of 2026.",
+   "text": "The jihadist group JNIM carries out frequent attacks. In April it attacked a base at Bagmoussa and killed 28 soldiers and militiamen. In January it killed eleven police officers at Balga, and in March it killed 12 people at Dourtenga. Jihadist violence has killed thousands and displaced more than two million people by 2023, and the government says 1.4 million have returned home since. In April the government set up a military reserve and aims to train 100,000 reservists by the end of 2026.",
    "refs": [
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Most people live from subsistence farming, and the economy relies on agriculture and services, with gold as a main resource. The World Bank puts growth at 5.3% in 2025 and expects 4.9% in 2026. Prices fell by 0.6% in 2025. The security situation and rainfall affect harvests and incomes.",
+   "text": "Most people live from subsistence farming, and the economy relies on agriculture and services, with gold as a main resource. The World Bank puts growth at 5.3% in 2025 and expects 5.0% in 2026, because late rains and costly fertiliser hold back farms. Prices were flat in 2025 and are expected to rise by 2.2% in 2026. The security situation and rainfall affect harvests and incomes.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -57,7 +59,7 @@
    "text": "The junta stays in power. No election is scheduled, and all political parties are dissolved.",
    "refs": [
     2,
-    6
+    19
    ]
   },
   {
@@ -83,11 +85,125 @@
   "text": "No political parties exist. The military government dissolved all of them on 29 January 2026, repealed the laws that governed them and transferred their assets to the state. Among them was the Congress for Democracy and Progress, which ruled from 1996 until 2014. The parliament elected in 2020 was dissolved in the 2022 coup, and a transitional assembly set up by the military sits in its place.",
   "refs": [
    2,
-   7,
-   8
+   26,
+   27
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "Burkina Faso has been at war with jihadists since 2015. The fighting began in the north, amid the war in neighbouring Mali, and now reaches most of the country. Estimates of the ground that jihadist forces control range from 25% to 60%. The Uppsala Conflict Data Program counted 4,475 deaths in 2025 and 1,993 in the first three quarters of 2026 (provisional). More than 2 million people fled their homes by 2023, and the government says that 1.4 million had returned by September 2026. The army and its allied militias have been accused of killings and reprisals against Fulani communities. The military government that took power in 2022 has turned to Russia, Mali and Niger for help against the jihadists.",
+  "refs": [
+   4,
+   7,
+   8,
+   9
+  ],
+  "groups": [
+   {
+    "name": "Jama'at Nusrat al-Islam wal-Muslimin",
+    "short": "JNIM",
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch in the Sahel",
+    "area": "Parts of the country; also Mali, Niger, Benin and Togo",
+    "strength": "About 10,000 fighters across the region (2026 estimate)",
+    "aims": [
+     "Replace state authority with a strict reading of Islamic law, as the Center for Strategic and International Studies describes it; it already enforces such rules and taxes where it rules",
+     "Expand its presence across West Africa, in the words of its leader Iyad Ag Ghali"
+    ],
+    "now": "Claimed an attack that killed 11 police officers at Balga in January 2026. Killed 28 soldiers and militiamen at a base in Bagmoussa on 22 April 2026. Ansarul Islam, the first Burkinabe jihadist group, joined it in 2017.",
+    "refs": [
+     2,
+     7,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "name": "Islamic State – Sahel Province",
+    "short": "ISSP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Parts of Burkina Faso; also Mali and Niger",
+    "strength": "2,000 to 3,000 fighters (2025)",
+    "aims": [
+     "Rule under strict Sharia governance, in competition with JNIM for land"
+    ],
+    "now": "Has fought the state in Burkina Faso since 2022 under that name. It also fights JNIM, in a war between the two since 2019.",
+    "refs": [
+     7,
+     10,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "Volunteers for the Defense of the Homeland",
+    "short": "VDP",
+    "stance": "allied",
+    "kind": "Civilian auxiliary force of the army",
+    "area": "Burkina Faso, beside the armed forces",
+    "strength": "30,000 to 100,000 members (2023)",
+    "aims": [],
+    "now": "Fights the jihadists beside the army. Most of its members come from the Koglweogo, local militias of the Mossi people.",
+    "refs": [
+     7,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Burkina Faso will have about 50% more people in 2050, most of them young. Whether the war ends decides whether they can farm, learn and find work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Burkina Faso has 3.9 children on average, down from 6.5 in 2000, and the UN expects 2.6 in 2050. The population grows from 25 million now to 37 million in 2050, so schools, clinics and farmland must serve about 12 million more people. Schooling is thin: an older figure puts only 29% of primary-age children in basic education, and the war has disrupted schools and health services. The share of working age rises from 57% to 65%. Population density in the south and centre already sends hundreds of thousands of people each year to Ivory Coast and Ghana for seasonal farm work.",
+    "refs": [
+     4,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. In 2022, 11% of workers were in jobs that AI can change, and 0.7% in jobs where most tasks can be automated. Most people live from subsistence farming, so AI reaches few workers directly. The World Bank notes that poor countries lack reliable electricity, internet and skills, and in Burkina Faso the war has displaced two million people and disrupted schools and health services. The uses that the bank sees for poor countries, such as advice for farmers, medical diagnosis and teaching, would need peace and power first.",
+    "refs": [
+     1,
+     4,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy rests on farming and mining, and gold exports support its trade balance. The World Bank expects growth of 5.0% in 2026, down from 5.3% in 2025, because late rains and costly fertiliser hold back farms. It expects about 5.2% a year in 2027 and 2028 if security improves and the weather is average, which would lift about a million people out of extreme poverty by 2028. Burkina Faso ranks 186th of 193 countries on the UN development index. The bank names insecurity, bad weather and trade shocks as the main risks.",
+    "refs": [
+     4
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Burkina Faso lies in the Sahel, with some of the sharpest swings of climate in the world, from severe floods to extreme drought. These shocks make it hard to live from farming, and they add to hunger, which the war already causes. Electricity comes mainly from diesel and heavy fuel; about 90% of the energy produced in 2015 came from fossil fuels. The state has pledged to cut emissions by 6.6% by 2030 and to produce all electricity from renewable sources by 2050.",
+    "refs": [
+     1,
+     25
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The military junta has extended the transition by five years from July 2024, so it can stay until 2029, and has left the regional bloc ECOWAS with Mali and Niger. Its answer to the war relies on the army, the VDP militias and Russian help. Whether the state can retake ground, return the displaced to their villages and restore schools and clinics will decide how the population boom of the next decades is absorbed.",
+    "refs": [
+     4,
+     7
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Burkina Faso",
@@ -105,6 +221,12 @@
    "date": "2026-08-13"
   },
   {
+   "title": "Burkina Faso: overview",
+   "url": "https://www.worldbank.org/en/country/burkinafaso/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Economy of Burkina Faso",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387238053",
    "date": "2026-11-23"
@@ -115,9 +237,102 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Islamist insurgency in Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392200664",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "War in the Sahel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391352327",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389677960",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Ansarul Islam (Sahel)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387212697",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+   "date": "2026-12-05",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "JNIM–ISSP war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383062481",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383781371",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province",
+   "date": "2026-11-04",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Fulani-Mossi conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370620568",
+   "date": "2026-08-22"
+  },
+  {
+   "title": "Volunteers for the Defense of the Homeland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388168255",
+   "date": "2026-11-26"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391022319",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Burkina Faso",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1348021994",
+   "date": "2026-04-10"
   },
   {
    "title": "National Assembly (Burkina Faso)",

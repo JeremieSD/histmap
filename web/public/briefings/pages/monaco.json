@@ -55,7 +55,7 @@
    "text": "The Monegasque National Union stays in control of the National Council until the next election. It holds all 24 seats, and the election is due by February 2028.",
    "refs": [
     2,
-    7
+    8
    ]
   },
   {
@@ -80,7 +80,7 @@
    "date": "2028-02",
    "text": "Latest date for the next election of the National Council",
    "refs": [
-    7
+    8
    ]
   }
  ],
@@ -116,11 +116,47 @@
    "refs": [
     1,
     2,
-    8,
-    9
+    12,
+    13
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Monaco.",
+  "refs": [
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Monaco is very old now, but the UN expects it to get younger by 2050, with a fertility rate near 2.1, and to have more people by 2100. It imports all of its electricity, gas and fuel from France.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Monaco has a very old population: the median age is 53 and 35% of people are 65 or more. The UN projection shows the opposite trend for the next decades: the median age falls to 43 by 2050 and the share of people aged 65 or more to 28%, with a fertility rate of 2.1 children per woman, the level that keeps a population stable. It projects 38,100 people now, 36,800 in 2050 and 47,500 in 2100; another UN estimate gave 36,297 for mid-2023, so counts of so small a state differ. Monaco has the world's highest life expectancy at nearly 90 years. Only 24.1% of residents are Monégasques; French (21.8%) and Italian (19.5%) nationals are nearly as many.",
+    "refs": [
+     1,
+     9
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "There is no separate AI figure for Monaco. In high-income countries about 34% of workers are in jobs that generative AI can change, and office work is the most exposed. Monaco's economy rests on tourism and banking, and over 48,000 workers commute in every day, so banking and other offices are where a change in tasks is most likely to show first. Exposed does not mean lost: a change of tasks is more likely than the loss of a job.",
+    "refs": [
+     1,
+     10
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Monaco has no fossil fuels and relies entirely on imports of electricity, gas and fuels from France; its emissions are counted in France's statistics. Its Mediterranean climate has warm, dry summers and very mild winters. The sole power company, SMEG, is 60% owned by Engie and 20% by the state, and runs the grid. A waste-to-energy plant at Fontvieille, seaWergie, provides heating and cooling to homes and businesses there.",
+    "refs": [
+     1,
+     11
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Monaco",
@@ -153,9 +189,30 @@
    "date": "2026-10-09"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Energy in Monaco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1336705926",
+   "date": "2026-02-05"
   },
   {
    "title": "Monegasque National Union",

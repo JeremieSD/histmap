@@ -35,11 +35,12 @@
   },
   {
    "title": "Economy",
-   "text": "Offshore oil, produced since 2019, has changed the economy. The World Bank says real GDP grew 43.8% in 2024, and it forecasts 16.3% in 2026. The country produced 261.1 million barrels of oil in 2025, and the non-oil economy also grew fast. The Natural Resource Fund held $3.25 billion at the end of 2025. The World Bank names overheating, falling oil prices and weaker non-oil competitiveness as the main risks. The United States put a 12.5% tariff on Guyana in July.",
+   "text": "Offshore oil, produced since 2019, has changed the economy. The World Bank says real GDP grew 43.8% in 2024 and 19.3% in 2025, and its newest forecast is 23.7% in 2026; older forecasts were lower. The country produced 261.1 million barrels of oil in 2025, and the non-oil economy also grew fast. The Natural Resource Fund, which holds oil income, had $3.25 billion at the end of 2025 and about $4.3 billion in June 2026. The World Bank names overheating, falling oil prices and weaker non-oil competitiveness as the main risks. The United States put a 12.5% tariff on Guyana in July.",
    "refs": [
     1,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -61,9 +62,10 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth stays very fast but uneven. The World Bank forecasts 16.3% in 2026, 23.5% in 2027 and 21.2% in 2028, driven by oil.",
+   "text": "Growth stays very fast but uneven, driven by oil. The newest World Bank forecast is 23.7% in 2026, 18.7% in 2027 and 15.3% in 2028.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -71,7 +73,7 @@
    "text": "The next general election is due in September 2030. The PPP/C has a majority of 36 of 65 seats until then.",
    "refs": [
     2,
-    8
+    11
    ]
   },
   {
@@ -95,7 +97,7 @@
    "date": "2030-09",
    "text": "Latest date for the next general election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -124,7 +126,7 @@
    "refs": [
     2,
     4,
-    9
+    18
    ]
   },
   {
@@ -157,11 +159,67 @@
    ],
    "refs": [
     2,
-    10,
-    11
+    19,
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Guyana. On the disputed border with Venezuela, in May 2026 a soldier was wounded in a shooting during a patrol on the Cuyuni River, and unidentified gunmen fired on a Guyana Defence Force patrol boat there. The Amerindian People's Association has proposed autonomy for Indigenous peoples.",
+  "refs": [
+   1,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Oil has made Guyana a high-income country, but power is unreliable, skilled workers are scarce and most people live on a coast that floods. The UN expects the population to peak near 960,000 in the 2060s.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Guyana has about 841,000 people, and the UN expects 941,000 in 2050, a peak of about 960,000 in 2067, then a fall to 889,000 in 2100. A woman has 2.3 children now, and 2.0 in 2050. The median age rises from 27 to 32 by 2050, and the share of people over 65 from 7% to 11%. Working-age people stay at about two thirds, so the country keeps a young workforce, while the World Bank lists shortages of skilled labour as a risk for the oil economy. About 90% of Guyanese live on a narrow coastal strip, which is about 10% of the land, so growth means more pressure on the same coast.",
+    "refs": [
+     6,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2024, 24% of workers were in occupations that AI can change, and 4.1% in occupations where most tasks could be automated. Two things hold back wider use. Electricity is unreliable, and many firms run their own diesel generators. The World Bank also lists shortages of skilled workers as a risk for the oil economy, and it supports a project for secondary and technical training. Whether oil income pays for training and power may matter more for work here than the technology itself.",
+    "refs": [
+     8,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Offshore oil, which the World Bank says has driven growth since 2019, made Guyana a high-income country in 2023. The World Bank expects crude output to rise from 0.92 million barrels a day in 2026 to 1.30 million in 2028, and growth of 23.7% in 2026, with non-oil growth of 10.6%. The Natural Resource Fund held about US$4.3 billion in June 2026, 16% of GDP. The risks that the World Bank names are a rising currency that weakens other industries, wage pressure, delays in big projects and swings in the oil price. The World Bank says the state uses the income to address gaps in roads and human capital, and the stated aim is a wider non-oil economy.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Forests cover 87% of Guyana, but the danger is on the coast. About 56% of the people live where sea level rise matters, and much of Georgetown is already below sea level. The World Bank calls coastal flooding the main environmental challenge for the capital and for farming along the Atlantic coast. The power system is a second weak point: most of its 226 MW comes from diesel generators, and about 40% of the electricity is lost, according to an older estimate.",
+    "refs": [
+     8,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Guyana has no ethnic majority. In the 2002 census, Indo-Guyanese made up 43.5%, Afro-Guyanese 30.2%, people of mixed heritage 16.7% and Indigenous peoples 10.5%. Indigenous peoples are the majority in the southern interior, far from the coast where most services are. Politics follows these lines, with the two long-time large parties each drawing mostly on one group.",
+    "refs": [
+     6,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Guyana",
@@ -199,9 +257,55 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Guyana: overview",
+   "url": "https://www.worldbank.org/en/country/guyana/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in South America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325605",
+   "date": "2026-12-03"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Electricity sector in Guyana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388683476",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Demographics of Guyana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391373663",
+   "date": "2026-12-13"
   },
   {
    "title": "Budget Speech 2026",

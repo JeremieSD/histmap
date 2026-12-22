@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Mahamat Déby took power in 2021 after the death of his father, Idriss Déby, who ruled for decades. He led a transition and then won the disputed presidential election of 6 May 2024 with 61% of the vote. The Patriotic Salvation Movement (MPS) won 124 of 188 seats in the election of 29 December 2024. Observers describe the system as a hereditary dictatorship. A constitution approved in 2023 allows two consecutive five-year terms. On 8 May 2026 a court sentenced eight leaders of the opposition group GCAP to eight years in prison for rebellion and disturbing public order. On 28 July Chad announced plans to leave the International Criminal Court.",
+   "text": "Mahamat Déby took power in 2021 after the death of his father, Idriss Déby, who ruled for decades. He led a transition and then won the disputed presidential election of 6 May 2024 with 61% of the vote. The Patriotic Salvation Movement (MPS) won 124 of 188 seats in the election of 29 December 2024. Observers describe the system as a hereditary dictatorship. In October 2025 parliament approved a change that lengthens the president's term from five to seven years, with no limit on terms; some opposition parties boycotted the session. Succès Masra, the main opponent in 2024, was sentenced to 20 years in prison. On 8 May 2026 a court sentenced eight leaders of the opposition group GCAP to eight years for rebellion and disturbing public order. On 28 July Chad announced plans to leave the International Criminal Court.",
    "refs": [
     1,
     2,
@@ -36,10 +36,11 @@
   },
   {
    "title": "Economy",
-   "text": "Most people depend on farming and herding. The state took over the oil fields from ExxonMobil in 2023. Growth was 5.9% in 2025 and the World Bank expects 5.2% in 2026, while prices fell by 3.9% in 2025. In August the bank Afreximbank gave a €110 million loan for roads that link Chad to Egypt and Libya.",
+   "text": "Most people depend on farming and herding. Oil gives about 15% of GDP and most exports, and the state took over the oil fields from ExxonMobil in 2023. The World Bank puts growth at 5.9% in 2025 and expects 5.2% in 2026. Its country overview was more cautious, at about 3.9% a year in 2026 and 2027, mainly from outside the oil sector. In August the bank Afreximbank gave a €110 million loan for roads that link Chad to Egypt and Libya.",
    "refs": [
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -53,17 +54,18 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The next presidential election takes place in May 2029, and the MPS-led government keeps its large majority in parliament until the next vote in 2029 or early 2030.",
+   "text": "The next presidential election was due in May 2029, but the seven-year term approved in October 2025 may move it. The MPS-led government keeps its large majority in parliament until the next vote in 2029 or early 2030.",
    "refs": [
-    7,
-    8
+    21,
+    22
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays around 5%: the World Bank forecasts 5.2% in 2026, 5.3% in 2027 and 5.3% in 2028.",
+   "text": "Growth stays at 4% or more: the World Bank expects 5.2% in 2026 and 5.3% a year in 2027 and 2028, while its country overview expects about 3.9% in 2026 and 2027.",
    "refs": [
-    6
+    6,
+    7
    ]
   },
   {
@@ -86,15 +88,15 @@
    "date": "2029-05",
    "text": "Presidential election",
    "refs": [
-    7
+    21
    ]
   },
   {
    "date": "2029",
    "text": "Parliamentary election, expected in 2029; the latest legal date is February 2030",
    "refs": [
-    7,
-    8
+    21,
+    22
    ]
   }
  ],
@@ -111,8 +113,8 @@
   "text": "Parliament has two houses; the Senate has 69 members, of whom 23 are appointed by the president. The seats below are in the National Assembly, where 30 more seats belong to other small groups. The National Rally of Chadian Democrats is called a semi-opposition party, because it allied with the MPS under Idriss Déby and took part in governments.",
   "refs": [
    1,
-   8,
-   9
+   22,
+   28
   ]
  },
  "parties": [
@@ -128,9 +130,9 @@
    ],
    "refs": [
     4,
-    8,
-    10,
-    11
+    22,
+    29,
+    30
    ]
   },
   {
@@ -141,9 +143,9 @@
    "seats": 11,
    "aims": [],
    "refs": [
-    8,
-    9,
-    12
+    22,
+    28,
+    31
    ]
   },
   {
@@ -154,8 +156,8 @@
    "seats": 8,
    "aims": [],
    "refs": [
-    8,
-    13
+    22,
+    32
    ]
   },
   {
@@ -166,11 +168,168 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    8,
-    14
+    22,
+    33
    ]
   }
  ],
+ "armed": {
+  "text": "In the north, Chadian rebel groups based in southern Libya have tried since 2016 to overthrow the government. One of them, FACT, is held responsible for the death of President Idriss Deby in April 2021. Boko Haram and the Islamic State's West Africa Province are active in the Chad Basin; in May 2026 Boko Haram killed 23 soldiers in an attack on a garrison on Barka Tolorom island. The war in Sudan spills over the border: the Rapid Support Forces attacked a garrison in January 2026. In Moyen-Chari, the army clashed with a rebel group in January. The Uppsala Conflict Data Program counted 143 deaths in 2025 and 151 in the first three quarters of 2026 (provisional).",
+  "refs": [
+   2,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "Front for Change and Concord in Chad",
+    "short": "FACT",
+    "stance": "fights",
+    "kind": "Chadian rebel movement",
+    "area": "Based in Fezzan, in southern Libya; raids into northern Chad",
+    "strength": "500 to 1,500 fighters (2021)",
+    "aims": [
+     "Overthrow of the Chadian government"
+    ],
+    "now": "Founded in 2016, led by Mahamat Mahdi Ali. Held responsible for the death of Idriss Deby, killed at the front in April 2021; his son Mahamat Deby took over.",
+    "refs": [
+     9,
+     12
+    ]
+   },
+   {
+    "name": "Military Command Council for the Salvation of the Republic",
+    "short": "CCMSR",
+    "stance": "fights",
+    "kind": "Chadian rebel group",
+    "area": "Border regions of northern Chad, southern Libya, eastern Niger and western Sudan",
+    "strength": "About 4,500 fighters (its own claim)",
+    "aims": [
+     "Overthrow of the Chadian government under Mahamat Deby"
+    ],
+    "now": "Founded in 2016. Took control of the Kouri Bougoudi area in northern Chad in 2018 and has been involved in the second Libyan civil war.",
+    "refs": [
+     9,
+     15
+    ]
+   },
+   {
+    "name": "Rapid Support Forces",
+    "short": "RSF",
+    "stance": "other",
+    "kind": "Sudanese paramilitary force",
+    "area": "Sudan; has attacked across the border into Chad",
+    "strength": "450,000 fighters in all of Sudan (2026, its leader's claim)",
+    "aims": [
+     "Control of Sudan, in its war with the Sudanese army"
+    ],
+    "now": "Its forces crossed the border and killed seven Chadian soldiers at Birak garrison on 15 January 2026. Chad says that a Sudanese army air strike hit an RSF fuel market near the border on 27 August.",
+    "refs": [
+     2,
+     14,
+     16
+    ]
+   },
+   {
+    "name": "Movement for Peace, Reconstruction and Development",
+    "short": "MPRD",
+    "stance": "fights",
+    "kind": "Rebel group",
+    "area": "Moyen-Chari region",
+    "strength": null,
+    "aims": [],
+    "now": "Fought the army at Korbol on 13 January 2026; three soldiers and three rebels died.",
+    "refs": [
+     2,
+     9
+    ]
+   },
+   {
+    "name": "Boko Haram",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists from north-east Nigeria",
+    "area": "Chad, with Nigeria, Niger and Cameroon",
+    "strength": "About 1,500 fighters in all (2025)",
+    "aims": [
+     "An Islamic state in Nigeria and the re-establishment of the Islamic caliphate; some scholars say it seeks rule under its own understanding of Islamic law"
+    ],
+    "now": "Killed 23 Chadian soldiers at a garrison on Barka Tolorom island on 4 May 2026. It also fights the Islamic State's West Africa Province.",
+    "refs": [
+     2,
+     10,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "name": "Islamic State – West Africa Province",
+    "short": "ISWAP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Chad Basin and Lake Chad; also Nigeria, Niger and Cameroon",
+    "strength": "8,000 to 12,000 fighters in all (2025)",
+    "aims": [
+     "Rule under the Islamic State's version of sharia law, which it enforces in the areas that it holds"
+    ],
+    "now": "A split-off from Boko Haram that fights an extensive insurgency against Nigeria, Cameroon, Chad and Niger, and has a violent rivalry with Boko Haram.",
+    "refs": [
+     10,
+     13,
+     20
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Chad will have about 17 million more people by 2050 in a country where almost no one has electricity and Lake Chad is drying up. Oil pays for much of the state, so how long it lasts decides what schools and jobs the young get.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Chad has 5.8 children on average, and the UN expects 3.8 in 2050. The population grows from 21.6 million now to 38.9 million in 2050, so schools and jobs must keep up with a very young country: about 47% of people are under 15. Chad's own statistics office counts about 20 million people in 2026, a little under the UN figure. Chad also hosts about 1.5 million refugees, mostly Sudanese, the most refugees per person of any African country, and the number of Sudanese refugees has doubled since 2023. About half of all Chadians live in the southern fifth of the territory.",
+    "refs": [
+     1,
+     7,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The limit is power: the grid reaches only about 1.5% of the population, and most Chadians burn wood and manure. Agriculture is about 40% of GDP and supports much of the population, so AI will reach few workers directly. For poor countries the World Bank sees gains in farm advice, medical diagnosis and teaching; in Chad they must reach a country where roads are often unusable for several months a year.",
+    "refs": [
+     1,
+     7,
+     24,
+     25
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil makes up around 15% of GDP, 41% of government revenue and 76% of exports. The World Bank expects growth of 5.2% in 2026, but its country overview puts the gain at only 1.2% per person a year over 2026 and 2027, so progress is slow. Extreme poverty was 36.5% in 2024 and the bank projects 47.6% in 2027. Military spending rose 11.6% in 2025 and reached 23% of domestic revenue, taking money from other uses. Chad has no railway, so exports depend on the Cameroonian rail line to the port of Douala.",
+    "refs": [
+     1,
+     6,
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Lake Chad has dried up because of water taken for irrigation and falling rainfall, and the World Bank names the spread of desert and the drying of the lake as main climate risks. Droughts and floods hit the farms that give about 40% of GDP. Installed power capacity is only about 125 MW, and the state power company covers 15% of the capital's people. Chad has the tenth-largest oil reserves in Africa and wind and solar potential, and the government says it is working to expand electricity supply and attract investment.",
+    "refs": [
+     1,
+     7,
+     26,
+     27
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Chad",
@@ -203,6 +362,79 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Chad: overview",
+   "url": "https://www.worldbank.org/en/country/chad/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Chad (2016–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382874647",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Boko Haram–ISWAP conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386225801",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Front for Change and Concord in Chad",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371795952",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375623216",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "Sudanese civil war (2023–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392558566",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Military Command Council for the Salvation of the Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371795833",
+   "date": "2026-08-28"
+  },
+  {
+   "title": "Rapid Support Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391341277",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Boko Haram insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390622564",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392367508",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/wiki/Boko_Haram",
+   "date": "2026-12-19",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_West_Africa_Province",
+   "date": "2026-09-18",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -211,6 +443,32 @@
    "title": "National Assembly of Chad",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747263",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Energy in Chad",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1276653755",
+   "date": "2025-02-20"
   },
   {
    "title": "National Rally of Chadian Democrats",

@@ -35,11 +35,12 @@
   },
   {
    "title": "Economy",
-   "text": "North Macedonia has a developing economy that is open to trade. It depends on imports for almost all its energy and modern infrastructure. Growth was 3.8% in 2025. Unemployment was 12.3% and inflation 4.1%. The country has attracted foreign manufacturing firms, especially from the car industry.",
+   "text": "North Macedonia has a developing economy that is open to trade. It depends on imports for almost all its energy and modern infrastructure. Growth was 3.8% in 2025 and stayed resilient in the first half of 2026. Unemployment was 12.3% and inflation 4.1% in 2025. The country has attracted foreign manufacturing firms, especially from the car industry.",
    "refs": [
     1,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -47,16 +48,17 @@
    "text": "On 26 January 2026 truck drivers blocked border crossings nationwide to protest at the EU's Entry/Exit System. On 17 November 2026 the National Security Agency said it had stopped an assassination plot linked to the Iranian regime. The target was a person in neighbouring Greece. The slow pace of EU integration was one of the main issues of the 2024 campaign.",
    "refs": [
     3,
-    8
+    9
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth continues at about 3%. The World Bank forecasts 2.9% in 2026 and 3% in 2027 and 2028.",
+   "text": "Growth continues at about 3% a year: the World Bank forecasts 3.2% in 2026 and about 3% through 2028.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -64,7 +66,7 @@
    "text": "The Mickoski government has a clear majority of 74 seats, so the next elections follow the legal schedule: parliament by May 2028 and the president by April 2029.",
    "refs": [
     2,
-    9
+    12
    ]
   },
   {
@@ -80,14 +82,14 @@
    "date": "2028-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9
+    12
    ]
   },
   {
    "date": "2029-04",
    "text": "Latest date for the next presidential election",
    "refs": [
-    9
+    12
    ]
   }
  ],
@@ -104,9 +106,9 @@
   "text": "Parties run in alliances. The seats shown for VMRO-DPMNE, the Social Democratic Union and the Democratic Union for Integration are those of their alliances: Your Macedonia, For a European Future and European Front. Many parties of the Albanian minority sit in VLEN, the European Front and elsewhere.",
   "refs": [
    2,
-   10,
-   11,
-   12
+   16,
+   17,
+   18
   ]
  },
  "parties": [
@@ -124,8 +126,8 @@
    "refs": [
     2,
     3,
-    13,
-    14
+    19,
+    20
    ]
   },
   {
@@ -141,8 +143,8 @@
    ],
    "refs": [
     2,
-    15,
-    16
+    21,
+    22
    ]
   },
   {
@@ -157,7 +159,7 @@
    ],
    "refs": [
     2,
-    17
+    23
    ]
   },
   {
@@ -172,10 +174,10 @@
    ],
    "refs": [
     2,
-    11,
-    18,
-    19,
-    20
+    17,
+    24,
+    25,
+    26
    ]
   },
   {
@@ -191,10 +193,10 @@
    ],
    "refs": [
     2,
-    12,
-    21,
-    22,
-    23
+    11,
+    18,
+    27,
+    28
    ]
   },
   {
@@ -209,7 +211,7 @@
    ],
    "refs": [
     2,
-    24
+    29
    ]
   },
   {
@@ -221,10 +223,56 @@
    "aims": [],
    "refs": [
     2,
-    25
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in North Macedonia. The main political divide is between the ethnic Macedonian majority and the Albanian minority; it led to a brief war in 2001, an armed conflict between the National Liberation Army and Macedonian security forces, followed by a power-sharing agreement.",
+  "refs": [
+   1,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "North Macedonia is expected to shrink by about a sixth by 2050 and by half by 2100. The World Bank says that without reform its growth slows to 2.4% a year, too slow to catch up with the EU.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "North Macedonia had 3.83 children per woman in 1960; now the rate is 1.5, below the 2.1 that keeps a population stable. The UN expects the population to fall from 1.8 million now to 1.51 million in 2050 and 0.86 million in 2100. People aged 65 or more rise from 19% to 28% by 2050, and the working-age share falls from 65% to 59%, so fewer workers will support more pensioners. More than 500,000 citizens live abroad, a large number against the 1.84 million counted at home in the 2021 census.",
+    "refs": [
+     1,
+     8,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The International Labour Organization (ILO) counts 27% of workers (2025) in occupations that generative AI can change, and 2.8% in jobs where most tasks could be automated. The economy is built on services, on factories that make car parts and textiles for the EU, and on a fast-growing ICT sector. The World Bank says that most jobs created in the last decade are in low-wage, low-productivity sectors and that rising wages erode the advantage of being a cheap place to produce. For a country that competes on low costs, the question is whether AI helps firms raise productivity or only adds to the pressure on cheap labour.",
+    "refs": [
+     8,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank expects growth of 3.2% in 2026 and about 3% to 2028. Its report on escaping the middle-income trap finds that without action, growth will slow to 2.4% a year by 2050, too slow to close the income gap with the EU, where GDP per head, adjusted for prices, is 43% of the EU average. A full reform package could raise it to 3.8%, with 53,000 more jobs for people now outside the labour market. EU accession remains the key driver of reform.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Pollution is one of the country's main environmental problems: estimates from 2019 put it among the most polluted countries in Europe. Burning firewood and coal in winter and heavy traffic of old cars cause the air pollution, which killed more than 3,000 people in 2019 and cost an estimated 253 million euros in 2015. Rivers such as the Vardar and Lake Ohrid suffer from wastewater from industry, mining, households and farms. Summers are hot and dry, and dry periods come with climate influences from the Middle East.",
+    "refs": [
+     1,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "North Macedonia",
@@ -262,14 +310,45 @@
    "date": "2026-12-22"
   },
   {
+   "title": "North Macedonia: overview",
+   "url": "https://www.worldbank.org/en/country/northmacedonia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "2026 in North Macedonia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386255572",
    "date": "2026-11-17"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Democratic Union for Integration",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390779561",
+   "date": "2026-12-10"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Environmental issues in North Macedonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1334568431",
+   "date": "2026-01-24"
   },
   {
    "title": "Your Macedonia",
@@ -329,11 +408,6 @@
    "url": "https://mia.mk/story/filipche-sdsm-to-propose-set-of-laws-aimed-at-reducing-fuel-and-food-prices",
    "date": "2026-03-17",
    "publisher": "MIA"
-  },
-  {
-   "title": "Democratic Union for Integration",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390779561",
-   "date": "2026-12-10"
   },
   {
    "title": "Ali Ahmeti called on VLEN to withdraw from the Mickoski government",

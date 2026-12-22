@@ -29,7 +29,7 @@
   },
   {
    "title": "Economy",
-   "text": "Mauritius is a high-income economy built on tourism, financial services, textiles and sugar, with newer growth in technology and seafood. It has no oil or gas of its own and relies on imported fuel for most of its energy, so the international energy crisis hit it in March 2026, when the government restricted electricity use. The World Bank expects growth to slow to 2.5% in 2026 before it recovers.",
+   "text": "Mauritius is an upper-middle-income economy (it briefly reached high-income status in 2020) built on tourism, financial services, textiles and sugar, with newer growth in technology and seafood. It has no oil or gas of its own and relies on imported fuel for most of its energy, so the international energy crisis hit it in March 2026, when the government restricted electricity use. The World Bank expects growth to slow to 2.5% in 2026 before it recovers.",
    "refs": [
     1,
     5,
@@ -58,8 +58,8 @@
    "text": "The next general election takes place by November 2029. Until then the government holds a very large majority, with 59 of 66 seats.",
    "refs": [
     2,
-    7,
-    8
+    9,
+    10
    ]
   },
   {
@@ -82,8 +82,8 @@
    "date": "2029-11",
    "text": "Latest date for the general election",
    "refs": [
-    7,
-    8
+    9,
+    10
    ]
   }
  ],
@@ -101,7 +101,7 @@
   "refs": [
    2,
    3,
-   9
+   18
   ]
  },
  "parties": [
@@ -118,8 +118,8 @@
    ],
    "refs": [
     2,
-    10,
-    11
+    19,
+    20
    ]
   },
   {
@@ -128,10 +128,14 @@
    "role": "government",
    "position": "Left-wing, democratic socialist",
    "seats": 15,
-   "aims": [],
+   "aims": [
+    "Keep the old-age pension universal: it asked the Prime Minister to rethink the means test, which was frozen (June 2026)",
+    "Through its industry minister: a new Industry Bill and an export development agency to double goods exports to USD 3 billion in five years"
+   ],
    "refs": [
     2,
-    4
+    4,
+    21
    ]
   },
   {
@@ -143,7 +147,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    22
    ]
   },
   {
@@ -158,8 +162,8 @@
    ],
    "refs": [
     2,
-    13,
-    14
+    23,
+    24
    ]
   },
   {
@@ -173,7 +177,7 @@
    ],
    "refs": [
     2,
-    15
+    25
    ]
   },
   {
@@ -185,7 +189,7 @@
    "aims": [],
    "refs": [
     2,
-    16
+    26
    ]
   },
   {
@@ -208,7 +212,7 @@
    "aims": [],
    "refs": [
     2,
-    17
+    27
    ]
   },
   {
@@ -220,11 +224,59 @@
    "aims": [],
    "refs": [
     2,
-    18,
-    19
+    28,
+    29
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Mauritius. A party on Rodrigues proposes a greater autonomous area or state, and an advocacy group on Agaléga proposes an autonomous region.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The population of Mauritius will shrink from 1.27 million now to 1.11 million in 2050, and get much older. A smaller workforce must carry public debt of about 89% of GDP, and more than a third of workers are in jobs that AI can change.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Mauritius has 1.2 children on average, far under the 2.1 that keeps a population stable. The UN expects the population to fall from 1.27 million in 2026 to 1.11 million in 2050 and 0.58 million in 2100. The median age rises from 38 to 49 by 2050, and people of 65 or more grow from 15% to 26% of the population while working-age people fall from 71% to 62%. This means fewer workers for each pensioner at a time when the state is already phasing in pension and social transfer reforms. The island also has one of the highest population densities in Africa.",
+    "refs": [
+     5,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Many jobs in Mauritius can be changed by AI: in 2022 about 37% of workers were in occupations that AI can change, and 9.9% in jobs where most tasks could be automated. This fits an economy of financial services (14% of GDP), ICT, tourism offices and manufacturing. The Mauritius AI Strategy lists agriculture, health, fintech, transport and manufacturing, but it lacked detailed plans; the state created the Mauritius Emerging Technologies Council, and the Finance Act of 2024 gave tax breaks to AI firms. With a shrinking workforce, AI that raises productivity could make up part of the gap, but only if skills keep up; the World Bank already names skills mismatches as a challenge.",
+    "refs": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Mauritius went from a sugar economy in the 1960s to an upper-middle-income country, and briefly reached high-income status in 2020. Growth is now slowing, to an expected 2.5% in 2026, and public debt is around 89% of GDP. The World Bank names an ageing population, skills mismatches and declining competitiveness in sugar and textiles as the main challenges, and sees the way forward in financial and IT services, fisheries and the blue economy. Tourism, which the COVID-19 shock showed to be a weak point, remains a key pillar.",
+    "refs": [
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Climate change brings higher temperatures, more heat waves, less annual rainfall, a longer dry season and a risk of flash floods. Rainfall has fallen over 1931 to 2020, which strains the water supply. The sea level rises, with coastal erosion that threatens infrastructure; cyclones have also become more intense. The island has no oil or gas and imports fuel for most of its energy, so the energy crisis of March 2026 forced the government to restrict electricity use. The government has committed to cut emissions by 40% by 2030, with more renewable energy.",
+    "refs": [
+     1,
+     16,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Mauritius",
@@ -257,6 +309,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -265,6 +327,42 @@
    "title": "Next Mauritian general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1318240169",
    "date": "2025-10-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Mauritius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377693549",
+   "date": "2026-09-30"
+  },
+  {
+   "title": "Mauritius: overview",
+   "url": "https://www.worldbank.org/en/country/mauritius/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Mauritius",
+   "url": "https://oecd.ai/en/dashboards/national/mauritius",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Mauritius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371927586",
+   "date": "2026-08-29"
+  },
+  {
+   "title": "Climate change in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390581669",
+   "date": "2026-12-10"
   },
   {
    "title": "Alliance du Changement",
@@ -281,6 +379,12 @@
    "url": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election",
    "date": null,
    "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Aadil Ameer Meea - «Nous avons réglé nos différends autour d'une table»",
+   "url": "https://fr.allafrica.com/stories/202606240523.html",
+   "date": "2026-06-24",
+   "publisher": "L'Express (via allAfrica)"
   },
   {
    "title": "New Democrats (Mauritius)",

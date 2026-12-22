@@ -7,47 +7,18 @@ import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { COUNTRY_LIST } from './countries.mjs';
 import { createFetcher } from './fetch.mjs';
-import { infobox, lead, links, plain, sections, stripNotes } from './wikitext.mjs';
+import { createWikipedia } from './wikipedia.mjs';
+import { cut, infobox, lead, links, plain, sections, stripNotes } from './wikitext.mjs';
 
 const work = fileURLToPath(new URL('../../briefings-work/', import.meta.url));
 // why the pause: Wikipedia lets a client with no contact address make only a few requests a minute.
 const get = createFetcher({ dir: `${work}cache`, pauseMs: 3000 });
+const { load, page } = createWikipedia(get);
 mkdirSync(`${work}dossiers`, { recursive: true });
 const figures = JSON.parse(readFileSync(new URL('../../public/briefings/figures.json', import.meta.url), 'utf8'));
 const YEAR = new Date().getUTCFullYear();
 const MAX_PARTIES = 14;
-const BATCH = 50; // titles in one request (the limit of the API)
 
-/** title -> { title, rev, date, text } or null; follows redirects. */
-const pages = new Map();
-async function load(titles) {
-  const want = [...new Set(titles)].filter((t) => t && !pages.has(t));
-  for (let i = 0; i < want.length; i += BATCH) {
-    const batch = want.slice(i, i + BATCH);
-    let more = {};
-    do {
-      const query = new URLSearchParams({
-        action: 'query', format: 'json', formatversion: '2', redirects: '1', maxlag: '5',
-        prop: 'revisions', rvprop: 'content|ids|timestamp', rvslots: 'main', titles: batch.join('|'), ...more,
-      });
-      const json = JSON.parse(await get(`https://en.wikipedia.org/w/api.php?${query}`));
-      if (!json.query) throw new Error(JSON.stringify(json).slice(0, 300));
-      const to = new Map([...(json.query.normalized ?? []), ...(json.query.redirects ?? [])].map((r) => [r.from, r.to]));
-      const byTitle = new Map(json.query.pages.map((p) => [p.title, p]));
-      for (const t of batch) {
-        let final = t;
-        for (let hop = 0; to.has(final) && hop < 4; hop++) final = to.get(final);
-        const p = byTitle.get(final);
-        const rev = p?.revisions?.[0];
-        if (rev) pages.set(t, { title: p.title, rev: rev.revid, date: rev.timestamp.slice(0, 10), text: rev.slots.main.content });
-      }
-      more = json.continue ?? null;
-    } while (more);
-    for (const t of batch) if (!pages.has(t)) pages.set(t, null);
-  }
-}
-const page = (t) => pages.get(t) ?? null;
-const cut = (text, n) => (text.length <= n ? text : `${text.slice(0, n).replace(/\s+\S*$/, '')} […]`);
 
 /** The row of each country in "List of next general elections": name -> raw wikitext. */
 function electionRows(text) {

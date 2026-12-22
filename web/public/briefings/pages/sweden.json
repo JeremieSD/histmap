@@ -24,7 +24,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
@@ -41,7 +42,7 @@
    "text": "The campaign dealt mainly with immigration, crime, the economy, healthcare, education and energy. Laws that took effect on 1 July make gun permits and school background checks stricter, and in July the country fitted its migration law to the EU Migration and Asylum Pact and tightened conduct rules for residence permits. In February the army intercepted a suspected Russian drone near a French aircraft carrier in Malmö. In November a cyberattack hit supermarket refrigeration in seven European countries, Sweden among them.",
    "refs": [
     2,
-    6
+    5
    ]
   },
   {
@@ -49,7 +50,7 @@
    "text": "Sweden joined NATO in March 2024, and the 2026 election was its first since. Relations with Iran are poor: Iran executed a Swedish-Iranian dual national in March, and in September the two countries each expelled a diplomat. Sweden sanctioned products from Israeli settlements in the West Bank on 8 September, and in August Israel banned two Swedish members of the European Parliament from entry.",
    "refs": [
     2,
-    6
+    5
    ]
   }
  ],
@@ -59,14 +60,14 @@
    "text": "The next general election is on 8 September 2030. The date does not move, even after a snap election, since the term would not reset.",
    "refs": [
     3,
-    8
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth picks up in 2026. The OECD forecasts 2.7% for 2026, then 2.3% in 2027 and 2.1% in 2028.",
    "refs": [
-    9
+    12
    ]
   },
   {
@@ -83,7 +84,8 @@
    "text": "Whether the left-leaning parties can govern together is undecided. Their four parties won 176 of 349 seats, but the Centre Party and the Left Party did not agree on a government, and the Centre Party now sits in Kristersson's cabinet.",
    "refs": [
     2,
-    3
+    3,
+    5
    ]
   }
  ],
@@ -93,7 +95,7 @@
    "text": "General election",
    "refs": [
     3,
-    8
+    11
    ]
   }
  ],
@@ -128,7 +130,7 @@
    ],
    "refs": [
     1,
-    10
+    22
    ]
   },
   {
@@ -144,7 +146,7 @@
    ],
    "refs": [
     1,
-    11
+    23
    ]
   },
   {
@@ -160,7 +162,7 @@
    ],
    "refs": [
     1,
-    12
+    24
    ]
   },
   {
@@ -177,7 +179,7 @@
    "refs": [
     1,
     4,
-    6
+    5
    ]
   },
   {
@@ -194,7 +196,7 @@
    "refs": [
     1,
     2,
-    13
+    25
    ]
   },
   {
@@ -212,10 +214,10 @@
    "refs": [
     1,
     2,
-    14,
-    15,
-    16,
-    17
+    26,
+    27,
+    28,
+    29
    ]
   },
   {
@@ -232,7 +234,7 @@
    ],
    "refs": [
     1,
-    18
+    30
    ]
   },
   {
@@ -247,10 +249,51 @@
    ],
    "refs": [
     1,
-    19
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Sweden. Organised crime has risen: the number of organised criminal groups keeps rising, and deaths involving guns tripled between 2012 and 2020. The Security Service watches terrorism-related threats, and far-right and Islamist terrorism has risen in the 21st century.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Sweden is set to keep growing slowly, to about 11.4 million people, but only if immigration continues. Its clean electricity and early AI plans give it a head start, while a rising share of old people and the cost of changing transport are the tests.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Sweden has 1.4 children per woman, far below the 2.1 that keeps a population stable, yet the UN expects it to grow from 10.7 million now to 11.3 million in 2050 and about 11.4 million around 2080, where it peaks. With so few births, this growth rests on immigration: net migration has been positive since World War II, and about a quarter of residents have a foreign background. The median age rises from 40 to 44 by 2050, and the share of people over 65 from 21% to 26%. The working-age share still falls from 63% to 60% by 2050, and to 55% by 2100, a heavier load for the workers who remain.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Sweden uses AI more than most: 36% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. About 33% of workers are in jobs that AI can change, and 4% in jobs where most tasks could be automated. The ILO expects tasks to change more often than jobs to be lost. In February 2026 the government adopted its first full AI strategy, which aims to put Sweden among the ten leading AI nations. It stresses simple, technology-neutral rules, AI in the public sector, computing power, skills, and language models trained on Swedish and minority languages. A pilot in the Government Offices cut one type of analysis from 24 to 6 weeks, and seven universities are to develop short AI courses for workers.",
+    "refs": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Sweden has warmed by almost two degrees since the end of the 19th century, about twice the world average. In a worst case winters would be up to 7 °C warmer by 2100, so more precipitation falls as rain, and ice cover on the Baltic Sea shrinks. Electricity is almost free of emissions: 98% came from renewables and nuclear in 2023, and Sweden exports over 20% of what it makes. The state aims to cut emissions by 63% from the 1990 level by 2030 and to reach net zero by 2045. The hard part is transport, which still runs mostly on fossil fuels. The state aims to end sales of new fossil-fuel cars by 2035.",
+    "refs": [
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Riksdag",
@@ -273,19 +316,34 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Sweden",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392022203",
-   "date": "2026-12-17"
-  },
-  {
    "title": "2026 in Sweden",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391082009",
    "date": "2026-12-12"
   },
   {
+   "title": "Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392022203",
+   "date": "2026-12-17"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Terrorism in Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384423227",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Organized crime in Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379969720",
+   "date": "2026-10-13"
   },
   {
    "title": "List of next general elections",
@@ -296,6 +354,52 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392280592",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Sweden",
+   "url": "https://oecd.ai/en/dashboards/national/sweden",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382810127",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Energy in Sweden",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380903988",
+   "date": "2026-10-18"
   },
   {
    "title": "Moderate Party",

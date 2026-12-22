@@ -29,7 +29,7 @@
   },
   {
    "title": "Economy",
-   "text": "The economy is small: about $3.9 billion in 2026. Agriculture and forestry give a living to more than half of the people, and hydropower sales to India and tourism are other parts of it. Bhutan is closely tied to India by trade and by its currency, which is fixed to the Indian rupee. Growth was 8.5% in 2025 and the World Bank forecasts 7.1% for 2026. Rough mountains make roads and other building costly, and detailed controls and unclear policies hold back foreign investment.",
+   "text": "The economy is small: about $3.9 billion in 2026. Agriculture and forestry give a living to more than half of the people, and hydropower sales to India and tourism are other parts of it. Bhutan is closely tied to India by trade and by its currency, which is fixed to the Indian rupee. Growth was about 8% in 2025, driven by new hydropower plants, and the World Bank forecasts 7.1% for 2026. Rough mountains make roads and other building costly, and detailed controls and unclear policies hold back foreign investment.",
    "refs": [
     1,
     5,
@@ -50,7 +50,7 @@
    "text": "Tobgay's government stays in office until the next National Assembly election, due in January 2029.",
    "refs": [
     3,
-    7
+    11
    ]
   },
   {
@@ -66,7 +66,7 @@
    "date": "2029-01",
    "text": "Latest date for the next National Assembly election",
    "refs": [
-    7
+    11
    ]
   }
  ],
@@ -84,7 +84,7 @@
   "refs": [
    3,
    4,
-   8
+   16
   ]
  },
  "parties": [
@@ -101,8 +101,8 @@
    ],
    "refs": [
     3,
-    9,
-    10
+    17,
+    18
    ]
   },
   {
@@ -118,11 +118,59 @@
    ],
    "refs": [
     3,
-    11,
-    12
+    19,
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "Bhutan has a low crime rate, and violent crime is very uncommon. The insurgencies of India reach Bhutan too. In the long insurgency in northeast India, Bhutan stands on India's side. ULFA, an Assamese separatist group, has been based in Myanmar, Bangladesh, Bhutan and China. A report on crime in Bhutan calls terrorism by groups from neighbouring countries that are illegally camped in the nation the most serious threat to its security.",
+  "refs": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Bhutan will stay below 900,000 people, reach its peak around 2052 and then shrink, with a median age of 42 by 2050. Whether hydropower earnings create jobs at home for its educated young people decides if it can keep them.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Bhutan's fertility has fallen from 6.7 children per woman in 1960 to 1.4 now, far below the 2.1 that keeps a population stable, and the UN expects 1.5 for the rest of the century. The population of about 802,000 grows only to 882,000 by 2050, peaks at 884,000 in 2052 and then falls to 690,000 by 2100. The median age rises from 31 to 42 by 2050, and the share of people over 65 from 7% to 16%. In such a small country, even small emigration changes the numbers. The World Bank notes rising youth unemployment and outmigration, so a young, educated workforce may leave before it is old.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 19% of workers (2024) have jobs that AI can change, and 0.9% have jobs where most tasks can be automated. Unemployment is only 3.8%, but 20.6% of young people had no job in late 2025, and the World Bank names creating opportunities for them as a key challenge. Office work is the most exposed kind of work worldwide, so young people who look for office jobs could feel the change first, in a group that already has high unemployment.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Hydropower is the engine. Growth was 8.1% in the year to mid-2025 as new plants such as Puna-II opened, and the World Bank expects 7.1% in FY25/26 and 6.4% the year after under the 13th Five-Year Plan. Bhutan graduated from the UN list of least developed countries in December 2023. Its ties to India are close: India is its main trading partner, aid source and the market for its power. Poverty varies widely, from 1.5% in Thimphu to 41.4% in Zhemgang. The risks are the reliance on one export, the dependence on India, and youth who leave.",
+    "refs": [
+     1,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Bhutan is carbon-neutral overall, a net sink for greenhouse gases, and nearly all homes have clean electricity. But it is among the countries most exposed to climate change. Glaciers are retreating, and floods from glacial lakes have become more frequent in the past three decades, though the Department of Energy says most rivers react more to changing rainfall. Farmers already see double harvests in late autumn and fewer mature crops, and nearby Indian regions project yield losses of 10% to 40%. Water shortages are spreading in villages and in Thimphu. Hydropower, about 2,000 megawatts in 2015 and with potential for 30,000, is the main export.",
+    "refs": [
+     1,
+     13,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Bhutan",
@@ -155,9 +203,50 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Northeast India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392677171",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "United Liberation Front of Asom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388636181",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Crime in Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388588746",
+   "date": "2026-11-28"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bhutan: overview",
+   "url": "https://www.worldbank.org/en/country/bhutan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Environmental issues in Bhutan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1347291513",
+   "date": "2026-04-05"
   },
   {
    "title": "Druk Phuensum Tshogpa",

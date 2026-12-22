@@ -2,7 +2,7 @@
  "id": "angola",
  "name": "Angola",
  "asOf": "2026-12-22",
- "summary": "Angola is led by President João Lourenço and the MPLA, which has ruled since independence in 1975. Growth is slowing, inflation is above 20%, and the next general election is due by August 2027.",
+ "summary": "Angola is led by President João Lourenço and the MPLA, which has ruled since independence in 1975. Growth has picked up and inflation has fallen, but unemployment is high, and the next general election is due by August 2027.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy depends on oil: in 2017 it gave over 90% of export value and 64% of government revenue, and the economy contracted after the oil boom ended around 2015. Growth was 3.1% in 2025 and the World Bank expects 2.4% in 2026. Inflation was 20.2% and unemployment 14.1% in 2025. In July the United States put a 12.5% tariff on Angola, citing alleged forced labour in the supply chain. Corruption is widespread.",
+   "text": "The economy depends on oil, which gives about 20% of GDP, 60% of tax revenue and nearly all exports. The World Bank says growth was 7.2% in the first half of 2026 and expects 4.5% for the year, helped by manufacturing, communications and trade and by a recovery of oil output. Inflation fell from 20.2% in 2025 to 8.8% in August 2026, but unemployment rose to 21.5% in the second quarter, and most jobs are informal. In July the United States put a 12.5% tariff on Angola, citing alleged forced labour in the supply chain.",
    "refs": [
     2,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -51,12 +52,12 @@
    "refs": [
     1,
     3,
-    7
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low: the World Bank forecasts 2.4% in 2026, 2.7% in 2027 and 2.9% in 2028, with the economy still tied to oil.",
+   "text": "Growth slows after a strong 2026. The World Bank expects 4.5% for 2026 and about 3.2% a year in 2027 and 2028, because the oil sector is in structural decline and non-oil activity, mainly agriculture and services, has to carry the economy.",
    "refs": [
     5,
     6
@@ -68,7 +69,7 @@
    "refs": [
     3,
     4,
-    8
+    15
    ]
   }
  ],
@@ -78,7 +79,7 @@
    "text": "Latest date for the general election, for the National Assembly and the president",
    "refs": [
     3,
-    7
+    14
    ]
   }
  ],
@@ -105,9 +106,9 @@
     "Invest in infrastructure"
    ],
    "refs": [
-    8,
-    9,
-    10
+    15,
+    20,
+    21
    ]
   },
   {
@@ -123,10 +124,10 @@
    ],
    "refs": [
     4,
-    8,
-    11,
     12,
-    13
+    15,
+    22,
+    23
    ]
   },
   {
@@ -137,8 +138,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    14
+    15,
+    24
    ]
   },
   {
@@ -149,8 +150,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    15
+    15,
+    25
    ]
   },
   {
@@ -161,11 +162,79 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    16
+    15,
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "Angola's civil war ended in 2002. The one armed conflict left is a low-intensity separatist struggle in Cabinda, a province that is an exclave. Counts of the dead differ: the Uppsala Conflict Data Program found 24 deaths in 2025 and none in the first three quarters of 2026, while another count gives 200 for 2025 and 27 for 2026. Separatist movements in the Lunda-Tchokwe east and in the Kongo north seek a state or a restored kingdom; no armed fighting is reported there.",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Front for the Liberation of the Enclave of Cabinda",
+    "short": "FLEC",
+    "stance": "fights",
+    "kind": "Separatist guerrillas",
+    "area": "Cabinda province",
+    "strength": null,
+    "aims": [
+     "Independence of Cabinda, as a restored Republic of Cabinda"
+    ],
+    "now": "Its armed wing, the Armed Forces of Cabinda (FLEC-FAC), still wages guerrilla war. A ceasefire that Cabindan militias declared in March 2020 because of the pandemic ended when the pandemic did. Rodrigues Mingas leads the movement.",
+    "refs": [
+     9,
+     10,
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Angola will have almost twice as many people in 2050, most of them young, while oil, which still brings in nearly all exports, declines. Whether the new workers find jobs depends on non-oil growth.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Angola has 4.9 children on average, and the UN expects 3.2 in 2050. The population then grows from 40 million now to 74 million in 2050. Half of the people are younger than 18, and the share of working age rises from 53% to 60% by 2050. That is a chance only if the economy makes jobs: unemployment was 21.5% in the second quarter of 2026, and about 80% of jobs are informal. A new census is under way, and the World Bank counted 36.8 million people in 2023, so the UN number may change.",
+    "refs": [
+     6,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Few Angolans use AI yet: Microsoft estimates that 11% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 18% of workers are in jobs that AI can change, and only 0.2% in jobs where most tasks could be automated. With about 80% of jobs informal, the reach of AI at work stays small for now. Limited internet and mobile coverage in remote areas, and banks that are mostly in the cities, hold back digital services, and AI will meet the same limits. The World Bank sees digital banking and mobile payments as a chance to reach people outside the cities.",
+    "refs": [
+     6,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil gives around 20% of GDP, 60% of tax revenue and 95% of exports, so growth follows the oil price. By 2025 income per person was still 31% below its 2014 level. The World Bank expects oil to decline in the medium term and agriculture and services, such as logistics and communications, to become the main engines, and names the Lobito corridor, a transport route to the coast, as one project for it. The state cut its debt from 116% of GDP in 2020 to about 52% in 2025.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Angola has warmed by 1.4 °C since 1951, and rain is becoming less regular. Floods, erosion, droughts and diseases such as malaria and cholera are expected to get worse; floods in March and April 2026 killed 71 people. About half of the people live on the coast, where rising seas are a risk. Biomass gives 58% of the energy people use, and oil 35%. Renewable sources rose from 50% to 63% of the supply between 2015 and 2020, but 85% of that was bioenergy, not wind or solar.",
+    "refs": [
+     1,
+     2,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Angola",
@@ -193,9 +262,45 @@
    "date": "2026-10-23"
   },
   {
+   "title": "Angola: overview",
+   "url": "https://www.worldbank.org/en/country/angola/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Cabinda War",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386424487",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UNITA",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966932",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Front for the Liberation of the Enclave of Cabinda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384619747",
+   "date": "2026-11-09"
   },
   {
    "title": "2027 Angolan general election",
@@ -208,6 +313,26 @@
    "date": "2026-11-29"
   },
   {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Angola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364543959",
+   "date": "2026-07-17"
+  },
+  {
    "title": "MPLA",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392718186",
    "date": "2026-12-21"
@@ -217,11 +342,6 @@
    "url": "https://www.verangola.net/va/en/122026/Politics/50994/MPLA-presidential-candidate-promises-to-continue-ongoing-reforms.htm",
    "date": "2026-12-07",
    "publisher": "VerAngola"
-  },
-  {
-   "title": "UNITA",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388966932",
-   "date": "2026-12-01"
   },
   {
    "title": "UNITA proposes a National Stability Pact for political change in Angola",

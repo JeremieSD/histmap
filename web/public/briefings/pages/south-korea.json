@@ -48,22 +48,22 @@
    "text": "The National Assembly election takes place by 12 April 2028. The Assembly cannot be dissolved early, so no earlier vote is expected. The Democratic Party holds 161 of the 300 seats until then.",
    "refs": [
     2,
-    5,
-    6
+    9,
+    10
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth recovers: the OECD forecasts 3.8% in 2026 and 3.1% in 2027, after only 1.1% in 2025.",
    "refs": [
-    8
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "A presidential election takes place on 27 March 2030. Lee Jae Myung cannot run again.",
    "refs": [
-    7
+    12
    ]
   },
   {
@@ -80,15 +80,15 @@
    "text": "Latest date for the next National Assembly election",
    "refs": [
     2,
-    5
+    9
    ]
   },
   {
    "date": "2030-03-27",
    "text": "Presidential election",
    "refs": [
-    6,
-    7
+    10,
+    12
    ]
   }
  ],
@@ -117,7 +117,7 @@
    ],
    "refs": [
     2,
-    9
+    25
    ]
   },
   {
@@ -134,7 +134,7 @@
    ],
    "refs": [
     2,
-    10
+    26
    ]
   },
   {
@@ -150,7 +150,7 @@
    ],
    "refs": [
     2,
-    11
+    27
    ]
   },
   {
@@ -166,7 +166,7 @@
    ],
    "refs": [
     2,
-    12
+    28
    ]
   },
   {
@@ -180,7 +180,7 @@
    ],
    "refs": [
     2,
-    13
+    29
    ]
   },
   {
@@ -194,10 +194,72 @@
    ],
    "refs": [
     2,
-    14
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "No fighting is going on in South Korea. The war of 1950 to 1953 between North and South Korea stopped with an armistice, and a final peace settlement has never been reached. The conflict is seen as frozen, and the border between the two states is the most militarised area in the world. Crime is low compared with other industrialised countries.",
+  "refs": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "South Korea may become the world's most aged country around 2045, and by 2050 two in five people could be 65 or older. Whether its chip-driven economy keeps growing then depends on fewer workers and on how AI is used.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in South Korea has 0.8 children on average, among the lowest rates in the world; 2.1 would keep the population stable. The population peaked at about 51.8 million in 2021, and the UN expects 45 million in 2050 and 22 million in 2100. By 2050 the median age is 57, and only 53% of people are of working age, down from 69%. Over 40% of people aged 65 and above already live in poverty, the highest rate in the OECD, so the cost of pensions and care will grow as fewer workers pay for it. Foreign residents are 5.3% of the population (2025), and about a third of them are ethnic Koreans with foreign citizenship, so migration fills only a small part of the gap.",
+    "refs": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "South Korea is a heavy user of AI: 37% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world level. It also makes the hardware: chips and other AI-related equipment are about 40% of its exports. The AI Basic Act took effect in January 2026 and sets duties of safety and transparency for generative AI, and the state-run company K-AGI started in July 2026. The state also gives free GPU computing to small firms and start-ups, including a manufacturing project for production and quality control. Office work is the kind of job that generative AI can change most. With a workforce that is shrinking anyway, the question is whether AI makes up for missing workers or replaces those who remain.",
+    "refs": [
+     1,
+     4,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The UN numbers point to a labour force that shrinks from now on. Analysts say this could push potential growth below 2% and weaken the state's credit and finances after 2030. Korea grew an average of 5.6% a year between 1980 and 2024 and became a high-income country, so slower growth will be a break with the past. Chips and related equipment, about 40% of exports, carry much of the economy.",
+    "refs": [
+     4,
+     15,
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "South Korea is among the largest emitters of greenhouse gases, and it got only 8.6% of its electricity from renewables in 2024, among the lowest shares in the IEA, because land is scarce and the population dense. The state plans 20% renewable energy by 2030 and 35% by 2040. Summer rain has grown heavier, especially in the south of the peninsula, and the range of temperature across the seasons is expected to widen.",
+    "refs": [
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The number of young men who can be called up is falling, which could affect the army and its budget. Analysts also expect the shrinking workforce to weaken the state's finances after 2030, which would limit what it can spend on pensions, care and defence.",
+    "refs": [
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in South Korea",
@@ -220,6 +282,28 @@
    "date": "2026-12-21"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383775384",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Korean Armistice Agreement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391887615",
+   "date": "2026-12-16",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Korean conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392850457",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "Next South Korean legislative election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388696556",
    "date": "2026-11-29"
@@ -230,14 +314,76 @@
    "date": "2026-12-22"
   },
   {
+   "title": "OECD Economic Outlook",
+   "url": "https://data-explorer.oecd.org/",
+   "date": "2026-12-22"
+  },
+  {
    "title": "2030 South Korean presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392222911",
    "date": "2026-12-18"
   },
   {
-   "title": "OECD Economic Outlook",
-   "url": "https://data-explorer.oecd.org/",
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392057517",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Aging of South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389725907",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Immigration to South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380813197",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of South Korea",
+   "url": "https://oecd.ai/en/dashboards/national/korea",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "South Korea: overview",
+   "url": "https://www.worldbank.org/en/country/korea/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384603997",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Renewable energy in South Korea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1365518839",
+   "date": "2026-07-22"
   },
   {
    "title": "Democratic Party of Korea",

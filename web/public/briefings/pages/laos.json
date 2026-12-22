@@ -52,7 +52,7 @@
    "refs": [
     2,
     3,
-    8
+    11
    ]
   },
   {
@@ -76,7 +76,7 @@
    "date": "2031-02",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -94,7 +94,7 @@
   "refs": [
    2,
    3,
-   9
+   20
   ]
  },
  "parties": [
@@ -115,6 +115,55 @@
    ]
   }
  ],
+ "armed": {
+  "text": "A low-intensity insurgency has gone on in Laos since 1975, by former members of the Secret Army, royalists and Hmong fighters against the communist state. Deaths were counted at 5 to 75 in 2025 and 1 in 2026. The remnants of the royalist insurgency are severely depleted, kept alive by an occasionally active guerrilla force of several thousand or so people. The arrest of Vang Pao in the United States in June 2007 is said to have ended various attempts by Hmong, royalists and right-wing rebels to overthrow the government. The Congress of World Hmong People stands for a Hmong state or autonomous area in northern Laos, called ChaoFa Hmong.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Laos will grow from 8 to almost 10 million people and age quickly. Its power exports and a young workforce could drive growth, but debt, poor schooling and workers who leave for Thailand hold it back.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Laos has 2.3 children on average, down from more than 6 in 1980, and the UN expects 1.9 in 2050. The population still grows from 8.0 million now (a national estimate gave 7.8 million in 2024) to 9.8 million in 2050 and peaks at 10.2 million around 2068, then falls to 9.3 million in 2100. The median age rises from 25 to 33 by 2050, and the share of people aged 65 or more doubles from 5% to 10%. The share of working-age people grows to 69%, which could help the economy if there are jobs for them, but the World Bank says young people aged 15 to 24 are more likely than others to be inactive, and that good jobs are few.",
+    "refs": [
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI is used little: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. In 2017 about 13% of workers had a job that AI can change, and 0.9% a job where most tasks can be automated. Agriculture is still the main source of work, and most workers are informal or in low-productivity jobs, so the first effects are likely to be in the few offices and services. Laos loses skilled workers to higher wages in Thailand, and the World Bank's hope that AI helps with teaching or medical diagnosis in poorer countries needs reliable power and internet to come true.",
+    "refs": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth averaged 5.3% a year from 2015 to 2024 and poverty fell from 24.6% to 15%, but it came from capital-intensive industries that created few good jobs. Debt distress limits what the state can do, and the economy is exposed to fuel prices. Laos left the UN list of least developed countries in November 2026. Health and schooling fall behind its neighbours: stunting affects almost a third of children under five. A child born now would only be half as productive as with full health and schooling, and the lack of skilled labour deters investment.",
+    "refs": [
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Hydropower gave 80% of electricity in 2023 and 75% of it was exported, mostly to China, Vietnam and Thailand, which earned Laos the name \"battery of Southeast Asia\"; electricity was 15% of exports in 2024. The state power company sells at home below the cost of production. Coal still made up 38% of the energy mix. More dams and a growing population add to the pressure on forests: logs are still smuggled to China and Vietnam despite a ban on timber exports since 2016. Laos is in a region among the most vulnerable to climate change.",
+    "refs": [
+     17,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Laos",
@@ -152,9 +201,66 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385778706",
+   "date": "2026-11-15"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Laos: overview",
+   "url": "https://www.worldbank.org/en/country/lao/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362979866",
+   "date": "2026-07-07"
+  },
+  {
+   "title": "Environmental issues in Laos",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389680985",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
   },
   {
    "title": "Lao Front for National Development",

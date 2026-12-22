@@ -43,11 +43,12 @@
   },
   {
    "title": "Economy",
-   "text": "Liberia is one of the poorest countries in the world. Most people live from subsistence farming, and exports are mostly raw materials such as rubber and iron ore. Growth is held back by a small domestic market, weak infrastructure and heavy use of the US dollar alongside the Liberian dollar. Inflation was 8.3% in 2025.",
+   "text": "Liberia is one of the poorest countries in the world. Most people live from subsistence farming, and exports are mostly raw materials such as rubber, gold and iron ore. Growth is held back by a small domestic market, weak infrastructure and heavy use of the US dollar alongside the Liberian dollar. Inflation was 8.5% in 2025 and about 5% in June 2026.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8
    ]
   }
  ],
@@ -64,7 +65,7 @@
    "text": "General elections take place by October 2029, and Senate elections by December 2029. Boakai is eligible to run again.",
    "refs": [
     4,
-    8
+    10
    ]
   },
   {
@@ -81,7 +82,7 @@
    "text": "Latest date for the general election: president and House of Representatives",
    "refs": [
     4,
-    8
+    10
    ]
   },
   {
@@ -105,11 +106,11 @@
   "text": "No party has a majority. The Unity Party holds 11 seats and the Congress for Democratic Change 25, though counts of Unity Party seats differ. Smaller groups include the Liberty Party with 6 seats, the Movement for Democracy and Reconstruction with 4 and the People's Unification Party with 2. Nineteen members are independents.",
   "refs": [
    2,
-   9,
-   10,
-   11,
-   12,
-   13
+   17,
+   18,
+   19,
+   20,
+   21
   ]
  },
  "parties": [
@@ -119,11 +120,17 @@
    "role": "government",
    "position": "Christian democratic, economic liberal",
    "seats": 11,
-   "aims": [],
+   "aims": [
+    "Pass laws to remove the time limit on corruption cases and to punish illicit enrichment (2026 annual message)",
+    "Create a National Planning Commission and a Civil Service Commission",
+    "Set up a specialised court for land and property disputes",
+    "Scale up rice, mechanise farming and run the One County, One Priority Commodity programme"
+   ],
    "refs": [
     2,
     3,
-    10
+    18,
+    22
    ]
   },
   {
@@ -140,11 +147,61 @@
    "refs": [
     2,
     3,
-    9,
-    14
+    17,
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Liberia. A border dispute with Guinea in Lofa County is a source of tension. It has stayed calm, and President Boakai has worked through the Mano River Union and ECOWAS, but Guinean forces are still on the Liberian side of the disputed area. In 2026 two large cocaine seizures, together 4.2 tonnes, raised the national security alert.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Liberia is on course to grow by half by 2050, to about 9 million people, while only a third of them have electricity. The country's coast and its farm economy are exposed to a changing climate.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Liberia to grow from 5.9 million people in 2026 to 8.9 million in 2050, and to 12.7 million in 2100, with no peak in sight. A woman has 3.7 children on average, and the UN expects 2.6 in 2050. The median age is 19 and rises to 25, so the country stays young: many more children need school places, and the working-age share grows from 58% to 65%, so more people will need jobs. Government counts are lower than the UN figure: the 2017 census found 4.7 million people. About 60% live along the coast, and Greater Monrovia has almost a million residents.",
+    "refs": [
+     5,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, compared with 18.8% in the world (Microsoft's estimate). The limit is more basic than software: only 32.5% of people had electricity in 2023, and only 9.3% in rural areas. The government and the UNDP have started AI training for public officials, and a senior official says over 60% of Liberians are under 35. Three in four workers are in agriculture, so the direct effect on jobs is small for now. Any gain for most Liberians would come through advice for farmers, health and schools, which needs power and internet first.",
+    "refs": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth reached 5.1% in 2025, driven by a mining rebound and services; gold and iron ore carried exports. Agriculture employs 75% of workers, and its growth slowed to 2.6% in 2025. The government's ARREST agenda (agriculture, roads, rule of law, education, sanitation and tourism) aims to end the economic stagnation. Public debt is 55.1% of GDP, but reserves cover only 1.6 months of imports, which leaves little room against a shock.",
+    "refs": [
+     8,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "About 60% of Liberians live along the coast, where sea-level rise and salt in the water threaten communities such as the West Point slum in Monrovia. The World Bank warned in 2024 that without action climate change could shrink the economy by 15% and push 1.3 million more people into poverty by 2050. Power depends on the Mount Coffee hydropower plant, 88 MW of the 126 MW installed in 2024. Its output drops in the dry season and causes shortages. Liberia commissioned a 20 MWp solar plant at the same site, and has $45 million from the World Bank Group to bring power to rural and off-grid areas.",
+    "refs": [
+     8,
+     12,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Liberia",
@@ -182,9 +239,52 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Liberia: overview",
+   "url": "https://www.worldbank.org/en/country/liberia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Liberia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1351947524",
+   "date": "2026-05-01"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Liberia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364251150",
+   "date": "2026-07-15"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Liberia Launched Landmark AI Training for Government with UNDP Support",
+   "url": "https://www.undp.org/liberia/press-releases/liberia-launched-landmark-ai-training-government-undp-support",
+   "date": null,
+   "publisher": "UNDP"
   },
   {
    "title": "Congress for Democratic Change",
@@ -210,6 +310,12 @@
    "title": "People's Unification Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390396536",
    "date": "2026-12-09"
+  },
+  {
+   "title": "President Boakai Annual Message 2026 - Full Text",
+   "url": "https://allafrica.com/stories/202601270056.html",
+   "date": "2026-01-27",
+   "publisher": "allAfrica / Executive Mansion of Liberia"
   },
   {
    "title": "Our Policies",

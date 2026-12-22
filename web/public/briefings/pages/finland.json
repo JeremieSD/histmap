@@ -125,8 +125,8 @@
     "In 2023 it called for a balanced budget, lower spending on unemployment and housing benefits, and more nuclear plants"
    ],
    "refs": [
-    9,
-    10
+    22,
+    23
    ]
   },
   {
@@ -142,8 +142,8 @@
     "In its 2011 programme: humanitarian immigration only within refugee quotas, and deportation of immigrants who commit serious crimes"
    ],
    "refs": [
-    9,
-    11
+    22,
+    24
    ]
   },
   {
@@ -159,7 +159,7 @@
    ],
    "refs": [
     3,
-    12
+    25
    ]
   },
   {
@@ -171,7 +171,7 @@
    "aims": [],
    "refs": [
     3,
-    13
+    26
    ]
   },
   {
@@ -188,7 +188,7 @@
    ],
    "refs": [
     3,
-    14
+    27
    ]
   },
   {
@@ -204,7 +204,7 @@
    ],
    "refs": [
     3,
-    15
+    28
    ]
   },
   {
@@ -221,7 +221,7 @@
    ],
    "refs": [
     3,
-    16
+    29
    ]
   },
   {
@@ -237,10 +237,62 @@
    ],
    "refs": [
     3,
-    17
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Finland. The only known separatist movement is on the Åland Islands, where the party Future of Åland proposes a state of Åland.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Finland's population is expected to shrink slowly after 2026 and age, while the country is already short of skilled workers. Cheap electricity and large AI investment could help, but whether they do depends on keeping skilled people in the country.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "In 2023 Finland's fertility rate fell to 1.26, the lowest since records began in 1776. The UN expects 1.3 now and 1.4 in 2050. The population goes from 5.62 million to 5.35 million in 2050 and 4.6 million in 2100. People aged 65 or more already make up 25%, and 28% in 2050. The country is sparsely populated, with most people in the south and west and almost 30% in the Helsinki area, so the effect will differ by region. About 11.7% of residents have a foreign background (2025), and immigration is named as one answer to labour shortages. Finland loses about a third of its international graduates within a year, which limits what migration can do.",
+    "refs": [
+     6,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Finnish firms use AI twice as much as the EU average: 16% of enterprises, against 8%. Among people aged 15 to 64, 30% used a generative AI tool in early 2026. About 32% of workers are in occupations that it can change, but only 1.8% in jobs where most tasks could be automated (2024). Google announced in September 2026 a plan to invest 13 billion euros in AI and digital infrastructure in 2027 and 2028, including data centres and grid upgrades. A national roadmap for data centres of 2025 links their location to grid capacity and fossil-free power. A law on supervising the EU AI Act took effect on 1 January 2026. Because skilled workers are scarce, AI matters here as a way to add productivity, not mainly as a risk to jobs.",
+    "refs": [
+     6,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Finland faces an ageing population, weak productivity growth and a shortage of skilled workers, the OECD says. Spending on pensions, health and long-term care is projected to rise from about 15.5% of GDP in 2024 to 18.5% in 2040. Higher-education attainment, once among the highest in the OECD, fell to 30th place between 2000 and 2023. Industry and construction use 43.5% of the electricity, so cheap electricity matters to the economy.",
+    "refs": [
+     6,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Finland aims at carbon neutrality by 2035, without carbon credits, and to be carbon negative after that. It plans to phase out coal by 2029, and it still burns peat. Renewables made up 48% of final energy consumption in 2021, mainly bioenergy, and the country had the lowest non-household electricity prices in the EU in 2022. An older assessment, based on emissions data of 2016, said that Finland would need to triple its cuts to reach the target. New data centres and hydrogen for heavy transport add to the demand for clean power.",
+    "refs": [
+     19,
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Finland",
@@ -281,6 +333,71 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387549550",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Immigration to Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386802577",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Finland",
+   "url": "https://oecd.ai/en/dashboards/national/finland",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Telecommunications in Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391558800",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392641516",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Climate change in Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371262113",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Renewable energy in Finland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378518161",
+   "date": "2026-10-04"
   },
   {
    "title": "2023 Finnish parliamentary election",

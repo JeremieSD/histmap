@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Romuald Wadagni, the former finance minister, won the presidential election of 12 April 2026 with over 94% of the vote and took office on 24 May, after Patrice Talon finished his second and last term. International observers called the vote neither free nor fair. No credible opposition candidate reached the ballot, and the main opposition party, The Democrats, did not field one. In the January election the two parties that back Talon and Wadagni won all 109 seats, and The Democrats were not eligible for seats. Observers say democracy has declined since Talon took office in 2016, and that he used the judiciary against the opposition.",
+   "text": "Romuald Wadagni, the former finance minister, won the presidential election of 12 April 2026 with over 94% of the vote and took office on 24 May, after Patrice Talon finished his second and last term. International observers called the vote neither free nor fair. No credible opposition candidate reached the ballot, and the main opposition party, The Democrats, did not field one. In the January election the two parties that back Talon and Wadagni won all 109 seats, and The Democrats were not eligible for seats. A constitutional revision of November 2025 added a Senate, and Talon became its first president in August 2026. Observers say democracy has declined since Talon took office in 2016, and that he used the judiciary against the opposition.",
    "refs": [
     1,
     2,
@@ -52,8 +52,8 @@
    "text": "The government keeps full control of parliament until the next vote in January 2033, since no opposition party holds a seat and the opposition candidate won under 6% for the presidency.",
    "refs": [
     5,
-    8,
-    9
+    15,
+    16
    ]
   },
   {
@@ -84,15 +84,15 @@
    "date": "2033-01-11",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    8,
-    9
+    15,
+    16
    ]
   },
   {
    "date": "2033-05",
    "text": "Next presidential election",
    "refs": [
-    8
+    15
    ]
   }
  ],
@@ -126,10 +126,10 @@
     "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
    ],
    "refs": [
-    10,
-    11,
-    12,
-    13
+    24,
+    25,
+    26,
+    27
    ]
   },
   {
@@ -144,13 +144,107 @@
     "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
    ],
    "refs": [
-    11,
-    12,
-    13,
-    14
+    25,
+    26,
+    27,
+    28
    ]
   }
  ],
+ "armed": {
+  "text": "An Islamist insurgency has hit Benin since late 2021. It began with low-level attacks near the borders with Niger and Burkina Faso. It is led by JNIM, the al-Qaeda branch in the Sahel, and to a lesser extent by the Islamic State's Sahel Province and a group aligned with the Islamic State called Lakurawa. Benin was the first coastal country of West Africa where JNIM has a permanent presence. The Uppsala Conflict Data Program counted 126 deaths in 2025 and 28 in the first three quarters of 2026 (provisional).",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Jama'at Nusrat al-Islam wal-Muslimin",
+    "short": "JNIM",
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch in the Sahel",
+    "area": "Parts of W and Pendjari national parks, and towns in Atakora, Alibori and Borgou; also across the Sahel",
+    "strength": "About 10,000 fighters across the region (2026 estimate)",
+    "aims": [
+     "Replace state authority with a strict reading of Islamic law, as the Center for Strategic and International Studies describes it; it already enforces such rules and taxes where it rules",
+     "Expand its presence across West Africa, in the words of its leader Iyad Ag Ghali"
+    ],
+    "now": "Killed dozens of Beninese soldiers in the first months of 2025, and in March 2026 killed 15 soldiers in an attack on a camp in Kofouno.",
+    "refs": [
+     2,
+     8,
+     9,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Islamic State – Sahel Province",
+    "short": "ISSP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Part of the insurgency in Benin; also active in the Sahel",
+    "strength": null,
+    "aims": [
+     "Rule under strict Sharia governance, in competition with JNIM for land"
+    ],
+    "now": "Takes a smaller part in the fighting than JNIM. In the Sahel the two groups also fight each other, in a war that began in 2019.",
+    "refs": [
+     9,
+     13,
+     14
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Benin will have about 60% more people in 2050, most of them young, and has to give them jobs that now do not exist outside informal work. Its coast faces the rising sea, and its north faces the jihadist front.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Benin has 4.3 children on average, and the UN expects 3.1 in 2050. The UN expects the population to grow from about 15 million now to 24 million in 2050. The World Bank gives higher national figures: 14.5 million people in 2024 and 5.7 children per woman. The share of working age rises from 56% to 62%, so more than 6 million more people will look for work by 2050. Most work is informal: 90% of workers, and underemployment reaches 72% of the labour force, the World Bank says.",
+    "refs": [
+     17,
+     18
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. In 2022, 20% of workers were in jobs that AI can change, and under 1% in jobs where most tasks can be automated. The state has had a National Artificial Intelligence and Big Data Strategy since January 2023, which runs to 2027 and puts education, health, agriculture and public services first. With 90% of workers in informal work, the first effects are more likely to come through public services and farming advice than through factories or call centres.",
+    "refs": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was 8% over the first three quarters of 2025, driven by trade and transport. The country sits where the Abidjan-Lagos and Cotonou-Niamey corridors meet, so the port and trade with Nigeria carry much of the economy. Port activity returned to its level before the closure of the border with Niger. The World Bank sees a moderate risk of debt distress: the deficit reached the regional target of 3% of GDP in 2025. Agriculture also grows, as export crops become more varied.",
+    "refs": [
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Most people live near the coast in low-lying areas, so a rise of the sea could hurt the economy and the population. In the north more land is expected to turn to desert, and climate change is expected to spread the mosquito that carries malaria, a leading cause of child deaths. About 60% of the energy that Benin uses is biomass, and it imports power from Ghana and Côte d'Ivoire, because plants built in the 1950s and 1960s have decayed for lack of investment. Oil production stopped in 1998, since it did not pay.",
+    "refs": [
+     22,
+     23
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "JNIM has spread south from the Sahel and now controls parts of the national parks of the north, and its influence is expanding to Togo as well. How far it goes in Benin depends on whether the army can hold the north: dozens of soldiers died in the first months of 2025. The state runs a programme, Azôli, for young people aged 15 to 30 with little education, with priority for areas open to violent extremism; 49,900 have benefited so far.",
+    "refs": [
+     9,
+     11,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Benin",
@@ -188,6 +282,43 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Islamist insurgency in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380942949",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389677960",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+   "date": "2026-12-05",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "JNIM–ISSP war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383062481",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province",
+   "date": "2026-11-04",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -196,6 +327,43 @@
    "title": "National Assembly (Benin)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392514232",
    "date": "2026-12-20"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Benin: overview",
+   "url": "https://www.worldbank.org/en/country/benin/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Benin",
+   "url": "https://oecd.ai/en/dashboards/national/benin",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389708973",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Benin",
+   "url": "https://en.wikipedia.org/wiki/Benin",
+   "date": null,
+   "publisher": "Wikipedia"
   },
   {
    "title": "Progressive Union Renewal",

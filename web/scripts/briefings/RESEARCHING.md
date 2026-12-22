@@ -53,4 +53,11 @@ anything about this computer or its user in a search.
 Other mistakes that you see in the draft on the way (a party that split, a new leader, a wrong role): correct them only
 when an opened source shows it clearly, and report them.
 
+## For the armed groups and the long term
+
+The same way works for a gap in the second dossier: what an armed group wants or does now, the AI plan of a state, a
+study about AI and the jobs of a country, a national plan. Good sources there: the government or its agency, the UN
+and its organisations, the World Bank, a central bank, a university, large news agencies. Put them in the same file
+`programmes/<id>.json`; `text` says what the source says, with the numbers and the year.
+
 At the end run `node scripts/briefings/finish.mjs --check <id> ...` and repair until each id gives "good".

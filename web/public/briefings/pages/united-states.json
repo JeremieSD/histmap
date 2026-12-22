@@ -49,21 +49,21 @@
    "refs": [
     1,
     2,
-    4
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "Trump cannot run in 2028 because of the term limit, so the presidential election of November 2028 has no incumbent on the ballot. The new president takes office on 20 January 2029.",
    "refs": [
-    5
+    12
    ]
   },
   {
    "likelihood": "likely",
    "text": "The OECD expects growth of 2.5% in 2026 and 2.4% in 2027, which is steady but not fast.",
    "refs": [
-    6
+    13
    ]
   },
   {
@@ -80,15 +80,15 @@
    "date": "2028-11-07",
    "text": "Presidential election and elections for the House of Representatives and at least 35 Senate seats",
    "refs": [
-    4,
-    5
+    11,
+    12
    ]
   },
   {
    "date": "2029-01-20",
    "text": "Inauguration of the next president",
    "refs": [
-    5
+    12
    ]
   }
  ],
@@ -105,11 +105,11 @@
   "text": "Seats are those of the present 119th Congress: one House member in the Republican group is independent, and four seats are vacant. Democrats take control of both houses with the 120th Congress. The Senate now has 52 Republicans and 46 Democrats. The Green Party and the Libertarian Party hold no seats in Congress.",
   "refs": [
    1,
-   7,
-   8,
-   9,
-   10,
-   11
+   28,
+   29,
+   30,
+   31,
+   32
   ]
  },
  "parties": [
@@ -127,8 +127,8 @@
    ],
    "refs": [
     2,
-    8,
-    12
+    29,
+    33
    ]
   },
   {
@@ -143,10 +143,72 @@
     "More border security, which a majority of its voters support"
    ],
    "refs": [
-    9
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "The United States has no armed conflict of its own, but the Mexican drug war spills over into Texas. Since 2021 Texas runs Operation Lone Star, with National Guard troops and state police against smuggling, and the US lists several Mexican cartels as foreign terrorist organisations. Crime rates have generally fallen since 1992, and the FBI’s final figures for 2025 show violent crime down 9.3% and murder down 18.1%. In December the US named the neo-Nazi group Maniac Murder Cult a foreign terrorist organisation, citing links to a 2025 school shooting in Nashville and a foiled plot in New York. Texas and California have separatist movements.",
+  "refs": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects the US to grow until 2100, but with 1.6 children per woman that depends on immigration, which turned slightly negative in 2026. The country leads in AI and builds data centres on a huge scale; coastal floods are expected to be far more frequent by 2050.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "American women have 1.6 children on average, and have had fewer than 2.1 since 2007. The UN expects the population to grow from 349 million to 381 million in 2050 and 421 million in 2100 (the Census Bureau's 342.3 million for July 2026 is lower, in part because it leaves out the US territories), but migration is the swing factor: the Census Bureau projects 364 million in 2060 in its main series, and 299 million if immigration stops. Net migration turned slightly negative in 2026, and growth fell to 0.15%. The median age rises from 39 to 42 by 2050, and by 2050 23% of people will be 65 or more. The Social Security Administration expects the number of older people for each worker to double between 2005 and 2080, and skilled workers are already short.",
+    "refs": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The US is seen as the world leader in AI, and about 31% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide (Microsoft's estimate). Federal policy aims to speed up AI: an order of January 2025 revoked the Biden rules on AI safety, and in December 2025 an order tries to override state AI laws. The Stargate project plans $500 billion for data centres, beginning in Texas, and spending on building them passed spending on transport structures in April 2026; New York has put a moratorium on new data centres. The World Bank puts the risk of automation at 14.2% of jobs in high-income countries, and the ILO says office work is the most exposed. Fears of lost jobs were a theme of the 2026 vote.",
+    "refs": [
+     1,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The US has the world's largest immigrant population, 53.3 million people or 15.8% of the total in January 2025. An older workforce and a falling inflow of migrants now meet a federal debt that passed $40 trillion in August 2026. Social Security is paid from taxes on current workers, so fewer workers for each retiree put pressure on it. The country is the leading producer of semiconductors and has a large defence and AI industry.",
+    "refs": [
+     1,
+     16,
+     17,
+     24
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The US has warmed by 1.4 °C since 1970, and the 2010s were its hottest decade on record. Sea level on most US coasts is expected to rise faster than the global average, and the Gulf coast land is sinking. By 2050 damaging floods are expected to be more than ten times as frequent as now, and 40% of Americans live near a coast. Climate change affects the cost and availability of insurance. The country has emitted the largest share of the carbon dioxide that causes today's warming, about 20% since 1850. In 2021 it set a goal of halving emissions by 2030, but oil and gas companies still get tax breaks. Wind and solar gave 19% of net electricity in 2025, and the AI boom brings new demand for power.",
+    "refs": [
+     20,
+     25,
+     26,
+     27
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the United States",
@@ -164,6 +226,41 @@
    "date": "2026-12-21"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Operation Lone Star",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392810106",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Gulf Cartel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388285602",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Cártel del Noreste",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386977006",
+   "date": "2026-11-21"
+  },
+  {
+   "title": "La Nueva Familia Michoacana Organization",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387103329",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Crime in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392319244",
+   "date": "2026-12-19"
+  },
+  {
    "title": "2028 United States elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392719719",
    "date": "2026-12-21"
@@ -177,6 +274,78 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392409910",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Aging of the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387379639",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Immigration to the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392696233",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of the United States",
+   "url": "https://oecd.ai/en/dashboards/national/united-states",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Artificial intelligence industry in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391917428",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Economy of the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392793829",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390642339",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Renewable energy in the United States",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389728789",
+   "date": "2026-12-05"
   },
   {
    "title": "United States House of Representatives",

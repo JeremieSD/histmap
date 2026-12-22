@@ -80,7 +80,7 @@
    "date": "2029-07-10",
    "text": "Latest date for the next federal election",
    "refs": [
-    7
+    9
    ]
   }
  ],
@@ -98,7 +98,7 @@
   "refs": [
    1,
    2,
-   8
+   20
   ]
  },
  "parties": [
@@ -133,7 +133,7 @@
    ],
    "refs": [
     2,
-    9
+    21
    ]
   },
   {
@@ -148,7 +148,7 @@
    ],
    "refs": [
     2,
-    10
+    22
    ]
   },
   {
@@ -164,7 +164,7 @@
    ],
    "refs": [
     2,
-    11
+    23
    ]
   },
   {
@@ -181,9 +181,9 @@
    ],
    "refs": [
     2,
-    12,
-    13,
-    14
+    24,
+    25,
+    26
    ]
   },
   {
@@ -200,7 +200,7 @@
    ],
    "refs": [
     2,
-    15
+    19
    ]
   },
   {
@@ -215,7 +215,7 @@
    ],
    "refs": [
     2,
-    16
+    27
    ]
   },
   {
@@ -232,7 +232,7 @@
    ],
    "refs": [
     2,
-    17
+    28
    ]
   },
   {
@@ -247,7 +247,7 @@
    ],
    "refs": [
     2,
-    8
+    20
    ]
   },
   {
@@ -262,7 +262,7 @@
    ],
    "refs": [
     2,
-    18
+    29
    ]
   },
   {
@@ -277,7 +277,7 @@
    ],
    "refs": [
     2,
-    19
+    30
    ]
   },
   {
@@ -292,10 +292,70 @@
    ],
    "refs": [
     2,
-    20
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place on Belgian territory. The closest case is a single suspected antisemitic attack: on 9 March 2026 explosives damaged a synagogue in Liège. A previously unknown group that seems to side with Hezbollah claimed it, and a Belgian counter-terrorism official said it was directly related to calls from Iran. The Flemish separatist movement, for an independent Flanders or a confederal Belgium with gradual independence, works through two parties, the New Flemish Alliance and Vlaams Belang.",
+  "refs": [
+   1,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Belgium keeps its size until the 2040s, and ages. The bigger questions are the cost of heat, drought and floods, a power system that relies on old nuclear reactors, and whether Flanders and Wallonia stay in one state.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Belgium has between 11.8 and 11.9 million people (the UN says 11.77 million for 2026), and migration keeps the number steady: net migration was 4.6 per 1,000 people in 2021, while a woman has 1.4 children on average by the UN count (national estimates are higher, 1.7 in 2021). The UN expects a peak of 11.9 million in 2044 and a slow fall to 11.06 million in 2100. The ageing matters more than the total: people aged 65 or more go from 21% to 28% by 2050, and the working-age share from 63% to 58%, so fewer workers will have to pay for pensions and care. Flanders holds 58% of the population, so its trend largely sets the national one.",
+    "refs": [
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Belgians use AI at twice the world rate: 39% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 38% of workers are in occupations that it can change, and 8.6% in jobs where most tasks could be automated (2024). The state plan of October 2022, the National Convergence Plan for AI, has nine goals, from innovation to health care and public services. Regions act on their own: Flanders wrote an AI skills framework for civil servants, and its farm research institute tests precision farming and robots for food production. The Brussels region funds AI and coding programmes for young people.",
+    "refs": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Belgium depends on world trade and has had weak growth in recent years. The budget split the government coalition in December 2026, and an older population will make questions of spending harder, because the working-age share falls while the number of pensioners rises.",
+    "refs": [
+     1,
+     10
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The average temperature has risen 1.9 °C since 1890. Heatwaves are more frequent, winters wetter and snowfall less. By 2100 the sea along the Belgian coast is projected to rise by 60 to 90 cm. The costs of extreme heat, drought and floods are estimated at 9.5 billion euros a year in 2050, against gains of about 3 billion from milder winters. Belgium has promised net zero by 2050 and a cut of 55% by 2030. It closed its last coal plant in 2020 but relies on ageing nuclear reactors and gas plants, and wind power supplies a growing part. A law orders the nuclear plants to close, yet the government has extended the life of five reactors.",
+    "refs": [
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Whether Flanders and the French-speaking south stay in one state is a question that parties raise, not an armed one. The New Flemish Alliance wants to turn Belgium step by step into a confederal union, and Vlaams Belang wants Brussels placed under full Flemish control. The Alliance has led the government since 2025, but its five-party coalition could not agree a budget in December 2026.",
+    "refs": [
+     1,
+     2,
+     3,
+     8,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Belgium",
@@ -328,9 +388,69 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392037442",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392036563",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Belgium",
+   "url": "https://oecd.ai/en/dashboards/national/belgium",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371263006",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
+  },
+  {
+   "title": "Energy in Belgium",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371264272",
+   "date": "2026-08-25"
+  },
+  {
+   "title": "Vlaams Belang",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391639369",
+   "date": "2026-12-15"
   },
   {
    "title": "Anders (political party)",
@@ -368,11 +488,6 @@
    "url": "https://www.cdenv.be/asiel_en_migratie",
    "date": "2024-03-27",
    "publisher": "cd&v"
-  },
-  {
-   "title": "Vlaams Belang",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391639369",
-   "date": "2026-12-15"
   },
   {
    "title": "Socialist Party (Belgium)",

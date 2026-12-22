@@ -2,7 +2,7 @@
  "id": "congo",
  "name": "Congo",
  "asOf": "2026-12-22",
- "summary": "President Denis Sassou Nguesso won a fifth term in March 2026 with 94.82% of the vote, after major opposition parties boycotted the election. The oil economy grows modestly, and a parliamentary election is due by July 2027.",
+ "summary": "President Denis Sassou Nguesso won a fifth term in March 2026 with about 95% of the vote, after major opposition parties boycotted the election. The oil economy is growing faster with high oil prices, and a parliamentary election is due by July 2027.",
  "system": "Semi-presidential republic",
  "leaders": [
   {
@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Denis Sassou Nguesso has ruled since 1997, and before that from 1979 to 1992. In the presidential election of 15 March 2026 he won 94.82% of the vote, and he was sworn in on 16 April for five years. Major opposition parties boycotted the vote, human rights activists were arrested before it, and the internet was cut across the country on election day. He was the only candidate allowed to travel the country to campaign. The reported turnout of 85% contrasted with short or empty queues in Brazzaville. The research group BTI reports that the rule of law exists only on paper, and Freedom House gave the country 2 out of 40 for political rights in its 2024 report.",
+   "text": "Denis Sassou Nguesso has ruled since 1997, and before that from 1979 to 1992. In the presidential election of 15 March 2026 he won about 95% of the vote, and he was sworn in on 16 April for five years. Major opposition parties boycotted the vote, human rights activists were arrested before it, and the internet was cut across the country on election day. He was the only candidate allowed to travel the country to campaign. The reported turnout of 85% contrasted with short or empty queues in Brazzaville. The research group BTI reports that the rule of law exists only on paper, and Freedom House gave the country 2 out of 40 for political rights in its 2024 report.",
    "refs": [
     1,
     2,
@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "Oil is the mainstay of the economy and gives much of government revenue and exports. The state has budget problems and too many staff. Growth was 3.1% in 2025 and the World Bank expects 3.7% in 2026. Unemployment was 19.9% in 2025. In January two executives of Hemla Africa Holding, a subsidiary of the Norwegian firm PetroNor, were charged with paying $25 million in bribes to the president and his family.",
+   "text": "Oil is the mainstay of the economy: it gives about half of GDP and 80% of exports. The state has budget problems and too many staff. Growth was 3.1% in 2025, and the World Bank projects 4.4% in 2026 because higher oil production and prices linked to the Middle East conflict help, then about 3.7% a year in 2027–2028. Unemployment was 19.9% in 2025, and about 42% of young people have no job. In January two executives of Hemla Africa Holding, a subsidiary of the Norwegian firm PetroNor, were charged with paying $25 million in bribes to the president and his family.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -49,17 +50,16 @@
    "text": "A parliamentary election is held by July 2027. The ruling party holds 112 of 151 seats, and its dominance of politics makes a large change unlikely.",
    "refs": [
     2,
-    6,
-    7,
-    8
+    9,
+    10,
+    11
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays modest: the World Bank forecasts 3.7% in 2026 and 3.4% in 2027 and 2028, with oil still dominant.",
+   "text": "Growth stays moderate: the World Bank projects 4.4% in 2026, falling to about 3.7% a year in 2027–2028 as oil prices ease, with oil still dominant.",
    "refs": [
-    4,
-    5
+    6
    ]
   },
   {
@@ -75,8 +75,8 @@
    "date": "2027-07",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    6,
-    7
+    9,
+    11
    ]
   },
   {
@@ -90,7 +90,7 @@
    "date": "2031-03",
    "text": "Next presidential election",
    "refs": [
-    6
+    9
    ]
   }
  ],
@@ -106,9 +106,9 @@
  "partiesNote": {
   "text": "The ruling Congolese Party of Labour governs with several small allied parties. The seats shown are those won in the 2022 election. Six members of the Assembly are independents. The upper house, the Senate, has 72 seats, and 52 of them belong to the ruling party.",
   "refs": [
-   8,
-   9,
-   10
+   10,
+   15,
+   16
   ]
  },
  "parties": [
@@ -124,9 +124,9 @@
     "Give everyone access to drinking water and electricity, including solar mini-grids"
    ],
    "refs": [
-    8,
     10,
-    11
+    16,
+    17
    ]
   },
   {
@@ -139,8 +139,8 @@
     "Back the presidency of Denis Sassou Nguesso"
    ],
    "refs": [
-    8,
-    12
+    10,
+    18
    ]
   },
   {
@@ -151,8 +151,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    13
+    10,
+    19
    ]
   },
   {
@@ -163,8 +163,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    14
+    10,
+    20
    ]
   },
   {
@@ -175,8 +175,8 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    8,
-    15
+    10,
+    21
    ]
   },
   {
@@ -187,11 +187,55 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    8,
-    16
+    10,
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "The Uppsala Conflict Data Program counts 301 deaths in armed conflict on Congo's territory in 2025 and 6 in the first three quarters of 2026 (provisional). Some Kongo people in the south, in Kouilou, Niari, Bouenza, Lekoumou and Pool, have a separatist movement that proposes a state of South Congo.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Congo to have about 11 million people in 2050, most of them in two cities. Whether young people find work depends on oil, which gives half of the economy, and on whether other sectors grow.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The 2023 census counted 6.1 million people, and the UN expects 11 million in 2050 and 20 million in 2100. Fertility is falling: the 2025 health survey found 3.5 children per woman, down from 5.1 in 2011–12, with 3.0 in towns and 5.3 in villages. About 70% of the people live in cities, mostly Brazzaville and Pointe-Noire, along the railway between them, and the large forest of the north is almost empty. The median age is 19, and 47% of the people are under 18. So schools and jobs in the two cities face a large young generation, and youth unemployment is already around 42%.",
+    "refs": [
+     6,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 9% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world, according to Microsoft. The reach of AI follows the reach of power and schools. Only 12.4% of rural people have electricity, against 67% in cities, and by the end of primary school only 30% of pupils read well. The World Bank has a $100 million digital project for Congo that supports the rules and base for digital change. With this much youth unemployment, the question is less which jobs AI takes than whether it opens any new ones outside the two cities.",
+    "refs": [
+     6,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil makes up about half of GDP and 80% of exports, which makes Congo the third largest producer in Sub-Saharan Africa. Growth is driven again by oil, helped by high prices linked to the conflict in the Middle East, and the World Bank expects it to slow to 3.7% a year in 2027–2028 as prices normalise. Public debt is high, at about 95% of GDP in 2026, and the state has repeated arrears and weak cash management. Mineral resources are largely untapped. The World Bank calls for faster diversification away from oil.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Forest covers most of the country, and Congo has one of the largest areas of tropical peatland, which regulates the climate. The World Bank's $132 million ProClimat project works on land management and on food insecurity in chosen communities. The main energy question is access: only 12.4% of rural people have electricity, against 67% in towns, and 46% of rural people have clean water. Oil still drives growth, and the World Bank names weak non-oil revenue as a problem for the budget.",
+    "refs": [
+     6
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the Republic of the Congo",
@@ -219,9 +263,30 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Congo: overview",
+   "url": "https://www.worldbank.org/en/country/congo/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "National Assembly (Republic of the Congo)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391515594",
+   "date": "2026-12-14"
   },
   {
    "title": "2027 Republic of the Congo parliamentary election",
@@ -229,9 +294,19 @@
    "date": "2026-01-05"
   },
   {
-   "title": "National Assembly (Republic of the Congo)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391515594",
-   "date": "2026-12-14"
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391167858",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
   },
   {
    "title": "2022 Republic of the Congo parliamentary election",

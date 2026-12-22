@@ -35,12 +35,13 @@
   },
   {
    "title": "Economy",
-   "text": "Most people herd animals or farm, and money sent home by Somalis abroad is a main source of income. Growth was 3.1% in 2025 and the World Bank expects 2.8% in 2026. Unemployment is about 19%. Hunger is severe: close to 6 million people, one third of the population, face serious food shortages. In January the United States suspended all aid to the federal government after allegations of theft of food aid.",
+   "text": "Most people herd animals or farm, and money sent home by Somalis abroad is a main source of income. Growth was 3.1% in 2025, and the World Bank now expects 2.5% in 2026. Inflation rose to 6.7% in July 2026 on higher food and fuel prices. Unemployment is about 19%. Hunger is severe: close to 6 million people, one third of the population, face serious food shortages. In January the United States suspended all aid to the federal government after allegations of theft of food aid.",
    "refs": [
     1,
     2,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -69,9 +70,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low at about 3%: the World Bank forecasts 2.8% in 2026 and 3.1% in 2027.",
+   "text": "Growth stays low: the World Bank expects 2.5% in 2026 and a slow recovery after that, while aid cuts, drought and the Middle East conflict add risk.",
    "refs": [
-    5
+    5,
+    6
    ]
   }
  ],
@@ -86,7 +88,7 @@
   "refs": [
    2,
    3,
-   6
+   27
   ]
  },
  "parties": [
@@ -99,7 +101,7 @@
    "aims": [],
    "refs": [
     2,
-    7
+    28
    ]
   },
   {
@@ -112,7 +114,7 @@
     "Opposed the electoral changes of President Hassan Sheikh Mohamud in 2023, among them a longer term limit from four to five years"
    ],
    "refs": [
-    8
+    29
    ]
   },
   {
@@ -123,10 +125,157 @@
    "seats": null,
    "aims": [],
    "refs": [
-    9
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "Somalia's state collapsed in 1991, and the federal government set up in 2012 was the first permanent central government since the civil war began. About 3,900 people died in the fighting in 2025 and about 3,000 in the first three quarters of 2026. Al-Shabaab, an al-Qaeda branch, fights the federal government and holds much of the rural south and centre. The United States backs government forces with drone strikes, intelligence and training. A second conflict has grown since 2024: Puntland, Jubaland and South West State ended their recognition of the federal government, and clashes followed in Jubaland and the south-west. Somaliland has been effectively independent since the early 1990s. Pirates also hijacked ships off Puntland in 2026.",
+  "refs": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "Al-Shabaab",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch",
+    "area": "Large parts of southern and central Somalia, mostly rural; it also fights Islamic State fighters in the north",
+    "strength": "7,000 to 12,000 fighters (2023 UN estimate)",
+    "aims": [
+     "Overthrow of the central government, the exit of foreign forces and an Islamic state under its own reading of sharia"
+    ],
+    "now": "An al-Qaeda affiliate since 2012, it controls a patchwork of mostly rural areas that some observers call a quasi-state. It fights the government and African Union troops. On 14 April 2026, a defence ministry operation killed 27 of its fighters in Jubaland.",
+    "refs": [
+     2,
+     11,
+     12,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "Islamic State – Somalia Province",
+    "short": "ISS",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Mountains of Puntland in the north: the Cal Madow and Golis ranges",
+    "strength": "100 to 200 fighters (mid-2025); another estimate says 500 to 700",
+    "aims": [],
+    "now": "Fights al-Shabaab; it began in 2015 when pro-Islamic State fighters left al-Shabaab. Its fighters come mainly from one subclan, the Majeerteen. The United States has carried out military operations against it in Puntland.",
+    "refs": [
+     11,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Jubaland Dervish Force",
+    "short": null,
+    "stance": "fights",
+    "kind": "Forces of the regional state of Jubaland",
+    "area": "Jubaland, in southern Somalia; headquarters Kismayo",
+    "strength": null,
+    "aims": [
+     "Counter-terrorism and action against \"provocative actors\" inside Jubaland, as its president Ahmed Madobe describes the force's task"
+    ],
+    "now": "In conflict with the federal government since December 2024, in a dispute that followed the re-election of President Ahmed Madobe for a third term. Jubaland forces captured districts in the south and kept Ras Kamboni; about 600 federal soldiers went into Kenya.",
+    "refs": [
+     8,
+     19,
+     20
+    ]
+   },
+   {
+    "name": "Somaliland Armed Forces",
+    "short": null,
+    "stance": "other",
+    "kind": "Army of the self-declared state of Somaliland",
+    "area": "Somaliland",
+    "strength": "8,000 to 15,000 soldiers (estimate); the president says 25,000 (September 2026)",
+    "aims": [],
+    "now": "Holds the territory of Somaliland, which is effectively independent since the early 1990s. It is the army of this self-declared country. Israel had recognised Somaliland by January 2026.",
+    "refs": [
+     1,
+     2,
+     3,
+     14,
+     21
+    ]
+   },
+   {
+    "name": "Somali pirates",
+    "short": null,
+    "stance": "other",
+    "kind": "Armed gangs at sea",
+    "area": "Gulf of Aden, off Puntland and the Indian Ocean",
+    "strength": null,
+    "aims": [],
+    "now": "Hijacked an oil tanker and a cargo vessel off Puntland in April 2026, another oil tanker in August, and a fishing boat in October. An EU naval operation, Atalanta, has fought piracy since 2008.",
+    "refs": [
+     2,
+     13,
+     22
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Somalia has one of the youngest populations in the world: it will almost double to 37 million by 2050. Whether so many young people find work, food and water depends on a fragile state and a climate that already brings drought.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Somalia has 5.8 children on average, one of the highest rates in the world, and the median age is 16. The UN expects the rate to fall only slowly, to 3.6 in 2050 and 2.2 in 2100. The population then grows from about 20 million now to 37 million in 2050 and 67 million in 2100. The World Bank counts that nearly 500,000 young people enter the labour force each year, but only about 80,000 jobs are created. This gap, and not the total number, is the main fact for the next decades.",
+    "refs": [
+     6,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% in the world. A company, Dalkom Somalia, is building a data centre in Mogadishu. The World Bank sees the gain for poorer countries in help for farmers, medical diagnosis and teaching, but warns that without reliable electricity, internet and skills AI widens gaps. With a fragile state and weak power supply, these basics come first.",
+    "refs": [
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth slowed to 3.1% in 2025 as foreign aid fell and drought hit farms, and the World Bank sees 2.5% in 2026. The country depends on imports and aid and has a narrow base of exports. Debt relief and membership of the East African Community since 2024 give it more room, and the World Bank points to fast urban growth, mobile connections and investment in ports, fisheries and farming as openings. Weak institutions and an unfinished federal system limit investment and jobs.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Somalia is the second most climate-vulnerable country in the world. It has had three major droughts since 2010, recurring floods and locust swarms. Temperatures rose 1 to 1.5°C since 1991, and droughts and floods are likely to become more intense. Because the population grows, the water available for each person could fall by half by 2080, although the estimates are very uncertain. Rising seas threaten coastal communities in the south, including Mogadishu. These pressures come on top of conflict and are expected to strain water and farmland, which could add to instability.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The question that will shape Somalia is whether the federal state can agree with its regions. A constitutional crisis since 2024 has split the federal government from Puntland, Jubaland and South West State, and the terms of the president and parliament have been extended without an election. Al-Shabaab holds large rural areas and the African Union mission has money problems. Whether Somalia holds a direct vote, as a new constitution foresees, and whether the regions accept the result, will decide if the state can face the armed groups.",
+    "refs": [
+     8,
+     9,
+     12
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Somalia",
@@ -152,6 +301,115 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Somalia: overview",
+   "url": "https://www.worldbank.org/en/country/somalia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Constitutional crisis in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388356490",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "African Union Transition Mission in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384399108",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "United States intervention in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387340240",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Al-Shabaab (militant group)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392743932",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Piracy off the coast of Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392545722",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Climate change in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1351996304",
+   "date": "2026-05-01"
+  },
+  {
+   "title": "Al-Shabaab",
+   "url": "https://www.cfr.org/backgrounders/al-shabaab",
+   "date": "2022-12-06",
+   "publisher": "Council on Foreign Relations"
+  },
+  {
+   "title": "Islamic State – Somalia Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383883857",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "Jubaland crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383062013",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Jubaland Dervish Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360679126",
+   "date": "2026-06-22"
+  },
+  {
+   "title": "Somaliland Armed Forces",
+   "url": "https://en.wikipedia.org/wiki/Somaliland_Armed_Forces",
+   "date": "2026-11-19",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Operation Atalanta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388741798",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Communications in Somalia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388052898",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
   },
   {
    "title": "2022 Somali presidential election",

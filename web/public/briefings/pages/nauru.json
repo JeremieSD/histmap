@@ -51,7 +51,7 @@
    "refs": [
     2,
     3,
-    7
+    9
    ]
   },
   {
@@ -67,7 +67,7 @@
    "text": "Groups in parliament are fluid and rest on family ties more than on parties. Whether Adeang keeps a majority for the whole term depends on how those groups hold.",
    "refs": [
     1,
-    8
+    10
    ]
   }
  ],
@@ -77,7 +77,7 @@
    "text": "Parliamentary election; the president is chosen by the new parliament",
    "refs": [
     3,
-    7
+    9
    ]
   }
  ],
@@ -95,12 +95,51 @@
   "refs": [
    1,
    3,
-   8,
-   9,
-   10
+   10,
+   17,
+   18
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed conflict is going on in Nauru. It has a low crime rate, and most crime is traffic offences.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Nauru is one of the smallest countries in the world, and the UN expects it to grow from 12,000 to 16,000 people by 2050. With no streams and no phosphate left, it depends on rain, aid and its ocean.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The 2021 census counted 11,680 people on an island with about 554 people for each square kilometre. A woman has 3.2 children on average, and the UN expects 2.5 in 2050 and 2.0 in 2100. The population grows from 12,100 now to 15,800 in 2050 and 20,700 in 2100, and only 3% of people are 65 or older, so most of the growth is in young people who will need schools and work. In 2006 the state sent home about 1,500 foreign workers from Kiribati and Tuvalu after layoffs in phosphate mining, which shows how fast the number of people can change when work does.",
+    "refs": [
+     1,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "According to the ILO, only 6% of workers in Nauru are in jobs that generative AI can change (2021), and 0.5% in jobs where most tasks can be automated. That is far below the 25% for the world. The World Bank sees the main gain for developing countries in medical diagnosis, teaching and tax collection, and says that reliable power, internet and skills decide how much of it reaches a small island.",
+    "refs": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Nauru has no streams. People collect water from roofs or get it shipped in, so a drought, which the El Niño cycle brings several times, hits drinking water directly. Rainfall varies strongly from year to year. As a small Pacific island country, Nauru is very exposed to climate change and natural disasters, according to the World Bank.",
+    "refs": [
+     1,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Nauru",
@@ -133,6 +172,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367837422",
+   "date": "2026-08-05"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -141,6 +190,39 @@
    "title": "List of political parties in Nauru",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392152341",
    "date": "2026-12-18"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Nauru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390960119",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Pacific Island Countries: overview",
+   "url": "https://www.worldbank.org/en/country/pacificislands/overview",
+   "date": null,
+   "publisher": "World Bank"
   },
   {
    "title": "Democratic Party of Nauru",

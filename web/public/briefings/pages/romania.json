@@ -34,11 +34,12 @@
   },
   {
    "title": "Economy",
-   "text": "Romania has grown quickly in the long run, but growth has slowed to 0.8% in 2025, and the OECD expects a contraction in 2026. Inflation was 7.2% in 2025. The budget deficit was projected at 8.6% of output in 2025. Corruption, weak private investment and the emigration of workers hold the economy back, and foreign investment stays concentrated in Bucharest and its surroundings.",
+   "text": "Romania has grown quickly in the long run, but growth slowed to 0.8% in 2025, and the World Bank says the economy contracted 0.7% in the first half of 2026. An energy price shock raised inflation, and Romania needs to cut its budget deficit. Inflation was 7.2% in 2025 and the budget deficit was projected at 8.6% of output. Corruption, weak private investment and the emigration of workers hold the economy back, and foreign investment stays concentrated in Bucharest and its surroundings.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -53,7 +54,7 @@
    "text": "Romania signed a strategic partnership with Ukraine on 12 March 2026, covering defence and energy. In the same month it let the United States use its air bases for refuelling and monitoring in support of operations linked to the Iran war. Romania joined the Schengen Area fully on 1 January 2025.",
    "refs": [
     1,
-    8
+    9
    ]
   }
  ],
@@ -70,7 +71,7 @@
    "text": "The next parliamentary election takes place by 30 November 2028, and the next presidential election in May 2030.",
    "refs": [
     3,
-    9
+    11
    ]
   },
   {
@@ -88,14 +89,14 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     3,
-    9
+    11
    ]
   },
   {
    "date": "2030-05",
    "text": "Next presidential election",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -127,7 +128,7 @@
    ],
    "refs": [
     2,
-    10
+    21
    ]
   },
   {
@@ -143,7 +144,7 @@
    ],
    "refs": [
     2,
-    11
+    22
    ]
   },
   {
@@ -157,7 +158,7 @@
    ],
    "refs": [
     2,
-    12
+    23
    ]
   },
   {
@@ -173,7 +174,7 @@
    ],
    "refs": [
     2,
-    13
+    24
    ]
   },
   {
@@ -189,7 +190,7 @@
    ],
    "refs": [
     2,
-    14
+    25
    ]
   },
   {
@@ -205,10 +206,59 @@
    ],
    "refs": [
     2,
-    15
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on inside Romania. The war in Ukraine reaches Romania from outside, through drones. On 29 May a Russian drone hit a block of flats in Galați and injured two people, and on 5 June a stray Ukrainian naval drone exploded in the port of Constanța. On 18 December three cargo vessels were damaged in suspected Russian drone attacks in Romanian territorial waters.",
+  "refs": [
+   1,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Romania to lose about a seventh of its people by 2050, even with a steady birth rate. A shrinking workforce and a stalled economy leave little room for error, and AI use is about the world average.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Romania has 1.7 children per woman, the level that the UN expects to hold until 2100. Yet the UN expects the population to fall from 18.8 million now to 16.0 million in 2050 and 10.8 million in 2100. The World Bank names brain drain, the loss of skilled people who leave to work abroad, as one pressure on the economy. Only 3.1% of residents were born abroad in 2024, and the largest group came from Moldova, so immigration does little to fill the gap. The share of people over 65 rises from 20% to 28% by 2050, while the working-age share falls from 64% to 58%. This means fewer workers to pay for pensions, and the World Bank plans a study of how ageing affects jobs and growth.",
+    "refs": [
+     8,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Romania uses AI at about the world rate: 18% of people aged 15 to 64 used a generative AI tool in early 2026, up from 15% a year before. About 30% of workers are in jobs that AI can change, and 3.6% in jobs where most tasks could be automated. Office work is the most exposed kind, and the ILO expects changed tasks more often than lost jobs. The national AI strategy runs from 2024 to 2027 and is overseen by a commission of 34 public bodies. Cities such as Cluj and Galați have started AI assistants for citizens, and schools teach robotics. With a shrinking workforce, AI could help to fill gaps, but weak skills and infrastructure slow its spread.",
+    "refs": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth slipped below 1% a year in the last two years, and the economy contracted 0.7% in the first half of 2026. The World Bank expects a rebound if politics calms, reforms continue and the state absorbs more EU funds. Poverty and inequality are among the highest in the EU, with wide gaps between regions. The main risk it names is long political instability, which would delay reforms and EU money.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Romania has a continental climate with hot summers: temperatures over 35 °C are fairly common in the lowlands, and rainfall falls from west to east. The World Bank runs a flood-management project in the country. The country has oil, gas and coal, plus a lot of hydropower, and its two nuclear reactors at Cernavodă gave 20% of its electricity in 2020. Plans from 2023 aim to double solar capacity from about 1,300 MW. In 2026 weather-induced grid imbalances added to the energy price shock, which pushed up inflation.",
+    "refs": [
+     8,
+     18,
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Romania",
@@ -246,14 +296,71 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Romania: overview",
+   "url": "https://www.worldbank.org/en/country/romania/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Politics of Romania",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389346605",
    "date": "2026-12-03"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370196410",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Romania",
+   "url": "https://oecd.ai/en/dashboards/national/romania",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate of Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390642510",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392729397",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Energy in Romania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381566098",
+   "date": "2026-10-23"
   },
   {
    "title": "Social Democratic Party (Romania)",

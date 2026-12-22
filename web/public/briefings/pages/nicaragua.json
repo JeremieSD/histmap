@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "Nicaragua is one of the poorest countries in the Americas, based on farming, with money sent home by migrants equal to over 15% of GDP. Growth was 4.9% in 2025 and inflation 2.1%. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "text": "Nicaragua is one of the poorest countries in the Americas, based on farming, with money sent home by migrants equal to over 15% of GDP. Growth was 4.9% in 2025 and inflation 2.1%. The World Bank expects growth of 3.6% and inflation of 2.9% in 2026, because of the conflict in the Middle East. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
    "refs": [
     1,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -51,8 +52,8 @@
    "refs": [
     2,
     4,
-    7,
-    8
+    10,
+    11
    ]
   },
   {
@@ -64,7 +65,7 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 3.4% a year, according to the World Bank forecast for 2026 to 2028.",
+   "text": "Growth stays moderate. The World Bank forecasts 3.6% in 2026 and 3.2% in 2027, as remittances and foreign investment slow.",
    "refs": [
     6
    ]
@@ -81,7 +82,7 @@
   "refs": [
    3,
    4,
-   8
+   11
   ]
  },
  "parties": [
@@ -98,7 +99,7 @@
    "refs": [
     1,
     4,
-    9
+    19
    ]
   },
   {
@@ -109,8 +110,8 @@
    "seats": 9,
    "aims": [],
    "refs": [
-    8,
-    10
+    11,
+    20
    ]
   },
   {
@@ -121,8 +122,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    11
+    11,
+    21
    ]
   },
   {
@@ -133,8 +134,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    12
+    11,
+    22
    ]
   },
   {
@@ -145,11 +146,59 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    8,
-    13
+    11,
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "Nicaragua has no armed conflict of its own, but the Mexican drug war reaches it. The Miskito, an ethnic group, have a movement that asks for greater autonomy or independence; its political party is the General Assembly of the Council of Elders.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Nicaragua's young population to grow until about 2071, but the country has the lowest access to electricity in Central America. Coffee, the largest export, is expected to lose land to heat and drought, and many people already leave.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Nicaraguan women had 7.2 children on average in 1960 and have 2.2 now; the UN expects 1.9 in 2050. The population still grows, from 7.1 million to 8.8 million in 2050, and peaks at 9.2 million around 2071 before it falls to 8.6 million in 2100. The median age rises from 26 to 35 by 2050, and the share of people aged 65 or more doubles to 13%, so pensions and care for old people become a larger task. More than 800,000 Nicaraguans left between 1990 and 2004, and poverty and lack of work are named as reasons for the leaving that continues. Money sent home by migrants is about 15% of GDP. About 1% of the people were born abroad.",
+    "refs": [
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Only about 12% of Nicaraguans aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide, by Microsoft's estimate. Power supply is one limit: Nicaragua has the lowest share of people with access to electricity in Central America. In 2022, 28% of workers were in farming, and coffee gives over half of farm jobs, so most work is far from the office tasks that AI changes most. The World Bank says that new technology can disrupt jobs in Central America and also create new ones. A school project has introduced digital learning in 80 schools.",
+    "refs": [
+     7,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy grew by 4.9% in 2025, driven by services, construction, mining and strong remittances, and the World Bank expects 3.6% in 2026 and 3.2% in 2027. The state runs a budget surplus (3.2% of GDP in 2025) and public debt is falling, to 46.7% of GDP by 2027. The risks are lower remittances and investment, slower growth among its trade partners, and disasters such as El Niño. The country has free trade agreements with the United States, Mexico and others.",
+    "refs": [
+     7,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Nicaragua is one of the most disaster-prone countries in Central America, hit by hurricanes Mitch in 1998 and Eta and Iota in 2020. The temperature has risen 1 °C since 1950 and is estimated to triple or quadruple over the next hundred years, and the country will become hotter and drier. Coffee is the largest export and gives over half of farm jobs, and the coffee zones are expected to get less rain and more heat by 2050, which narrows the land where coffee grows. The electricity sector has depended on oil more than any other in the region, and a 2006 energy crisis was hard to overcome. A 2022 national climate change policy sets out plans for adapting, but the country finds it hard to carry them out.",
+    "refs": [
+     16,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Nicaragua",
@@ -182,6 +231,22 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Nicaragua: overview",
+   "url": "https://www.worldbank.org/en/country/nicaragua/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -190,6 +255,41 @@
    "title": "National Assembly (Nicaragua)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389304118",
    "date": "2026-12-02"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391772521",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Immigration to Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385651929",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Electricity sector in Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379440987",
+   "date": "2026-10-10"
+  },
+  {
+   "title": "Climate change in Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392631374",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Nicaragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389671580",
+   "date": "2026-12-05"
   },
   {
    "title": "Sandinista National Liberation Front",

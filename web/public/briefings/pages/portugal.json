@@ -39,7 +39,8 @@
    "refs": [
     2,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -62,7 +63,7 @@
    "likelihood": "likely",
    "text": "The economy grows at a steady rate. The OECD forecasts 2.3% for 2026 and 1.8% for 2027.",
    "refs": [
-    9
+    12
    ]
   },
   {
@@ -88,7 +89,7 @@
    "refs": [
     3,
     6,
-    8
+    13
    ]
   },
   {
@@ -96,7 +97,7 @@
    "text": "Presidential election; President Seguro can run for a second term",
    "refs": [
     5,
-    8
+    13
    ]
   }
  ],
@@ -115,7 +116,7 @@
    2,
    3,
    4,
-   10
+   24
   ]
  },
  "parties": [
@@ -133,7 +134,7 @@
     2,
     3,
     6,
-    11
+    25
    ]
   },
   {
@@ -147,7 +148,7 @@
    ],
    "refs": [
     3,
-    12
+    26
    ]
   },
   {
@@ -164,7 +165,7 @@
    ],
    "refs": [
     3,
-    13
+    27
    ]
   },
   {
@@ -179,8 +180,8 @@
    ],
    "refs": [
     3,
-    14,
-    15
+    28,
+    29
    ]
   },
   {
@@ -196,7 +197,7 @@
    ],
    "refs": [
     3,
-    16
+    30
    ]
   },
   {
@@ -212,7 +213,7 @@
    ],
    "refs": [
     3,
-    17
+    31
    ]
   },
   {
@@ -228,7 +229,7 @@
    ],
    "refs": [
     3,
-    10
+    24
    ]
   },
   {
@@ -244,7 +245,7 @@
    ],
    "refs": [
     3,
-    18
+    32
    ]
   },
   {
@@ -259,10 +260,54 @@
    ],
    "refs": [
     3,
-    19
+    33
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Portugal, and the country ranked seventh in the 2024 Global Peace Index. Crime is low and mostly non-violent. On Madeira, a political party called Together for the People asks for greater autonomy for the island.",
+  "refs": [
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Portugal is already one of Europe's oldest countries. The UN expects its population to shrink slowly, and migration decides how fast. An older workforce, many jobs that AI can change and heat and fire risk will matter more than growth.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Portugal has 1.5 children per woman. The rate fell to a low of 1.21 in 2013 and has risen only a little since. The UN expects the population to fall slowly from 10.4 million now to 9.8 million in 2050 and 8.8 million in 2100. National estimates are higher: about 10.7 million for 2024 and 11.4 million for 2025. The median age is already 47 and stays near that level, but the share of people over 65 rises from 25% to 33% by 2050. Migration is large: foreign residents grew from 1.3% of the population in 1992 to about 14% in 2025, and since 2017 more than 30,000 Brazilians a year have come. How many migrants stay will affect the workforce and the future cost of pensions.",
+    "refs": [
+     8,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 26% of people aged 15 to 64 used a generative AI tool in early 2026, up from 22% a year before. About 36% of workers are in jobs that AI can change, and 9.5% in jobs where most tasks could be automated. Office work is the most exposed kind, and the ILO expects changed tasks more often than lost jobs. The state's AI Portugal 2030 strategy and National AI Agenda (ANIA) aim to build a Portuguese language model, an AI Factory and more supercomputing, and to train people. Public bodies already use AI for a search tool for legislation, and they are digitising citizens' complaints. With an older workforce, how fast workers retrain will matter as much as the technology.",
+    "refs": [
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Portugal's main dangers are heat and fire. In July 2026 wildfires and a heat wave led the government to call for EU help. In a survey, 79% of Portuguese firms said weather events affected their operations, among the highest shares in Europe. Climate change would also raise the risk of dengue fever, and stretches of coast such as Barra-Vagueira are exposed to sea level rise. On energy, the state aims to cover 80% of electricity with renewables by 2030 and to be climate neutral by 2050. It closed its last coal power plant in November 2021; coal had still supplied 40% of electricity in 2019. In April 2025 more than half of the municipalities had no climate action plan, and no region had one.",
+    "refs": [
+     2,
+     20,
+     21,
+     22,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Portugal",
@@ -300,14 +345,85 @@
    "date": "2026-12-21"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "Demographics of Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392818425",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Crime in Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375086328",
+   "date": "2026-09-15"
   },
   {
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383976049",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Portugal",
+   "url": "https://oecd.ai/en/dashboards/national/portugal",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
+  },
+  {
+   "title": "Climate change in Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1310526147",
+   "date": "2025-09-10"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Renewable energy in Portugal",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364688435",
+   "date": "2026-07-18"
   },
   {
    "title": "Portuguese Communist Party",

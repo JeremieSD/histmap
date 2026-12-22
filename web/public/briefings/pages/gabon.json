@@ -54,7 +54,7 @@
    "refs": [
     2,
     3,
-    9
+    11
    ]
   },
   {
@@ -79,14 +79,14 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     2,
-    9
+    11
    ]
   },
   {
    "date": "2032-05",
    "text": "Latest date for the next presidential election",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -105,8 +105,8 @@
    2,
    3,
    7,
-   10,
-   11
+   16,
+   17
   ]
  },
  "parties": [
@@ -137,7 +137,7 @@
    "refs": [
     1,
     2,
-    11
+    17
    ]
   },
   {
@@ -153,11 +153,67 @@
    "refs": [
     2,
     3,
-    10,
-    12
+    16,
+    18
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Gabon. A separatist idea exists among the Mbama people of Ogooué-Lolo and Haut-Ogooué, who propose an autonomous region of Haut-Ogooué-Lolo.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Gabon to have about 4 million people in 2050, most of them in towns, and it must live less from oil. Its forests are its main asset: they absorb more carbon than the country emits.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Gabon to grow from 2.65 million people now to 4.1 million in 2050, while fertility falls from 3.5 children per woman to 2.6. The World Bank puts today's population nearer 3.5 million, so the base is uncertain. Fertility is six children per woman in rural areas and four in cities, where 80% of Gabonese live, and Libreville and Port-Gentil hold nearly 59% of all people. Half of the people are under 20, so schools and jobs in these two cities matter more than the ageing of the country. About 16% of residents are foreign workers, mostly men in farming, building and domestic work.",
+    "refs": [
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI use is already near the world level: 15% of people aged 15 to 64 used a generative AI tool in early 2026, up from 12% a year earlier, against 18.8% in the world. Nearly two thirds of people have electricity, but only 15% of rural areas had it in 2014. The World Bank's 2026 Gabon Economic Update makes education and skills for jobs its special topic, because the state needs a more diversified and job-rich economy. Whether AI helps depends on whether schools train young people for jobs outside oil.",
+    "refs": [
+     5,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Gabon is one of Africa's biggest crude oil producers, but it struggles to turn resource wealth into inclusive growth. Growth was 3.2% in 2025, with ageing oilfields cutting oil output and transport problems hitting manganese and timber. Debt is high and rising, and a debt audit was carried out in mid-2026. The country aims to diversify into farming, fisheries, technology and ecotourism, and the Development Plan 2026–2030 (PNCD) aims at diversification and jobs. Higher world oil prices should bring more oil income, but the unexpected destruction of an oil pipeline has weakened that gain.",
+    "refs": [
+     13,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Gabon preserves its tropical forest and is a net carbon absorber. In 2023 it produced just over 0.04% of world greenhouse gas emissions. It has pledged to stay carbon neutral beyond 2050, and with enough support to keep net carbon removals of 100 million tonnes of CO2 a year after that. It also takes part in carbon markets, aiming to use its forests for climate finance. At home nearly half of the electricity comes from renewables and nearly two thirds of people have electricity, but most rural people cook with wood and charcoal. The goal is universal access by 2035.",
+    "refs": [
+     5,
+     13,
+     15
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Since 2023 Gabon has moved from the long rule of the Bongo family to the Fifth Republic of President Brice Oligui Nguema, elected in April 2025. The constitution of November 2024 limits the president to seven years, renewable once, and excludes the spouse and direct descendants of former presidents. The World Bank says that the authorities must still turn the political change into effective government.",
+    "refs": [
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Gabon",
@@ -200,9 +256,40 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Gabon: overview",
+   "url": "https://www.worldbank.org/en/country/gabon/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Gabon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392670286",
+   "date": "2026-12-21"
   },
   {
    "title": "Gabonese Democratic Party",

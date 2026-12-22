@@ -52,7 +52,7 @@
    "refs": [
     3,
     4,
-    8
+    10
    ]
   },
   {
@@ -76,7 +76,7 @@
    "text": "Latest date for the next National Assembly election",
    "refs": [
     3,
-    8
+    10
    ]
   }
  ],
@@ -95,7 +95,7 @@
    1,
    3,
    4,
-   9
+   21
   ]
  },
  "parties": [
@@ -113,10 +113,61 @@
    "refs": [
     1,
     6,
-    10
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Vietnam. Three minorities have separatist movements: the Montagnard people of the Central Highlands, who ask for autonomy or independence; the Hmong, for whom a state or an autonomous area is proposed; and the Khmer Krom of the Mekong Delta and South East Vietnam, who ask for autonomy or union with Cambodia.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Vietnam is still young and will keep growing until about 2049, but it will then age much faster. Reaching high-income status by 2045 depends on growth of about 6% a year, while rising seas threaten its two great river deltas.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Vietnam has 1.9 children on average, a little under the 2.1 that keeps a population stable. The UN expects the population to peak at 110 million in 2049, up from 102 million now, and to fall to 92 million by 2100. The median age rises from 34 to 40 by 2050, and the share of people aged 65 or more doubles from 10% to 20%. Vietnam is predicted to become an aged society by 2035. The country therefore has a short period in which most people are of working age, 68% now and 63% in 2050, before pensions and care weigh more.",
+    "refs": [
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Vietnam has more AI users than the world average: 27% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The ILO counts 21% of workers in jobs that AI can change (2024), but only 1.8% in jobs in which most tasks can be automated. The state adopted a law on AI in 2025, in force since March 2026. It sorts AI systems by risk, demands labels on AI-made content, and provides for a national AI data centre. Vietnam is also emerging as a global semiconductor hub. The World Bank names skills for a digital economy as a main task for the workforce.",
+    "refs": [
+     2,
+     6,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "In July 2026 the World Bank reclassified Vietnam as an upper-middle-income country. GDP per head was US$5,066 in 2025, and the economy grew 8% that year. The state aims to be a high-income country by 2045, which means about 6% growth a year for two decades. Trade is close to 190% of GDP, so the plan depends on world trade and on factories linked to foreign firms. The World Bank names productivity, access to finance for small firms, and skills for the digital economy as the main tasks.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Vietnam is among the countries most affected by climate change. Sea level rise and saltwater intrusion threaten the Mekong Delta and the Red River Delta, where coastal rice farming already suffers, and pumping out groundwater makes the Mekong Delta sink. Coal supplies about 47% of electricity, and the power sector caused 48% of fuel emissions in 2018; the IMF reports that emissions could triple by 2030. Wind and solar are growing: renewables were 27.9% of installed capacity at the end of 2025, but existing capacity is under-used for lack of transmission lines. At COP26 Vietnam pledged net-zero emissions by 2050.",
+    "refs": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Vietnam",
@@ -154,9 +205,70 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392264316",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Vietnam: overview",
+   "url": "https://www.worldbank.org/en/country/vietnam/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392234214",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Renewable energy in Vietnam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382332564",
+   "date": "2026-10-28"
   },
   {
    "title": "List of political parties in Vietnam",

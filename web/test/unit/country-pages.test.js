@@ -8,7 +8,7 @@ import { COUNTRY_LIST } from '../../scripts/briefings/countries.mjs';
 import { indexEntry } from '../../scripts/briefings/index-entry.mjs';
 import { infobox, lead, links, plain, sections } from '../../scripts/briefings/wikitext.mjs';
 import { NO_PAGE, countryPageId } from '../../src/countries/ids.js';
-import { ageNotice, chamberSegments, findCountries, formatDate, isDate, lastDay, nextVotes } from '../../src/countries/model.js';
+import { ageNotice, axisEnd, chamberSegments, findCountries, formatDate, isDate, lastDay, linePoints, nextVotes } from '../../src/countries/model.js';
 import { countryView, homeView, listView } from '../../src/countries/view.js';
 import { COUNTRIES } from '../../src/era-styles/countries.js';
 
@@ -22,6 +22,17 @@ const samplePage = (more = {}) => ({
   system: 'Parliamentary republic',
   leaders: [{ role: 'Prime Minister', name: 'Ana Ivić', party: 'Blue Party' }],
   situation: ['Politics', 'Economy'].map((title) => ({ title, text: 'word '.repeat(30).trim(), refs: [1] })),
+  armed: {
+    text: 'A rebel army fights for the independence of the north since 2019.', refs: [1],
+    groups: [
+      { name: 'Hill Guard', short: null, stance: 'allied', kind: 'Village militia', area: null, strength: null, aims: [], now: 'Guards the roads to the north for the army.', refs: [1] },
+      { name: 'Northern Army', short: 'NA', stance: 'fights', kind: 'Separatist rebels', area: 'The north', strength: 'About 4,000 fighters (2025)', aims: ['Independence for the north'], now: 'Holds two towns near the border since 2025.', refs: [2] },
+    ],
+  },
+  longTerm: {
+    summary: 'The country will be older and smaller in 2050, and its pensions depend on migration.',
+    parts: ['Population', 'AI and work', 'Climate and energy'].map((title) => ({ title, text: 'word '.repeat(35).trim(), refs: [2] })),
+  },
   expected: [
     { likelihood: 'likely', text: 'The government stays in office until the vote, because it has a majority.', refs: [1] },
     { likelihood: 'open', text: 'Nobody knows if the two partners will govern together again after the vote.', refs: [2] },
@@ -85,6 +96,15 @@ describe('chamber', () => {
   });
 });
 
+describe('lines of the long term', () => {
+  it('puts the years and the values in the box', () => {
+    expect(linePoints([1950, 2000, 2100], [0, 5, 10], { w: 300, h: 100, low: 0, high: 10 })).toEqual([[0, 100], [100, 50], [300, 0]]);
+  });
+  it('ends the axis at a round number that holds the highest value', () => {
+    expect([79.35, 7.37, 2.1, 1.5, 0.012, 1000].map(axisEnd)).toEqual([80, 8, 3, 1.5, 0.015, 1000]);
+  });
+});
+
 describe('list', () => {
   const entries = [
     { id: 'south-africa', name: 'South Africa', region: 'Africa', next: { date: '2027-03', what: 'General election', by: false }, find: ['Cyril Ramaphosa'] },
@@ -112,13 +132,55 @@ describe('view', () => {
 
   it('shows the situation, the outlook, the parties by role and the sources', () => {
     const el = countryView({ page: samplePage(), figures, figureSources, local: 'Iks', mapLink: './#lat=1' }, '2026-12-22');
-    expect([...el.querySelectorAll('h2')].map((x) => x.textContent)).toEqual(['The situation now', 'What comes next', 'Parties and what they want', 'Sources']);
-    expect([...el.querySelectorAll('.role > h3')].map((x) => x.textContent)).toEqual(['In government', 'Supports the government', 'In opposition']);
+    expect([...el.querySelectorAll('h2')].map((x) => x.textContent)).toEqual(['The situation now', 'Armed groups', 'What comes next', 'The long term', 'Parties and what they want', 'Sources']);
+    for (const a of el.querySelectorAll('a[data-part]')) expect(el.querySelector(`h2#${a.dataset.part}`)).not.toBeNull();
+    expect([...el.querySelectorAll('.role > h3')].map((x) => x.textContent)).toEqual(['Fighting the state', 'On the side of the state', 'In government', 'Supports the government', 'In opposition']);
     expect(el.querySelector('.notice')).toBeNull();
     expect(el.querySelectorAll('.columns li')).toHaveLength(3);
     expect(el.querySelector('.columns .forecast').textContent).toContain('forecast');
     expect(el.querySelector('.facts').textContent).toContain('5.4 million');
     for (const a of el.querySelectorAll('a[data-source]')) expect(el.querySelector(`#source-${a.dataset.source}`)).not.toBeNull();
+  });
+  const long = {
+    now: 2026, years: [1950, 2000, 2025, 2050, 2100],
+    sources: Object.fromEntries(['un', 'microsoft', 'ilo', 'ucdp'].map((k) => [k, { title: `Source ${k}`, url: 'https://example.org/', licence: 'CC BY 4.0' }])),
+    countries: {
+      x: {
+        population: { at: { 2026: 5_100_000, 2050: 4_500_000, 2100: 2_000_000 }, line: [3e6, 5e6, 5.1e6, 4.5e6, 2e6] },
+        fertility: { at: { 2026: 1.3, 2050: 1.4, 2100: 1.5 }, line: [4, 1.4, 1.3, 1.4, 1.5] },
+        age: { 2026: 45, 2050: 52, 2100: 55 }, old: { 2026: 21, 2050: 33, 2100: 38 }, work: { 2026: 64, 2050: 55, 2100: 50 },
+        ai: { v: 31, day: '2026-03-31', before: { v: 25, day: '2025-06-30' } }, exposed: { v: 28, y: 2024 }, deaths: { 2025: 1234, 2026: 56 },
+      },
+    },
+  };
+  it('shows the armed groups by what they do, and the deaths', () => {
+    const text = countryView({ page: samplePage(), long }, '2026-12-22').querySelector('[aria-labelledby=armed]').textContent;
+    expect(text).toContain('1,234 people died in armed conflict on its territory in 2025, and 56 from January to September 2026 (provisional).');
+    expect(text).toMatch(/Northern Army NA.*Where.*The north.*Wants.*Independence.*Now.*Hill Guard/s);
+    expect(countryView({ page: samplePage() }).querySelector('.deaths')).toBeNull();
+  });
+  it('gives the deaths once: when the text has them, only the credit follows', () => {
+    const page = samplePage();
+    page.armed.text = 'The Uppsala Conflict Data Program counted 1,234 deaths in 2025.';
+    const part = countryView({ page, long }, '2026-12-22').querySelector('[aria-labelledby=armed]');
+    expect(part.querySelector('.deaths')).toBeNull();
+    expect(part.querySelector('.credit').textContent).toBe('Data: Source ucdp, CC BY 4.0');
+  });
+  it('shows the numbers of the long term in lines and in a table, and says when the count differs', () => {
+    const part = countryView({ page: samplePage(), figures, figureSources, long }, '2026-12-22').querySelector('[aria-labelledby=long-term]');
+    expect([...part.querySelectorAll('tbody tr')].map((r) => [...r.children].map((c) => c.textContent))).toEqual([
+      ['Population', '5.1 million', '4.5 million', '2.0 million'], ['Children per woman', '1.3', '1.4', '1.5'],
+      ['Median age', '45', '52', '55'], ['Aged 15 to 64', '64%', '55%', '50%'], ['Aged 65 or more', '21%', '33%', '38%'],
+    ]);
+    expect(part.querySelectorAll('svg[role=img]')).toHaveLength(2);
+    expect(part.querySelector('svg').getAttribute('aria-label')).toBe('Population: 3 million in 1950, 5.1 million in 2025, 2 million in 2100');
+    expect(part.textContent).toContain('31% of the people aged 15 to 64 (January to March 2026); 25% in April to June 2025');
+    expect(part.textContent).toContain('starts from another number of people than the newest count (5.4 million in 2025)');
+  });
+  it('keeps the texts of the long term when the numbers do not load', () => {
+    const part = countryView({ page: samplePage() }).querySelector('[aria-labelledby=long-term]');
+    expect(part.querySelectorAll('h3')).toHaveLength(3);
+    expect(part.querySelector('table')).toBeNull();
   });
   it('writes the texts as text, not as HTML', () => {
     const el = countryView({ page: samplePage({ summary: '<img src=x onerror=alert(1)>' }) }, '2026-12-22');
@@ -142,9 +204,14 @@ describe('page check', () => {
     const bad = samplePage();
     bad.parties[0].refs = [9];
     expect(checkPage(bad)).toEqual(['Blue Party: ref 9 is not a source']);
+    expect(checkPage(samplePage({ armed: null })).join()).toContain('armed');
+    const wrong = samplePage();
+    wrong.armed.groups[0].stance = 'bad';
+    wrong.longTerm.parts.reverse();
+    expect(checkPage(wrong)).toEqual(['armed, Hill Guard: stance "bad"', expect.stringContaining('in this order')]);
   });
   it('finds names and numbers that the source text does not have', () => {
-    const dossier = 'Ana Ivic of the Blue Party leads. Green Party 12 seats, Red Party 45, Blue Party 40, of 100. In April 2027. Debt 48,985 dollars.';
+    const dossier = 'The Northern Army (NA) has 4,000 fighters in 2025, the Hill Guard helps the army since 2019; 2050. Ana Ivic of the Blue Party leads. Green Party 12 seats, Red Party 45, Blue Party 40, of 100. In April 2027. Debt 48,985 dollars.';
     expect(checkAgainstDossier(samplePage(), dossier)).toEqual([]);
     expect(checkAgainstDossier(samplePage({ system: 'Republic with 49,000 dollars' }), dossier)).toEqual([]);
     expect(checkAgainstDossier(samplePage({ system: 'Republic with 73 states' }), dossier)).toEqual(['system: the number 73 is not in the sources']);
@@ -178,7 +245,7 @@ describe('pages in public/briefings', () => {
     const page = pages.get(id);
     expect(page.id).toBe(id);
     expect(checkPage(page)).toEqual([]);
-    const used = new Set([...page.situation, ...page.calendar, ...page.expected, ...page.parties, ...(page.partiesNote ? [page.partiesNote] : [])].flatMap((x) => x.refs));
+    const used = new Set([...page.situation, ...page.calendar, ...page.expected, ...page.parties, page.armed, ...page.armed.groups, ...page.longTerm.parts, ...(page.partiesNote ? [page.partiesNote] : [])].flatMap((x) => x.refs));
     expect(used.size).toBe(page.sources.length);
   });
   it('index.json agrees with the pages (npm run briefings:finish)', () => {
@@ -200,5 +267,15 @@ describe('pages in public/briefings', () => {
     const { countries, sources } = read('figures.json');
     expect(Object.keys(countries).sort()).toEqual(COUNTRY_LIST.map((c) => c.id).sort());
     for (const c of Object.values(countries)) if (c.growth) expect(sources[c.growth.from]).toBeDefined();
+  });
+  it('long-term.json has the countries of the list, with a value for each point of the lines', () => {
+    const { countries, years } = read('long-term.json');
+    expect(Object.keys(countries).sort()).toEqual(COUNTRY_LIST.map((c) => c.id).sort());
+    for (const [id, c] of Object.entries(countries)) {
+      if (id === 'vatican-city') continue; // no projection: nobody is born there
+      expect(c.population.line, id).toHaveLength(years.length);
+      expect(c.fertility.line, id).toHaveLength(years.length);
+      for (const part of [c.population.at, c.fertility.at, c.age, c.old, c.work]) expect(Object.values(part).every(Number.isFinite), id).toBe(true);
+    }
   });
 });

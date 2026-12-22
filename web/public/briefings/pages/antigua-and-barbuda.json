@@ -44,7 +44,7 @@
    "refs": [
     2,
     3,
-    8
+    11
    ]
   },
   {
@@ -61,7 +61,7 @@
    "refs": [
     1,
     6,
-    9
+    12
    ]
   }
  ],
@@ -70,7 +70,7 @@
    "date": "2031-05",
    "text": "General election, latest date",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -113,7 +113,7 @@
    ],
    "refs": [
     2,
-    9
+    12
    ]
   },
   {
@@ -127,10 +127,51 @@
    ],
    "refs": [
     2,
-    10
+    19
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Antigua and Barbuda, and crime is generally considered low, though it has risen in recent years. In Barbuda, the Barbuda People's Movement wants independence for the island or a federal system.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Antigua and Barbuda will start to shrink and age after the late 2030s, while hurricanes and sea level rise threaten the beaches that tourism lives from. Whether the economy can change before then decides how it copes.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Women have 1.6 children on average, well below the 2.1 that keep a population stable, and the UN expects this to stay so for the whole century. It expects the population to peak at about 97,000 in 2038 and then to fall to 68,000 by 2100. The UN puts the population at 94,600 in 2026, while the national statistics bureau estimates 106,000. The median age rises from 37 to 46 in 2050, the share of people over 65 from 13% to 24%, and the share of working age falls from 70% to 62%. Fewer workers will have to pay for more pensions and care. Migration has filled gaps before: in 2011 immigrants, mostly from other Caribbean countries, were 30% of the population.",
+    "refs": [
+     4,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The economy is based on services: tourism, government work, and banking and financial services, which also employ people in offices. Office work is the work that generative AI changes most, so a country like this can expect more change than a farming one, although the ILO expects changed tasks more often than lost jobs. Whether the islands gain depends on skills and on reliable electricity and internet.",
+    "refs": [
+     4,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Hurricanes are the main danger. In September 2017 Hurricane Irma damaged 95% of the structures on Barbuda and 1,800 people were evacuated to Antigua. Experts expect warmer seas to bring stronger storms, and the Caribbean sea level to rise by about 1.4 metres by 2100. The islands have recurrent droughts and little rain, about 990 mm a year, and the economy is heavily dependent on tourism, so damage to beaches and hotels hits income directly. Antigua and Barbuda took a lead in law: it founded, with Tuvalu, the Commission of Small Island States on Climate Change and International Law in 2021.",
+    "refs": [
+     4,
+     17,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Antigua and Barbuda",
@@ -168,6 +209,21 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Crime in Antigua and Barbuda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377828482",
+   "date": "2026-10-01"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -176,6 +232,38 @@
    "title": "United Progressive Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389039019",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Antigua and Barbuda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387047665",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
   },
   {
    "title": "Barbuda People's Movement",

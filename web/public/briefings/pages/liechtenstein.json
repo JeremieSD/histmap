@@ -48,7 +48,7 @@
    "text": "The next Landtag election is held by February 2029. The VU and FBP, which have 17 of 25 seats, are able to govern until then.",
    "refs": [
     3,
-    7
+    8
    ]
   },
   {
@@ -63,7 +63,7 @@
    "text": "Citizens use popular initiatives again to change laws against the wish of parliament. The Democrats for Liechtenstein won votes this way in 2022 and 2024.",
    "refs": [
     1,
-    8
+    9
    ]
   }
  ],
@@ -73,7 +73,7 @@
    "text": "Landtag election, latest expected date",
    "refs": [
     3,
-    7
+    8
    ]
   }
  ],
@@ -105,7 +105,7 @@
    ],
    "refs": [
     3,
-    9
+    14
    ]
   },
   {
@@ -121,7 +121,7 @@
    ],
    "refs": [
     3,
-    10
+    15
    ]
   },
   {
@@ -137,7 +137,7 @@
    ],
    "refs": [
     3,
-    8
+    9
    ]
   },
   {
@@ -154,10 +154,47 @@
    ],
    "refs": [
     3,
-    11
+    16
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Liechtenstein.",
+  "refs": [
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Liechtenstein to have about 43,000 people in 2050, a little more than now, and to level off after that. Its dependence on foreign workers and on imported energy shapes its future more than births do.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Liechtenstein had 40,400 people in 2026, and the UN expects 43,000 in 2050 and 43,600 in 2100, with growth that levels off in the 2040s. A woman has 1.5 children on average, well under the 2.1 that keeps a population stable, so any growth depends on people moving in: a third of residents are foreign-born, and they make up two-thirds of the workforce. The share of people aged 65 or more rises from 22% to 30% by 2050, and the working-age share falls from 64% to 57%. Because most workers come from Germany, Austria, Switzerland and elsewhere, the size of the workforce depends on whether those workers keep coming.",
+    "refs": [
+     1,
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "There is no national figure for Liechtenstein. In high-income countries about 34% of workers are in jobs that generative AI can change, and office work is the most exposed. Liechtenstein is a rich, industrial country with a large financial services sector, where much of the work is office work. Two-thirds of its workforce is foreign-born, so employers can adapt by recruiting fewer people abroad. Whether AI reduces the demand for workers or only changes their tasks depends on the employers.",
+    "refs": [
+     1,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Liechtenstein has no fossil fuels of its own and imports gas, fuels and part of its electricity: its own plants covered a little under a quarter of the electricity supply in 2016. Its mild alpine climate, shaped by the warm foehn wind, gives a long growing season. Renewable efforts have branched out into solar energy, mostly on the roofs of buildings and not in dedicated solar plants. The energy supply therefore depends on imports.",
+    "refs": [
+     1,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Liechtenstein",
@@ -190,6 +227,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -198,6 +240,27 @@
    "title": "Democrats for Liechtenstein",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389030893",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378928639",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Energy in Liechtenstein",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340124427",
+   "date": "2026-02-24"
   },
   {
    "title": "Patriotic Union (Liechtenstein)",

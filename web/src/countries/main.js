@@ -60,11 +60,11 @@ async function showPage(first = false) {
   let view;
   if (entry) {
     try {
-      const [page, figures] = await Promise.all([once(`pages/${id}.json`), once('figures.json').catch(() => null)]);
+      const [page, figures, long] = await Promise.all([once(`pages/${id}.json`), once('figures.json').catch(() => null), once('long-term.json').catch(() => null)]);
       const own = figures?.countries[id] ?? {};
       const at = own.at;
       view = countryView({
-        page, figures: own, figureSources: figures?.sources, ...onMap.get(id),
+        page, figures: own, figureSources: figures?.sources, long, ...onMap.get(id),
         mapLink: at && `./#globe=earth&lat=${at[0]}&lon=${at[1]}&z=${at[2]}`,
       });
     } catch {
@@ -102,13 +102,14 @@ async function start() {
     const first = $('list').querySelector('a');
     if (first) location.hash = first.hash;
   });
-  // A source number goes to its source, but the hash stays the country.
+  // A source number goes to its source, and a part name to its part, but the hash stays the country.
   $('page').addEventListener('click', (e) => {
-    const link = e.target.closest('a[data-source]');
+    const link = e.target.closest('a[data-source], a[data-part]');
     if (!link) return;
     e.preventDefault();
-    const target = $(`source-${link.dataset.source}`);
-    target?.scrollIntoView({ block: 'center' });
+    const { source, part } = link.dataset;
+    const target = $(source ? `source-${source}` : part);
+    target?.scrollIntoView({ block: source ? 'center' : 'start' });
     target?.focus({ preventScroll: true });
   });
 }

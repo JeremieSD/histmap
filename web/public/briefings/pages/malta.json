@@ -50,8 +50,8 @@
    "text": "Parliament elects a president in March 2029, when the term of Myriam Spiteri Debono ends. The Labour government has a majority in the vote.",
    "refs": [
     3,
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -59,7 +59,7 @@
    "text": "The next general election takes place by June 2031, unless the prime minister calls it earlier, as Abela did in 2026.",
    "refs": [
     4,
-    7
+    8
    ]
   },
   {
@@ -75,15 +75,15 @@
    "date": "2029-03",
    "text": "Election of the president by Parliament; the term of the present president ends in 2029",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
    "date": "2031-06",
    "text": "Latest date for the next general election",
    "refs": [
-    7
+    8
    ]
   }
  ],
@@ -101,8 +101,8 @@
   "refs": [
    3,
    4,
-   9,
-   10
+   18,
+   19
   ]
  },
  "parties": [
@@ -120,8 +120,8 @@
    "refs": [
     3,
     4,
-    11,
-    12
+    20,
+    21
    ]
   },
   {
@@ -137,10 +137,49 @@
    "refs": [
     3,
     4,
-    13
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Malta. The nearest event happened at sea: on 3 March 2026 the Russian tanker Arctic Metagaz was attacked by a suspected Ukrainian naval drone off the coast of Malta, and all 30 crew were rescued.",
+  "refs": [
+   2,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Malta has about 1.1 children per woman and is expected to peak near 557,000 people around 2033, then shrink. Foreign workers already fill a large share of its jobs, and water and energy supply are the main limits for an island with no fossil fuels of its own.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Malta has 1.1 children on average, down from 3.63 in 1960. The UN expects the population to peak at 557,000 in 2033, then fall to 536,000 in 2050 and 360,000 in 2100. The median age is expected to jump from 41 to 53 by 2050, and people aged 65 or more from 21% to 30%. Immigration has changed the labour market: in 2021 foreigners were 20% of residents, and in September 2021 they were 27.9% of the workforce. Malta was long a country of emigration, and 30% of its people left between 1948 and 1967; now whether foreign workers keep coming decides how fast the labour force shrinks.",
+    "refs": [
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Malta's AI Strategy 2030 aims to make the country a leader in AI and supports six pilot projects in health, education and traffic. AI already helps in hospitals, where the RapidAI imaging system supports stroke and aneurysm diagnosis at Mater Dei and Gozo General Hospital, and an intelligent transport system tries to reduce traffic jams. The education ministry is drafting rules for the use of generative AI in public administration. In high-income countries about a third of jobs can be changed by generative AI, and office work is the most exposed. Malta earns much of its income from gaming, finance and other services, which are largely office work, so this is where the change in tasks is likely to show first.",
+    "refs": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Malta has no fossil fuels of its own and no gas network, so it relies almost entirely on imported fuel and, since 2015, on electricity through a cable to Sicily. Renewables made up 17.2% of its energy in 2024, up from 4.9% in 2017, and most solar panels are on the roofs of homes. Climate change may bring more heatwaves, and the drinking water supply and the transport infrastructure are expected to be significantly affected. A Climate Action Act has created a watchdog, the Climate Action Authority, with the power to impose penalties for breaches of the law.",
+    "refs": [
+     16,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Malta",
@@ -173,6 +212,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -181,6 +225,47 @@
    "title": "2024 Maltese presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1302288049",
    "date": "2025-07-24"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392074483",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Demographics of Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389820282",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Malta",
+   "url": "https://oecd.ai/en/dashboards/national/malta",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Internet in Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358430049",
+   "date": "2026-06-08"
+  },
+  {
+   "title": "Energy in Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390020357",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Climate change in Malta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361551323",
+   "date": "2026-06-28"
   },
   {
    "title": "Democratic Alternative (Malta)",

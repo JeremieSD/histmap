@@ -52,8 +52,8 @@
    "text": "Mitchell governs with a very large majority. His party holds 14 of 15 elected seats, and the next election is due in November 2031.",
    "refs": [
     3,
-    8,
-    9
+    10,
+    11
    ]
   },
   {
@@ -68,7 +68,7 @@
    "text": "Whether the New National Party recovers from its one-seat result is undecided. It has a new leader, Emmalin Pierre, and an August poll had it slightly ahead before the vote, but it lost badly in November.",
    "refs": [
     3,
-    10
+    12
    ]
   }
  ],
@@ -77,7 +77,7 @@
    "date": "2031-11",
    "text": "Latest date for the next general election",
    "refs": [
-    8
+    10
    ]
   }
  ],
@@ -94,8 +94,8 @@
   "text": "The House has 15 elected members and a Speaker who is not elected. The Senate has 13 members, who are appointed on the advice of the government and the opposition. The next election is due by November 2031.",
   "refs": [
    1,
-   8,
-   9
+   10,
+   11
   ]
  },
  "parties": [
@@ -111,9 +111,9 @@
     "Return to full compliance with the Fiscal Resilience Act, which caps the wage bill at 13% of GDP, when conditions permit"
    ],
    "refs": [
-    9,
     11,
-    12
+    17,
+    18
    ]
   },
   {
@@ -125,8 +125,8 @@
    "aims": [],
    "refs": [
     3,
-    9,
-    10
+    11,
+    12
    ]
   },
   {
@@ -145,6 +145,45 @@
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Grenada. On the islands of Carriacou and Petite Martinique, a movement asks for greater autonomy.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Grenada's population peaks around 2031 and then shrinks, and it will be more than a third smaller in 2100. An island that lives from tourism faces storms like Hurricane Beryl in 2024 with fewer and older people.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Grenada has 1.4 children on average, far below the 2.1 that keep a population stable. The UN expects the population to peak at about 117,500 around 2031, then to fall to 113,300 in 2050 and 73,900 in 2100. The median age rises from 35 to 44 in 2050, the share of people over 65 from 13% to 20%, and the share of working age falls from 68% to 66%. Grenada also loses people to emigration, as many Caribbean islands do. A smaller and older population will leave fewer workers for tourism and for the care of the old.",
+    "refs": [
+     1,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 14% of Grenada's workers have an occupation that generative AI can change, and 1.5% one in which most tasks can be automated (ILO, 2023). The economy is small, with tourism as its mainstay. The World Bank warns that countries without reliable electricity, internet and skills can fall behind with AI.",
+    "refs": [
+     2,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Grenada lies at the southern edge of the main hurricane region and has had only four landfalling hurricanes in several decades, but they are severe. Hurricane Beryl hit on 1 July 2024 as a Category 4 storm. Hurricanes, saltwater intrusion, falling water tables and rising seas make a steady water supply for farming and tourism hard to keep. The government has set a goal of 50% of energy from solar and wind by 2030 and has also planned to abolish the state-run electric utility, Grenlec. Today most electricity comes from fossil fuel.",
+    "refs": [
+     1,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Grenada",
@@ -182,6 +221,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -195,6 +244,27 @@
    "title": "New National Party (Grenada)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388969190",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Grenada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386377785",
+   "date": "2026-11-18"
   },
   {
    "title": "National Democratic Congress (Grenada)",

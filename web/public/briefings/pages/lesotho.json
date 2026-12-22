@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Matekane, a businessman, founded the Revolution for Prosperity in March 2022 and became prime minister after the election of October 2022, in which it won 57 of 120 seats. It leads a coalition of seven parties that holds 76 seats in the National Assembly. The Democratic Congress, with 26 seats, leads an opposition of 44 seats. King Letsie III is head of state, but his role is largely ceremonial.",
+   "text": "Matekane, a businessman, founded the Revolution for Prosperity in March 2022 and became prime minister after the election of October 2022, in which it won the most seats. It leads a coalition of seven parties that holds 76 seats in the National Assembly. The Democratic Congress, with 26 seats, leads an opposition of 44 seats. King Letsie III is head of state, but his role is largely ceremonial.",
    "refs": [
     1,
     2,
@@ -29,7 +29,7 @@
   },
   {
    "title": "Economy",
-   "text": "Lesotho is surrounded by South Africa and closely tied to it: it is in the Southern African Customs Union, and its currency, the loti, is at par with the South African rand. Most people farm for their own needs, and the economy relies on garments, mining, water and money sent home by workers abroad. The World Bank forecasts that growth falls to 1.3% in 2026, from 3.9% in 2025. Unemployment was 16.3% in 2025.",
+   "text": "Lesotho is surrounded by South Africa and closely tied to it: it is in the Southern African Customs Union, and its currency, the loti, is at par with the South African rand. Most people farm for their own needs, and the economy relies on garments, mining, water and money sent home by workers abroad. The World Bank forecasts that growth falls to 1.2% in 2026 and 2027, from 3.9% in 2025. Unemployment was 16.3% in 2025.",
    "refs": [
     1,
     5,
@@ -43,15 +43,16 @@
    "text": "A general election takes place by October 2027. The Revolution for Prosperity enters it as the largest party, with 57 seats, and has a coalition of 76 seats.",
    "refs": [
     3,
-    7,
-    8
+    9,
+    10
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy stays weak: the World Bank forecasts growth of 1.3% in 2026 and 1.5% in 2027 and 2028.",
+   "text": "The economy stays weak: the World Bank forecasts growth of only 1.2% in 2026 and 2027 and 1.4% in 2028.",
    "refs": [
-    6
+    6,
+    11
    ]
   },
   {
@@ -67,8 +68,8 @@
    "date": "2027-10",
    "text": "Latest date for the general election of the National Assembly",
    "refs": [
-    7,
-    8
+    9,
+    10
    ]
   }
  ],
@@ -86,7 +87,7 @@
   "refs": [
    3,
    4,
-   9
+   17
   ]
  },
  "parties": [
@@ -104,8 +105,8 @@
    ],
    "refs": [
     3,
-    10,
-    11
+    18,
+    19
    ]
   },
   {
@@ -117,7 +118,7 @@
    "aims": [],
    "refs": [
     3,
-    12
+    20
    ]
   },
   {
@@ -129,7 +130,7 @@
    "aims": [],
    "refs": [
     3,
-    13
+    21
    ]
   },
   {
@@ -141,7 +142,7 @@
    "aims": [],
    "refs": [
     3,
-    14
+    22
    ]
   },
   {
@@ -153,7 +154,7 @@
    "aims": [],
    "refs": [
     3,
-    15
+    23
    ]
   },
   {
@@ -162,10 +163,14 @@
    "role": "opposition",
    "position": "Pan-Africanist, social democratic",
    "seats": 26,
-   "aims": [],
+   "aims": [
+    "Fully decentralise government so services are closer to the people (2022 manifesto)",
+    "Improve the working conditions and offices of area chiefs and community councillors (2022 manifesto)"
+   ],
    "refs": [
     3,
-    9
+    17,
+    24
    ]
   },
   {
@@ -177,10 +182,55 @@
    "aims": [],
    "refs": [
     3,
-    16
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Lesotho. Crime rates are high, and most incidents are opportunistic; the highest rates are in urban areas, above all in the capital, Maseru, five times those of other districts.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Lesotho will stay small: the UN expects its population to peak at 3.3 million around 2083. Its future depends on South Africa, on its water, and on whether its textile jobs and falling customs revenue can be replaced.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Lesotho to grow from 2.4 million people in 2026 to 3.0 million in 2050, peak at 3.3 million around 2083 and then decline slightly. A woman has 2.6 children on average, and the UN expects 2.1 in 2050, the level at which a population stays stable. The median age rises from 22 to 29, and working-age people grow from 62% to 68% of the population, so more adults will look for work in an economy that has barely grown. Three in four people live in rural areas, but the urban population grows by an estimated 3.5% a year. In 2018 the HIV rate among adults was 23.6%, the second highest in the world.",
+    "refs": [
+     1,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI will touch few jobs in Lesotho for now. In 2024 about 9% of workers were in occupations that AI can change, and 0.3% in jobs where most tasks could be automated. In early 2026, 10% of people aged 15 to 64 had used a generative AI tool, about half the world figure. The state has an AI policy and implementation plan, led by the ministry for communications and technology, with priorities such as digital infrastructure, skills and rules for responsible use. The larger risk comes from outside: the textile and garment sector, the largest private employer, depends on exports to the United States and faces uncertainty from US tariffs. A drop in that trade would hit the main source of private jobs.",
+    "refs": [
+     11,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth has averaged only 0.5% over ten years, and the World Bank expects 1.2% in 2026 and 2027, too little to reduce poverty. The country depends on revenue from the Southern African Customs Union, which is falling, and on water royalties from the Lesotho Highlands Water Project. Textiles and diamonds are weak. The loti is tied to the South African rand, and the central bank raised its rate to 6.75% in May 2026 to protect that peg. The US trade law AGOA, which gives duty-free access to the US market, is extended to December 2028, and the government's development plan runs until 2028.",
+    "refs": [
+     11
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Lesotho already suffers from droughts, soil erosion and falling soil fertility. Farming is mostly rain-fed, and only about 30% of the maize, the main food, is grown in the country; the rest comes from South Africa, so a drought that hits both countries, like the one of 2007, cuts supply and raises prices together. Food security has been called precarious, and more frequent droughts and floods will make this harder. Lesotho's emissions are low, about 1.2 tonnes per person in 2022.",
+    "refs": [
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Lesotho",
@@ -213,6 +263,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Lesotho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358507948",
+   "date": "2026-06-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -221,6 +281,37 @@
    "title": "Next Lesotho general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1372853422",
    "date": "2026-09-02"
+  },
+  {
+   "title": "Lesotho: overview",
+   "url": "https://www.worldbank.org/en/country/lesotho/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Lesotho",
+   "url": "https://oecd.ai/en/dashboards/national/lesotho",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Lesotho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1350342938",
+   "date": "2026-04-21"
   },
   {
    "title": "Democratic Congress",
@@ -257,6 +348,12 @@
    "title": "Lesotho Congress for Democracy",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388973949",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Lesotho Elections 2022: DC unveils manifesto at MISA press club",
+   "url": "https://lesotho.misa.org/2022/03/14/lesotho-elections-2022-dc-unveils-manifesto-at-misa-press-club/",
+   "date": "2022-03-14",
+   "publisher": "MISA Lesotho"
   },
   {
    "title": "All Basotho Convention",

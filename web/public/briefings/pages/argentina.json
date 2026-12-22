@@ -2,7 +2,7 @@
  "id": "argentina",
  "name": "Argentina",
  "asOf": "2026-12-22",
- "summary": "President Javier Milei, a libertarian who wants a much smaller state, won the 2025 midterm election. In 2026 he faces strikes, a slowdown and a fight over the rules of the 2027 election, in which he plans to run again.",
+ "summary": "President Javier Milei, a libertarian who wants a much smaller state, won the 2025 midterm election. In 2026 he faces strikes, slow progress against inflation and a fight over the rules of the 2027 election, in which he plans to run again.",
  "system": "Federal presidential republic",
  "leaders": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "title": "Economy",
-   "text": "Growth was strong in 2025, but the OECD expects it to slow to 0.8% in 2026. Protests marked the year: a general strike on 19 February against a labour reform bill, and a march on 15 October against Milei's cuts to education spending. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
+   "text": "Growth was strong in 2025, at 4.5%. Forecasts for 2026 differ: the World Bank projects 3.0%, while the OECD expects only 0.8%. Protests marked the year: a general strike on 19 February against a labour reform bill, and a march on 15 October against Milei's cuts to education spending. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
    "refs": [
     1,
     4
@@ -47,13 +47,13 @@
    "likelihood": "likely",
    "text": "Argentina votes for president, Congress and most governors on 24 October 2027. Milei is running for a second term.",
    "refs": [
-    5,
-    6
+    9,
+    10
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays modest at first. The OECD forecasts 0.8% in 2026, 2.1% in 2027 and 3.3% in 2028.",
+   "text": "Forecasts of growth differ. For 2026 the World Bank projects 3.0% and the OECD 0.8%; the OECD expects 2.1% in 2027 and 3.3% in 2028.",
    "refs": [
     4
    ]
@@ -79,8 +79,8 @@
    "date": "2027-10-24",
    "text": "General election: president, vice president, Congress and most governors",
    "refs": [
-    5,
-    6
+    9,
+    10
    ]
   }
  ],
@@ -115,7 +115,7 @@
    ],
    "refs": [
     2,
-    7
+    22
    ]
   },
   {
@@ -130,7 +130,7 @@
    ],
    "refs": [
     2,
-    8
+    23
    ]
   },
   {
@@ -142,7 +142,7 @@
    "aims": [],
    "refs": [
     2,
-    9
+    24
    ]
   },
   {
@@ -158,7 +158,7 @@
    ],
    "refs": [
     2,
-    10
+    25
    ]
   },
   {
@@ -171,7 +171,7 @@
    "refs": [
     2,
     3,
-    11
+    26
    ]
   },
   {
@@ -183,10 +183,61 @@
    "aims": [],
    "refs": [
     2,
-    12
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "Argentina has no armed conflict of its own, though the Brazilian drug war reaches it. The Uppsala Conflict Data Program counted 45 deaths in armed conflict in 2025 and none in the first nine months of 2026. Violent crime is low for the region: the murder rate was about 3.8 per 100,000 people in 2024, the third lowest in Latin America. Several movements ask for a state, autonomy or independence, among them groups for Wallmapu, for Patagonia and for Río Negro Province.",
+  "refs": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Argentina's population will stop growing around 2050 and then shrink, as the share of people over 65 grows. Gas, lithium and farming could pay for the change, but drought and water shortages threaten farming and hydropower.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Argentina's women have 1.5 children on average, down from 3.3 in 1980, and the UN expects the rate to stay near that level. The population still grows from 46 million to a peak of 48.3 million in 2050, then falls to 38.3 million in 2100. The median age rises from 33 to 42 by 2050, and the share of people aged 65 or more rises from 13% to 20%, while the share of working age falls from 67% to 65%. Argentina has long had the second-largest share of older people in Latin America, after Uruguay. Immigration made it grow fast in the past: 6.2 million Europeans came between 1850 and 1950.",
+    "refs": [
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 22% of Argentines aged 15 to 64 used a generative AI tool in early 2026, more than the world level of 18.8% (Microsoft's estimate), and the state is writing rules for its own use: guides for civil servants, a guide for AI agents in national offices, and a provincial protocol in Santa Fe (December 2025). An AI National Plan is meant to promote AI in line with ethical and legal principles. The World Bank expects developing countries to gain mostly from advice for farmers and help for teachers and doctors, which fits an economy in which farms and livestock make Argentina a leading food producer.",
+    "refs": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy grew by 4.5% in 2025 after a stabilisation programme that began in late 2023. Inflation fell from over 20% a month to 2.5% to 3% a month, but remains high, and the country has a history of crises: a default in 2001, in a crisis that cut GDP by 20%, and inflation of 211% in 2023. The World Bank projects growth of 3.0% in 2026, driven by energy investment and farming. The World Bank counts gas and lithium reserves, fertile land and renewable energy as the main strengths. Whether stability lasts is the open question.",
+    "refs": [
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "A 65% rise in the frequency of drought is predicted for Argentina by 2050. In the Andean part of Patagonia nearly all glaciers have retreated, which cuts water for dry regions, and the Cuyo region could face a water crisis. Losses of up to 40% have been seen in hydropower as river flows fall. Buenos Aires faces more storm surges as the sea rises. More than half of the land is degraded by desertification, which could disrupt food supply. Electricity demand grows by over 6% a year and about 53% of power comes from thermal plants, so the country needs about 1,000 MW of new capacity every year. Wind in Patagonia has a very large potential.",
+    "refs": [
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Argentina",
@@ -209,6 +260,26 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in South America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325605",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Crime in Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321813022",
+   "date": "2025-11-12"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -217,6 +288,63 @@
    "title": "2027 Argentine general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392509767",
    "date": "2026-12-20"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392294901",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Argentina",
+   "url": "https://oecd.ai/en/dashboards/national/argentina",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Argentina: overview",
+   "url": "https://www.worldbank.org/en/country/argentina/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Economy of Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391150740",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Climate change in Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390254037",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392618040",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Electricity sector in Argentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391718932",
+   "date": "2026-12-15"
   },
   {
    "title": "La Libertad Avanza",

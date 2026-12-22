@@ -37,7 +37,7 @@
   },
   {
    "title": "Security",
-   "text": "On 13 February 2026 the United States attacked a boat that it suspected of carrying drugs in Vincentian waters and killed three people. The boat was in the waters of Saint Vincent and the Grenadines, a country of about 100,000 people.",
+   "text": "On 13 February 2026 the United States attacked a boat that it suspected of carrying drugs and killed three people. The strike took place in the waters of Saint Vincent and the Grenadines, a country of about 100,000 people.",
    "refs": [
     2
    ]
@@ -49,8 +49,8 @@
    "text": "The New Democratic Party governs with a supermajority of 14 of 15 elected seats, and the next election is due by December 2030.",
    "refs": [
     3,
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -74,7 +74,7 @@
    "date": "2030-12",
    "text": "Latest date for the next general election",
    "refs": [
-    7
+    8
    ]
   }
  ],
@@ -92,7 +92,7 @@
   "refs": [
    1,
    3,
-   9
+   14
   ]
  },
  "parties": [
@@ -110,8 +110,8 @@
    ],
    "refs": [
     3,
-    8,
-    10
+    9,
+    15
    ]
   },
   {
@@ -123,10 +123,48 @@
    "aims": [],
    "refs": [
     3,
-    11
+    16
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Saint Vincent and the Grenadines. In February 2026 the United States attacked a boat suspected of carrying drugs in Vincentian waters and killed three people.",
+  "refs": [
+   2,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The population has been falling since about 2000, and the UN expects 88,900 people in 2050 and 64,200 in 2100. An economy of farming and tourism with 18% unemployment has to adapt to storms and to an older workforce.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The population grew to about 113,600 around 2000, and the UN expects it to fall from 99,300 now to 88,900 in 2050 and 64,200 in 2100. A woman has 1.7 children on average, against 7.3 in 1960. The median age rises from 35 to 40 by 2050, and the share of people aged 65 or more rises from 13% to 19%, while the share of working age falls from 67% to 64%. For a country in which 18% of people have no work, a smaller workforce does not solve the lack of jobs, and the share of older people who need care rises.",
+    "refs": [
+     1,
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Farming, with bananas and arrowroot, tourism and a small offshore financial sector give the island its income, so office jobs, the kind that AI changes most, are probably a small part of the work. The World Bank says that for developing countries the gain from AI lies more in advice for farmers, medical diagnosis and teaching than in replacing workers, and that weak electricity, internet and skills slow it.",
+    "refs": [
+     1,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Storms and external shocks hurt an economy based on bananas, arrowroot and tourism. The Caribbean expects stronger hurricanes, longer dry seasons and shorter wet seasons, and a sea level rise of about 1.4 metres by 2100. The beaches and hotels of the coast are the places at risk.",
+    "refs": [
+     1,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Saint Vincent and the Grenadines",
@@ -159,6 +197,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -167,6 +210,28 @@
    "title": "New Democratic Party (Saint Vincent and the Grenadines)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388980027",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "Politics of Saint Vincent and the Grenadines",

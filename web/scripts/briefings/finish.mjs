@@ -1,8 +1,9 @@
 // Drafts -> pages: npm run briefings:finish [-- id id ...]
-// Reads briefings-work/drafts/<id>.json, checks each draft against its dossier, puts the sources that it uses in
+// Reads briefings-work/drafts/<id>.json, checks each draft against its two dossiers, puts the sources that it uses in
 // (numbered again from 1), and writes public/briefings/pages/<id>.json. Then makes public/briefings/index.json from
 // all pages. A draft with a problem is not written; `--check` writes nothing.
-// The refs of a draft: 3 = SOURCE 3 of the dossier, "p1" = the first source in scripts/briefings/programmes/<id>.json.
+// The refs of a draft: 3 = SOURCE 3 of the dossier, "l3" = SOURCE L3 of the dossier of the armed groups and the long
+// term, "p1" = the first source in scripts/briefings/programmes/<id>.json (found on the web).
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { checkAgainstDossier, checkPage, checkProgramme } from './check.mjs';
@@ -31,29 +32,30 @@ function programmeSources(id) {
   return list;
 }
 
-/** "p2" -> the number after the sources of the dossier. */
-function plainRefs(draft, count) {
-  const change = (item) => (item && Array.isArray(item.refs)
-    ? { ...item, refs: item.refs.map((r) => (/^p\d+$/.test(r) ? count + Number(r.slice(1)) : r)) } : item);
-  return {
-    ...draft, situation: draft.situation?.map(change), calendar: draft.calendar?.map(change), expected: draft.expected?.map(change),
-    partiesNote: change(draft.partiesNote), parties: draft.parties?.map(change),
-  };
-}
+/** The page with `change` done to each item that has refs, in the order of the page. */
+const eachItem = (page, change) => ({
+  ...page,
+  situation: page.situation?.map(change),
+  armed: page.armed && { ...change(page.armed), groups: page.armed.groups?.map(change) },
+  expected: page.expected?.map(change), calendar: page.calendar?.map(change),
+  longTerm: page.longTerm && { ...page.longTerm, parts: page.longTerm.parts?.map(change) },
+  partiesNote: page.partiesNote ? change(page.partiesNote) : null, parties: page.parties?.map(change),
+});
+
+/** "l2" and "p2" -> their number in the list of all sources; `start` = how many sources are before each kind. */
+const plainRefs = (draft, start) => eachItem(draft, (item) => (Array.isArray(item?.refs)
+  ? { ...item, refs: item.refs.map((r) => { const m = /^([lp])(\d+)$/.exec(r); return m ? start[m[1]] + Number(m[2]) : r; }) } : item));
 
 /** Keeps the used sources, and gives them the numbers 1, 2, ... in the order of the page. */
 function withSources(draft, all) {
   const order = [];
+  // One article can be in the two dossiers: the reader sees it one time.
+  const key = (r) => { const { url, title } = all[r - 1]; return /oldid=/.test(url) ? title : url; };
   const number = (r) => {
-    if (!order.includes(r)) order.push(r);
-    return order.indexOf(r) + 1;
+    const at = order.findIndex((o) => key(o) === key(r));
+    return at < 0 ? order.push(r) : at + 1;
   };
-  const renumber = (item) => ({ ...item, refs: [...new Set(item.refs)].map(number).sort((a, b) => a - b) });
-  const page = {
-    ...draft,
-    situation: draft.situation.map(renumber), calendar: draft.calendar.map(renumber), expected: draft.expected.map(renumber),
-    partiesNote: draft.partiesNote ? renumber(draft.partiesNote) : null, parties: draft.parties.map(renumber),
-  };
+  const page = eachItem(draft, (item) => ({ ...item, refs: [...new Set(item.refs.map(number))].sort((a, b) => a - b) }));
   page.sources = order.map((r) => {
     const { title, url, date, publisher } = all[r - 1];
     return { title, url, date, ...(publisher && { publisher }) };
@@ -69,11 +71,12 @@ for (const id of wanted) {
   try {
     if (!name) throw new Error('not in countries.mjs');
     const own = readJson(`${work}dossiers/${id}.sources.json`);
+    const long = readJson(`${work}dossiers-long/${id}.sources.json`);
     const more = programmeSources(id);
-    const all = [...own, ...more];
-    const draft = plainRefs(readJson(`${work}drafts/${id}.json`), own.length);
+    const all = [...own, ...long, ...more];
+    const draft = plainRefs(readJson(`${work}drafts/${id}.json`), { l: own.length, p: own.length + long.length });
     bad = checkPage(draft, all.length);
-    if (!bad.length) bad = checkAgainstDossier(draft, [readFileSync(`${work}dossiers/${id}.md`, 'utf8'), ...more.map((m) => `${m.title}\n${m.date}\n${m.text}`)].join('\n'));
+    if (!bad.length) bad = checkAgainstDossier(draft, [readFileSync(`${work}dossiers/${id}.md`, 'utf8'), readFileSync(`${work}dossiers-long/${id}.md`, 'utf8'), ...more.map((m) => `${m.title}\n${m.date}\n${m.text}`)].join('\n'));
     if (!bad.length && !onlyCheck) writeFileSync(`${pages}${id}.json`, `${JSON.stringify({ id, name, ...withSources(draft, all) }, null, 1)}\n`);
   } catch (e) {
     bad = [e.message];

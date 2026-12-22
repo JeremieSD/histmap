@@ -23,8 +23,9 @@ npm run e2e        # end-to-end tests (Playwright, offline base map)
 
 ## Countries tab
 
-`countries.html` (`src/countries/`) shows for 197 countries the current situation, the outlook, and the political
-parties with their aims. It is a page of its own that loads no map code. A country name of the today map opens its
+`countries.html` (`src/countries/`) shows for 197 countries the current situation, the armed groups and what they
+want, the outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with
+their aims. It is a page of its own that loads no map code. A country name of the today map opens its
 page; "Show on the map" goes back. The texts are static files in `public/briefings/` (in git):
 
 | File | Contents |
@@ -32,17 +33,22 @@ page; "Show on the map" goes back. The texts are static files in `public/briefin
 | `pages/<id>.json` | One country: texts, parties, seats, sources, and `asOf`, the day it was written |
 | `index.json` | The list, the search words and the next votes (made from the pages) |
 | `figures.json` | Population, GDP per person, inflation, unemployment, growth with forecast (World Bank, OECD) |
+| `long-term.json` | Population, fertility rate and age from 1950 to 2100, users of generative AI, jobs that it can change, deaths in armed conflicts |
 
 The page says so when its text is more than 180 days old, or when the vote that it calls the next one is over. To
 write pages again (all, or only some ids):
 
 ```bash
 npm run briefings:figures                        # figures.json
+npm run briefings:long-term                      # long-term.json
 npm run briefings:dossiers -- france germany     # source text from English Wikipedia -> briefings-work/ (not in git)
+npm run briefings:dossiers-long -- france germany   # the same for the armed groups and the long term
 # an AI agent (or a person) writes briefings-work/drafts/<id>.json by the rules of scripts/briefings/WRITING.md
 # a second one checks each draft by scripts/briefings/REVIEWING.md
 # parties with too few aims: scripts/briefings/RESEARCHING.md (web search, party programmes, local Wikipedia);
 #   the sources that it finds are in scripts/briefings/programmes/<id>.json (in git)
+# armed groups: each statement gets the exact words of its source by scripts/briefings/PROVING.md
+npm run briefings:quotes -- france germany       # is each statement proved, and is each quote in its source?
 npm run briefings:finish -- france germany       # checks the drafts, writes the pages and index.json
 ```
 
@@ -51,6 +57,11 @@ or a text that is too long. It cannot check the meaning: a second reader must co
 All countries at once take about 40 minutes of requests, because Wikipedia limits clients with no contact address (do
 not put a personal address in `fetch.mjs`). The texts are based on Wikipedia (the aims of
 many parties on programmes and news reports): they are under CC BY-SA 4.0.
+
+Sources of `long-term.json` (all CC BY 4.0): UN World Population Prospects 2024 (medium projection), Microsoft AI Diffusion
+and the Uppsala Conflict Data Program, from Our World in Data; ILOSTAT (employment by exposure to generative AI). The
+Uppsala numbers of the running year are provisional. Many texts on the long term also use the country overviews of the
+World Bank and the OECD.AI list of national AI policies.
 
 ## Build for production
 

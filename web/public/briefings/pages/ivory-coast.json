@@ -28,12 +28,13 @@
   },
   {
    "title": "Economy",
-   "text": "Ivory Coast is the largest economy of the West African monetary union and the world's largest exporter of cocoa beans. Growth has stayed between 6% and 7% in recent years, and inflation was only 0.1% in 2025. The economy depends on farming, which employs almost 70% of people, and on the price of cocoa and coffee. China lifted tariffs on imports from Ivory Coast until 2028. About 46% of people are in multidimensional poverty, in the most recent survey of 2016.",
+   "text": "Ivory Coast is the largest economy of the West African monetary union and the world's largest exporter of cocoa beans. Growth was 6.3% in 2025, and the World Bank expects 5.8% in 2026. Inflation was only 0.1% in 2025. The economy depends on farming, which employs almost 70% of people, and on the price of cocoa and coffee. China lifted tariffs on imports from Ivory Coast until 2028. About 46% of people are in multidimensional poverty, in the most recent survey of 2016.",
    "refs": [
     1,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -50,7 +51,7 @@
    "text": "The RHDP keeps control of government and parliament. The next votes are due in December 2030 for the president and January 2031 for parliament, and the party holds 196 of 255 seats.",
    "refs": [
     2,
-    7
+    12
    ]
   },
   {
@@ -73,14 +74,14 @@
    "date": "2030-12",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7
+    12
    ]
   },
   {
    "date": "2031-01",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    12
    ]
   }
  ],
@@ -97,8 +98,8 @@
   "text": "The RHDP was a coalition formed in 2005 and became one party in 2018. It governs with a very large majority. Twenty-four deputies are independents.",
   "refs": [
    2,
-   8,
-   9
+   20,
+   21
   ]
  },
  "parties": [
@@ -108,10 +109,16 @@
    "role": "government",
    "position": "Liberal conservative",
    "seats": 196,
-   "aims": [],
+   "aims": [
+    "Cut the poverty rate to below 20% (2025 presidential programme)",
+    "Agree a new pact between the state and the private sector, support small firms and bring the informal economy into the formal one",
+    "Develop secondary cities and regional economic hubs, with digital and AI tools in public infrastructure",
+    "Focus health and nutrition on the first 2,000 days of a child's life and on youth jobs"
+   ],
    "refs": [
     2,
-    9
+    21,
+    22
    ]
   },
   {
@@ -123,7 +130,7 @@
    "aims": [],
    "refs": [
     2,
-    10
+    23
    ]
   },
   {
@@ -135,10 +142,63 @@
    "aims": [],
    "refs": [
     2,
-    11
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "Ivory Coast has no armed conflict of its own. The jihadist war of the Sahel is fought mainly in Mali, Burkina Faso and Niger. The al-Qaeda branch JNIM has had temporary areas of influence in Ivory Coast, and fuel tankers on their way from Ivory Coast to Mali have been destroyed in its blockade of Malian cities.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Ivory Coast is on course to grow from about 33 million people to 56 million by 2050, with a very young population. Whether the 2026–30 plan can give them jobs decides how this growth is felt.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Ivory Coast to grow from 33.5 million people in 2026 to 55.8 million in 2050. A woman has 4.1 children on average now, and the UN expects 3.1 in 2050, so the country stays young: the median age is 18. In the 2021 survey, women in rural areas had 5.3 children and in towns 3.6. This means a large new group of children needing school places and, later, young adults looking for work. Over five million people from other African countries, mostly from Burkina Faso, already live in Ivory Coast, so it also receives migrants.",
+    "refs": [
+     4,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 13% of people aged 15 to 64 had used a generative AI tool, up from 11% a year before and below the world figure of 18.8% (Microsoft's estimate). The state published a national AI strategy, SNIA 2030, in 2024 with the World Bank. It wants Ivory Coast to be a regional AI leader by 2030 and rests on three pillars: investment, inclusion and governance. Almost 70% of Ivorians work in farming, and the World Bank says that in poorer countries AI helps most with things like advice for farmers and teaching, not with replacing workers. But it needs reliable power, internet and skills: the country already supplies electricity to its neighbours, yet in Sub-Saharan Africa nearly a third of rural schools have no reliable electricity.",
+    "refs": [
+     5,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Ivory Coast is the world's top producer of cocoa and cashew, and growth has been among the fastest in Sub-Saharan Africa for over a decade. The government's $206 billion National Development Plan for 2026–30 aims at 7.2% yearly growth, four million jobs and upper-middle-income status by 2035. It also wants to move beyond raw exports: processed products are already above 30% of cashew output. The World Bank names weak human capital, a fragmented land market and limited access to finance as the obstacles. With a median age of 18, the number of jobs that the plan creates will matter more for young people than the growth rate.",
+    "refs": [
+     7,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Ivory Coast has lost much of its forest to clearing. Floods and landslides already cause deaths and damage in Abidjan, and a climate fund granted $19 million in December for climate damage. The state aims to cut emissions by 28% by 2030 with more renewable power, and to reach 400 MW of solar capacity by then. Production capacity is now 2,200 MW, and the country exports electricity to Ghana, Burkina Faso, Benin, Togo and Mali. A population that grows by more than 20 million by 2050 will need much more power.",
+    "refs": [
+     1,
+     13,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Ivory Coast",
@@ -171,9 +231,71 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Ivory Coast: overview",
+   "url": "https://www.worldbank.org/en/country/cotedivoire/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Mali fuel blockade",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370627497",
+   "date": "2026-08-22"
+  },
+  {
+   "title": "Islamist insurgency in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380942949",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "War in the Sahel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391352327",
+   "date": "2026-12-13"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391229603",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Ivory Coast",
+   "url": "https://oecd.ai/en/dashboards/national/cote-divoire",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364256252",
+   "date": "2026-07-15"
+  },
+  {
+   "title": "Environment of Ivory Coast",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1359104595",
+   "date": "2026-06-13"
   },
   {
    "title": "2025 Ivorian parliamentary election",
@@ -184,6 +306,12 @@
    "title": "Rally of Houphouëtists for Democracy and Peace",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389021718",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Présidentielle 2025 : Le programme du RHDP repose sur six piliers",
+   "url": "https://www.aip.ci/cote-divoire-aip-presidentielle-2025-le-programme-du-rhdp-repose-sur-six-piliers-planifie/",
+   "date": "2025-10-11",
+   "publisher": "AIP (Agence Ivoirienne de Presse)"
   },
   {
    "title": "Democratic Party of Ivory Coast – African Democratic Rally",

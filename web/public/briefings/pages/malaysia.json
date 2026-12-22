@@ -71,7 +71,7 @@
     2,
     3,
     9,
-    10
+    14
    ]
   },
   {
@@ -109,7 +109,7 @@
    3,
    5,
    6,
-   11
+   24
   ]
  },
  "parties": [
@@ -126,8 +126,8 @@
    ],
    "refs": [
     2,
-    12,
-    13
+    25,
+    26
    ]
   },
   {
@@ -142,7 +142,7 @@
    ],
    "refs": [
     2,
-    11
+    24
    ]
   },
   {
@@ -158,9 +158,9 @@
    "refs": [
     2,
     5,
-    14,
-    15,
-    16
+    27,
+    28,
+    29
    ]
   },
   {
@@ -175,7 +175,7 @@
    ],
    "refs": [
     4,
-    17
+    30
    ]
   },
   {
@@ -198,7 +198,7 @@
    "aims": [],
    "refs": [
     2,
-    18
+    31
    ]
   },
   {
@@ -225,8 +225,8 @@
    ],
    "refs": [
     3,
-    19,
-    20
+    32,
+    33
    ]
   },
   {
@@ -256,11 +256,61 @@
    "refs": [
     2,
     3,
-    21,
-    22
+    34,
+    35
    ]
   }
  ],
+ "armed": {
+  "text": "Malaysia has one ongoing conflict: a long series of cross-border attacks in Sabah by Moro pirates and armed groups from the southern Philippines, including Abu Sayyaf, a jihadist group based in and around the islands of Jolo and Basilan. Deaths were counted at 3 to 6 in 2025 and at least 3 in 2026. The AFP, the Philippine armed forces, put Abu Sayyaf at 50 members in December 2025; an earlier estimate said about 20 in 2023, down from 1,250 in 2000. Movements for separate states exist in Johor, Sabah and Sarawak; Sabah and Sarawak have advocacy groups and a political party, the Parti Bumi Kenyalang.",
+  "refs": [
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Malaysia has few children and will be an old country by 2050, but its chip and data-centre industry could make it rich before then. How much of the AI boom stays in the country depends on skills, which it still has to build.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Malaysia has 1.5 children on average, and the UN expects the same in 2050, well below the 2.1 that keeps a population stable. The population still grows from 36 million now to 44 million in 2050 and peaks at 46 million around 2072, then falls slowly to 44 million in 2100. The median age rises from 31 to 40, and people aged 65 or more from 8% to 17%. Fertility differs between groups: projections from the 2010 census gave 2.4 children for Malays and other Bumiputeras, but 1.8 for Indians and 1.4 for Chinese. Bumiputeras were 69.9% of the population in 2023, and the Chinese share has fallen since independence, when it was about 45% of Malaya.",
+    "refs": [
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Malaysia's main role in AI is hardware. The IMF counts it among the four largest net exporters of AI-related hardware, and Google, Microsoft and ByteDance have each invested about US$2 billion in data centres there. The state wants over US$100 billion of investment in semiconductors and has a National AI Action Plan for 2026–2030. About 22% of people aged 15 to 64 used a generative AI tool in early 2026. Around 40% of jobs link to exports, and about 35% of workers are in jobs below their skills, so the question is whether the boom brings jobs that use them. Congestion between data centres in Malaysia and Singapore shows that the network is still a limit.",
+    "refs": [
+     8,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Malaysia wants to become a high-income country by deepening skills and innovation. The World Bank points to weak points: 42% of late-primary students cannot read an age-appropriate text, female labour force participation is about 57% against a target of 60%, and many older workers have little retirement saving. With the population ageing, this last point matters more each year. Income inequality is above that of high-income countries, with a Gini index of 39, and rural poverty is nearly three times the urban level. The Shared Prosperity Vision 2030 aims to raise the incomes of all ethnic groups, especially Bumiputeras.",
+    "refs": [
+     19,
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Floods already cause about US$1.3 billion of damage a year. Heat is the growing danger: a three-day spell of extreme heat has a 2% chance now and could have 93% under high emissions, and deaths of older people from heat could rise from under 1 to 45 per 100,000 a year. Kuala Lumpur can be 4–6 °C hotter than the land around it. Power is still mostly fossil: in 2017 coal gave over 44% of electricity and gas 38%, and hydropower nearly all of the 17% from renewables. The government has ratified the Paris Agreement and is exploring solar and biomass. Older people and city dwellers are the most exposed.",
+    "refs": [
+     22,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Malaysia",
@@ -311,9 +361,75 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Cross border attacks in Sabah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386217914",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Abu Sayyaf",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392780267",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392123338",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Malaysia",
+   "url": "https://oecd.ai/en/dashboards/national/malaysia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Malaysia: overview",
+   "url": "https://www.worldbank.org/en/country/malaysia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Internet in Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390168437",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Shared Prosperity Vision 2030",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380989017",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "Climate change in Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1337073648",
+   "date": "2026-02-07"
+  },
+  {
+   "title": "Energy policy of Malaysia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392356279",
+   "date": "2026-12-19"
   },
   {
    "title": "People's Justice Party (Malaysia)",

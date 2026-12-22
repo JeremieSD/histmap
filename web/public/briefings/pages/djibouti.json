@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy rests on services, above all the port of Djibouti, which handles most of the trade of neighbouring Ethiopia and serves as a refuelling and transshipment hub. The World Bank expects growth of about 6% a year to 2028. Even so, unemployment is very high, at 26% in 2025, and job creation and poverty reduction remain the main challenges.",
+   "text": "The economy rests on services, above all the port of Djibouti, which handles most of the trade of neighbouring Ethiopia and serves as a refuelling and transshipment hub. Growth was 6.5% in 2025, and the World Bank projects 5.7% in 2026 because disruption in the Red Sea and near Hormuz raises freight and energy costs. Even so, unemployment is very high, at 26% in 2025, and job creation and poverty reduction remain the main challenges.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -49,25 +50,26 @@
    "text": "Guelleh stays in power. Parliament removed the age limit, and the next presidential election is due only in 2031.",
    "refs": [
     3,
-    7
+    10
    ]
   },
   {
    "likelihood": "likely",
    "text": "The ruling coalition wins the parliamentary election due by March 2028 again. It holds 58 of 65 seats, and the main opposition parties boycotted the last vote.",
    "refs": [
-    6,
-    7,
-    8,
-    9
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy keeps growing fast: the World Bank forecasts 5.9% in 2026 and 6.3% in 2027. Port trade drives this growth, and unemployment stays high.",
+   "text": "Growth slows from 6.5% in 2025 to 5.7% in 2026, according to the World Bank, as Red Sea disruption weighs on port trade, which drives the economy. Unemployment stays high.",
    "refs": [
     4,
-    5
+    5,
+    6
    ]
   }
  ],
@@ -76,14 +78,14 @@
    "date": "2028-03",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    6
+    11
    ]
   },
   {
    "date": "2031-05",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -99,10 +101,10 @@
  "partiesNote": {
   "text": "The People's Rally for Progress has ruled since 1979. It sits in the Union for the Presidential Majority with the FRUD and other parties. The two largest opposition parties, the ARD and the MRD, boycotted the 2023 election and hold no seats. The MRD said that elections in the country are not free, not transparent and not democratic.",
   "refs": [
-   8,
    9,
-   10,
-   11
+   12,
+   13,
+   18
   ]
  },
  "parties": [
@@ -120,9 +122,9 @@
    ],
    "refs": [
     3,
-    8,
-    11,
-    12
+    9,
+    12,
+    19
    ]
   },
   {
@@ -134,8 +136,8 @@
    "aims": [],
    "refs": [
     1,
-    8,
-    13
+    12,
+    20
    ]
   },
   {
@@ -146,11 +148,66 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    8,
-    14
+    12,
+    21
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on Djibouti's territory. Some Afar people in the Obock and Tadjourah regions want autonomy for the Afar within Djibouti. The movement is tied to the Front for the Restoration of Unity and Democracy, a party that today sits in the governing coalition.",
+  "refs": [
+   7,
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Djibouti will grow only slowly in numbers, to about 1.5 million in 2050, so its future turns on what its port and its position on the Red Sea earn, and on whether it can find power and water for them.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Djibouti's fertility rate fell from 6.5 children per woman in 1980 to 2.5 now, and the UN expects 2.0 in 2050. The UN expects the population to grow from 1.2 million to 1.5 million in 2050 and then to level off at about 1.8 million. The 2024 census counted 1.07 million, fewer than the UN figure, so the two counts differ. The median age rises from 25 to 31 by 2050, and the share of people aged 65 or more doubles from 5% to 10%, so a growing group of old people will rely on a small, young workforce. About 76% of people already live in towns, and the rest are herders. Because the country is a crossing point for Somalis, Yemenis and Ethiopians, migration changes the numbers as much as births do.",
+    "refs": [
+     1,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Work in Djibouti centres on port operations, logistics and trade, services tied to ships and cargo. Office work is the kind that AI changes most, but here the first hold-up is power: in 2020 the national electrification rate was 42%, and only 1% in rural areas. The World Bank names the need for more productive jobs for young people and for women, so the country must create jobs before AI can change them.",
+    "refs": [
+     6,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was 6.5% in 2025, led by the port, and the World Bank projects 5.7% in 2026. The model depends on traffic in the Red Sea and on the corridor to Ethiopia, and disruption near the Bab el-Mandeb Strait and Hormuz already raises freight and energy costs. Public debt has fallen to below 65% of GDP. With only 1,000 square kilometres of arable land and 130 millimetres of rain a year, the country relies heavily on food imports. The government and the World Bank have launched a plan, the AgriConnect Compact, to grow farming and agribusiness.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Djibouti is hot and very dry, with a desert or semi-desert climate and average rain of 130 millimetres a year, and the World Bank calls climate change a severe threat to its development. Power comes from oil-fired plants of about 120 MW and from hydropower imported from Ethiopia, which meets 65% of demand but does not always cover it. Plans rest on renewables: more than 300 MW of potential, a 50 MW solar farm in Grand Bara, and geothermal sites near Lake Assal, where Japan has started building.",
+    "refs": [
+     1,
+     6,
+     17
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The country lies at the southern entrance to the Red Sea, next to some of the busiest shipping lanes, among neighbours with conflicts and political tension. That brings refugees and risks to shipping, which the World Bank says Djibouti has managed so far. President Ismaïl Omar Guelleh, in power since 1999, won a sixth term in April 2026 after parliament lifted the age limit, so how power passes on in the long run is still open.",
+    "refs": [
+     6
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Djibouti",
@@ -178,14 +235,35 @@
    "date": "2026-12-22"
   },
   {
-   "title": "2028 Djiboutian parliamentary election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392713701",
-   "date": "2026-12-21"
+   "title": "Djibouti: overview",
+   "url": "https://www.worldbank.org/en/country/djibouti/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "People's Rally for Progress",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972533",
+   "date": "2026-12-01"
   },
   {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "2028 Djiboutian parliamentary election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392713701",
+   "date": "2026-12-21"
   },
   {
    "title": "National Assembly (Djibouti)",
@@ -198,13 +276,30 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Union for the Presidential Majority",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389015882",
-   "date": "2026-12-01"
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
   },
   {
-   "title": "People's Rally for Progress",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388972533",
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Djibouti",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1276653758",
+   "date": "2025-02-20"
+  },
+  {
+   "title": "Union for the Presidential Majority",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389015882",
    "date": "2026-12-01"
   },
   {

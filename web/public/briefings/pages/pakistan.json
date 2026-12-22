@@ -29,12 +29,13 @@
   },
   {
    "title": "Economy",
-   "text": "The economy has been recovering since 2025 from a long period of crisis. The World Bank forecasts growth of 3% in 2026. Public finances were strained by a sustained fall in the value of the rupee, and about 44.7% of people live below the poverty line of 4.20 US dollars a day. In July the United States put a 10% tariff on Pakistani exports and cited alleged forced labour in supply chains.",
+   "text": "The economy has been recovering since 2025 from a long period of crisis. The World Bank says growth was 3.7% in the fiscal year 2025-26, led by services, and expects 3.8% in 2026-27 while energy prices stay high; inflation rose to 7.1% over that year. Public finances were strained by a sustained fall in the value of the rupee, and about 44.7% of people live below the poverty line of 4.20 US dollars a day. In July the United States put a 10% tariff on Pakistani exports and cited alleged forced labour in supply chains.",
    "refs": [
     1,
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -62,9 +63,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays modest: the World Bank forecasts 3.2% for 2027 and 3.7% for 2028.",
+   "text": "Growth stays modest: the World Bank expects 3.8% in 2026-27 and around 4.5% over the medium term if reforms stay limited, too little to cut poverty fast.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -96,7 +98,7 @@
    "date": "2029-03",
    "text": "Presidential election, due by this time",
    "refs": [
-    8
+    28
    ]
   }
  ],
@@ -131,7 +133,7 @@
    ],
    "refs": [
     2,
-    9
+    36
    ]
   },
   {
@@ -147,7 +149,7 @@
    ],
    "refs": [
     2,
-    10
+    37
    ]
   },
   {
@@ -162,8 +164,8 @@
    ],
    "refs": [
     2,
-    11,
-    12
+    38,
+    39
    ]
   },
   {
@@ -178,7 +180,7 @@
    ],
    "refs": [
     2,
-    13
+    40
    ]
   },
   {
@@ -192,7 +194,7 @@
    ],
    "refs": [
     2,
-    14
+    41
    ]
   },
   {
@@ -209,7 +211,7 @@
    "refs": [
     3,
     5,
-    15
+    42
    ]
   },
   {
@@ -221,10 +223,211 @@
    "aims": [],
    "refs": [
     2,
-    16
+    43
    ]
   }
  ],
+ "armed": {
+  "text": "Insurgencies go on in Khyber Pakhtunkhwa, Balochistan and Sindh. The Khyber Pakhtunkhwa insurgency is fought by Islamist militant groups such as the Pakistani Taliban (TTP); Baloch separatist groups fight in Balochistan. Since February 2026 the state has also been at war with Afghanistan, which began with Pakistani air strikes on alleged Pakistani Taliban and Islamic State camps there; ceasefires in March and May only briefly reduced the fighting, which flared again in September. The Uppsala Conflict Data Program counted 3,308 deaths in armed conflict in 2025 and 3,649 in the first three quarters of 2026. Groups based in Pakistan also fight in the Kashmir insurgency.",
+  "refs": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "groups": [
+   {
+    "name": "Tehrik-i-Taliban Pakistan",
+    "short": "TTP",
+    "stance": "fights",
+    "kind": "Pakistani Taliban, Deobandi jihadists",
+    "area": "Khyber Pakhtunkhwa; also Balochistan; leaders in eastern Afghanistan",
+    "strength": null,
+    "aims": [
+     "A legal system based on sharia in Pakistan, or at least in the tribal belt",
+     "Semi-autonomy again for the former tribal areas, which were merged into Khyber Pakhtunkhwa in 2018"
+    ],
+    "now": "Attacks the Pakistani armed forces, government targets and civilians, with suicide bombings, and stepped up attacks in Khyber Pakhtunkhwa and Balochistan in 2026. Pakistan says its presence in Afghanistan is the reason for strikes there. A UN report of July 2024 called it the largest terrorist group in Afghanistan.",
+    "refs": [
+     10,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "name": "Balochistan Liberation Army",
+    "short": "BLA",
+    "stance": "fights",
+    "kind": "Baloch separatists",
+    "area": "Balochistan; also operates from southern Afghanistan and south-eastern Iran",
+    "strength": "About 5,000 (size given for 2021 onward)",
+    "aims": [
+     "Removal of Balochistan province from Pakistani sovereignty"
+    ],
+    "now": "Claimed the suicide bombing of a train carrying soldiers in Quetta on 24 May 2026, which killed at least 30 people. It attacks soldiers, police, schools and infrastructure projects, and has attacked Chinese civilians. Pakistan, China, Iran, the UK, the US and the EU list it as a terrorist group.",
+    "refs": [
+     1,
+     14
+    ]
+   },
+   {
+    "name": "Balochistan Liberation Front",
+    "short": null,
+    "stance": "fights",
+    "kind": "Baloch separatists",
+    "area": "Balochistan",
+    "strength": null,
+    "aims": [],
+    "now": "Fights in the same alliance as the BLA (Baloch Raaji Aajoi Sangar). Its militants attacked the Reko Diq mine on 5 December 2026 and killed eight people, among them two South Africans and an Australian.",
+    "refs": [
+     1,
+     15
+    ]
+   },
+   {
+    "name": "Ittehad-ul-Mujahideen Pakistan",
+    "short": "IMP",
+    "stance": "fights",
+    "kind": "Alliance of Pakistani Taliban splinter groups",
+    "area": "Khyber Pakhtunkhwa, with member groups in North Waziristan and Khyber district; headquarters in Kunar, Afghanistan",
+    "strength": null,
+    "aims": [
+     "Islamic governance in Pakistan, to be reached by weakening the Pakistani government"
+    ],
+    "now": "Formed in April 2025 under Hafiz Gul Bahadur. It carried out a suicide car bomb attack on a Federal Constabulary base on 4 September 2025, and is one of the groups in the war of 2026. A UN Security Council report says Al-Qaeda in the Indian Subcontinent trains it.",
+    "refs": [
+     10,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "name": "Jamaat-ul-Ahrar",
+    "short": "JuA",
+    "stance": "fights",
+    "kind": "Al-Qaeda-linked jihadists, a faction of the TTP",
+    "area": "Khyber Pakhtunkhwa; attacked in Karachi in 2026; formerly headquartered in Nangarhar, Afghanistan",
+    "strength": null,
+    "aims": [],
+    "now": "Claimed the attack on the headquarters of the Sindh Rangers in Karachi on 27 June 2026, which killed three Rangers and six militants. Pakistan answered with air strikes in eastern Afghanistan the next day. It rejoined the TTP in 2020 and is a party to the war of 2026.",
+    "refs": [
+     1,
+     10,
+     11,
+     25
+    ]
+   },
+   {
+    "name": "Islamic State – Khorasan Province",
+    "short": "ISKP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Attacks in Pakistan; based mainly in Afghanistan",
+    "strength": "About 2,000 fighters in Afghanistan (2025, UN Security Council)",
+    "aims": [
+     "Replace the governments of the Greater Khorasan region with a caliphate under a strict reading of sharia"
+    ],
+    "now": "Attacks Shia Muslims, politicians and government employees in Afghanistan and Pakistan. Pakistani strikes on its alleged camps in Afghanistan opened the war of 2026.",
+    "refs": [
+     10,
+     26
+    ]
+   },
+   {
+    "name": "Lashkar-e-Taiba",
+    "short": "LeT",
+    "stance": "other",
+    "kind": "Kashmir jihadist group",
+    "area": "Based in Muridke, Punjab; attacks in Indian-administered Kashmir and India",
+    "strength": null,
+    "aims": [
+     "Merge the whole of Kashmir with Pakistan"
+    ],
+    "now": "Held responsible for attacks on civilians in India, among them Pahalgam in 2025 and Kulgam in 2026. The UN lists it as a terrorist group. It has been supported by Pakistan's intelligence service, the ISI, and is often viewed as a proxy militant organisation used by Pakistan against India.",
+    "refs": [
+     12
+    ]
+   },
+   {
+    "name": "Jaish-e-Mohammed",
+    "short": "JeM",
+    "stance": "other",
+    "kind": "Kashmir jihadist group",
+    "area": "Based in Bahawalpur, Pakistan; attacks in Kashmir and the rest of India",
+    "strength": null,
+    "aims": [
+     "Separate Jammu and Kashmir from India and join it to Pakistan"
+    ],
+    "now": "Led by Masood Azhar. Pakistan banned it in 2002, but it is alleged that the ban was a formality: its arrested leaders were released and allowed to re-form under new names, and the ISI helped to create it.",
+    "refs": [
+     27
+    ]
+   },
+   {
+    "name": "Hizbul Mujahideen",
+    "short": "HM",
+    "stance": "other",
+    "kind": "Kashmir Islamist group",
+    "area": "Based in Muzaffarabad, in Pakistani-administered Kashmir; fights in the Kashmir insurgency",
+    "strength": null,
+    "aims": [
+     "Separate Kashmir from India and merge it with Pakistan"
+    ],
+    "now": "Has fought in Kashmir since 1989 and is seen as the military wing of Jamaat-e-Islami Kashmir. The US, the EU, India and Canada list it as a terrorist group.",
+    "refs": [
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Pakistan will have about 370 million people in 2050, with 3.5 million new workers entering the labour market each year. Whether the economy and the state can give them jobs and water, while war and floods go on, decides if the young majority is a gain or a burden.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN counts about 259 million people in 2026 (the census of 2023 found 247.5 million) and expects 372 million in 2050 and 511 million in 2100, still growing. The fertility rate is 3.4 children per woman and should fall to 2.6 in 2050 and 1.9 only by 2100. The median age is 21 and rises to 26 by 2050. About 3.5 million people enter the workforce each year, and one in six of them finds no work. A population that grows by about 2.1% a year makes it hard to lift poverty even when the economy grows, and over 20 million children were out of school before the 2022 floods.",
+    "refs": [
+     8,
+     29,
+     30
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 11% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026, and the ILO counts 19% of workers in jobs that AI can change. Most of the 17.7 million new jobs since 2018 are informal, low-paid or self-employed, so AI is more likely to change city offices than the work of most people. The state approved a National Artificial Intelligence Policy in July 2025, with six pillars including workforce readiness and infrastructure, and a Pakistan Digital Authority was set up under a 2025 law. Schools are a limit: more than a fifth of children were out of school before 2022.",
+    "refs": [
+     8,
+     31,
+     32,
+     33
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank says that growth of 3.7% in 2025-26 is too slow for the number of new workers: productivity grew just 0.4% a year from 2014 to 2024, and real wages fell by 3.4% a year from 2018-19 to 2024-25. On the national line the poverty rate rose from 22% to 29%, about 70 million people. The World Bank expects growth of around 4.5% over the medium term if reforms stay limited, so poverty is likely to fall only slowly. S&P and Moody's raised the credit rating in 2026, as the deficit narrowed to 2.6% of GDP.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Pakistan ranked fifth among the countries hit by extreme weather from 1999 to 2018. The floods of 2022, to which climate change contributed, affected over 30 million people, and in May 2022 a heatwave reached 51 degrees. Melting Himalayan glaciers affect the rivers that farming depends on. Nearly two thirds of electricity in 2021 came from oil and gas, 30% from hydropower and 6% from nuclear power. Installed renewable capacity reached 17.5 GW in 2025, of which 3.7 GW is solar, and a government aim is 30% renewable power by 2030. The country has committed to cut projected emissions by 50% by 2030 but had set no net-zero year as of 2021.",
+    "refs": [
+     5,
+     34,
+     35
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Pakistan",
@@ -262,9 +465,148 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Pakistan: overview",
+   "url": "https://www.worldbank.org/en/country/pakistan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2026 Afghanistan–Pakistan war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392831962",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Insurgency in Khyber Pakhtunkhwa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390191344",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Lashkar-e-Taiba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387794059",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Hizbul Mujahideen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391450550",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Balochistan Liberation Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390338541",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Pakistani Taliban",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390196220",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Afghanistan–Pakistan border skirmishes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389865675",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Pakistani Taliban",
+   "url": "https://en.wikipedia.org/wiki/Pakistani_Taliban",
+   "date": "2026-12-08",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "The battle for the borderlands: The Tehreek-i-Taliban Pakistan challenges the state's control",
+   "url": "https://acleddata.com/report/battle-borderlands-tehreek-i-taliban-pakistan-challenges-states-control",
+   "date": "2025-10-06",
+   "publisher": "ACLED"
+  },
+  {
+   "title": "Ittihad-ul-Mujahideen Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392557524",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Hafiz Gul Bahadur Group",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376457127",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "Lashkar-e-Islam",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379517603",
+   "date": "2026-10-10"
+  },
+  {
+   "title": "Ittihad-ul-Mujahideen Pakistan",
+   "url": "https://en.wikipedia.org/wiki/Ittihad-ul-Mujahideen_Pakistan",
+   "date": "2026-12-20",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Jamaat-ul-Ahrar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391429433",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Islamic State – Khorasan Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388130448",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Jaish-e-Mohammed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388123727",
+   "date": "2026-11-26"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392591655",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Pakistan",
+   "url": "https://oecd.ai/en/dashboards/national/pakistan",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363956884",
+   "date": "2026-07-13"
+  },
+  {
+   "title": "Renewable energy in Pakistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389904652",
+   "date": "2026-12-06"
   },
   {
    "title": "Pakistan Muslim League – Nawaz",

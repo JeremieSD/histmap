@@ -30,7 +30,7 @@
   },
   {
    "title": "Security",
-   "text": "Armed groups have held large areas of the country since the civil war that began in 2013, and in 2018 the government did not control much of it. In 2023 the Wagner Group gave security and logistical support for the referendum. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
+   "text": "Armed groups held large areas of the country after the civil war began in 2013. Since 2023, 11 groups have dissolved under deals with the government, which says that over a thousand fighters have disarmed, and the World Bank says security has improved. In 2023 the Wagner Group gave security and logistical support for the referendum. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
    "refs": [
     1,
     2,
@@ -40,18 +40,19 @@
   },
   {
    "title": "Economy",
-   "text": "The country is landlocked and among the least developed in the world, with income per person of $874 in 2025. Most people farm for their own needs, and diamonds, timber and gold bring in export money. Growth was 5.5% in 2025, and the World Bank expects 2.3% in 2026. On 19 August a landslide at an artisanal gold mine at Zamboye killed at least 100 people.",
+   "text": "The country is landlocked and among the least developed in the world, with income per person of $874 in 2025. Most people farm for their own needs, and diamonds, timber and gold bring in export money. Growth was 5.5% in 2025, helped by a one-off statistical boost, and the World Bank expects 2.8% in 2026, below the growth of the population. On 19 August a landslide at an artisanal gold mine at Zamboye killed at least 100 people.",
    "refs": [
     2,
     7,
-    8
+    8,
+    9
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Touadéra stays in power. The seven-year term runs to about January 2033, and the next general election is listed for then.",
+   "text": "Touadéra stays in power. The seven-year term runs to about January 2033, and the next general election is due then.",
    "refs": [
     4,
     6
@@ -59,9 +60,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows after a strong 2025: the World Bank forecasts 2.3% in 2026, 3.1% in 2027 and 3.2% in 2028.",
+   "text": "Growth slows after a strong 2025: the World Bank expects 2.8% in 2026, below the 3.4% growth of the population, so living standards for most people are likely to fall.",
    "refs": [
-    8
+    8,
+    9
    ]
   },
   {
@@ -96,7 +98,7 @@
   "refs": [
    3,
    5,
-   9
+   28
   ]
  },
  "parties": [
@@ -116,7 +118,7 @@
     3,
     4,
     5,
-    10
+    29
    ]
   },
   {
@@ -128,7 +130,7 @@
    "aims": [],
    "refs": [
     3,
-    11
+    30
    ]
   },
   {
@@ -139,10 +141,185 @@
    "seats": 0,
    "aims": [],
    "refs": [
-    12
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "The Central African Republic has been at war since 2012, when the Seleka rebel coalition took several towns and in 2013 the capital, and militias called Anti-balaka rose against it. UN peacekeepers and Rwandan and Russian forces back the state, and the World Bank says security has improved since a peace agreement with 14 armed groups in 2019. Two former rebel groups, the UPC and 3R, are described as defunct since 2025. The authorities say that 11 groups dissolved between 2023 and 2025 and that more than 1,300 fighters disarmed. The Uppsala Conflict Data Program counted 346 deaths in 2025 and 44 in the first three quarters of 2026.",
+  "refs": [
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Popular Front for the Rebirth of the Central African Republic",
+    "short": "FPRC",
+    "stance": "other",
+    "kind": "Muslim rebel movement",
+    "area": "Northern part of the country",
+    "strength": "About 12,000 fighters (its own claim, 2018)",
+    "aims": [
+     "Autonomy for the north within the country first, and independence in the end, as its Republic of Logone (Dar el-Kuti)"
+    ],
+    "now": "Runs a parallel state in the north with its own police, prisons and bases, and collects taxes. It has split: one faction, under Noureddine Adam, is in the Coalition of Patriots for Change; another, under Abdoulaye Hissene, is pro-government.",
+    "refs": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "name": "Central African Patriotic Movement",
+    "short": "MPC",
+    "stance": "fights",
+    "kind": "Rebel group",
+    "area": "North-west",
+    "strength": null,
+    "aims": [
+     "Backs independence for the Republic of Logone, the northern state declared by the FPRC"
+    ],
+    "now": "Part of the Coalition of Patriots for Change, an alliance formed in 2020 under the former president François Bozizé to disrupt the election. Its headquarters has been in N'Djamena, Chad, since 2021.",
+    "refs": [
+     10,
+     12,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "Anti-balaka",
+    "short": null,
+    "stance": "fights",
+    "kind": "Militias, mostly Christian",
+    "area": "South and west, historically; headquarters in N'Djamena, Chad, since 2021",
+    "strength": null,
+    "aims": [],
+    "now": "Formed in 2013 against the Seleka. It is also named as part of the Coalition of Patriots for Change. Anti-balaka groups are accused of killing Muslim civilians in reprisal for Seleka attacks.",
+    "refs": [
+     10,
+     16,
+     18
+    ]
+   },
+   {
+    "name": "Military Coalition for the Salvation of the People and Recovery",
+    "short": "CMSPR",
+    "stance": "fights",
+    "kind": "Rebel group",
+    "area": "North-west",
+    "strength": null,
+    "aims": [],
+    "now": "Led by Armel Sayo. Described as one of the armed groups fighting the state since 2024.",
+    "refs": [
+     10,
+     19
+    ]
+   },
+   {
+    "name": "Party of the Rally of the Central African Nation",
+    "short": "PRNC",
+    "stance": "fights",
+    "kind": "Rebel splinter group",
+    "area": "North of the country",
+    "strength": null,
+    "aims": [],
+    "now": "A splinter of the Patriotic Rally for the Renewal of the Central African Republic, led by Nourd Gregaza from Tiringoulou. Described as one of the armed groups that fight the state.",
+    "refs": [
+     10,
+     20
+    ]
+   },
+   {
+    "name": "Azande Ani Kpi Gbe",
+    "short": null,
+    "stance": "allied",
+    "kind": "Azande ethnic militia",
+    "area": "Haut-Mbomou prefecture",
+    "strength": "More than 1,000 fighters",
+    "aims": [
+     "Self-determination for the Azande people"
+    ],
+    "now": "Has been active since March 2023, and is also known as Wagner Ti Azande. It is described as fighting on the side of the state and its Russian partners.",
+    "refs": [
+     10,
+     14,
+     21
+    ]
+   },
+   {
+    "name": "Black Russians",
+    "short": null,
+    "stance": "allied",
+    "kind": "Pro-government militias recruited by Wagner",
+    "area": "Central African Republic",
+    "strength": "More than 3,000 fighters",
+    "aims": [],
+    "now": "Recruited mostly from former Anti-balaka and UPC fighters by the Russian Wagner Group. The militias are accused of war crimes and crimes against humanity.",
+    "refs": [
+     10,
+     22
+    ]
+   },
+   {
+    "name": "Lord's Resistance Army",
+    "short": "LRA",
+    "stance": "fights",
+    "kind": "Ugandan Christian extremist group",
+    "area": "Small-scale activity here; also DR Congo, South Sudan and Sudan",
+    "strength": "200 to 1,000 fighters (2022, all countries)",
+    "aims": [
+     "Says it fights oppression by Uganda's government and demands President Museveni's resignation"
+    ],
+    "now": "Still has a low-level presence here. Its founder, Joseph Kony, is in hiding.",
+    "refs": [
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "The Central African Republic will nearly double its population by 2050 in one of the poorest and least connected countries, with few people on the grid. Whether mining income reaches people and the peace holds will decide if they have schools, power and work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in the Central African Republic has 5.7 children on average, and the UN expects 3.4 in 2050. The population grows from 5.7 million now to 10.6 million in 2050, and the working-age share rises from 50% to 60%. The World Bank warns that rapid population growth will push 396,000 more people into poverty by 2028, in a country that has 428,000 displaced people and 719,000 refugees abroad. Schools, clinics and jobs must grow much faster than they do now.",
+    "refs": [
+     9,
+     25
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The limit here is power, not skills: only 15.6% of the population has electricity, and only 1.5% in the countryside, where most people farm for their own needs. Where there is no grid, AI will change little in daily work. Any gain, such as the medical diagnosis and advice for farmers that the World Bank names for poor countries, depends first on building power and roads.",
+    "refs": [
+     1,
+     9,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Mining drives growth but gives few jobs, so most Central Africans are cut off from the gain. The World Bank expects growth of 2.8% in 2026, below the 3.4% growth of the population, so living standards fall for most people. Domestic revenue is only 7% of GDP, one of the lowest ratios in the world, which leaves little for health, schools and roads. About 67% of people live in extreme poverty, 78% in rural areas.",
+    "refs": [
+     9
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The south has an equatorial climate but is subject to desertification, and the north has a dry, dusty harmattan wind. In the rainy season some roads cannot be used, which cuts markets off. The country relies on hydropower, since few other cheap sources exist, but only 15.6% of people are connected. A $113 million World Bank project is to strengthen the grid and extend connections, with a regional programme for renewable energy.",
+    "refs": [
+     1,
+     9
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Central African Republic",
@@ -183,6 +360,104 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Central African Republic: overview",
+   "url": "https://www.worldbank.org/en/country/centralafricanrepublic/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Central African Republic Civil War",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388469556",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Coalition of Patriots for Change",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388765659",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Popular Front for the Rebirth of Central African Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381197509",
+   "date": "2026-10-20"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Popular Front for the Rebirth of Central African Republic",
+   "url": "https://en.wikipedia.org/wiki/Popular_Front_for_the_Rebirth_of_Central_African_Republic",
+   "date": "2026-10-20",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Central African Patriotic Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364326267",
+   "date": "2026-07-15"
+  },
+  {
+   "title": "Anti-balaka",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392841667",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Military Coalition for the Salvation of the People and Recovery",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1369883507",
+   "date": "2026-08-17"
+  },
+  {
+   "title": "Party of the Rally of the Central African Nation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377075015",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "Azande Ani Kpi Gbe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361557179",
+   "date": "2026-06-28"
+  },
+  {
+   "title": "Black Russians",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391546881",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Lord's Resistance Army insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392057078",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Lord's Resistance Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391809449",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
   },
   {
    "title": "National Convergence \"Kwa Na Kwa\"",

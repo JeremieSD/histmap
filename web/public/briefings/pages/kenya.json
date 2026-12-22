@@ -50,7 +50,7 @@
    "text": "The general election takes place on 10 August 2027, and Ruto runs for a second term. The slogans \"Wantam\" (one term) and \"Tutam\" (two terms) reflect competing positions on whether he should serve again. The campaign is expected to turn on the cost of living, taxation, unemployment and corruption.",
    "refs": [
     3,
-    7
+    13
    ]
   },
   {
@@ -62,9 +62,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays around 4% to 5%: the World Bank forecasts 4.4% in 2026 and 5% in 2027 and 2028.",
+   "text": "Growth stays around 4% to 5%: the World Bank forecasts 4.6% in 2026 and an average of 4.4% to 4.8% a year in the medium term.",
    "refs": [
-    6
+    6,
+    14
    ]
   },
   {
@@ -82,7 +83,7 @@
    "text": "General election: president, National Assembly, Senate, governors",
    "refs": [
     3,
-    7
+    13
    ]
   }
  ],
@@ -100,8 +101,8 @@
   "refs": [
    1,
    3,
-   8,
-   9
+   23,
+   24
   ]
  },
  "parties": [
@@ -118,8 +119,8 @@
    ],
    "refs": [
     3,
-    10,
-    11
+    25,
+    26
    ]
   },
   {
@@ -134,9 +135,9 @@
     "Fight corruption and improve debt management"
    ],
    "refs": [
-    8,
-    11,
-    12
+    23,
+    26,
+    27
    ]
   },
   {
@@ -147,8 +148,8 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    8,
-    13
+    23,
+    28
    ]
   },
   {
@@ -159,8 +160,8 @@
    "seats": 6,
    "aims": [],
    "refs": [
-    8,
-    14
+    23,
+    29
    ]
   },
   {
@@ -172,8 +173,8 @@
    "aims": [],
    "refs": [
     1,
-    8,
-    15
+    23,
+    30
    ]
   },
   {
@@ -185,10 +186,83 @@
    "aims": [],
    "refs": [
     3,
-    9
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "Kenya has no large war on its own ground, but the Somali civil war, in which the jihadist group al-Shabaab fights, spills over into the country. The Uppsala Conflict Data Program counted 70 deaths in armed conflict in Kenya in 2025 and 3 in the first three quarters of 2026. Al-Shabaab has carried out large attacks in Kenya before, such as the one that killed 67 people at the Westgate shopping mall in Nairobi in 2013. Separatist movements also exist: the Mombasa Republican Council on the coast proposes a Mombasa Republic, and among the Somali people of the north-east some propose independence or union with Somalia.",
+  "refs": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Al-Shabaab",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch in East Africa",
+    "area": "Mainly in Somalia; in Kenya it is active in a more limited way",
+    "strength": "7,000 to 12,000 fighters (UN estimate, 2023)",
+    "aims": [
+     "Overthrow of Somalia's government, the exit of foreign forces and an Islamic state under its own reading of sharia",
+     "A common aim among its factions: one Islamic state for the Somali-inhabited areas of East Africa"
+    ],
+    "now": "Holds a network of mostly rural areas in southern and central Somalia and calls it the Islamic Wilayaat of Somalia. Many states list it as a terrorist organisation, and the UN Security Council and the EU impose sanctions on it.",
+    "refs": [
+     7,
+     8,
+     11,
+     12
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Kenya will grow to about 84 million people by 2050 and then level off near 104 million. Its main test is work: only about one job in six is in the formal sector, and debt takes a third of state revenue.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Kenya to grow from 58.6 million people in 2026 to 83.6 million in 2050, and to peak near 104 million around 2098. A woman has 3.1 children on average now, down from 5.1 in 2000, and the UN expects 2.4 in 2050. The median age rises from 20 to 26, so for the next decades many young people will look for work each year. That is a gain only if jobs follow: only about one job in six is in the formal sector.",
+    "refs": [
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 9% of people aged 15 to 64 used a generative AI tool, half the world figure of 18.8% (a Microsoft estimate). In 2021 about 10% of workers were in occupations that AI can change, and only 0.5% in jobs where most tasks could be automated. Most Kenyan workers are in low-productivity informal work, which gives AI less to change than in an office economy. Kenya has a national AI strategy for 2025 to 2030 that aims at AI infrastructure, data and skills, and a regulatory sandbox. The government, UNDP and Microsoft are creating a skills centre. In farming, a digital registry of 6.4 million farmers and a data-sharing platform could support advice to growers. About a quarter of Kenyans still have no electricity, which limits how far this goes.",
+    "refs": [
+     14,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Vision 2030, launched in 2008, aimed at middle-income status and growth above 10% a year; the World Bank now expects 4.6% in 2026. Poverty is 43.3% at the $3 a day line, and fell by only 2 points in three years. Public debt is 70.6% of GDP, and about a third of state revenue goes to interest payments. The World Bank assesses Kenya as at high risk of debt distress. This leaves little money for schools, power lines and the training that a young workforce needs.",
+    "refs": [
+     5,
+     14,
+     20
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Droughts last longer, rains are less regular and floods are more frequent. A rise of up to 2.5 °C by 2050 is predicted to make both worse. Farming makes up about a third of the economy and is mostly rain-fed, and the dry north, where people live from herding, is hit hardest. Lake Victoria and Lake Turkana grew between 2010 and 2020 and flooded lakeside communities, and the coast faces sea-level rise of about 3 mm a year. On the other side, most of Kenya's power is renewable: it is the largest geothermal producer in Africa and has the largest wind farm on the continent. Droughts cut hydropower output, but household solar ownership is among the highest in the world.",
+    "refs": [
+     19,
+     21,
+     22
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Kenya",
@@ -221,9 +295,86 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Terrorism in Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382874974",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Al-Shabaab (militant group)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392743932",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Al-Shabaab",
+   "url": "https://www.cfr.org/backgrounders/al-shabaab",
+   "date": "2022-12-06",
+   "publisher": "Council on Foreign Relations"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Kenya: overview",
+   "url": "https://www.worldbank.org/en/country/kenya/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Kenya",
+   "url": "https://oecd.ai/en/dashboards/national/kenya",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Renewable energy in Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388792502",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Kenya Vision 2030",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389361344",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Climate change in Kenya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381709719",
+   "date": "2026-10-24"
+  },
+  {
+   "title": "Climate change in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390581669",
+   "date": "2026-12-10"
   },
   {
    "title": "National Assembly (Kenya)",

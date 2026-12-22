@@ -89,6 +89,58 @@
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed group fights the state in Qatar. Since 28 February 2026, in the Iran war, Iran has fired missiles at places in Qatar, including a gas facility at Ras Laffan, which cut the country's liquefied natural gas export capacity by nearly 17% for three to five years. The Uppsala Conflict Data Program counted no deaths in 2026 on Qatari soil up to the end of September. Crime is very low.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Qatar will stay a country where foreign workers are the great majority and gas pays for the state. The UN expects the population to more than double by 2100, so the open question is how gas income, which the 2026 war has hurt, is turned into other work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Qatar has about 3.2 million people by the UN count, and the UN expects 4.2 million in 2050 and 7.3 million in 2100. The census of 2020 found 2.8 million, and the number swings with the season, because the country depends on migrant labour. Fertility is 1.7 children per woman and stays near 1.6, so growth can only come from migration. Foreign workers are about 88% of residents, and only around 340,000 people (12%) were citizens in 2020. The median age is 33 and just 2% are 65 or older, so ageing is far away; women are only a quarter of residents, because most migrants are men.",
+    "refs": [
+     1,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Qatar is one of the world's heavy users of generative AI: 42% of people aged 15 to 64 used a tool in early 2026, up from 36% a year before, against 18.8% worldwide. Its AI strategy has six pillars, among them education, ethics and data, and ties AI to Qatar National Vision 2030, construction, energy and public administration. A government platform put the AI market at about USD 59 million in 2026, nearly double that of 2022. In high-income countries office work is the most exposed kind of work. Since foreign workers are about 88% of residents, how AI changes work here depends mostly on employers who hire from abroad.",
+    "refs": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Gas and oil give over 70% of state revenue, and Qatar has the third-largest gas reserves in the world. The 2026 war showed the risk of this: the Ras Laffan strike cut LNG capacity by nearly 17% for years, and the emir said that revenue fell 42% in the first half of 2026. Qatar National Vision 2030, launched in 2008, aims at an advanced society with economic, social, human and environmental development as its four pillars. Whether the economy can grow without more gas depends on the work that this plan creates.",
+    "refs": [
+     1,
+     5,
+     6,
+     8,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Qatar's gas feeds both its industry and its power: its factories at Umm Said all run on gas. National Vision 2030 names environmental development as one of four goals and promises alternatives to oil-based energy. For 2030 the state has set the aim of getting 20% of its energy from solar power, and it has strong sunshine for this, about 2,140 kWh per square metre a year.",
+    "refs": [
+     1,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Qatar",
@@ -124,6 +176,58 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Iranian strikes on Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384448600",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Crime in Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383453853",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391200105",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "How Qatar Is Positioning Itself Among World's Leading Artificial Intelligence Economies",
+   "url": "https://qna.org.qa/en/News-Area/Special-News/2026-6/7/how-qatar-is-positioning-itself-among-worlds-leading-artificial-intelligence-economies-report-1",
+   "date": "2026-06-07",
+   "publisher": "Qatar News Agency"
+  },
+  {
+   "title": "Qatar National Vision 2030",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1337822944",
+   "date": "2026-02-11"
+  },
+  {
+   "title": "Energy in Qatar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382176023",
+   "date": "2026-10-27"
   }
  ]
 }

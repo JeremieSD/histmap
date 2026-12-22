@@ -30,11 +30,12 @@
   },
   {
    "title": "Economy",
-   "text": "Growth has been above 8% a year since 2023, and the World Bank expects 6.5% in 2026. The economy relies on money that migrant workers in Russia send home, which makes up a large part of output, and on exports of aluminium and cotton. For this reason it is open to shocks from abroad. Hydropower is another focus, because the rivers Vakhsh and Panj give the country large potential.",
+   "text": "Growth has been above 8% a year since 2023 and was 8.2% in the first half of 2026; the World Bank now expects 7.5% for the year. The economy relies on money that migrant workers in Russia send home, about 46% of output in 2025, and on exports of aluminium and cotton. For this reason it is open to shocks from abroad. Hydropower is another focus, because the rivers Vakhsh and Panj give the country large potential.",
    "refs": [
     1,
     6,
-    7
+    7,
+    8
    ]
   }
  ],
@@ -44,15 +45,16 @@
    "text": "A presidential election takes place by October 2027. The last one in 2020 gave Rahmon more than 90% of the vote and elections are not free, so a continuation of his rule is the clear trend.",
    "refs": [
     2,
-    8,
-    9
+    12,
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows but stays high: the World Bank forecasts 6.5% in 2026, 5% in 2027 and 4.8% in 2028.",
+   "text": "Growth slows but stays high: the World Bank expects 7.5% in 2026 and about 5.9% over the medium term, as weaker conditions in Russia and tighter migration rules are expected to cut the money that workers send home.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -68,7 +70,7 @@
    "date": "2027-10",
    "text": "Latest date for the presidential election",
    "refs": [
-    8
+    12
    ]
   },
   {
@@ -93,9 +95,9 @@
   "refs": [
    3,
    4,
-   10,
-   11,
-   12
+   19,
+   20,
+   21
   ]
  },
  "parties": [
@@ -111,7 +113,7 @@
    ],
    "refs": [
     4,
-    10
+    19
    ]
   },
   {
@@ -125,8 +127,7 @@
    ],
    "refs": [
     4,
-    13,
-    14
+    22
    ]
   },
   {
@@ -140,10 +141,73 @@
    ],
    "refs": [
     4,
-    15
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed group fights inside Tajikistan now. The latest attack was in November 2019, when Islamic State militants killed a policeman and a border guard in Qabodiyon district and 15 attackers were killed. Skirmishes have taken place on the border with Afghanistan between Tajik border troops and the Taliban-led Afghan forces since 2022, and nine Chinese civilians were killed in Tajikistan between 2024 and 2026. Tajikistan has established at least 172 border posts and support bases along the Afghan border. It accuses the Taliban of sheltering anti-Tajik militants, and the Taliban accuse Tajikistan of training anti-Taliban groups.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Tajikistan Jamaat Ansarullah",
+    "short": "TJA",
+    "stance": "fights",
+    "kind": "Tajik jihadists, \"Tajikistani Taliban\"",
+    "area": "Badakhshan in Afghanistan, and the border between Afghanistan and Tajikistan",
+    "strength": "About 100 fighters",
+    "aims": [
+     "Overthrow the government of President Rahmon and set up an Islamic emirate in Tajikistan"
+    ],
+    "now": "Operates from northern Afghanistan; it publicised its presence in 2010 by claiming a police station bombing in Khujand. As of July 2021, members have served in the Taliban government's border security. A UN report of 2025 says it has set up training camps there.",
+    "refs": [
+     9,
+     11
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Tajikistan will grow from 11 million to about 15.6 million people by 2050, and most of its income now comes from workers abroad. Whether the young generation finds jobs at home, and whether water systems are repaired, decides if the country can stop depending on Russia.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to rise from 11 million in 2026 to 15.6 million in 2050, and to keep growing after that. The fertility rate is 3.0 children per woman, and should fall to 2.4 in 2050. The median age is 22, and the share of working age grows from 60% to 65% by 2050. Only 36% of the working-age population has a job, a low ratio for the region, so the number of young people who look for work will keep rising faster than jobs at home. Many go to Russia, and the World Bank expects Russian migration rules to become tighter.",
+    "refs": [
+     8,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, about a third of the world level of 18.8%. The ILO counted 17% of workers in jobs that AI can change in 2016, below the world's 25%, and 0.5% in jobs where most tasks can be automated. The effect at home is likely to be small. What may matter more is what AI does to the jobs of Tajik migrants abroad, which pay for much of the economy. Weak infrastructure and missing skills slow the change.",
+    "refs": [
+     8,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Remittances were about 46% of GDP in 2025, and the economy grew by 8.2% in the first half of 2026. Poverty fell from 55% in 2010 to about 14.8% in 2025. The World Bank warns of high risk of debt distress and says that weaker conditions in Russia and tighter migration rules could cut transfers and lower medium-term growth to about 5.9%. The state targets two or three times higher incomes by 2030 compared with 2016, and the World Bank says this needs a private sector that creates jobs, as well as investment in hydropower, minerals and farming.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Water is the main problem. Agriculture uses 90% of the water, and a third of the irrigated land grows cotton. Much of the irrigation equipment has not been updated since the Soviet era and loses most of the water it carries, and the agencies that apply the limits on water use lack the means to do so. In 2010 only 54% of the rural population had safe drinking water. The World Bank wants the country to move to a more climate-resilient growth model, and sees water and hydropower as a source of growth.",
+    "refs": [
+     8,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Tajikistan",
@@ -181,6 +245,27 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Tajikistan: overview",
+   "url": "https://www.worldbank.org/en/country/tajikistan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Afghanistan–Tajikistan border skirmishes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379323724",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Terrorism in Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366695956",
+   "date": "2026-07-29"
+  },
+  {
+   "title": "Tajikistan Jamaat Ansarullah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377985816",
+   "date": "2026-10-02"
+  },
+  {
    "title": "2027 Tajik presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1354906709",
    "date": "2026-05-18"
@@ -189,6 +274,32 @@
    "title": "2020 Tajik presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388156698",
    "date": "2026-11-26"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Environmental issues in Tajikistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390356027",
+   "date": "2026-12-09"
   },
   {
    "title": "People's Democratic Party of Tajikistan",
@@ -209,12 +320,6 @@
    "title": "Agrarian Party of Tajikistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389008681",
    "date": "2026-12-01"
-  },
-  {
-   "title": "Agrarian Party of Tajikistan",
-   "url": "https://en.wikipedia.org/w/index.php?title=Agrarian_Party_of_Tajikistan&oldid=1389008681",
-   "date": "2026-12-01",
-   "publisher": "Wikipedia (English)"
   },
   {
    "title": "Party of Economic Reforms of Tajikistan",

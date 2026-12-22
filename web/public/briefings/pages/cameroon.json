@@ -37,7 +37,7 @@
   },
   {
    "title": "Economy",
-   "text": "Growth is steady and moderate, at 3.5% in 2025, and the World Bank forecasts 3.4% for 2026. Inflation was 3.4% in 2025. Cameroon has oil, cocoa, coffee and cotton exports, and most people farm. In February it signed an agreement with Equatorial Guinea to jointly extract gas from the Yoyo-Yolanda field.",
+   "text": "Growth is steady and moderate: the World Bank puts it at 3.4% in 2025 and expects 3.7% a year on average in 2026–28, but says that this is too little to create enough jobs. Inflation was 3.4% in 2025. Cameroon has oil, cocoa, coffee and cotton exports, and most people farm. In February it signed an agreement with Equatorial Guinea to jointly extract gas from the Yoyo-Yolanda field.",
    "refs": [
     1,
     2,
@@ -59,8 +59,8 @@
    "text": "Parliamentary and local elections take place on 7 February 2027, as Biya announced on 9 November. The ruling party holds 152 of 180 seats and is the favourite given past results, but the date was moved several times.",
    "refs": [
     2,
-    9,
-    10
+    23,
+    24
    ]
   },
   {
@@ -84,15 +84,15 @@
    "date": "2027-02-07",
    "text": "Parliamentary and local elections",
    "refs": [
-    8,
-    9
+    23,
+    25
    ]
   },
   {
    "date": "2032-11",
    "text": "Next presidential election",
    "refs": [
-    8
+    25
    ]
   }
  ],
@@ -120,9 +120,9 @@
     "Give a legal statute to political parties in Parliament and a specialised unit against cybercrime"
    ],
    "refs": [
-    10,
-    11,
-    12
+    24,
+    32,
+    33
    ]
   },
   {
@@ -133,8 +133,8 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    10,
-    13
+    24,
+    34
    ]
   },
   {
@@ -145,8 +145,8 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    10,
-    14
+    24,
+    35
    ]
   },
   {
@@ -157,8 +157,8 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    10,
-    15
+    24,
+    36
    ]
   },
   {
@@ -172,8 +172,8 @@
     "Decentralisation of state power"
    ],
    "refs": [
-    10,
-    16
+    24,
+    37
    ]
   },
   {
@@ -185,11 +185,136 @@
    "aims": [],
    "refs": [
     4,
-    10,
-    17
+    24,
+    38
    ]
   }
  ],
+ "armed": {
+  "text": "Cameroon fights two main insurgencies. In the English-speaking Northwest and Southwest, separatists have fought the army since 2017 for an independent Ambazonia, in a war that has killed over 6,000 civilians (as of 2023) and displaced hundreds of thousands. In the north, Boko Haram and the Islamic State's West Africa Province are active, groups based mainly in Nigeria and the Chad Basin. A pro-Biafran insurgency in the Bakassi peninsula began in 2021. The Uppsala Conflict Data Program counted 367 deaths in 2025 and 350 in the first three quarters of 2026 (provisional).",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "Ambazonia Self-Defence Council",
+    "short": "ASC",
+    "stance": "fights",
+    "kind": "Umbrella of Ambazonian separatist militias",
+    "area": "Anglophone Northwest and Southwest regions; Ambazonian separatists hold parts of the countryside there",
+    "strength": "Thousands of fighters, by its own claim",
+    "aims": [
+     "An independent Federal Republic of Ambazonia in the English-speaking regions"
+    ],
+    "now": "Groups many local militias, among them the Red Dragons, the Tigers of Ambazonia and the Manyu Ghost Warriors. Together they may be larger than the Ambazonia Defence Forces.",
+    "refs": [
+     9,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "Ambazonia Defence Forces",
+    "short": "ADF",
+    "stance": "fights",
+    "kind": "Ambazonian separatist militia",
+    "area": "Northwest and Southwest regions",
+    "strength": "200 to 500 fighters (independent estimate, 2019)",
+    "aims": [
+     "Independence of Ambazonia, the English-speaking regions of Cameroon"
+    ],
+    "now": "Set up on 9 September 2017 by the Ambazonia Governing Council, and led by Julius Nyih as interim commander since 2024. Allied since 2021 with the Biafran separatists of IPOB. In 2021 the then council leader said it would back Cameroonians who rise against Paul Biya.",
+    "refs": [
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Boko Haram",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists from north-east Nigeria",
+    "area": "Northern Cameroon; based in north-east Nigeria",
+    "strength": "About 1,500 fighters in all (2025)",
+    "aims": [
+     "An Islamic state in Nigeria and the re-establishment of the Islamic caliphate; some scholars say it seeks rule under its own understanding of Islamic law"
+    ],
+    "now": "Based in Nigeria, active also in northern Cameroon. Fights the Islamic State's West Africa Province as well as the states of the region.",
+    "refs": [
+     13,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "name": "Islamic State – West Africa Province",
+    "short": "ISWAP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "The Chad Basin; it fights the states of Nigeria, Cameroon, Chad and Niger",
+    "strength": "8,000 to 12,000 fighters in all (2025)",
+    "aims": [
+     "Rule under the Islamic State's version of sharia law, which it enforces in the areas that it holds"
+    ],
+    "now": "A split-off from Boko Haram that fights an extensive insurgency against Nigeria, Cameroon, Chad and Niger, and has a violent rivalry with Boko Haram.",
+    "refs": [
+     14,
+     20,
+     22
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Cameroon will have about 20 million more people in 2050. Growth that already falls short of what jobs need, and war in two regions, make this harder; the state's 2025 AI strategy aims at a regional hub by 2040.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Cameroon has 4.1 children on average, and the UN expects 3.0 in 2050. The population grows from 31 million now to 51 million in 2050, and the share of working age rises from 56% to 62%, so each year more young people look for work than the economy now makes. The country is almost evenly urban and rural, with the largest cities in Douala, Yaounde and Garoua. It also hosts over 414,000 refugees, mostly from the Central African Republic and Nigeria, while more than a million Cameroonians have been displaced inside the country by the two insurgencies.",
+    "refs": [
+     1,
+     12,
+     26
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. Cameroon has a plan of its own: its National AI Strategy of July 2025 aims to make it Africa's leading AI hub by 2040, with a pillar for multilingual AI that suits a country with English-speaking and French-speaking regions. It targets 60,000 people trained and 12,000 jobs. Against this, growth of 3.4% in 2025 is below what is needed to create jobs, and labour is shifting from farms to low-productivity urban services, where office work is the part that AI changes first.",
+    "refs": [
+     12,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth, 3.4% in 2025, is too low to cut poverty: about four in ten Cameroonians live below the national poverty line, and 23% below the extreme international line. Oil output is falling, exports are few, and debt, at 42.9% of GDP, is at high risk of distress, with costly external loans. The World Bank expects growth to average 3.7% in 2026 to 2028, helped by better power supply and private investment. Cameroon is the dominant economy of its central African monetary union.",
+    "refs": [
+     1,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Cameroon has warmed by 0.86 °C in 46 years, and rainfall has fallen by 2.9 mm per decade since 1960. The north is the most exposed, with drought, desert advance, violent winds and floods, in a country where most people farm. Hydropower makes up 57% of installed capacity, with gas and fuel oil making up the rest. The World Bank backs a plan to bring electricity to 6.8 million more people and reach universal access by 2030. In February 2026 Cameroon agreed with Equatorial Guinea to extract gas from the Yoyo-Yolanda field together.",
+    "refs": [
+     2,
+     12,
+     30,
+     31
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Cameroon",
@@ -227,9 +352,82 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Anglophone Crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392566906",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Bakassi conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376520530",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Cameroon: overview",
+   "url": "https://www.worldbank.org/en/country/cameroon/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392367508",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375623216",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Ambazonia Self-Defence Council",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389514089",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Ambazonia Defence Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375575057",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "Boko Haram insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390622564",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Boko Haram–ISWAP conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386225801",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/wiki/Boko_Haram",
+   "date": "2026-12-19",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_West_Africa_Province",
+   "date": "2026-09-18",
+   "publisher": "Wikipedia"
   },
   {
    "title": "2027 Cameroonian parliamentary election",
@@ -240,6 +438,41 @@
    "title": "National Assembly (Cameroon)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747252",
    "date": "2026-11-29"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391196604",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Cameroon",
+   "url": "https://oecd.ai/en/dashboards/national/cameroon",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate of Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392420511",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Energy in Cameroon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364788922",
+   "date": "2026-07-18"
   },
   {
    "title": "Cameroon People's Democratic Movement",

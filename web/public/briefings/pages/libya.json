@@ -24,7 +24,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Libya has had two rival authorities since 2014. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability, backed by the House of Representatives and the Libyan Arab Armed Forces of Khalifa Haftar, holds the east. In April the two sides agreed a shared budget of 190 billion dinars, the first since 2013. In June the heads of the House, the High Council of State and the Presidential Council agreed to hold elections by 17 February 2027. In October the House dismissed its speaker, Aguila Saleh Issa. On 21 December it named Saddam Haftar commander of the army, in place of his father.",
+   "text": "Libya has had rival authorities since 2014, and since March 2022 two governments. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability, backed by the House of Representatives and the Libyan Arab Armed Forces of Khalifa Haftar, holds the east. In April the two sides agreed a shared budget of 190 billion dinars, the first since 2013. In June the heads of the House, the High Council of State and the Presidential Council agreed to hold elections by 17 February 2027. In October the House dismissed its speaker, Aguila Saleh Issa. On 21 December it named Saddam Haftar commander of the army, in place of his father.",
    "refs": [
     1,
     2,
@@ -33,7 +33,7 @@
   },
   {
    "title": "Economy",
-   "text": "Oil provides over 95% of export earnings. In January Libya signed a $20 billion, 25-year oil deal with TotalEnergies and ConocoPhillips, and in February it granted new exploration licences for the first time since 2009. Unemployment was 18.8% in 2025. Protests broke out in Tripoli in July over power cuts and falling living standards. In August a drone attack hit the Zawiya refinery and an attack on a substation cut electricity over a wide area south of Zawiya.",
+   "text": "Oil and gas provide over 60% of output and nearly all export earnings. In January Libya signed a $20 billion, 25-year oil deal with TotalEnergies and ConocoPhillips, and in February it granted new exploration licences for the first time since 2009. Unemployment was 18.8% in 2025. Protests broke out in Tripoli in July over power cuts and falling living standards. In August a drone attack hit the Zawiya refinery and an attack on a substation cut electricity over a wide area south of Zawiya.",
    "refs": [
     1,
     4,
@@ -63,7 +63,7 @@
    "refs": [
     2,
     3,
-    6
+    14
    ]
   },
   {
@@ -76,10 +76,11 @@
   },
   {
    "likelihood": "likely",
-   "text": "The economy keeps growing but stays tied to oil: the World Bank forecasts 4.5% growth in 2026, 4% in 2027 and 6% in 2028.",
+   "text": "The economy keeps growing but stays tied to oil. After growth of 13.4% in 2025, the World Bank forecasts 4.5% in 2026, 4% in 2027 and 6% in 2028.",
    "refs": [
     4,
-    5
+    5,
+    15
    ]
   }
  ],
@@ -89,7 +90,7 @@
    "text": "Latest date for the planned parliamentary and presidential elections",
    "refs": [
     3,
-    6
+    14
    ]
   }
  ],
@@ -105,9 +106,9 @@
  "partiesNote": {
   "text": "No party holds seats in the House of Representatives: all candidates in the 2014 election ran as independents. The parties below mostly took part in the 2012 elections to the General National Congress, so their programmes date from then. The High Council of State is an advisory body of 145 members.",
   "refs": [
-   7,
-   8,
-   9
+   23,
+   24,
+   25
   ]
  },
  "parties": [
@@ -122,7 +123,7 @@
     "Oppose federalism but give regions more say on education, health care and transport"
    ],
    "refs": [
-    9
+    25
    ]
   },
   {
@@ -136,7 +137,7 @@
     "A nationally united government and civil dialogue to end sectarianism"
    ],
    "refs": [
-    10
+    26
    ]
   },
   {
@@ -150,7 +151,7 @@
     "Trials for former Gaddafi officials as a condition for national reconciliation"
    ],
    "refs": [
-    11
+    27
    ]
   },
   {
@@ -164,10 +165,104 @@
     "Oppose Turkish military intervention and normal relations with Israel"
    ],
    "refs": [
-    12
+    9
    ]
   }
  ],
+ "armed": {
+  "text": "Libya has had no full-scale war since the ceasefire of 23 October 2020, but is split between two rival governments. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability nominally governs the east and centre under the de facto rule of Khalifa Haftar's army. Violence goes on at a lower level: about 282 conflict deaths were counted in 2025 and 213 so far in 2026. Dozens of soldiers died in clashes near the borders with Niger and Chad in February 2026, and a mortar shell killed eight people in Zawiya in October. Saif al-Islam Gaddafi, whom a Gaddafi loyalist movement wanted as prime minister, was shot dead in Zintan in February 2026.",
+  "refs": [
+   1,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Libyan Arab Armed Forces",
+    "short": "LAAF",
+    "stance": "other",
+    "kind": "Army of the eastern authorities, led by Khalifa Haftar",
+    "area": "Most of eastern Libya; headquarters at Ar Rajma",
+    "strength": "85,000 or more (2020)",
+    "aims": [
+     "Fight Islamist militant groups and rival militias (the aim of its Operation Dignity, launched in 2014)"
+    ],
+    "now": "Nominally the army of the House of Representatives, also called the Libyan National Army. It began a campaign in 2014 against the General National Congress, armed militias and Islamist militant groups. On 21 December 2026 the House named Haftar's son Saddam commander-in-chief, succeeding his father.",
+    "refs": [
+     1,
+     8,
+     11
+    ]
+   },
+   {
+    "name": "Military Command Council for the Salvation of the Republic",
+    "short": "CCMSR",
+    "stance": "other",
+    "kind": "Chadian rebels based in southern Libya",
+    "area": "Southern Libya, and the border areas of northern Chad, eastern Niger and western Sudan",
+    "strength": "About 4,500 fighters (its own claim)",
+    "aims": [
+     "Overthrow the government of Chad"
+    ],
+    "now": "Founded in 2016, it fights Chad from rear bases in Libya and took part in the second Libyan civil war. FACT, another Chadian rebel group, also launched raids into Chad from southern Libya.",
+    "refs": [
+     12,
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Libya will still depend on oil in 2050 and will have almost a quarter more people, most of them on the coast, with too little water. Whether the two halves of the country share one state decides whether oil income turns into jobs, power and water.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Libya to grow from 7.5 million people now to 9.3 million in 2050 and to peak near 10 million around 2086. Fertility is 2.2 children per woman and is expected to fall to 1.8 by 2050, so the country is still young: the median age is 28 and 28% of people are under 15. By 2050 the median age is 36 and 16% of people are 65 or older. Nine in ten Libyans live on the coast, in under a tenth of the land, and 88% live in towns, mostly Tripoli, Benghazi and Misrata. Growth therefore adds pressure to a narrow coastal strip, where jobs, housing and water must come from.",
+    "refs": [
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Libya adopted a National Artificial Intelligence Strategy for 2025 to 2030, with six pillars from governance and law to infrastructure, skills and priority sectors, and aims at better public services and security. About 15% of people aged 15 to 64 used a generative AI tool in early 2026, below the world level of 18.8%. Office work is the work that AI changes first, and in Libya much of it is in a large public sector. The World Bank names that public sector and weak private job creation as the problem for young Libyans. A total blackout that cut water supply too shows how weak the base for any digital plan is.",
+    "refs": [
+     15,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Hydrocarbons gave more than 60% of GDP and 90% of exports and government revenue, and Libya has 3% of the world's proven oil reserves. Output averaged 1.3 million barrels a day by mid-2026, still below the level before 2010. Rising public spending drained foreign reserves by about $8 billion a year in 2023 to 2025, and the central bank devalued the dinar twice in under a year. The unified budget of April 2026, the first since 2013, is the first step toward one fiscal system. The World Bank says that diversifying from oil and creating more jobs for young people needs reforms of subsidies and public spending.",
+    "refs": [
+     15,
+     20
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Libya warms faster than the world average and is expected to be about 4 degrees hotter by 2100. The main danger is water: it receives about 56 mm of rain a year and draws 80% of its drinking water from fossil aquifers through the Great Man-Made River, which do not refill. Agriculture uses 83% of the fresh water, and arable land has shrunk to about 1% of the territory. Libya has the highest emissions per person in Africa because it burns oil for power and transport, and as of 2024 it had not submitted its national climate pledge. With power cuts and water cuts already causing protests, a hotter climate will make these services harder to keep running.",
+    "refs": [
+     21,
+     22
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The country has been divided since 2014, and the two governments agreed on a shared budget only in 2026. Elections are planned by 17 February 2027, but they have been put off since 2021. Egypt, Russia, Turkey and the United Arab Emirates back different sides, and Chadian rebels keep bases in the south. The World Bank names the return of conflict, oil disruption and climate shocks as the main risks, and sees upside in oil stability, reconstruction and reform. Whether the two administrations really merge, as they agreed in principle, is still contested.",
+    "refs": [
+     1,
+     7,
+     12,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Libya",
@@ -195,9 +290,90 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Turkish intervention in Libya (2020–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390693196",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Libyan crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391017101",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Libyan Arab Armed Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390245947",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Popular Front for the Liberation of Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391000065",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Insurgency in Chad (2016–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382874647",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Military Command Council for the Salvation of the Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371795833",
+   "date": "2026-08-28"
+  },
+  {
    "title": "Next Libyan presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389393242",
    "date": "2026-12-03"
+  },
+  {
+   "title": "Libya: overview",
+   "url": "https://www.worldbank.org/en/country/libya/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544054",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Libya",
+   "url": "https://oecd.ai/en/dashboards/national/libya",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385400386",
+   "date": "2026-11-13"
+  },
+  {
+   "title": "Climate change in Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385193043",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Climate change in the Middle East and North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
+   "date": "2026-12-10"
   },
   {
    "title": "High Council of State (Libya)",
@@ -223,11 +399,6 @@
    "title": "National Front Party (Libya)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389013730",
    "date": "2026-12-01"
-  },
-  {
-   "title": "Popular Front for the Liberation of Libya",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391000065",
-   "date": "2026-12-11"
   }
  ]
 }

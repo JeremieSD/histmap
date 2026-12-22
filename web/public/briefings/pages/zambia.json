@@ -28,12 +28,13 @@
   },
   {
    "title": "Economy",
-   "text": "Zambia defaulted on its debt in 2020, and Hichilema's government has since restructured it and tried to attract investment and raise copper output. Copper and cobalt are the main exports, so prices decide much of the outlook. Inflation was 13.9% in 2025. The cost of living, unemployment, poverty and electricity shortages remain the main worries, especially for young and low-income voters, and the gains of recovery have not reached all households.",
+   "text": "Zambia defaulted on its debt in 2020, and Hichilema's government has since restructured it and tried to attract investment and raise copper output. Copper and cobalt are the main exports, so prices decide much of the outlook. Inflation was 13.9% in 2025. The World Bank says that the economy grew 7.7% in the first quarter of 2026, led by farming, and that public debt fell from 133.4% of GDP in 2023 to an estimated 93.4% in 2025. The cost of living, unemployment, poverty and electricity shortages remain the main worries, especially for young and low-income voters, and the gains of recovery have not reached all households.",
    "refs": [
     3,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -42,7 +43,7 @@
    "refs": [
     1,
     4,
-    7
+    8
    ]
   }
  ],
@@ -52,15 +53,16 @@
    "text": "Hichilema governs with a clear majority in the National Assembly until the next general election in August 2031.",
    "refs": [
     2,
-    8
+    11
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays moderate: the World Bank forecasts 4.4% in 2026 and 4.7% in 2027, and the copper price and electricity supply affect the outcome.",
+   "text": "Growth stays moderate: the World Bank expects growth to average 5.2% a year in 2026 to 2028, too slow to cut poverty quickly. The copper price, rain and electricity supply affect the outcome.",
    "refs": [
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -78,7 +80,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     2,
-    8
+    11
    ]
   }
  ],
@@ -96,7 +98,7 @@
   "refs": [
    2,
    3,
-   9
+   21
   ]
  },
  "parties": [
@@ -113,7 +115,7 @@
    "refs": [
     2,
     3,
-    10
+    22
    ]
   },
   {
@@ -130,9 +132,9 @@
    "refs": [
     2,
     3,
-    9,
-    11,
-    12
+    21,
+    23,
+    24
    ]
   },
   {
@@ -144,10 +146,64 @@
    "aims": [],
    "refs": [
     2,
-    13
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on Zambian territory. The nearest thing is separatist movements of ethnic groups: Barotseland for the Barotse (Lozi), Cuundu for the Tonga and Ulubemba for the Bemba. Each proposes a state of its own.",
+  "refs": [
+   4,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Zambia will have about 38 million people in 2050, up from 22.5 million, and the young will still be the largest group. Whether copper, farming and steady power can create enough jobs for them decides how the country looks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Zambia is one of the youngest countries in the world: the median age is 18. A woman has about 3.9 children now, down from about 7 in 1980. The UN expects 2.8 in 2050 and 2.1, the level that keeps a population stable, only around 2100. So the population grows from 22.5 million now to 38 million in 2050 and 64 million in 2100 (the 2022 census counted 19.6 million, four years earlier). By 2050 the share of people aged 15 to 64 rises from 57% to 63%. The World Bank expects the population to double in about 25 years, which adds pressure on jobs, health care and other services. Rural women have more children than urban women, and Zambia is already one of the most urbanised countries in sub-Saharan Africa.",
+    "refs": [
+     4,
+     7,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 13% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 11% of workers (2024) are in jobs that AI can change, and 0.4% in jobs where most tasks can be automated. The state has a National Artificial Intelligence Strategy for 2024 to 2026, led by the Ministry of Technology and Science, with a National AI Council, a regulatory sandbox for digital innovation, and training in digital skills for public servants. The strategy period ends in 2026, so what follows is still open. Power cuts and the lack of reliable electricity in rural schools slow the use of AI in the places where farm advice and teaching could help most.",
+    "refs": [
+     7,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Copper and cobalt carry the economy, so world prices and mining output set much of the pace. Zambia defaulted on its debt in 2020; public debt has fallen to an estimated 93.4% of the economy in 2025 after restructuring deals with creditors. The World Bank expects growth of 5.2% a year in 2026 to 2028 and says this is too slow to cut poverty fast. Three quarters of the poor live in rural areas. A record maize harvest of nearly 5 million tonnes in 2026 helped, but the economy remains tied to rain, copper prices and the cost of energy and fertiliser.",
+    "refs": [
+     3,
+     5,
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Most people live from rain-fed farming, so changes in rainfall are the main danger. Research suggests that by 2050 the temperature rises by about 1.8 °C and rainfall falls slightly, with more droughts and floods. The World Bank names a possible El Niño drought as a main risk for harvests, food and electricity supply. Zambia could be self-sufficient in electricity, coal, biomass and renewable energy, but not in petroleum, and much of this potential is unused. Its emissions are small, about 90 million tonnes of CO2-equivalent in 2024, and have fallen over ten years as investment went to solar and other renewable power.",
+    "refs": [
+     7,
+     18,
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Zambia",
@@ -180,14 +236,76 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Zambia: overview",
+   "url": "https://www.worldbank.org/en/country/zambia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Politics of Zambia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390989552",
    "date": "2026-12-11"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804009",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Zambia",
+   "url": "https://oecd.ai/en/dashboards/national/zambia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate of Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378621597",
+   "date": "2026-10-05"
+  },
+  {
+   "title": "Climate change in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390581669",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Energy in Zambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361846080",
+   "date": "2026-06-30"
   },
   {
    "title": "National Reconciliation Party for Unity and Prosperity",

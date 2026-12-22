@@ -52,7 +52,7 @@
    "refs": [
     3,
     5,
-    8
+    11
    ]
   },
   {
@@ -82,7 +82,7 @@
    "date": "2029-09",
    "text": "Latest date for the next presidential election",
    "refs": [
-    8
+    11
    ]
   },
   {
@@ -104,7 +104,7 @@
   "seats": 108
  },
  "partiesNote": {
-  "text": "Parliament has 108 seats: 86 for the People's Action Party, 12 for the Workers' Party (10 elected and 2 'best loser' seats), 9 nominated members and 1 vacancy. Several small opposition parties outside parliament contest elections; only the best known are listed.",
+  "text": "Parliament has 108 seats: 86 for the People's Action Party, 12 for the Workers' Party (10 elected and 2 'best loser' seats), 9 nominated members and 1 vacancy. Several small opposition parties outside parliament contest elections.",
   "refs": [
    3,
    4,
@@ -124,7 +124,7 @@
     "Keep state welfare limited: in 1992 founder Lee Kuan Yew said welfare and subsidies blunt the drive to succeed"
    ],
    "refs": [
-    9
+    22
    ]
   },
   {
@@ -140,7 +140,7 @@
    ],
    "refs": [
     3,
-    10
+    23
    ]
   },
   {
@@ -154,7 +154,7 @@
    ],
    "refs": [
     4,
-    11
+    24
    ]
   },
   {
@@ -169,7 +169,7 @@
     "Take public housing out of the market"
    ],
    "refs": [
-    12
+    25
    ]
   },
   {
@@ -184,10 +184,62 @@
     "A Youth Assembly SG platform for young people to table and vote on policy ideas"
    ],
    "refs": [
-    13
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Singapore, and violent crime is extremely rare. The old secret societies began to fade from Singapore from 1890, street gangs have declined as laws were put in place against them, and organised cyber-crime has risen significantly.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Singapore will have one of the oldest populations in the world by 2050 and very few children being born, so it must keep its edge with fewer local workers. It bets on AI, which people there already use more than almost anywhere, and on imported workers and imported clean power.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Singapore has one of the lowest birth rates in the world, about 1.0 child per woman, and the UN expects only 1.2 in 2050. Its total population reached 6.30 million in June 2026, but 1.98 million of them are non-residents, such as foreign workers, and only 3.68 million are citizens. The UN's own series starts lower, at 5.9 million, and expects a peak near 6.2 million around 2040, then a fall to 4.2 million in 2100. By 2050 the median age is 51 and 27% of people are aged 65 or more, up from 15%, while the working-age share drops from 74% to 64%. Immigration has been the main source of growth since 1819, and how many foreign workers the state admits will decide the size of the workforce.",
+    "refs": [
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Singapore is among the heaviest AI users and also a place where AI is built. About 63% of people aged 15 to 64 used a generative AI tool in early 2026, more than three times the world figure. The state published its first national AI strategy in 2019 and a second in December 2023, which aims to raise the number of AI practitioners from about 4,500 to 15,000. A National AI Council led by the prime minister began in February 2026. More than 70 companies have AI centres of excellence in the city, and OpenAI and Google DeepMind have labs there. Because the labour force is shrinking, the aim is to raise output per worker, with the SkillsFuture programme to retrain workers.",
+    "refs": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Singapore rose from a poor country to a high-income one, with GDP growth that averaged about 7% a year since independence in 1965. It is the world's busiest transshipment hub, and semiconductors give about 7% of GDP. The World Bank names the shrinking labour force from ageing as the main long-term challenge. The government pushes productivity growth and the reskilling of workers, and the Economic Strategy Review, with a mid-term update in January 2026 and eight themes and 32 recommendations in May, puts faster AI adoption and energy and supply resilience first.",
+    "refs": [
+     1,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Sea level near Singapore could rise by 0.23 to 1.15 m by 2100, and by up to 2 m by 2150 in a high-emissions case. The island has little room for solar or wind: more than 95% of its electricity comes from natural gas, and its solar target is 2 gigawatt-peak by 2030, which is 3% of expected demand. It plans to import 4 GW of low-carbon electricity by 2035, and has imported hydropower from Laos since 2022. Haze from forest fires in Indonesia often reaches Singapore from July to October. The carbon tax is S$45 per tonne in 2026 and 2027, with S$50 to 80 planned by 2030, on the way to net zero by 2050.",
+    "refs": [
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Singapore",
@@ -225,9 +277,75 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Organised crime in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382717061",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Crime in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389722499",
+   "date": "2026-12-05"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392847849",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390539531",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Artificial intelligence industry in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387353809",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Singapore",
+   "url": "https://oecd.ai/en/dashboards/national/singapore",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Singapore: overview",
+   "url": "https://www.worldbank.org/en/country/singapore/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392779965",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386340426",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Energy in Singapore",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391480086",
+   "date": "2026-12-14"
   },
   {
    "title": "People's Action Party",

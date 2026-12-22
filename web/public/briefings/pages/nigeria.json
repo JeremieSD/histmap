@@ -30,7 +30,7 @@
   },
   {
    "title": "Economy",
-   "text": "Growth is about 4% a year, and inflation was 23% in 2025. Oil still brings about two thirds of state revenue, even if it is only about 9% of output. Ratings agencies raised Nigeria's rating in 2025 and 2026, FTSE Russell upgraded its status to frontier market in April, and the Dangote Refinery had the largest share offering in African history in September. Problems remain: the national power grid collapsed on 16 and 17 December, Uber left the country in September, and the United States put a 12.5% tariff on Nigerian goods in July.",
+   "text": "Growth is about 4% a year, and inflation was 23% in 2025 and fell to about 15% in early 2026. Oil still brings about two thirds of state revenue, even if it is only about 9% of output. Ratings agencies raised Nigeria's rating in 2025 and 2026, FTSE Russell upgraded its status to frontier market in April, and the Dangote Refinery had the largest share offering in African history in September. Problems remain: the national power grid collapsed on 16 and 17 December, Uber left the country in September, and the United States put a 12.5% tariff on Nigerian goods in July.",
    "refs": [
     1,
     6,
@@ -40,7 +40,7 @@
   },
   {
    "title": "Security",
-   "text": "Violence is widespread. In the north-east, Boko Haram and the Islamic State West Africa Province (ISWAP) attack soldiers and convoys, and the army freed 360 hostages in the Mandara Mountains in June. In Zamfara, Plateau, Niger and Benue states, armed bandits and gunmen kill villagers: at least 80 people died in villages in Barkin Ladi on 3 and 4 December. The United States withdrew most of its troops in July after an operation against ISWAP but still gives intelligence support. In November the defence minister launched a counterterrorism programme with the UN.",
+   "text": "Violence is widespread. In the north-east, Boko Haram and the Islamic State West Africa Province (ISWAP) attack soldiers and convoys, and the army freed 360 hostages in the Mandara Mountains in June. In Zamfara, Plateau, Niger and Benue states, armed bandits and gunmen kill villagers: at least 80 people died in villages in Barkin Ladi on 3 and 4 December. In November the defence minister launched a counterterrorism programme with the UN.",
    "refs": [
     1
    ]
@@ -63,9 +63,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 4%: the World Bank forecasts 4.1% in 2026 and 4.2% in 2027.",
+   "text": "Growth stays near 4%: the World Bank forecasts 4.1% in 2026 and 4.2% in 2027, and an average of 4.4% over 2026 to 2028.",
    "refs": [
-    8
+    8,
+    23
    ]
   },
   {
@@ -162,7 +163,7 @@
    ],
    "refs": [
     2,
-    9
+    39
    ]
   },
   {
@@ -174,7 +175,7 @@
    "aims": [],
    "refs": [
     2,
-    10
+    40
    ]
   },
   {
@@ -186,7 +187,7 @@
    "aims": [],
    "refs": [
     2,
-    11
+    41
    ]
   },
   {
@@ -198,7 +199,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    42
    ]
   },
   {
@@ -213,7 +214,7 @@
    ],
    "refs": [
     2,
-    13
+    43
    ]
   },
   {
@@ -227,7 +228,7 @@
    ],
    "refs": [
     2,
-    14
+    44
    ]
   },
   {
@@ -245,11 +246,187 @@
    "refs": [
     3,
     5,
-    15,
-    16
+    45,
+    46
    ]
   }
  ],
+ "armed": {
+  "text": "Nigeria has several separate conflicts: jihadists in the north-east, criminal gangs called bandits in the north-west and in Niger State, communal and herder–farmer violence in the Middle Belt, and a low-level separatist fight in the south-east. The Uppsala Conflict Data Program counted 4,021 deaths in 2025 and 3,048 in the first three quarters of 2026 (provisional). The United States withdrew most of its troops in July 2026 after an operation against ISWAP, but still gives intelligence support. Local militias and vigilantes also fight beside the army.",
+  "refs": [
+   1,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "groups": [
+   {
+    "name": "Boko Haram",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists, also called JAS",
+    "area": "North-east, in Borno and Yobe states, and parts of Kaduna state; also Chad, Niger, Cameroon",
+    "strength": "About 1,500 fighters in all (2025); claims for 2015 range from 4,000 to 20,000",
+    "aims": [
+     "An Islamic state in Nigeria; some scholars say it prefers rule under its own understanding of Islamic law"
+    ],
+    "now": "Ambushed a convoy in Borno on 17 October 2026 and killed at least 15 people. Is in a violent rivalry with ISWAP, which captured the Sambisa Forest in 2021. Army troops killed 48 Boko Haram and ISWAP fighters in Borno and Yobe states on 30 October.",
+    "refs": [
+     1,
+     12,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "name": "Islamic State – West Africa Province",
+    "short": "ISWAP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "North-east, in the Chad Basin; also Cameroon, Chad and Niger",
+    "strength": "8,000 to 12,000 fighters (2025)",
+    "aims": [
+     "Rule under the Islamic State's version of sharia law, which it enforces in the areas that it holds"
+    ],
+    "now": "Took the Sambisa Forest from Boko Haram in 2021. In 2026 the military killed more than 40 of its fighters in an airstrike on an enclave in Borno State on 10 October.",
+    "refs": [
+     1,
+     12,
+     17,
+     20,
+     22
+    ]
+   },
+   {
+    "name": "Armed bandits",
+    "short": null,
+    "stance": "other",
+    "kind": "Criminal gangs that raid and kidnap",
+    "area": "North-west, in Zamfara and Sokoto states; also Niger State",
+    "strength": null,
+    "aims": [],
+    "now": "Kill and kidnap villagers and loot. The army and vigilantes killed more than 300 bandits in a two-day operation at Gummi in Zamfara State in July 2026.",
+    "refs": [
+     1,
+     13,
+     23
+    ]
+   },
+   {
+    "name": "Lakurawa",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists, Islamist armed group",
+    "area": "North-west: five districts of Sokoto State, and Niger State; also across the border in the country of Niger and in Mali",
+    "strength": "About 3,000 fighters",
+    "aims": [
+     "An Islamic state in north-western Nigeria, under its own version of sharia"
+    ],
+    "now": "Began as a self-defence group against bandits and then became more radical. Described as a terrorist group in 2024; attacked villages in Niger State in August 2026 and has clashed with the Mahmuda group.",
+    "refs": [
+     1,
+     15,
+     24,
+     25
+    ]
+   },
+   {
+    "name": "Ansaru",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda-linked",
+    "area": "Parts of the north-west",
+    "strength": "2,000 to 3,000 fighters (2013)",
+    "aims": [
+     "Restore the Sokoto Caliphate and the dignity of Muslims in black Africa"
+    ],
+    "now": "Split from Boko Haram in 2012 and pledged loyalty to al-Qaeda. After a pause from 2013 it was revived in 2020 and has been involved in the bandit conflict.",
+    "refs": [
+     17,
+     26,
+     27
+    ]
+   },
+   {
+    "name": "Indigenous People of Biafra",
+    "short": "IPOB",
+    "stance": "fights",
+    "kind": "Separatists; armed wing is the Eastern Security Network",
+    "area": "South-east, Imo State and nearby",
+    "strength": null,
+    "aims": [
+     "Restore an independent Republic of Biafra, which broke away in 1967 and lost the civil war in 1970"
+    ],
+    "now": "Has fought a low-level guerrilla war against the state since January 2021, and says it defends communities from armed herders and bandits. Its leader, Nnamdi Kanu, was arrested in 2021. IPOB was declared terrorist in 2017; a court overturned this in 2023, and an appeal court upheld it.",
+    "refs": [
+     14,
+     28,
+     29,
+     30
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Nigeria will grow from 242 million to about 359 million people by 2050, if the UN is right. Its economy must find work for 3.5 million new job seekers a year, while conflict, weak power and a changing climate weigh on it.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Nigeria to grow from 242 million people in 2026 to 359 million in 2050, and to 477 million in 2100, so it keeps growing to the end of the century (an older UN projection gave 375 million for 2050). A woman has 4.2 children on average, and the UN expects 2.7 in 2050. The median age is 18, and the working-age share rises from 57% to 65%. About 3.5 million people enter the labour force each year, and the World Bank says that weak job creation and rising emigration show the need for more good jobs. More than half of the people already live in towns, so the extra people will mostly need jobs and housing in cities.",
+    "refs": [
+     23,
+     31,
+     32
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Around 27% of Nigerian workers were in occupations that AI can change in 2025, and 0.3% in those where most tasks can be automated. In early 2026, 10% of people aged 15 to 64 used a generative AI tool. The state published a National AI Strategy in September 2025 for 2025 to 2029, and set up a National AI Trust with ten experts and two ministers to guide investment, and Google supports talent training. The weak power supply remains a limit: the national grid collapsed on 16 and 17 December 2026.",
+    "refs": [
+     1,
+     33,
+     34,
+     35
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was 4.2% in the first half of 2026 and the World Bank expects an average of 4.4% for 2026 to 2028, but this is not enough to create the jobs needed or cut poverty: in 2025 an estimated 50.8%, or 123 million people, lived in extreme poverty. Inflation fell from 27.4% in March 2025 to 15.1% in February 2026. Reforms since 2023 improved stability, and the World Bank says that lasting gains need private investment, productivity and better roads and power. Nigeria is Africa's biggest oil producer, but oil makes up about two thirds of government revenue, which makes the budget depend on one product.",
+    "refs": [
+     1,
+     23,
+     36
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Nigeria is highly vulnerable to climate change and not well prepared for it. Drought and desertification threaten the north, and floods and sea-level rise the coast, and agriculture is the sector most at risk. Climate change, land degradation and population growth have made the violent herder–farmer conflicts worse. Nigeria has promised to cut emissions by 20% by 2030 on its own and by 47% with outside help, and to reach net zero by 2060, which will be hard for an economy that depends on oil. Most primary energy still comes from biomass, and power reaches only about half of the population in an older estimate.",
+    "refs": [
+     36,
+     37,
+     38
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The APC government faces an election in January 2027 and armed violence in three regions at once. ACLED counted just under 53,000 deaths in targeted political violence since 2009, as of 2025. The conflicts have different causes: jihadism in the north-east, gangs in the north-west, land and identity in the Middle Belt, and a separatist call in the south-east. In December 2026 the president signed an amendment that creates state police, and how the new forces will work is not yet settled.",
+    "refs": [
+     1,
+     15,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Nigeria",
@@ -290,6 +467,162 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Communal conflicts in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391907123",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Boko Haram insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390622564",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Organised crime in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366293065",
+   "date": "2026-07-27"
+  },
+  {
+   "title": "Indigenous People of Biafra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390291457",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Christian–Muslim violence in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392361682",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Herder–farmer conflicts in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390251753",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392367508",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Boko Haram",
+   "url": "https://en.wikipedia.org/wiki/Boko_Haram",
+   "date": "2026-12-19",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_West_Africa_Province",
+   "date": "2026-09-18",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Boko Haram–ISWAP conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386225801",
+   "date": "2026-11-17",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375623216",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "Nigeria: overview",
+   "url": "https://www.worldbank.org/en/country/nigeria/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Lakurawa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380079852",
+   "date": "2026-10-13"
+  },
+  {
+   "title": "Lakurawa",
+   "url": "https://en.wikipedia.org/wiki/Lakurawa",
+   "date": "2026-10-13",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Ansaru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388841440",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Ansaru",
+   "url": "https://en.wikipedia.org/wiki/Ansaru",
+   "date": "2026-11-30",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Insurgency in Southeastern Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391790838",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Eastern Security Network",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392062392",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392788479",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Nigeria",
+   "url": "https://oecd.ai/en/dashboards/national/nigeria",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392605612",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Climate change in Nigeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392686155",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
   },
   {
    "title": "Peoples Democratic Party (Nigeria)",

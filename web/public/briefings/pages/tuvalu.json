@@ -51,8 +51,8 @@
    "text": "A general election is due by January 2028, and parliament will then choose the prime minister. The Australia treaty and climate migration were central issues in 2024 and are likely to stay so.",
    "refs": [
     3,
-    8,
-    9
+    10,
+    11
    ]
   },
   {
@@ -76,8 +76,8 @@
    "date": "2028-01",
    "text": "General election, latest date",
    "refs": [
-    8,
-    9
+    10,
+    11
    ]
   }
  ],
@@ -98,6 +98,57 @@
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed conflict is going on in Tuvalu, and crime is described as not a significant social problem. The islands are used as a staging point in the illegal drug trade between South East Asia and Australasia.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Tuvalu's number of people stays near 9,000 to 10,000 until 2050, but the land under them is the question: estimates say the highest tides could flood half of the capital's land by mid-century. Treaties and migration will decide how many stay.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Tuvalu has about 9,400 people. The UN expects the number to fall to about 9,000 in the 2030s and then to rise to 9,800 in 2050 and 12,300 in 2100. A woman has 3.1 children on average now, and the UN expects 2.5 in 2050. The numbers are small, so the moves of a few hundred people count: in New Zealand alone the 2013 census counted 3,537 Tuvaluans, and only about 40% of them were born in Tuvalu. Inside the country, people from outer islands such as Nanumea, Nukufetau and Niutao have been moving to the capital, Funafuti.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 30% of Tuvalu's workers have an occupation that generative AI can change, and 6.1% one in which most tasks can be automated (ILO, 2022). About 65% of formal jobs are in the public sector, so a change in office tasks in government would reach many workers. The World Bank says that in developing countries AI helps most with diagnosis, teaching and tax collection, but needs reliable electricity and internet. Tuvalu's fuel and electricity shortages of 2026 show how weak that base can be.",
+    "refs": [
+     1,
+     7,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Tuvalu has a land area of only 26 square kilometres and an average height of less than 2 metres above sea level. Some estimates say that the highest tides could regularly flood 50% of the land of the capital, Funafuti, by the middle of the century and 95% by 2100, and that salt water in the ground could destroy crops such as coconut, pulaka and taro before the flooding comes. A study of 2018 found that the islands had grown in area in recent decades, but its authors still warned of the threat to atoll nations. Tuvalu is considering resettlement plans. Fuel and electricity shortages still hit Funafuti in April 2026.",
+    "refs": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The 2023 Falepili Union treaty with Australia ties several of these questions together: it offers Tuvaluans a path to move to Australia because of climate change, and it requires Tuvalu and Australia to agree on Tuvalu's foreign security arrangements. The opposition leader Enele Sopoaga said it undermines sovereignty. How far the country keeps its voice in security matters, and how many people use the migration path, are the main open questions of the next decades.",
+    "refs": [
+     1,
+     3,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Tuvalu",
@@ -135,6 +186,16 @@
    "date": "2026-04-17"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1357832677",
+   "date": "2026-06-04"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -143,6 +204,53 @@
    "title": "2028 Tuvaluan general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1379361980",
    "date": "2026-10-09"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389942488",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391999305",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Renewable energy in Tuvalu",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388831125",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   }
  ]
 }

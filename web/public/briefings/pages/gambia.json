@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "The country depends on farming: about 75% of people live from crops and livestock, and it has few natural resources. It also depends on foreign aid. Unemployment, the cost of living and poor power supply were the main subjects of the campaign. The World Bank expects growth of about 5% a year, but GDP per person is only about 1,000 US dollars.",
+   "text": "The country depends on farming: about 75% of people live from crops and livestock, and it has few natural resources. It also depends on foreign aid, tourism and money sent home by Gambians abroad. Unemployment, the cost of living and poor power supply were the main subjects of the campaign. Inflation was 7.9% in 2025 and fell to 7.0% in July 2026. The World Bank expects growth of 5.3% in 2026, but GDP per person is only about 1,000 US dollars.",
    "refs": [
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -50,8 +51,8 @@
    "text": "Voters elect a new National Assembly on 10 April 2027. Barrow's coalition holds half of the seats now, so the result decides how easily he can govern in his third term.",
    "refs": [
     2,
-    7,
-    8
+    11,
+    12
    ]
   },
   {
@@ -75,15 +76,15 @@
    "text": "Parliamentary election for the 58-seat National Assembly",
    "refs": [
     2,
-    7,
-    8
+    11,
+    12
    ]
   },
   {
    "date": "2031-12",
    "text": "Next presidential election",
    "refs": [
-    7
+    11
    ]
   }
  ],
@@ -101,7 +102,7 @@
   "refs": [
    2,
    3,
-   9
+   21
   ]
  },
  "parties": [
@@ -119,8 +120,8 @@
    "refs": [
     2,
     4,
-    10,
-    11
+    22,
+    23
    ]
   },
   {
@@ -132,7 +133,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    24
    ]
   },
   {
@@ -144,8 +145,8 @@
    "aims": [],
    "refs": [
     2,
-    9,
-    13
+    19,
+    21
    ]
   },
   {
@@ -163,8 +164,8 @@
    "refs": [
     2,
     4,
-    14,
-    15
+    25,
+    26
    ]
   },
   {
@@ -176,10 +177,59 @@
    "aims": [],
    "refs": [
     2,
-    16
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "The one open conflict in The Gambia is over the West African troops in the country, whom fighters loyal to former president Yahya Jammeh and the Casamance rebels of the MFDC oppose. The troops, a mission of the regional bloc ECOWAS, came in January 2017, when Jammeh had lost an election and refused to step down; he then left the country. They were still there in June 2025, helping to train Gambian security forces. A deadly clash with armed fighters came in January 2022, when MFDC rebels from Senegal fought them on the border: four ECOWAS soldiers and one rebel died.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The Gambia is one of the smallest and most crowded countries in Africa, and it will have about 4.3 million people in 2050. Its farms, its coast and its power supply must carry the growth, and its tourism and remittance income depend on the world outside.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The Gambia is a narrow strip of land around a river, and it is already one of the most densely populated countries in Africa, with 176 people per square kilometre. A woman has 3.7 children on average, and the median age is 19. The UN expects the rate to fall to 2.4 in 2050 and 1.8 in 2100, and the population to grow from 2.9 million now to 4.3 million in 2050 and 5.7 million in 2100; the World Bank puts today's population nearer 2.5 million, and the last census dates from 2013. More than half of the people already live in towns and their edges, so the growth adds to a small area, and demand for housing, water and power will grow with it.",
+    "refs": [
+     7,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 11% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. Almost 3 in 10 workers (29%) have occupations that AI can change, but under 1% in occupations in which most tasks could be automated. Exposed does not mean lost: the ILO expects changed tasks more often than lost jobs. The World Bank sees the gain for such countries in advice for farmers, medical diagnosis and teaching, but says that unreliable electricity and internet hold it back. In The Gambia the power cuts of 2026 show how basic this problem is.",
+    "refs": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The Gambia lives from farming, tourism and money sent home by Gambians abroad, and has few natural resources. The World Bank expects growth of about 5% a year in 2027 and 2028, but the outlook assumes good rain, enough fertiliser and steady tourism. Public debt is about 64% of GDP, and the country remains at high risk of debt distress. About one person in five lives in extreme poverty. Inflation was 7.9% in 2025 and the World Bank expects 7.5% in 2026. A World Bank project builds job skills for young people.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Gambia causes little warming itself, but it is in the Sahel and is hit by it. Mean temperatures have risen by about 1.0°C since 1960. Droughts, floods, windstorms, coastal erosion and salt water in the rice fields are expected to grow. Farming gives 26% of GDP and 68% of jobs, and is mostly rain-fed, so changes in rain strike directly. Floods in 2020 damaged at least 2,371 houses in towns. The country has a Climate Change Priority Action Plan with 24 activities, and a World Bank project approved in 2026 plans a regional-scale solar power plant, to bring electricity to 565 communities without it.",
+    "refs": [
+     7,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the Gambia",
@@ -212,6 +262,27 @@
    "date": "2026-12-22"
   },
   {
+   "title": "The Gambia: overview",
+   "url": "https://www.worldbank.org/en/country/gambia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "ECOWAS military intervention in the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390639335",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Casamance conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390704941",
+   "date": "2026-12-10"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -220,6 +291,48 @@
    "title": "2027 Gambian parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1352867769",
    "date": "2026-05-06"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391227749",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "The Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392543045",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Climate change in the Gambia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1305370119",
+   "date": "2025-08-11"
   },
   {
    "title": "Alliance for Patriotic Reorientation and Construction",
@@ -241,11 +354,6 @@
    "title": "National Reconciliation Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979150",
    "date": "2026-12-01"
-  },
-  {
-   "title": "The Gambia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392543045",
-   "date": "2026-12-20"
   },
   {
    "title": "United Democratic Party (The Gambia)",

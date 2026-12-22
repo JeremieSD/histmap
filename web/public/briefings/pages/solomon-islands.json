@@ -85,7 +85,7 @@
    "date": "2028-04",
    "text": "General election, latest date",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -116,12 +116,12 @@
     "Make education free, as the flagship policy of the government",
     "Cut the cost of electricity to about 15 US cents per kilowatt-hour",
     "Process 100% of tuna onshore, with the Bina Harbour project",
-    "Bring in a Local Content Protection Policy to favour local businesses and cut logging-style failures in mining"
+    "Bring in a Local Content Protection Policy to keep more wealth with local firms, and a stricter mining law"
    ],
    "refs": [
     3,
     6,
-    10
+    18
    ]
   },
   {
@@ -137,8 +137,7 @@
    "refs": [
     2,
     3,
-    5,
-    11
+    5
    ]
   },
   {
@@ -154,8 +153,7 @@
    ],
    "refs": [
     3,
-    12,
-    13
+    19
    ]
   },
   {
@@ -167,7 +165,7 @@
    "aims": [],
    "refs": [
     3,
-    14
+    20
    ]
   },
   {
@@ -179,7 +177,7 @@
    "aims": [],
    "refs": [
     3,
-    15
+    21
    ]
   },
   {
@@ -191,7 +189,7 @@
    "aims": [],
    "refs": [
     3,
-    16
+    22
    ]
   },
   {
@@ -206,7 +204,7 @@
    ],
    "refs": [
     3,
-    17
+    23
    ]
   },
   {
@@ -218,10 +216,51 @@
    "aims": [],
    "refs": [
     3,
-    18
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Solomon Islands. Some movements want more self-rule: one in Malaita Province wants a state of its own, one in Western Province wants autonomy, and one in Choiseul Province proposes a state of Choiseul within Bougainville.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The population of Solomon Islands will be about half as large again in 2050, and still young. Whether schools, health care and jobs reach the many small villages, and whether the low islands stay above the sea, decides how this growth feels.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Solomon Islands has 3.4 children on average. The UN expects the rate to fall to 2.6 in 2050 and to 2.0 in 2100, so the population keeps rising for the whole century: from about 858,000 now to 1.3 million in 2050 and 1.85 million in 2100. The median age is 21 and the UN expects 26 in 2050. Only 4% of people are 65 or older, so pensions are not yet the main question. The question is how to reach the new people. Sixty per cent live in places with fewer than 200 inhabitants and only 10% live in towns, so every new school or clinic serves very few people. About 120 languages are spoken across these small communities.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Artificial intelligence is likely to touch the work of few people here, because more than three-quarters of workers live from subsistence farming and fishing, not from office work, which the ILO names as the work most exposed to AI. The World Bank sees the main gain for poorer countries in help such as medical diagnosis, advice for farmers and teaching. In Solomon Islands this depends on basic services: the road system is insufficient, there are no railways, and the settlements are small and far apart. Without reliable electricity and internet, the World Bank warns, AI can make the gap with richer countries wider.",
+    "refs": [
+     1,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Sea level rise is already taking land. Between 1947 and 2014 six islands of the country disappeared and six more shrank by 20 to 62 per cent, and other reports count five islands lost. The WorldRiskReport 2021 ranked the country second in the world for disaster risk, and cyclones and squalls come with the northwesterly winds from November to April. Most people live in small settlements along the coast, so rising water and storms reach them directly. In 2023 the government and other Pacific island states called for an end to fossil fuels and a fast, fair move to renewable energy. One scheme for local communities lets islanders who cannot pay cash for solar lanterns pay in crops instead.",
+    "refs": [
+     1,
+     13,
+     16,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Solomon Islands",
@@ -264,9 +303,51 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Solomon Islands",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378873097",
+   "date": "2026-10-06"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   },
   {
    "title": "Statement of National Direction: The GREAT Coalition Government Policy Launch",
@@ -275,21 +356,9 @@
    "publisher": "Government of Solomon Islands (Prime Minister's Office)"
   },
   {
-   "title": "Ownership, Unity and Responsibility Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389008349",
-   "date": "2026-12-01",
-   "publisher": "Wikipedia (English)"
-  },
-  {
    "title": "Solomon Islands United Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389009713",
    "date": "2026-12-01"
-  },
-  {
-   "title": "Solomon Islands United Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389009713",
-   "date": "2026-12-01",
-   "publisher": "Wikipedia (English)"
   },
   {
    "title": "People First Party (Solomon Islands)",

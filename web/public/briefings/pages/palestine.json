@@ -36,7 +36,7 @@
   },
   {
    "title": "Security",
-   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation west of the Yellow Line in central Gaza, which Hamas called a breach. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
+   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation in central Gaza, west of the Yellow Line that divides the territory, which Hamas called a breach. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
    "refs": [
     1
    ]
@@ -104,7 +104,7 @@
    1,
    3,
    6,
-   10
+   31
   ]
  },
  "parties": [
@@ -116,12 +116,12 @@
    "seats": null,
    "aims": [
     "Carry out the Palestinian Authority reform measures it has pledged",
-    "Hold new presidential and parliamentary elections, with no date set"
+    "Hold new presidential and parliamentary elections (Abbas set them for 11 September 2027)"
    ],
    "refs": [
     7,
-    11,
-    12
+    32,
+    33
    ]
   },
   {
@@ -131,11 +131,12 @@
    "position": "Sunni Islamist, Palestinian nationalist",
    "seats": null,
    "aims": [
-    "Said in 2010 that a state on the 1967 borders could be acceptable if a Palestinian referendum approves it"
+    "A state on the 1967 borders and a long-term truce with Israel (2017 charter); some scholars say it still seeks one state in all of Palestine"
    ],
    "refs": [
     1,
-    6
+    6,
+    18
    ]
   },
   {
@@ -148,7 +149,7 @@
     "A one-state solution; it does not recognise Israel"
    ],
    "refs": [
-    13
+    34
    ]
   },
   {
@@ -163,7 +164,7 @@
     "Peaceful struggle against the occupation"
    ],
    "refs": [
-    14
+    35
    ]
   },
   {
@@ -176,10 +177,154 @@
     "A \"people's democratic Palestine\" where Arabs and Jews live without discrimination"
    ],
    "refs": [
-    15
+    36
    ]
   }
  ],
+ "armed": {
+  "text": "The Gaza war that began in 2023 has killed more than 74,000 Palestinians. A ceasefire began in October 2025, but on 18 November 2026 Israeli forces began a ground operation in central Gaza, which Hamas called a breach of it. Hamas announced in July 2026 that its civilian administration would resign, and US President Donald Trump said that a deal to disarm it had been reached. Israeli-backed militias oppose Hamas in Gaza. In the West Bank, Israeli raids on camps such as Jenin and Tulkarm go on, and local militias fight the Palestinian Authority, which calls them bandits. The Uppsala Conflict Data Program counted 14,505 deaths in 2025 and 1,157 in the first three quarters of 2026.",
+  "refs": [
+   1,
+   6,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "groups": [
+   {
+    "name": "Hamas",
+    "short": "Hamas",
+    "stance": "truce",
+    "kind": "Sunni Islamist movement with an armed wing",
+    "area": "Parts of the Gaza Strip; affiliated groups in the West Bank",
+    "strength": "20,000 to 40,000 fighters in the al-Qassam Brigades (estimate)",
+    "aims": [
+     "A state on the 1967 borders and a long-term truce with Israel (2017 charter); some scholars say it still seeks one state in all of Palestine",
+     "Heavy weapons in Gaza to pass to a Palestinian administration after an Israeli withdrawal, under the draft agreement announced by Trump (Hamas leader Ghazi Hamad, 2026)"
+    ],
+    "now": "Has governed Gaza since 2007 and attacked Israel on 7 October 2023. It said in July 2026 that its civilian administration would resign, and a disarmament deal was announced. In December 2026 the New York Times found that it had reasserted control where Israel does not hold ground.",
+    "refs": [
+     1,
+     6,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Palestinian Islamic Jihad",
+    "short": "Islamic Jihad",
+    "stance": "fights",
+    "kind": "Islamist militia, with local West Bank militias",
+    "area": "Gaza Strip and the West Bank",
+    "strength": "About 4,000 members (July 2026)",
+    "aims": [
+     "A sovereign Islamic Palestinian state within the borders of pre-1948 Mandatory Palestine, to be won only by military means"
+    ],
+    "now": "It fights the Palestinian Authority in the West Bank; the largest clashes came in December 2024, when the Authority ran a large operation in Jenin. Israel established full military control over the Jenin, Nur Shams and Tulkarm camps. In Gaza it belongs to the Joint Operations Room of armed factions.",
+    "refs": [
+     10,
+     11,
+     17,
+     19
+    ]
+   },
+   {
+    "name": "Popular Forces",
+    "short": "Popular Forces",
+    "stance": "other",
+    "kind": "Anti-Hamas militia, backed by Israel",
+    "area": "Eastern Rafah and eastern Khan Yunis",
+    "strength": "500 to 700 fighters (estimate, October 2025)",
+    "aims": [
+     "Fight Hamas: its founder said in July 2025 that the group would keep fighting Hamas even if a ceasefire were reached"
+    ],
+    "now": "Founded in 2023 as the Abu Shabab militia. Its leader Yasser Abu Shabab died on 4 December 2025 and Ghassan Duhine proclaimed himself the new leader. Israeli support became known in June 2025. Hamas calls it a tool of the Israeli occupation; critics call it a gang.",
+    "refs": [
+     13,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "name": "Counter-Terrorism Strike Force",
+    "short": "CTSF",
+    "stance": "other",
+    "kind": "Anti-Hamas militia, reportedly backed by Israel",
+    "area": "Khan Yunis",
+    "strength": "Estimates of 40 and of 100 fighters",
+    "aims": [],
+    "now": "Led by Hosam al-Astal and based in Qizan an-Najjar. It appeared during the Gaza war, and is reportedly supported by Israel.",
+    "refs": [
+     23
+    ]
+   },
+   {
+    "name": "Salafi jihadist groups",
+    "short": "Salafi jihadists",
+    "stance": "other",
+    "kind": "Small jihadist groups, some al-Qaeda or IS-linked",
+    "area": "Gaza Strip",
+    "strength": null,
+    "aims": [
+     "Replace Hamas's Palestinian nationalism with transnational jihad and full Sharia law"
+    ],
+    "now": "Fight Hamas and carry out attacks on civilians and on Israel. Their insurgency has run at a low level since 2001, with direct clashes with Islamic State-linked forces from 2015.",
+    "refs": [
+     24,
+     25
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Palestine is the young part of this region: the UN expects about half as many people again by 2050. Whether they can work and have power depends on access and control that Palestinians do not set themselves, and on how the war ends.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population of 5.7 million to reach 8.5 million in 2050 and 11.5 million in 2100. Fertility is 3.1 children per woman, high for the region, and is expected to fall to 2.3 by 2050 and 1.8 by 2100. The median age is 20 now and rises to 28 in 2050, and the share of people aged 15 to 64 grows from 59% to 65%. That means a large cohort of young people who will look for work and housing in a territory of 6,020 square kilometres with no free movement, and schools and jobs will have to grow with them. The projection ignores the war: more than 74,000 Palestinians have been killed in Gaza since 2023. Of 15.2 million Palestinians in the world, 7.8 million live outside historic Palestine.",
+    "refs": [
+     7,
+     12,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Basic services are weak, and this limits AI. The territory produces only 4% of its own electricity (2023) and buys most of the rest from the Israel Electric Corporation. The World Bank describes the West Bank economy as held back by Israeli rules on access and movement and Gaza's as nearly closed. Unemployment at the end of 2022 was 13.1% in the West Bank and 45.3% in Gaza. About 100,000 Palestinians work for Israeli firms, where the World Bank says wages are more than twice the West Bank average, and it warns that tighter limits on the movement of workers would hurt the Palestinian economy.",
+    "refs": [
+     7,
+     8,
+     28,
+     29
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Palestine contributes little to global emissions but is one of the countries most exposed to climate change, because it has few water and financial resources and no sovereignty. It has no oil or gas, and the only domestic source, the Gaza Marine gas field, is undeveloped. Electricity generation grew from 0.5% to 4% of consumption between 2000 and 2023, while consumption rose from 6 to 24 TWh. Solar is the main way out: Palestine is said to have the highest density of rooftop solar systems in the world, and over half of households use solar water heaters. The renewable plans depend on infrastructure and on an Oslo-era legal framework that limits investment.",
+    "refs": [
+     7,
+     30
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The question for the next decades is who governs and who holds weapons. The Palestinian Authority in the West Bank and Hamas in Gaza have been divided since 2007, no national election has been held since 2006, and the next is set for September 2027. Israeli-backed militias that oppose Hamas operate in Gaza on the Israeli-controlled side of the \"Yellow Line\", the line that divides Gaza. A disarmament deal for Hamas was announced in July 2026, but whether it holds decides whether one authority can run both territories.",
+    "refs": [
+     1,
+     6,
+     14,
+     16,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Palestine",
@@ -225,6 +370,116 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Israeli incursions in the West Bank during the Gaza war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391790152",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Palestinian Authority–West Bank militias conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392505764",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Gaza–Israel conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388599426",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Popular Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392728145",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Shuja'iyya Popular Defense Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382876581",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Fatah–Hamas conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387879211",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Palestinian Joint Operations Room",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391747492",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Hamas",
+   "url": "https://en.wikipedia.org/wiki/Hamas",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Palestinian Islamic Jihad",
+   "url": "https://en.wikipedia.org/wiki/Palestinian_Islamic_Jihad",
+   "date": "2026-11-24",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Popular Army – Northern Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386459441",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Popular Forces",
+   "url": "https://en.wikipedia.org/wiki/Popular_Forces",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Counter-Terrorism Strike Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390714304",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Salafi jihadist insurgency in the Gaza Strip",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390806956",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Salafi jihadist militant groups in the Gaza Strip",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380350119",
+   "date": "2026-10-15"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390151297",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Palestine: overview",
+   "url": "https://www.worldbank.org/en/country/westbankandgaza/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Renewable energy in Palestine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375812034",
+   "date": "2026-09-20"
   },
   {
    "title": "2006 Palestinian legislative election",

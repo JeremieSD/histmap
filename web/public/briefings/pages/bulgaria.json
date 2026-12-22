@@ -29,14 +29,15 @@
   },
   {
    "title": "Economy",
-   "text": "Bulgaria replaced the lev with the euro on 1 January 2026 and is now a member of the eurozone. Growth was 3.0% in 2025 and prices rose by 4.6%, while unemployment was 3.5%. The new government plans left-leaning economic policy, with higher pensions and more state healthcare, and has proposed price controls, which Revival criticises.",
+   "text": "Bulgaria replaced the lev with the euro on 1 January 2026 and is now a member of the eurozone. The World Bank puts growth at 3.1% in 2025 and 2.9% in the first quarter of 2026. In 2025 consumer prices rose by 4.6% and unemployment was 3.5%. The new government plans left-leaning economic policy, with higher pensions and more state healthcare, and has proposed price controls, which Revival criticises.",
    "refs": [
     1,
     5,
     6,
     7,
     8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -57,7 +58,7 @@
    "refs": [
     2,
     3,
-    11
+    13
    ]
   },
   {
@@ -88,7 +89,7 @@
    "date": "2031-10",
    "text": "Next presidential election",
    "refs": [
-    10
+    14
    ]
   }
  ],
@@ -106,7 +107,7 @@
   "refs": [
    2,
    3,
-   12
+   22
   ]
  },
  "parties": [
@@ -124,7 +125,7 @@
    "refs": [
     2,
     6,
-    11
+    13
    ]
   },
   {
@@ -139,10 +140,10 @@
     "Support dual vocational training, with tax relief for employers who offer it (2024 programme)"
    ],
    "refs": [
-    11,
     13,
-    14,
-    15
+    20,
+    23,
+    24
    ]
   },
   {
@@ -156,8 +157,8 @@
     "Cut VAT from 20% to 18% and add a tax-free minimum for income tax"
    ],
    "refs": [
-    11,
-    12
+    13,
+    22
    ]
   },
   {
@@ -171,9 +172,9 @@
     "Fund a national programme for year-round tourism with 5 million euros, and give children, young families and disabled people preferential access to culture (2027 budget)"
    ],
    "refs": [
-    11,
-    16,
-    17
+    13,
+    25,
+    26
    ]
   },
   {
@@ -188,8 +189,8 @@
     "Quality education and healthcare for all"
    ],
    "refs": [
-    11,
-    18
+    13,
+    27
    ]
   },
   {
@@ -206,10 +207,58 @@
    ],
    "refs": [
     7,
-    11
+    13
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Bulgaria, and the country is generally seen as safe within Europe. Corruption and organised crime are typically linked to political and economic elites, construction projects, business moguls, smuggling and the drug trade, and do not directly affect tourists or the general public.",
+  "refs": [
+   11,
+   12
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Bulgaria is losing people faster than almost any country, and the UN expects it to have about a fifth fewer by 2050. The euro and EU funds could lift incomes, but only if reforms raise productivity as the workforce shrinks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Bulgaria had almost 9 million people in the 1980s. The UN puts it at 6.67 million for 2026, while national statistics counted 6.4 million in 2024; the UN figure is higher than the national count. The UN expects 5.4 million in 2050 and 3.5 million in 2100, with a fertility rate that stays near 1.7. The World Bank calls the decline one of the fastest in the world and says it puts pressure on health care and pensions. People aged 65 or more go from 22% to 29% by 2050, and the working-age share from 63% to 57%, so fewer workers will pay for more pensioners. Immigrants were only 2.8% of the population in 2020, so migration does not fill the gap.",
+    "refs": [
+     10,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Bulgarians use AI more than the world average: 30% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8%. The state approved a strategy, the Concept for the Development of AI until 2030, in December 2020. Later measures turn to the state's own staff: an index of how ready the administration is for AI, and training for civil servants and teachers. Spending on research is low, at 0.78% of GDP, and the World Bank wants firms to move up the value chain and the country to improve digital inclusion. As the workforce shrinks, AI is more likely to matter as a way to raise productivity than as a threat to jobs.",
+    "refs": [
+     10,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Bulgaria is still among the poorest EU members: by 2025 its output per person was 68% of the EU average, income inequality is the highest in the EU, and the gap between regions grows. The World Bank says that with strong reforms the country could reach average EU income within 15 years. Meanwhile growth rests on rapid wage rises and spending, and the budget deficit is expected to reach 5.3% of GDP in 2026. The EU has begun an excessive deficit procedure, and the government plans to bring the deficit below 3% by 2028.",
+    "refs": [
+     10
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Nuclear power from the Kozloduy plant, open since 1974, is the cornerstone of Bulgaria's electricity. In 2020 renewables gave 23.3% of the energy that the country produced, and imports met 37.9% of its energy needs, against 57.5% for the EU. The state owns the coal mines and a thermal plant, and sets household energy prices. In 2026 it widened electricity and fuel subsidies as energy prices rose, which adds to the deficit. The World Bank says that a phased move away from carbon could help incomes to converge with the EU.",
+    "refs": [
+     10,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Bulgaria",
@@ -257,9 +306,20 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
+   "title": "Bulgaria: overview",
+   "url": "https://www.worldbank.org/en/country/bulgaria/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383397042",
+   "date": "2026-11-02"
   },
   {
    "title": "National Assembly (Bulgaria)",
@@ -267,14 +327,49 @@
    "date": "2026-11-29"
   },
   {
-   "title": "Democratic Bulgaria",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029144",
-   "date": "2026-12-01"
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389828224",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Immigration to Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392275955",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Bulgaria",
+   "url": "https://oecd.ai/en/dashboards/national/bulgaria",
+   "date": "2026-12-22"
   },
   {
    "title": "Bulgaria",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392026992",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Energy in Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378201996",
+   "date": "2026-10-03"
+  },
+  {
+   "title": "Democratic Bulgaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389029144",
+   "date": "2026-12-01"
   },
   {
    "title": "GERB–SDS",

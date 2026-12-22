@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Muizzu's People's National Congress (PNC) won 74 of 93 seats in the 2024 election and governs with a large majority. In January 2026 parliament passed an amendment to hold presidential and parliamentary elections on the same day in 2028. The Maldivian Democratic Party (MDP) boycotted the sittings and called them unlawful. Voters rejected the amendment in a referendum on 4 April. Protests against the president began that month, and ten ministers resigned together on 14 April. In May the three former presidents Nasheed, Yameen and Solih formed an opposition coalition.",
+   "text": "President Muizzu's People's National Congress (PNC) and its allies won 75 of 93 seats in the 2024 election, and the PNC alone holds 74 now. In January 2026 parliament passed an amendment to hold presidential and parliamentary elections on the same day in 2028. The Maldivian Democratic Party (MDP) boycotted the sittings and called them unlawful. Voters rejected the amendment in a referendum on 4 April. Protests against the president began that month, and ten ministers resigned together on 14 April. In May the three former presidents Nasheed, Yameen and Solih formed an opposition coalition.",
    "refs": [
     1,
     2,
@@ -28,7 +28,7 @@
   },
   {
    "title": "Economy",
-   "text": "Tourism is the largest industry. It makes up 28% of output and over 60% of foreign currency income, and more than 90% of tax revenue comes from import duties and tourism-related taxes. Growth was 6.3% in 2025, but the World Bank forecasts only 0.7% for 2026. The MDP held a protest in August about inflation and shortages of foreign currency. A large building project is also under way: the government signed a deal with the firm Eagle Hills for a waterfront and marina at Rasmalé, and parliament passed a legal framework for it on 15 December.",
+   "text": "Tourism is the largest industry. It makes up about a fifth of output and over 60% of foreign currency income, and more than 90% of tax revenue comes from import duties and tourism-related taxes. Growth was 6.3% in 2025, but the World Bank forecasts only 0.7% for 2026. The MDP held a protest in August about inflation and shortages of foreign currency. A large building project is also under way: the government signed a deal with the firm Eagle Hills for a waterfront and marina at Rasmalé, and parliament passed a legal framework for it on 15 December.",
    "refs": [
     1,
     4,
@@ -58,8 +58,8 @@
    "text": "The presidential election takes place in September 2028. Muizzu can run for a second term. The attempt to link it with the parliamentary vote has failed, so the two votes stay separate.",
    "refs": [
     1,
-    8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -74,7 +74,7 @@
    "text": "It is open whether the opposition can keep up pressure. The three former presidents formed a coalition in May, but the MDP has no president now, and a former MDP president, Nasheed, supports the Rasmalé project while other opposition groups ask for a referendum.",
    "refs": [
     1,
-    10
+    11
    ]
   }
  ],
@@ -83,14 +83,14 @@
    "date": "2028-09",
    "text": "Presidential election",
    "refs": [
-    8
+    9
    ]
   },
   {
    "date": "2029-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9
+    10
    ]
   }
  ],
@@ -108,9 +108,9 @@
   "refs": [
    2,
    4,
-   11,
-   12,
-   13
+   21,
+   22,
+   23
   ]
  },
  "parties": [
@@ -144,10 +144,55 @@
    ],
    "refs": [
     1,
-    10
+    11
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in the Maldives.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The Maldives will have a population that peaks near 2057 and then falls, while the sea rises around islands that stand only a few metres above it. Whether the state can pay for sea walls and debt together decides how much of the country stays inhabited.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to peak at about 597,000 in 2057 and to fall to 475,000 by 2100. The fertility rate is 1.5 children per woman and stays there, well below the 2.1 that keeps a population stable. It is 2.05 in the capital Malé and almost 4 in Faafu atoll, so families are larger outside the capital. The median age rises from 33 to 49 by 2050, and the share of people aged 65 or more from 5% to 21%. Working-age people fall from 76% to 65% of the total, so there will be far fewer workers for each older person.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The ILO counts 35% of workers in occupations that AI can change, well above the world's 25%, and 5% in jobs where most tasks can be automated. A change of tasks is more likely than a loss of jobs. The ILO finds office work the most exposed, so in an economy built on tourism, the booking, accounting and administration jobs of resorts and government are the likeliest to change first, while serving guests in person is not. Missing skills and weak infrastructure slow the change in many countries.",
+    "refs": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Tourism, about 21% of GDP, brings in most of the foreign currency, so the economy follows the number of visitors and how long they stay. The World Bank warns of a high risk of debt distress: public debt was 126.9% of GDP in mid-2025 and could be near 135% by 2026-27, usable reserves covered less than one month of imports, and a 500 million dollar Sukuk (Islamic bond) falls due in 2026. The government announced reforms in 2024 to replace general subsidies with targeted payments, but they were delayed. Debt of this size limits what the state can spend on adapting to the sea.",
+    "refs": [
+     17
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Maldives has the lowest land of any country, with islands only a few metres above the sea. The World Bank gives a sea level rise of 10 to 100 centimetres by 2100, a range in which the whole country could be submerged. One estimate says that 80% of the country could be uninhabitable by 2050. In 2021, 90% of islands had severe erosion, 97% of the country had no fresh groundwater, and more than half of the national budget went on adaptation. Malé is surrounded by sea walls and cannot change shape with the sea. A 2020 study found that tides can build up islands, but that sea walls stop this. Island nations such as the Maldives already have to consider controlled migration abroad. Climate change also affects the coral reefs and tourism.",
+    "refs": [
+     18,
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the Maldives",
@@ -185,6 +230,11 @@
    "date": "2026-12-20"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "2028 Maldivian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1383556123",
    "date": "2026-11-03"
@@ -198,6 +248,54 @@
    "title": "Maldivian Democratic Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388973010",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Maldives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391202832",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Maldives: overview",
+   "url": "https://www.worldbank.org/en/country/maldives/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Maldives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388009193",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   },
   {
    "title": "Maldives Development Alliance",

@@ -28,27 +28,29 @@
   },
   {
    "title": "Economy",
-   "text": "Growth has been steady, but 34.2% of people were out of work in 2025. About 75% of people work in subsistence farming on land with low productivity. The country sends about 70% of its exports to South Africa. Sugar is its largest export, and exporters of sugar and clothes have relied on trade preferences, the loss of which is a risk.",
+   "text": "Growth was 4.8% in 2025, driven by services and public works, and the World Bank expects it to ease to 3.8% in 2026. Even so, 34.2% of people were out of work in 2025, and the rate is 52.2% for those aged 15 to 24. About 75% of people work in subsistence farming on land with low productivity. The country sends about 70% of its exports to South Africa. Sugar is its largest export, and exporters of sugar and clothes have relied on trade preferences, the loss of which is a risk.",
    "refs": [
     1,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Foreign relations",
    "text": "Eswatini was the only African country that recognised Taiwan as of 2022, and Taiwan's president Lai Ching-te visited on 2 May 2026. In March 2026 the government took four more deportees from the United States, after the United States paid an extra $5.1 million.",
    "refs": [
-    5,
-    6
+    6,
+    7
    ]
   },
   {
    "title": "Society",
-   "text": "The National AIDS Programme began to give the HIV prevention drug lenacapavir on 17 March 2026. Unemployment was 34.2% in 2025, and about 75% of people work in subsistence farming on Swazi Nation Land.",
+   "text": "The National AIDS Programme began to give the HIV prevention drug lenacapavir on 17 March 2026. HIV and other preventable diseases still cut lives short: only 60% of fifteen-year-olds are expected to survive to age 60.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6
    ]
   }
  ],
@@ -58,14 +60,15 @@
    "text": "The monarchy stays in full control after the election due by October 2028. Parties stay banned, so every candidate runs as an independent, and parliament stays advisory.",
    "refs": [
     3,
-    7
+    9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays moderate: the World Bank forecasts 3.9% in 2026, 3.8% in 2027 and 3.3% in 2028.",
+   "text": "Growth stays moderate: the World Bank forecasts 3.8% in 2026 and 3.7% in 2027, after 4.8% in 2025, with the conflict in the Middle East and drought as risks.",
    "refs": [
-    4
+    4,
+    5
    ]
   },
   {
@@ -82,7 +85,7 @@
    "text": "Latest date for the general election",
    "refs": [
     3,
-    7
+    9
    ]
   }
  ],
@@ -96,13 +99,13 @@
   "seats": 70
  },
  "partiesNote": {
-  "text": "Political parties are banned, and all candidates run as independents. The parties below work from outside parliament, some in exile or in secret. Counts of the House of Assembly differ: in one account it has 59 elected members, 10 appointed by the king and the attorney general, and 70 members now sit.",
+  "text": "Political parties are banned, and all candidates run as independents. The parties below work from outside parliament, some in exile or in secret. The House of Assembly has 59 elected members, and the king appoints others; 70 members sit now.",
   "refs": [
    1,
    2,
    3,
-   6,
-   8
+   7,
+   14
   ]
  },
  "parties": [
@@ -116,7 +119,7 @@
     "\"Total liberation\" of Eswatini, in its Ulibambe Lingashoni campaign"
    ],
    "refs": [
-    8
+    14
    ]
   },
   {
@@ -131,7 +134,7 @@
     "Condemns Eswatini's relations with Taiwan and aims to open relations with China after taking power"
    ],
    "refs": [
-    6
+    7
    ]
   },
   {
@@ -145,7 +148,7 @@
     "Socio-economic policy for workers, the unemployed and the elderly"
    ],
    "refs": [
-    9
+    15
    ]
   },
   {
@@ -158,7 +161,7 @@
     "Replace the absolute monarchy with a constitutional monarchy"
    ],
    "refs": [
-    10
+    16
    ]
   },
   {
@@ -171,10 +174,62 @@
     "A prime minister as head of government, with the monarch as a traditional figurehead and head of state"
    ],
    "refs": [
-    11
+    17
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Eswatini.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Eswatini's population to peak around 2063 and then fall. Until then the pressing question is work: half of the people are under 25, and 52% of those aged 15 to 24 are unemployed.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Fertility has fallen from 6.6 children per woman in 1980 to 2.6, and the UN expects 2.1 in 2050, about the level that keeps a population stable. The population then grows from 1.27 million now to a peak of 1.54 million in 2063 and falls to 1.34 million in 2100. The median age rises from 23 to 29 by 2050, and the share of people over 65 grows from 4% to 7%, and to 19% in 2100. For the next two decades the share of working-age people rises from 63% to 68%, a chance for growth, but only if the jobs are there.",
+    "refs": [
+     5,
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The ILO counts 18% of workers in 2025 in occupations that generative AI can change, and 2.9% in jobs where most tasks could be automated. This fits an economy where services, led by government, make up half of output and manufacturing, mostly sugar processing and textiles, about a third. Office work in government and in the garment trade is where tasks may change first. The more pressing issue is that 52.2% of the people aged 15 to 24 were unemployed in 2025: where formal jobs are so scarce, whether AI creates new work depends on the same weak private sector that the World Bank describes.",
+    "refs": [
+     5,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was 4.8% in 2025, and the World Bank expects 3.8% in 2026 and 3.7% in 2027. The state is the weak point: the World Bank's 2025 review says that the growth model driven by the public sector is not sustainable. A salary review in late 2025 lifted the wage bill to nearly 34% of public spending, the interest on the debt, now about 44% of GDP, is set to exceed health spending in 2026, and revenue from the Southern African Customs Union is volatile. Poverty is 54% by the $4.20 line.",
+    "refs": [
+     5
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Droughts are the main danger. Severe droughts already leave 25% of the population open to food and water insecurity, and about a fifth of the people are food insecure. Climate change is expected to bring warming and drying, with more frequent and intense droughts and floods, and adaptation focuses on water management. It has a National Climate Change Strategy and Action Plan, solar panels on public buildings and a push for efficient lighting. The Mpakeni Dam is one of the energy and water projects under way. Rain falls mostly in summer, and there is more of it in the west than in the east.",
+    "refs": [
+     1,
+     5,
+     13
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Only 60% of fifteen-year-olds are expected to survive to 60, because of the heavy toll of HIV and other preventable diseases. Children who go to school achieve 4.5 learning-adjusted years of schooling out of 6.4 expected.",
+    "refs": [
+     5
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Eswatini",
@@ -197,6 +252,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Eswatini: overview",
+   "url": "https://www.worldbank.org/en/country/eswatini/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "2026 in Eswatini",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1375704045",
    "date": "2026-09-19"
@@ -207,9 +268,35 @@
    "date": "2026-12-01"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Eswatini",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1304894439",
+   "date": "2025-08-08"
   },
   {
    "title": "People's United Democratic Movement",

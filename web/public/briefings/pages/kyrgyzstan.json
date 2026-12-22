@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy grew very fast in 2024 and 2025, at over 11% a year, and the World Bank expects 6.1% for 2026. Inflation was 8.2% in 2025. Farming, gold and other minerals, and money sent home by workers abroad, mainly in Russia, support the economy. Corruption, low foreign investment and regional instability hold it back. Kyrgyzstan belongs to the Eurasian Economic Union.",
+   "text": "The economy grew by about 11% a year in 2024 and 2025 and by 11.1% in the first seven months of 2026, helped by consumer spending, investment and a building boom. The World Bank now expects 9.6% growth for 2026. Inflation rose from 8.2% in December 2025 to 10.7% in July 2026, after fuel shortages caused by supply disruptions from Russia. Farming, gold and other minerals, and money sent home by workers abroad, mainly in Russia, support the economy. Corruption, low foreign investment and regional instability hold it back. Kyrgyzstan belongs to the Eurasian Economic Union.",
    "refs": [
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -55,9 +56,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank forecasts 6.1% in 2026 and 5.8% in 2027.",
+   "text": "Growth stays strong but slows: the World Bank expects 9.6% in 2026, down from over 11% in 2025, with inflation near 12% on average and fuel prices high. Slower growth in Russia or China could reduce trade and the money that workers send home.",
    "refs": [
-    6
+    6,
+    7
    ]
   },
   {
@@ -75,14 +77,14 @@
    "text": "Presidential election",
    "refs": [
     3,
-    7
+    9
    ]
   },
   {
    "date": "2030",
    "text": "Latest date for the next Supreme Council election",
    "refs": [
-    8
+    10
    ]
   }
  ],
@@ -99,8 +101,8 @@
   "text": "In the November 2025 election 84 of the 90 seats went to independents and 3 to Yntymak. Candidates loyal to Japarov won a dominant majority, and the OSCE said that media pressure limited the voters' choice. The members now sit in groups: the governing coalition led by Mekenchil, and two other groups, Ala-Too and Adilet Kyrgyzstan (renamed Ishenim in March 2026). Four members are ungrouped and three seats are vacant.",
   "refs": [
    2,
-   7,
-   8
+   9,
+   10
   ]
  },
  "parties": [
@@ -115,9 +117,9 @@
     "Bring back the death penalty, which was abolished in 2007"
    ],
    "refs": [
-    7,
-    8,
-    9
+    9,
+    10,
+    19
    ]
   },
   {
@@ -128,8 +130,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    8,
-    10
+    10,
+    20
    ]
   },
   {
@@ -140,8 +142,8 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    8,
-    11
+    10,
+    21
    ]
   },
   {
@@ -152,8 +154,8 @@
    "seats": 3,
    "aims": [],
    "refs": [
-    8,
-    12
+    10,
+    22
    ]
   },
   {
@@ -164,7 +166,7 @@
    "seats": 15,
    "aims": [],
    "refs": [
-    8
+    10
    ]
   },
   {
@@ -175,10 +177,57 @@
    "seats": 14,
    "aims": [],
    "refs": [
-    8
+    10
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Kyrgyzstan.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Kyrgyzstan will stay young, with about 9.6 million people in 2050, but its power comes almost all from rivers fed by shrinking glaciers. Whether it can give a growing workforce jobs and winter electricity depends on new dams and on work outside farming.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to grow from 7.4 million in 2026 to 9.6 million in 2050 and 11.7 million in 2100. The fertility rate is 2.7 children per woman and should fall to 2.2 by 2050. Families differ: Kyrgyz, Uzbek and Tajik women have about 3 children, Russian women 1.7. The median age rises from 25 to 30 by 2050, and the share of people aged 15 to 64 grows from 62% to 65%. So the number of young people who look for work keeps growing for 25 years, in a country where 58% of people still live in villages and only 44% of women are in the labour force.",
+    "refs": [
+     7,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The ILO counts 24% of workers in occupations that AI can change, close to the world's 25%, but only 0.7% in jobs where most tasks can be automated. More than 40% of the labour force works in farming, so the first effect is more likely to be advice for farmers and help in schools than lost jobs. The World Bank notes that missing electricity, internet and skills can widen the gap with richer countries.",
+    "refs": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy grew by 10.2% a year on average from 2022 to 2025, and poverty fell from 12.5% in 2024 to 11.0% in 2025. The National Development Plan of 2025 aims at upper-middle-income status by 2030, with a focus on connectivity, farming, renewable energy and green tourism. The World Bank warns that the economy is small, open and exposed to price changes, and that slower growth in Russia or China could reduce trade and the money that workers send home. Its main challenge is private-sector jobs for women and young people.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Kyrgyzstan is the third most exposed country to climate change among those of Eastern Europe and Central Asia. Average temperature has risen from 4.8 to 6 degrees in 20 years, its glaciers have shrunk, and the World Bank estimated in 2013 that it would likely be 2 degrees warmer by 2060. This matters most for power: hydropower gave 92% of electricity in 2019, and river flow is expected to fall from 2030, so winter peaks will be harder to meet. The government plans 4.6 GW of new hydropower, and net zero emissions in 2050 is a goal. Summer rain is expected to fall, which also affects crops and pasture; farming employs over 40% of workers.",
+    "refs": [
+     17,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Kyrgyzstan",
@@ -211,6 +260,17 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Kyrgyzstan: overview",
+   "url": "https://www.worldbank.org/en/country/kyrgyzrepublic/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -219,6 +279,48 @@
    "title": "Supreme Council (Kyrgyzstan)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747512",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391664412",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381048146",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "Energy in Kyrgyzstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364243529",
+   "date": "2026-07-15"
   },
   {
    "title": "Mekenchil",

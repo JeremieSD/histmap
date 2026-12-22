@@ -30,7 +30,7 @@
   },
   {
    "title": "Economy",
-   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs 26.6% of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment was 9% in 2025.",
+   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs more than a quarter of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment was 9% in 2025.",
    "refs": [
     2,
     6,
@@ -75,7 +75,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     4,
-    8
+    13
    ]
   }
  ],
@@ -93,7 +93,7 @@
   "refs": [
    4,
    5,
-   9
+   21
   ]
  },
  "parties": [
@@ -110,7 +110,7 @@
    ],
    "refs": [
     4,
-    10
+    22
    ]
   },
   {
@@ -125,7 +125,7 @@
    ],
    "refs": [
     4,
-    11
+    23
    ]
   },
   {
@@ -141,7 +141,7 @@
    ],
    "refs": [
     4,
-    12
+    24
    ]
   },
   {
@@ -156,7 +156,7 @@
    ],
    "refs": [
     4,
-    13
+    25
    ]
   },
   {
@@ -172,7 +172,7 @@
    "refs": [
     4,
     5,
-    14
+    26
    ]
   },
   {
@@ -187,7 +187,7 @@
    ],
    "refs": [
     4,
-    9
+    21
    ]
   },
   {
@@ -202,7 +202,7 @@
    ],
    "refs": [
     4,
-    15
+    27
    ]
   },
   {
@@ -217,7 +217,7 @@
    ],
    "refs": [
     4,
-    16
+    28
    ]
   },
   {
@@ -233,10 +233,88 @@
    ],
    "refs": [
     4,
-    17
+    29
    ]
   }
  ],
+ "armed": {
+  "text": "The one separate armed conflict is in Western Sahara, where Morocco holds 75 to 80% of the land and the Polisario Front runs the self-declared Sahrawi Arab Democratic Republic. A 1991 ceasefire broke down in November 2020 after Morocco entered a UN-monitored buffer strip at Guerguerat. Morocco has used drones against Polisario areas since. The fighting is limited: 54 deaths were counted in 2025 and 13 in 2026 so far. Morocco offers to negotiate autonomy and will not put independence on a ballot. In the north, a party founded in 2023, the Riffian National Party, campaigns for a Republic of the Rif.",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "groups": [
+   {
+    "name": "Polisario Front",
+    "short": "Polisario",
+    "stance": "fights",
+    "kind": "Sahrawi independence movement, rules the SADR",
+    "area": "The part of Western Sahara that Morocco does not hold",
+    "strength": null,
+    "aims": [
+     "Independence for Western Sahara",
+     "A referendum on independence, as promised in 1991; it accepts autonomy as another option on the ballot"
+    ],
+    "now": "Declared the 1991 ceasefire void in November 2020 and has attacked Morocco since, and says it keeps the right to resume armed struggle. Moroccan drone strikes in its areas had killed at least 120 people by 2024. Its campaigns are otherwise mostly unarmed.",
+    "refs": [
+     9,
+     10,
+     12
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Morocco's population is expected to peak around 2058 and then shrink, and it will grow old fast. Whether jobs for women and for people outside the coastal cities appear, and whether the water holds, matters more than the number of people.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Moroccan women have 2.2 children on average now, and the UN expects 1.9 by 2050 and 1.7 by 2100. So the population grows from 38.8 million to a peak of 43.7 million around 2058, and then falls to 37.9 million in 2100. The median age rises from 30 to 37 by 2050 and 48 by 2100, and people aged 65 or more go from 9% to 16% in 2050 and 30% in 2100. The change comes while the economy has not created jobs fast enough for a growing working-age population: only 42% of people take part in the labour force, and 19% of women. Fewer young entrants later will ease the pressure for jobs, but the pensions and health costs of an older country will rise.",
+    "refs": [
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 12% of people aged 15 to 64 used a generative AI tool in early 2026, well below the world level of 18.8%. The state backs research more than it regulates: the Al-Khwarizmi Program funds 45 projects at 15 universities on health, farming and education, a national roadmap for an AI ecosystem exists, and a 386 MW data centre and AI hub is planned at Tetouan for AI training and startups. Parties in parliament have proposed a national agency for AI. Agriculture still employs almost 30% of workers in one of the most water-stressed countries in the world, so the first gains may come through advice to farmers.",
+    "refs": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Morocco is a growing exporter of cars and aircraft parts and a tourism destination, and growth was 4.9% in 2025, helped by public investment for the 2030 World Cup. The World Bank sees the main weakness in jobs: a small number of large firms dominate markets, there are few fast-growing mid-sized firms, and the coastal cities pull ahead of the rural interior. About 280,000 jobs were created between the first and second quarters of 2026. Public debt is about 67% of GDP and the deficit 3.5%. The 2021 New Development Model and a social protection reform, which aims at universal cover within five years, are the state's main long-term plans.",
+    "refs": [
+     6,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Morocco warmed by 1.7 degrees between 1971 and 2017, and a heat wave in spring 2023 broke seasonal averages by 5 to 13 degrees and caused water shortages in dams. Farming and fishing are a main source of work, and 60% of people live on the coast, where sea level rise and erosion of up to a metre a year on the north coast threaten tourism and industry. The state aims to cut emissions by 18.3% by 2030 (45.5% with outside support) and to raise renewables from 45.3% of capacity in 2024 to 52% in 2030. Coal still gave about 60% of power in 2024 and renewables 27%.",
+    "refs": [
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The Western Sahara conflict will stay open: the territory is disputed, the ceasefire is dead, and Morocco has used drones. Spain rejected Morocco's claims to Ceuta and Melilla in 2026, after about 50,000 people moved toward Ceuta in a mass crossing.",
+    "refs": [
+     2,
+     9,
+     10
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Morocco",
@@ -274,9 +352,71 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Western Sahara conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392241274",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Western Saharan clashes (2020–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391664874",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Polisario Front",
+   "url": "https://en.wikipedia.org/wiki/Polisario_Front",
+   "date": "2026-12-07",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Morocco: overview",
+   "url": "https://www.worldbank.org/en/country/morocco/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Morocco",
+   "url": "https://oecd.ai/en/dashboards/national/morocco",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370936700",
+   "date": "2026-08-23"
+  },
+  {
+   "title": "Renewable energy in Morocco",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388693561",
+   "date": "2026-11-29"
   },
   {
    "title": "National Rally of Independents",

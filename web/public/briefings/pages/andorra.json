@@ -48,7 +48,7 @@
    "text": "A parliamentary election takes place by 5 June 2027. Espot cannot run again, so the governing parties need a new candidate for head of government.",
    "refs": [
     3,
-    7
+    8
    ]
   },
   {
@@ -56,9 +56,9 @@
    "text": "The future link with the European Union is undecided. Concord criticises the association agreement and wants a new approach for micro-states, Andorra Forward is eurosceptic, and Action for Andorra is pro-European. The result of the 2027 election will shape the course.",
    "refs": [
     3,
-    8,
     9,
-    10
+    10,
+    11
    ]
   }
  ],
@@ -81,10 +81,10 @@
   "seats": 28
  },
  "partiesNote": {
-  "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest list of the General Council, where one independent member sits in the government group. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
+  "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest count of the General Council, where one independent member sits in the government group. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
   "refs": [
-   11,
-   12
+   16,
+   17
   ]
  },
  "parties": [
@@ -102,9 +102,9 @@
    "refs": [
     1,
     5,
-    11,
-    12,
-    13
+    16,
+    17,
+    18
    ]
   },
   {
@@ -115,8 +115,8 @@
    "seats": 3,
    "aims": [],
    "refs": [
-    11,
-    14
+    16,
+    19
    ]
   },
   {
@@ -126,13 +126,16 @@
    "position": "Progressive, environmentalist",
    "seats": 5,
    "aims": [
-    "Curb foreign investment in real estate and bring housing prices under control",
-    "A new approach to the European single market for micro-states, instead of the present association agreement",
-    "Preserve natural heritage"
+    "Suspend foreign investment in real estate for 18 months, then set a strict quota system (2023 programme)",
+    "Raise the property transfer tax on homes that are not the buyer's first residence (2023 programme)",
+    "Create by law a national nature park covering 50% of the territory, linked by ecological corridors (2023 programme)",
+    "A new approach to the European single market for micro-states, instead of the present association agreement"
    ],
    "refs": [
-    9,
-    11
+    10,
+    16,
+    20,
+    21
    ]
   },
   {
@@ -147,9 +150,9 @@
     "Create a register of rental contracts and support a tenants' union"
    ],
    "refs": [
-    11,
-    15,
-    16
+    16,
+    22,
+    23
    ]
   },
   {
@@ -164,9 +167,9 @@
     "Curb shell companies of foreign investors and put empty flats on the rental market for 10 years at a government-set price (2023 programme)"
    ],
    "refs": [
-    8,
-    11,
-    17
+    9,
+    16,
+    24
    ]
   },
   {
@@ -178,10 +181,54 @@
    "aims": [],
    "refs": [
     2,
-    10
+    11
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Andorra.",
+  "refs": [
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Andorra's population is expected to peak around 2035 and then shrink, and the share of people aged 65 or more is expected to more than double by 2050. The country depends on foreign workers and on snow for tourism, and both are uncertain.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Andorra grew from 5,000 people in 1900 to about 84,000 now (UN estimate for 2026; the national count for 2025 is 82,900). Most of the growth came from young workers who arrived for jobs in tourism, hotels and services, with recent waves from Colombia and Peru. The UN expects the number to peak at 86,200 in 2035, fall to 82,200 in 2050 and reach 47,200 in 2100. A woman has 1.1 children on average, and the UN expects only 1.2 by 2050, so growth depends on migration. The share of people aged 65 or more goes from 17% to 37% by 2050, and the working-age share from 71% to 54%. Fewer workers will have to pay for many more pensioners, unless migrants keep coming.",
+    "refs": [
+     1,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The International Labour Organization (ILO) finds that office work is the most exposed to generative AI, and that in high-income countries about 34% of workers are in jobs it can change, mostly by changing tasks, not by removing the job. In Andorra the most exposed work is probably in banking and insurance, which make up about 19% of the economy. Tourism, the mainstay of the economy, relies on hands-on work in hotels, shops and ski resorts, where such tools matter less.",
+    "refs": [
+     1,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Andorra is a mountain state, and warming there has been strong. Between 1950 and 2015 the annual mean temperature rose, most in summer. More warming is expected to reduce snowfall and shorten the ski season, which puts winter tourism at risk. More artificial snow would raise the pressure on water resources. Because tourism is the mainstay of the economy, this affects jobs and the reason why many foreign workers come.",
+    "refs": [
+     1
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Between 55% and two-thirds of the residents, depending on the count, do not hold Andorran nationality. By national group, Spaniards are the largest (34%), followed by Andorrans (32%), Portuguese (10%) and French (6%). Residents without Andorran nationality cannot vote in communal elections, cannot be head of government and cannot own more than a third of the capital of a private company. Because the population relies on new arrivals to keep its size, the share of residents without these rights will probably stay large. Catalan is the only official language. A language law of 2024 calls it a fundamental element of the national identity and requires the media to use it. Most residents also speak the language of their home country.",
+    "refs": [
+     1,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Andorra",
@@ -214,6 +261,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -232,6 +284,28 @@
    "title": "Action for Andorra",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Demographics of Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378515879",
+   "date": "2026-10-04"
   },
   {
    "title": "General Council (Andorra)",
@@ -253,6 +327,18 @@
    "title": "Committed Citizens",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389033006",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Programa electoral (annex) – Concòrdia, 2023 general election",
+   "url": "https://concordia.ad/wp-content/uploads/2023/03/Programa-electoral-Annex-DL.pdf",
+   "date": "2023-03-19",
+   "publisher": "Concòrdia"
+  },
+  {
+   "title": "Professió de fe – Concòrdia, Andorra la Vella list, 2023",
+   "url": "https://concordia.ad/wp-content/uploads/2023/03/Professio-de-fe-Andorra-la-Vella.pdf",
+   "date": "2023-03-10",
+   "publisher": "Concòrdia"
   },
   {
    "title": "Social Democratic Party (Andorra)",

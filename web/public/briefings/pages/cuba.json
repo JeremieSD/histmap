@@ -55,8 +55,8 @@
    "text": "The next National Assembly election is due by March 2028, with one candidate per seat. The Assembly then chooses the president.",
    "refs": [
     3,
-    5,
-    6
+    8,
+    9
    ]
   },
   {
@@ -79,7 +79,7 @@
    "date": "2028-03",
    "text": "Latest date for the National Assembly election",
    "refs": [
-    5
+    8
    ]
   }
  ],
@@ -97,9 +97,9 @@
   "refs": [
    1,
    4,
-   7,
-   8,
-   9
+   17,
+   18,
+   19
   ]
  },
  "parties": [
@@ -132,10 +132,59 @@
     "National reconciliation through dialogue among Cubans"
    ],
    "refs": [
-    8
+    18
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Cuba, and gun crime is described as virtually nonexistent. The government does not publish official crime statistics, and it keeps a strong police presence and strict surveillance of citizens. On the Isla de la Juventud, a movement proposes independence or more autonomy.",
+  "refs": [
+   5,
+   6,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Cuba is already losing people: the UN expects the population to fall from 10.9 million to 9.4 million in 2050 and to about half of today's number in 2100. Old people will be a rising share, and whether the economy and power grid recover decides how well they are supported.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Cuba's population has been falling since 2006, because few children are born (about 1.5 per woman) and many people leave. The national statistics office counted 9.4 million people in 2025, well below the UN estimate of 10.9 million for 2026; the two counts differ in method. The UN expects 9.4 million in 2050 and 5.6 million in 2100. The median age rises from 42 to 50 in 2050, and the share of people over 65 from 18% to 30%. The share of working age falls from 68% to 58%. Cuba will have to support a large old population with a shrinking number of workers.",
+    "refs": [
+     1,
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026 only about 7% of Cubans aged 15 to 64 used a generative AI tool, against 18.8% in the world (a Microsoft estimate). The state adopted a Strategy for the Development of Artificial Intelligence in 2024, led by the Ministry of Communications, with priorities in ethics, skills, public administration and science. The World Bank says that missing reliable electricity, internet, data and skills can make AI widen the gap between countries. Cuba had island-wide blackouts in July, August and September 2026, so the grid is the first limit.",
+    "refs": [
+     2,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Cuba has been heavily in debt since the 1970s and 1980s and has defaulted on a large part of its sovereign debt since the 2010s, while creditors such as China (2011) and Russia (2014) forgave large sums. In 2026 the economy took a new blow: a US oil blockade from January led to exhausted fuel stocks and blackouts. In June the party approved reforms with more private business, more autonomy for state firms and efforts to attract foreign investment. Whether these reforms can work depends on whether fuel and power return.",
+    "refs": [
+     2,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Hurricanes are the main climate danger. The Caribbean is expected to see stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100. A warming of 2 °C above pre-industrial levels would make extreme hurricane rainfall about three times as likely in Cuba. During Hurricane Irma the rain reached 10.8 inches an hour. Cuba is also hit by fuel supply problems: the country relies on imported oil, and the 2026 blackouts show how little room the grid has when a storm adds to the crisis.",
+    "refs": [
+     2,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Cuba",
@@ -158,6 +207,21 @@
    "date": "2026-12-18"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Crime in Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386978227",
+   "date": "2026-11-21"
+  },
+  {
    "title": "Next Cuban parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1381507246",
    "date": "2026-10-23"
@@ -166,6 +230,42 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392031023",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Cuba",
+   "url": "https://oecd.ai/en/dashboards/national/cuba",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Economy of Cuba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515589",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "National Assembly of People's Power",

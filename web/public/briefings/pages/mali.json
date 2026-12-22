@@ -30,9 +30,10 @@
   },
   {
    "title": "Security",
-   "text": "The jihadist group JNIM attacks mines, villages and army posts. On 25 April 2026 JNIM and the Azawad Liberation Front carried out coordinated attacks across the country and killed the defence minister, Sadio Camara, and Goïta took the post himself on 4 May. JNIM blocks fuel supplies, and the government began nationwide fuel rationing in January. More than 50 soldiers and Russian Africa Corps personnel died in an ambush in the Gao region in July. Human Rights Watch attributes an airstrike that killed civilians in Mopti Region to the Russian Africa Corps.",
+   "text": "The jihadist group JNIM attacks mines, villages and army posts. On 25 April 2026 JNIM and the Azawad Liberation Front carried out coordinated attacks across the country and killed the defence minister, Sadio Camara, and Goïta took the post himself on 4 May. JNIM has blocked fuel supplies since September 2025. The blockade eased in early 2026 and JNIM declared a full blockade of Bamako on 28 April, while the government began nationwide fuel rationing in January. More than 50 soldiers and Russian Africa Corps personnel died in an ambush in the Gao region in July. Human Rights Watch attributes an airstrike that killed civilians in Mopti Region to the Russian Africa Corps.",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
@@ -58,7 +59,7 @@
    "refs": [
     1,
     4,
-    6
+    19
    ]
   },
   {
@@ -70,10 +71,11 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 5%: the World Bank forecasts 5% in 2026 and 5.2% in 2027. Gold made up 80% of exports in 2024.",
+   "text": "Growth stays near 5%: the World Bank forecasts 5.0% in 2026, up from 4.1% in 2025, and an average of 5.3% a year in 2027–2028.",
    "refs": [
     1,
-    7
+    20,
+    21
    ]
   },
   {
@@ -98,6 +100,130 @@
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "Mali has been at war since a Tuareg rebellion in the north in 2012. Jihadists of two rival networks, al-Qaeda and the Islamic State, and Tuareg separatists now fight the army and its Russian partners. In April 2026 the al-Qaeda branch and the separatists attacked together, in the largest offensive since 2012. The Uppsala Conflict Data Program counts 2,152 deaths in armed conflict in Mali in 2025 and 1,453 in the first nine months of 2026 (provisional).",
+  "refs": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Jama'at Nusrat al-Islam wal-Muslimin",
+    "short": "JNIM",
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch in the Sahel",
+    "area": "Parts of northern, central and southern Mali; also Burkina Faso, Niger, Benin and Togo",
+    "strength": "About 10,000 fighters (2026 estimate)",
+    "aims": [
+     "Replace the state's authority with rule under a strict reading of Islamic law, which it enforces and taxes already where it controls ground"
+    ],
+    "now": "Has blocked fuel deliveries to the cities of the south since September 2025, with an easing in early 2026, and declared a full blockade of the capital, Bamako, on 28 April 2026.",
+    "refs": [
+     6,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "name": "Azawad Liberation Front",
+    "short": "FLA",
+    "stance": "fights",
+    "kind": "Tuareg-led separatists",
+    "area": "Large parts of the north, which it calls Azawad",
+    "strength": "About 4,000 fighters (2025)",
+    "aims": [
+     "Independence or autonomy for Azawad"
+    ],
+    "now": "Took the northern city of Kidal in April 2026 in joint attacks with JNIM, and withdrew from it in early October, when the army took it back.",
+    "refs": [
+     8,
+     10,
+     11,
+     14
+    ]
+   },
+   {
+    "name": "Islamic State – Sahel Province",
+    "short": "ISSP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Mali: several villages in the Gao region; also Niger and Burkina Faso",
+    "strength": "2,000 to 3,000 fighters (2025)",
+    "aims": [
+     "Rule under strict Sharia governance, in competition with JNIM for land"
+    ],
+    "now": "Rival of JNIM. During the offensive of April 2026 it took the town of Labbezanga, but its attack on Ménaka failed.",
+    "refs": [
+     8,
+     11,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "Movement for the Salvation of Azawad",
+    "short": "MSA",
+    "stance": "allied",
+    "kind": "Tuareg militia",
+    "area": "Northern Mali (Azawad)",
+    "strength": "About 3,000 fighters",
+    "aims": [
+     "Self-determination for Azawad"
+    ],
+    "now": "Fights beside the army, which it has done since 2019, but still calls for self-determination of Azawad.",
+    "refs": [
+     7,
+     18
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Mali will be three times as large and still young at the end of the century, if the UN is right. Whether the state can give this many people schools, power and work depends first on the war.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Mali has 5.3 children on average, and half of the people are younger than 16. The UN expects the rate to fall slowly, to 3.4 in 2050 and 2.1 in 2100, so the population grows from about 26 million now to 46 million in 2050 and 79 million in 2100. The 2022 census counted 22.4 million, and the UN figure projects growth since then. The share of people of working age rises from 52% to 60% by 2050. That can help the economy, but about 235,000 young people already enter the workforce each year, and poverty reduction and job creation remain pressing. About 3 million Malians are believed to live abroad, mostly in Ivory Coast and France.",
+    "refs": [
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI will change few jobs in Mali directly: about 11% of workers had an occupation that it can affect in 2022, and fewer than 1% one in which most tasks can be automated. Most people farm, fish or herd. About 10% of adults used a generative AI tool in early 2026, about half of the world average. The World Bank sees the gain for such countries in advice for farmers, medical diagnosis and teaching. Weak infrastructure holds this back: only about 40% of people have electricity, and 20% in rural areas, and attacks in 2026 plunged the state into a water and power crisis.",
+    "refs": [
+     1,
+     8,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Mali is a low-income economy with little diversification. Exports are mostly gold, and lithium is becoming a major export. The World Bank projects growth of 5.0% in 2026 and about 5.3% a year in 2027–2028, supported by mining and services, but warns that insecurity and climate shocks could slow it. Extreme poverty is expected to stay at about 35% in 2026. Three states, Mali, Burkina Faso and Niger, formed the Alliance of Sahel States, and in December 2025 they launched a joint investment bank and a 5,000-strong joint force.",
+    "refs": [
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Mali adds very little to the emissions that warm the planet, but is among the countries that suffer most from the change. Droughts and floods become more frequent and stronger, and drought has lasted for decades. About 4,000 square kilometres of tree cover are lost each year to fuel and timber, which speeds up desertification. Herder-farmer conflicts in the Sahel have been made worse by climate change, land degradation and population growth. Two thirds of electricity came from diesel generators in 2023, and solar made up only 2.7% of capacity, so the fuel blockade by JNIM hits the power system directly.",
+    "refs": [
+     1,
+     6,
+     27,
+     28
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Mali",
@@ -125,6 +251,73 @@
    "date": "2026-07-27"
   },
   {
+   "title": "Mali fuel blockade",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370627497",
+   "date": "2026-08-22"
+  },
+  {
+   "title": "Mali War",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392108525",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "2026 Mali offensives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392240546",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "War in the Sahel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391352327",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389677960",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+   "date": "2026-12-05",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Azawad Liberation Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389207969",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383781371",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province",
+   "date": "2026-11-04",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Movement for the Salvation of Azawad",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384654159",
+   "date": "2026-11-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -133,6 +326,48 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Mali: overview",
+   "url": "https://www.worldbank.org/en/country/mali/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Mali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391233165",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Environmental issues in Mali",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1234433553",
+   "date": "2024-07-14"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
   }
  ]
 }

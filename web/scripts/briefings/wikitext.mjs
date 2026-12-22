@@ -145,3 +145,6 @@ export function links(wikitext) {
     .filter((t) => t && !/^(file|image|category|wikt|template|:)/i.test(t));
   return [...new Set(out)];
 }
+
+/** The first `n` characters, to the end of a word. */
+export const cut = (text, n) => (text.length <= n ? text : `${text.slice(0, n).replace(/\s+\S*$/, '')} […]`);

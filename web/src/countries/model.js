@@ -10,6 +10,17 @@ export const ROLES = {
   outside: 'Outside parliament',
 };
 
+/** What an armed group does towards the state now, in the order of the page. */
+export const STANCES = {
+  fights: 'Fighting the state',
+  truce: 'In a truce or in talks',
+  allied: 'On the side of the state',
+  other: 'Other armed groups',
+};
+
+/** The parts of the long term, in the order of the page. */
+export const TOPICS = ['Population', 'AI and work', 'Economy', 'Climate and energy', 'Society', 'Power and security'];
+
 export const LIKELIHOOD = { likely: 'Likely', possible: 'Possible', open: 'Open question' };
 
 /** A page older than this says so. */
@@ -68,6 +79,18 @@ export function chamberSegments(page) {
       { role: 'opposition', seats: seats.opposition },
     ].filter((s) => s.seats > 0),
   };
+}
+
+/** The points of a line in a box of w x h: x by the year, y from `low` (bottom) to `high` (top). */
+export function linePoints(years, values, { w, h, low, high }) {
+  const [from, to] = [years[0], years.at(-1)];
+  return years.map((year, i) => [((year - from) / (to - from)) * w, h - ((values[i] - low) / (high - low)) * h]);
+}
+
+/** The end of an axis from 0: the next of 1, 1.5, 2, 3, 4, 5, 6, 8, 10 (times a power of ten) that holds the value. */
+export function axisEnd(value) {
+  const unit = 10 ** Math.floor(Math.log10(value));
+  return [1, 1.5, 2, 3, 4, 5, 6, 8, 10].find((n) => n * unit >= value - 1e-9) * unit;
 }
 
 /** Plain lower-case letters: "São Tomé" -> "sao tome". */

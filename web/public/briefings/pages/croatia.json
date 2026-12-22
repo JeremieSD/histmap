@@ -65,9 +65,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows: the OECD forecasts 2.2% in 2026, 2.3% in 2027 and 2.4% in 2028, after 3.5% in 2025.",
+   "text": "Growth slows after 3.5% in 2025: the OECD forecasts 2.2% in 2026, 2.3% in 2027 and 2.4% in 2028, and the World Bank sees about 2.1% in 2027 and 2028.",
    "refs": [
-    8
+    8,
+    10
    ]
   },
   {
@@ -87,14 +88,14 @@
    "refs": [
     2,
     4,
-    9
+    11
    ]
   },
   {
    "date": "2030-01",
    "text": "Next presidential election",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -108,11 +109,11 @@
   "seats": 151
  },
  "partiesNote": {
-  "text": "Lists differ on the Homeland Movement: one table shows it governing with the HDZ, while the latest list of the parliament shows its 8 seats in the opposition. The HDZ relies on the support of several small groups and independents.",
+  "text": "Counts differ on the Homeland Movement: some show it governing with the HDZ, while the latest seat count of the parliament puts its 8 seats in the opposition. The HDZ relies on the support of several small groups and independents.",
   "refs": [
    2,
    3,
-   9
+   11
   ]
  },
  "parties": [
@@ -129,8 +130,8 @@
    ],
    "refs": [
     2,
-    10,
-    11
+    20,
+    21
    ]
   },
   {
@@ -142,7 +143,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    22
    ]
   },
   {
@@ -160,8 +161,8 @@
    "refs": [
     2,
     4,
-    13,
-    14
+    23,
+    24
    ]
   },
   {
@@ -178,7 +179,7 @@
    ],
    "refs": [
     2,
-    15
+    25
    ]
   },
   {
@@ -195,7 +196,7 @@
    ],
    "refs": [
     2,
-    16
+    26
    ]
   },
   {
@@ -207,7 +208,7 @@
    "aims": [],
    "refs": [
     2,
-    17
+    27
    ]
   },
   {
@@ -223,7 +224,7 @@
    ],
    "refs": [
     2,
-    18
+    28
    ]
   },
   {
@@ -239,7 +240,7 @@
    ],
    "refs": [
     2,
-    19
+    29
    ]
   },
   {
@@ -255,6 +256,53 @@
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place on Croatian territory.",
+  "refs": [
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Croatia will have about a sixth fewer people by 2050 and almost a third of them will be 65 or older. Immigration and EU money now fill the gap, so the open question is what happens as EU funds decline and workers stay scarce.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Croatia reached 4.7 million people in 1991. Deaths have outnumbered births since then, and emigration added to the fall, so the population went below 4 million in 2018. Emigration peaked in 2022, and the number has risen again since 2023, because immigration is larger than the natural decline. The UN expects 3.82 million for 2026, 3.23 million in 2050 and 2.14 million in 2100, with 1.5 children per woman. People aged 65 or more go from 24% to 31% by 2050, and the working-age share from 62% to 57%, so fewer workers will support more pensioners. The country will probably need foreign workers to keep its labour force.",
+    "refs": [
+     10,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI use by people is above the world level: 26% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. But only 9% of companies apply AI, so firms use it much less than people do. About 31% of workers are in occupations that it can change (2024). The International Labour Organization (ILO) says office work is the most exposed. The state is preparing a national plan for AI. A curriculum on AI for primary and secondary schools was due to start in the 2024/25 school year, and a national centre supports research and training in chips. The World Bank says Croatia aims to raise the uptake of AI in the private sector.",
+    "refs": [
+     10,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth rests on domestic demand, tourism and EU funds, and the World Bank says this model has limits in a country of Croatia's size. Growth is expected to slow to about 2.1 to 2.2% a year from 2026 to 2028, and EU funds are expected to decline. The government has adopted an industrial strategy and raised spending on research to move toward growth that comes from productivity. Labour shortages and competitiveness could weigh on the outlook. Tourism makes the economy exposed: the pandemic of 2020 caused the deepest recession in Croatia's history.",
+    "refs": [
+     10
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Croatia aims to cut emissions by 45% by 2030 and to phase out coal by 2033, under a 2030 energy and climate plan. Most of its electricity comes from hydropower and thermal plants, and the country has the most water per person in the EU. It imports 54% of its energy, including most of its gas and oil. To reduce the dependence, it has built up LNG capacity, geothermal networks and solar and wind power, and it runs the Krško nuclear plant together with Slovenia. Hydropower makes the system depend on rain and rivers.",
+    "refs": [
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Croatia",
@@ -297,9 +345,60 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Croatia: overview",
+   "url": "https://www.worldbank.org/en/country/croatia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392050424",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Croatia",
+   "url": "https://oecd.ai/en/dashboards/national/croatia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Internet in Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373334388",
+   "date": "2026-09-05"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
+  },
+  {
+   "title": "Energy in Croatia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383899118",
+   "date": "2026-11-05"
   },
   {
    "title": "Croatian Democratic Union",

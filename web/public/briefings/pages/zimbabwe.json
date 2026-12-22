@@ -29,12 +29,13 @@
   },
   {
    "title": "Economy",
-   "text": "Zimbabwe has faced a long crisis with high inflation and an unstable currency, and it plans to phase out the US dollar by 2030. In 2025 over a third of the people lacked enough food. Gold and other minerals and farm goods drive exports. In February 2026 the government stopped the export of raw minerals and lithium concentrate. A nationwide blackout followed a technical fault on the grid in July. The World Bank expects growth to slow after 8.3% in 2025.",
+   "text": "Zimbabwe has faced a long crisis with high inflation and an unstable currency. Inflation in the local currency fell to 2.9% in August 2026, the lowest rate in more than three decades. The government has been working to phase out the US dollar by 2030. In 2025 over a third of the people lacked enough food. Gold and other minerals and farm goods drive exports. In February 2026 the government stopped the export of raw minerals and lithium concentrate. A nationwide blackout followed a technical fault on the grid in July. The World Bank expects growth to slow after 8.3% in 2025.",
    "refs": [
     1,
     3,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -93,9 +94,9 @@
   "text": "Reports of the opposition's seats differ slightly (85 or 86 for the CCC); one seat is vacant. Observers said the 2023 election was not free and fair. ZANU–PF has won every election since independence.",
   "refs": [
    2,
-   7,
-   8,
-   9
+   11,
+   16,
+   17
   ]
  },
  "parties": [
@@ -111,7 +112,7 @@
    ],
    "refs": [
     3,
-    10
+    18
    ]
   },
   {
@@ -126,11 +127,62 @@
    ],
    "refs": [
     2,
-    9,
-    11
+    17,
+    19
    ]
   }
  ],
+ "armed": {
+  "text": "Zimbabwe is not at war inside its borders. In Matabeleland, home of the Matabele people, some movements want a separate state called Mthwakazi. Two parties back the idea, and a group called the Mthwakazi Liberation Front is described as militant. In Manicaland Province, some Shona people ask for autonomy.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Zimbabwe will have about 26 million people in 2050, still young, in a country whose power and water are already short. Whether the recovery since 2025 holds, and whether mining and farming add jobs, decides how those people live.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Zimbabwe has 3.6 children on average now, far fewer than the 7.2 of 1960. The UN expects 2.7 in 2050 and 2.0 in 2100. The population grows from 17.3 million now to 25.9 million in 2050 and 37 million in 2100. The median age is 18 and rises to 24 by 2050. The share of people aged 15 to 64 rises from 57% to 63% by 2050. This is a country with a well-educated workforce, with one adult in 11 holding a degree, so the main question is whether the economy has work at that level, or whether the young leave.",
+    "refs": [
+     7,
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, half of the world average of 18.8%. Zimbabwe published its National Artificial Intelligence Strategy for 2026 to 2030 under the Ministry of Information Communication Technology. It names talent, infrastructure and \"computational sovereignty\", meaning control of its own computing, as pillars. The country has a base for this in its education, where one adult in 11 holds a degree. But a lack of researchers and a power system that cannot meet demand hold it back: the grid gave out in a nationwide blackout in July 2026, and one in five people has no electricity.",
+    "refs": [
+     1,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "After two decades of instability, growth rose from 1.7% in 2024 to 8.3% in 2025, led by farming and high mining prices, and inflation fell to 2.9% in August 2026. The World Bank calls the recovery delicate, and says public debt is unsustainable. The government aims for upper-middle-income status by 2030 under its National Development Vision 2030. Poverty stays tied to low-productivity farming and to drought. The effect of the suspension of raw mineral and lithium concentrate exports in February 2026 is not yet clear.",
+    "refs": [
+     1,
+     7,
+     11
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Water is the main danger. The World Bank expects climate change to cut water available per person by 38% by 2050, and simulations show river runoff down by 50% by 2075, most of all in the Runde and Mzingwane catchments in the south. Droughts already recur, and the country relies mostly on surface water. The power supply is weak as well: one hydropower plant and four coal plants give 2,240 megawatts, which is too little for demand, only 79.9% of people have electricity, and firewood use drives deforestation. Zimbabwe's own emissions are very small.",
+    "refs": [
+     11,
+     14,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Zimbabwe",
@@ -163,9 +215,50 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Zimbabwe: overview",
+   "url": "https://www.worldbank.org/en/country/zimbabwe/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Zimbabwe",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391440342",
    "date": "2026-12-14"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Zimbabwe",
+   "url": "https://oecd.ai/en/dashboards/national/zimbabwe",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361846788",
+   "date": "2026-06-30"
+  },
+  {
+   "title": "Climate change in Zimbabwe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392816175",
+   "date": "2026-12-22"
   },
   {
    "title": "2023 Zimbabwean general election",

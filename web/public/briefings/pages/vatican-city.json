@@ -29,7 +29,7 @@
   },
   {
    "title": "Economy",
-   "text": "The small state lives on income from stamps, coins, medals and souvenirs, museum fees and publication sales. It uses the euro under an agreement with the EU. Italy gives it subsidies, such as free water and tax exemptions. The Vatican Bank, the IOR, runs worldwide financial business. A financial case against Cardinal Giovanni Angelo Becciu was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June.",
+   "text": "The small state lives on income from stamps, coins, medals and souvenirs, museum fees and publication sales. It uses the euro under an agreement with the EU. Italy gives it subsidies, such as free water and tax exemptions. The Vatican Bank, the IOR, runs worldwide financial business. A financial case against Cardinal Giovanni Angelo Becciu was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June 2026.",
    "refs": [
     1,
     2,
@@ -55,7 +55,7 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether Cardinal Becciu is convicted of financial misconduct is undecided. The first case was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June.",
+   "text": "Whether Cardinal Becciu is convicted of financial misconduct is undecided. The first case was declared a mistrial in March 2026 because of procedural errors, and a new trial was set for 22 June 2026. Its result is not known.",
    "refs": [
     2
    ]
@@ -75,6 +75,45 @@
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed conflict takes place on the territory of Vatican City. The crime that does occur is mostly purse snatching, pickpocketing and shoplifting by non-residents, especially in St. Peter's Square.",
+  "refs": [
+   6,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Vatican City will stay a state of a few hundred people. Its weight in the next decades comes from the voice of the Church, for example on artificial intelligence, and not from its economy.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Vatican City is the smallest country in the world, with an estimated 506 residents in 2026, counting non-citizens. Another 372 citizens live abroad, mostly diplomats of the Holy See and cardinals in Rome. Citizens, residents and places of worship are all Catholic. The residents are clergy, other religious members and lay employees such as the Swiss Guard, with their families. The number therefore follows the staff that the Church places there, not births: in 2019 only 20 children of Swiss Guards lived in the state. About 6.8 million tourists visit each year, far more than the residents.",
+    "refs": [
+     1,
+     8
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The Vatican has no economy of offices and call centres to protect or to change, so its role in AI is moral. In May 2026 Pope Leo XIV issued his first encyclical, Magnifica Humanitas, on the protection of human dignity in the era of AI. It asks for ethical governance, regulation, education and international cooperation, and warns against inequality, exclusion and the dominance of technology. The state itself employs clergy, religious members and lay staff. Worldwide, clerical office work is the kind of job that generative AI changes most.",
+    "refs": [
+     2,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The climate is the same as in Rome: mild, rainy winters and hot, dry summers. A temperature of 40.8 C on 28 June 2022 was the highest ever recorded. The state has taken small steps on energy: it put solar panels on the roof of the Paul VI Audience Hall in 2008. A plan of 2007 to become the first carbon neutral state, by offsetting emissions with a forest in Hungary, came to nothing.",
+    "refs": [
+     1,
+     8
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Vatican City",
@@ -100,6 +139,32 @@
    "title": "Economy of Vatican City",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386485980",
    "date": "2026-11-18"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388588751",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Demographics of Vatican City",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388589521",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Vatican City",
+   "url": "https://oecd.ai/en/dashboards/national/holy-see",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
   }
  ]
 }

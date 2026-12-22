@@ -61,15 +61,15 @@
    "text": "The next general elections are due in December 2028. The 2023 vote saw alleged fraud, and the insurgency in the east continues.",
    "refs": [
     3,
-    4
+    25
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy keeps growing fast: the World Bank forecasts growth of 5.2% in 2026 and about 5.1% a year from 2027 to 2028. Growth rests on mining, and most people remain poor.",
+   "text": "The economy keeps growing fast: the World Bank projects growth to average 5.1% a year in 2026–2028. Growth rests on mining, which creates few jobs, and most people remain poor.",
    "refs": [
     1,
-    6
+    7
    ]
   },
   {
@@ -85,8 +85,8 @@
    "date": "2028-12",
    "text": "Latest date for the next presidential and parliamentary elections",
    "refs": [
-    4,
-    5
+    25,
+    26
    ]
   }
  ],
@@ -104,7 +104,7 @@
   "refs": [
    2,
    3,
-   5
+   26
   ]
  },
  "parties": [
@@ -118,9 +118,9 @@
     "Give President Tshisekedi 'additional time' beyond the end of his last term in 2028, because of the war in the east"
    ],
    "refs": [
-    5,
-    7,
-    8
+    26,
+    33,
+    34
    ]
   },
   {
@@ -131,8 +131,8 @@
    "seats": 19,
    "aims": [],
    "refs": [
-    5,
-    9
+    26,
+    35
    ]
   },
   {
@@ -143,8 +143,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    5,
-    10
+    26,
+    36
    ]
   },
   {
@@ -158,7 +158,7 @@
     "More transparency and accountability in government"
    ],
    "refs": [
-    11
+    37
    ]
   },
   {
@@ -169,10 +169,203 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    12
+    38
    ]
   }
  ],
+ "armed": {
+  "text": "More than 120 armed groups are active in the east. The Uppsala Conflict Data Program counted 8,860 deaths in armed conflict in 2025 and 2,374 in the first three quarters of 2026 (provisional). The main war is with the M23 rebels, who hold Goma. The DRC, the UN and the United States say that Rwanda backs them and fights beside them; Rwanda denies supporting the group. Rwanda and the DRC signed a peace agreement on 27 June 2025, but fighting goes on and Rwandan troops remain there. Talks in Doha move slowly. Burundi has sent troops to help the army, and Uganda has had forces in the east. Joseph Kabila founded a rebel coalition, the FRN, on 12 October 2026.",
+  "refs": [
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "groups": [
+   {
+    "name": "March 23 Movement",
+    "short": "M23",
+    "stance": "fights",
+    "kind": "Rebel movement based in Goma",
+    "area": "North and South Kivu, around Goma",
+    "strength": "3,000 to 4,000 fighters in one 2025 estimate, 8,000 in another",
+    "aims": [
+     "Stated at its start: human rights, democracy and good governance"
+    ],
+    "now": "Joined the Front for the Refoundation of the Nation, founded by former president Joseph Kabila on 12 October 2026. Withdrew from Uvira in January, and the army retook the city.",
+    "refs": [
+     2,
+     5,
+     6,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "name": "Allied Democratic Forces",
+    "short": "ADF",
+    "stance": "fights",
+    "kind": "Jihadists of Ugandan origin, Islamic State branch",
+    "area": "Ituri and North Kivu",
+    "strength": "About 700 fighters (2026 estimate); the CIA gives 1,500 to 2,000",
+    "aims": [
+     "An Islamic state, since it pledged allegiance to Islamic State in 2019; its 1997 manifesto aimed to overthrow the Ugandan government"
+    ],
+    "now": "Its larger faction pledged allegiance to Islamic State in 2019. It killed at least 43 civilians in Mambasa on 2 April 2026 and 33 in North Kivu on 6 November. The UN sanctions the group.",
+    "refs": [
+     2,
+     8,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "Cooperative for the Development of the Congo",
+    "short": "CODECO",
+    "stance": "fights",
+    "kind": "Association of Lendu militias",
+    "area": "Ituri Province",
+    "strength": null,
+    "aims": [
+     "Return of land that it says the Hema took, and no foreign exploitation of local resources"
+    ],
+    "now": "An attack by CODECO on 9 May 2026 killed at least 69 people in Ituri.",
+    "refs": [
+     2,
+     15
+    ]
+   },
+   {
+    "name": "Mobondo",
+    "short": null,
+    "stance": "fights",
+    "kind": "Militia, mainly of Yaka and related groups",
+    "area": "Rural areas north-east of Kinshasa: Mai-Ndombe, Kwilu, Kwango, Kongo Central",
+    "strength": null,
+    "aims": [],
+    "now": "Has attacked the army and Teke civilians since June 2022, as Yaka and other groups move into land that the Teke traditionally live on. The Catholic Church counts more than 3,000 dead and 550,400 displaced.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "name": "Twirwaneho",
+    "short": null,
+    "stance": "fights",
+    "kind": "Banyamulenge militia",
+    "area": "South Kivu",
+    "strength": null,
+    "aims": [],
+    "now": "Began as a self-defence militia against ethnic violence and land conflicts and is now an affiliate of M23 in the war with the army.",
+    "refs": [
+     5,
+     17
+    ]
+   },
+   {
+    "name": "Democratic Forces for the Liberation of Rwanda",
+    "short": "FDLR",
+    "stance": "other",
+    "kind": "Rwandan Hutu rebel group",
+    "area": "North Kivu, around Masisi; also South Kivu",
+    "strength": "1,000 to 1,500 fighters (2024)",
+    "aims": [],
+    "now": "Rwanda and M23 accuse the DRC of working with it, and the DRC denies this. It is one of the last Rwandan rebel groups in the DRC.",
+    "refs": [
+     5,
+     18
+    ]
+   },
+   {
+    "name": "Wazalendo",
+    "short": null,
+    "stance": "allied",
+    "kind": "Coalition of pro-government militias",
+    "area": "Eastern provinces, mainly North and South Kivu",
+    "strength": null,
+    "aims": [
+     "Oppose the M23 rebels and the Congo River Alliance, beside the army"
+    ],
+    "now": "Has fought on the side of the army against M23 since March 2024. Its members include the NDC-Renovated, which holds large parts of North Kivu, and RUD-Urunana.",
+    "refs": [
+     6,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "name": "Mai Mai Kata Katanga",
+    "short": null,
+    "stance": "fights",
+    "kind": "Katanga separatist Mai-Mai militia",
+    "area": "Katanga",
+    "strength": "About 3,000 fighters at its height in 2013",
+    "aims": [
+     "Independence for Katanga"
+    ],
+    "now": "Fighters under Gédéon Kyungu Mutanga captured Mitwaba on 29 January 2022 and again declared the aim of independence for Katanga. The Katanga insurgency has gone on in various forms since 1963, and a new group, the MDKC, joined it in 2026.",
+    "refs": [
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "The UN expects the DRC to have about 218 million people in 2050, nearly twice as many as now, in a country where under a quarter have electricity. Whether this becomes wealth or crisis depends on peace in the east and on who gains from copper and cobalt.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in the DRC has 5.8 children on average, and the median age is 16. The UN expects the population to grow from 116 million now to 218 million in 2050 and 431 million in 2100, when the fertility rate would reach 2.2. Half of the people are of working age now, and the UN expects 59% by 2050. That gives the country a large workforce, but only if schools, power and jobs grow as quickly. Only 12% of formal workers are in the social security fund, so most people have no pension or other protection.",
+    "refs": [
+     1,
+     27
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Few jobs in the DRC are open to change by AI. About 8% of workers had an occupation that generative AI can change in 2020, and 0.5% one where most tasks can be automated. In early 2026 about 9% of people aged 15 to 64 used a generative AI tool, half the world figure of 18.8%. The limit is power: less than a quarter of the people have electricity, and 52% have water services. The World Bank sees the gain for poor countries in help with medical diagnosis, farm advice, teaching and tax collection, but only where electricity, internet and skills exist. The African Union has a continental AI strategy.",
+    "refs": [
+     1,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was 5.5% in 2025, and the World Bank expects an average of 5.1% in 2026–2028, led by mining. Mining creates few jobs: poverty is 81.1% at $3 a day. The World Bank says that the gain has to come from other sectors, as mining output growth slows when the big projects mature. Conflict in the east raises the security spending that the state could use elsewhere. A new economic agreement of November 2025 aims to stabilise trade and resources across the border.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The DRC holds the largest forest carbon store in Africa, about 23 billion tonnes. Over 70% of its greenhouse gas emissions come from land use, mostly from clearing forest for charcoal and slash-and-burn farms. Projections expect more drought and less rain in the west by 2100, and the coast is expected to recede by 50 to 100 metres. The 2021 climate plan promises a 21% cut by 2030 if international help comes. A 1 GW solar plant is in development, and the African Development Bank aims to raise the share of people with electricity, now under a quarter.",
+    "refs": [
+     30
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "In the east, more than 120 armed groups act, key territories remain under rebel influence, and the peace deals of 2025 have not brought disarmament or the integration of fighters. Separatist movements exist in Katanga, Kivu, Kasai and Équateur, and the one in Katanga has armed groups. In the long run the question is whether Kinshasa can extend its power over a country this large, or whether regional powers and rebels keep deciding who rules the east.",
+    "refs": [
+     6,
+     7,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Democratic Republic of the Congo",
@@ -190,6 +383,117 @@
    "date": "2026-09-27"
   },
   {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Democratic Republic of the Congo–Rwanda conflict (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387392954",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Kivu conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392777354",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "DR Congo: overview",
+   "url": "https://www.worldbank.org/en/country/drc/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Allied Democratic Forces insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392777303",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Front for the Refoundation of the Nation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392795652",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "March 23 Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388896935",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "March 23 Movement",
+   "url": "https://en.wikipedia.org/wiki/March_23_Movement",
+   "date": "2026-11-30",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Allied Democratic Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392747980",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Islamic State – Central Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389612479",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Allied Democratic Forces",
+   "url": "https://en.wikipedia.org/wiki/Allied_Democratic_Forces",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "CODECO",
+   "url": "https://en.wikipedia.org/wiki/CODECO",
+   "date": "2026-06-22",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Western DR Congo clashes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382729435",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Twirwaneho",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392069270",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Democratic Forces for the Liberation of Rwanda",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380220026",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "Nduma Defense of Congo-Renovated",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389825483",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "RUD-Urunana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389481283",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Wazalendo",
+   "url": "https://en.wikipedia.org/wiki/Wazalendo",
+   "date": "2026-10-14",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Katanga insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383463733",
+   "date": "2026-11-02"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Mai-Mai Kata Katanga",
+   "url": "https://en.wikipedia.org/wiki/Mai-Mai_Kata_Katanga",
+   "date": "2026-06-22",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -200,9 +504,35 @@
    "date": "2026-11-29"
   },
   {
-   "title": "World Bank: World Development Indicators and Global Economic Prospects",
-   "url": "https://data.worldbank.org/",
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in the Democratic Republic of the Congo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378642324",
+   "date": "2026-10-05"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
   },
   {
    "title": "Union for Democracy and Social Progress",

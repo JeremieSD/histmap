@@ -49,8 +49,8 @@
    "text": "Palau holds general elections for president and Congress on 7 November 2028.",
    "refs": [
     2,
-    6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -73,8 +73,8 @@
    "date": "2028-11-07",
    "text": "General election for president and National Congress",
    "refs": [
-    6,
-    7
+    7,
+    8
    ]
   }
  ],
@@ -92,10 +92,48 @@
   "refs": [
    3,
    4,
-   7
+   8
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed conflict is going on in Palau.",
+  "refs": [
+   6
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Palau's population will fall by more than a third by 2100, leaving an ageing workforce on a small island economy that relies on tourism and US aid. Its tourism, and with it its income, depends on keeping its reefs and islands in good shape.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Palau has 1.8 children on average, a little below the 2.1 that keeps a population stable, and the UN expects it to fall to 1.7. The UN expects the population to fall from 17,600 now to 15,500 in 2050 and 11,100 in 2100. The share of people aged 65 or more rises from 12% to 20% by 2050, while the working-age share falls from 70% to 63%. About 70% of the people live in Koror, so ageing and any loss of people will be felt first in one town.",
+    "refs": [
+     9,
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "According to the ILO, 28% of workers in Palau are in jobs that generative AI can change (2020), a little above the 25% for the world, and 6.7% are in jobs where most tasks can be automated. Tourism, mostly diving, is the main industry, and the government is the largest employer, so office and public-sector work is where change would show first. The World Bank sees the gain for developing economies in help with medical diagnosis, teaching and tax collection rather than in replaced workers.",
+    "refs": [
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Rising sea level is a major threat to Palau, as to the other Pacific island states. Palau lies on the edge of the typhoon belt: strong typhoons are rare here, and only Mike, Bopha and Haiyan struck it as typhoons on record. Its tourism rests on its nature, which has a long history of protection. To shield the islands from mass tourism it uses a visa policy and the Palau Pledge. Dynamite fishing, waste in Koror and dredging of sand and coral in the lagoon are areas of concern.",
+    "refs": [
+     4,
+     14,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Palau",
@@ -123,6 +161,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -131,6 +174,44 @@
    "title": "House of Delegates of Palau",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389552686",
    "date": "2026-12-04"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390957555",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Pacific Island Countries: overview",
+   "url": "https://www.worldbank.org/en/country/pacificislands/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Economy of Palau",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379635104",
+   "date": "2026-10-11"
   }
  ]
 }

@@ -39,7 +39,7 @@
   },
   {
    "title": "Foreign relations",
-   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. Parliament has 24 seats reserved for Turkish Cypriots, vacant since 1964. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
+   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. Parliament has 24 seats reserved for Turkish Cypriots, vacant since 1965. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
    "refs": [
     1,
     4,
@@ -52,8 +52,8 @@
    "likelihood": "likely",
    "text": "A presidential election takes place in 2028, probably in February. Christodoulides is allowed to run for a second term.",
    "refs": [
-    8,
-    9
+    11,
+    12
    ]
   },
   {
@@ -61,7 +61,7 @@
    "text": "It is open who wins in 2028. The president's centrist backers lost all their seats in 2026, and new parties and the far right gained votes.",
    "refs": [
     2,
-    9
+    12
    ]
   },
   {
@@ -70,7 +70,7 @@
    "refs": [
     1,
     4,
-    10
+    13
    ]
   }
  ],
@@ -79,8 +79,8 @@
    "date": "2028-02",
    "text": "Presidential election",
    "refs": [
-    8,
-    9
+    11,
+    12
    ]
   },
   {
@@ -88,7 +88,7 @@
    "text": "Next parliamentary election",
    "refs": [
     7,
-    8
+    11
    ]
   }
  ],
@@ -102,12 +102,12 @@
   "seats": 56
  },
  "partiesNote": {
-  "text": "The House has 56 working seats. The 24 seats set aside for Turkish Cypriots have been vacant since 1964. The president is an independent. DIKO is the only party in the government group; EDEK and DIPA, which also backed the president, lost all their seats in 2026. Direct Democracy won 4 seats in May, and the latest list of the House shows 3.",
+  "text": "The House has 56 working seats. The 24 seats set aside for Turkish Cypriots have been vacant since 1965. The president is an independent. DIKO is the only party in the government group; EDEK and DIPA, which also backed the president, lost all their seats in 2026. Direct Democracy won 4 seats in May, and the latest seat count of the House shows 3.",
   "refs": [
    2,
    3,
    7,
-   8
+   11
   ]
  },
  "parties": [
@@ -123,8 +123,8 @@
    ],
    "refs": [
     7,
-    11,
-    12
+    21,
+    22
    ]
   },
   {
@@ -141,9 +141,9 @@
    "refs": [
     2,
     7,
-    12,
-    13,
-    14
+    22,
+    23,
+    24
    ]
   },
   {
@@ -158,7 +158,7 @@
    ],
    "refs": [
     7,
-    10
+    13
    ]
   },
   {
@@ -173,7 +173,7 @@
    ],
    "refs": [
     7,
-    15
+    25
    ]
   },
   {
@@ -188,7 +188,7 @@
    ],
    "refs": [
     2,
-    16
+    26
    ]
   },
   {
@@ -200,10 +200,64 @@
    "aims": [],
    "refs": [
     2,
-    17
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Cyprus. The Uppsala Conflict Data Program counted no deaths in armed conflicts on the island in 2025 and one (provisional) in the first three quarters of 2026. The island has been divided since 1974, when the Turkish army occupied the northern third. On 1 March 2026 Iran fired two ballistic missiles towards the island after Israeli and US strikes on Iran, and both were intercepted. By 10 March a drone strike had hit the British base at Akrotiri.",
+  "refs": [
+   1,
+   4,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Cyprus keeps growing through migration until about 2052, while it ages. Heat and drought on a dry island, and a power grid that burns oil and has no link to others, are the main risks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Cyprus grew from about 0.5 million people in 1950 to 1.38 million now, and migration drives it: net migration was 9.4 per 1,000 people, and in 2020 39% of children were born to mothers of foreign origin. A woman has 1.4 children on average. The UN expects a peak of 1.51 million around 2052 and a fall to 1.28 million in 2100. The ageing is faster than the total: people aged 65 or more go from 15% to 26% by 2050 in the UN numbers (the national figure was already 17.7% in 2023), and the working-age share from 69% to 61%. This will weigh on the labour supply, pensions and health care.",
+    "refs": [
+     10,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 38% of workers are in occupations that generative AI can change, and 10% in jobs where most tasks could be automated (2024). This is above the 34% in high-income countries. Services employ about 82% of workers and include tourism, finance and shipping. The state updated its national AI strategy in 2020 and runs a Digital Assistant on the government portal, the first generative AI tool in its public service. The Human Resource Development Authority offers AI courses to workers. A planned cable project, Quantum Cable, is meant to make Cyprus a telecom hub and to support data centres.",
+    "refs": [
+     1,
+     4,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Cyprus is among the places most vulnerable to climate change, in a dry subtropical climate. Projections give a rise of 3.6 to 5 °C by the end of the century, more than two extra weeks of very hot days a year and nine more days without rain. Warming has helped the spread of mosquitoes that carry dengue and malaria, and air quality is worse. Most power comes from three oil-burning stations, and the island is the last EU country with no electricity link to others. The EuroAsia Interconnector, a 2,000 MW undersea cable to Greece and Israel, is meant to end this. Solar heating per person was the highest in Europe in 2010.",
+    "refs": [
+     4,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The island has been divided since 1974, with Greek Cypriots in the south and Turkish Cypriots in the north, where the Turkish army stays. The UN recognises the Republic of Cyprus as sovereign over the whole island, and only Turkey recognises the northern republic. AKEL, the left-wing party, backs a federal solution. The missile and drone attacks of March 2026 show that the island is also exposed to wars in the wider Middle East. Several European states sent warships and aircraft to protect it.",
+    "refs": [
+     1,
+     10,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Cyprus",
@@ -241,6 +295,21 @@
    "date": "2026-12-17"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391452656",
+   "date": "2026-12-14"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -254,6 +323,42 @@
    "title": "Progressive Party of Working People",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391932504",
    "date": "2026-12-16"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Cyprus",
+   "url": "https://oecd.ai/en/dashboards/national/cyprus",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Telecommunications in Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385608542",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate change in Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391217845",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Energy in Cyprus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392358031",
+   "date": "2026-12-19"
   },
   {
    "title": "Democratic Party (Cyprus)",

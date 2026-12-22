@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "Tourism, mining and services drive the economy, and the island is exposed to hurricanes and floods. Growth was only 0.2% in 2025, the year Hurricane Melissa hit, and the World Bank expects a fall of 1% in 2026. In December 2026 the Fund for Responding to Loss and Damage gave $20 million for recovery. Inflation was 4% and unemployment 3.3% in 2025. All of Jamaica lost power on 5 June 2026.",
+   "text": "Tourism, mining and services drive the economy, and the island is exposed to hurricanes and floods. Growth was only 0.2% in 2025, the year Hurricane Melissa hit, and the World Bank expects a fall of 0.8% in 2026. In December 2026 the Fund for Responding to Loss and Damage gave $20 million for recovery. Inflation was 3.9% in 2025 but has risen to 7.9%, as storm damage and drought cut food supplies. Unemployment rose from 3.3% to 3.7% in the year to mid-2026. All of Jamaica lost power on 5 June 2026.",
    "refs": [
     1,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -48,9 +49,10 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The economy shrinks in 2026 and recovers in 2027, as the World Bank forecasts: -1% in 2026, then 3.2% in 2027 and 1.6% in 2028.",
+   "text": "The economy shrinks in 2026 and recovers in 2027, as the World Bank forecasts: a fall of 0.8% in 2026, then growth of 3.0% in 2027 and 1.6% in 2028, driven by rebuilding.",
    "refs": [
-    6
+    6,
+    7
    ]
   },
   {
@@ -66,7 +68,7 @@
    "text": "The Labour Party governs until the next general election, due on 3 September 2030, with a majority of 35 of 63 seats.",
    "refs": [
     3,
-    7
+    12
    ]
   }
  ],
@@ -76,7 +78,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    7
+    12
    ]
   }
  ],
@@ -109,7 +111,7 @@
    ],
    "refs": [
     5,
-    8
+    20
    ]
   },
   {
@@ -126,11 +128,62 @@
    ],
    "refs": [
     5,
-    9,
-    10
+    21,
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "No rebel army fights the state in Jamaica. The armed violence comes from a long political feud between the two big parties, in which gangs such as the Shower Posse take part, and violence is falling: Jamaica recorded fewer than 700 murders in 2025, the first time in more than 30 years. Counts that treat this violence as one long conflict, which began as a feud between the two big parties in 1943, give 297 deaths in 2025 and 259 in 2026. The Shower Posse, a gang founded in 1981 that is an ally of the Labour Party, has its home in Tivoli Gardens, smuggles drugs and weapons, and has branches in North America.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Jamaica will have fewer people and older ones: the UN expects the population to fall by more than half by 2100, with only 1.3 children per woman. Hurricanes decide how fast the economy can recover and how much debt it carries.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Jamaica has 1.3 children per woman, against 5.5 in 1960. The UN expects the population to start falling now, from 2.83 million to 2.45 million in 2050 and 1.07 million in 2100. The median age rises from 33 to 46 by 2050, and the share of people aged 65 or more doubles from 9% to 19%, while the share of working age falls from 73% to 68%. Emigration was also greater than immigration in the late 2010s. Fewer workers will have to support more old people.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Jamaicans are early users: about 24% of those aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide (Microsoft's estimate). Tourism and agriculture give over a third of jobs, and office work is the kind of job that AI changes most. The country opened its first AI Lab, and the government has said that it wants to spend more on research now that the state finances are healthier. Past efforts to turn research into products were held back mainly by tight budgets. Free trade zones host garment assembly, light manufacturing and data entry by foreign firms, so factory and data jobs are part of the picture.",
+    "refs": [
+     5,
+     7,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Jamaica cut public debt from 140% of GDP in 2012 to 64.9% in 2024. Hurricane Melissa then caused damage of $12.2 billion, 56.7% of GDP, and debt rose to 68.2% in 2025. The World Bank expects debt to fall to 63.6% by 2028. The economy rests on tourism and farming, with low productivity and many informal jobs. The country insures itself with catastrophe bonds: the first paid out $150 million after Melissa, and a new one of $200 million covers hurricanes until 2030. Jamaica is among the Caribbean islands where tourism is expected to fall most because of climate change.",
+    "refs": [
+     7,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Jamaica lies in the main belt of Atlantic hurricanes. Melissa in October 2025 was a Category 5 storm, the strongest ever to hit the island, one year after Beryl. Activity fell sharply after Melissa, and the World Bank expects the economy to shrink by 0.8% in 2026. The country imports its oil and makes its power mostly in diesel and bunker oil generators, with some liquefied natural gas, hydro and wind. In 2024 the government signed an agreement with Canadian nuclear bodies to look at small modular reactors.",
+    "refs": [
+     5,
+     7
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Jamaica",
@@ -163,9 +216,71 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Jamaica: overview",
+   "url": "https://www.worldbank.org/en/country/jamaica/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Jamaican political conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383020153",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Shower Posse",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377984452",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "Crime in Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387300082",
+   "date": "2026-11-23"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387722205",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Science and technology in Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391274395",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Economy of Jamaica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386535065",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "Jamaica Labour Party",

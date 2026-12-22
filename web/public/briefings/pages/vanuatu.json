@@ -54,8 +54,8 @@
    "likelihood": "likely",
    "text": "Vanuatu has to choose a president by electoral college around July 2027, as the president's five-year term runs out.",
    "refs": [
-    7,
-    8
+    9,
+    10
    ]
   },
   {
@@ -64,7 +64,7 @@
    "refs": [
     1,
     2,
-    8
+    10
    ]
   },
   {
@@ -87,15 +87,15 @@
    "date": "2027-07",
    "text": "Election of the president by an electoral college of members of parliament and regional council presidents",
    "refs": [
-    7,
-    8
+    9,
+    10
    ]
   },
   {
    "date": "2029-01",
    "text": "Parliamentary election, latest date",
    "refs": [
-    8
+    10
    ]
   }
  ],
@@ -130,8 +130,8 @@
    ],
    "refs": [
     2,
-    9,
-    10
+    17,
+    18
    ]
   },
   {
@@ -143,7 +143,7 @@
    "aims": [],
    "refs": [
     2,
-    11
+    19
    ]
   },
   {
@@ -159,8 +159,8 @@
    ],
    "refs": [
     2,
-    12,
-    13
+    20,
+    21
    ]
   },
   {
@@ -176,7 +176,7 @@
    ],
    "refs": [
     2,
-    14
+    22
    ]
   },
   {
@@ -188,7 +188,7 @@
    "aims": [],
    "refs": [
     2,
-    15
+    23
    ]
   },
   {
@@ -202,7 +202,7 @@
    ],
    "refs": [
     2,
-    16
+    24
    ]
   },
   {
@@ -214,10 +214,60 @@
    "aims": [],
    "refs": [
     2,
-    17
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Vanuatu. A separatist movement among the Tannese people of Tafea Province proposes a state of its own.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Vanuatu may have about 534,000 people in 2050, half as many again as now, in the country that ranked first in the world for disaster risk in 2021. Its response is also diplomatic: it led the request for a world court opinion on climate change.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Vanuatu is young and growing fast. A woman has 3.5 children on average, and the median age is 20. The UN expects the rate to fall to 2.8 in 2050 and 2.1 in 2100, but the population still grows from about 343,000 now (the 2020 census counted 300,000) to 534,000 in 2050 and 876,000 in 2100. The share of people of working age rises from 58% to 63% by 2050. The population is mostly rural, and only Port Vila and Luganville have tens of thousands of residents, so the jobs for these new workers will have to come on farms or in these two towns.",
+    "refs": [
+     9,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Only 11% of Vanuatu's workers have an occupation that generative AI can change, and 0.5% one in which most tasks can be automated (ILO, 2025). Most people live from farming. The World Bank sees the gain for such countries in help with medical diagnosis, advice for farmers and teaching, and it warns that missing electricity, internet and skills can make the gap with richer countries wider. For Vanuatu, with many islands and a young population, the first need is therefore the basic services that AI tools run on.",
+    "refs": [
+     5,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Copra, timber, beef, cocoa and kava are the main exports. The state also earns more and more from the sale of what it calls honorary citizenship, under the Capital Investment Immigration Plan and the Development Support Plan, and most buyers come from mainland China. The World Bank expects growth of 2.3% in 2026. For all Pacific island countries it expects about 2% a year in the medium term, one point below the level before the pandemic.",
+    "refs": [
+     5,
+     6,
+     9,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The WorldRiskIndex 2021 ranked Vanuatu first among the countries with the highest disaster risk. The wettest and hottest months, from December to April, are also the cyclone season, and in 2026 an earthquake of magnitude 7.3 and an eruption of the Manaro Voui volcano on Ambae struck the islands. Vanuatu faces serious risks from sea level rise. It led the push for an opinion of the International Court of Justice on climate change, which the UN General Assembly requested in March 2023. In mid-2026 UN members were also negotiating a declaration on sea level rise, to protect statehood and sea rights for states that face submersion, with adoption planned for September 2026.",
+    "refs": [
+     4,
+     9,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Politics of Vanuatu",
@@ -250,6 +300,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Vanuatu",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392544374",
    "date": "2026-12-20"
@@ -258,6 +318,39 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Pacific Island Countries: overview",
+   "url": "https://www.worldbank.org/en/country/pacificislands/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
   },
   {
    "title": "Leaders Party of Vanuatu",

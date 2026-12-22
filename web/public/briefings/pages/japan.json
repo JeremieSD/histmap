@@ -57,9 +57,9 @@
    "likelihood": "likely",
    "text": "The government is secure for now. The next general election is due by 8 February 2030, and the LDP and Ishin together hold about three-quarters of the seats in the House of Representatives. An earlier election is possible only if the prime minister dissolves the House or it passes a no-confidence motion.",
    "refs": [
-    8,
-    9,
-    10
+    10,
+    11,
+    12
    ]
   },
   {
@@ -74,7 +74,7 @@
    "likelihood": "open",
    "text": "It is open whether the government can agree on a revision of the constitution. The LDP favours naming the Self-Defense Forces in the text, while Ishin wants to delete the second paragraph of Article 9. The result depends on whether the two parties settle on one proposal.",
    "refs": [
-    11
+    13
    ]
   },
   {
@@ -83,7 +83,7 @@
    "refs": [
     3,
     4,
-    10
+    11
    ]
   }
  ],
@@ -99,8 +99,8 @@
    "date": "2030-02-08",
    "text": "Latest date for the next election of the House of Representatives",
    "refs": [
-    8,
-    9
+    10,
+    12
    ]
   }
  ],
@@ -118,9 +118,9 @@
   "refs": [
    3,
    4,
-   10,
    11,
-   12
+   13,
+   26
   ]
  },
  "parties": [
@@ -136,9 +136,9 @@
     "Raise defence spending, with a 2021 aim of going above 2% of GDP"
    ],
    "refs": [
-    10,
     11,
-    13
+    13,
+    27
    ]
   },
   {
@@ -154,8 +154,8 @@
     "Make Osaka a second national capital and give regions more autonomy"
    ],
    "refs": [
-    10,
-    11
+    11,
+    13
    ]
   },
   {
@@ -170,8 +170,8 @@
     "Closer relations with China"
    ],
    "refs": [
-    10,
-    12
+    11,
+    26
    ]
   },
   {
@@ -186,8 +186,8 @@
     "Reopen and build nuclear power plants, and raise defence spending"
    ],
    "refs": [
-    10,
-    14
+    11,
+    28
    ]
   },
   {
@@ -203,7 +203,7 @@
    ],
    "refs": [
     3,
-    10
+    11
    ]
   },
   {
@@ -218,8 +218,8 @@
     "Limit imperial succession to the male line"
    ],
    "refs": [
-    10,
-    15
+    11,
+    29
    ]
   },
   {
@@ -234,8 +234,8 @@
     "Cut social insurance premiums rather than the consumption tax"
    ],
    "refs": [
-    10,
-    16
+    11,
+    30
    ]
   },
   {
@@ -250,11 +250,63 @@
     "Condemn North Korea's nuclear tests and call for sanctions, but not a military response"
    ],
    "refs": [
-    10,
-    17
+    11,
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "In Okinawa, the Ryukyu independence movement proposes a Republic of Ryukyu or a Ryukyu Kingdom. It has a political party, the Kariyushi Club. Its supporters want the Amami Islands in Kagoshima Prefecture, part of the defunct Ryukyu Kingdom until 1609, to be part of independent Ryukyu. No armed conflict is going on in Japan.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Japan is the oldest large society in the world, and the UN expects the population to fall by about 17 million by 2050. The country will need to keep its factories, hospitals and care homes running with fewer workers, through machines, AI, older workers or more migrants.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Japan has the second highest median age in the world, 50 years now, and the UN expects 53 by 2050. People aged 65 or more are about 30% of the population and will be 37% in 2050, while the share of working-age people falls from 59% to 51%. A woman has 1.2 children on average; the UN expects 1.3 in 2050. The population falls from 122 million now to 105 million in 2050 and 77 million in 2100. Foreign residents numbered 4.12 million in December 2025, only 3.35% of the population, so migration now fills a very small part of the gap. Care workers and nurses are already hard to find.",
+    "refs": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Japan's workforce is shrinking, so AI meets a labour shortage here, and care and service jobs go unfilled. About 23% of people aged 15 to 64 used a generative AI tool in early 2026, more than the world figure of 18.8%. Office work is the most exposed kind of work in rich countries, and Japanese firms are also researching robots that do human work. The state has an AI Basic Plan and business guidelines (version 1.2, March 2026), and from the 2026 financial year a 40% tax credit for research in strategic technologies including AI. About 40% of the labour force are non-regular workers, such as part-timers and temporary staff, who earn much less than regular employees.",
+    "refs": [
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Japan sells cars, machinery and semiconductors. Growth is already low (the OECD expects 0.9% in 2026), and public debt is among the highest of rich economies. A shrinking and ageing population weighs further on growth, on the pension and health systems, and on the supply of workers, so fewer young people must support many more old people. Some argue that fewer people could make the crowded cities more liveable.",
+    "refs": [
+     5,
+     7,
+     21,
+     22
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Japan imports 97% of its oil and is the biggest importer of liquefied natural gas in the world. Fossil fuels gave 67% of its primary energy in 2023, and renewables 26.7% of electricity in 2024. The state aims for 40–50% renewable electricity by 2040, cuts of 73% in greenhouse gases by 2040 compared with 2013, and net zero by 2050; critics say there is no credible plan for the last goal. By March 2023 emissions were 23% below 2013, short of the pace needed for the 46% cut aimed at for 2030. In the worst scenario, sea level on Honshu could rise up to 25 cm faster than the world average.",
+    "refs": [
+     23,
+     24,
+     25
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Japan",
@@ -292,14 +344,19 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Next Japanese general election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1384634132",
-   "date": "2026-11-09"
   },
   {
    "title": "House of Representatives (Japan)",
@@ -307,9 +364,75 @@
    "date": "2026-12-16"
   },
   {
+   "title": "Next Japanese general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384634132",
+   "date": "2026-11-09"
+  },
+  {
    "title": "Japan Innovation Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391410251",
    "date": "2026-12-14"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391600046",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Immigration to Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387047337",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Science and technology in Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392724536",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Japan",
+   "url": "https://oecd.ai/en/dashboards/national/japan",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Aging of Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392692692",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Economy of Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392699822",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Energy in Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392357271",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Climate change in Japan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392247060",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
   },
   {
    "title": "Komeito",

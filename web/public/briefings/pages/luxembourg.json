@@ -55,8 +55,8 @@
    "text": "A general election takes place on or before 8 October 2028. The CSV and DP government can stay in place until then.",
    "refs": [
     3,
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -80,8 +80,8 @@
    "text": "Latest date for the general election",
    "refs": [
     3,
-    7,
-    8
+    8,
+    9
    ]
   }
  ],
@@ -108,10 +108,15 @@
    "role": "government",
    "position": "Centre-right, Christian democratic",
    "seats": 21,
-   "aims": [],
+   "aims": [
+    "In its 2023 government declaration: hold a national housing conference and launch a campaign to build homes at affordable prices",
+    "Speed up building permits: \"silence means consent\" in general, digital standard procedures and a one-stop shop",
+    "Fully revise the draft tenancy law and raise the \"Bëllegen Akt\" tax credit for first-time buyers"
+   ],
    "refs": [
     3,
-    9
+    16,
+    17
    ]
   },
   {
@@ -128,7 +133,7 @@
    ],
    "refs": [
     3,
-    10
+    18
    ]
   },
   {
@@ -144,8 +149,8 @@
    ],
    "refs": [
     3,
-    11,
-    12
+    19,
+    20
    ]
   },
   {
@@ -162,7 +167,7 @@
    ],
    "refs": [
     3,
-    13
+    21
    ]
   },
   {
@@ -178,7 +183,7 @@
    ],
    "refs": [
     3,
-    14
+    22
    ]
   },
   {
@@ -194,7 +199,7 @@
    ],
    "refs": [
     3,
-    15
+    23
    ]
   },
   {
@@ -208,10 +213,48 @@
    ],
    "refs": [
     3,
-    16
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Luxembourg.",
+  "refs": [
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Luxembourg to keep growing until about 2061, to around 800,000 people, in a country where nearly half of residents are foreign nationals. It hosts many data centres and is a financial hub, but it imports most of its electricity.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Luxembourg has 1.4 children on average, below the 2.1 that keeps a population stable, but the UN expects the population to grow from 687,000 now to 791,000 in 2050 and a peak near 800,000 in 2061. It falls only slowly after that, to 748,000 in 2100. With so few births, this growth depends on newcomers: 46.6% of residents on 1 January 2026 had foreign nationality, and in 2020 64% of children were born to mothers of foreign origin. People aged 65 or more rise from 16% to 26% of the population by 2050, so pensions and care will depend on a steady arrival of new workers.",
+    "refs": [
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Luxembourg has a dense digital infrastructure: about 20 data centres operate in the country, six of them certified at the top design level, Tier IV, and it is linked to the main internet exchanges of Amsterdam, Frankfurt and London. The state has a strategic vision for AI and a national AI2030 strategy that is about to be reviewed. Its data protection authority runs a regulatory sandbox, Sandkëscht, where firms test AI projects for 9 to 18 months under supervision. In high-income countries about a third of workers are in jobs that generative AI can change, and office work is the most exposed. Since finance, the main employer sector here, is largely office work, the change in tasks is likely to be felt first in banks and funds.",
+    "refs": [
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Luxembourg imports 81.5% of the electricity it uses (2021), so its climate goals depend on what its neighbours generate. Its climate law sets a goal to cut emissions by 55% by 2030 and to have 49% of cars electric by then, with zero emissions by 2050. Demand for transport fuels and fossil fuels is high. Trees and farmland cover most of the land, and the large share of forest makes the country sensitive to changes in temperature and rainfall.",
+    "refs": [
+     1,
+     14,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Luxembourg",
@@ -244,6 +287,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -254,9 +302,46 @@
    "date": "2026-10-16"
   },
   {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392041933",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Luxembourg",
+   "url": "https://oecd.ai/en/dashboards/national/luxembourg",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Energy in Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384598652",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Climate change in Luxembourg",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371358753",
+   "date": "2026-08-26"
+  },
+  {
    "title": "Christian Social People's Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388969750",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Déclaration gouvernementale 2023-2028 de Luc Frieden (translation)",
+   "url": "https://gouvernement.lu/dam-assets/documents/actualites/2023/11-novembre/23-frieden-declaration/dclaration-gouvernementale-2023-2028.pdf",
+   "date": "2023-11-22",
+   "publisher": "Gouvernement du Grand-Duché de Luxembourg"
   },
   {
    "title": "Democratic Party (Luxembourg)",

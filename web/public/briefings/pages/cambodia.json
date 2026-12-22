@@ -35,18 +35,20 @@
   },
   {
    "title": "Economy",
-   "text": "Growth was 5.3% in 2025, and the World Bank forecasts 3.9% for 2026. Textiles and tourism are the two largest industries. Scam centres were estimated at up to 40% of official GDP in 2024. In January the central bank ordered the liquidation of Prince Bank after its founder Chen Zhi was indicted in the United States and then extradited to China. In July the United States put a 10% tariff on Cambodian goods and cited alleged forced labour.",
+   "text": "Growth was 5.3% in 2025, and the World Bank now forecasts 3.5% for 2026 because of high oil prices, tight credit and falling remittances. Textiles and tourism are the two largest industries. Scam centres were estimated at up to 40% of official GDP in 2024. In January the central bank ordered the liquidation of Prince Bank after its founder Chen Zhi was indicted in the United States and then extradited to China. In July the United States put a 10% tariff on Cambodian goods and cited alleged forced labour.",
    "refs": [
     2,
     6,
-    7
+    7,
+    8
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "The maritime border with Thailand is disputed. In February the Thai navy seized a Cambodian fishing boat. On 5 May Thailand revoked a 2001 agreement for settling the maritime dispute, and on 2 June Cambodia asked for compulsory conciliation under the UN Convention on the Law of the Sea. A conscription law of 23 May requires two years of military service from men aged 18 to 25.",
+   "text": "The border with Thailand is disputed, and the two armies fought in July and December 2025; a ceasefire holds, and Thai forces still hold three temple areas. The maritime border is disputed too. In February the Thai navy seized a Cambodian fishing boat. On 5 May Thailand revoked a 2001 agreement for settling the maritime dispute, and on 2 June Cambodia asked for compulsory conciliation under the UN Convention on the Law of the Sea. A conscription law of 23 May requires two years of military service from men aged 18 to 25.",
    "refs": [
-    2
+    2,
+    9
    ]
   }
  ],
@@ -56,17 +58,18 @@
    "text": "The CPP wins the next general election in July 2028. It won 120 of 125 seats in 2023, the CNRP is banned, the Candlelight Party was disqualified in 2023, and elections are not free and fair.",
    "refs": [
     3,
-    8,
-    9,
-    10,
-    11
+    12,
+    13,
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth is weaker in 2026 and then recovers: the World Bank forecasts 3.9% in 2026, 4.9% in 2027 and 5.1% in 2028.",
+   "text": "Growth is weaker in 2026 and then recovers: the World Bank forecasts 3.5% in 2026, with higher oil prices, tight credit and falling remittances as the causes, and a recovery in the two years after.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -82,8 +85,8 @@
    "date": "2028-07",
    "text": "General election, on 23 or 30 July",
    "refs": [
-    8,
-    9
+    12,
+    13
    ]
   }
  ],
@@ -101,8 +104,8 @@
   "refs": [
    3,
    5,
-   10,
-   11
+   14,
+   15
   ]
  },
  "parties": [
@@ -119,9 +122,9 @@
    ],
    "refs": [
     4,
-    9,
-    12,
-    13
+    13,
+    22,
+    23
    ]
   },
   {
@@ -132,8 +135,8 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    9,
-    14
+    13,
+    24
    ]
   },
   {
@@ -144,10 +147,56 @@
    "seats": 0,
    "aims": [],
    "refs": [
-    11
+    15
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Cambodia now. The Uppsala Conflict Data Program counted 175 deaths in armed conflict on its territory in 2025 and none in the first three quarters of 2026. In 2025 there was border fighting with Thailand: four days in July, which ended in a ceasefire on 28 July, and again from 7 to 27 December, when Thai forces seized several towns and hills in contested areas. Thai forces have held three temple areas since December 2025, and the ceasefire still held in May 2026, with sporadic incidents and mistrust.",
+  "refs": [
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Cambodia will be a country of about 22 million people in 2050 that wants to reach high-income status. Whether it gets there depends on moving its garment workers and farmers to better-paid work, while coal power, floods and the drying Tonlé Sap raise the cost.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to grow from 18 million in 2026 to 21.9 million in 2050 and to peak at 23.4 million in 2078. The fertility rate falls from 2.5 children per woman to 2.0 in 2050 and 1.8 in 2100. The median age rises from 26 to 32 by 2050, and the share of people aged 65 or more from 7% to 12%. The working-age share stays near two thirds until 2050, so for the next 25 years the country still adds more workers than it loses, and the question is whether there are jobs for them.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, and the ILO counts 20% of workers in jobs that AI can change. The backbone of formal work is the garment, travel goods and footwear sector, which employs more than one million people, over three quarters of them women. The state has a draft National Artificial Intelligence Strategy for 2025 to 2030 with six priorities, among them skills, data and infrastructure. It also has KIDAI-A, a Khmer-language AI agent for official documents; Khmer is a language on which global AI tools do poorly. The World Bank warns that a growth model of low costs and trade preferences must move to higher value added.",
+    "refs": [
+     8,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth averaged 8.2% a year from 2000 to 2019, and the state aims at high-income status by 2050. The World Bank expects growth to slow to 3.5% in 2026 from 5.3% in 2025, because of high oil prices, tight credit and falling remittances as migrant workers return. Exports of goods still grew by 19.2% in the first eight months of 2026, but they have weak links to domestic suppliers, and revenue from Angkor fell by 27.4%. Cambodia is also preparing to graduate from least developed country status, and the World Bank says its model of low costs and trade preferences has to change.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Droughts and changes in the flow of the Mekong threaten the Tonlé Sap lake, which farming and fishing depend on, and hydropower dams have made this worse. Floods reach about 90,000 people a year now, and the World Bank expects 19% of the population to be exposed to them in 2050. Energy demand grows by about 20% a year, and coal gave 59% of electricity in 2024, mostly imported. The state wants 70% of its power from renewables and has pledged to cut emissions by 41.7% by 2030.",
+    "refs": [
+     20,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Cambodia",
@@ -185,6 +234,28 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Cambodia: overview",
+   "url": "https://www.worldbank.org/en/country/cambodia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "2025 Cambodian–Thai border crisis",
+   "url": "https://en.wikipedia.org/wiki/2025_Cambodian–Thai_border_crisis",
+   "date": null,
+   "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -203,6 +274,36 @@
    "title": "Candlelight Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388974644",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Cambodia",
+   "url": "https://oecd.ai/en/dashboards/national/cambodia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1294708555",
+   "date": "2025-06-09"
+  },
+  {
+   "title": "Energy in Cambodia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364178927",
+   "date": "2026-07-15"
   },
   {
    "title": "Introducing the Royal Government's Political Platform to the first National Assembly meeting",

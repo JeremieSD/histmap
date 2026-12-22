@@ -30,11 +30,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy grew quickly: the World Bank estimates 6.6% in 2025 and forecasts 4.4% in 2026. Growth rests on agricultural exports, mainly soybeans; inflation was 4% in 2025. The EU–Mercosur trade agreement was signed in Asunción in January, ratified in March and took effect on 1 May. Land is very unequal: official figures say 5% of landowners hold 90% of the land.",
+   "text": "The economy grew quickly: the World Bank estimates 6.6% in 2025 and expects growth to average 4.3% a year in 2026 to 2028. Growth rests on agricultural exports, mainly soybeans; inflation was 4% in 2025. The EU–Mercosur trade agreement was signed in Asunción in January, ratified in March and took effect on 1 May. Land is very unequal: official figures say 5% of landowners hold 90% of the land.",
    "refs": [
     1,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -51,14 +52,15 @@
    "text": "Paraguay votes for president and Congress in April 2028, the latest legal date. The Colorado Party has held the presidency since 1948, except from 2008 to 2013, and is the dominant party.",
    "refs": [
     5,
-    8
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank forecasts 4.4% in 2026, 4.2% in 2027 and 4% in 2028.",
+   "text": "Growth stays strong: the World Bank expects it to average 4.3% a year in 2026 to 2028.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -75,7 +77,7 @@
    "date": "2028-04",
    "text": "Latest date for the next presidential and congressional elections",
    "refs": [
-    8
+    16
    ]
   }
  ],
@@ -96,10 +98,17 @@
    "role": "government",
    "position": "Conservative, nationalist",
    "seats": 48,
-   "aims": [],
+   "aims": [
+    "Let families buy a home at the price of a rent through public-bank financing (Che Róga Porã, 2023 plan)",
+    "Raise the Tekoporâ cash transfer for poor families by 25% (2023 plan)",
+    "Give firms state incentives to hire young people for a first job (2023 plan)"
+   ],
    "refs": [
     3,
-    5
+    5,
+    26,
+    27,
+    28
    ]
   },
   {
@@ -111,7 +120,7 @@
    "aims": [],
    "refs": [
     3,
-    9
+    29
    ]
   },
   {
@@ -123,10 +132,105 @@
    "aims": [],
    "refs": [
     3,
-    10
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "A small guerrilla conflict has gone on in the north-east since 2005, with 166 or more deaths so far; two deaths in 2025 and one in 2026 are counted. The Paraguayan People's Army (EPP) fights the army, the police and a joint task force. A splinter group, the Armed Peasant Association, was nearly destroyed in 2021 and was believed defunct by mid-2024. Another splinter group, the Army of Marshal López, took part from 2016 to 2026. The Brazilian gangs Primeiro Comando da Capital and Comando Vermelho also stand against the state in this conflict.",
+  "refs": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "groups": [
+   {
+    "name": "Paraguayan People's Army",
+    "short": "EPP",
+    "stance": "fights",
+    "kind": "Marxist-Leninist guerrillas",
+    "area": "North-east, mostly Concepción Department, also Canindeyú and San Pedro",
+    "strength": "An estimate of 150 to 200 members, with no year given; the size is otherwise unknown",
+    "aims": [
+     "Says it fights for the people against landowners (the 'oligarchs'), deforestation and crop spraying"
+    ],
+    "now": "Has fought since 2005 with kidnappings, bombings, arson and shootings; its campaign up to summer 2014 caused at least 145 deaths, mostly ranchers, guards and police. The government suspects ties to the FARC of Colombia, which deny them. Deaths fell to two in 2025 and one in 2026.",
+    "refs": [
+     9,
+     10,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "Primeiro Comando da Capital",
+    "short": "PCC",
+    "stance": "fights",
+    "kind": "Brazilian drug gang",
+    "area": "Paraguay, on its drug routes; based in São Paulo, Brazil",
+    "strength": null,
+    "aims": [
+     "Control of drug trafficking routes through Paraguay, for export"
+    ],
+    "now": "Named with Comando Vermelho as an opponent of the state in the Paraguayan conflict. Its allies include the EPP and the Paraguayan Clan Insfran.",
+    "refs": [
+     10,
+     11,
+     15
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Paraguay is young and still growing: the UN expects 8.6 million people in 2050 and a peak of 9.3 million in 2078. The question is whether growth in farm exports and cheap hydropower can give jobs to a workforce in which most people work informally.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Paraguay is still growing fast. A woman has 2.4 children, and the UN expects the rate to fall to 2.0 in 2050 and 1.8 in 2100. The population rises from 7.1 million to 8.6 million in 2050, peaks at about 9.3 million in 2078 and falls to 9.05 million in 2100. The median age is 27 and rises to 34 by 2050, so the country has some decades with a young workforce. Most people live in the east, within 160 km of the capital Asunción; the Chaco in the north-west, 60% of the land, has less than 4% of the people.",
+    "refs": [
+     17,
+     18
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 12% of people aged 15 to 64 used a generative AI tool, up from 10% a year before and under the world figure of 18.8%. About 62% of the workforce is in informal jobs, which affect women and young people most, so wider use of AI would reach only part of the workforce. Paraguay lives on soybeans, beef and hydropower. The World Bank expects the gain for countries like it to come in help for what workers do, such as advice for farmers, more than in replaced workers. Power is less of a limit than in many developing countries, because Paraguay has a hydropower surplus.",
+    "refs": [
+     8,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Paraguay grew by 6.6% in 2025, and the World Bank expects an average of 4.3% in 2026 to 2028. Public debt is low, at 41.3% of GDP in 2025, and Moody's gave it an investment-grade rating in 2024, with S&P following in December 2025. Poverty, measured at the line of US$8.30 a day, fell from nearly half of the people in 2003 to about 16.8%. The weak point is work: about 62% of the workforce is informal, and public services and infrastructure need to be better before firms can create more good jobs. The World Bank also ties the country's exposure to extreme weather to a need for more diversification.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Paraguay has some of the cleanest electricity in the world. Most of its power comes from hydropower, and 76% of all energy is renewable (40% hydropower and 36% biomass). In 2016 it made 63 billion kWh and used only 15 billion, selling the rest to Brazil, Argentina and Uruguay. The weak side is the land: more than half of the land in Paraguay is degraded by desertification, deforestation is made worse by the use of firewood, and winds bring sudden swings of temperature and storms. The World Bank calls the country highly vulnerable to extreme weather, which hits a farm-based economy first.",
+    "refs": [
+     8,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Paraguay is unusual in its language: Guaraní, an Indigenous language, is spoken by 90% of the people, and Spanish by about 75%. Both are official. Most people are mestizo, of mixed Spanish and Guaraní descent. The population is spread unevenly, so new demand for schools and services is likely to concentrate around Asunción and the east.",
+    "refs": [
+     18,
+     25
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Paraguay",
@@ -164,9 +268,117 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Paraguay: overview",
+   "url": "https://www.worldbank.org/en/country/paraguay/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390807592",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Primeiro Comando da Capital",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392783516",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Armed Peasant Association",
+   "url": "https://en.wikipedia.org/wiki/Armed_Peasant_Association",
+   "date": "2026-09-30",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Paraguayan People's Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377791876",
+   "date": "2026-10-01"
+  },
+  {
+   "title": "Paraguayan People's Army",
+   "url": "https://en.wikipedia.org/wiki/Paraguayan_People's_Army",
+   "date": "2026-10-01",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Primeiro Comando da Capital",
+   "url": "https://en.wikipedia.org/wiki/Primeiro_Comando_da_Capital",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376216563",
+   "date": "2026-09-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392524770",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Climate of Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368906005",
+   "date": "2026-08-11"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Energy in Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378527956",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "Immigration to Paraguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387838193",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Santiago Peña promete viviendas sociales y casas a precio de alquiler",
+   "url": "https://www.ultimahora.com/santiago-pena-promete-viviendas-sociales-y-casas-precio-alquiler-n3053999",
+   "date": "2023-03-21",
+   "publisher": "Última Hora"
+  },
+  {
+   "title": "Reajuste del 25 % a Tekoporâ, propuesta de Peña",
+   "url": "https://www.hoy.com.py/politica/reajuste-del-25-a-tekopora-propuesta-de-pena",
+   "date": "2023-03-16",
+   "publisher": "Diario HOY"
+  },
+  {
+   "title": "Incentivo para empresas que contraten jóvenes sin experiencia, propone Peña",
+   "url": "https://www.hoy.com.py/politica/incentivo-para-empresas-que-contraten-jovenes-sin-experiencia-propone-pena",
+   "date": "2023-04-12",
+   "publisher": "Diario HOY"
   },
   {
    "title": "Authentic Radical Liberal Party",

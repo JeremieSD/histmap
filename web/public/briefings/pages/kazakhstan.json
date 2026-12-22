@@ -29,12 +29,13 @@
   },
   {
    "title": "Economy",
-   "text": "Kazakhstan is the largest economy in Central Asia and depends on oil, minerals and metals, grain and uranium. Inflation was 11.4% in 2025, and the cost of living, taxes and the minimum wage were main subjects in the August campaign. The World Bank expects growth to slow to 4.6% in 2026 after 6.5% in 2025. In July the United States put a 12.5% tariff on Kazakhstan, citing alleged forced labour in the supply chain.",
+   "text": "Kazakhstan is the largest economy in Central Asia and depends on oil, minerals and metals, grain and uranium. Inflation averaged 11.4% in 2025 and was 9.8% in August 2026; the cost of living, taxes and the minimum wage were main subjects in the August campaign. The World Bank expects growth to slow to 4.6% in 2026 after 6.5% in 2025. In July the United States put a 12.5% tariff on Kazakhstan, citing alleged forced labour in the supply chain.",
    "refs": [
     1,
     3,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -51,7 +52,7 @@
    "text": "Ädilet keeps control of the Kurultai, where it holds 110 of 145 seats. The next presidential election is due in November 2029 and the next legislative election by June 2031.",
    "refs": [
     2,
-    7
+    11
    ]
   },
   {
@@ -74,7 +75,7 @@
    "date": "2029-11",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7
+    11
    ]
   },
   {
@@ -82,7 +83,7 @@
    "text": "Latest date for the next Kurultai election",
    "refs": [
     2,
-    7
+    11
    ]
   }
  ],
@@ -101,8 +102,8 @@
    2,
    3,
    4,
-   8,
-   9
+   20,
+   21
   ]
  },
  "parties": [
@@ -131,7 +132,7 @@
    "aims": [],
    "refs": [
     2,
-    8
+    20
    ]
   },
   {
@@ -146,7 +147,7 @@
    ],
    "refs": [
     2,
-    10
+    22
    ]
   },
   {
@@ -158,7 +159,7 @@
    "aims": [],
    "refs": [
     2,
-    9
+    21
    ]
   },
   {
@@ -170,10 +171,61 @@
    "aims": [],
    "refs": [
     2,
-    11
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Kazakhstan. The Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and one in the first three quarters of 2026. No armed group is known to act there.",
+  "refs": [
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Kazakhstan will have about 26.5 million people in 2050 and will still be growing, if the UN is right. Whether it lives from oil or from other work by then depends on how much the state diversifies the economy.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the number of people to grow from 21 million in 2026 to 26.5 million in 2050 and 33.7 million in 2100. A fertility rate of 2.9 children per woman is well above the 2.1 that keeps a population stable; the UN expects it to fall to 2.4 in 2050 and 1.9 in 2100. The median age is 30 and will be 31 in 2050, so the country stays young for a generation. The share of people aged 65 or more rises from 9% to 14%, while the working-age share stays near 62%: more young people will look for work each year, and the pension burden grows only slowly. Women have more children in the traditional south and west than in the north and east, where many Slavs and Germans still live.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 16% of people aged 15 to 64 used a generative AI tool, up from 13% a year earlier; the world level was 18.8% in mid-2026. The state mainly tries to attract the industry: it set up a fund to bring leading AI producers to the country and runs a technology cluster, TechGarden. In June 2026 Kazakhstan was the first Central Asian country to join Pax Silica, a US-led plan for AI supply chains, and it holds 90% of the critical raw materials of Central Asia, such as those used in batteries and chips. The World Bank estimates that in low- and middle-income countries generative AI puts 4.5% of jobs at risk of automation and makes 16.2% clearly more productive. Weak internet, power and skills slow the change in many such countries.",
+    "refs": [
+     5,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil, gas, uranium, coal and gold still dominate, and the World Bank says this has held back diversification and left productivity low. The state aims to double the economy between 2023 and 2030. In 2023 President Tokayev proposed tax relief for the first three years of new factories, with a focus on heavy engineering, uranium enrichment and car parts. Public debt stands at 24.4% of GDP in 2026, and the World Bank expects 29.5% by 2028. Inflation, at 9.8% in August 2026, is still far above the central bank's 5% target.",
+    "refs": [
+     5,
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Kazakhstan has an extreme continental climate, dry in winter, and water is its main problem. The Soviet Union diverted the rivers that fed the Aral Sea. Today growing cities add waste water, and heavy metals from industry have collected on the bed of Lake Balkhash. Wind alone could give ten times the power that the country needs, but renewable energy is only 0.6% of installed capacity: financing is dear and feed-in tariffs are set project by project. The 2023 economic plan of President Tokayev names a move to green energy among its aims.",
+    "refs": [
+     5,
+     16,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Kazakhstan",
@@ -206,9 +258,71 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Kazakhstan: overview",
+   "url": "https://www.worldbank.org/en/country/kazakhstan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Kazakhstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392250044",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Kazakhstan",
+   "url": "https://oecd.ai/en/dashboards/national/kazakhstan",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Kazakhstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392263446",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Environmental issues in Kazakhstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391453100",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Renewable energy in Kazakhstan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390068376",
+   "date": "2026-12-07"
   },
   {
    "title": "Respublica (Kazakh political party)",

@@ -43,14 +43,14 @@
    "text": "No national election takes place. Eritrea is a one-party state that does not hold elections, and the president said in 2008 that the country would wait three or four decades or more before holding any.",
    "refs": [
     1,
-    6
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy grows slowly: the World Bank forecasts 3.5% in 2026 and 3.6% in 2027.",
    "refs": [
-    7
+    12
    ]
   },
   {
@@ -69,7 +69,7 @@
   "refs": [
    1,
    3,
-   8
+   20
   ]
  },
  "parties": [
@@ -81,10 +81,72 @@
    "seats": null,
    "aims": [],
    "refs": [
-    8
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "Eritrea is drawn into the war next door. A coalition of Ethiopian rebel groups attacked the Ethiopian army on 23 September 2026, and Eritrean troops, who had stayed in Tigray after the war of 2020–2022, were then reportedly sent to several places there, on the side of the rebels, before they pulled back after drone strikes. Ethiopia calls this an invasion; Eritrea calls Ethiopian threats against its ports a declaration of war. Eritrea cut diplomatic ties with Ethiopia on 1 October. Some Afar, Saho and Kunama groups in the Southern Red Sea Region want autonomy or union with Ethiopia, and the Agazian Movement wants an independent state of the Tigrinya.",
+  "refs": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Eritrea to have a young, growing population in 2050, but nobody knows how large it is. What keeps young people at home or sends them away depends on conscription, on a closed economy and on the drought that already hits the farms.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Eritrea has never held a census, and estimates of its population range from 3.6 million to 6.7 million. The UN uses 3.7 million for today and expects 5.7 million in 2050 and 8.4 million in 2100. Fertility falls from 3.6 children per woman to 2.6 in 2050, and the median age rises from 20 to 25. Emigration is a large part of the story: the UN refugee agency counted about 507,300 Eritrean refugees at the end of 2018, and reports link the flight to indefinite military service and the lack of freedoms.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world. The state owns all the significant enterprises and controls the economy, so any use of AI depends on its own decisions. Over 70% of the people live from farming, which AI could help with advice, but power and internet are the limits: the World Bank notes that poor countries need reliable electricity, data and skills first.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth swings from year to year because farming depends on rain, and droughts hit output. The World Bank projects growth of about 3.5% in 2026. Public debt was estimated at 211% of output in 2024, one of the highest ratios in the world. An older World Bank note saw a favourable medium-term outlook from new mines, but only if limits on private business are relaxed and access to development finance is reopened.",
+    "refs": [
+     1,
+     5,
+     12,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Eritrea is one of the countries most exposed to climate change. The temperature has risen by about 1.7 °C since the 1960s, and rainfall in the central and southern highlands, where rain-fed farming dominates, fell between 1912 and 2005. Over 70% of the people depend on farming and herding, food production falls short of needs, and droughts have already caused displacement. Falling groundwater, for example along the Anseba River, will raise the need for water for crops. Eritrea produces no oil and buys it through tenders; solar and wind have grown a little. By 2021, Eritrea was one of five countries that had not ratified the Paris Agreement.",
+    "refs": [
+     1,
+     17,
+     19
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "President Isaias Afwerki has ruled since 1993, no national election has ever been held, and the National Assembly has not met since 2002. The break with Ethiopia in October 2026 may put at risk the trade with Ethiopia that grew after the war between the two states ended. Whether Eritrea is drawn deeper into the war in Tigray, and what follows after Afwerki, are the two big unknowns.",
+    "refs": [
+     1,
+     7,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Eritrea",
@@ -112,6 +174,32 @@
    "date": "2026-11-12"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2026 Ethiopian offensive",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392837780",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Second Afar insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384638613",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "2026 Eritrean incursion into Ethiopia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390822523",
+   "date": "2026-12-11",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -120,6 +208,43 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391250022",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Eritrea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375961351",
+   "date": "2026-09-21"
+  },
+  {
+   "title": "Eritrea: overview",
+   "url": "https://www.worldbank.org/en/country/eritrea/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Middle East and North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
+   "date": "2026-12-10"
   },
   {
    "title": "People's Front for Democracy and Justice",

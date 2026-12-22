@@ -39,6 +39,8 @@
 #page h4 { font-family: var(--serif); font-weight: 600; font-size: 19px; color: var(--parchment); margin: 0; }
 #page h4 .short { font-weight: 400; color: var(--ink); }
 #page p { margin: 0 0 12px; }
+#page h2 { scroll-margin-top: 64px; }
+#page h2:focus { outline: none; }
 #page .back { display: none; }
 #page .written { margin: 12px 0 0; font-size: 16px; }
 #page .summary { font-size: 23px; line-height: 1.4; color: var(--parchment); margin: 24px 0; }
@@ -46,6 +48,9 @@
 .refs { white-space: nowrap; }
 .refs a { font-size: 13px; line-height: 1; vertical-align: 0.45em; margin-left: 4px; color: var(--gilt); text-decoration: none; padding: 4px 1px; }
 .refs a:hover { text-decoration: underline; }
+
+.parts { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0 0 20px; font-size: 17px; }
+.parts a { padding: 3px 0; }
 
 .facts { margin: 0; border-top: 1px solid var(--rule); }
 .facts div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 16px; padding: 5px 0; border-bottom: 1px solid rgba(201, 165, 74, 0.16); font-size: 17px; }
@@ -78,6 +83,28 @@ figcaption strong { font-weight: 600; color: var(--parchment); }
 .columns .year { text-align: center; font-size: 14px; margin-top: 4px; font-variant-numeric: lining-nums; }
 .credit { font-size: 14px; margin-top: 8px !important; }
 
+/* The long term: two lines and a table */
+#page .lead { font-size: 20px; line-height: 1.45; color: var(--parchment); }
+.lines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 36px; align-items: end; }
+.lines figcaption strong, .reading { display: block; }
+.reading { min-height: 1.4em; font-variant-numeric: lining-nums; }
+.line svg { display: block; width: 100%; height: auto; margin-top: 6px; overflow: visible; touch-action: pan-y; }
+.line .ahead { fill: rgba(216, 204, 176, 0.06); }
+.line .grid { stroke: rgba(216, 204, 176, 0.28); stroke-width: 1; }
+.line .mark { stroke: rgba(216, 204, 176, 0.75); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.line .tick { font: 13px var(--serif); fill: var(--ink); font-variant-numeric: lining-nums; paint-order: stroke; stroke: var(--space); stroke-width: 3px; }
+.line path { fill: none; stroke: var(--government); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.line .projection { stroke-dasharray: 0.1 4.5; stroke-width: 2.5; }
+.line .pointer line { stroke: var(--ink); stroke-width: 1; }
+.line .pointer circle { fill: var(--government); stroke: var(--space); stroke-width: 2; }
+.table { margin: 20px 0 0; overflow-x: auto; }
+.table table { width: 100%; border-collapse: collapse; font-size: 17px; font-variant-numeric: lining-nums tabular-nums; }
+.table th, .table td { padding: 5px 0 5px 12px; border-bottom: 1px solid rgba(201, 165, 74, 0.16); text-align: right; vertical-align: baseline; font-weight: 400; }
+.table td { color: var(--parchment); }
+.table thead th { color: var(--parchment); font-weight: 600; }
+.table thead th, .table thead td { border-bottom-color: var(--rule); }
+.table tbody th, .table thead td { text-align: left; padding-left: 0; }
+
 /* The balance of the chamber */
 .strip { position: relative; display: flex; height: 24px; margin: 16px 0 14px; }
 .strip .seats { box-sizing: border-box; border-right: 2px solid var(--space); }
@@ -97,6 +124,12 @@ figcaption strong { font-weight: 600; color: var(--parchment); }
 .party ul { margin: 0; padding-left: 20px; }
 .party li { margin: 2px 0; }
 .party li::marker { color: var(--gilt); }
+
+.group { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 2px 16px; margin: 0; }
+.group dt { grid-column: 1; font-style: italic; }
+.group dd { grid-column: 2; margin: 0; }
+.deaths b { font-weight: 600; color: var(--parchment); font-variant-numeric: lining-nums; }
+.deaths { font-variant-numeric: lining-nums; }
 
 .sources ol { padding-left: 26px; font-size: 16px; font-variant-numeric: lining-nums; }
 .sources li { margin: 3px 0; }
@@ -126,6 +159,9 @@ figcaption strong { font-weight: 600; color: var(--parchment); }
   .calendar dd + dt { margin-top: 10px; }
   .home .calendar dt:not(:first-child) + dd { margin-top: 0; }
   .columns .column { width: 16px; }
+  .lines { grid-template-columns: minmax(0, 1fr); }
+  .table table { font-size: 16px; }
+  .group { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 2px 12px; }
 }
 @media print {
   #bar, #index, .back { display: none; }

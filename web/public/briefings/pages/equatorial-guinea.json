@@ -19,22 +19,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Obiang took power in a coup in 1979. He won the election of November 2022 with 97% of the vote, and international observers called it a sham. His Democratic Party holds all 100 seats in the Chamber of Deputies and all 55 in the Senate. The political opposition is repressed or co-opted, and no election has been described as free or fair. His son, Teodoro Nguema Obiang Mangue, is vice president. In January 2026 the government announced that the capital moves from Malabo to Ciudad de la Paz. In June the prime minister submitted the resignation of the whole government, after it missed its performance targets.",
+   "text": "Obiang took power in a coup in 1979. In the election of November 2022 the provisional count gave him 97% of the vote, and the World Bank gives 94.9% as the final result; international observers called the vote a sham. His Democratic Party holds all 100 seats in the Chamber of Deputies and all 55 in the Senate. The political opposition is repressed or co-opted, and no election has been described as free or fair. His son, Teodoro Nguema Obiang Mangue, is vice president. In January 2026 the government announced that the capital moves from Malabo to Ciudad de la Paz. In June the prime minister submitted the resignation of the whole government, after it missed its performance targets.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The country depends heavily on natural gas and oil. The economy shrank in 2023 and 2025, and the World Bank expects a further fall in 2026 and 2027. Income per person is high on paper, but extreme poverty remains. In February 2026 Equatorial Guinea and Cameroon agreed to extract gas from the Yoyo-Yolanda field together.",
+   "text": "The country depends heavily on natural gas and oil, and falling output drives the downturn. The economy shrank by 7.4% in 2023 and by an estimated 5.8% in 2025, and the World Bank expects a further fall of 3.5% over 2026–27. Income per person is high on paper, but poverty rose to 61% in 2025. In February 2026 Equatorial Guinea and Cameroon agreed to extract gas from the Yoyo-Yolanda field together.",
    "refs": [
     2,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -52,15 +54,16 @@
    "refs": [
     3,
     5,
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy contracts again: the World Bank forecasts a fall of 3.5% in 2026 and 3.4% in 2027, and growth of 2.2% only in 2028.",
+   "text": "The economy contracts again: the World Bank expects a fall of about 3.5% over 2026–27, because oil and gas output keeps falling, and growth of 2.2% only in 2028.",
    "refs": [
-    7
+    6,
+    8
    ]
   },
   {
@@ -68,7 +71,7 @@
    "text": "Who will lead the country after Obiang is undecided. His son is vice president, but succession depends on choices that the ruling party has not made public.",
    "refs": [
     1,
-    10
+    13
    ]
   }
  ],
@@ -77,15 +80,15 @@
    "date": "2027-11",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "date": "2029-11",
    "text": "Latest date for the next presidential election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -103,7 +106,7 @@
   "refs": [
    3,
    4,
-   11
+   20
   ]
  },
  "parties": [
@@ -128,7 +131,7 @@
    "aims": [],
    "refs": [
     4,
-    12
+    21
    ]
   },
   {
@@ -141,10 +144,64 @@
     "Self-determination for Bioko island, home of the Bubi people"
    ],
    "refs": [
-    11
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Equatorial Guinea. Two campaign groups want a different status for the islands: the Movement for the Self-Determination of Bioko Island, for the Bubi people, wants a state of Bioko, and Free Annobón wants a Republic of Annobón.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Equatorial Guinea has to build a new economy as its oil and gas output falls, while the UN expects its population to grow by about 60% by 2050. Whether the state's plan, Agenda 2035, diversifies the economy decides how those people find work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to grow from about 2.0 million now to 3.1 million in 2050. Fertility falls from 4.0 children per woman to 2.7 in 2050, so for decades there are many children to school and later to give work to, while the share of working-age people grows only from 59% to 63%. Migration matters too: the country has taken in workers from Cameroon, Nigeria and Gabon, and non-Africans are almost 10% of the people. Estimates of today's population differ, from 1.8 million (World Bank) to 2.0 million (UN).",
+    "refs": [
+     6,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Equatorial Guinea's Agenda 2035 plans to diversify the economy into blue, green and yellow sectors, a digital economy and tourism. The base for this is thin: 24% of people lack electricity, only 17% of jobs are formal, and unemployment is 13.7%. The World Bank expects AI in poorer countries to help most with medical diagnosis, advice for farmers and teaching, and warns that missing power, internet and skills widen the gap. Few of the jobs here are the kind of formal office work that AI changes most, but a digital economy would need them to grow.",
+    "refs": [
+     6,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy shrank by an estimated 5.8% in 2025 because oil and gas output fell, and the World Bank expects a fall of 3.5% over 2026–27. Oil production fell below 100,000 barrels a day in 2022, and under-investment and a lack of new finds are given as reasons. Income per person in 2024 was well below its peak of 2008. Public debt is 36.3% of GDP. The state works on tax and anti-corruption reforms, audits of the largest state companies and an end to fuel subsidies. A new capital, Ciudad de la Paz, was declared by decree in 2026.",
+    "refs": [
+     6,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The country lives from oil and gas, and these industries also bring pollution; with deforestation and weak waste systems they are named as the main environmental problems, and building and urban growth threaten forests and coasts. The state has not cut its dependence yet: 24% of people still lack electricity. Capacity was about 200 MW in 2014, and hydropower gave most renewable energy, including the 120 MW Djibloho Dam opened in 2012.",
+    "refs": [
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "President Teodoro Obiang has ruled since 1979, and his party holds nearly all seats, so the main long-term question is how power will pass on. In 2025 the International Court of Justice ruled for Equatorial Guinea in its sea border dispute with Gabon.",
+    "refs": [
+     6
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Equatorial Guinea",
@@ -172,6 +229,12 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Equatorial Guinea: overview",
+   "url": "https://www.worldbank.org/en/country/equatorialguinea/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Economy of Equatorial Guinea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1385742593",
    "date": "2026-11-15"
@@ -180,6 +243,16 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
   },
   {
    "title": "List of next general elections",
@@ -195,6 +268,38 @@
    "title": "Politics of Equatorial Guinea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390141939",
    "date": "2026-12-07"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Equatorial Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392266272",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Equatorial Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340124379",
+   "date": "2026-02-24"
+  },
+  {
+   "title": "Environmental issues in Equatorial Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1342317425",
+   "date": "2026-03-08"
   },
   {
    "title": "Movement for the Self-Determination of Bioko Island",

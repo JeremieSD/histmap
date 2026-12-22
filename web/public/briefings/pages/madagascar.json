@@ -34,10 +34,11 @@
   },
   {
    "title": "Economy",
-   "text": "Madagascar is one of the poorest countries: about 80% of people live in poverty. Two cyclones hit in early 2026, and Gezani destroyed about 75% of the city of Toamasina and killed at least 59 people. In April fuel shortages linked to the 2026 Iran war led to a 15-day energy emergency. In January the government lifted a 16-year ban on new mining permits, except for gold.",
+   "text": "Madagascar is one of the poorest countries: poverty estimates for 2025 range from 66.5% of people (World Bank) to about 80% (a $2.15-a-day line). Two cyclones hit in early 2026, and Gezani destroyed about 75% of the city of Toamasina and killed at least 59 people. In April fuel shortages linked to the 2026 Iran war led to a 15-day energy emergency. In January the government lifted a 16-year ban on new mining permits, except for gold.",
    "refs": [
     1,
-    3
+    3,
+    4
    ]
   }
  ],
@@ -47,7 +48,7 @@
    "text": "A presidential election takes place in September 2027, a date that the junta's own council set. Until then the transitional government under Randrianirina governs the country.",
    "refs": [
     2,
-    4
+    6
    ]
   },
   {
@@ -61,7 +62,7 @@
    "likelihood": "likely",
    "text": "The economy recovers slowly: the World Bank forecasts growth of 3.8% in 2026 and 4.5% in 2027, after 3% in 2025.",
    "refs": [
-    5
+    7
    ]
   }
  ],
@@ -71,14 +72,14 @@
    "text": "Presidential election, as set by the Council of the Presidency",
    "refs": [
     2,
-    4
+    6
    ]
   },
   {
    "date": "2029-07",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    4
+    6
    ]
   }
  ],
@@ -95,8 +96,8 @@
   "text": "The Assembly dates from the election of May 2024, and the Senate is suspended. Where the Assembly's groups stand towards the junta is unclear. The bloc of the former president, Andry Rajoelina, holds 84 of the 163 seats, and 50 members are independents.",
   "refs": [
    3,
-   6,
-   7
+   15,
+   16
   ]
  },
  "parties": [
@@ -122,9 +123,9 @@
    "seats": 84,
    "aims": [],
    "refs": [
-    6,
-    7,
-    8
+    15,
+    16,
+    17
    ]
   },
   {
@@ -138,10 +139,10 @@
     "Create wealth through work, production and innovation"
    ],
    "refs": [
-    6,
-    7,
-    9,
-    10
+    15,
+    16,
+    18,
+    19
    ]
   },
   {
@@ -152,11 +153,63 @@
    "seats": 4,
    "aims": [],
    "refs": [
-    6,
-    7
+    15,
+    16
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Madagascar. The military government, in power since October 2025, says that it faces plots against it, and it has arrested people over them.",
+  "refs": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Madagascar is on course to add 20 million people by 2050 while its economy grows more slowly than that needs. Cyclones and drought, and a weak grid and road network, decide whether this growth brings work or hunger.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Madagascar to grow from 33.5 million people in 2026 to 53.2 million in 2050, and to 85.3 million in 2100. A woman has 3.8 children on average, falling to 2.8 in 2050. The median age is 19, and the working-age share rises from 58% to 63% by 2050. The last census, in 2018, counted 25.7 million, and the UN figure projects growth since then. The population grows by 2.4% a year, faster than the economy's growth of about 3%, so income per person grows slowly and schools and jobs must grow faster than they do now. 17 million rural people live more than 2 km from an all-season road, which makes it harder for new workers to reach markets.",
+    "refs": [
+     3,
+     4,
+     8,
+     9
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI will change few jobs in Madagascar soon: in 2022 about 4% of workers were in occupations that it can change, and 0.7% in jobs where most tasks could be automated. In early 2026, 11% of people aged 15 to 64 used a generative AI tool. Most people do subsistence farming, human capital is among the lowest in the world, and roads, power and digital networks are weak, so the first effects will be at the margin: advice for farmers, health and schools where a connection exists. The customs service is the first public body to use AI: with IMF help it uses image analysis and risk scoring, and it reported customs revenue 68% higher in January 2025 than a year before.",
+    "refs": [
+     4,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth has averaged about 3% a year since the 2010s, which is not enough to create jobs or cut poverty while the population grows by 2.4%. Poverty was estimated at 66.5% in 2025. The World Bank points to low-productivity subsistence farming, weak infrastructure and recurring disasters as the causes, and asks for reform of governance and for better farm productivity. In 2026 the country is also in a political transition after the military takeover. How the next government handles energy, roads and cyclone damage will set the pace.",
+    "refs": [
+     1,
+     4
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Madagascar has the highest risk of cyclones in Africa, three to four a year, and the violent ones have doubled in the 25 years before 2018. Cyclones Gezani and Fytia hit in February 2026, and $60 million was mobilised for the response. The dry season is getting longer, and 80% of people live from farming. The 2021–2022 famine in the south followed the worst drought in four decades; an attribution study found that climate change may have raised the odds of the low rain only slightly, and that poverty, poor infrastructure and dependence on rain were the main factors. In 2018 two thirds of rural people and half of town people lacked safe drinking water. On energy, 760,000 households and companies gained access through grid and off-grid projects.",
+    "refs": [
+     4,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Madagascar",
@@ -174,6 +227,17 @@
    "date": "2026-12-14"
   },
   {
+   "title": "Madagascar: overview",
+   "url": "https://www.worldbank.org/en/country/madagascar/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -182,6 +246,43 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Madagascar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391232310",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Madagascar : la douane renforce son usage de l'IA avec l'appui du FMI",
+   "url": "https://osiris.sn/madagascar-la-douane-renforce-son-usage-de-l-ia-avec-l-appui-du-fmi.html",
+   "date": "2025-05-02",
+   "publisher": "OSIRIS (citing WeAreTechAfrica)"
+  },
+  {
+   "title": "Climate change in Madagascar",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373673792",
+   "date": "2026-09-07"
   },
   {
    "title": "National Assembly (Madagascar)",

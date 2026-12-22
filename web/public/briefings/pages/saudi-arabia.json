@@ -85,8 +85,8 @@
   "refs": [
    1,
    4,
-   7,
-   8
+   26,
+   27
   ]
  },
  "parties": [
@@ -101,7 +101,7 @@
     "Separation of powers; it has not said what should happen to the monarchy"
    ],
    "refs": [
-    7
+    26
    ]
   },
   {
@@ -114,10 +114,102 @@
     "Political representation and an end to absolute monarchy (a demand it made in 2011)"
    ],
    "refs": [
-    8
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "Saudi Arabia is in a war with the Houthis of Yemen that has been quiet since a 2022 UN-brokered truce and flared again in 2026. Since the Iran war began on 28 February, Iran has also struck Saudi oil refineries and the US embassy in Riyadh, and Saudi aircraft reportedly struck Iranian launch sites and Iranian-backed militias in Iraq. A drone attack from Iraqi territory closed the East-West oil pipeline on 11 September. Terrorist attacks, mainly by jihadists, peaked in 2015 and 2016, and only one incident was counted in 2019. The Uppsala Conflict Data Program counted 30 deaths on Saudi soil in the first three quarters of 2026, against 5 in 2025.",
+  "refs": [
+   2,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Houthis",
+    "short": "Houthis",
+    "stance": "fights",
+    "kind": "Zaydi Shia Islamist movement and army, backed by Iran",
+    "area": "Western Yemen, including Sanaa; attacks Saudi Arabia from there and along the border",
+    "strength": "About 350,000 members (2024)",
+    "aims": [
+     "Govern all of Yemen",
+     "Support movements against the United States, Israel and Saudi Arabia",
+     "A ceasefire in Gaza and an end to Israel's blockade, their demand to end the Red Sea attacks"
+    ],
+    "now": "They say they have blockaded Saudi Arabia since July 2026, ending four years of calm. Since September they have fired missiles and drones at the south, Riyadh and Yanbu. The coalition says it downed a drone near Mecca and that they hit a Medina power station; the Houthis deny this.",
+    "refs": [
+     2,
+     8,
+     9,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Saudi Arabia is expected to have about 12 million more people in 2050 and to be only slowly less dependent on oil. Whether jobs for its young citizens appear in the private sector, and whether Vision 2030 holds in a war, decides how much it will need foreign workers.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Saudi Arabia to grow from 35.2 million people to 47.7 million in 2050 and 71 million in 2100. Fertility is 2.3 children per woman and falls to 1.9 by 2050, but the median age is only 30 and people aged 65 or more are 3% of the population, rising to 8% in 2050. Between 2007 and 2021 the population rose by more than 40%. About 42% of residents are immigrants, mostly men, and the country has far more men than women. The labour market therefore has two parts: young citizens who look for work, and foreign workers who fill many posts.",
+    "refs": [
+     5,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Saudi Arabia wants to be a global leader in AI by 2030 under its National Data and AI Strategy, and it has a Responsible AI Policy. Use is already high: 29% of people aged 15 to 64 used a generative AI tool in early 2026, up from 24% a year before, against 18.8% worldwide. Office work is the kind of work that AI changes first, and in high-income countries 34% of workers are in jobs that it can change. In Saudi Arabia that touches both graduates seeking private-sector jobs and the 4.6 million non-Saudis who are employed. The World Bank gives unemployment of 2.8% in early 2025, with rising female participation; the main obstacle to diversification is a mismatch between graduates' skills and what private employers need.",
+    "refs": [
+     5,
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil gives about 90% of exports in older figures, and oil and gas about 55% of state revenue in newer ones. Saudi Arabia holds 18% of known petroleum reserves. Every five-year plan since 1970 has called for diversification, with little success. Vision 2030, launched in 2016 by Crown Prince Mohammed bin Salman, aims at a private-sector economy with the state as enabler, but by 2026 several megaprojects had been cut back or stopped, among them Neom. Before the 2026 attacks the World Bank expected growth of 4.6% a year in 2026 and 2027, with non-oil growth of 3.6%; the OECD now expects a fall of 2.7% in 2026. Whether non-oil growth can carry the budget is the central question.",
+    "refs": [
+     2,
+     5,
+     6,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The mean temperature rose by 2.1 degrees between 1979 and 2019, nearly three times the world average. In the 2010 heat wave Jeddah reached 52 degrees and eight power stations shut down, leaving cities without power. Saudi Arabia is among the biggest users of fossil fuels and, with Iran, is responsible for 40% of the region's CO2. Electricity use rises with population and industry. The state has pledged net zero, and in 2012 it announced a target of a third of its electricity from solar by 2032; scholars doubt the pledges because the state did not meet earlier goals. Its Red Sea coast, with dense cities, is exposed to sea level rise.",
+    "refs": [
+     18,
+     23,
+     25
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The security of Saudi Arabia in the next years depends on the Houthi war and on Iran. Allies are sending help: France plans to protect a Red Sea oil route, and Saudi Arabia signed defence deals with Syria and Qatar. The state postponed its investment conference to 2027 because of the attacks, which shows how war can slow the Vision 2030 plan.",
+    "refs": [
+     2,
+     9,
+     12
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Saudi Arabia",
@@ -148,6 +240,104 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Saudi Arabia in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387752653",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Houthi–Saudi conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392622007",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Houthi blockade of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382326193",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Terrorism in Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389134363",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Houthis in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390995841",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Red Sea crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392786916",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Houthis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392822423",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Houthis",
+   "url": "https://en.wikipedia.org/wiki/Houthis",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391199836",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Climate change in Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385193047",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Saudi Arabia",
+   "url": "https://oecd.ai/en/dashboards/national/saudi-arabia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Saudi Arabia: overview",
+   "url": "https://www.worldbank.org/en/country/saudiarabia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390633014",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Saudi Vision 2030",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392612782",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Climate change in the Middle East and North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
+   "date": "2026-12-10"
   },
   {
    "title": "National Assembly Party",

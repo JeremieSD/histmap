@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "Gold makes up 60% to 80% of export earnings, and oil adds about 10% of GDP, with the state company Staatsolie as the main producer. Bauxite ended as a main earner after Alcoa stopped its operations. Inflation was 9.2% in 2025 and unemployment 7.8%. The World Bank estimates growth of 4% in 2025 and forecasts 4% in 2026.",
+   "text": "Gold makes up 60% to 80% of export earnings, and oil adds about 10% of GDP, with the state company Staatsolie as the main producer. Bauxite ended as a main earner after Alcoa stopped its operations. Inflation was 9.2% in 2025 and unemployment 7.8%; the World Bank says inflation averaged about 11% in the first half of 2026, because of weather damage and higher energy prices. The World Bank's newest overview puts growth at 2.7% in 2025 and expects 3.9% in 2026, helped by investment ahead of offshore oil in 2028.",
    "refs": [
     4,
     5,
-    6
+    6,
+    7
    ]
   }
  ],
@@ -42,14 +43,15 @@
    "text": "The coalition governs with 34 of 51 seats until the next election, due on 25 May 2030.",
    "refs": [
     1,
-    7
+    9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The World Bank forecasts growth of 4% in 2026 and 4.5% in 2027, followed by a sharp jump to 20.5% in 2028.",
+   "text": "Growth speeds up with oil: the World Bank forecasts 3.9% in 2026 and 4.6% in 2027, followed by a sharp jump to 21.5% in 2028 when offshore oil production starts.",
    "refs": [
-    6
+    6,
+    7
    ]
   },
   {
@@ -57,8 +59,8 @@
    "text": "It is open how long the six-party coalition stays together. The NDP has only 18 of its 34 seats, and its partners each represent a different community, such as Maroon or Javanese Surinamese voters.",
    "refs": [
     1,
-    8,
-    9
+    10,
+    11
    ]
   }
  ],
@@ -68,7 +70,7 @@
    "text": "Latest date for the next parliamentary election and the election of the president",
    "refs": [
     1,
-    7
+    9
    ]
   }
  ],
@@ -101,8 +103,8 @@
    ],
    "refs": [
     1,
-    10,
-    11
+    19,
+    20
    ]
   },
   {
@@ -118,8 +120,8 @@
    ],
    "refs": [
     1,
-    8,
-    12
+    10,
+    21
    ]
   },
   {
@@ -128,10 +130,14 @@
    "role": "government",
    "position": "Social democratic, Third Way; strongest among Afro-Surinamese voters",
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Keep housing construction as a priority so that families no longer share one house (2025 campaign)",
+    "Give young people access to sport, culture and creativity as well as good education (2025 campaign)"
+   ],
    "refs": [
     1,
-    13
+    22,
+    23
    ]
   },
   {
@@ -143,7 +149,7 @@
    "aims": [],
    "refs": [
     1,
-    9
+    11
    ]
   },
   {
@@ -155,7 +161,7 @@
    "aims": [],
    "refs": [
     1,
-    14
+    24
    ]
   },
   {
@@ -167,7 +173,7 @@
    "aims": [],
    "refs": [
     1,
-    15
+    25
    ]
   },
   {
@@ -183,11 +189,65 @@
    "refs": [
     1,
     3,
-    16,
-    17
+    26,
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Suriname.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Suriname's population stops growing in the 2070s, but its economy changes much sooner: offshore oil is due to start in 2028. How the oil income is used, and whether the coast is protected from floods, will decide more than AI.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Suriname is small: about 645,000 people by the UN estimate, while the national estimate for 2022 was 624,900. A woman has 2.2 children on average, near the level that keeps a population stable, and the UN expects the rate to fall to 1.9 in 2050. The population then grows only slowly, to 734,000 in 2050, and peaks at about 753,000 in 2071 before it falls to 709,000 in 2100. The median age rises from 29 to 36 by 2050, and the share of people over 65 from 9% to 15%, a slow ageing. Birth rates differ by group: in 2012 Maroon women had 4.5 children and Indo-Surinamese women 1.8.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, while the world figure was 18.8% by mid-2026. In 2016, 24% of workers were in occupations that AI can change, and 5% in occupations where most tasks could be automated. Suriname has an economy of mining and, soon, oil, and its problem is skills: the World Bank says that shortages of skilled workers hold back growth. The World Bank's report on AI names tax collection as one area where AI can help developing countries, and better tax collection is a priority of the Surinamese government.",
+    "refs": [
+     7,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Mining gives nearly half of public revenue and more than 80% of exports. Offshore oil production is expected from 2028, and the World Bank projects growth of 21.5% in that year. The income can bring central government debt down from 106% of GDP in March 2026 to about 67% by 2028, and poverty from 19.6% to 14.3%. The World Bank also warns of Dutch disease (a rising currency and oil income that hurt other industries), and of weak governance. By a wider measure that counts health, schooling and nutrition, 46.5% of people were poor in 2022, mostly in the interior. Whether oil income creates work and pays for services there will decide this.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Forest covers 94.5% of the country, and Suriname has claimed a net-negative carbon economy since at least 2014. Gold mining and logging threaten this forest. The danger lies on the coast: 90% of human activity is on the low northern coast, and 68% of the population lives in areas at risk from sea level rise. Rivers flooded in 2006 and 2015 and people died. In its 2020 pledge, Suriname promised 35% renewable energy by 2030. Salt water and floods will test farming, which made up 9% of GDP in 2012.",
+    "refs": [
+     7,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "No ethnic group is a majority in Suriname, and many institutions, including political parties, follow ethnic lines. Most people live in the coastal plain, and Paramaribo has nearly half of the population. The groups have different birth rates, so the balance between them can change slowly. With parties that follow these lines, new income, such as oil, may be argued over by communities as well as by parties.",
+    "refs": [
+     4,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "National Assembly (Suriname)",
@@ -220,6 +280,17 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Suriname: overview",
+   "url": "https://www.worldbank.org/en/country/suriname/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -233,6 +304,42 @@
    "title": "Pertjajah Luhur",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388978506",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Suriname",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391572371",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Suriname",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1291710563",
+   "date": "2025-05-22"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   },
   {
    "title": "National Democratic Party (Suriname)",
@@ -255,6 +362,12 @@
    "title": "National Party of Suriname",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388982265",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Rusland: \"NPS is klaar om Suriname weer op koers te brengen\"",
+   "url": "https://srherald.com/suriname/2025/04/13/rusland-nps-is-klaar-om-suriname-weer-op-koers-te-brengen",
+   "date": "2025-04-13",
+   "publisher": "Suriname Herald"
   },
   {
    "title": "Brotherhood and Unity in Politics",

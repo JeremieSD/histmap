@@ -45,7 +45,7 @@
    "refs": [
     2,
     5,
-    8
+    9
    ]
   },
   {
@@ -69,7 +69,7 @@
    "date": "2031-05",
    "text": "Latest date for the next general election",
    "refs": [
-    8
+    9
    ]
   }
  ],
@@ -116,10 +116,48 @@
     "Government accountability and administrative reform"
    ],
    "refs": [
-    9
+    15
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in the Bahamas.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects the Bahamas to gain a few people until 2050 and then lose them, but the low islands are among the places in the Caribbean most exposed to sea level rise and hurricane rain. Tourism, between half and 70% of GDP, is the first thing at risk.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The population is about 405,000 and the UN expects it to peak at 424,300 in 2050 and then fall to 385,000 in 2100. Growth is slow, and women have only 1.4 children on average, well below the 2.1 that keep a number stable. The median age rises from 36 to 43 by 2050, and the share of people aged 65 or more rises from 12% to 21%, while the share of working age falls from 70% to 64%. About two thirds of the people live on New Providence, the island of Nassau. With fewer young people and more old people, the tourist workforce that employs about half or more of all workers will need to be filled from a smaller group.",
+    "refs": [
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The ILO counts 26% of Bahamian workers in occupations that AI can change, and 3.8% in jobs where most tasks could be automated, a little above the world average of 25%. Tourism employs between half and nearly 70% of the workforce, and financial services add about 9% of GDP. Hotel and restaurant work needs people on the spot, while bookings, accounts and bank work are office tasks. AI is more likely to change such tasks than to remove jobs.",
+    "refs": [
+     6,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Bahamas is named among the Caribbean states expected to be most affected by sea level rise, and among those expected to lose most tourism. A rise of 2 °C above pre-industrial levels could make extreme hurricane rainfall four to five times as likely. The Caribbean expects a sea level rise of about 1.4 metres by 2100. Tourism pays for half or more of the economy and the country imports about 80% of its food.",
+    "refs": [
+     5,
+     6,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the Bahamas",
@@ -157,9 +195,40 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Bahamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392273518",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "Free National Movement",

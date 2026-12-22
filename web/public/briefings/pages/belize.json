@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy is small and mostly private, and rests on agriculture, tourism and services. Citrus, sugar and bananas are the main exports, and a growing trade deficit follows low sugar and banana prices. Oil from Spanish Lookout is a new source of income. Electricity is the most expensive in the region. The World Bank expects growth of 2.4% in 2026, and unemployment was 8.9% in 2025.",
+   "text": "The economy is small and mostly private, and rests on agriculture, tourism and services. Citrus, sugar and bananas are the main exports, and a growing trade deficit follows low sugar and banana prices. Oil from Spanish Lookout is a new source of income. Electricity is the most expensive in the region. The World Bank expects growth of 2.4% in 2026, and says that unemployment fell to a record low of 1.9% in April 2026. A yearly figure for 2025 gave 8.9%, so the measures differ.",
    "refs": [
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -49,8 +50,8 @@
    "text": "The PUP governs until the next general election, due by 9 August 2030. With 26 of 31 seats it has a large margin.",
    "refs": [
     2,
-    7,
-    8
+    10,
+    11
    ]
   },
   {
@@ -74,7 +75,7 @@
    "date": "2030-08-09",
    "text": "General election, latest date",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -102,10 +103,10 @@
     "Finish the National Health Insurance rollout and build hospitals in San Pedro, Belmopan and Punta Gorda"
    ],
    "refs": [
-    8,
-    9,
-    10,
-    11
+    11,
+    17,
+    18,
+    19
    ]
   },
   {
@@ -123,11 +124,57 @@
    "refs": [
     2,
     3,
-    8,
-    12
+    11,
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "Belize has no armed conflict of its own. The Mexican drug war, which began in 2006, reaches it, as it does Guatemala and Honduras. In the south, the Maya Leaders Alliance, a political party, seeks autonomy for the Maya peoples of Toledo District.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Belize still grows, but the UN expects its population to peak around 2063 and then fall. Its small economy, tied to tourism, fuel imports and storms, has to prepare for an older population and costly disasters.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Belize is the most sparsely populated country in Central America. A woman has 2.0 children on average, and the UN expects 1.8 in 2050, below the 2.1 that keep a population stable. Even so, the number of people grows from about 429,000 now (the World Bank says roughly 415,000) to 517,000 in 2050 and peaks near 528,000 in 2063, then falls to 447,000 in 2100. The median age rises from 27 to 38 in 2050. The share of people over 65 grows from 5% to 13% in 2050 and reaches 32% in 2100, so the pressure of pensions and care comes mostly after 2050.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In an older ILO count (2016), 22% of Belize's workers had an occupation that generative AI can change, and 2.5% one in which most tasks can be automated. The economy rests on tourism, agriculture and remittances, so the jobs most open to AI change are in services such as tourism and banking, while farm and fishing work changes less. Labour force participation, especially among women, fell to 53.9% in April 2026 from 59.1% a year earlier. The World Bank links the gain of AI in poorer countries to reliable electricity, internet and skills, and Belize is a net energy importer.",
+    "refs": [
+     7,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Public debt fell from 103% of GDP in 2020 to about 70% in 2025, and the World Bank reports a record low unemployment of 1.9% in April 2026. Growth is slowing, from 2.6% in 2025 to a projected 2.4% in 2026. With tourism, farming and remittances, and with a currency pegged to the US dollar, Belize follows the United States economy and the price of fuel. Whether debt stays under control depends on those outside shocks and on the cost of storms.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Belize is one of the most disaster-prone countries in the world, and natural disasters cost nearly 4% of GDP each year. Hurricanes have played a key and often devastating role in its history, and the World Bank also names El Niño droughts as a risk. Energy comes from imported fossil fuels, biomass, hydro and imported electricity, and as a net energy importer with a currency pegged to the US dollar, Belize is exposed to world fuel prices. Projects now aim to make the electricity system more reliable and to bring in more renewable energy, with IFC support for private solar investment. Crude oil was found at Spanish Lookout in 2006, and it is now a source of income.",
+    "refs": [
+     4,
+     7,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Belize",
@@ -160,6 +207,22 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Belize: overview",
+   "url": "https://www.worldbank.org/en/country/belize/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -168,6 +231,32 @@
    "title": "House of Representatives (Belize)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388745963",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Belize",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381952947",
+   "date": "2026-10-25"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Belize",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355004819",
+   "date": "2026-05-19"
   },
   {
    "title": "People's United Party",

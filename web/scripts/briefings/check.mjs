@@ -1,6 +1,6 @@
 // The rules of a country page. checkPage: the form of a page (also a unit test over all pages).
 // checkAgainstDossier: every name and number of a draft must be in the source text that the writer had.
-import { LIKELIHOOD, ROLES, isDate, lastDay } from '../../src/countries/model.js';
+import { LIKELIHOOD, ROLES, STANCES, TOPICS, isDate, lastDay } from '../../src/countries/model.js';
 
 export const TITLES = ['Politics', 'Economy', 'Society', 'Security', 'Foreign relations'];
 const words = (s) => s.trim().split(/\s+/).length;
@@ -12,6 +12,10 @@ export function prose(p) {
     ...p.situation.map((s) => [`situation ${s.title}`, s.text]),
     ...p.calendar.map((c, i) => [`calendar ${i + 1}`, c.text]),
     ...p.expected.map((e, i) => [`expected ${i + 1}`, e.text]),
+    ['armed', p.armed.text],
+    ...p.armed.groups.flatMap((g) => [[`${g.name}, now`, g.now], [`${g.name}, area`, g.area ?? ''], [`${g.name}, strength`, g.strength ?? ''], ...g.aims.map((a, i) => [`${g.name}, aim ${i + 1}`, a])]),
+    ['longTerm summary', p.longTerm.summary],
+    ...p.longTerm.parts.map((s) => [`longTerm ${s.title}`, s.text]),
     ...(p.partiesNote ? [['partiesNote', p.partiesNote.text]] : []),
     ...p.parties.flatMap((q) => q.aims.map((a, i) => [`${q.name}, aim ${i + 1}`, a])),
   ];
@@ -34,6 +38,8 @@ export function checkPage(p, sourceCount = p.sources?.length ?? 0) {
   };
 
   for (const key of ['situation', 'calendar', 'expected', 'parties', 'leaders']) if (!Array.isArray(p[key])) return [`${key}: not a list`];
+  if (!Array.isArray(p.armed?.groups)) return ['armed: { text, refs, groups } is necessary, also when there is no group'];
+  if (!Array.isArray(p.longTerm?.parts)) return ['longTerm: { summary, parts } is necessary'];
   need(/^\d{4}-\d\d-\d\d$/.test(p.asOf ?? ''), 'asOf: not a date');
   text(p.summary, 'summary', 12, 50);
   text(p.system, 'system', 1, 14);
@@ -70,6 +76,33 @@ export function checkPage(p, sourceCount = p.sources?.length ?? 0) {
     text(e.text, `expected ${i + 1}`, 10, 60);
     refs(e.refs, `expected ${i + 1}`);
   });
+
+  text(p.armed.text, 'armed', 8, 120);
+  refs(p.armed.refs, 'armed');
+  need(p.armed.groups.length <= 14, 'armed: 14 groups at most');
+  for (const g of p.armed.groups) {
+    const where = `armed, ${g.name}`;
+    need(g.name, 'armed: a group has no name');
+    need(Object.hasOwn(STANCES, g.stance), `${where}: stance "${g.stance}"`);
+    text(g.kind, `${where}, kind`, 1, 9);
+    if (g.area !== null) text(g.area, `${where}, area`, 1, 22);
+    if (g.strength !== null) text(g.strength, `${where}, strength`, 1, 16);
+    text(g.now, `${where}, now`, 6, 50);
+    need(Array.isArray(g.aims) && g.aims.length <= 3, `${where}: 3 aims at most (an empty list when none is known)`);
+    (g.aims ?? []).forEach((a, i) => text(a, `${where}, aim ${i + 1}`, 2, 30));
+    refs(g.refs, where);
+  }
+  need(new Set(p.armed.groups.map((g) => g.name)).size === p.armed.groups.length, 'armed: a group is there two times');
+
+  const { summary, parts } = p.longTerm;
+  text(summary, 'longTerm summary', 12, 50);
+  need(parts.length >= 3 && parts.length <= 6, 'longTerm: 3 to 6 parts');
+  for (const title of ['Population', 'AI and work', 'Climate and energy']) need(parts.some((s) => s.title === title), `longTerm: the part "${title}" is missing`);
+  need(parts.every((s, i) => TOPICS.includes(s.title) && (!i || TOPICS.indexOf(parts[i - 1].title) < TOPICS.indexOf(s.title))), `longTerm: the titles are, in this order: ${TOPICS.join(', ')}`);
+  for (const s of parts) {
+    text(s.text, `longTerm ${s.title}`, 30, 140);
+    refs(s.refs, `longTerm ${s.title}`);
+  }
 
   if (p.chamber) need(p.chamber.name && Number.isInteger(p.chamber.seats) && p.chamber.seats > 0, 'chamber: name and seats are necessary');
   else need(p.chamber === null, 'chamber: use null when there is no parliament');
@@ -123,6 +156,10 @@ export function checkAgainstDossier(p, dossier) {
   for (const q of p.parties) {
     if (!has(q.name)) bad.push(`party "${q.name}" is not in the sources`);
     if (q.short && !has(q.short)) bad.push(`short name "${q.short}" is not in the sources`);
+  }
+  for (const g of p.armed.groups) {
+    if (!has(g.name)) bad.push(`armed group "${g.name}" is not in the sources`);
+    if (g.short && !has(g.short)) bad.push(`short name "${g.short}" is not in the sources`);
   }
   const known = new Set(digits(dossier).match(NUMBER) ?? []);
   // A rounded value is good: 48,985 -> 49,000, 0.17 -> 0.2, 68,997,455 -> 69 million.

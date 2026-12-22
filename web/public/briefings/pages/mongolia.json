@@ -29,12 +29,13 @@
   },
   {
    "title": "Economy",
-   "text": "Mining drives the economy, and minerals are more than 80% of exports. In 2022, 78% of exports went to China, so growth follows Chinese demand and world mining markets. On 17 June 2026 protesters blocked the road for copper exports from the Oyu Tolgoi mine, run by Rio Tinto. They demand a larger domestic share of mining revenue. Inflation was 8.6% in 2025.",
+   "text": "Mining drives the economy, and minerals are more than 80% of exports. In 2022, 78% of exports went to China, so growth follows Chinese demand and world mining markets. On 17 June 2026 protesters blocked the road for copper exports from the Oyu Tolgoi mine, run by Rio Tinto. They demand a larger domestic share of mining revenue. GDP grew 7.8% in the first half of 2026, and the World Bank expects 5.7% for the year. Inflation was 8.6% in 2025.",
    "refs": [
     1,
     2,
     5,
-    6
+    6,
+    7
    ]
   }
  ],
@@ -48,10 +49,11 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong, with World Bank forecasts of 5% in 2026 and 5.5% in 2027 and 2028, on the back of mining.",
+   "text": "Growth stays strong: the World Bank expects 5.7% in 2026 and about 5.5% a year in the medium term, on the back of mining.",
    "refs": [
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -67,7 +69,7 @@
    "text": "The dispute over mining revenue continues. Protesters demanded a larger domestic share in June, and some people in the Democratic Party favour more national control of minerals.",
    "refs": [
     2,
-    8
+    9
    ]
   }
  ],
@@ -84,7 +86,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     3,
-    7
+    10
    ]
   }
  ],
@@ -105,10 +107,15 @@
    "role": "government",
    "position": "Social democratic",
    "seats": 68,
-   "aims": [],
+   "aims": [
+    "Use mining revenue to solve the housing of citizens (2024 platform)",
+    "Put the Sovereign Wealth Fund to work and improve state company governance, floating their shares abroad (2024 platform)",
+    "Set up a special corruption court and a whistleblower mechanism, with transparent mining licences (2024 platform)"
+   ],
    "refs": [
     3,
-    9
+    17,
+    18
    ]
   },
   {
@@ -123,7 +130,7 @@
    ],
    "refs": [
     3,
-    10
+    19
    ]
   },
   {
@@ -138,7 +145,7 @@
    ],
    "refs": [
     3,
-    11
+    20
    ]
   },
   {
@@ -154,7 +161,7 @@
    ],
    "refs": [
     3,
-    8
+    9
    ]
   },
   {
@@ -166,10 +173,56 @@
    "aims": [],
    "refs": [
     3,
-    12
+    21
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Mongolia.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Mongolia is one of the few Asian countries that will keep growing to 2100, but its herding land is drying and most of its wealth comes from mines. Whether its young population finds work outside mining decides how it looks in 2050.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Mongolia has 2.5 children on average, down from over 6 in 1980, and the UN expects 2.0 in 2050. The population grows from 3.6 million now to 4.5 million in 2050 and 5.5 million in 2100, and is still rising then. The median age is 27 and rises to 32 in 2050, when 13% of people will be 65 or older, double today's share. The working-age share stays near 64%, so a large generation will look for work in the 2030s and 2040s.",
+    "refs": [
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 17% of people aged 15 to 64 used a generative AI tool in early 2026, near the world figure of 18.8%. The ILO finds 20% of workers in jobs that AI can change (2025) and 1.4% in jobs where most tasks could be automated. The economy rests on mining, and the World Bank says that growth from mines has created few jobs elsewhere. Without more private firms and skilled work, AI has little to change yet. Fuel supply problems also weigh on firms, and Mongolia imports 98% of its fuel.",
+    "refs": [
+     1,
+     7,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Mongolia became an upper-middle-income country in 2024. Its growth rests on mining: GDP grew 7.8% in the first half of 2026, but private activity and jobs grew little, and non-mining growth of 4.3% mainly reflected the rebound of farming after a dzud, a severe winter event that hits herders. The World Bank warns that the state relies on mineral income, that spending on pensions, wages and infrastructure is rising, and that fuel shortages could slow growth. In 2022, 27.1% of people lived under the national poverty line.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Herders are the first to feel the climate. The country has warmed by at least 1.8 °C since 1940, extreme events such as dzuds and storms have doubled from about 20 a year to 40 a year since 2000, and glaciers have lost over a third of their surface since 1990. About 90% of pasture shows some desertification, and the Gobi is expected to move north by 6–7 km a year, so many herders move to the city for work. Mongolia imports 98% of its fuel and is building its first oil refinery. It burns coal for 87% of its electricity (2019), so it faces a double change: dry land and a coal-based power system.",
+    "refs": [
+     1,
+     14,
+     15,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Mongolia",
@@ -202,9 +255,15 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
+   "title": "Mongolia: overview",
+   "url": "https://www.worldbank.org/en/country/mongolia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
   },
   {
    "title": "Democratic Party (Mongolia)",
@@ -212,9 +271,50 @@
    "date": "2026-12-21"
   },
   {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Environmental issues in Mongolia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374378448",
+   "date": "2026-09-11"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Energy in Mongolia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380153859",
+   "date": "2026-10-14"
+  },
+  {
    "title": "Mongolian People's Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392434489",
    "date": "2026-12-19"
+  },
+  {
+   "title": "Guest post: Election Platforms on Extractive Sector Governance",
+   "url": "https://blogs.ubc.ca/mongolia/?p=9166",
+   "date": "2024",
+   "publisher": "Mongolia Focus (UBC)"
   },
   {
    "title": "HUN Party",

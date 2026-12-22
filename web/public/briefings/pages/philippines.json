@@ -52,8 +52,8 @@
    "text": "Congress votes on 23 December on Tito Sotto as vice president. The outcome depends on both houses. In the House, Marcos's allies hold 286 of 318 seats, and the Senate is more mixed after the 2025 election.",
    "refs": [
     2,
-    7,
-    8
+    19,
+    20
    ]
   },
   {
@@ -61,7 +61,7 @@
    "text": "The presidential election on 8 May 2028 is for an open seat, because Marcos cannot run again. The president and vice president are elected separately, so they may come from different camps.",
    "refs": [
     3,
-    6
+    21
    ]
   },
   {
@@ -92,7 +92,7 @@
    "text": "Presidential and general election",
    "refs": [
     3,
-    6
+    21
    ]
   }
  ],
@@ -106,12 +106,12 @@
   "seats": 318
  },
  "partiesNote": {
-  "text": "Party switching is common, and political families and celebrities dominate politics. House seat counts here are party totals, including members in the majority, the minority and the independents. Vice President Sara Duterte, now removed, came from the Davao regional party Hugpong ng Pagbabago, and the Duterte camp has allies in the Senate. The six Liberal Party members are split: three sit in the majority and three in the minority.",
+  "text": "Party switching is common, and political families and celebrities dominate politics. House seat counts are party totals, including members in the majority, the minority and the independents. Vice President Sara Duterte, now removed, came from the Davao regional party Hugpong ng Pagbabago, and the Duterte camp has allies in the Senate. The six Liberal Party members are split: three sit in the majority and three in the minority.",
   "refs": [
    1,
    3,
-   7,
-   8
+   19,
+   20
   ]
  },
  "parties": [
@@ -126,9 +126,9 @@
     "Hold peace talks with Muslim separatists and communist rebels"
    ],
    "refs": [
-    7,
-    8,
-    9
+    19,
+    20,
+    31
    ]
   },
   {
@@ -142,10 +142,10 @@
     "Release health-programme budget funds automatically when the budget law takes effect, with no cuts or impoundment"
    ],
    "refs": [
-    7,
-    10,
-    11,
-    12
+    19,
+    32,
+    33,
+    34
    ]
   },
   {
@@ -159,8 +159,8 @@
     "Support for overseas Filipino workers: skills training, retirement plans, health insurance and scholarships"
    ],
    "refs": [
-    7,
-    13
+    19,
+    35
    ]
   },
   {
@@ -171,8 +171,8 @@
    "seats": 36,
    "aims": [],
    "refs": [
-    7,
-    14
+    19,
+    36
    ]
   },
   {
@@ -183,8 +183,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    7,
-    15
+    19,
+    37
    ]
   },
   {
@@ -200,11 +200,131 @@
     "Cleaner air and water and programmes against climate change"
    ],
    "refs": [
-    7,
-    16
+    19,
+    38
    ]
   }
  ],
+ "armed": {
+  "text": "Several insurgencies go on in a civil conflict that began in 1969; one is by Islamic State groups, and the drug war is counted as a part of it. The Uppsala Conflict Data Program counted 144 deaths in armed conflict in 2025 and 137 in the first three quarters of 2026. The insurgents are communist rebels and jihadist groups that pledged allegiance to the Islamic State. One of them, Dawlah Islamiyah (formerly the Maute Group), fought in the siege of Marawi in 2017; reports differ on whether it is still active or dissolved in May 2026. The Moro Islamic Liberation Front is inactive as an armed group after peace deals. Attackers from the south also raid Sabah in Malaysia.",
+  "refs": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "New People's Army",
+    "short": "NPA",
+    "stance": "fights",
+    "kind": "Maoist communist rebels",
+    "area": "Historically the countryside; the Communist Party claimed 73 of 81 provinces in 2018",
+    "strength": "About 785 (claim of the government task force NTF-ELCAC, 2025)",
+    "aims": [
+     "A \"people's democratic revolution\" that replaces what it calls the \"bourgeois reactionary puppet government\""
+    ],
+    "now": "Has waged guerrilla war since 1969 as the armed wing of the Communist Party. The party claimed in 2018 that it operated in 73 of 81 provinces; the government task force put the NPA's strength at only about 785 in 2025.",
+    "refs": [
+     9,
+     14
+    ]
+   },
+   {
+    "name": "Abu Sayyaf",
+    "short": "ASG",
+    "stance": "fights",
+    "kind": "Jihadists tied to the Islamic State",
+    "area": "Islands of Jolo and Basilan in the south-west; its attacks reach Sabah in Malaysia",
+    "strength": "About 50 members (estimate of the Philippine army, December 2025)",
+    "aims": [],
+    "now": "Has shrunk from about 1,250 members in 2000 to about 20 in 2023 and 50 in the army's estimate of December 2025. It uses bombings, kidnappings and extortion, and bombed a ferry in 2004, killing 116 people. Its goals seem to have switched between crime for money and ideology.",
+    "refs": [
+     8,
+     12,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "Bangsamoro Islamic Freedom Fighters",
+    "short": "BIFF",
+    "stance": "fights",
+    "kind": "Jihadist splinter of the MILF",
+    "area": "Mostly Maguindanao del Sur and central Mindanao",
+    "strength": "About 80 (2022)",
+    "aims": [
+     "Full independence for the Moro people rather than autonomy, the aim of its founder who broke with the MILF in 2008"
+    ],
+    "now": "Split into three factions after its founder died; one has aligned with the Islamic State and the other two are less radical.",
+    "refs": [
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Moro Islamic Liberation Front",
+    "short": "MILF",
+    "stance": "truce",
+    "kind": "Moro autonomy movement, formerly armed",
+    "area": "The Bangsamoro region of Mindanao and nearby islands",
+    "strength": "Claimed 40,000 combatants, 26,000 of them decommissioned",
+    "aims": [
+     "Autonomy for the Moro people"
+    ],
+    "now": "Is inactive as an armed group but active as a political organisation. After the Bangsamoro Organic Law of 2018 it announced that it would disarm its fighters; a peace agreement with the government dates from 2014.",
+    "refs": [
+     7,
+     10
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "The Philippines will grow until about 2057 and stay younger than most of East Asia, but sea level, typhoons and a dependence on overseas workers and call centres make its future less secure. How many good jobs the economy makes decides if the young population is an advantage.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Fertility has fallen fast, from 3.75 children per woman in 2000 to about 1.9 now, and the UN expects 1.7 by 2050. The population still grows from 118 million (the 2024 census counted 112.7 million) to 134 million in 2050 and peaks near 135 million around 2057, then falls to 114 million in 2100. The median age rises from 27 to 36 by 2050, but people aged 65 or more are still only 11% in 2050. The working-age share stays near 69%, so the country must create jobs for many young people for two more decades.",
+    "refs": [
+     22,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The Philippines lives from business process outsourcing, work that foreign firms send to call centres and offices in the country, and that is the kind of office work that AI changes first. The ILO finds 28% of workers in jobs that AI can change (2024), and 3.6% in jobs where most tasks could be automated. Use is already high: about 20% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world average. The state has a National AI Strategy Roadmap 2.0, built on a 2021 roadmap, and in 2025 it did an AI readiness assessment with UNESCO. Chips are another role: the country does assembly, testing and packaging for the electronics industry rather than chip design.",
+    "refs": [
+     4,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The Philippines became an upper-middle-income country in 2025, with GNI per capita of US$4,850, after growth of 5.8% a year from 2021 to 2025. The economy runs on services, remittances from overseas Filipinos and outsourcing. Growth slowed to 4.4% in 2025 and is forecast at 3.7% in 2026, as weak investment and the oil price shock from the Middle East conflict hit households. The goal for 2040 is a mostly middle-class society in which no one lives in poverty. The World Bank says the outlook depends on a recovery of public investment in 2027 and on reforms that attract private investment.",
+    "refs": [
+     5,
+     24
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Philippines is among the most disaster-prone countries: about 20 typhoons a year come near it, a quarter of them destructive, and Typhoon Odette in 2021 affected 9.9 million people. Along its coasts the sea has risen 7 to 10 cm per decade, about three times the world average. Metro Manila is also sinking from groundwater pumping, by up to 109 mm a year in one northern zone, and relative sea level there could rise by 1.5 to 2 m by 2100 in a high-emissions case. The state aims for 50% renewable capacity by 2030, from about 22% in 2023, and a cut of up to 75% in emissions by 2030.",
+    "refs": [
+     29,
+     30
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Philippines",
@@ -232,9 +352,71 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Civil conflict in the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389491962",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Philippines and the Islamic State",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390574574",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "New People's Army rebellion",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392785994",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Moro Islamic Liberation Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392221882",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Cross border attacks in Sabah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386217914",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Maute Group",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381015823",
+   "date": "2026-10-19"
+  },
+  {
+   "title": "New People's Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390650204",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Abu Sayyaf",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392780267",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Abu Sayyaf",
+   "url": "https://en.wikipedia.org/wiki/Abu_Sayyaf",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Bangsamoro Islamic Freedom Fighters",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389392157",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Bangsamoro Islamic Freedom Fighters",
+   "url": "https://en.wikipedia.org/wiki/Bangsamoro_Islamic_Freedom_Fighters",
+   "date": "2026-12-03",
+   "publisher": "Wikipedia"
   },
   {
    "title": "House of Representatives of the Philippines",
@@ -245,6 +427,57 @@
    "title": "2025 Philippine general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1383741805",
    "date": "2026-11-04"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389197732",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Philippines: overview",
+   "url": "https://www.worldbank.org/en/country/philippines/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of the Philippines",
+   "url": "https://oecd.ai/en/dashboards/national/philippines",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Science and technology in the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388833681",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Climate change in the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390596477",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Renewable energy in the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385751511",
+   "date": "2026-11-15"
   },
   {
    "title": "Lakas–CMD",

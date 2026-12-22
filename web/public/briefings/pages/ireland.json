@@ -63,7 +63,7 @@
    "text": "The next Dáil election must be held by January 2030. The government has 90 of 174 seats and three supporters, so it can last until then if those supporters stay.",
    "refs": [
     3,
-    8
+    9
    ]
   },
   {
@@ -122,15 +122,15 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    7,
-    8
+    9,
+    10
    ]
   },
   {
    "date": "2032-10",
    "text": "Next presidential election",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -162,7 +162,7 @@
    ],
    "refs": [
     3,
-    9
+    19
    ]
   },
   {
@@ -177,7 +177,7 @@
    ],
    "refs": [
     3,
-    10
+    20
    ]
   },
   {
@@ -195,7 +195,7 @@
    "refs": [
     2,
     3,
-    11
+    21
    ]
   },
   {
@@ -212,7 +212,7 @@
    ],
    "refs": [
     3,
-    12
+    22
    ]
   },
   {
@@ -228,7 +228,7 @@
    ],
    "refs": [
     3,
-    13
+    23
    ]
   },
   {
@@ -245,7 +245,7 @@
    ],
    "refs": [
     3,
-    14
+    24
    ]
   },
   {
@@ -257,7 +257,7 @@
    "aims": [],
    "refs": [
     3,
-    15
+    25
    ]
   },
   {
@@ -274,7 +274,7 @@
    ],
    "refs": [
     3,
-    16
+    26
    ]
   },
   {
@@ -290,10 +290,51 @@
    ],
    "refs": [
     3,
-    17
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Ireland. In July 2026 the Gardaí, the Irish police, stopped a car in County Monaghan that held a bomb, which they suspected was for dissident republicans in Northern Ireland, and a woman was remanded and a man was charged in connection with it. Criminal gangs are active in drug trafficking and other crime.",
+  "refs": [
+   2,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Ireland keeps growing until the early 2050s, helped by migration, while its people age. Its heavy use of AI and its foreign-owned firms tie its jobs and tax income to global technology. Its energy still comes mostly from imported fossil fuels.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Ireland had 3.75 children per woman in 1960 and has 1.6 now. That is below the 2.1 that keeps a population stable, but the UN still expects the population to grow from 5.4 million to a peak of about 6.0 million in 2053, then to fall to 5.3 million in 2100. With so few births, the growth depends on people moving in. The median age rises from 39 to 43 in 2050, and the share of people aged 65 or more from 17% to 26%, while the share aged 15 to 64 falls from 66% to 58%, so fewer workers will support each pensioner.",
+    "refs": [
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Irish people are heavy users of generative AI: 48% of those aged 15 to 64 in early 2026, against a world figure of 18.8%. The International Labour Organization (ILO) counts 40% of workers in jobs that generative AI can change. The economy is tied to technology: foreign multinationals employ a quarter of the private workforce, and the national internet exchange runs from data centres in Dublin and Cork. The state's plan to 2030, Digital Ireland, names possible job displacement as a risk next to the gains, and a separate AI strategy for health care covers 2026 to 2030.",
+    "refs": [
+     1,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Ireland depends on imported fossil fuels, which gave 82.7% of its energy in 2023; renewables gave 14.1% of primary energy and 40.1% of electricity in 2024. Agriculture, mainly cattle, was the largest source of greenhouse gases in 2019 with 35.3%. The Climate Action Plan 2024 aims to halve emissions by 2030 and reach net zero by 2050. Rising temperatures bring more heatwaves, rain and storms. A 2020 study expects up to 17% less summer rain by 2050 if emissions stay high, and sea temperatures hit a record in the marine heatwave of 2023.",
+    "refs": [
+     17,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Republic of Ireland",
@@ -326,14 +367,64 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Organised crime in Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375570315",
+   "date": "2026-09-18"
   },
   {
    "title": "Next Irish general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389812634",
    "date": "2026-12-05"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Ireland",
+   "url": "https://oecd.ai/en/dashboards/national/ireland",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Telecommunications in the Republic of Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376978031",
+   "date": "2026-09-27"
+  },
+  {
+   "title": "Internet in the Republic of Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391366016",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Climate change in the Republic of Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378437561",
+   "date": "2026-10-04"
+  },
+  {
+   "title": "Energy in Ireland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391477826",
+   "date": "2026-12-14"
   },
   {
    "title": "Fianna Fáil",

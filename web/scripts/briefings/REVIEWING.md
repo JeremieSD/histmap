@@ -24,6 +24,16 @@ Check in this order:
    factors". A reader with no knowledge of the country must understand each sentence. Plain, natural, neutral English.
 5. **What comes next.** `likely`, `possible` and `open` fit the evidence. An `open` item says what is undecided and
    what decides it. `next.by` is `true` only for a legal limit.
-6. **Refs** point to the sources that support the text (numbers of the `SOURCE` headings).
+6. **Armed groups** (`briefings-work/dossiers-long/<id>.md`, sources L1, L2, ...). Is each group active now, in this
+   country, and with the right `stance`? Is a group missing that the conflict sources name as a main actor? Has each
+   number of fighters its year? A quiet country must not sound dangerous, and a war must not sound small. Aims as the
+   group says them; claims with their holder.
+7. **The long term.** Are the numbers those of the dossier, and is a projection told as a projection? Is a plan
+   given with its year, and is it still a plan? Does the text say what the numbers mean here, or does it only list
+   them? Would the paragraph about AI fit any other country? Then it says nothing: make it about this one.
+8. **One page, one story.** The older parts and the new parts must agree. The overviews of the World Bank in the second
+   dossier are newer (autumn 2026) than many numbers of the first one: use the newer number for growth, inflation, debt or
+   unemployment in both, or say why two numbers differ (another year, another group of people, another office).
+9. **Refs** point to the sources that support the text (numbers of the `SOURCE` headings; `"l3"` = SOURCE L3).
 
 Then run `node scripts/briefings/finish.mjs --check <id> ...` and repair until each id gives "good".

@@ -2,7 +2,7 @@
  "id": "chile",
  "name": "Chile",
  "asOf": "2026-12-22",
- "summary": "José Antonio Kast, a conservative president, took office in March 2026 after a landslide win. His camp has no majority of its own in the Chamber, and the OECD expects the economy to shrink in 2026.",
+ "summary": "José Antonio Kast, a conservative president, took office in March 2026 after a landslide win. His camp has no majority of its own in the Chamber, and the economy has lost speed in 2026: forecasts range from a small fall (OECD) to 0.8% growth (World Bank).",
  "system": "Unitary presidential republic",
  "leaders": [
   {
@@ -23,12 +23,13 @@
   },
   {
    "title": "Economy",
-   "text": "The OECD expects the economy to shrink by 0.6% in 2026 after growth of 2.6% in 2025. Unemployment was 9% and inflation 4.2% in 2025. Copper makes up about 60% of exports. Kast suspended 43 environmental regulations on 17 March. In July the United States put a 12.5% tariff on Chile. In November Chile signed an economic partnership agreement with the Philippines.",
+   "text": "The OECD expects the economy to shrink by 0.6% in 2026 after growth of 2.6% in 2025, while the newer World Bank forecast is growth of 0.8%. The World Bank says that unemployment rose from 8.0% in December 2025 to 9.4% in June 2026, and that inflation rose to 4.3% because of higher oil prices. Copper makes up about 60% of exports. Kast suspended 43 environmental regulations on 17 March. In July the United States put a 12.5% tariff on Chile. In November Chile signed an economic partnership agreement with the Philippines.",
    "refs": [
     1,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -42,7 +43,7 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The economy weakens before it recovers. The OECD forecasts a fall of 0.6% in 2026, then growth of 2.3% in 2027 and 2.9% in 2028.",
+   "text": "The economy weakens before it recovers. The OECD forecasts a fall of 0.6% in 2026, then growth of 2.3% in 2027 and 2.9% in 2028; the World Bank expects growth of 0.8% in 2026 and 3.0% in 2027.",
    "refs": [
     6
    ]
@@ -52,7 +53,7 @@
    "text": "The next presidential and parliamentary elections are due by November 2029. Kast's term runs from 2026 to 2030.",
    "refs": [
     2,
-    7
+    12
    ]
   },
   {
@@ -69,7 +70,7 @@
    "date": "2029-11",
    "text": "Latest date for the next presidential and parliamentary elections",
    "refs": [
-    7
+    12
    ]
   }
  ],
@@ -86,7 +87,7 @@
   "text": "The Party of the People sits as an independent bloc, tied to neither the government nor the opposition; it appears below as opposition only because no other role fits. The National Libertarian Party split from the Republicans and backs the government without joining it.",
   "refs": [
    2,
-   8
+   21
   ]
  },
  "parties": [
@@ -103,7 +104,7 @@
    ],
    "refs": [
     2,
-    9
+    22
    ]
   },
   {
@@ -118,8 +119,8 @@
    ],
    "refs": [
     2,
-    10,
-    11
+    23,
+    24
    ]
   },
   {
@@ -135,8 +136,8 @@
    ],
    "refs": [
     2,
-    12,
-    13
+    25,
+    26
    ]
   },
   {
@@ -149,7 +150,7 @@
    "refs": [
     2,
     3,
-    8
+    21
    ]
   },
   {
@@ -163,7 +164,7 @@
    ],
    "refs": [
     2,
-    14
+    27
    ]
   },
   {
@@ -178,8 +179,8 @@
    ],
    "refs": [
     2,
-    15,
-    16
+    28,
+    29
    ]
   },
   {
@@ -192,7 +193,7 @@
    "refs": [
     2,
     3,
-    17
+    30
    ]
   },
   {
@@ -206,7 +207,7 @@
    ],
    "refs": [
     2,
-    18
+    31
    ]
   },
   {
@@ -221,7 +222,7 @@
    ],
    "refs": [
     2,
-    19
+    32
    ]
   },
   {
@@ -237,11 +238,87 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    33,
+    34
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Chile. In the south, in the Arauco and Malleco provinces, the long Mapuche land conflict goes on: some Mapuche groups burn trucks and property of forestry firms, and in 2022 the Chamber of Deputies declared four of them terrorist organisations, while other Mapuche groups use talks and non-violent means. Bombings of public places, banks and cash machines have also happened since the 1980s. Several Mapuche groups, among them Resistencia Ancestral Mapuche, press for a state or an autonomous area called Wallmapu.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Coordinadora Arauco-Malleco",
+    "short": "CAM",
+    "stance": "fights",
+    "kind": "Radical Mapuche land movement",
+    "area": "Arauco and Malleco provinces in the south",
+    "strength": null,
+    "aims": [
+     "Reclaim land that it says was taken from the Mapuche, as the base for self-determination"
+    ],
+    "now": "Has used violent tactics since 1998, such as burning trucks and property of forestry firms. The Chamber of Deputies declared it, with three other groups, an illegal terrorist organisation in May 2022.",
+    "refs": [
+     9,
+     11
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Chile has one of the lowest birth rates in the world, so the UN expects the population to stop growing in 2041 and to fall by a third by 2100. By 2050 more than one person in four is over 65, which makes pensions and work the main questions.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Chile has 1.1 children on average, about half of what keeps a population stable, and the UN expects only 1.2 in 2050. It expects the population to peak at 20.5 million in 2041 and to fall to 13.4 million in 2100 (the 2024 census counted 18.5 million, lower than the UN estimate for 2026). By 2050 the median age rises from 37 to 49 and people over 65 grow from 15% to 27%, so fewer workers will support more pensioners. Migration works against the fall: since democracy returned, Chile has had more people arriving than leaving, and in the 2017 census about 1.2 million Latin American immigrants lived there, the largest group Venezuelan. Whether this continues will decide how fast the workforce shrinks.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI use is above the world average: 23% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2022, 28% of workers were in occupations that AI can change, but only 2.5% in occupations where most tasks could be automated. Chile has a national AI policy for 2021 to 2030. Its researchers at CENIA, the National Center of Artificial Intelligence, launched Latam-GPT in 2026, an open-source language model trained on Latin American culture. The state tests AI to check public procurement, where human experts cover less than 1% of cases. The World Bank sees AI, together with critical minerals, as a chance for better jobs. Unemployment rose from 8.0% in December 2025 to 9.4% in June 2026, so new jobs are needed first.",
+    "refs": [
+     4,
+     7,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Chile became a high-income country and the first in South America to join the OECD, but its growth has lost speed: income per person grew 3.2% a year in the 2000s and 1.6% from 2020 to 2025. The World Bank expects only 0.8% growth in 2026 and 3.0% in 2027, when mining recovers. Public debt is near the self-imposed ceiling of 45% of GDP, and the credit rating has been cut by two notches, which limits room to spend. Poverty is the lowest in the region, but 15% to 30% of households still lack something basic, such as housing, work or security.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Chile expects more wildfires, floods, landslides and droughts, and rising seas; farming, fisheries and water supply are the most exposed. Desertification threatens 27% to 43% of the land of Chile, Bolivia, Ecuador and Peru. On energy Chile has moved fast: wind and solar made more power than coal in 2022, and in 2024 new renewables gave 59% of the electricity. Chile has committed to net zero by 2050. In March 2026 President Kast suspended 43 environmental regulations.",
+    "refs": [
+     4,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Several regional movements want self-rule: Mapuche groups propose Wallmapu, and others propose a state of Patagonia or autonomy for Chiloé, Arica y Parinacota and Magallanes, and more autonomy for Aysén. In Greater Santiago, 28% and 31% of the residents of two central communes, Santiago Centro and Independencia, were Latin American immigrants in 2017.",
+    "refs": [
+     9,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Chile",
@@ -274,9 +351,76 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Chile: overview",
+   "url": "https://www.worldbank.org/en/country/chile/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in South America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325605",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Terrorism in Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388244130",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Mapuche conflict",
+   "url": "https://en.wikipedia.org/wiki/Mapuche_conflict",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391685733",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Chile",
+   "url": "https://oecd.ai/en/dashboards/national/chile",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate of Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382409705",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Renewable energy in Chile",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1351664849",
+   "date": "2026-04-29"
   },
   {
    "title": "National Libertarian Party",

@@ -27,7 +27,7 @@
   },
   {
    "title": "Economy",
-   "text": "A large part of the economy is outside the money system. The country depends heavily on money sent home by Tongans abroad, who number more than the 106,000 at home. The royal family and nobles own much of the money economy. The World Bank reports growth of 4.4% in 2025 and expects 2% in 2026, with inflation of 5.6% in 2025.",
+   "text": "A large part of the economy is outside the money system. The country depends heavily on money sent home by Tongans abroad, who number more than double the 106,000 at home by the national count (the UN puts the population at 103,000 now). The royal family and nobles own much of the money economy. The World Bank reports growth of 4.4% in 2025 and expects 2% in 2026, with inflation of 5.6% in 2025.",
    "refs": [
     3,
     4,
@@ -48,9 +48,9 @@
    "likelihood": "likely",
    "text": "The next general election is due in November 2029. Until then Fakafānua can govern as long as he keeps the support of a majority of members.",
    "refs": [
-    6,
-    7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
@@ -74,8 +74,8 @@
    "date": "2029-11",
    "text": "General election, latest date",
    "refs": [
-    6,
-    7
+    8,
+    9
    ]
   }
  ],
@@ -92,11 +92,52 @@
   "text": "Tonga has no party system. All members are independents: 17 people's representatives, 9 nobles' representatives and 3 ex officio members. Members who are not ministers form an informal opposition. The Democratic Party of the Friendly Islands holds no seats.",
   "refs": [
    2,
-   7,
-   8
+   9,
+   10
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed conflict is going on in Tonga. A separatist movement in Vavaʻu proposes a state of its own.",
+  "refs": [
+   6,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Tonga's population will hardly change by 2050, although women have three children each, while many Tongans live abroad. Its future depends on the family overseas and on the weather.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Tonga has 3.0 children on average, and the UN expects 2.5 in 2050 and 1.9 in 2100. Even so, the UN expects the population to shrink slightly from 103,000 now to about 102,000 in the mid-2030s, and then to reach only 105,000 in 2050 and 118,000 in 2100. Emigration probably explains much of this: more than 150,000 people of Tongan descent live abroad, mostly in New Zealand, the United States and Australia, more than the number at home. At home the median age is 21 now and will be 27 in 2050, and the share of people over 65 grows from 7% to 11%. Most people live on the main island, Tongatapu, so schools and jobs on the outer islands serve few people.",
+    "refs": [
+     3,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 17% of Tongan workers have an occupation that generative AI can change, and 1.9% one in which most tasks can be automated (ILO, 2025). That points to changed tasks more often than lost jobs. Much of the economy lies outside the money system, and power comes mostly from imported diesel. The World Bank warns that without reliable electricity, internet and skills AI can widen the gap with richer countries. For small economies it sees the gain in help with medical diagnosis, farming advice and teaching.",
+    "refs": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Tonga ranked third in the world for disaster risk in the WorldRiskReport 2021, because many hazards reach it. The cyclone season runs from 1 November to 30 April, and the warm period brings more than 32 °C. Energy comes mostly from imported diesel. In November 2026 a drought caused by El Niño led the government to declare a 21-day state of emergency. A 6-megawatt solar farm on Tongatapu was announced in 2019, and a strategy made with IRENA (the International Renewable Energy Agency) plans solar systems in households, also on the outer islands. A Pacific centre for renewable energy has existed in Tonga since 2016.",
+    "refs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Tonga",
@@ -124,6 +165,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -137,6 +188,33 @@
    "title": "Politics of Tonga",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1374155681",
    "date": "2026-09-10"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Tonga",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340121034",
+   "date": "2026-02-24"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
   }
  ]
 }

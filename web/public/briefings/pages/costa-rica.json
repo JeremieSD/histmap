@@ -53,8 +53,8 @@
    "text": "The government can pass laws with its own votes, because its party holds 31 of 57 seats. The next national elections are due in 2030.",
    "refs": [
     2,
-    7,
-    8
+    12,
+    13
    ]
   },
   {
@@ -77,8 +77,8 @@
    "date": "2030",
    "text": "Next presidential and Assembly elections are due; the new term starts in May 2030",
    "refs": [
-    7,
-    8
+    12,
+    13
    ]
   }
  ],
@@ -106,8 +106,8 @@
    "refs": [
     1,
     3,
-    9,
-    10
+    21,
+    22
    ]
   },
   {
@@ -116,9 +116,14 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 17,
-   "aims": [],
+   "aims": [
+    "Hold education financing at 8% of GDP, with a long-term reform of the school system (2026-2030 plan)",
+    "Give the social security fund CCSS back its governing autonomy and set a state plan to pay its historic debt (2026-2030 plan)",
+    "Ratify the Escazú Agreement on environmental rights (2026-2030 plan)"
+   ],
    "refs": [
-    11
+    23,
+    24
    ]
   },
   {
@@ -133,7 +138,7 @@
     "Oppose neoliberal economic policy"
    ],
    "refs": [
-    12
+    25
    ]
   },
   {
@@ -147,7 +152,7 @@
     "A market economy tempered by social responsibility"
    ],
    "refs": [
-    13
+    26
    ]
   },
   {
@@ -161,11 +166,64 @@
     "A more progressive tax system"
    ],
    "refs": [
-    8,
-    14
+    13,
+    27
    ]
   }
  ],
+ "armed": {
+  "text": "Costa Rica has had no army since 1948, and no armed conflict is going on there. Violence linked to drug trafficking and organised crime has risen strongly in recent years and is now the main worry of citizens, and in March 2026 the state extradited a suspected trafficker and a former Supreme Court justice to the United States. In Limón Province, the group Limón Soberano campaigns for independence. The Uppsala Conflict Data Program, which counts deaths in armed conflicts, recorded 142 deaths on Costa Rican territory in 2025 and none in the first three quarters of 2026 (provisional).",
+  "refs": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Costa Rica's population will peak in the 2040s, and the share of people over 65 almost doubles by 2050. A high-income economy built on exports has to raise productivity with fewer people of working age.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Costa Rica has 1.3 children on average, far below the 2.1 that keep a population stable. The UN puts the population at 5.2 million now (the 2022 census counted 5.04 million) and expects it to peak at 5.4 million people in 2044, then to fall to 5.35 million in 2050 and 3.8 million in 2100. The median age rises from 36 to 47 in 2050, and the share of people over 65 from 13% to 25%. The share of working age falls from 69% to 62%. The World Bank already links low labour force participation of women to the care of older adults. Immigrants, mostly from Nicaragua, were about 9% of the population in 2011, and more than 110,000 asylum seekers were counted in 2015.",
+    "refs": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About three in ten workers in Costa Rica have an occupation that generative AI can change, and 3.1% one in which most tasks can be automated (ILO, 2025). Growth in 2025 came mainly from exports of medical devices and services. In early 2026, 29% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world (a Microsoft estimate). The state has a national AI strategy with pillars such as ethics, skills and infrastructure, a regulatory sandbox where companies test AI under supervision, DisruptIA for small firms, and Agroboost, which helps farmers use AI to raise low productivity and meet climate risks.",
+    "refs": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Costa Rica became a high-income economy in 2025, after real income per person grew by about 3% a year from 2004 to 2024. Free trade zones drove this growth, but gaps remain between them and the rest of the economy, and inequality is high (Gini index 48.8 in 2025). Central government debt was 60.4% of GDP, with a deficit of 3.4%. The World Bank says that public finances will depend on better spending and tax collection. With a smaller share of people of working age, raising productivity and the share of women at work matters more than before.",
+    "refs": [
+     17
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "About 78% of the people and 80% of GDP are in regions at high risk from floods, landslides, storm surges and rising seas, and drought is a growing risk on the Pacific slope. Rising heat will affect health, farming (especially coffee and bananas), water supply and tourism. Electricity is already very clean: renewables gave about 98% of it in 2016, mostly hydro, but fossil fuels were still about half of total energy use in 2014. In 2021 Costa Rica and Denmark started the Beyond Oil and Gas Alliance, which aims to end the use of fossil fuels.",
+    "refs": [
+     4,
+     11
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Costa Rica",
@@ -198,6 +256,31 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Crime in Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370239430",
+   "date": "2026-08-19"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Renewable energy in Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390064202",
+   "date": "2026-12-07"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -206,6 +289,42 @@
    "title": "Legislative Assembly of Costa Rica",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388745124",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Immigration to Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391174308",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Demographics of Costa Rica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388374324",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Costa Rica: overview",
+   "url": "https://www.worldbank.org/en/country/costarica/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Costa Rica",
+   "url": "https://oecd.ai/en/dashboards/national/costa-rica",
+   "date": "2026-12-22"
   },
   {
    "title": "Presidente Laura Fernández presenta paquete de leyes de mano dura contra el crimen",
@@ -223,6 +342,12 @@
    "title": "National Liberation Party (Costa Rica)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392224798",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Así quiere gobernar el PLN: Esto propone Álvaro Ramos en educación, salud y seguridad",
+   "url": "https://crhoy.com/nacionales/asi-quiere-gobernar-el-pln-esto-propone-alvaro-ramos-en-educacion-salud-y-seguridad",
+   "date": "2026-01-14",
+   "publisher": "CR Hoy"
   },
   {
    "title": "Broad Front (Costa Rica)",

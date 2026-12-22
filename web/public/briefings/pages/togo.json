@@ -30,18 +30,19 @@
   },
   {
    "title": "Economy",
-   "text": "Togo is a poor country that depends on subsistence farming. Cocoa, coffee, phosphates and cotton are main exports, and Togo serves as a regional trade centre. The IMF has ranked it among the poorest countries in the world. The World Bank expects growth to slow to 5% in 2026, while inflation was only 0.4% in 2025.",
+   "text": "Togo is a poor country that depends on subsistence farming. Cocoa, coffee, phosphates and cotton are main exports, and Togo serves as a regional trade centre. The IMF has ranked it among the poorest countries in the world. Growth was 6.3% in 2025, the World Bank expects it to slow to 5.2% in 2026 because of the Middle East conflict and higher energy prices, and inflation was only 0.4% in 2025.",
    "refs": [
     1,
     6,
-    7
+    7,
+    8
    ]
   },
   {
    "title": "Foreign relations",
    "text": "In January 2026 Togo arrested the former president of Burkina Faso, Paul-Henri Sandaogo Damiba, and sent him to Ouagadougou after a request from the Burkinabé government. In May 2026 Togo allowed citizens of all African countries to enter for 30 days without a visa.",
    "refs": [
-    8
+    9
    ]
   }
  ],
@@ -56,9 +57,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays at about 5% or more: the World Bank forecasts 5% in 2026, 5.8% in 2027 and 6.2% in 2028.",
+   "text": "Growth stays at about 5% or more: the World Bank forecasts 5.2% in 2026, 5.8% in 2027 and 6.2% in 2028, if the Middle East conflict does not get worse.",
    "refs": [
-    7
+    7,
+    8
    ]
   }
  ],
@@ -103,10 +105,16 @@
    "role": "government",
    "position": "Conservative, nationalist",
    "seats": 108,
-   "aims": [],
+   "aims": [
+    "Carry out ten priority works, among them education, health, water, electricity, youth jobs, food security, financial inclusion and digitalisation (December 2025)",
+    "Adopt a 2026-2031 government roadmap on three axes: protect, unite, transform",
+    "Give each minister clear targets and each project a budget, timetable and manager, tracked on a government dashboard"
+   ],
    "refs": [
     3,
-    9
+    23,
+    24,
+    25
    ]
   },
   {
@@ -118,7 +126,7 @@
    "aims": [],
    "refs": [
     3,
-    10
+    26
    ]
   },
   {
@@ -134,6 +142,89 @@
    ]
   }
  ],
+ "armed": {
+  "text": "Togo has no civil war, but the Sahel war has reached its north. Reports differ on how far: JNIM, the al-Qaeda branch of the Sahel, is reported to hold parts of northern Togo, while other accounts speak only of temporary areas of its influence; its influence is growing in coastal West Africa. The Uppsala Conflict Data Program counts 69 deaths in armed conflict in Togo in 2025 and none in the first nine months of 2026 (provisional). The government has extended a state of emergency to March 2027 and runs a programme for displaced people and host communities in the Savanes, Kara and Central regions. A movement of the Kabye people proposes independence for the Est-Mono Prefecture.",
+  "refs": [
+   8,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "Jama'at Nusrat al-Islam wal-Muslimin",
+    "short": "JNIM",
+    "stance": "fights",
+    "kind": "Jihadists, al-Qaeda branch in the Sahel",
+    "area": "Parts of northern Togo (reports differ); also Mali, Burkina Faso, Niger and Benin",
+    "strength": null,
+    "aims": [
+     "Expand its presence across West Africa, as its leader Iyad Ag Ghali has said",
+     "Replace state authority with a conservative reading of Islamic law, as the CSIS think tank describes its aim"
+    ],
+    "now": "Its influence is spreading south into coastal West Africa; Togo is one of the countries with areas of its influence. Its fighters number about 10,000 across the Sahel in a 2026 estimate. It enforces its reading of Islamic law and collects taxes in the areas that it holds.",
+    "refs": [
+     8,
+     10,
+     11,
+     12,
+     14,
+     15
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Togo's population will grow from 9 million to 14 million by 2050, nearly all of them young. Jobs, not numbers, are the problem: the economy now adds about 90,000 jobs a year for about 150,000 new workers. How fast this gap closes decides if the young stay or leave.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Togo is young: nearly 60% of people are under 25, the median age is 18, and a woman has 4.0 children on average. The UN expects the rate to fall to 3.0 in 2050 and 2.2 in 2100, and the population to rise from about 8.8 million now to 14 million in 2050 and 24 million in 2100. About 65% of people live in villages. The key pressure is on work: the working-age population grows by about 150,000 a year, but only about 90,000 jobs appear, according to the World Bank. About 60% of working-age people are underemployed, and only 10% of young people have a formal paid job before 25.",
+    "refs": [
+     1,
+     8,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. In 2022, 29% of workers were in occupations that AI can change, and 0.8% in occupations where most tasks could be automated. Exposed does not mean lost: the ILO expects changed tasks more often than lost jobs, and office work is the most exposed. Where informal work and farming dominate, as in Togo, the gain lies more in help with medical diagnosis, advice for farmers and teaching, says the World Bank, if electricity, internet and skills are there.",
+    "refs": [
+     8,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Togo's growth has averaged 5.4% over 15 years, a break with decades of weak and unstable growth, but it does not create enough productive jobs. The World Bank sees assets in the Port of Lomé, regional trade routes, a new airport hub, farming and special economic zones. It says that Togo would need growth of about 6% a year to 2050 to become an upper-middle-income country and to bring extreme poverty below 10%, and that this requires a shift from farming to industry and services, more private investment and more women in formal work. Rural poverty (58.2%) is more than double the urban rate (26.2%).",
+    "refs": [
+     8,
+     22
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Heat waves in Togo have become more widespread and severe, rainy seasons more uncertain and extreme rains more frequent, says the World Bank. If the economy stays as it is, the damage could cut average income per person by 6% to 12% over 25 years and push a quarter to half a million more people into poverty each year. Lower yields of rain-fed crops and floods in cities and along the coast are part of this. Poorer households and rural areas are hit hardest.",
+    "refs": [
+     22
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Two issues will shape the next decades. One is the Sahel war, which is moving toward the coast and has already reached the north of Togo, where the government has a state of emergency. The other is the political order: since 2025 Togo has a parliamentary system in which Faure Gnassingbé, in power since 2005, leads the government, and the ruling party, UNIR, dominates parliament. How far young people without work accept this order will depend on jobs and on the situation in the north.",
+    "refs": [
+     8,
+     12
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Togo",
@@ -171,14 +262,101 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Togo: overview",
+   "url": "https://www.worldbank.org/en/country/togo/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "2026 in Togo",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391843586",
    "date": "2026-12-16"
   },
   {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Islamist insurgency in Benin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380942949",
+   "date": "2026-10-18"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389677960",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Jama'at Nusrat al-Islam wal-Muslimin",
+   "url": "https://en.wikipedia.org/wiki/Jama'at_Nusrat_al-Islam_wal-Muslimin",
+   "date": "2026-12-05",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Togo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390961171",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Togo Country Climate and Development Report",
+   "url": "https://documents1.worldbank.org/curated/en/099032525165025703/text/P180966-3a152e78-8b7b-4cdd-b140-6668708c7672.txt",
+   "date": "2025-04",
+   "publisher": "World Bank"
+  },
+  {
    "title": "Union for the Republic (Togo)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389020194",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Une République d'équilibre, une République d'avenir",
+   "url": "https://www.republicoftogo.com/toutes-les-rubriques/politique/une-republique-d-equilibre-une-republique-d-avenir",
+   "date": "2025-12",
+   "publisher": "République Togolaise"
+  },
+  {
+   "title": "Protéger, rassembler, transformer",
+   "url": "https://www.republicoftogo.com/toutes-les-rubriques/politique/proteger-rassembler-transformer",
+   "date": "2026-04",
+   "publisher": "République Togolaise"
   },
   {
    "title": "National Alliance for Change",

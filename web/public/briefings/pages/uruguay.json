@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026. Inflation was 4.7% and unemployment 7.5% in 2025. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
+   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026. The World Bank says inflation was 3.6% in 2025, below the central bank's target, and unemployment was 7.5%. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -50,8 +51,8 @@
    "text": "Uruguay votes for president and Parliament on 28 October 2029. Orsi cannot run again, because the constitution bars immediate re-election, so the Broad Front must choose a new candidate.",
    "refs": [
     1,
-    8,
-    9
+    10,
+    11
    ]
   },
   {
@@ -74,7 +75,7 @@
    "date": "2029-10-28",
    "text": "Presidential and parliamentary election",
    "refs": [
-    8
+    10
    ]
   }
  ],
@@ -91,7 +92,7 @@
   "text": "The National Party, the Colorado Party, Open Cabildo and the Independent Party form the Republican Coalition, which has 49 seats in the Chamber and is led by former president Luis Lacalle Pou. The two seats of Sovereign Identity belong to neither bloc.",
   "refs": [
    2,
-   10
+   20
   ]
  },
  "parties": [
@@ -109,7 +110,7 @@
    "refs": [
     2,
     4,
-    11
+    21
    ]
   },
   {
@@ -124,9 +125,9 @@
    ],
    "refs": [
     2,
-    12,
-    13,
-    14
+    22,
+    23,
+    24
    ]
   },
   {
@@ -141,9 +142,9 @@
    ],
    "refs": [
     2,
-    14,
-    15,
-    16
+    24,
+    25,
+    26
    ]
   },
   {
@@ -158,7 +159,7 @@
    ],
    "refs": [
     2,
-    17
+    27
    ]
   },
   {
@@ -170,10 +171,60 @@
    "aims": [],
    "refs": [
     2,
-    18
+    28
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Uruguay.",
+  "refs": [
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Uruguay has stopped growing and the UN expects it to shrink by a third by 2100, while the country ages. With slow growth, the question is whether its clean power, schools and early AI use can pay for an ageing society.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Uruguay has 1.4 children, far under the 2.1 that keeps a population stable, and the UN expects the rate to stay there until 2050 and to reach only 1.5 in 2100. The population of 3.38 million has stopped growing. The UN expects 3.25 million in 2050 and 2.25 million in 2100. The median age rises from 37 to 45 by 2050, and the share of people over 65 from 16% to 23%, while the share of people of working age falls from 66% to 63%. This means fewer young people to fill schools and jobs and more retired people to support. Emigration adds to this: an estimated 500,000 Uruguayans left over four decades, mostly for Argentina, Brazil and Europe.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Uruguay is above the world average in AI use: 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2025, 29% of workers were in occupations that AI can change, and 8.3% in occupations where most tasks could be automated. The state has a National AI Strategy for 2024 to 2030, run by the digital government agency AGESIC, and a 2023 law that gave AGESIC the task of building it. In June 2024 AGESIC gave Parliament recommendations for a regulatory framework. In 2026 an agreement was made for a 500 MW data centre complex with 350 MW of solar power, which fits a country whose electricity is almost all renewable.",
+    "refs": [
+     6,
+     12,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Uruguay is a high-income country with strong institutions and the largest middle class in the region, but growth has been slow since 2015. The World Bank expects 1.6% in 2026 and about 2% in the medium term. It names weak school results for the income level and limited links to the world economy as structural problems. Poverty is twice as high among children and Afro-descendant people. The World Bank says that the slowdown is a challenge for public finances; an older population may add to that, through the cost of pensions and health care.",
+    "refs": [
+     8,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Uruguay has already done the hardest part of the energy change: 98% of its electricity came from renewable sources in 2025, mostly hydropower, wind and biomass. Hydropower depends on rain, and a historic drought from October 2022 to August 2023 cut growth to 0.8%. Temperatures are expected to rise by 3 °C by 2100, with more rain; the floods of 2018 in Uruguay and Argentina caused about US$2.5 billion of damage. The largest source of emissions is now transport, which made up about 60% of emissions in 2019, so the next step is in cars and trucks, not in power.",
+    "refs": [
+     1,
+     8,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Uruguay",
@@ -211,6 +262,17 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Uruguay: overview",
+   "url": "https://www.worldbank.org/en/country/uruguay/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -219,6 +281,46 @@
    "title": "2029 Uruguayan general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389174415",
    "date": "2026-12-02"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388952226",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Uruguay",
+   "url": "https://oecd.ai/en/dashboards/national/uruguay",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1315590651",
+   "date": "2025-10-07"
+  },
+  {
+   "title": "Electricity sector in Uruguay",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381348861",
+   "date": "2026-10-21"
   },
   {
    "title": "Republican Coalition",

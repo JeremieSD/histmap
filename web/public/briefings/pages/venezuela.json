@@ -65,7 +65,7 @@
    "text": "Venezuela is due to elect its National Assembly in May 2030.",
    "refs": [
     2,
-    8
+    23
    ]
   },
   {
@@ -82,7 +82,7 @@
    "text": "Latest date for the next National Assembly election",
    "refs": [
     2,
-    8
+    23
    ]
   }
  ],
@@ -96,12 +96,12 @@
   "seats": 285
  },
  "partiesNote": {
-  "text": "The government bloc, the Great Patriotic Pole, is led by the United Socialist Party of Venezuela (PSUV). Opposition parties have often been banned from elections, and many opposition politicians boycotted the 2025 vote. The 28 minority seats are held by several small parties; Un Nuevo Tiempo and Union and Change ran on a joint list and hold 11 seats between them.",
+  "text": "The government bloc, the Great Patriotic Pole, is led by the United Socialist Party of Venezuela (PSUV). Opposition parties have often been banned from elections, and many opposition politicians boycotted the 2025 vote. The bloc won 253 seats, and with 3 seats reserved for Indigenous representatives it holds 256 of 285. The other 29 seats went to the Democratic Alliance (13, with Democratic Action), Un Nuevo Tiempo and Union and Change on a joint list (11), Neighborhood Force (4) and the Pencil Alliance (1).",
   "refs": [
    2,
    3,
-   9,
-   10
+   33,
+   34
   ]
  },
  "parties": [
@@ -120,9 +120,9 @@
    "refs": [
     1,
     2,
-    11,
-    12,
-    13
+    35,
+    36,
+    37
    ]
   },
   {
@@ -138,7 +138,7 @@
    ],
    "refs": [
     2,
-    14
+    38
    ]
   },
   {
@@ -150,7 +150,7 @@
    "aims": [],
    "refs": [
     2,
-    15
+    39
    ]
   },
   {
@@ -162,10 +162,141 @@
    "aims": [],
    "refs": [
     2,
-    16
+    40
    ]
   }
  ],
+ "armed": {
+  "text": "Several fights overlap in Venezuela. The United States has struck boats since September 2025 and captured President Nicolás Maduro on 3 January 2026; Delcy Rodríguez then became acting president. It calls the Cartel of the Suns a terrorist group, while experts say the name stands for a network of corrupt officials. In the south-east, Pemon Indigenous people and the army clash over mining. On the Colombian border, the ELN and other groups fight in the Catatumbo area. One count gives 2,602 deaths in the Venezuelan conflict in 2025 and 435 in 2026. The Uppsala Conflict Data Program counts 4 in 2025 and 81 up to September 2026 (provisional).",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "National Liberation Army",
+    "short": "ELN",
+    "stance": "other",
+    "kind": "Colombian guerrillas, Marxist and Catholic",
+    "area": "Colombia and neighbouring Venezuela",
+    "strength": "About 5,000 fighters in Colombia and Venezuela (2026); 6,000 to 6,300 members counting unarmed supporters",
+    "aims": [
+     "A Christian and communist regime in Colombia",
+     "In January 2026 it said it would like to work with Colombia’s new government, after the elections, on fighting poverty, protecting ecosystems and ending the drug trade in rural areas"
+    ],
+    "now": "Grew in 2026 and fights rival armed groups in the Catatumbo area. Venezuela has reportedly carried out military operations against it since October 2026. Colombia, the United States, Canada, New Zealand and the EU class it as a terrorist group.",
+    "refs": [
+     10,
+     11,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "Tren de Aragua",
+    "short": null,
+    "stance": "other",
+    "kind": "Venezuelan crime syndicate",
+    "area": "Venezuela; also Colombia, Peru, Chile, Ecuador and other countries",
+    "strength": "More than 7,000 members (no year given)",
+    "aims": [],
+    "now": "The United States designated it a terrorist organisation in February 2025, and says it is linked to Venezuela's state, which the US intelligence community disputes. Its leader, Niño Guerrero, was killed in an airstrike on 12 June 2026, in a joint operation of the United States and Venezuela.",
+    "refs": [
+     12,
+     18
+    ]
+   },
+   {
+    "name": "Colectivos",
+    "short": null,
+    "stance": "allied",
+    "kind": "Pro-government armed groups, including Tupamaro and La Piedrita",
+    "area": "Poor urban areas, such as the 23 de Enero neighbourhood",
+    "strength": null,
+    "aims": [
+     "Support the Bolivarian government and the ruling party; one of them, La Piedrita, says it will defend the Bolivarian revolution “at all costs”"
+    ],
+    "now": "By 2017 they operated in 16 states, and InSight Crime counted 46 groups in the 23 de Enero neighbourhood in 2018. Some members work for the intelligence services. After Maduro’s capture the Chavista government remained in place, and Maduro loyalists were purged.",
+    "refs": [
+     9,
+     10,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "name": "La Guajira Cartel",
+    "short": null,
+    "stance": "other",
+    "kind": "Smuggling and crime group",
+    "area": "Maracaibo and Zulia state, and La Guajira in Colombia",
+    "strength": null,
+    "aims": [],
+    "now": "Controls smuggling of fuel, weapons, minerals and cattle, and takes part in drug trafficking, extortion and kidnapping. Its rivals include Tren de Aragua and the Clan del Golfo.",
+    "refs": [
+     22
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "The UN expects Venezuela to stay near 30 million people until the 2080s. What kind of country they live in depends on whether oil production recovers, who controls it, and whether the millions who left come back.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Venezuela's number of people fell after 2015, when the UN counts 30.6 million, to about 28.4 million in 2020, as millions left: more than 9.1 million Venezuelans were displaced by May 2025. The UN expects the population to grow again to 31.1 million in 2050 and to peak at 31.2 million in 2057, then to slip to 28.3 million in 2100. The birth rate is 2.0 children per woman and falls to 1.8 by 2050. The median age rises from 30 to 36, and the share of people over 65 from 10% to 16%, so pensions will matter more. Whether emigrants return will matter as much as births, and nobody can predict it.",
+    "refs": [
+     9,
+     24
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI is little used in Venezuela: 10% of people aged 15 to 64 used a generative AI tool in early 2026, up from 8% a year before and about half of the world figure of 18.8%. The World Bank warns that countries without reliable electricity, internet, data and skills can fall further behind. Venezuela is coming out of years of economic collapse, so the recovery of the economy and the power supply may matter more for work than AI.",
+    "refs": [
+     9,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Venezuela has the largest proven oil reserves in the world, but oil production fell as the state failed to maintain or invest. The crisis since 2010 was the worst economic crisis in the history of Venezuela. Shortages and hyperinflation have ended, but inflation stays high. In 2026 the government opened oil to private companies, and ties with the United States returned. The future then depends on how much oil production recovers, who controls it and whether income reaches people and not only the state.",
+    "refs": [
+     1,
+     9,
+     27
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Oil and natural gas dominate energy use in Venezuela, and hydropower has a major role in electricity. About 6% of the population lives in areas exposed to sea level rise, a small share next to Guyana and Suriname. Most Venezuelans live in the north: 73% within 100 km of the coast, and almost half of the land south of the Orinoco holds only 5% of the people.",
+    "refs": [
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Venezuela is among the most urbanised countries in Latin America, with about 93% of people in cities of the north. It has long been a destination for migrants, especially Colombians displaced by the war there, and is now a country of emigration. Movements in Zulia and Nueva Esparta ask for a state or autonomy, and in Amazonas Indigenous peoples ask for autonomy.",
+    "refs": [
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Venezuela",
@@ -203,9 +334,131 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crisis in Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391047255",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Pemon conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390396456",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Catatumbo campaign",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386457514",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Operation Southern Spear",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392505967",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Cartel of the Suns",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389388207",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Colombian conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392812791",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National Liberation Army (Colombia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384895619",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "National Liberation Army (Colombia)",
+   "url": "https://en.wikipedia.org/wiki/National_Liberation_Army_(Colombia)",
+   "date": "2026-11-10",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Tren de Aragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390348150",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Colectivo (Venezuela)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389261537",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "La Piedrita",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360677735",
+   "date": "2026-06-22"
+  },
+  {
+   "title": "Tupamaro (Venezuela)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391029959",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "La Guajira Cartel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364732697",
+   "date": "2026-07-18"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374169531",
+   "date": "2026-09-10"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391876259",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "List of active separatist movements in South America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325605",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Demographics of Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391571163",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Immigration to Venezuela",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388921166",
+   "date": "2026-11-30"
   },
   {
    "title": "Politics of Venezuela",

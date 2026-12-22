@@ -51,15 +51,16 @@
    "text": "The next general election is due by 25 March 2030. Until then the Bhumjaithai-Pheu Thai coalition holds 287 seats and the Kla Tham Party adds 57 supporting seats, out of 500.",
    "refs": [
     3,
-    7,
-    8
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays modest: the OECD forecasts 2.4% in 2026, 2.0% in 2027 and 2.5% in 2028.",
+   "text": "Growth stays modest: the World Bank expects it to slow from 2.4% in 2025 to 2.0% in 2026, as higher energy costs and disrupted tourism and trade from the Middle East conflict outweigh strong AI-related exports.",
    "refs": [
-    9
+    16,
+    17
    ]
   },
   {
@@ -84,8 +85,8 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    7,
-    8
+    14,
+    15
    ]
   }
  ],
@@ -99,7 +100,7 @@
   "seats": 500
  },
  "partiesNote": {
-  "text": "The government has 287 seats. The Kla Tham Party, with 57 seats, supports it without holding ministries. Small parties are not listed. A Constitutional Court ruling on whether codes printed on the ballots broke the rules was due in September 2026.",
+  "text": "The government has 287 seats. The Kla Tham Party, with 57 seats, supports it without holding ministries. Small parties are not listed. The conduct of the February 2026 election was challenged in the Constitutional Court, including whether codes printed on the ballots broke the rules.",
   "refs": [
    3,
    4
@@ -112,10 +113,15 @@
    "role": "government",
    "position": "Conservative, populist",
    "seats": 192,
-   "aims": [],
+   "aims": [
+    "Restructure small bad loans (under 100,000 baht) for about 1.3 million borrowers and guarantee new credit for small firms (2026 election platform)",
+    "Set electricity at 3 baht per unit for households using up to 200 units a month, costing about 63 billion baht a year (2026 platform)",
+    "Continue the 'Let's Go Halves Plus' cost-of-living scheme with 30 billion baht (2026 election platform)"
+   ],
    "refs": [
     3,
-    10
+    25,
+    26
    ]
   },
   {
@@ -131,7 +137,7 @@
    ],
    "refs": [
     3,
-    11
+    27
    ]
   },
   {
@@ -145,7 +151,7 @@
    ],
    "refs": [
     3,
-    12
+    28
    ]
   },
   {
@@ -160,7 +166,7 @@
    ],
    "refs": [
     3,
-    13
+    29
    ]
   },
   {
@@ -169,10 +175,15 @@
    "role": "support",
    "position": null,
    "seats": 57,
-   "aims": [],
+   "aims": [
+    "Turn Agricultural Land Reform Office land into ownership titles for villagers and upgrade them to Red Garuda deeds (2026 election platform)",
+    "Set up an 'Agricultural Bank for the People' and sell state-produced fertiliser at low prices (2026 election platform)",
+    "Solve teachers' debt and housing problems (2026 election platform)"
+   ],
    "refs": [
     3,
-    4
+    4,
+    30
    ]
   },
   {
@@ -189,9 +200,9 @@
    "refs": [
     3,
     4,
-    14,
-    15,
-    16
+    31,
+    32,
+    33
    ]
   },
   {
@@ -203,7 +214,7 @@
    "aims": [],
    "refs": [
     3,
-    17
+    34
    ]
   },
   {
@@ -215,10 +226,106 @@
    "aims": [],
    "refs": [
     3,
-    18
+    35
    ]
   }
  ],
+ "armed": {
+  "text": "A separatist insurgency has run in the three southernmost provinces, Pattani, Yala and Narathiwat, since 2004, with roots in 1948. An emergency decree was imposed there in 2005. Violence fell between 2013 and 2020 during peace talks and rose again from 2021. Counts of ongoing conflicts show about 50 deaths a year in the south (2025, 2026). The Uppsala Conflict Data Program counts all armed conflict on Thai soil: 113 deaths in 2025 and 42 in the first three quarters of 2026. Many Karen civilians who fled the Karen conflict in Myanmar live in refugee camps in Thailand.",
+  "refs": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": [
+   {
+    "name": "Barisan Revolusi Nasional",
+    "short": "BRN",
+    "stance": "fights",
+    "kind": "Patani Malay separatists",
+    "area": "The southern border provinces; also northern Malaysia",
+    "strength": null,
+    "aims": [
+     "An independent Patani for the Malay people of the south"
+    ],
+    "now": "Its wing BRN-C has been the most active part since 2001, and leads the insurgency. As of 2017 it was described as the most powerful rebel organisation in Thailand.",
+    "refs": [
+     8,
+     11
+    ]
+   },
+   {
+    "name": "Runda Kumpulan Kecil",
+    "short": "RKK",
+    "stance": "fights",
+    "kind": "Separatist, Islamist insurgent group",
+    "area": "The three southern border provinces and parts of Songkhla",
+    "strength": "Size about 500",
+    "aims": [],
+    "now": "Described as one of the most brutal and active groups of the insurgency in recent years.",
+    "refs": [
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Patani United Liberation Organisation",
+    "short": "PULO",
+    "stance": "fights",
+    "kind": "Separatist group",
+    "area": "The Malay Muslim south",
+    "strength": null,
+    "aims": [
+     "An independent state, Patani Darul Makrif, by military and political means"
+    ],
+    "now": "Calls the Thai presence in Pattani an illegal occupation. It was founded in 1968 and is one of the groups that fight for independence in the south.",
+    "refs": [
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Thailand is growing old before it is rich: it has fewer than 1.5 children per woman and aims to be a high-income country by 2037. Whether it gets there depends on productivity, since the workforce will shrink.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Births fell below 500,000 in 2024 for the first time since 1949, and deaths now exceed births. The national registry counts about 1.0 child per woman and the UN 1.2; the UN calls the registry's counts incomplete, and the two population numbers differ too (66 million in the registry for 2024, 72 million for the UN in 2026). Both rates are far below the 2.1 that keeps a population stable. The UN expects the population to fall to 66 million in 2050 and 46 million in 2100, with the median age rising from 41 to 49 by 2050 and the working-age share falling from 69% to 59%. Migrants, mostly from Myanmar, Cambodia and Laos, are the largest foreign group; whether they fill the gap in the workforce depends on how many the state lets in.",
+    "refs": [
+     18,
+     19
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Thailand uses AI less than the world average: 12% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The ILO counts 22% of workers in jobs that generative AI can change. A joint study by Thai universities and the World Bank suggests that 12 million Thais could lose their jobs to automation in 20 years, one third of the jobs, and one estimate puts as many as 73% of car-industry workers at high risk. The state's AI plan for 2022 to 2027 includes a governance centre, the LANTA supercomputer and a national Thai-language model. Agriculture still employs about 30% of workers.",
+    "refs": [
+     5,
+     16,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Thailand's income per head rose from about US$1,765 in 1991 to US$8,056 in 2025, but growth has averaged only 2.4% a year since 2021. The state aims to be a high-income country by 2037, which the World Bank says would need growth of 5.4% a year per person. High household debt, rising public debt and an ageing workforce hold this back. The World Bank names five industries for the future: advanced manufacturing, wellness tourism, digital services, agrifood and creative industries.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Thailand is highly exposed to heat and rising seas. Bangkok sinks about three centimetres a year, because of soft clay, pumped groundwater and heavy buildings. Thai government bodies expect the sea to rise one metre within 40 to 100 years, which would directly affect 17% of the people. Floods in 2011 caused damage worth 12.6% of GDP. Renewables gave 19.5% of power in 2024, and the state aims for 51% by 2037 and for all new cars sold to be electric by 2035. Its Paris pledge is to cut emissions by 20 to 25% by 2030.",
+    "refs": [
+     16,
+     23,
+     24
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Thailand",
@@ -251,6 +358,41 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Southern Thailand insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391844810",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Karen conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386013213",
+   "date": "2026-11-16"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Barisan Revolusi Nasional",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391684411",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Runda Kumpulan Kecil",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360685037",
+   "date": "2026-06-23"
+  },
+  {
+   "title": "Patani United Liberation Organisation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390058909",
+   "date": "2026-12-07"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -261,14 +403,61 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Thailand: overview",
+   "url": "https://www.worldbank.org/en/country/thailand/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
   },
   {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391318024",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Thailand",
+   "url": "https://oecd.ai/en/dashboards/national/thailand",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391265091",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Renewable energy in Thailand",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355924172",
+   "date": "2026-05-24"
+  },
+  {
    "title": "Bhumjaithai Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392180791",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Bhumjaithai outlines policies to tackle debt and cut living costs",
+   "url": "https://www.nationthailand.com/blogs/news/policy/40062282",
+   "date": "2026-02-08",
+   "publisher": "The Nation Thailand"
   },
   {
    "title": "Pheu Thai Party",
@@ -284,6 +473,12 @@
    "title": "Economic Party (Thailand)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389310464",
    "date": "2026-12-03"
+  },
+  {
+   "title": "Kla Tham Party Policy: Convert Agricultural Land to Ownership Titles, Solve Teacher Debt, Adjust Allowances for Vulnerable Groups",
+   "url": "https://en.thairath.co.th/scoop/theissue/2904196",
+   "date": "2025-12-25",
+   "publisher": "Thairath Online (English)"
   },
   {
    "title": "People's Party (Thailand)",

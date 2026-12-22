@@ -29,10 +29,11 @@
   },
   {
    "title": "Economy",
-   "text": "The islands live from cocoa, fishing and a small tourism sector, and import most of their food. Growth was only 1% in 2025 and inflation was 11%. The World Bank expects growth to rise to 2.9% in 2026, and unemployment is above 9%.",
+   "text": "The islands live from cocoa, fishing and a small tourism sector, and import most of their food. Growth was only 1% in 2025 and inflation was 11%. An energy crisis weighs on activity: the World Bank expects growth of just 0.4% in 2026, and inflation was 9.2% in May. Unemployment is above 9%.",
    "refs": [
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -56,7 +57,7 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth improves modestly: the World Bank forecasts 2.9% for 2026 and 3.9% for 2027.",
+   "text": "Growth stays weak in 2026, at 0.4% by the World Bank's latest forecast, and then recovers to about 2.6% a year in 2027 and 2028 if energy reform, tourism and farming deliver.",
    "refs": [
     6
    ]
@@ -65,7 +66,7 @@
    "likelihood": "likely",
    "text": "The next parliamentary election is due around September 2030 and the next presidential election in July 2031.",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -74,14 +75,14 @@
    "date": "2030-09",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    10
    ]
   },
   {
    "date": "2031-07",
    "text": "Next presidential election",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -108,11 +109,16 @@
    "role": "government",
    "position": "Centre-right, Christian democratic",
    "seats": 23,
-   "aims": [],
+   "aims": [
+    "Cut inflation and ease the cost of basic goods to protect household buying power (2026 accord)",
+    "End the energy crisis and secure the supply of drinking water",
+    "Modernise the health system and promote transparency and the fight against corruption"
+   ],
    "refs": [
     2,
     3,
-    8
+    14,
+    15
    ]
   },
   {
@@ -125,7 +131,7 @@
    "refs": [
     2,
     3,
-    9
+    16
    ]
   },
   {
@@ -134,11 +140,17 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 24,
-   "aims": [],
+   "aims": [
+    "Shift fast to solar and mini-hydro power to cut the USD 70 million yearly bill for fossil fuels (2026 campaign)",
+    "Make the public university free and offer paid internships",
+    "Raise the number of vulnerable families in the support programme from 5,000 to 25,000"
+   ],
    "refs": [
     3,
     4,
-    10
+    17,
+    18,
+    19
    ]
   },
   {
@@ -150,10 +162,55 @@
    "aims": [],
    "refs": [
     2,
-    11
+    20
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the islands. On Príncipe, a separatist movement of the Príncipese people proposes greater autonomy for the island.",
+  "refs": [
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "With 245,000 people, São Tomé and Príncipe will grow by about half by 2050. Whether its young population finds work at home depends on getting reliable electricity and on finding growth that does not rely on foreign aid and cocoa.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The islands are among the smallest countries in Africa, and the people are still young. A woman has 3.5 children on average now, down from 6.4 in 1980. The UN expects 2.6 in 2050 and 2.0 in 2100. The population grows from about 245,000 now to 365,000 in 2050 and 534,000 in 2100, and the median age rises from 20 to 25 in 2050. The World Bank says that few jobs push people to emigrate. On islands of 960 square kilometres, many more people will mean more pressure on land and services.",
+    "refs": [
+     7,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The last count of jobs, from 2017, put 16% of workers in occupations that generative AI can change, and under 1% in jobs where most tasks could be automated. The World Bank sees the gain of AI for poorer countries in help with medical diagnosis, teaching and tax collection, but says that without reliable electricity, internet and skills AI can widen gaps. On the islands electricity is costly and unreliable and connectivity is limited. The Digital STP Project, supported by the World Bank, is updating telecom and cybersecurity law and testing a digital ID for public services.",
+    "refs": [
+     7,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth has depended on public spending paid for from abroad, and the World Bank says this is becoming unsustainable as aid falls. Cocoa exports did well in 2025, but cocoa prices fell in 2026. In 2025 slower growth and less donor money moved the budget from a small surplus to a deficit of 3.3% of GDP, and fuel for the state power company cost another 2.4% of GDP. The World Bank expects growth of only 0.4% in 2026 and 2.6% a year in 2027 and 2028, driven by energy reform, tourism and farming. Small size and distance raise the cost of trade, so a private sector that can grow beyond the home market is hard to build.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Floods affect about 30,000 people in an average year, 13% of the population. A World Bank-backed project has already cut the risk for 12 communities by protecting, adapting or moving them, and the World Bank's plan has a pillar for the climate resilience of coastal communities. Energy is the other weak point: power is costly and unreliable, and a pillar of the same plan is cheaper and greener electricity.",
+    "refs": [
+     5,
+     7
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in São Tomé and Príncipe",
@@ -186,14 +243,52 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Sao Tome and Principe: overview",
+   "url": "https://www.worldbank.org/en/country/saotome/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
   },
   {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
    "title": "Independent Democratic Action",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388975795",
    "date": "2026-12-01"
+  },
+  {
+   "title": "São Tomé. ADI e MCI-PS/PUN assinam acordo para sustentar próximo Governo",
+   "url": "https://www.rtp.pt/noticias/mundo/sao-tome-adi-e-mci-pspun-assinam-acordo-para-sustentar-proximo-governo_n1770169",
+   "date": "2026-10-07",
+   "publisher": "RTP (Lusa)"
   },
   {
    "title": "Movement of Independent Citizens of São Tomé and Príncipe – Socialist Party",
@@ -204,6 +299,18 @@
    "title": "Movement for the Liberation of São Tomé and Príncipe – Social Democratic Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388972473",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Líder do MLSTP pede maioria absoluta mas admite coligação pós-eleitoral",
+   "url": "https://www.rtp.pt/noticias/mundo/lider-do-mlstp-pede-maioria-absoluta-mas-admite-coligacao-pos-eleitoral_n1767402",
+   "date": "2026-09-24",
+   "publisher": "RTP (Lusa)"
+  },
+  {
+   "title": "Presidente do MLSTP reivindica vitória nas legislativas a \"roçar uma maioria absoluta\"",
+   "url": "https://www.dnoticias.pt/2026/9/28/507009-presidente-do-mlstp-reivindica-vitoria-nas-legislativas-a-rocar-uma-maioria-absoluta/",
+   "date": "2026-09-28",
+   "publisher": "DNOTICIAS.PT (Lusa)"
   },
   {
    "title": "Basta Movement",

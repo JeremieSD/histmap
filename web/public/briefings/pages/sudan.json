@@ -70,7 +70,7 @@
    "text": "No national election takes place soon. Plans for one have stalled since 2023, and no date is set.",
    "refs": [
     4,
-    7
+    21
    ]
   },
   {
@@ -98,7 +98,7 @@
   "refs": [
    1,
    3,
-   8
+   30
   ]
  },
  "parties": [
@@ -116,7 +116,7 @@
    "refs": [
     1,
     2,
-    9
+    31
    ]
   },
   {
@@ -154,7 +154,7 @@
    "seats": null,
    "aims": [],
    "refs": [
-    10
+    32
    ]
   },
   {
@@ -165,7 +165,7 @@
    "seats": null,
    "aims": [],
    "refs": [
-    11
+    33
    ]
   },
   {
@@ -178,10 +178,183 @@
     "A return to democratic rule in Sudan"
    ],
    "refs": [
-    12
+    34
    ]
   }
  ],
+ "armed": {
+  "text": "Sudan is in a civil war between its two main armed forces. The army (SAF) of General al-Burhan, the recognised government, holds an estimated 60% of the country. It fights the Rapid Support Forces (RSF) of Hemedti, who run a rival government in parts of Darfur and Kordofan. Smaller movements have taken sides. More than 14 million people have been forced from their homes, 4.5 million of them abroad. The Uppsala Conflict Data Program counts about 75,000 deaths in 2025 and about 4,000 in the first nine months of 2026 (provisional). Tribes also fight each other: in South Darfur the Salamat and Beni Halba clashed again in May 2026.",
+  "refs": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Rapid Support Forces",
+    "short": "RSF",
+    "stance": "fights",
+    "kind": "Paramilitary force with a rival government",
+    "area": "Parts of Darfur, Kordofan and Blue Nile, and the south and west; its seat is Nyala",
+    "strength": "280,000 (2023 estimate) to 450,000 (2026, claimed by its leader Hemedti)",
+    "aims": [
+     "A secular, democratic \"New Sudan\" government with a bill of rights, as it announced in February 2025; observers doubt this"
+    ],
+    "now": "Set up the Government of Peace and Unity in 2025. The International Criminal Court, Human Rights Watch and the United States accuse it of crimes against humanity, including the genocide of non-Arabs in Sudan. It also attacked northern Arabs in Khartoum and Gezira. Attacks Blue Nile State since January 2026.",
+    "refs": [
+     8,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "SPLM–N (al-Hilu)",
+    "short": "SPLM–N",
+    "stance": "fights",
+    "kind": "Rebel movement of the Nuba Mountains and Blue Nile",
+    "area": "Parts of South Kordofan and Blue Nile; runs a quasi-state in the south from Kauda",
+    "strength": null,
+    "aims": [
+     "A secular, democratic state, which it calls New Sudan"
+    ],
+    "now": "Fights the army and is allied with the RSF side since July 2025. It controls parts of Blue Nile with the RSF after the campaign of 2026. Its Agar faction is in the army's government and fights the RSF.",
+    "refs": [
+     5,
+     8,
+     12,
+     13
+    ]
+   },
+   {
+    "name": "SLM (al-Nur)",
+    "short": "SLM-al Nur",
+    "stance": "other",
+    "kind": "Darfur rebel movement",
+    "area": "Parts of Darfur, in western Sudan; its seat is Torung Tonga, and it calls the land the Liberated Areas",
+    "strength": null,
+    "aims": [],
+    "now": "Has held ground in Darfur since 2021. It stands apart from both the army and the RSF.",
+    "refs": [
+     8,
+     12
+    ]
+   },
+   {
+    "name": "Darfur Joint Protection Force",
+    "short": "Joint Force",
+    "stance": "allied",
+    "kind": "Alliance of former Darfur rebel groups",
+    "area": "Darfur",
+    "strength": null,
+    "aims": [
+     "Protect civilians in Darfur, as it says"
+    ],
+    "now": "Formed in April 2023 by four former rebel groups, led by Darfur governor Minni Minnawi, and fights on the side of the army since November 2023. It has been criticised for failing to protect civilians.",
+    "refs": [
+     8,
+     17
+    ]
+   },
+   {
+    "name": "Al-Bara' ibn Malik Battalion",
+    "short": null,
+    "stance": "allied",
+    "kind": "Islamist militia",
+    "area": "The Khartoum front lines",
+    "strength": "About 20,000 (2025)",
+    "aims": [],
+    "now": "Fights beside the army against the RSF. The United States listed it as a terrorist group in March 2026, and it is accused of war crimes.",
+    "refs": [
+     18
+    ]
+   },
+   {
+    "name": "Sudan Shield Forces",
+    "short": "SSF",
+    "stance": "allied",
+    "kind": "Armed group led by Abu Aqla Kaikal",
+    "area": "Its headquarters is in Gezira; in Blue Nile from April 2026",
+    "strength": "35,000 to 75,000 men",
+    "aims": [],
+    "now": "Fights beside the army against the RSF. Created in 2022; it joined the Blue Nile campaign on the army side in April 2026.",
+    "refs": [
+     8,
+     13,
+     19
+    ]
+   },
+   {
+    "name": "Tamazuj",
+    "short": null,
+    "stance": "allied",
+    "kind": "Rebel group, also called the Third Front",
+    "area": "Darfur and Kordofan",
+    "strength": null,
+    "aims": [],
+    "now": "Joined the RSF side after the war began. Since August 2025 it is reported to fight on the army's side.",
+    "refs": [
+     8,
+     20
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Sudan will probably grow from 53 million to 85 million people by 2050, but how many will live in a working state depends on how the war ends. The war destroyed much of its economy, and a hotter, drier climate falls on farmland that most people depend on.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Sudan has 4.1 children on average, and the median age is 19. The UN expects the rate to fall to 3.0 in 2050 and 2.1 in 2100, and the population to grow from 53 million now to 85 million in 2050 and 137 million in 2100. These numbers are uncertain: no full census has been held since 1993, and the war has driven millions from their homes and out of the country. Khartoum had six to seven million people before the war; if displaced people return, whatever is rebuilt will have to serve a much larger and younger population.",
+    "refs": [
+     8,
+     11,
+     22,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. In 2022, 17% of workers were in occupations that AI can change, and 0.5% in occupations where most tasks could be automated. This is a farming country: about 70% of workers farm. The war has damaged the power, telecom and trade that AI use needs, and most hospitals are out of service. The World Bank says that for poorer countries the gain from AI lies in advice for farmers, medical diagnosis and teaching, but that it needs electricity, internet and skills, which Sudan lacks now.",
+    "refs": [
+     11,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Sudan has had two long civil wars. The loss of the south in 2011 removed oil revenue that gave half of government income. The war that began in 2023 cut GDP by 29.4% in 2023 and 14% in 2024, and government revenue fell from 10% of GDP in 2022 to below 5%. Extreme poverty rose from 48% in 2023 to 59% in 2025, and 21 million people face high levels of food insecurity. The World Bank sees a modest recovery of 3.1% in 2025 as some displaced people returned, and says that any lasting recovery depends on peace, debt relief and support for farmers.",
+    "refs": [
+     11
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Sudan lies in the Sahel and is warming. Rainfall has fallen over 30 years in Blue Nile State, one of the fastest-warming regions, and rain is becoming irregular. Heatwave days, which averaged 5.4 a year from 1995 to 2014, could reach between 25 and 106 by 2080. Agriculture is 30% of GDP, and most of it depends on rain. The war has already destroyed farmland in Gezira, where cereal output fell by almost half in 2024. Biomass, mostly wood and charcoal, is the main energy source (52%), which adds to the loss of trees and the spread of desert.",
+    "refs": [
+     1,
+     27,
+     28
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The shape of Sudan in 2050 depends on whether the army and the RSF end up as one state, two or a looser federation. Their governments now rule rival areas. The SLM (al-Nur) holds ground of its own in Darfur, and the SPLM–N (al-Hilu) runs a quasi-state in the south, allied with the RSF side. Several regions have separatist or autonomy movements, among them Darfur, South Kordofan, Blue Nile and the east. Foreign powers influence the war, and fighting spills over from and into neighbouring countries. No plan for an election exists.",
+    "refs": [
+     8,
+     11,
+     29
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Sudan",
@@ -214,9 +387,122 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Sudanese civil war (2023–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392558566",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Beni Halba–Salamat War",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392638523",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sudan: overview",
+   "url": "https://www.worldbank.org/en/country/sudan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Blue Nile campaign",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392404876",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Rapid Support Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391341277",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Sudan Founding Alliance",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392540515",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Rapid Support Forces",
+   "url": "https://en.wikipedia.org/wiki/Rapid_Support_Forces",
+   "date": "2026-12-13",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Darfur Joint Protection Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384636085",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Al-Bara' ibn Malik Battalion",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385575900",
+   "date": "2026-11-14"
+  },
+  {
+   "title": "Sudan Shield Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382724702",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Tamazuj",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392508441",
+   "date": "2026-12-20"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390962510",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390041748",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Desertification",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387495299",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
   },
   {
    "title": "National Congress Party (Sudan)",

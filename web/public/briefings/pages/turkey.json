@@ -57,16 +57,16 @@
    "likelihood": "likely",
    "text": "Parliamentary and presidential elections are held by May 2028. Vice President Yılmaz said in November that the governing alliance agrees on Erdoğan as candidate, and that the vote could come one or two months earlier.",
    "refs": [
-    7,
-    8,
-    9
+    21,
+    22,
+    23
    ]
   },
   {
    "likelihood": "possible",
    "text": "The governing alliance changes the constitution so that Erdoğan can run again. He is limited to two terms unless a snap election is called, and there is speculation that an amendment could change this.",
    "refs": [
-    9
+    23
    ]
   },
   {
@@ -91,9 +91,9 @@
    "date": "2028-05",
    "text": "Latest date for the parliamentary and presidential elections, which may come one or two months earlier",
    "refs": [
-    7,
-    8,
-    9
+    21,
+    22,
+    23
    ]
   }
  ],
@@ -111,7 +111,7 @@
   "refs": [
    3,
    4,
-   10
+   32
   ]
  },
  "parties": [
@@ -127,8 +127,8 @@
    ],
    "refs": [
     3,
-    9,
-    11
+    23,
+    33
    ]
   },
   {
@@ -143,7 +143,7 @@
    ],
    "refs": [
     3,
-    12
+    13
    ]
   },
   {
@@ -175,7 +175,7 @@
    ],
    "refs": [
     3,
-    13
+    34
    ]
   },
   {
@@ -191,7 +191,7 @@
    "refs": [
     2,
     3,
-    14
+    35
    ]
   },
   {
@@ -207,7 +207,7 @@
    ],
    "refs": [
     3,
-    15
+    36
    ]
   },
   {
@@ -221,10 +221,158 @@
    ],
    "refs": [
     3,
-    10
+    32
    ]
   }
  ],
+ "armed": {
+  "text": "The main armed conflict, with the Kurdistan Workers' Party (PKK), is ending. The PKK declared a ceasefire in March 2025 and in May 2025 announced that it would abandon armed struggle and disband. In August 2026 Turkey passed a law that gives thousands of its members a conditional amnesty once it gives up all weapons, and in October PKK fighters left four sites in northern Iraq. Small Marxist and Maoist groups are described as still carrying out low-level attacks, and the state keeps arresting Islamic State suspects. Turkish forces also hold ground in northern Syria around Jarabulus and al-Bab. The Uppsala Conflict Data Program counted one death in 2025 and none up to the end of September 2026.",
+  "refs": [
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Kurdistan Workers' Party",
+    "short": "PKK",
+    "stance": "truce",
+    "kind": "Kurdish insurgents",
+    "area": "Southeastern Turkey, northern Iraq and north-eastern Syria",
+    "strength": null,
+    "aims": [
+     "Autonomy and wider political and cultural rights for Kurds within Turkey, its platform since about 1995",
+     "Democratic confederalism: self-governing local councils linked in a network"
+    ],
+    "now": "Declared a ceasefire in March 2025 and announced in May 2025 that it would abandon armed struggle and disband. Its fighters left four sites in northern Iraq in October 2026. The amnesty law of 11 August 2026 depends on the group giving up all its weapons.",
+    "refs": [
+     2,
+     7,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "Communist Party of Turkey/Marxist-Leninist",
+    "short": "TKP/ML",
+    "stance": "fights",
+    "kind": "Maoist insurgents; armed wing TİKKO",
+    "area": "Eastern Turkey",
+    "strength": null,
+    "aims": [],
+    "now": "Part of a low-level Maoist insurgency that began in 1972 and has killed more than 700 people in total. Its armed wing is the Liberation Army of the Workers and Peasants of Turkey. The state treats it as a terrorist organisation.",
+    "refs": [
+     9,
+     15
+    ]
+   },
+   {
+    "name": "Maoist Communist Party",
+    "short": "MKP",
+    "stance": "fights",
+    "kind": "Maoist insurgents",
+    "area": "Eastern Turkey",
+    "strength": null,
+    "aims": [],
+    "now": "The most significant of the Maoist organisations in Turkey. It has two armed wings, the People's Partisan Forces and the People's Liberation Army.",
+    "refs": [
+     9,
+     16
+    ]
+   },
+   {
+    "name": "Revolutionary People's Liberation Party/Front",
+    "short": "DHKP-C",
+    "stance": "fights",
+    "kind": "Marxist-Leninist militants",
+    "area": "Turkey",
+    "strength": null,
+    "aims": [
+     "End what it sees as Western imperialist control of the Turkish state, by violent and democratic means"
+    ],
+    "now": "Has fought the state since 1990, with over 100 deaths, and its attacks have included suicide bombers. Turkey, the US, the UK, the EU and Japan list it as a terrorist group.",
+    "refs": [
+     10,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Islamic State",
+    "short": "IS",
+    "stance": "fights",
+    "kind": "Jihadist group",
+    "area": "Turkey",
+    "strength": null,
+    "aims": [
+     "A worldwide caliphate (declared in 2014)"
+    ],
+    "now": "Its Turkey Province, formed in 2019, is far less active than other IS provinces and was reported in 2026 to have lost its status as a province. Authorities still arrest suspects: 324 in one round of raids in 47 provinces.",
+    "refs": [
+     2,
+     8,
+     19,
+     20
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Turkey's population is expected to peak around 2047 and fall to 65 million by 2100, with one in five over 65 by 2050. Whether the state can lift the low birth rate and hold down inflation decides how it pays for that ageing.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Turkey has about 88 million people by the UN count; the official Turkish figure of 86.5 million leaves out about 2.2 million Syrian refugees. The UN expects a peak of 91.4 million around 2047, then a fall to 65 million by 2100. Turkish figures show fertility of 1.42 children per woman in 2025, an all-time low; the UN assumes about 1.6. The median age rises from 34 to 44 by 2050, and people aged 65 or more double from 11% to 22%, while working-age people fall from 69% to 63%: fewer workers will pay for pensions and care. The government declared 2025 the Year of the Family and the next ten years the Decade of Family and Population, with parental leave, payments and loans. Parents call the support too small; demographers link the fall to urbanisation, women's education and inflation.",
+    "refs": [
+     24,
+     25
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Turkey's first AI strategy ran from 2021 to 2025, with six priorities, 24 objectives and 119 measures, and an AI Action Plan for 2026 to 2030 has taken its place. In schools, a national system, YAZEK, requires an ethical review before any AI tool is used in a classroom. Use by people is rising but still below the world level: 17% of people aged 15 to 64 used a generative AI tool in early 2026, up from 13% a year earlier, against 18.8% worldwide. The World Bank says that in low- and middle-income countries AI puts about 4.5% of jobs at risk of automation, while it can make 16.2% of jobs clearly more productive; in a country with slow productivity growth, the gain is more likely to come from helping workers than from replacing them.",
+    "refs": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Turkey is one of the 20 largest economies in the world, with growth of 5.4% a year on average from 2002 to 2022. Since the mid-2010s productivity growth has fallen, and since 2016 poverty reduction has slowed. Inflation of 34.9% in 2025 is the central problem. The 2023 earthquakes killed more than 50,000 people and left reconstruction needs of about $81.5 billion, and about 70% of Turks live in the first and second seismic zones. Turkey's growth depends on whether it can bring down prices and raise productivity before the workforce shrinks.",
+    "refs": [
+     2,
+     5,
+     29
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Heat waves and droughts are the main hazards, with temperatures above 50 degrees in 2025 and a threat to the water supply of some cities. Turkey hosted the UN climate conference in 2026. At home its net zero target is 2053, but the path to it is unclear and there is no plan to phase out coal. Coal, cars and lorries give more than a third of its emissions of about 600 million tonnes. Over half of the installed electricity capacity is renewable, and wind gives a tenth of electricity and hydropower a fifth, though hydropower falls in drought years. More drought would therefore weaken one of its main clean sources.",
+    "refs": [
+     1,
+     30,
+     31
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The end of the PKK war would close a conflict that began in 1978, and 19% of Turks are Kurds. Whether the amnesty and disarmament hold decides whether that conflict really ends. Elections are due by May 2028. Turkey also sits next to wars in Syria and Iran, and it has to deal with 2.2 million Syrian refugees.",
+    "refs": [
+     2,
+     7,
+     25
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Turkey",
@@ -257,6 +405,80 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Turkey–Islamic State conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392161889",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Maoist insurgency in Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390520569",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "DHKP/C insurgency in Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390859838",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Turkey: the PKK's historic decision to disband",
+   "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-05-13/turkey-pkks-historic-decision-to-disband",
+   "date": "2025-05-13",
+   "publisher": "OSW Centre for Eastern Studies"
+  },
+  {
+   "title": "Nationalist Movement Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981051",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kurdistan Workers' Party",
+   "url": "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party",
+   "date": "2026-12-15",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Communist Party of Turkey/Marxist–Leninist",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392223225",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Maoist Communist Party (Turkey)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389001519",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Revolutionary People's Liberation Party/Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391329220",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Revolutionary People's Liberation Party/Front",
+   "url": "https://en.wikipedia.org/wiki/Revolutionary_People's_Liberation_Party/Front",
+   "date": "2026-12-13",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – Turkey Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380235287",
+   "date": "2026-10-14"
+  },
+  {
+   "title": "Islamic State",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State",
+   "date": "2026-12-18",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -272,6 +494,48 @@
    "date": "2026-12-10"
   },
   {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389932851",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Turkey",
+   "url": "https://oecd.ai/en/dashboards/national/turkiye",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Turkey: overview",
+   "url": "https://www.worldbank.org/en/country/turkey/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390401324",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Renewable energy in Turkey",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392570840",
+   "date": "2026-12-20"
+  },
+  {
    "title": "New Path",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389038955",
    "date": "2026-12-01"
@@ -280,11 +544,6 @@
    "title": "Justice and Development Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391907616",
    "date": "2026-12-16"
-  },
-  {
-   "title": "Nationalist Movement Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981051",
-   "date": "2026-12-01"
   },
   {
    "title": "Peoples' Equality and Democracy Party",

@@ -34,11 +34,12 @@
   },
   {
    "title": "Economy",
-   "text": "Inflation was 42.2% in 2025 and the economy shrank by about 1%. International sanctions weigh on the economy, and the US enforces a naval blockade in the Strait of Hormuz that targets Iran's oil exports. War damage to gas infrastructure and winter fuel shortages led to nationwide rolling blackouts from 22 November. On 9 December the government declared a public holiday because of the shortages and an influenza outbreak. Universities moved classes online in an energy-saving drive.",
+   "text": "Inflation was 42.2% in 2025 and the economy shrank by about 1% (the World Bank puts the fall at 2.7% for the Iranian year that ended in March 2026). International sanctions weigh on the economy, and the US enforces a naval blockade in the Strait of Hormuz that targets Iran's oil exports. War damage to gas infrastructure and winter fuel shortages led to nationwide rolling blackouts from 22 November. On 9 December the government declared a public holiday because of the shortages and an influenza outbreak. Universities moved classes online in an energy-saving drive.",
    "refs": [
     2,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -82,8 +83,8 @@
    "likelihood": "likely",
    "text": "Parliament is due to be elected in 2028 and the president in June 2028, again with candidates approved by the Guardian Council.",
    "refs": [
-    7,
-    8
+    23,
+    24
    ]
   }
  ],
@@ -92,15 +93,15 @@
    "date": "2028-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    23
    ]
   },
   {
    "date": "2028-06",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7,
-    8
+    23,
+    24
    ]
   }
  ],
@@ -118,8 +119,8 @@
   "refs": [
    3,
    4,
-   9,
-   10
+   33,
+   34
   ]
  },
  "parties": [
@@ -134,8 +135,8 @@
     "More rights for the people and freedom of speech within the constitution"
    ],
    "refs": [
-    9,
-    11
+    33,
+    35
    ]
   },
   {
@@ -146,8 +147,8 @@
    "seats": 106,
    "aims": [],
    "refs": [
-    9,
-    12
+    33,
+    36
    ]
   },
   {
@@ -161,8 +162,8 @@
     "Support the Guardianship of the Islamic Jurist and the Shia theocracy"
    ],
    "refs": [
-    9,
-    13
+    33,
+    37
    ]
   },
   {
@@ -177,12 +178,177 @@
     "Impeach Foreign Minister Abbas Araghchi over his 2026 trip to the UN General Assembly"
    ],
    "refs": [
-    9,
-    10,
-    14
+    33,
+    34,
+    38
    ]
   }
  ],
+ "armed": {
+  "text": "Iran, Israel and the United States have fought the 2026 Iran war, which began on 28 February 2026 when strikes killed Supreme Leader Ali Khamenei. The US keeps a naval blockade and carried out small strikes in November. Inside the country, Kurdish and Baloch militants have fought Iranian forces, including the Revolutionary Guard (IRGC), since June 2026. The Uppsala Conflict Data Program counted 1,243 deaths in armed conflict on Iranian territory in 2025 and 3,651 in the first three quarters of 2026, a provisional figure. The Arab separatist group ASMLA seeks to break Khuzestan province away; it has claimed attacks including the Ahvaz military parade attack in 2018.",
+  "refs": [
+   2,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "groups": [
+   {
+    "name": "Kurdistan Free Life Party",
+    "short": "PJAK",
+    "stance": "fights",
+    "kind": "Kurdish militants, linked to the PKK",
+    "area": "Mountains of western Iran, around Marivan, Mahabad and the Iraqi border",
+    "strength": "About 1,000 fighters by academic estimates; PJAK says about 3,000",
+    "aims": [
+     "An autonomous Kurdish region within Iran",
+     "A democratic and federal government in place of the Islamic Republic"
+    ],
+    "now": "Its armed wing, the Eastern Kurdistan Units, began clashes with the IRGC in early June 2026, which spread to the Iraqi border and to towns by July. Other Kurdish groups, such as the Democratic Party of Iranian Kurdistan, have joined. Iran lists the party (PJAK) as a terrorist group.",
+    "refs": [
+     9,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "Sun of Hope",
+    "short": null,
+    "stance": "fights",
+    "kind": "Kurdish militants",
+    "area": "Iranian Kurdistan",
+    "strength": null,
+    "aims": [
+     "An end to what it calls the oppression, occupation and policies of the Islamic Republic"
+    ],
+    "now": "Formed in mid-2026. It has claimed armed attacks against the IRGC. The ACLED conflict-monitoring project recorded a sharp rise in assassinations of IRGC affiliates in 2026, some attributed to PJAK-linked groups and to Sun of Hope.",
+    "refs": [
+     9,
+     17
+    ]
+   },
+   {
+    "name": "People's Fighters Front",
+    "short": "PFF",
+    "stance": "fights",
+    "kind": "Sunni Baloch militants",
+    "area": "Sistan and Balochistan province in the south-east",
+    "strength": null,
+    "aims": [
+     "Overthrow the Velayat-e-Faqih system of government in Iran"
+    ],
+    "now": "Founded on 10 December 2025 as a merger of several Baloch militias, among them Jaysh al-Adl. After the Iran war began it vowed more fighting, and it has clashed with Iranian personnel since June 2026, with casualties on both sides.",
+    "refs": [
+     13,
+     18
+    ]
+   },
+   {
+    "name": "Komala Party of Iranian Kurdistan",
+    "short": "Komala",
+    "stance": "fights",
+    "kind": "Kurdish social-democratic party with an armed wing",
+    "area": "Iranian Kurdistan; headquarters in the Kurdistan Region of Iraq",
+    "strength": null,
+    "aims": [
+     "Kurdish self-determination"
+    ],
+    "now": "Declared in 2017 that its armed conflict with Iran had resumed after a long ceasefire. Iran and Japan list it as a terrorist organisation.",
+    "refs": [
+     19
+    ]
+   },
+   {
+    "name": "Liwa Fatemiyoun",
+    "short": null,
+    "stance": "allied",
+    "kind": "Shia militia of Afghan Hazaras",
+    "area": "Based in Mashhad; recruits among Afghan migrants in Iran",
+    "strength": "5,000 to 10,000 (2024 estimate)",
+    "aims": [
+     "Defend the shrine of Zaynab bint Ali in Syria and fight \"takfiri terrorists\" (its official purpose)"
+    ],
+    "now": "Funded, trained and equipped by the IRGC and led by Iranian officers. Formed in 2013 to fight in Syria for the Assad government, which fell. Both the group and Iran play down the link.",
+    "refs": [
+     20
+    ]
+   },
+   {
+    "name": "Liwa Zainabiyoun",
+    "short": null,
+    "stance": "allied",
+    "kind": "Shia militia of Pakistanis",
+    "area": "Based in Mashhad and Qom; recruits among Pakistani Shia in Iran",
+    "strength": "5,000 to 8,000 or more (2025 estimate)",
+    "aims": [
+     "Defend the Sayyidah Zaynab Mosque and other Shia holy sites in Syria and Iraq (its official purpose, according to IRGC-linked sources)"
+    ],
+    "now": "Formed and trained by the IRGC and under its command. Fought in Syria, Iraq and Yemen, and in Syria until 2024.",
+    "refs": [
+     21,
+     22
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Iran's population will peak near 100 million in the early 2050s and then shrink, with one in five people over 65 by 2050. Water shortage, power cuts and war damage will shape how well it copes.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Iran's fertility has fallen from 7.5 children per woman in 1960 to 1.7 now, and 2026 saw the lowest number of births in nearly 70 years (the UN counts 93 million people in 2026, higher than Iran's own figure of over 87 million). The UN expects 1.6 in 2050 and 2100, so the population peaks at about 102 million around 2053 and then falls to 80 million in 2100. The country ages fast: the median age rises from 35 to 43 by 2050, the share of people over 65 from 9% to 22%, and the share of working age falls from 69% to 62%. By 2050 there will be far fewer workers for each pensioner.",
+    "refs": [
+     5,
+     25,
+     26
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In July 2026 it introduced tax incentives for AI and data-centre infrastructure and a national AI fund, and the state is to put 10% of the income of the ICT ministry into AI systems. Use is low but rising: 13% of people aged 15 to 64 used a generative AI tool in early 2026, up from 10% a year before. The ILO counts 26% of workers in jobs that AI can change (2022), more likely a change of tasks than a loss of jobs. The limits are the economy and the grid: a country-wide internet blackout in 2025, sanctions and rolling power cuts in 2026 can hold back large AI services. Data centres are also targets in the war: Iran struck Amazon Web Services servers in Bahrain and an Oracle data centre in Dubai in 2026.",
+    "refs": [
+     2,
+     5,
+     7,
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Iran holds the second-largest gas reserves and one of the largest oil reserves in the world and produced about 3.6 million barrels of oil a day in 2023, and oil is its main source of foreign currency. But the World Bank estimates that GDP shrank by 2.7% in the year to March 2026 because of the war, protests, sanctions and trade disruption around the Strait of Hormuz, and expects poverty to rise. Its outlook depends on how long the conflict lasts, how much infrastructure is damaged, and whether oil can leave through the Strait of Hormuz.",
+    "refs": [
+     1,
+     7,
+     31
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Water is the main danger. About 35% of Iranians face water scarcity, and the UN Resident Coordinator has called it the most severe human security challenge in the country. Average temperature is expected to rise by about 2.6 C by 2050 and perhaps 5 C by 2100, with less rain, so farm output and food supply are at risk. Iran is a large emitter and has not ratified the Paris Agreement. Natural gas gives 71.5% of its energy and oil 26.5%, and its fossil fuel subsidies are the world's largest by share of GDP. Solar power rose from 450 MW in 2021 to 4,200 MW in February 2026, about 4% of installed capacity, although most of the country has enough sun for it.",
+    "refs": [
+     1,
+     31,
+     32
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Iran's new Supreme Leader, Mojtaba Khamenei, took office in March 2026 after his father was killed in the war with Israel and the United States. A ceasefire has been reported since April, but the US blockade and small strikes continue. Inside the country, Kurdish fighters in the west and Baloch fighters in the south-east have been fighting the IRGC since June 2026. Whether these areas stay in conflict depends on how the confrontation with the United States ends and on whether the IRGC can contain the militants.",
+    "refs": [
+     9,
+     10,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Iran",
@@ -215,6 +381,89 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Iran: overview",
+   "url": "https://www.worldbank.org/en/country/iran/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Western Iran clashes (2026–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391349626",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Assassination and terrorism in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387213010",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Iran–Israel conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384551011",
+   "date": "2026-11-08"
+  },
+  {
+   "title": "Arab Struggle Movement for the Liberation of Ahwaz",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367828784",
+   "date": "2026-08-05"
+  },
+  {
+   "title": "People's Fighters Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385353072",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Iran–PJAK conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391648171",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Kurdistan Free Life Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388988240",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sun of Hope",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381998791",
+   "date": "2026-10-26"
+  },
+  {
+   "title": "People's Fighters Front",
+   "url": "https://en.wikipedia.org/wiki/People's_Fighters_Front",
+   "date": "2026-11-12",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Komala Party of Iranian Kurdistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388981211",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Liwa Fatemiyoun",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390392330",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Liwa Zainabiyoun",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388712517",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Liwa Zainabiyoun",
+   "url": "https://en.wikipedia.org/wiki/Liwa_Zainabiyoun",
+   "date": "2026-11-29",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -223,6 +472,46 @@
    "title": "2028 Iranian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1383594007",
    "date": "2026-11-03"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392261718",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Science and technology in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391617874",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Communications in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389172775",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Energy in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390515953",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Climate change in Iran",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390217443",
+   "date": "2026-12-08"
   },
   {
    "title": "Islamic Consultative Assembly",

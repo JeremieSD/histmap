@@ -45,8 +45,8 @@
    "likelihood": "likely",
    "text": "The next parliamentary election is due by August 2028 and the next presidential election in October 2028. The ruling party holds a very large majority.",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -71,15 +71,15 @@
    "date": "2028-08",
    "text": "Parliamentary election, latest date",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
    "date": "2028-10",
    "text": "Presidential election",
    "refs": [
-    7
+    8
    ]
   }
  ],
@@ -96,7 +96,7 @@
   "text": "Party organisation is loose. Opposition groups often form around single issues. The House has 44 elected members and one delegate of the Banaban people of Rabi Island in Fiji. Four members are independents.",
   "refs": [
    1,
-   8
+   9
   ]
  },
  "parties": [
@@ -113,9 +113,9 @@
     "Add MPs for fast-growing outer islands and amend the constitution to recognise I-Kiribati custom"
    ],
    "refs": [
-    9,
-    10,
-    11
+    15,
+    16,
+    17
    ]
   },
   {
@@ -126,11 +126,48 @@
    "seats": 8,
    "aims": [],
    "refs": [
-    8,
-    12
+    9,
+    18
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Kiribati.",
+  "refs": [
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Kiribati's population is still growing fast, to 183,000 by 2050, while the sea takes land from its atolls. The state has already bought land in Fiji for a possible move.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Kiribati has 3.1 children on average, well above the 2.1 that keeps a population stable. The UN expects the rate to fall to 2.5 in 2050 and 1.9 in 2100. The population therefore grows from 138,500 now to 183,000 in 2050 and 223,000 in 2100. The median age is 23 now and 28 in 2050, and only 5% of people are 65 or older, so many young people will look for work each year. They live on atolls only a few metres above the sea, so the growth adds to the pressure on land, freshwater and jobs on islands that are losing land.",
+    "refs": [
+     10,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "According to the ILO, 17% of workers in Kiribati are in jobs that generative AI can change (2023), and 1.9% in jobs where most tasks can be automated. The World Bank says that for developing countries the gain lies in help with medical diagnosis, advice for farmers and teaching rather than in replacing workers, but that weak electricity, internet and skills limit it.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Rising seas threaten the existence of Kiribati: it loses land every year, and two small uninhabited islets, Tebua Tarawa and Abanuea, disappeared underwater in 1999. The UN climate panel expects the sea to rise by about 50 cm by 2100. Higher seas also bring more salt into the soil of the farmland. The state started its Kiribati Adaptation Program in 2003, and in 2014 it bought 20 square kilometres of land on Vanua Levu in Fiji, about 2.5% of its own area, to resettle its people if their islands are lost. King tides already flood low islands. Whether Kiribati stays livable in the second half of the century depends on how fast the sea rises and on how many people move abroad.",
+    "refs": [
+     1,
+     11,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Kiribati",
@@ -163,6 +200,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -171,6 +213,32 @@
    "title": "House of Assembly (Kiribati)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747371",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   },
   {
    "title": "Tobwaan Kiribati Party",

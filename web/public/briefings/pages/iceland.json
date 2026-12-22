@@ -59,8 +59,8 @@
    "likelihood": "likely",
    "text": "Iceland elects a president in June 2028 and a new parliament by 2 December 2028. The coalition faces voters in both.",
    "refs": [
-    10,
-    11
+    13,
+    14
    ]
   },
   {
@@ -76,7 +76,7 @@
    "refs": [
     2,
     4,
-    12
+    15
    ]
   }
  ],
@@ -85,15 +85,15 @@
    "date": "2028-06",
    "text": "Presidential election",
    "refs": [
-    10
+    13
    ]
   },
   {
    "date": "2028-12-02",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    10,
-    11
+    13,
+    14
    ]
   }
  ],
@@ -122,7 +122,7 @@
    "refs": [
     3,
     4,
-    13
+    24
    ]
   },
   {
@@ -139,7 +139,7 @@
    ],
    "refs": [
     3,
-    12
+    15
    ]
   },
   {
@@ -173,8 +173,8 @@
    ],
    "refs": [
     3,
-    14,
-    15
+    25,
+    26
    ]
   },
   {
@@ -191,7 +191,7 @@
    ],
    "refs": [
     3,
-    16
+    27
    ]
   },
   {
@@ -207,6 +207,46 @@
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Iceland, which the Global Peace Index 2025 ranks as the most peaceful country, as it has every year since 2008. The nearest thing to a threat was an alleged plot in September 2022: on 21 September the police arrested two people and seized dozens of firearms, and the plot was believed to include attacks on members of the police and on the parliament, the Alþingi.",
+  "refs": [
+   10,
+   11,
+   12
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Iceland is likely to keep growing until about 2049, to 433,000 people, and it already gets almost all of its electricity from renewable sources. Migration decides its workforce, and transport and fishing decide its climate target.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Iceland had 4.26 children per woman in 1960; now the rate is 1.5, below the 2.1 that keeps a population stable. The UN still expects the population to grow from 402,000 now to a peak of 433,000 in 2049, and then to fall to 363,000 in 2100; the national count for 2026 is a little lower, at 394,000. With so few births, growth depends on people who move in, and 19.6% of residents were immigrants in 2026. The median age rises from 37 to 45 in 2050, and the share of people aged 65 or more from 16% to 24%. A small labour market with so many foreign-born residents depends on whether migrants keep coming.",
+    "refs": [
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The International Labour Organization (ILO) counts 33% of Icelandic workers (2023) in occupations that generative AI can change, and 2.6% in jobs where most tasks could be automated. The state has an AI strategy, and the tax authority uses a prediction model that finds undisclosed rental income on tax forms before they are submitted; it brought substantial gains in tax collection and freed staff for harder cases. Iceland also has a role in the industry itself: most of the growth in its international internet capacity comes from investment in data centres, not from home users.",
+    "refs": [
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Iceland starts from an unusual place: hydropower (70.5%) and geothermal energy (29.4%) gave almost all of its electricity in 2025, and renewables provide about 85% of all primary energy. The rest is imported oil, used by road transport and the fishing fleet, and these are the largest obstacles to the government's aim of carbon neutrality by 2040. Heavy industry causes 40% of the country's greenhouse gas emissions. The climate target therefore depends less on the power grid than on how fast cars, trucks and boats change to electricity or other fuels.",
+    "refs": [
+     21,
+     22,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Iceland",
@@ -254,6 +294,21 @@
    "date": "2026-11-17"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "2022 Iceland terror plot",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374321301",
+   "date": "2026-09-11"
+  },
+  {
+   "title": "Crime in Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384844682",
+   "date": "2026-11-10"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -267,6 +322,46 @@
    "title": "Viðreisn",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1376303100",
    "date": "2026-09-23"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389187678",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Iceland",
+   "url": "https://oecd.ai/en/dashboards/national/iceland",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Internet in Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373517507",
+   "date": "2026-09-06"
+  },
+  {
+   "title": "Climate change in Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1358577056",
+   "date": "2026-06-09"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
+  },
+  {
+   "title": "Energy in Iceland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390801711",
+   "date": "2026-12-11"
   },
   {
    "title": "Stefna Samfylkingarinnar 2025 (policy platform of the Social Democratic Alliance)",

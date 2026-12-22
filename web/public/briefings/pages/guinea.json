@@ -19,30 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Doumbouya, a special forces commander, deposed President Alpha Condé in a coup in 2021. A referendum in September 2025 extended the term limits of the presidency, and he won the presidential election of 28 December 2025 by a landslide, as an independent. The United Nations and opposition groups criticised the conduct of the vote. He took office as a civilian president on 17 January 2026 and named Bah Oury prime minister again on 26 January. On 6 March the government dissolved 40 parties, among them the three main opposition parties. The opposition boycotted the parliamentary election of 31 May 2026, and Doumbouya's coalition won 93 of 147 seats.",
+   "text": "Doumbouya, a special forces commander, deposed President Alpha Condé in a coup in 2021. A referendum in September 2025 approved a new constitution with a seven-year presidential term, renewable once, and he won the presidential election of 28 December 2025 by a landslide, with 86.72% as an independent. The United Nations and opposition groups criticised the conduct of the vote. He took office as a civilian president on 17 January 2026 and named Bah Oury prime minister again on 26 January. In March the government dissolved 40 parties, among them the three main opposition parties; opposition leaders say this restricts pluralism. The opposition boycotted the parliamentary election of 31 May 2026, and Doumbouya's coalition won 93 of 147 seats.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Society",
-   "text": "Amnesty International has described a \"climate of terror\" under military rule, and more than 220 people had been killed for opposing the government by September 2025. In 2026, ten people died in clashes between protesters and security forces enforcing a ban on small-scale mining in Siguiri in November. A landslide at a landfill in Conakry killed 31 people in August. Two thirds of the people suffer from multidimensional poverty, in the most recent survey of 2018.",
+   "text": "Amnesty International has described a \"climate of terror\" under military rule, and more than 220 people had been killed for opposing the government by September 2025. In November 2026, ten people died in clashes between protesters and security forces enforcing a ban on small-scale mining in Siguiri. A landslide at a landfill in Conakry killed 31 people in August. In the last survey of 2018, two thirds of the people suffered from multidimensional poverty; by the national poverty line the rate is estimated at 22.3% in 2025.",
    "refs": [
     1,
     2,
-    3
+    3,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Guinea holds about a quarter of the world's known bauxite, the ore of aluminium, and bauxite and alumina are the main exports. The country also has gold, iron ore and diamonds. The economy depends largely on farming and other rural activities. The World Bank forecasts growth to rise to 8.8% in 2026 and above 10% in 2027 and 2028.",
+   "text": "Guinea holds about a quarter of the world's known bauxite, the ore of aluminium, and bauxite and alumina are the main exports. The country also has gold, iron ore and diamonds. The economy depends largely on farming and other rural activities. The World Bank estimates growth at 7.4% in 2025 and expects an average of 10.3% a year in 2026–2028, as the Simandou iron ore mine ramps up.",
    "refs": [
     1,
     5,
-    6
+    6,
+    7
    ]
   }
  ],
@@ -53,14 +56,15 @@
    "refs": [
     2,
     3,
-    7
+    9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth is very fast: the World Bank forecasts 8.8% in 2026, 11.6% in 2027 and 10.7% in 2028.",
+   "text": "Growth is very fast: the World Bank projects an average of 10.3% a year in 2026–2028, led by iron ore from the Simandou mine.",
    "refs": [
-    6
+    5,
+    7
    ]
   },
   {
@@ -76,14 +80,14 @@
    "date": "2031-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    9
    ]
   },
   {
    "date": "2033-01",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7
+    9
    ]
   }
  ],
@@ -101,9 +105,9 @@
   "refs": [
    2,
    3,
-   8,
-   9,
-   10
+   14,
+   15,
+   16
   ]
  },
  "parties": [
@@ -120,7 +124,7 @@
    ],
    "refs": [
     3,
-    11
+    17
    ]
   },
   {
@@ -135,7 +139,7 @@
    "refs": [
     2,
     3,
-    9
+    15
    ]
   },
   {
@@ -147,7 +151,7 @@
    "aims": [],
    "refs": [
     2,
-    8
+    14
    ]
   },
   {
@@ -159,10 +163,57 @@
    "aims": [],
    "refs": [
     2,
-    10
+    16
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Guinea. On 22 February 2026 Guinean forces detained 16 soldiers from Sierra Leone on the border between the two countries, and released them on 27 February.",
+  "refs": [
+   2,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Guinea's mining income is set to rise sharply as the Simandou iron ore mine opens, and the UN expects the population to grow by half by 2050. Whether mining income reaches jobs and power for the young depends on what the state does with it.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The 2025 census counted 17.5 million people, more than the 15.4 million that the UN uses for 2026. The UN expects 23.4 million in 2050 and 32.0 million in 2100. Fertility falls from 4.0 children per woman to 2.7 in 2050, and the median age rises from 18 to 24. The working-age share rises from 56% to 65%, so many more young people will look for work in the years to 2050. Agriculture employs 52% of the workforce.",
+    "refs": [
+     1,
+     5,
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world. The first limits are basic: electricity is not available to a large share of Guineans, especially in the countryside, and the supply is intermittent even in Conakry. With farming as the largest employer, the World Bank's examples for poorer countries, advice for farmers and for health and teaching, fit Guinea better than the automation of offices. The World Bank warns that mining can limit the growth of the non-mining sectors that create jobs.",
+    "refs": [
+     5,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy grew by an estimated 7.4% in 2025, and the World Bank expects an average of 10.3% a year in 2026–2028 as the Simandou iron ore mine comes on stream, with mining expected to expand by an average of 23.3% a year. Non-mining growth is forecast at 5.6%. Poverty is estimated at 22.3% in 2025, down from 26.7%. Debt is about 48% of GDP. The World Bank says that mining brings environmental risks and can limit other sectors. The Commercial Agriculture Development Project, which created about 16,000 jobs in its first phase, is a core project for jobs outside mining.",
+    "refs": [
+     5
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Firewood and charcoal are the largest source of energy, and Guinea imports all its petroleum products. Its potential for hydropower is high but largely unused. A project financed with $80 million to link its grid to Mali's aims to make power more reliable and cheaper through trade. The World Bank names adverse weather that disrupts production as a risk to growth.",
+    "refs": [
+     5,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Guinea",
@@ -185,6 +236,12 @@
    "date": "2026-12-06"
   },
   {
+   "title": "Guinea: overview",
+   "url": "https://www.worldbank.org/en/country/guinea/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Economy of Guinea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389125666",
    "date": "2026-12-01"
@@ -195,9 +252,35 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364354915",
+   "date": "2026-07-16"
   },
   {
    "title": "Rally of the Guinean People",

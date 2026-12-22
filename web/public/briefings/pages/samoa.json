@@ -52,7 +52,7 @@
    "refs": [
     2,
     3,
-    8
+    9
    ]
   },
   {
@@ -67,7 +67,7 @@
    "text": "FAST split once in 2025, when Mataʻafa and her ministers left. Whether the party stays united under Schmidt is undecided and depends on its members and on how the government handles its large majority.",
    "refs": [
     3,
-    9
+    10
    ]
   }
  ],
@@ -76,7 +76,7 @@
    "date": "2027-08",
    "text": "Parliament is due to elect the head of state, whose last election was in August 2022",
    "refs": [
-    8
+    9
    ]
   },
   {
@@ -84,7 +84,7 @@
    "text": "General election, latest date",
    "refs": [
     2,
-    8
+    9
    ]
   }
  ],
@@ -102,7 +102,8 @@
   "refs": [
    2,
    3,
-   5
+   5,
+   15
   ]
  },
  "parties": [
@@ -112,11 +113,16 @@
    "role": "government",
    "position": "Christian democratic, socially conservative",
    "seats": 34,
-   "aims": [],
+   "aims": [
+    "Pay monthly allowances to pregnant women and young children, and top up the cash income of families earning under 20,000 tala (2025 manifesto)",
+    "Raise the retirement age from 55 to 65 (2025 manifesto)",
+    "Set up a national stock exchange and put 300 million tala into reviving Samoa Airways (2025 manifesto)"
+   ],
    "refs": [
     2,
     3,
-    9
+    10,
+    16
    ]
   },
   {
@@ -125,10 +131,15 @@
    "role": "opposition",
    "position": "Christian democratic, socially conservative",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Pay a 500 tala cash grant each year to every family member (2025 manifesto)",
+    "Remove the VAGST sales tax on staple foods such as rice, flour, milk and tinned fish (2025 manifesto)",
+    "Build a bridge between the islands of Upolu and Savai'i (2025 manifesto)"
+   ],
    "refs": [
     2,
-    10
+    16,
+    17
    ]
   },
   {
@@ -144,6 +155,44 @@
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Samoa.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Samoa is still young and growing: the UN expects 273,000 people in 2050 and 384,000 in 2100. That will test a small island economy that must provide work for them.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Samoa has 3.7 children on average, far above the 2.1 that keeps a population stable, and the UN expects 2.9 in 2050 and 2.1 in 2100. The population grows from 220,500 now to 272,700 in 2050 and 383,600 in 2100, and the median age is 20 now and 24 in 2050. Only 8% of people are 65 or older in 2050, so the issue is jobs for the young more than care for the old. About three quarters of the people live on the main island, Upolu, so growth falls mostly on one island.",
+    "refs": [
+     5,
+     11
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "According to the ILO, 21% of workers in Samoa are in jobs that generative AI can change (2022), and 2.4% in jobs where most tasks can be automated. The economy rests on aid, money sent home by Samoans abroad, farm exports and tourism, so the jobs most open to change are probably office and public-service work. The World Bank sees the gain for developing economies in help with medical diagnosis, advice for farmers and teaching, but notes that many lack reliable electricity, internet and skills, and without them AI can widen the gaps between countries.",
+    "refs": [
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Samoa has an equatorial climate with a main rainy season from November to April, although heavy rain may fall in any month, and its islands are exposed to storms, earthquakes and tsunamis. The World Bank calls small Pacific island countries extremely vulnerable to climate change and natural disasters. In July 2026 the government and the UN development programme held a dialogue on climate resilience and economic pressure. About three quarters of the people live on one island, so a storm or flood there affects most of the country.",
+    "refs": [
+     1,
+     5,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Samoa",
@@ -181,6 +230,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -189,6 +243,39 @@
    "title": "Faʻatuatua i le Atua Samoa ua Tasi",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389030205",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Pacific Island Countries: overview",
+   "url": "https://www.worldbank.org/en/country/pacificislands/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Politics of Samoa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391632716",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Samoa election: Political parties make big promises on health, welfare and economy",
+   "url": "https://www.rnz.co.nz/news/pacific/567666/samoa-election-political-parties-make-big-promises-on-health-welfare-and-economy",
+   "date": "2025-07-22",
+   "publisher": "RNZ"
   },
   {
    "title": "Human Rights Protection Party",

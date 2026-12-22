@@ -2,7 +2,7 @@
  "id": "ecuador",
  "name": "Ecuador",
  "asOf": "2026-12-22",
- "summary": "President Daniel Noboa, re-elected in 2025, fights gangs with curfews, mass deployments and joint operations with the United States. His party has 66 of 151 seats and the left-wing opposition 66, so independent groups decide votes.",
+ "summary": "President Daniel Noboa, re-elected in 2025, fights gangs with curfews, mass deployments and joint operations with the United States. His party has 66 of 151 seats and the left-wing opposition 65, so independent groups decide votes.",
  "system": "Unitary presidential republic",
  "leaders": [
   {
@@ -42,10 +42,11 @@
   },
   {
    "title": "Economy",
-   "text": "The World Bank estimates that growth rose to 3.7% in 2025 and forecasts 2.5% a year from 2026. Inflation was 0.7% and unemployment 3.3% in 2025. Oil, bananas and shrimp are main exports; oil gave about a third of export earnings in 2017.",
+   "text": "The World Bank estimates that growth rose to 3.7% in 2025, and its newer overview expects 2.8% in 2026. Inflation was 0.7% and unemployment 3.3% in 2025. Oil, bananas and shrimp are main exports; oil gave about a third of export earnings in 2017.",
    "refs": [
     4,
-    5
+    5,
+    6
    ]
   }
  ],
@@ -59,21 +60,22 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays steady near 2.5% a year in 2026, 2027 and 2028, according to the World Bank.",
+   "text": "Growth stays steady: the World Bank expects 2.8% in 2026, after 3.7% in 2025.",
    "refs": [
-    5
+    5,
+    6
    ]
   },
   {
    "likelihood": "likely",
    "text": "Ecuador votes for president and the National Assembly in 2029; the legal term ends in May 2029.",
    "refs": [
-    6
+    19
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the government gets laws through an Assembly in which it has 66 of 151 seats. The result depends on the 19 independent members and on how hard the opposition's 66 votes fight the security measures.",
+   "text": "It is open how the government gets laws through an Assembly in which it has 66 of 151 seats. The result depends on the 19 independent members and on how hard the opposition's 65 votes fight the security measures.",
    "refs": [
     2
    ]
@@ -84,7 +86,7 @@
    "date": "2029-05",
    "text": "Latest date for the next presidential and National Assembly elections",
    "refs": [
-    6
+    19
    ]
   }
  ],
@@ -116,8 +118,8 @@
    ],
    "refs": [
     2,
-    7,
-    8
+    28,
+    29
    ]
   },
   {
@@ -132,8 +134,8 @@
    ],
    "refs": [
     2,
-    9,
-    10
+    30,
+    31
    ]
   },
   {
@@ -147,7 +149,7 @@
    ],
    "refs": [
     2,
-    11
+    32
    ]
   },
   {
@@ -159,7 +161,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    33
    ]
   },
   {
@@ -175,10 +177,139 @@
    ],
    "refs": [
     2,
-    13
+    34
    ]
   }
  ],
+ "armed": {
+  "text": "Since 9 January 2024 the government has treated organised crime groups as a war: it declared an internal state of war after the leader of Los Choneros escaped from prison. The fighting began in the prisons after the murder of a gang leader in December 2020. One count of ongoing conflicts gives 4,059 deaths in 2025 and 3,556 in 2026. The Uppsala Conflict Data Program counted far fewer: 353 deaths in 2025 and 54 up to September 2026 (provisional). Since March 2026 US forces take part in the fight at the government's request. A small communist insurgency, begun in 1993, also goes on.",
+  "refs": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "groups": [
+   {
+    "name": "Los Choneros",
+    "short": null,
+    "stance": "fights",
+    "kind": "Drug-trafficking gang",
+    "area": "Manabí and Guayas provinces, with many crimes run through prisons",
+    "strength": "12,000 to 20,000 members (2025)",
+    "aims": [
+     "Control of the drug corridor of Manabí and of payments taken from businesses"
+    ],
+    "now": "The most notable opponent in the government's war. Its leader José Adolfo Macías Villamar escaped from prison in Guayaquil in January 2024, which led to the state of war; he was later captured and extradited. It is at war with the groups that split from it in 2020.",
+    "refs": [
+     9,
+     10,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "Los Lobos",
+    "short": null,
+    "stance": "other",
+    "kind": "Drug-trafficking gang, split from Los Choneros",
+    "area": "Guayas and El Oro provinces and the highland cities of Cuenca and Latacunga",
+    "strength": "More than 8,000 members",
+    "aims": [
+     "Control of the prisons and the drug trade, against Los Choneros"
+    ],
+    "now": "Broke away from Los Choneros in 2020 and fights it for the prisons and the drug trade. It hires out hitmen, exports cocaine and has allies in Mexico and Colombia.",
+    "refs": [
+     9,
+     15
+    ]
+   },
+   {
+    "name": "Los Tiguerones",
+    "short": null,
+    "stance": "other",
+    "kind": "Drug-trafficking gang, split from Los Choneros",
+    "area": "Esmeraldas province",
+    "strength": null,
+    "aims": [
+     "Control of the prisons and the drug trade, against Los Choneros"
+    ],
+    "now": "Split from Los Choneros in 2020 and is its rival. It is allied with Los Lobos and Los Chone Killers.",
+    "refs": [
+     9,
+     16
+    ]
+   },
+   {
+    "name": "Comandos de la Frontera",
+    "short": "CDF",
+    "stance": "fights",
+    "kind": "Criminal group of FARC dissidents and former paramilitaries",
+    "area": "Putumayo in Colombia and the Colombia–Ecuador border",
+    "strength": null,
+    "aims": [
+     "Control of the movement of people and goods in its areas"
+    ],
+    "now": "Produces and traffics in cocaine and marijuana, and sets curfews and roadblocks in its areas. US forces bombed it on 6 March 2026, when the US campaign Operation Southern Spear reached Ecuador.",
+    "refs": [
+     11,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Ecuador is young now, but the UN expects its median age to rise from 30 to 40 by 2050. Whether the state wins back control from the gangs and keeps the dollar economy stable will decide more than AI, while glaciers that give much of its fresh water are disappearing.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Ecuador has 1.8 children, below the 2.1 that keeps a population stable, and the UN expects 1.7 in 2050. The population still grows, from 18.4 million to 21.3 million in 2050, with a peak of 21.7 million around 2063. The median age rises from 30 to 40 by 2050, and the share of people over 65 from 9% to 17%, so the country will have to pay for old age while more than half of the work is still informal. About 11% of Ecuadorians, 1.5 million people, live abroad, mainly in Spain and the United States; an older estimate puts their remittances at 1.7 billion dollars a year, which one million people rely on. Migration therefore both drains workers and supports many families.",
+    "refs": [
+     20,
+     21
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 20% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world level of 18.8% by mid-2026. In 2025, 20% of workers were in occupations that AI can change and 1.1% in occupations where most tasks could be automated, below the world figure of 25% exposed. The only state AI rules are internal ones of one agency, the Superintendency of Economic Competition, which set an ethics code for its staff and opened an AI laboratory in 2025. The World Bank lists insecurity, energy limits and gaps in skills, together with informal work above 50%, as the brakes on development.",
+    "refs": [
+     6,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Ecuador lives on oil, bananas, cocoa, shrimp and tourism, so it depends on world prices and natural disasters. Dollarisation since 2000 has kept inflation low. An IMF programme of US$5 billion was approved in May 2024, and in January 2026 Ecuador sold a US$4 billion bond, its first since 2019. The World Bank expects growth of 2.8% in 2026. One in five people is poor and one in ten extremely poor. The World Bank says that the economy needs security and more private investment for stronger growth.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The main danger is the loss of the Andean glaciers, which supply 50% to 90% of the fresh water of Ecuador. By the end of 2018 the country had lost on average 53% of its glacier coverage, and the Carihuairazo glacier had lost 96% of its surface. The water supply is expected to keep falling. Droughts, floods and landslides come from the steep valleys and from weak land planning, and areas where about 20% of the people live are very vulnerable, mostly poorer regions on the coast and in the east. Ecuador has potential in hydro, solar and wind power. Its dependence on neighbours showed in January 2026, when Colombia suspended electricity sales in a trade dispute.",
+    "refs": [
+     1,
+     6,
+     26
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Ecuador was known as a peaceful country until the mid-2010s. The prison system was said to be out of state control in a 2022 report of the Inter-American Commission on Human Rights, and the gangs have used the dollar to launder money. Whether the state's war, with US help, ends the gangs or only changes their shape is the main open question: coca production is growing in neighbouring Colombia and Peru, and cocaine leaves Ecuador by sea from its Pacific ports.",
+    "refs": [
+     9,
+     27
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Ecuador",
@@ -206,9 +337,118 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Ecuador: overview",
+   "url": "https://www.worldbank.org/en/country/ecuador/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376866103",
+   "date": "2026-09-26"
+  },
+  {
+   "title": "Ecuadorian security crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381439203",
+   "date": "2026-10-22"
+  },
+  {
+   "title": "Ecuadorian conflict (2024–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383871980",
+   "date": "2026-11-05"
+  },
+  {
+   "title": "Operation Southern Spear",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392505967",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Los Choneros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382844358",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Los Choneros",
+   "url": "https://en.wikipedia.org/wiki/Los_Choneros",
+   "date": "2026-10-30",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Los Lobos (gang)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379154305",
+   "date": "2026-10-08"
+  },
+  {
+   "title": "Los Tiguerones",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375003960",
+   "date": "2026-09-15"
+  },
+  {
+   "title": "Comandos de la Frontera",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387555384",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Comandos de la Frontera",
+   "url": "https://en.wikipedia.org/wiki/Comandos_de_la_Frontera",
+   "date": "2026-11-24",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Emigration from Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1317847653",
+   "date": "2025-10-20"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Ecuador",
+   "url": "https://oecd.ai/en/dashboards/national/ecuador",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate of Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363516657",
+   "date": "2026-07-10"
+  },
+  {
+   "title": "Crime in Ecuador",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1290483236",
+   "date": "2025-05-15"
   },
   {
    "title": "National Democratic Action (Ecuador)",

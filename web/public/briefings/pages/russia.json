@@ -62,7 +62,7 @@
    "likelihood": "likely",
    "text": "Growth stays close to zero. The OECD forecasts 0.5% in 2026 and 2027 and 0.6% in 2028.",
    "refs": [
-    8
+    20
    ]
   },
   {
@@ -70,7 +70,7 @@
    "text": "United Russia keeps control of the State Duma, with 350 of 450 seats. The next presidential election is due in March 2030, and the next Duma election in September 2031.",
    "refs": [
     2,
-    7
+    21
    ]
   },
   {
@@ -100,7 +100,7 @@
    "date": "2030-03",
    "text": "Latest date for the next presidential election",
    "refs": [
-    7
+    21
    ]
   },
   {
@@ -108,7 +108,7 @@
    "text": "Latest date for the next State Duma election",
    "refs": [
     2,
-    7
+    21
    ]
   }
  ],
@@ -126,9 +126,9 @@
   "refs": [
    2,
    3,
-   7,
-   9,
-   10
+   21,
+   33,
+   34
   ]
  },
  "parties": [
@@ -144,7 +144,7 @@
    ],
    "refs": [
     2,
-    11
+    35
    ]
   },
   {
@@ -161,7 +161,7 @@
    ],
    "refs": [
     2,
-    9
+    33
    ]
   },
   {
@@ -177,7 +177,7 @@
    ],
    "refs": [
     2,
-    12
+    36
    ]
   },
   {
@@ -193,7 +193,7 @@
    ],
    "refs": [
     2,
-    13
+    37
    ]
   },
   {
@@ -210,10 +210,140 @@
    ],
    "refs": [
     2,
-    10
+    34
    ]
   }
  ],
+ "armed": {
+  "text": "Russia is fighting a full-scale war against Ukraine, begun in 2022. Russia holds Crimea, annexed in 2014, and large parts of Ukraine's east and south. Drone and missile strikes hit Russian territory, and Ukraine's intelligence services have said that they carried out some attacks. The Uppsala Conflict Data Program counts 4,420 deaths in armed conflict on Russian soil in 2025 and 446 in 2026 so far. Russians who fight on Ukraine's side have raided border regions; an anarchist group has sabotaged railways. In the North Caucasus a conflict that began in 1991 killed nine people in 2025 and three in 2026 so far. Many movements of Russia's peoples call for independence or autonomy, and a few have armed units.",
+  "refs": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "groups": [
+   {
+    "name": "Russian Volunteer Corps",
+    "short": null,
+    "stance": "fights",
+    "kind": "Russian anti-Putin unit in Ukraine's army",
+    "area": "Raids from Ukraine into the Russian border region of Belgorod",
+    "strength": null,
+    "aims": [
+     "Overthrow the government of Vladimir Putin",
+     "A Russian nation-state (its 2023 manifesto); members say they want a smaller ethnic Russian state and self-determination for Russia's ethnic minorities"
+    ],
+    "now": "A Russian unit in the International Legion of Ukraine's military intelligence, formed in August 2022. It has made border raids since May 2023, including in Belgorod region, which Russia called a terrorist act. Its commander Denis Kapustin has been called far-right or neo-Nazi; the group says it is right-wing conservative.",
+    "refs": [
+     8,
+     10,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Freedom of Russia Legion",
+    "short": null,
+    "stance": "fights",
+    "kind": "Russian anti-Putin unit in Ukraine",
+    "area": "Raids from Ukraine into the Russian border regions",
+    "strength": "Two battalions, as the Legion claims",
+    "aims": [
+     "Repel the Russian invasion of Ukraine and depose the government of Vladimir Putin",
+     "A demilitarised zone along the Russian border"
+    ],
+    "now": "Formed in March 2022 from defectors from the Russian army. It joined the Russian Volunteer Corps in the Belgorod raid of May 2023; observers said a goal of such raids was to pull Russian forces to the border. Russian state media and analysts doubt that it is a combat unit.",
+    "refs": [
+     8,
+     10,
+     16,
+     18
+    ]
+   },
+   {
+    "name": "Combat Organization of Anarcho-Communists",
+    "short": "BOAK",
+    "stance": "fights",
+    "kind": "Anarchist saboteurs",
+    "area": "Inside Russia; railways, military enlistment offices and telecom sites",
+    "strength": null,
+    "aims": [
+     "A social revolution and a libertarian socialist society"
+    ],
+    "now": "Sabotages railways inside Russia and attacks army enlistment offices and telecom sites. The news outlet The Insider calls it the most active subversive force in Russia since the war began. Its leadership is spread out.",
+    "refs": [
+     12,
+     19
+    ]
+   },
+   {
+    "name": "Sibir Battalion",
+    "short": null,
+    "stance": "fights",
+    "kind": "Siberian separatist unit",
+    "area": "Border raids into Russia, with the Russian Volunteer Corps and the Freedom of Russia Legion",
+    "strength": null,
+    "aims": [
+     "A Siberian Republic, the proposed state of the Siberian separatist movement that lists the battalion as its militant organisation"
+    ],
+    "now": "Part of the Civic Council of Siberian separatists. It has joined the Russian Volunteer Corps and the Freedom of Russia Legion in border raids since May 2023.",
+    "refs": [
+     13,
+     18
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Russia's population is set to shrink slowly, not fast, because migrants fill part of the gap. The war and sanctions limit its growth and its plans for AI, while climate change adds risk in the north and on its farms.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Russia's own count gives 1.4 children per woman in 2025, the UN 1.5, and either is far below the 2.1 that keeps a population stable. Deaths have been higher than births in most years since 1992. The UN expects the population to fall from 143 million now to 136 million in 2050 and 126 million in 2100; Russia's own count was 146 million at the start of 2025. The fall is slow because immigration offsets part of it: about 7 million temporary workers, mostly from Central Asia, live in the country. The median age is about 41, and by 2050 almost a quarter of people will be over 65. Each worker will have to support more retirees. Death rates are high, especially among men, who live about 68 years.",
+    "refs": [
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Russia uses little AI: 10% of people aged 15 to 64 used a generative AI tool in early 2026, about half of the world figure. On 26 November 2026 Putin said that AI should enter all sectors, and that Russia needs its own models, free of foreign technology. He proposed to revise the national AI strategy through 2036. The phone company Megafon says that it has opened Russia's largest data centre, in Samara. Sanctions and the war limit access to foreign technology. With a shrinking workforce, whether AI fills gaps or replaces jobs depends on how fast the technology reaches firms.",
+    "refs": [
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Russia has large reserves of oil, gas, coal, gold and nickel, and was a net creditor with low state debt as of 2022. But the World Bank expects growth to ease to 0.8% in 2026, below the 2% average of 2010 to 2019, because of high interest rates, sanctions and capacity limits; the OECD expects 0.5%. The World Bank has stopped all programmes in Russia since March 2022. A smaller working-age group will weigh on growth in the long run.",
+    "refs": [
+     20,
+     28,
+     29
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Russia is the fourth-largest emitter of greenhouse gases, and fossil fuels dominate its energy mix, while its large renewable resources play little role. At the same time it is warming fast: its western regions warm by 0.4 to 0.5 °C every decade, and the north faces thawing permafrost, more wildfires and floods. Thaws harm reindeer herding of the Nenets and other peoples of the Far North. Grain yields are expected to fall by 17% by 2050 in one estimate, which would hit a country that is one of the largest grain producers.",
+    "refs": [
+     28,
+     30,
+     31,
+     32
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Russia",
@@ -246,14 +376,139 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391551042",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Russo-Ukrainian war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392700450",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Russian partisan movement (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391592569",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Ukrainian resistance in Russian-occupied Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391133285",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Combat Organization of Anarcho-Communists",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392714109",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
+  },
+  {
+   "title": "War comes home to Russia: Pro-Kyiv fighters seek Putin's downfall",
+   "url": "https://www.aljazeera.com/news/2023/5/25/war-comes-home-to-russia-pro-kyiv-fighters-seek-putins-downfall",
+   "date": "2023-05-25",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Russian Volunteer Corps",
+   "url": "https://en.wikipedia.org/wiki/Russian_Volunteer_Corps",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Freedom of Russia Legion",
+   "url": "https://en.wikipedia.org/wiki/Freedom_of_Russia_Legion",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Rail war in Russia (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383059345",
+   "date": "2026-10-31"
   },
   {
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391909902",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Aging of Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384778077",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Russia declares 'AI technology independence' as chip curbs and data centre attacks loom",
+   "url": "https://www.digitaltoday.co.kr/en/view/133266/russia-declares-ai-technology-independence-chip-controls-data-centre-attacks-variable",
+   "date": "2026-12-01",
+   "publisher": "DigitalToday"
+  },
+  {
+   "title": "Internet in Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390253817",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Russia: overview",
+   "url": "https://www.worldbank.org/en/country/russia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Economy of Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392583702",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Climate change in Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391227637",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Renewable energy in Russia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386157514",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
   },
   {
    "title": "Liberal Democratic Party of Russia",

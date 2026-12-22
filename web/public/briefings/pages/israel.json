@@ -73,9 +73,9 @@
    "text": "The draft of Haredi men may split the coalition. The cabinet approved a framework for exemptions for full-time yeshiva students and a committee to draft a law. The Democrats, Bennett and Lapid support drafting Haredi men, while United Torah Judaism sits in the government.",
    "refs": [
     1,
-    10,
-    11,
-    12
+    24,
+    25,
+    26
    ]
   },
   {
@@ -92,8 +92,8 @@
    "date": "2028-07",
    "text": "Presidential election by the Knesset (end of Herzog's seven-year term)",
    "refs": [
-    8,
-    9
+    27,
+    28
    ]
   },
   {
@@ -119,7 +119,7 @@
   "refs": [
    2,
    4,
-   10
+   24
   ]
  },
  "parties": [
@@ -136,7 +136,7 @@
    ],
    "refs": [
     2,
-    13
+    36
    ]
   },
   {
@@ -153,7 +153,7 @@
    ],
    "refs": [
     2,
-    10
+    24
    ]
   },
   {
@@ -170,7 +170,7 @@
    ],
    "refs": [
     2,
-    11
+    25
    ]
   },
   {
@@ -186,7 +186,7 @@
    ],
    "refs": [
     2,
-    14
+    37
    ]
   },
   {
@@ -201,8 +201,8 @@
    ],
    "refs": [
     2,
-    12,
-    15
+    26,
+    38
    ]
   },
   {
@@ -217,7 +217,7 @@
    ],
    "refs": [
     2,
-    16
+    39
    ]
   },
   {
@@ -234,7 +234,7 @@
    "refs": [
     2,
     4,
-    17
+    40
    ]
   },
   {
@@ -250,7 +250,7 @@
    ],
    "refs": [
     2,
-    18
+    41
    ]
   },
   {
@@ -266,7 +266,7 @@
    ],
    "refs": [
     2,
-    19
+    42
    ]
   },
   {
@@ -282,7 +282,7 @@
    ],
    "refs": [
     2,
-    20
+    43
    ]
   },
   {
@@ -298,7 +298,7 @@
    ],
    "refs": [
     2,
-    21
+    44
    ]
   },
   {
@@ -310,7 +310,7 @@
    "aims": [],
    "refs": [
     2,
-    22
+    45
    ]
   },
   {
@@ -326,10 +326,159 @@
    ],
    "refs": [
     2,
-    23
+    46
    ]
   }
  ],
+ "armed": {
+  "text": "No armed group holds ground inside Israel. The threats come from outside: Hamas and other groups in Gaza, Hezbollah in Lebanon, the Houthis in Yemen, and groups backed by Iran, which has fired missiles at Israel since the United States and Israel attacked it on 28 February 2026. The largest toll of the Iranian missile strikes was nine civilians killed in Beit Shemesh on 1 March. The Uppsala Conflict Data Program counted 36 deaths in armed conflict on Israeli territory in 2025 and 33 in the first three quarters of 2026. Counts of the Gaza war give more than 74,000 Palestinians killed since 2023.",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Hamas",
+    "short": null,
+    "stance": "truce",
+    "kind": "Palestinian Islamist movement and armed wing",
+    "area": "Gaza Strip, which it has governed since 2007",
+    "strength": null,
+    "aims": [
+     "A Palestinian state; its 2017 charter accepts the 1967 borders, though some scholars say it still seeks one state in all of former Mandatory Palestine"
+    ],
+    "now": "In July 2026 it announced the resignation of its civilian administration under the Gaza peace plan, and Trump said his Board of Peace had reached an agreement to disarm it. A December 2026 New York Times investigation found that it had reasserted control over Gaza areas outside Israeli army control.",
+    "refs": [
+     9,
+     14,
+     15
+    ]
+   },
+   {
+    "name": "Palestinian Islamic Jihad",
+    "short": "PIJ",
+    "stance": "fights",
+    "kind": "Palestinian Islamist militia, Iran-funded",
+    "area": "Gaza Strip and the West Bank",
+    "strength": "About 4,000 fighters (July 2026)",
+    "aims": [
+     "A sovereign Islamic Palestinian state",
+     "The military destruction of Israel; it rejects a two-state solution"
+    ],
+    "now": "Has fought beside Hamas in the Gaza war since 2023. Its armed wing is the Al-Quds Brigades.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "name": "Hezbollah",
+    "short": null,
+    "stance": "fights",
+    "kind": "Lebanese Shia militia and party, backed by Iran",
+    "area": "Lebanon; fires rockets and artillery at Israeli positions",
+    "strength": null,
+    "aims": [
+     "Destroy Israel and expel Western influence from the region, according to its 1985 manifesto",
+     "Resist disarmament: leader Naim Qassem rejected the disarmament proposal and says the resistance is ready to fight for Lebanon's sovereignty"
+    ],
+    "now": "Has exchanged fire with Israel since 8 October 2023. Israel killed its leader Hassan Nasrallah in September 2024 and invaded southern Lebanon. A 2026 Lebanon war is part of the same conflict, and the Lebanese government has banned Hezbollah's military and security activity since March 2026.",
+    "refs": [
+     1,
+     8,
+     12,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Islamic Resistance in Iraq",
+    "short": "IRI",
+    "stance": "fights",
+    "kind": "Network of Iran-backed Shia militias in Iraq",
+    "area": "Iraq; fires drones and missiles at Israel from there",
+    "strength": null,
+    "aims": [],
+    "now": "Has attacked Israel with drones and missiles since November 2023. In April 2025 it said it was ready to disarm to avoid an escalating conflict with the Trump administration.",
+    "refs": [
+     19
+    ]
+   },
+   {
+    "name": "Popular Forces",
+    "short": null,
+    "stance": "allied",
+    "kind": "Israeli-backed anti-Hamas militia",
+    "area": "Eastern Rafah and eastern Khan Yunis, in Gaza",
+    "strength": "500 to 700 men (October 2025 estimate)",
+    "aims": [
+     "Fight Hamas: its founder said in July 2025 that the group will keep fighting Hamas even if a ceasefire is reached"
+    ],
+    "now": "Founded in 2023 as the Abu Shabab militia. After founder Yasser Abu Shabab died on 4 December 2025, Ghassan Duhine proclaimed himself leader. Israeli support became known in June 2025. In November 2024 gangs including the group looted 109 UN aid trucks, according to UN officials and NPR.",
+    "refs": [
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "name": "Counter-Terrorism Strike Force",
+    "short": "CTSF",
+    "stance": "allied",
+    "kind": "Anti-Hamas Palestinian militia",
+    "area": "Khan Yunis, in Gaza",
+    "strength": "Estimates of 40 and of 100 fighters",
+    "aims": [],
+    "now": "Emerged during the Gaza war, based in Qizan an-Najjar, and reportedly supported by Israel.",
+    "refs": [
+     23
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Israel will grow toward 13 million people by 2050, with fertility well above most rich countries, and its tech sector is betting heavily on AI. Whether Haredi and Arab citizens join the workforce, and how it copes with heat and water stress, will shape the result.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Israel is unusual among rich countries: a woman has 2.7 children on average, and the UN expects 2.3 in 2050 and 1.9 in 2100. The UN puts the population at 9.65 million now, a little below Israel's own count of about 9.84 million at the end of 2023, which includes Jews living in the West Bank and excludes foreign workers. It grows to 13.1 million in 2050 and 19.75 million in 2100, while the median age rises only from 29 to 32, and people over 65 from 13% to 16%, so schools stay full and pensions weigh less than elsewhere. Haredi (ultra-Orthodox) Jews have the highest fertility, and in 2020 the Jewish rate (3.0) passed that of Arab Muslims (2.99) for the first time. Migration is not helping now: more people left than arrived in 2024 and 2025.",
+    "refs": [
+     29,
+     30
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Israel uses AI far more than most countries: 38% of people aged 15 to 64 used a generative AI tool in early 2026, twice the world average of 18.8% (a Microsoft estimate). The state runs a national AI programme with about 1 billion shekels, and in January 2026 it launched a national AI supercomputer plan to reduce reliance on foreign cloud firms. Nvidia and partners plan more than 200,000 graphics chips in Israel through 2030, and Amazon agreed in November 2026 to buy the team of the start-up Decart in a deal reported at 7.5 billion dollars. The shortage is people: 31% of unfilled jobs are in software and AI skills. Whether more Haredi men and Arab citizens enter such work therefore matters.",
+    "refs": [
+     1,
+     5,
+     31,
+     32,
+     33
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Israel is warming and drying. Rain is falling less and arriving later, and droughts and water shortages are already felt. By the end of the century heatwaves are expected to last three times longer and come seven times as often, and the Israel Meteorological Service says peaks could reach 49.4 C in Tel Aviv. Each heatwave now kills 45 people on average, and in June 2023 a heatwave left 300,000 people without electricity. Renewables gave 12.5% of energy in 2023, and the state aims for 30% by 2030 and plans to ban the import of petrol cars from 2030. Poorer groups, new immigrants, Haredim and Bedouin will bear most of the burden.",
+    "refs": [
+     34,
+     35
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Two growing groups sit outside the high-tech economy: Haredi Jews and Arab citizens, who together are about a quarter of the people; one study counts them as 60% of poor households. Haredi men take part in the workforce less than others, which could lower the share of people in work and raise the cost of supporting the rest. The cabinet approved a framework for draft exemptions for full-time yeshiva students in December 2026. Many wealthy Israelis have also left: a 2024 report counted about 1,700 millionaires leaving since 2023.",
+    "refs": [
+     5,
+     30
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Israel",
@@ -367,14 +516,87 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Gaza–Israel conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388599426",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Iran–Israel proxy conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392665845",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026 Iranian strikes on Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392271004",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Hezbollah–Israel conflict (2023–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391696680",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
   },
   {
-   "title": "2021 Israeli presidential election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1375978049",
-   "date": "2026-09-21"
+   "title": "Hamas",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745604",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Hamas",
+   "url": "https://en.wikipedia.org/wiki/Hamas",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Palestinian Islamic Jihad",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387641531",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Hezbollah–Israel conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383064321",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Hezbollah",
+   "url": "https://en.wikipedia.org/wiki/Hezbollah",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic Resistance in Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391185627",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Popular Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392728145",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Popular Forces",
+   "url": "https://en.wikipedia.org/wiki/Popular_Forces",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Counter-Terrorism Strike Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390714304",
+   "date": "2026-12-10"
   },
   {
    "title": "B'Yachad (political alliance)",
@@ -390,6 +612,51 @@
    "title": "United Torah Judaism",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392463399",
    "date": "2026-12-20"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "2021 Israeli presidential election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375978049",
+   "date": "2026-09-21"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392686242",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Israel",
+   "url": "https://oecd.ai/en/dashboards/national/israel",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Science and technology in Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392241653",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368281675",
+   "date": "2026-08-08"
+  },
+  {
+   "title": "Renewable energy in Israel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364037305",
+   "date": "2026-07-14"
   },
   {
    "title": "Yashar (political party)",

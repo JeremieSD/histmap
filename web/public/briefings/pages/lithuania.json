@@ -67,7 +67,7 @@
    "likelihood": "likely",
    "text": "A new president is elected on 13 May 2029. Gitanas Nausėda cannot run, because presidents are limited to two terms.",
    "refs": [
-    10
+    11
    ]
   },
   {
@@ -106,7 +106,7 @@
    "date": "2029-05-13",
    "text": "Presidential election",
    "refs": [
-    10
+    11
    ]
   }
  ],
@@ -124,7 +124,7 @@
   "refs": [
    2,
    3,
-   11
+   19
   ]
  },
  "parties": [
@@ -157,7 +157,7 @@
    ],
    "refs": [
     3,
-    12
+    20
    ]
   },
   {
@@ -172,7 +172,7 @@
    ],
    "refs": [
     3,
-    11
+    19
    ]
   },
   {
@@ -187,7 +187,7 @@
    ],
    "refs": [
     3,
-    13
+    21
    ]
   },
   {
@@ -204,7 +204,7 @@
    ],
    "refs": [
     3,
-    14
+    22
    ]
   },
   {
@@ -220,10 +220,50 @@
    ],
    "refs": [
     3,
-    15
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Lithuania. In September 2026 NATO fighter jets shot down a drone near Kaunas that originated from Belarusian airspace.",
+  "refs": [
+   2,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Lithuania to lose about a fifth of its people by 2050 and more than half by 2100. Its electricity is already mostly renewable, so the main question is whether returning emigrants and new technology can offset a shrinking workforce.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Lithuania reached 3.7 million people in 1991 and fell below 3 million by 2012, through a falling birth rate, a high death rate and mass emigration. It has 1.2 children per woman now. The UN expects the population to fall from 2.8 million now to 2.26 million in 2050 and 1.21 million in 2100. People aged 65 or more rise from 21% to 29% by 2050, while the working-age share falls from 64% to 60%, so fewer workers will support more pensioners. Since 2019 more Lithuanian citizens have come home than have left, and many returnees choose rural regions. Whether this return continues will decide how fast the workforce shrinks.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 24% of people aged 15 to 64 used a generative AI tool, up from 21% a year before. The International Labour Organization (ILO) counts 35% of workers in occupations that generative AI can change, and 2.3% in jobs where most tasks could be automated. Lithuania launched an AI strategy in 2019 to use AI in health care, farming and energy, with an action plan for 2023 to 2026, and it gives digital vouchers to small firms and runs a project to teach digital skills to people who are left out. The country also hosts data centres: Kruonis Industrial Park was set up for them in 2015, but Lithuania ranks 44th in the world by data centre density. Where workers are scarce, firms have a reason to use AI to keep output up.",
+    "refs": [
+     6,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Renewable sources gave 77% of Lithuania's electricity in 2025, up from 18% in 2010, and solar capacity reached 3,295 MW. Lithuania has the highest share of firms in the EU that plan to invest in dealing with climate change in the next three years (following 2023). Drought is a known danger: in 2002 it caused forest and peat bog fires.",
+    "refs": [
+     1,
+     17,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Lithuania",
@@ -271,9 +311,49 @@
    "date": "2026-12-17"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "2029 Lithuanian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388887016",
    "date": "2026-11-30"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390327589",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Lithuania",
+   "url": "https://oecd.ai/en/dashboards/national/lithuania",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Renewable energy in Lithuania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390585066",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
   },
   {
    "title": "Lithuanian Farmers, Greens and Christian Families Union",

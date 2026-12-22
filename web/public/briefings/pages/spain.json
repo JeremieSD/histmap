@@ -66,14 +66,14 @@
    "text": "The PSOE chooses a new leader at a party congress, after Sánchez resigned the day after the election. The date is not yet set.",
    "refs": [
     4,
-    7
+    10
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth is likely to slow gradually. The OECD forecasts 2.6% for 2026, 1.9% for 2027 and 1.8% for 2028.",
    "refs": [
-    8
+    11
    ]
   },
   {
@@ -81,8 +81,8 @@
    "text": "What a PP–Vox government does is not yet known. Vox wants to abolish the autonomous communities, while the PP supports them, so the coalition agreement shows how far the PP follows Vox. A police raid on Vox's headquarters over alleged misuse of EU funds adds uncertainty.",
    "refs": [
     4,
-    9,
-    10
+    12,
+    13
    ]
   }
  ],
@@ -93,7 +93,7 @@
    "refs": [
     2,
     4,
-    6
+    14
    ]
   }
  ],
@@ -127,7 +127,7 @@
    ],
    "refs": [
     2,
-    7
+    10
    ]
   },
   {
@@ -145,8 +145,8 @@
    "refs": [
     2,
     4,
-    9,
-    11
+    12,
+    25
    ]
   },
   {
@@ -163,7 +163,7 @@
    ],
    "refs": [
     2,
-    10
+    13
    ]
   },
   {
@@ -178,7 +178,7 @@
    ],
    "refs": [
     2,
-    12
+    26
    ]
   },
   {
@@ -190,7 +190,7 @@
    "aims": [],
    "refs": [
     2,
-    13
+    27
    ]
   },
   {
@@ -205,7 +205,7 @@
    ],
    "refs": [
     2,
-    14
+    28
    ]
   },
   {
@@ -220,10 +220,53 @@
    ],
    "refs": [
     2,
-    15
+    29
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Spain. Several regions have nationalist or independence movements, among them Catalonia, the Basque Country, Galicia and the Canary Islands, and they work through parties, unions and civil groups. Overall crime is low for Europe, except for robberies, where Spain had the second-highest police-recorded rate of 35 European states in 2022.",
+  "refs": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Spain has one of the lowest birth rates in the world, and its population has grown mostly through immigration. By 2050 more than a third of its people will be over 65, and some forecasts say that a semi-arid climate will be the most common in Spain by then.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Spain's fertility rate was 1.11 children per woman in 2025, among the lowest in the world, while the UN uses 1.2 for 2026. Spain passed 49 million people in 2025, mostly because immigration lifted the number from 40 million in 2000. About 21% of residents were born abroad in October 2026, and the largest groups come from Latin America, Morocco and Romania. The UN projection, made in 2024, starts lower at 47.9 million and expects the population to fall to 44.9 million by 2050 and 33.1 million by 2100. The share of people over 65 rises from 22% to 36% by 2050, while the working-age share falls from 66% to 52%. Unless migration continues, fewer workers will pay for the pensions and care of many more old people.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Spain is a heavy user of AI by world standards: 44% of people aged 15 to 64 used a generative AI tool in early 2026, up from 40% a year earlier. About 29% of workers are in jobs that AI can change, and 7.5% in jobs where most tasks could be automated. The ILO expects tasks to change more often than jobs to disappear, and office work is the most exposed. Spain's national AI strategy was updated in May 2024 to add computing power and generative AI. The state also uses AI in the Social Security administration, to summarise citizens' appeals. A Madrid service phones people over 75 who live alone to find those who feel lonely.",
+    "refs": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Spain already has a hot, dry climate, and heat waves are far more frequent: there were 24 in the decade 2010 to 2020, against 10 to 12 a decade between 1980 and 2000. The weather agency expects at least 41 days of extreme heat a year in 2050, against 21 in 1971 to 2000. Droughts are more common, and some forecasts say that a semi-arid climate will be the most common one in Spain by 2050, which would hurt water supplies and farming. In a survey, 80% of Spanish firms said that weather events affected their operations. On energy, renewables gave 64% of electricity in 2024, mainly wind and solar, and coal plants are to close by 2030. The 2021 climate law aims for climate neutrality by 2050.",
+    "refs": [
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Spain",
@@ -251,9 +294,24 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Crime in Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378400042",
+   "date": "2026-10-04"
   },
   {
    "title": "Spanish Socialist Workers' Party",
@@ -274,6 +332,62 @@
    "title": "Vox (political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392836017",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392360860",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Immigration to Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392583883",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Spain",
+   "url": "https://oecd.ai/en/dashboards/national/spain",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1306985809",
+   "date": "2025-08-20"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
+  },
+  {
+   "title": "Renewable energy in Spain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383353475",
+   "date": "2026-11-02"
   },
   {
    "title": "Our electoral programme: The Spain we will build together",

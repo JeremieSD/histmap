@@ -58,15 +58,16 @@
    "text": "The BNP governs with a large majority until the next election, due by 2031. Jamaat-e-Islami leads an opposition of 87 seats.",
    "refs": [
     2,
-    7,
-    8
+    19,
+    20
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth recovers slowly: the World Bank forecasts 3.8% in 2026, 4.6% in 2027 and 5.5% in 2028.",
+   "text": "Growth stays weak and recovers slowly: the World Bank projects 3.4% in the fiscal year 2027 (to June 2027), and expects 4.6% in 2027 and 5.5% by 2028.",
    "refs": [
-    6
+    6,
+    21
    ]
   },
   {
@@ -96,8 +97,8 @@
    "date": "2031-03",
    "text": "Latest date for the next general election",
    "refs": [
-    7,
-    8
+    19,
+    20
    ]
   }
  ],
@@ -114,8 +115,8 @@
   "text": "The Awami League is banned and has no seats. Jamaat-e-Islami won 68 of the 300 elected seats and holds 75 in total; its 11 Party Alliance has 87. The BNP's government group includes three small allied parties, and seven independents support it. Four members sit on the crossbenches.",
   "refs": [
    2,
-   8,
-   9
+   20,
+   29
   ]
  },
  "parties": [
@@ -132,9 +133,9 @@
     "Opposes writing secularism and pluralism into the constitution; it says that it is not secular"
    ],
    "refs": [
-    8,
-    10,
-    11
+    20,
+    30,
+    31
    ]
   },
   {
@@ -150,8 +151,8 @@
    ],
    "refs": [
     2,
-    8,
-    12
+    20,
+    32
    ]
   },
   {
@@ -165,8 +166,8 @@
     "Opposes extremism, pro-Pakistan views and extreme Awami League or pro-India views"
    ],
    "refs": [
-    8,
-    13
+    20,
+    33
    ]
   },
   {
@@ -178,10 +179,143 @@
    "aims": [],
    "refs": [
     2,
-    10
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "Three conflicts go on in Bangladesh: one in the Chittagong Hill Tracts, a Maoist insurgency and, since 2026, political violence. Since 8 November 2026, supporters of the banned Awami League have clashed with those of the ruling BNP and its allies; the New York Times called it a small-scale insurgency against the government. Ain o Salish Kendra counted at least 17 deaths in 55 incidents as of November, and six Awami League activists died in Gopalganj on 19 December. Strict measures reduced major Islamist attacks, but convicted militants were released after 2024 and the risk of an Islamist resurgence has grown. Rohingya armed groups are based in the refugee camps.",
+  "refs": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Kuki-Chin National Front",
+    "short": "KNF",
+    "stance": "fights",
+    "kind": "Separatist militants of hill peoples",
+    "area": "Bandarban and Rangamati districts in the Chittagong Hill Tracts",
+    "strength": null,
+    "aims": [
+     "A separate autonomous or independent state for the Bawm, Pangkhua, Lushai, Khumi, Mru and Khiang peoples, in nine subdistricts"
+    ],
+    "now": "Killed four members of the Border Guard on 4 December 2026. Bangladeshi security agencies say it gets weapons from Kachin State in Myanmar and has ties with the Arakan Army. The government banned it, and raids and operations under Operation Uttaran had somewhat weakened the militant groups of the area.",
+    "refs": [
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "name": "Purbo Banglar Communist Party",
+    "short": "PBCP",
+    "stance": "fights",
+    "kind": "Outlawed Maoist militants, split into rival factions",
+    "area": "Khulna and Jessore in the south-west, near the Indian border",
+    "strength": null,
+    "aims": [
+     "Overthrow the Bangladeshi government and set up a communist state inspired by Maoist-era China"
+    ],
+    "now": "Active, but in violent rivalry with its own splinter groups and with other factions.",
+    "refs": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "Islamic State – Bengal Province",
+    "short": "IS-BP",
+    "stance": "fights",
+    "kind": "Jihadists, Islamic State branch",
+    "area": "Bangladesh; its addresses include Dhaka, Rangpur, Sylhet and Jhenaidah",
+    "strength": "About 50 (2026)",
+    "aims": [],
+    "now": "Down from about 300 in 2015. Neo-JMB, an offshoot of Jamaat-ul-Mujahideen Bangladesh, is in effect its main branch. After Sheikh Hasina fell in 2024, convicted militants were released, and the risk of an Islamist revival has grown.",
+    "refs": [
+     8,
+     17
+    ]
+   },
+   {
+    "name": "Arakan Rohingya Salvation Army",
+    "short": "ARSA",
+    "stance": "other",
+    "kind": "Rohingya insurgents from Myanmar",
+    "area": "Rohingya refugee camps in Cox's Bazar; originates from northern Rakhine State, Myanmar",
+    "strength": "More than 5,000",
+    "aims": [
+     "Defend the rights of the Rohingya and free them from oppression by Myanmar's governments, as the group says"
+    ],
+    "now": "On 12 January 2026 Bangladeshi border guards detained 53 of its members who crossed the border during fighting with the Arakan Army in Rakhine. Myanmar and Malaysia list it as a terrorist group.",
+    "refs": [
+     1,
+     10,
+     18
+    ]
+   },
+   {
+    "name": "Rohingya Solidarity Organisation",
+    "short": "RSO",
+    "stance": "other",
+    "kind": "Rohingya armed group and political organisation",
+    "area": "Rohingya refugee camps; active in the Myanmar civil war",
+    "strength": "3,000 to 5,000 (2024 reports)",
+    "aims": [],
+    "now": "Gave up armed struggle in 1998 and took up arms again after the 2021 coup in Myanmar. It now fights in the Myanmar civil war and works with the Myanmar army.",
+    "refs": [
+     11
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Bangladesh is expected to add about 37 million people by 2050 and peak near 226 million in 2071. Its garment factories, its low land near the sea and its two million new job seekers each year decide whether growth continues.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Fertility has fallen fast, from over 6 children per woman in the 1970s to about 2.1 now, and the UN expects 1.8 in 2050. The population still grows, from 178 million now to 215 million in 2050, peaks at 226 million in 2071 and falls to 209 million by 2100 (the 2022 census counted 170 million). The median age goes from 26 to 36 by 2050, and the share of people over 65 doubles to 14%, so pensions and care will matter more. For now the workforce is large: about two million young people enter the labour market each year, and the World Bank says reforms must create quality jobs for them. Many go abroad: the diaspora is about 8.7 million, and remittances are a main source of foreign money.",
+    "refs": [
+     21,
+     22,
+     23
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Only 8% of people aged 15 to 64 used a generative AI tool in early 2026, and the ILO counts 20% of workers (2024) in jobs that AI can change. The exposure is greatest in garments, the main export, where thousands of rural women work. The draft National AI Policy 2026 to 2030 is not yet final, and the Daily Star reports that it warns automation may threaten up to 60.8% of garment jobs, about 2.7 million workers, by 2041. The draft plans AI lessons from grades 8 and 9, risk-based rules for AI and a permanent AI law in 2030. Energy shortages also hold the shift back.",
+    "refs": [
+     21,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Bangladesh moved from one of the poorest countries in 1971 to lower-middle income, and aims at upper-middle income. Growth has now slowed: the World Bank projects 3.4% in FY27, and poverty has risen for four years in a row. It names energy shortages and weak banks as the main limits, and says the economy must diversify beyond garments. The country leaves the UN list of least developed countries on 24 November 2029.",
+    "refs": [
+     4,
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Bangladesh is a flat river delta and one of the countries most hit by climate disasters. Projections say sea level may rise up to 0.30 metres by 2050, displacing 0.9 million people, and up to 0.74 metres by 2100, displacing 2.1 million; 62% of coastal land is less than 3 metres above the sea. Salt water is already entering the coastal rice fields. The Bangladesh Delta Plan 2100, launched in 2018, is the state's long-term answer, and cyclone deaths have fallen 100-fold since 1970. On power, nearly all homes have electricity, the country has the world's largest off-grid solar programme, and the Rooppur nuclear plant is under construction.",
+    "refs": [
+     4,
+     21,
+     27,
+     28
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Bangladesh",
@@ -214,6 +348,68 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Terrorism in Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391025172",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "2026 Bangladesh political violence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392830997",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Arakan Rohingya Salvation Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390476259",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Rohingya Solidarity Organisation",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388059575",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Chittagong Hill Tracts conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391888798",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Kuki-Chin National Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392636396",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Purbo Banglar Communist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390526614",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Maoist insurgency in Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391139300",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Purbo Banglar Communist Party",
+   "url": "https://en.wikipedia.org/wiki/Purbo_Banglar_Communist_Party",
+   "date": "2026-12-09",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic State – Bengal Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391025382",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Arakan Rohingya Salvation Army",
+   "url": "https://en.wikipedia.org/wiki/Arakan_Rohingya_Salvation_Army",
+   "date": "2026-12-09",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -222,6 +418,48 @@
    "title": "Jatiya Sangsad",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392691136",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Bangladesh: overview",
+   "url": "https://www.worldbank.org/en/country/bangladesh/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391513785",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Draft AI policy targets innovation, better public services",
+   "url": "https://www.thedailystar.net/business/economy/news/draft-ai-policy-targets-innovation-better-public-services-4090431",
+   "date": "2026-01",
+   "publisher": "The Daily Star"
+  },
+  {
+   "title": "Climate change in Bangladesh",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383113322",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
   },
   {
    "title": "11 Party Alliance",

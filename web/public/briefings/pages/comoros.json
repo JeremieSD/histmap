@@ -2,7 +2,7 @@
  "id": "comoros",
  "name": "Comoros",
  "asOf": "2026-12-22",
- "summary": "Comoros is led by President Azali Assoumani, whose party holds 31 of 33 seats. Fuel price rises in May 2026 caused deadly protests, and the president suspended them. Observers no longer consider elections free or fair.",
+ "summary": "Comoros is led by President Azali Assoumani, whose party holds 31 of 33 seats. A fuel price rise in May 2026 caused deadly protests, and the president suspended the rise. Observers no longer consider elections free or fair.",
  "system": "Federal presidential republic",
  "leaders": [
   {
@@ -29,12 +29,13 @@
   },
   {
    "title": "Economy",
-   "text": "Comoros is among the poorest countries. Most people farm or fish, and exports are vanilla, cloves and ylang-ylang. Money sent from the large diaspora is about 20% of GDP and has cut poverty. Growth was 3.7% in 2025, and the World Bank expects 4.1% in 2026. On 9 May the government raised diesel prices by 46% and gasoline prices by 35% after global oil prices rose during the 2026 Iran war.",
+   "text": "Comoros is among the poorest countries. Most people farm or fish, and exports are vanilla, cloves and ylang-ylang. Money sent from the large diaspora is about 20% of GDP and has cut poverty. Growth in 2026 is estimated at 3.2%, down from 3.7% in 2025, because of higher energy and food prices; the World Bank projects 4% in 2027. On 9 May the government raised diesel prices by 46% and gasoline prices by 35% after global oil prices rose during the 2026 Iran war.",
    "refs": [
     5,
     6,
     7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -51,15 +52,15 @@
    "text": "The next presidential election takes place in January 2029, and the next parliamentary election in about April 2030. The CRC dominates parliament until then.",
    "refs": [
     2,
-    9,
-    10
+    11,
+    12
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 4%: the World Bank forecasts 4.1% in 2026 and 4.3% in 2027.",
+   "text": "Growth recovers from 3.2% in 2026 to 4% in 2027, helped by tourists who come for the Indian Ocean Island Games, and then slows to 3.5% in 2028, according to the World Bank.",
    "refs": [
-    8
+    9
    ]
   },
   {
@@ -75,14 +76,14 @@
    "date": "2029-01",
    "text": "Presidential election",
    "refs": [
-    9
+    11
    ]
   },
   {
    "date": "2030-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -99,7 +100,7 @@
   "text": "Parties form mainly around leaders. The one lasting ideological split is between supporters of a strong federal government and supporters of autonomous island governments. The Party for the Reform of Institutions holds one seat, and one member is independent.",
   "refs": [
    4,
-   10
+   12
   ]
  },
  "parties": [
@@ -115,9 +116,9 @@
    ],
    "refs": [
     3,
-    10,
-    11,
-    12
+    12,
+    19,
+    20
    ]
   },
   {
@@ -146,6 +147,53 @@
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Comoros.",
+  "refs": [
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Comoros will still be growing in 2100, but slowly, on three small islands that are already crowded. Money from abroad and the weather decide more than new technology does.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Comoros has 3.7 children on average, down from 7 in 1980. The UN expects 2.8 in 2050. The population grows from about 0.9 million now to 1.3 million in 2050 and 1.9 million in 2100, and it is still young: the median age is 21 now and 25 in 2050. So more young people will look for work each year, and the islands will need more schools, on land where Anjouan already had 772 people per square kilometre in 2017. Between 200,000 and 350,000 Comorians live in France, so migration and the money sent home shape the islands as much as births do.",
+    "refs": [
+     5,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The African Union has launched a continental AI strategy. The World Bank expects that in poor countries AI helps more by supporting doctors, farmers and teachers than by replacing workers, and it warns that missing electricity, internet and skills widen the gap. Both limits apply here. Most people farm or fish, and the economy lives on money sent from abroad, so few jobs depend on the office work that AI changes most.",
+    "refs": [
+     9,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth has averaged 2.6% over four decades. The World Bank names the causes: distance from markets, a very small home market and weak state capacity. State-owned companies dominate key sectors, and trade taxes bring about 60% of the state's own revenue, so the budget suffers when trade is disrupted, as it was by the energy prices of 2026. The country is at high risk of debt distress, according to the IMF and the World Bank in January 2026. Poverty fell from 25.9% in 2020 to 18% in 2024, but mostly on the island of Ngazidja.",
+    "refs": [
+     9
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Cyclones are rare, but Cyclone Kenneth in 2019 caused damage worth 14% of GDP and affected over 40% of the people. Poor infrastructure on the coasts and in towns makes each storm worse. The national adaptation plan lists farming, fishing, water, housing and health, and it plans to protect the slopes above the basins from erosion, because soil that washes down silts up the coral reefs. Erosion and storms are the main risks to food and homes.",
+    "refs": [
+     5,
+     9,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Politics of the Comoros",
@@ -188,6 +236,17 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Comoros: overview",
+   "url": "https://www.worldbank.org/en/country/comoros/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -196,6 +255,38 @@
    "title": "Assembly of the Union of the Comoros",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388746500",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Comoros",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391210193",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390581669",
+   "date": "2026-12-10"
   },
   {
    "title": "Convention for the Renewal of the Comoros",

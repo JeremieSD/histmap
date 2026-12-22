@@ -54,7 +54,7 @@
    "refs": [
     2,
     3,
-    9
+    11
    ]
   },
   {
@@ -77,7 +77,7 @@
    "refs": [
     2,
     3,
-    10
+    12
    ]
   }
  ],
@@ -87,7 +87,7 @@
    "text": "Parliamentary election",
    "refs": [
     3,
-    9
+    11
    ]
   },
   {
@@ -126,7 +126,7 @@
    ],
    "refs": [
     2,
-    11
+    21
    ]
   },
   {
@@ -143,7 +143,7 @@
    ],
    "refs": [
     2,
-    12
+    22
    ]
   },
   {
@@ -158,7 +158,7 @@
    "refs": [
     2,
     5,
-    13
+    23
    ]
   },
   {
@@ -175,8 +175,8 @@
    ],
    "refs": [
     2,
-    14,
-    15
+    24,
+    25
    ]
   },
   {
@@ -193,7 +193,7 @@
    ],
    "refs": [
     2,
-    10
+    12
    ]
   },
   {
@@ -209,7 +209,7 @@
    ],
    "refs": [
     2,
-    16
+    26
    ]
   },
   {
@@ -225,7 +225,7 @@
    ],
    "refs": [
     2,
-    17
+    27
    ]
   },
   {
@@ -242,10 +242,58 @@
    ],
    "refs": [
     2,
-    18
+    28
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Estonia, and the country is seen as relatively safe. The nearest threats come mostly from Russia: a Russian drone hit the Auvere Power Plant near Narva on 25 March 2026, and an arson attack on a production facility of Milrem Robotics in August was blamed on Russia. In May a suspected Ukrainian drone was shot down over Estonia by a NATO fighter jet, and Ukraine apologised.",
+  "refs": [
+   1,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Estonia is expected to have about a seventh fewer people by 2050 if the UN is right, and only migration has stopped the fall so far. It uses AI in many public services, and it plans to replace oil shale power with renewables by 2030.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Estonia lost 230,000 people after 1990, 82,000 of them through natural decline and 150,000 through emigration, and the number only began to grow again in 2016, when more people came than left. In 2022 net migration was nearly 40,000, mostly Ukrainian war refugees. Foreign-born people were 15% of the population in 2021, and 55% of them were born in Russia. A woman has 1.4 children on average. The UN expects the fall to resume: 1.17 million in 2050 and 0.83 million in 2100, with people aged 65 or more going from 22% to 30% by 2050 and the working-age share from 63% to 57%. Fewer workers will have to support more pensioners, and whether the number stays near today's level depends on migration.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 34% of workers are in occupations that generative AI can change, but only 2.3% in jobs where most tasks could be automated (2024). The International Labour Organization (ILO) says office work is the most exposed. Estonia has had national AI strategies since 2019, and the third one adds technology for the Estonian language and access to computing power. The state uses AI to make public services more efficient: the Bürokratt network of AI assistants, a tool that drafts public tenders, and an assistant for the staff of parliament who search draft laws.",
+    "refs": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Oil shale mining, mostly in East Estonia, produces about 73% of the electricity, and peat is still burned. Estonia has set a target of 100% renewable electricity by 2030 and climate neutrality by 2050. Its 2019 energy plan aims for cuts of 70% by 2030 and 80% by 2050. The same policy is a security one: Estonia halted Russian pipeline gas in April 2022 and banned Russian gas, oil products and crude oil by December 2022. Ending oil shale power would hit the east of the country, where the mining is concentrated.",
+    "refs": [
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Russia is the main concern: on 30 November 2026 the government closed the border with Russia for six months, citing hostile actions, after a Russian drone hit a power plant in March and an arson attack on a defence firm was blamed on Russia. Many residents descend from people who moved from Russia and other Soviet republics between 1944 and 1991 to work, and 55% of the foreign-born population was born in Russia.",
+    "refs": [
+     1,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Estonia",
@@ -288,6 +336,16 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1365970499",
+   "date": "2026-07-25"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -296,6 +354,47 @@
    "title": "Estonian Centre Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392821784",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391702623",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Estonia",
+   "url": "https://oecd.ai/en/dashboards/national/estonia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Internet in Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1340129590",
+   "date": "2026-02-24"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392607748",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Energy in Estonia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361844526",
+   "date": "2026-06-30"
   },
   {
    "title": "Estonian Reform Party",

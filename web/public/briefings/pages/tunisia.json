@@ -28,11 +28,12 @@
   },
   {
    "title": "Economy",
-   "text": "Growth is modest: the World Bank expects about 2.5% in 2026. Unemployment is high, at 15.1% in 2025, and youth are most affected. Rising living costs were a main reason for the protest of 17 December. Blackouts in July brought deadly incidents and protests. The country depends on the European Union for most of its trade, and the war in Ukraine has hurt its food supply.",
+   "text": "Growth is modest: it was 2.4% in the first half of 2026, and the World Bank expects about 2.5% for the year. Unemployment fell to 14.9% in the second quarter of 2026, partly because fewer people looked for work. Youth are most affected. Rising living costs were a main reason for the protest of 17 December. Blackouts in July brought deadly incidents and protests. The country depends on the European Union for most of its trade, and the war in Ukraine has hurt its food supply.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -48,10 +49,10 @@
    "likelihood": "likely",
    "text": "A parliamentary election is due by December 2027, and a presidential election in October 2029. Without a change in the rules, independents and Saied's supporters will probably dominate, as in 2022, when most parties boycotted the vote.",
    "refs": [
-    6,
-    7,
-    8,
-    9
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -81,15 +82,15 @@
    "date": "2027-12",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    6,
-    7
+    9,
+    10
    ]
   },
   {
    "date": "2029-10",
    "text": "Presidential election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -106,10 +107,10 @@
   "text": "Over 100 parties are legal, but most deputies elected in 2022–23 were independents, and most opposition parties boycotted that vote. Ennahda holds no seats; its leader is in prison. Deputies sit in blocs, and counts of the seats differ; seven seats are vacant. The pro-Saied movement below reports 80 seats.",
   "refs": [
    4,
-   9,
-   10,
-   11,
-   12
+   12,
+   20,
+   21,
+   22
   ]
  },
  "parties": [
@@ -125,8 +126,8 @@
     "Oppose Ennahda, which it calls Islamic terrorist"
    ],
    "refs": [
-    6,
-    11
+    9,
+    21
    ]
   },
   {
@@ -141,10 +142,58 @@
    ],
    "refs": [
     1,
-    12
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "Tunisia has no armed conflict of its own, though it is counted among the countries touched by the jihadist war of the Sahel and the Maghreb. In February 2026 a court sentenced five people over the 2023 shooting at the synagogue on Djerba, and jailed a former prime minister, Ali Laarayedh, for 24 years for helping Tunisian jihadists travel to Syria. In December an appeal court raised his sentence in a terrorism case from 42 to 47 years. Jerba Berber separatists propose an autonomous area or state for Djerba.",
+  "refs": [
+   1,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Tunisia is ageing fast: its population is expected to peak around 2051 and then shrink, with one person in five over 65 by 2050. Whether the economy creates jobs, especially for women, and keeps its water decides whether young Tunisians stay.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Tunisia has about 12.4 million people by the UN count (the national estimate for 2025 is 11.96 million), and the UN expects a peak of 13.2 million in 2051, then a fall to 10.7 million by 2100. Fertility is 1.8 children per woman and stays near 1.7, after a family planning programme cut growth to just over 1% a year. The median age rises from 33 to 40 by 2050, and people aged 65 or more double from 10% to 20%, while the share of working-age people falls from 67% to 63%: fewer workers will support more pensioners. About 2.5 million Tunisians live abroad, almost half of them in France.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 14% of people aged 15 to 64 used a generative AI tool in early 2026, up from 12% a year before and below the world level of 18.8%. The ILO counts 22% of workers in jobs that AI can change, but only 0.9% in jobs where most tasks can be automated (2019). Tunisia has an AI roadmap and has gathered AI uses in the public sector, and a draft change to the intellectual property law would allow the protection of algorithms. The World Bank notes a relatively educated labour force and public spending on education of 6.7% of GDP, which can help adoption, but female labour force participation is only 27%, against 63.3% for men, which may limit how many women share in any gains.",
+    "refs": [
+     6,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank calls Tunisia the most sophisticated economy in North Africa, with olive oil, car and aircraft parts, tourism and business services, but growth was only 2.7% in 2025 and unemployment stood at 14.9% in the second quarter of 2026. Public debt is 82.5% of GDP, and the state increasingly borrows at home, including directly from the central bank, which the World Bank says can crowd out private credit. The World Bank estimates that reforms in four areas could create or upgrade 1.2 million jobs and make GDP 28% larger by 2050. The main constraints it names are barriers to competition, limited access to finance and low female participation.",
+    "refs": [
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Tunisia is expected to warm by 1.8 degrees by 2050 and 3 degrees by 2100, according to the national meteorological institute. Water is the main risk: farming and drinking water rely on coastal groundwater that is pumped faster than it refills, so seawater creeps into aquifers and makes the water unusable. The state utility STEG produces 83.5% of the electricity, and transport and power together give 64% of CO2 emissions. Tunisia pledged in 2021 to cut emissions by 45% below 2010 levels by 2030, and in 2016 joined a pledge to take all its energy from renewables by 2050.",
+    "refs": [
+     4,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Tunisia",
@@ -172,6 +221,22 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Tunisia: overview",
+   "url": "https://www.worldbank.org/en/country/tunisia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -190,6 +255,41 @@
    "title": "2022–23 Tunisian parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1376920237",
    "date": "2026-09-27"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Tunisia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389663741",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Tunisia",
+   "url": "https://oecd.ai/en/dashboards/national/tunisia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in Tunisia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391973255",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Climate change in the Middle East and North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
+   "date": "2026-12-10"
   },
   {
    "title": "Assembly of the Representatives of the People",

@@ -70,7 +70,7 @@
    "text": "It is open which parties form the next state government. The Troika alliance said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, and the new House of Representatives has 16 parties and no clear majority bloc.",
    "refs": [
     3,
-    8
+    10
    ]
   },
   {
@@ -86,8 +86,8 @@
    "date": "2030-10-06",
    "text": "Next general election, including the presidency",
    "refs": [
-    7,
-    8
+    10,
+    11
    ]
   }
  ],
@@ -101,11 +101,11 @@
   "seats": 42
  },
  "partiesNote": {
-  "text": "Most parties speak for one of the three peoples: Bosniaks, Serbs or Croats. The Troika alliance (SDP BiH, People and Justice, Our Party) said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, yet some lists still count its parties in the ruling bloc. Krišto still leads the Council of Ministers.",
+  "text": "Most parties speak for one of the three peoples: Bosniaks, Serbs or Croats. The Troika alliance (SDP BiH, People and Justice, Our Party) said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, yet some counts still include its parties in the ruling bloc. Borjana Krišto still leads the Council of Ministers, the state government.",
   "refs": [
    1,
    3,
-   7
+   11
   ]
  },
  "parties": [
@@ -122,7 +122,7 @@
    ],
    "refs": [
     6,
-    8
+    10
    ]
   },
   {
@@ -137,10 +137,10 @@
     "Pass the judicial laws needed to open EU accession talks"
    ],
    "refs": [
-    8,
-    9,
     10,
-    11
+    18,
+    19,
+    20
    ]
   },
   {
@@ -151,8 +151,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    7,
-    12
+    11,
+    21
    ]
   },
   {
@@ -167,8 +167,8 @@
     "Promote Bosniak identity and the Bosnian language"
    ],
    "refs": [
-    8,
-    13
+    10,
+    22
    ]
   },
   {
@@ -183,8 +183,8 @@
     "No privatisation of public goods"
    ],
    "refs": [
-    8,
-    14
+    10,
+    23
    ]
   },
   {
@@ -197,8 +197,8 @@
     "Oppose splitting political power along ethnic lines through the two entities"
    ],
    "refs": [
-    8,
-    15
+    10,
+    24
    ]
   },
   {
@@ -209,8 +209,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    16
+    10,
+    25
    ]
   },
   {
@@ -221,8 +221,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    17
+    10,
+    26
    ]
   },
   {
@@ -233,8 +233,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    18
+    10,
+    27
    ]
   },
   {
@@ -245,8 +245,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    8,
-    19
+    10,
+    28
    ]
   },
   {
@@ -257,8 +257,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    8,
-    20
+    10,
+    29
    ]
   },
   {
@@ -274,8 +274,8 @@
     "Membership of the EU and of NATO"
    ],
    "refs": [
-    8,
-    21
+    10,
+    30
    ]
   },
   {
@@ -286,11 +286,60 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    8,
-    22
+    10,
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Bosnia and Herzegovina. The United Nations found low levels of terrorism there between the late 2010s and the early 2020s. The separatist movement in Republika Srpska, the entity of the Bosnian Serbs, is linked to its government and to parties such as the SNSD, with independence or union with Serbia as the proposed outcome. The SNSD itself supports \"special parallel relations\" with Serbia, and has threatened many times that Republika Srpska will secede.",
+  "refs": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Bosnia and Herzegovina is expected to lose about a fifth of its people by 2050 as emigration and ageing continue, and its growth is too slow to catch up with the EU. Whether more people stay depends on faster growth and on steadier reform.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The war of the 1990s and emigration have already cut the population: the census of 2013 counted 3.53 million, about 20% fewer than in 1991. The UN counts 3.11 million for 2026 and expects 2.46 million in 2050 and 1.37 million in 2100. A woman has 1.5 children on average. The median age goes from 46 to 52, and people aged 65 or more from 23% to 34% by 2050, while the working-age share falls from 64% to 54%. Fewer workers will have to support a growing number of pensioners, in a country where the public sector is large. The World Bank says that the country cannot afford to keep losing its people, and that it must give them reasons to stay.",
+    "refs": [
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 22% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world 18.8%. A quarter of workers are in occupations that it can change, and 3.4% in jobs where most tasks could be automated (2025). The country has a cheap and well-skilled workforce, but unemployment is 11.2%, know-how is slowly getting out of date, e-government is weak, and the economy needs foreign firms to invest in industries where it can compete. Manufacturing is weak, while hotels and restaurants are growing, so the first effects of AI are likelier in offices than on factory floors. Where AI helps, the gain is in productivity, since the workforce is shrinking.",
+    "refs": [
+     4,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth was stable at around 3% in recent years, and 2.3% to 2.4% in the first half of 2026. This is too low: at that rate, the World Bank says, it would take over 100 years to reach EU living standards. The model rests on consumption, money sent home by emigrants and a large public sector, and it has not produced much investment, exports or good jobs. About 40% of adults say they could not cover expenses for more than a month if they lost their main income. Political uncertainty slows reform, and the aim of EU membership depends on reforms that the state has to agree on.",
+    "refs": [
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The country is vulnerable to climate change and has little capacity to adapt. It warmed between 1961 and 2016, and rain became more intense. The drought of 2012 and the floods of 2014 did severe economic harm, and flood control has not been updated or maintained since the war of the 1990s, although many towns lie next to rivers. Farming, which supports a mostly rural population, is affected, as are tourism and energy. Rivers are also an asset: more water raised electricity production and exports.",
+    "refs": [
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Bosnia and Herzegovina",
@@ -323,14 +372,61 @@
    "date": "2026-12-22"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Terrorism in Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1359119186",
+   "date": "2026-06-13"
   },
   {
    "title": "House of Representatives of Bosnia and Herzegovina",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389387792",
    "date": "2026-12-03"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bosnia and Herzegovina: overview",
+   "url": "https://www.worldbank.org/en/country/bosniaandherzegovina/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Environment of Bosnia and Herzegovina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360654981",
+   "date": "2026-06-22"
   },
   {
    "title": "Croatian Democratic Union of Bosnia and Herzegovina",

@@ -35,10 +35,11 @@
   },
   {
    "title": "Economy",
-   "text": "Azerbaijan depends on oil and gas. They make up 90% of export revenue and about 60% of state finances. Growth has slowed since 2014, and the World Bank forecasts only 2% for 2026. State-owned companies dominate, and more than half of the formal workforce works for the government. Corruption and inequality are widespread.",
+   "text": "Azerbaijan depends on oil and gas. They make up 90% of export revenue and about 60% of state finances. Growth has slowed since 2014 and was 1.4% in 2025, and the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28. State-owned companies dominate, and more than half of the formal workforce works for the government. Corruption and inequality are widespread.",
    "refs": [
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -56,14 +57,15 @@
    "refs": [
     3,
     4,
-    8
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low: the World Bank forecasts 2% in 2026 and 1.8% in 2027.",
+   "text": "Growth stays low: the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28, because oil output is lower and non-oil growth is slow.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -79,14 +81,14 @@
    "date": "2029-11-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    8
+    14
    ]
   },
   {
    "date": "2031-02-07",
    "text": "Latest date for the next presidential election",
    "refs": [
-    8
+    14
    ]
   }
  ],
@@ -103,7 +105,7 @@
   "text": "No opposition party has held seats since 2010; the small parties in parliament support the government, and 44 members are independents. The Azerbaijani Popular Front Party, the leading opposition party, did not take part in the 2024 election, and Musavat won no seats.",
   "refs": [
    4,
-   9
+   21
   ]
  },
  "parties": [
@@ -120,7 +122,7 @@
    "refs": [
     1,
     4,
-    10
+    22
    ]
   },
   {
@@ -132,7 +134,7 @@
    "aims": [],
    "refs": [
     4,
-    11
+    23
    ]
   },
   {
@@ -144,10 +146,76 @@
    "aims": [],
    "refs": [
     4,
-    12
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "Azerbaijan has regained control of all of Nagorno-Karabakh, after wars in 1988 to 1994 and in 2020 and an offensive in 2023, and the breakaway Republic of Artsakh dissolved on 1 January 2024. Azerbaijan and Armenia initialled a peace agreement on 8 August 2025; it awaits signature and ratification. A border dispute continues: Azerbaijani soldiers crossed into Armenia in May 2021, and they still occupy at least 215 square kilometres of internationally recognised Armenian land. A low-level Islamist insurgency, mainly in Qusar District, has been active since 2024.",
+  "refs": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Islamic State Derbent Jamaat remnants",
+    "short": null,
+    "stance": "fights",
+    "kind": "Islamists loyal to the Islamic State",
+    "area": "Qusar District",
+    "strength": null,
+    "aims": [],
+    "now": "Has fought the government in a low-level insurgency since August 2024, mostly in Qusar District. Russia took part on the government's side in February 2025 only.",
+    "refs": [
+     9,
+     11
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Azerbaijan's population is expected to peak at 11.2 million around 2050 and then shrink, while oil and gas still make up two thirds of the economy. Whether the state uses its oil fund to build other income before then decides the rest.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Azerbaijan has about 10.5 million people, and the UN expects it to grow only until about 2050, to 11.2 million, and then to fall to 10.0 million by 2100. A woman has 1.7 children, below the 2.1 that keeps a population stable, and the UN expects 1.6 for the rest of the century. The median age rises from 34 to 40 by 2050. The share of people over 65 goes from 10% to 18%, while the share of working age falls from 70% to 65%. So fewer workers will support more pensioners.",
+    "refs": [
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 18% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world figure of 18.8%. The state set out an Artificial Intelligence Strategy for 2025 to 2028, with high-performance computing, language tools for Azerbaijani, talent, and rules for ethical AI due in 2025 to 2027. In July 2026 a law created a regulatory sandbox where AI products can be tested under supervision. The state's own platforms lead the way: the iDost assistant gives labour and social services online, and the ASAN AI Hub links ministries, start-ups and researchers. Because the state employs more than half of the formal workforce, government choices will set much of the pace for the jobs that AI changes.",
+    "refs": [
+     1,
+     6,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil and gas make up two thirds of the economy, which makes Azerbaijan one of the ten most fossil-fuel-dependent economies in the world. Growth was only 1.4% in 2025 because of lower oil output, and the World Bank expects 1.2% in 2026 and 1.8% a year in 2027 and 2028. The State Oil Fund holds $73.5 billion, about as much as a year of the whole economy. A National Development Strategy for 2027 to 2030 is meant to carry the reforms that diversification needs. The Southern Gas Corridor takes gas from the Shah Deniz field to Europe. Whether new routes, such as the US-backed trade link through the South Caucasus, bring non-oil growth is open.",
+    "refs": [
+     1,
+     8,
+     19
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Azerbaijan was 1.3 °C hotter by 2010, and the Caspian Sea is shrinking. It is a large producer of fossil fuels and hosted the COP29 climate conference in Baku in 2024. It has no net-zero target, but its second national climate pledge aims at a 40% cut in emissions against 1990, and the government aims for 30% renewable electricity by 2030. Critics say that environmental activists are repressed and that media freedom is limited, including on climate issues.",
+    "refs": [
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Azerbaijan",
@@ -185,9 +253,70 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Azerbaijan: overview",
+   "url": "https://www.worldbank.org/en/country/azerbaijan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Armenia–Azerbaijan border crisis (2021–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370429034",
+   "date": "2026-08-21"
+  },
+  {
+   "title": "Islamic State insurgency in Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381777900",
+   "date": "2026-10-24"
+  },
+  {
+   "title": "Nagorno-Karabakh conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392834170",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Wars in the Caucasus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392016189",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Azerbaijan",
+   "url": "https://oecd.ai/en/dashboards/national/azerbaijan",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Renewable energy in Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389829500",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Climate change in Azerbaijan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1357663145",
+   "date": "2026-06-03"
   },
   {
    "title": "2024 Azerbaijani parliamentary election",

@@ -31,11 +31,12 @@
   },
   {
    "title": "Economy",
-   "text": "Growth was strong in recent years, at 8.4% in 2025. Unemployment was 12.1% in 2025. The European Union is the largest trading partner with 22.1% of trade, followed by Turkey, the United States, Russia and China. Georgia depends on trade and tourism, and also on hydropower and wine. A blackout hit the whole country on 24 July 2026.",
+   "text": "Growth was strong in recent years, at 8.4% in 2025 and 7.8% in the first half of 2026. Unemployment is high: it was 13.8% in the second quarter of 2026, the World Bank says. The European Union is the largest trading partner with 22.1% of trade, followed by Turkey, the United States, Russia and China. Georgia depends on trade and tourism, and also on hydropower and wine. A blackout hit the whole country on 24 July 2026.",
    "refs": [
     1,
     2,
-    7
+    7,
+    8
    ]
   },
   {
@@ -44,8 +45,8 @@
    "refs": [
     2,
     4,
-    8,
-    9
+    9,
+    10
    ]
   }
  ],
@@ -56,14 +57,15 @@
    "refs": [
     3,
     5,
-    10
+    17
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows but stays strong: the World Bank forecasts 5% in 2026 and 5.5% in 2027.",
+   "text": "Growth eases from its very high pace toward about 5% a year by 2028, according to the World Bank, which expects 7.0% in 2026.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -81,7 +83,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     5,
-    10
+    17
    ]
   },
   {
@@ -89,7 +91,7 @@
    "text": "Latest date for the next presidential election, held by an electoral assembly",
    "refs": [
     6,
-    10
+    17
    ]
   }
  ],
@@ -106,11 +108,11 @@
   "text": "Forty-nine of the 150 seats are vacant. The opposition coalitions that won seats in 2024 (Coalition for Change, Unity – National Movement and Strong Georgia) hold none now, except that For Georgia has 12. People's Power and European Socialists vote with the ruling party, and observers call them its proxies.",
   "refs": [
    3,
-   11,
-   12,
-   13,
-   14,
-   15
+   24,
+   25,
+   26,
+   27,
+   28
   ]
  },
  "parties": [
@@ -127,7 +129,7 @@
    ],
    "refs": [
     4,
-    9
+    10
    ]
   },
   {
@@ -142,7 +144,7 @@
    ],
    "refs": [
     3,
-    11
+    24
    ]
   },
   {
@@ -156,7 +158,7 @@
    ],
    "refs": [
     3,
-    12
+    25
    ]
   },
   {
@@ -172,7 +174,7 @@
    ],
    "refs": [
     3,
-    16
+    29
    ]
   },
   {
@@ -187,7 +189,7 @@
     "The Anaklia deepwater port and 200 thousand new jobs (2024 platform)"
    ],
    "refs": [
-    15
+    28
    ]
   },
   {
@@ -201,10 +203,97 @@
     "Develop the economy, strengthen regional autonomy and reform education"
    ],
    "refs": [
-    13
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "The North Caucasus conflict spills over into Georgia. Two areas broke away in wars in 1991 to 1993, Abkhazia and South Ossetia, and each has its own armed forces. Georgia calls the Abkhaz forces unlawful. Only four or five UN member states recognise each area. Russia keeps a military base in South Ossetia. The Armenian-populated region of Javakheti has a movement for autonomy or union with Armenia, and its political organisation is the United Javakhk Democratic Alliance.",
+  "refs": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "groups": [
+   {
+    "name": "Abkhazian Armed Forces",
+    "short": null,
+    "stance": "other",
+    "kind": "Army of the breakaway area of Abkhazia",
+    "area": "Abkhazia",
+    "strength": "3,000 to 5,000 in peacetime, say the Abkhaz authorities",
+    "aims": [
+     "Independence of Abkhazia as a de facto state"
+    ],
+    "now": "Created on 12 October 1992, after the war with Georgia began. Georgia calls the forces unlawful and accuses Russia of supplying and training them.",
+    "refs": [
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "name": "Armed Forces of South Ossetia",
+    "short": null,
+    "stance": "other",
+    "kind": "Army of the breakaway area of South Ossetia",
+    "area": "South Ossetia",
+    "strength": null,
+    "aims": [
+     "Recognition as an independent state, or union with Russia, or union with North Ossetia in a united Ossetia"
+    ],
+    "now": "Formed in 1992. Under a 2017 agreement with Russia, parts of its forces were integrated into Russia's 4th Guards Military Base in the territory.",
+    "refs": [
+     12,
+     13,
+     14,
+     16
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Georgia's population will shrink slowly, to about 3.7 million in 2050 and 3 million in 2100, and its median age will reach 40. Whether its transit trade and fast growth create better jobs, and which way its politics turns, decides if the young stay.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Georgia's population is about 3.8 million by the UN count, and the UN expects it to shrink slowly to 3.66 million in 2050 and 2.97 million in 2100. A woman has 1.8 children, below the 2.1 that keeps a population stable, and the UN expects 1.7 later. The median age goes from 38 to 40 by 2050, and the share of people over 65 from 16% to 21%, while the share of working age slips from 63% to 62%. Georgia's own 2024 census counted almost 200,000 more people than expected, about 3.9 million, and that count leaves out Abkhazia and South Ossetia.",
+    "refs": [
+     1,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Georgia uses AI more than the world average: 21% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 20% of workers (2025) are in jobs that AI can change, and 0.9% in jobs where most tasks can be automated. The weak point is the labour market: unemployment was 13.8% in mid-2026 and the World Bank says high-quality job creation is limited. Office work is the most exposed kind worldwide, so the question is whether AI adds good jobs or removes them in a market that already has few.",
+    "refs": [
+     8,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The economy grew 7.8% in the first half of 2026, and the World Bank expects growth to ease to about 5% by 2028. Income per head has doubled since 2010, and the share of people below the upper-middle-income poverty line fell to an estimated 43.3% in 2025, with a forecast of 34.3% by 2028. Jobs lag behind: unemployment has stayed high and the share of people in the labour force is 53.3%. The country's bet is on being a transit hub on the Middle Corridor between Europe and Central Asia, and in June 2026 the World Bank approved $752 million for rail, ports and logistics on the Trans-Caspian route.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Georgia has plenty of water and runs mostly on hydropower: 81% of its electricity in 2016, with the rest from gas. It exchanges power with Russia, Turkey, Armenia and Azerbaijan, but by September 2025 exports had fallen and flowed only to Azerbaijan. A 2021 contract with Masdar from Abu Dhabi covers a 100-megawatt solar plant, and the state expects to cut emissions by 29.25 million tonnes of CO2-equivalent by 2030. The main environmental problems named are land and forest degradation, polluted rivers and waste, and loss of species in one of the world's 34 biodiversity hotspots.",
+    "refs": [
+     22,
+     23
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Georgia (country)",
@@ -242,6 +331,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Georgia: overview",
+   "url": "https://www.worldbank.org/en/country/georgia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Politics of Georgia (country)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392652914",
    "date": "2026-12-21"
@@ -252,9 +347,71 @@
    "date": "2026-12-01"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Wars in the Caucasus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392016189",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "List of active separatist movements in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392114736",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Abkhazian Armed Forces",
+   "url": "https://en.wikipedia.org/wiki/Abkhazian_Armed_Forces",
+   "date": "2026-10-29",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Armed Forces of South Ossetia",
+   "url": "https://en.wikipedia.org/wiki/Armed_Forces_of_South_Ossetia",
+   "date": "2026-12-06",
+   "publisher": "Wikipedia"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387804290",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Environmental issues in Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1343785654",
+   "date": "2026-03-16"
+  },
+  {
+   "title": "Energy in Georgia (country)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361375305",
+   "date": "2026-06-27"
   },
   {
    "title": "People's Power (Georgia)",

@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "Kosovo is an upper-middle income economy and has grown every year since 1999 except 2020: growth was 3.8% in 2025, after 4.6% in 2024, and output per person was about $7,900. Consumer prices rose 3.9% in 2025. The economy depends on money sent home by the diaspora, foreign investment and trade, and it uses the euro. Kosovo is trying to replace its old lignite power plants with wind and solar power.",
+   "text": "Kosovo is an upper-middle income economy and has grown every year since 1999 except 2020: the World Bank puts growth at 3.6% in 2025 and at 4% in the second quarter of 2026. Output per person was about $7,900 and consumer prices rose 3.9% in 2025. The economy depends on money sent home by the diaspora, foreign investment and trade, and it uses the euro. Kosovo is trying to replace its old lignite power plants with wind and solar power.",
    "refs": [
     1,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -48,8 +49,8 @@
    "text": "In March 2026 Kosovo approved sending troops to the Gaza Strip as part of an international peacekeeping force. Vetëvendosje seeks to join NATO's Partnership for Peace and, in time, NATO itself. The Serb List, the main Serb party, has kept close links with the previous government of Serbia.",
    "refs": [
     2,
-    7,
-    8
+    8,
+    9
    ]
   }
  ],
@@ -59,15 +60,16 @@
    "text": "The next parliamentary election is due by July 2030, and the next presidential election in October 2031. No early vote is planned.",
    "refs": [
     3,
-    9
+    12
    ]
   },
   {
    "likelihood": "possible",
-   "text": "The economy keeps growing. It has grown every year since 1999 except 2020, and growth was 3.8% in 2025.",
+   "text": "The economy keeps growing. It has grown every year since 1999 except 2020, and the World Bank expects 3.6% in 2026 and about 3.8% a year over the medium term.",
    "refs": [
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -81,7 +83,7 @@
    "likelihood": "open",
    "text": "Whether the way of electing the president changes is undecided. A March 2026 proposal to elect the president by popular vote did not come to a vote. It needs a two-thirds majority, including two-thirds of the reserved minority seats.",
    "refs": [
-    10
+    13
    ]
   }
  ],
@@ -97,7 +99,7 @@
    "date": "2031-10",
    "text": "Next presidential election, by the Assembly",
    "refs": [
-    9
+    12
    ]
   }
  ],
@@ -132,7 +134,7 @@
    ],
    "refs": [
     3,
-    7
+    8
    ]
   },
   {
@@ -149,8 +151,8 @@
    ],
    "refs": [
     3,
-    11,
-    12
+    20,
+    21
    ]
   },
   {
@@ -167,9 +169,9 @@
    ],
    "refs": [
     3,
-    13,
-    14,
-    15
+    22,
+    23,
+    24
    ]
   },
   {
@@ -181,7 +183,7 @@
    "aims": [],
    "refs": [
     3,
-    8
+    9
    ]
   },
   {
@@ -195,10 +197,58 @@
    ],
    "refs": [
     3,
-    16
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Kosovo. An ethnic conflict between Kosovar Albanians and Kosovan Serbs is described as ongoing, and in April 2026 a court in Pristina sentenced three ethnic Serbs to between 30 years and life in prison for their role in the Banjska attack of 2023.",
+  "refs": [
+   2,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Kosovo is one of the youngest countries in Europe, but it will age fast, and the UN expects its population to stay near 1.6 million until about 2040 and then fall. Jobs at home instead of abroad, and a way out of coal, will decide how it looks in 2050.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Kosovo had 6.4 children per woman in 1960; now the figure is 1.5, below the 2.1 that keeps a population stable. The median age is 33, but the UN expects it to reach 44 in 2050, and the share aged 65 or more doubles from 11% to 22%. The UN projects 1.67 million people around 2040 and 1.09 million in 2100; the 2024 census counted 1.59 million, and other estimates differ widely. Emigration shapes the count: about a third of people born in Kosovo live abroad, and young, educated workers keep leaving, which leaves fewer workers at home for the schools and pensions of the future.",
+    "refs": [
+     7,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The International Labour Organization (ILO) counts 30% of Kosovo's workers (2024) in occupations that generative AI can change, and 4.2% in jobs where most tasks could be automated. The employment rate is only 38.6%, over 70% of women are outside the labour market, and 31.4% of young people are neither in school nor in work, so the first question is how to create jobs. The World Bank sees a chance in information technology and business services, which are growing as exports, helped by widespread broadband.",
+    "refs": [
+     7,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Kosovo's economy averaged growth of more than 4% a year in the decade before the pandemic, but mainly through consumption paid for by remittances and credit, and it relies heavily on imports. Income per person is only about 15% of the EU average, and at the present rate closing the gap would take decades. The World Bank, which puts growth at 3.6% in 2025 and expects the same for 2026, says the model must shift toward exports, productivity and higher-paid jobs for the young. Kosovo is a potential candidate for EU membership, and its use of the euro and ties to its diaspora are assets.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Coal fired 92% of Kosovo's electricity in 2023. The energy strategy aims at renewables for 35% of electricity consumption by 2031, with 1,600 MW of capacity; 279 MW were installed in 2021. Summers are growing hotter and winters milder, which raises the demand for cooling and affects farming and water. A UNICEF study found that air pollution and environmental decline endanger the health, schooling and safety of children. Kosovo has not signed the Paris Agreement.",
+    "refs": [
+     1,
+     18,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Kosovo",
@@ -231,6 +281,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Kosovo: overview",
+   "url": "https://www.worldbank.org/en/country/kosovo/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Vetëvendosje",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392740995",
    "date": "2026-12-21"
@@ -241,6 +297,16 @@
    "date": "2026-12-01"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386060817",
+   "date": "2026-11-16"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -249,6 +315,36 @@
    "title": "2026 Kosovan presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392748751",
    "date": "2026-12-21"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392016044",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Emigration from Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386663420",
+   "date": "2026-11-19"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate of Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391416704",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Electricity sector in Kosovo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390057748",
+   "date": "2026-12-07"
   },
   {
    "title": "Democratic Party of Kosovo",

@@ -59,7 +59,7 @@
    "refs": [
     2,
     3,
-    8
+    11
    ]
   },
   {
@@ -105,7 +105,7 @@
    "text": "Federal election, latest date",
    "refs": [
     3,
-    8
+    11
    ]
   }
  ],
@@ -123,8 +123,8 @@
   "refs": [
    2,
    4,
-   9,
-   10
+   21,
+   22
   ]
  },
  "parties": [
@@ -141,7 +141,7 @@
    ],
    "refs": [
     2,
-    11
+    23
    ]
   },
   {
@@ -157,7 +157,7 @@
    ],
    "refs": [
     2,
-    12
+    24
    ]
   },
   {
@@ -173,7 +173,7 @@
    ],
    "refs": [
     2,
-    9
+    21
    ]
   },
   {
@@ -189,10 +189,71 @@
    ],
    "refs": [
     2,
-    13
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Canada. Separatist movements in Quebec and Alberta, and smaller ones elsewhere, work through political parties and advocacy groups. In October 2026 the Parti Québécois won a minority government in Quebec, and 76% of Alberta voters rejected moves to hold a secession referendum. The FLQ crisis of 1970 is an example of terrorism that grew out of tensions within the country. Canada has also had terrorist attacks and mass shootings, which the law does not always class as terrorism.",
+  "refs": [
+   1,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Canada grows only through immigration, because women have about 1.3 children each. Whether AI lifts its low productivity, and whether Quebec votes to leave, are the two big open questions.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Canadian women had about 1.25 children on average in 2024, the lowest rate on record, and the UN expects only 1.4 in 2050. Immigration is the main driver of growth. The UN expects 40.5 million people now (Statistics Canada estimates 41.8 million in July 2026), 45.6 million in 2050 and 53.6 million in 2100. Canada admitted 435,421 immigrants in 2024–2025, and 23% of people are immigrants. The median age rises from 41 to 45, and the share of people over 65 from 21% to 26% in 2050, so the balance between workers and retirees depends on how many newcomers arrive.",
+    "refs": [
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Many Canadians use AI: 37% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world share (a Microsoft estimate from its own products). Firms are slower: the share of firms using AI doubled to 12.2% between mid-2024 and mid-2025. Oil and gas, a main industry, already uses AI: Suncor runs a fleet of autonomous trucks at its Mildred Lake oil sands mine. The state is pushing: it launched the national strategy \"AI for All\" in June 2026, put more than C$1 billion into AI and quantum computing in its 2025 budget, and in October 2026 announced C$1.6 billion for the Toronto company Cohere to expand computing capacity. Productivity is the second-lowest in the G7, so AI may matter most as a way to raise it.",
+    "refs": [
+     1,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Canada has the highest share of workers with higher education in the G7, yet its productivity is lower than in every other G7 country except Japan. The Bank of Canada says young people often find that their school skills do not match what employers need. The economy is closely tied to the United States, which put a new 10% tariff on Canada in July 2026, and the OECD expects growth of only 0.9% this year. Carney has set a goal of raising exports to China by 50% by 2030. The retirement of the baby boomers can lead to labour shortages and strain pensions.",
+    "refs": [
+     1,
+     6,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Canada warmed by about 1.7 °C over land between 1948 and 2016, and by 2.3 °C in the north, about twice the global rate. Wildfires have grown from a seasonal event to a year-round danger, and in 2026 one fire forced 20,000 people in British Columbia to leave. Canada is also a large emitter: emissions from oil sands production rose by 467% from 1990 to 2022. The country has pledged to cut emissions by 40% to 45% below 2005 levels by 2030. Its electricity is already clean: renewables gave 64.1% in 2025.",
+    "refs": [
+     1,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The Parti Québécois won a minority government in Quebec in October 2026, and its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, 76% of voters rejected holding a referendum on leaving Canada, though parties there still campaign for independence or for union with the United States. Whether the country stays together therefore depends mostly on the Quebec vote, which is not yet called.",
+    "refs": [
+     1,
+     9
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Canada",
@@ -230,9 +291,69 @@
    "date": "2026-12-19"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Terrorism in Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387181655",
+   "date": "2026-11-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392124330",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Immigration to Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391256598",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Aging of Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392659198",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Canada",
+   "url": "https://oecd.ai/en/dashboards/national/canada",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Artificial intelligence industry in Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387547083",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Climate change in Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388816061",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Renewable energy in Canada",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387119480",
+   "date": "2026-11-22"
   },
   {
    "title": "Bloc Québécois",

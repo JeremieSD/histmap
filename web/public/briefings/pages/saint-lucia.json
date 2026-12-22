@@ -50,7 +50,7 @@
    "text": "The Labour Party governs for the full term, with 14 of 17 seats. The next election is due by 1 December 2030.",
    "refs": [
     3,
-    7
+    9
    ]
   },
   {
@@ -74,7 +74,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    7
+    9
    ]
   }
  ],
@@ -108,9 +108,9 @@
    ],
    "refs": [
     3,
-    8,
-    9,
-    10
+    13,
+    15,
+    16
    ]
   },
   {
@@ -122,10 +122,48 @@
    "aims": [],
    "refs": [
     3,
-    11
+    17
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Saint Lucia. Violent crime such as robbery and murder is a concern, partly from drug trafficking and gang activity, and the government works to increase police presence.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Saint Lucia's population of about 180,000 is close to its peak and will shrink to 108,000 by 2100, if the UN is right. A smaller, older workforce has to support an economy of tourism and services that hurricanes and rising seas threaten.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Saint Lucia has about 180,500 people, and the UN expects the number to peak near 181,500 around 2032 and then fall to 172,100 in 2050 and 108,200 in 2100. A woman has 1.4 children on average, against 6.8 in 1960. The median age rises from 35 to 46 by 2050, and the share of people aged 65 or more doubles from 10% to 20%, while the share of working age falls from 73% to 67%. The number of people of working age shrinks while the number of old people grows, so each worker supports more retired people and fewer young people enter the job market.",
+    "refs": [
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Services make up 87% of the economy (2020). Tourism is the main source of jobs and income, with offshore banking next, so many jobs are in hotels and other tourist work, which AI is likely to change less than office work. The Labour Party's 2025 manifesto promises a National Artificial Intelligence Centre and digital learning spaces in half of all classrooms by 2035, and aims to make Saint Lucia the most technologically driven small island state by then. Foreign firms have come to the island partly for its educated workforce. The World Bank says that for developing countries the gain from AI lies more in help with tasks, such as teaching or tax collection, than in replacing workers.",
+    "refs": [
+     1,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The Caribbean expects stronger hurricanes, longer dry seasons and a sea level rise of about 1.4 metres by 2100. The island's dry season already runs from December to May. Tourism is the main source of income, and the beaches, hotels, port and marina of the coast are the places at risk.",
+    "refs": [
+     1,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Saint Lucia",
@@ -158,20 +196,52 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Saint Lucia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391320606",
+   "date": "2026-12-13"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
   },
   {
-   "title": "Saint Lucia Labour Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980018",
-   "date": "2026-12-01"
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
   },
   {
    "title": "SLP releases 2025 manifesto focused on technology, equity, national renewal",
    "url": "https://stluciatimes.com/175699/2025/11/slp-releases-2025-manifesto-focused-on-technology-equity-national-renewal",
    "date": "2025-11-26",
    "publisher": "St. Lucia Times"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Saint Lucia Labour Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388980018",
+   "date": "2026-12-01"
   },
   {
    "title": "Pierre outlines government priorities following decisive election victory",

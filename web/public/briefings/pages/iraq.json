@@ -84,8 +84,8 @@
    "text": "It is not clear whether Zaidi can hold his coalition together. He has made a deal with Kata'ib Hezbollah to stay in Jurf al-Sakhar under oversight, then dissolved its brigades, and the ruling alliance's parties have their own armed allies.",
    "refs": [
     1,
-    8,
-    9
+    23,
+    24
    ]
   }
  ],
@@ -101,7 +101,7 @@
    "date": "2029-12",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    25
    ]
   }
  ],
@@ -119,7 +119,7 @@
   "refs": [
    2,
    3,
-   10
+   34
   ]
  },
  "parties": [
@@ -132,7 +132,7 @@
    "aims": [],
    "refs": [
     2,
-    10
+    34
    ]
   },
   {
@@ -144,8 +144,8 @@
    "aims": [],
    "refs": [
     2,
-    10,
-    11
+    34,
+    35
    ]
   },
   {
@@ -157,7 +157,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    36
    ]
   },
   {
@@ -169,7 +169,7 @@
    "aims": [],
    "refs": [
     2,
-    13
+    37
    ]
   },
   {
@@ -186,9 +186,9 @@
    "refs": [
     2,
     3,
-    14,
-    15,
-    16
+    38,
+    39,
+    40
    ]
   },
   {
@@ -200,7 +200,7 @@
    "aims": [],
    "refs": [
     2,
-    8
+    23
    ]
   },
   {
@@ -216,8 +216,8 @@
    "refs": [
     1,
     3,
-    17,
-    18
+    41,
+    42
    ]
   },
   {
@@ -229,7 +229,7 @@
    "aims": [],
    "refs": [
     2,
-    19
+    43
    ]
   },
   {
@@ -241,7 +241,7 @@
    "aims": [],
    "refs": [
     2,
-    9
+    24
    ]
   },
   {
@@ -264,7 +264,7 @@
    "aims": [],
    "refs": [
     2,
-    20
+    44
    ]
   },
   {
@@ -278,7 +278,7 @@
    ],
    "refs": [
     2,
-    21
+    45
    ]
   },
   {
@@ -293,6 +293,197 @@
    ]
   }
  ],
+ "armed": {
+  "text": "Many armed groups outside the army operate in Iraq. Islamic State has run a low-level insurgency since 2017, mostly in rural northern areas. Iran-backed militias, many of them inside the state-funded Popular Mobilization Forces, took part in the Iran war that began on 28 February 2026, with strikes mainly on US facilities in the Kurdistan Region and Baghdad. The last US soldiers left on 30 September 2026, and Iraq gave Iran-backed armed groups until 30 June 2027 to disarm. The prime minister dissolved three brigades of the militia Kata'ib Hezbollah on 15 December. The Uppsala Conflict Data Program counted 134 deaths in armed conflict in 2025 and 90 in the first three quarters of 2026.",
+  "refs": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Popular Mobilization Forces",
+    "short": "PMF",
+    "stance": "allied",
+    "kind": "State-funded umbrella of mostly Shia militias",
+    "area": "Across Iraq, with its headquarters in Baghdad",
+    "strength": "230,000 by its own claim (2022)",
+    "aims": [
+     "Remain a permanent, independent armed force; the head of the al-Khorasani Brigades said the model is Iran's Revolutionary Guard (AP interviews)"
+    ],
+    "now": "Formally part of the army, but in practice it answers to Iran's Supreme Leader. Saudi and US air strikes on its bases killed at least 20 on 29 July 2026, after drone attacks on Saudi energy sites from Iraq. On 15 December the prime minister dissolved one of its commands.",
+    "refs": [
+     1,
+     8,
+     10,
+     12
+    ]
+   },
+   {
+    "name": "Kata'ib Hezbollah",
+    "short": "KH",
+    "stance": "other",
+    "kind": "Iran-backed Shia militia inside the PMF",
+    "area": "Jurf al-Sakhar",
+    "strength": null,
+    "aims": [
+     "An Iran-aligned government in Iraq",
+     "Expel American forces from Iraq"
+    ],
+    "now": "In November 2026 it refused an investigative team access to Jurf al-Sakhar. The prime minister dissolved three of its brigades on 15 December, and security forces took the town on 18 December. It rejects demands to disarm. A suspected drone strike killed its commander on 21 December.",
+    "refs": [
+     1,
+     10,
+     13
+    ]
+   },
+   {
+    "name": "Islamic Resistance in Iraq",
+    "short": "IRI",
+    "stance": "other",
+    "kind": "Network of Iran-backed Shia militias",
+    "area": "Iraq; attacks US forces and Israel from there",
+    "strength": null,
+    "aims": [],
+    "now": "The name that factions use when they attack US forces or their allies. It has fired rockets and drones at US bases since October 2023. In April 2025 it said it was ready to disarm to avoid an escalating conflict with the Trump administration.",
+    "refs": [
+     8,
+     14
+    ]
+   },
+   {
+    "name": "Islamic State",
+    "short": "IS",
+    "stance": "fights",
+    "kind": "Jihadists",
+    "area": "Rural areas of northern Iraq",
+    "strength": "About 2,500 fighters in Iraq and Syria together",
+    "aims": [
+     "A worldwide caliphate under strict Salafi-jihadist rule, which it declared in 2014"
+    ],
+    "now": "Fights the army and police in hit-and-run attacks. On 6 October 2026 an attack on a federal police site near Hawija killed a policeman.",
+    "refs": [
+     1,
+     7,
+     9,
+     15,
+     16
+    ]
+   },
+   {
+    "name": "Kurdistan Workers' Party",
+    "short": "PKK",
+    "stance": "other",
+    "kind": "Kurdish guerrillas based in Iraq",
+    "area": "Qandil Mountains in the Kurdistan Region; fights Turkey, also in Syria",
+    "strength": "About 5,000 (estimate)",
+    "aims": [
+     "Autonomy and more political and cultural rights for Kurds within Turkey"
+    ],
+    "now": "Has its headquarters in the Qandil Mountains in the Kurdistan Region. Turkey, the United States, the EU, Australia and Japan list it as a terrorist organisation, while some analysts say it no longer systematically targets civilians. It fought the Islamic State beside the Kurdish government from 2014 to 2017.",
+    "refs": [
+     17,
+     18
+    ]
+   },
+   {
+    "name": "Tribal Mobilization",
+    "short": null,
+    "stance": "allied",
+    "kind": "Sunni tribal militia",
+    "area": "Iraq, among Sunni tribesmen",
+    "strength": "About 25,000 (2025)",
+    "aims": [],
+    "now": "Formed from Sunni tribesmen and former insurgents to fight the Islamic State, and counted as fighting on the government side against it.",
+    "refs": [
+     9,
+     19
+    ]
+   },
+   {
+    "name": "Nineveh Plain Protection Units",
+    "short": "NPU",
+    "stance": "other",
+    "kind": "Assyrian militia",
+    "area": "Nineveh Plain",
+    "strength": "600 active, 2,000 registered (2020)",
+    "aims": [
+     "Defend Assyrians, whose homeland is the Nineveh Plain"
+    ],
+    "now": "Formed in late 2014 to defend Assyrians against the Islamic State and still active. The Assyrian movement that lists it as its militant organisation proposes an autonomous Nineveh Plain.",
+    "refs": [
+     20,
+     21
+    ]
+   },
+   {
+    "name": "Kurdistan Freedom Party",
+    "short": "PAK",
+    "stance": "other",
+    "kind": "Iranian Kurdish separatists based in Iraq",
+    "area": "Kurdistan Region, with headquarters in Erbil; a group of Kurds from Iran",
+    "strength": "1,000 (its own claim)",
+    "aims": [
+     "An independent Kurdish country, a Republic of Kurdistan"
+    ],
+    "now": "An armed group of Kurds from Iran that is based in the Kurdistan Region of Iraq.",
+    "refs": [
+     22
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Iraq will have about 72 million people in 2050, still very young, and an economy that lives on oil exports. Whether its jobs, water and power keep up decides much, and so does whether the state gets armed groups under its control.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Iraq is one of the youngest countries in the region: the median age is 21 and nearly 29% of people are aged 15 to 29. A woman has 3.1 children on average now, and the UN expects 2.4 in 2050 and 1.9 in 2100. The population still grows from about 48 million to 71.9 million in 2050 and 100.7 million in 2100. The share of people of working age rises from 61% to 65% by 2050, and people over 65 stay few (7%). That means a large cohort entering a labour market with 13.5% unemployment (the World Bank's modelled figure for 2025 is 15.5%) and only 38% of people in the labour force, where many look for public-sector jobs.",
+    "refs": [
+     5,
+     26,
+     27
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI is little used so far: 13% of people aged 15 to 64 used a generative AI tool in early 2026, up from 10% a year before, against 18.8% in the world (a Microsoft estimate). The ILO counts 23% of workers in jobs that AI can change (2021), and 1% in jobs where most tasks could be automated. The main brake is infrastructure: water and electricity shortages already slowed Iraq's non-oil growth in 2025. Many young Iraqis look for public-sector jobs, which are largely office work, the kind that generative AI changes most worldwide.",
+    "refs": [
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil made up 53% of GDP, 88% of government revenue and 91% of exports in 2025. Iraq has the third-largest proved oil reserves in the world, and its production to 2030 is set to be the third-largest addition to world supply. The World Bank warns that this model leaves Iraq open to the global shift away from oil. In 2025 GDP fell 2.4% in the first nine months because of OPEC+ output limits, and the blockade of the Strait of Hormuz, where most of Iraq's oil goes out, cut export capacity in 2026. The state expects renewables to reach 5% of power capacity by 2030.",
+    "refs": [
+     27,
+     31,
+     32
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Iraq is a very dry country, and the UN ranks it fifth among the countries most vulnerable to climate change. The Tigris and Euphrates give 98% of its surface water, and their flow has fallen by 30 to 40% in 40 years. Models expect 9% less rain and 2 C more heat by 2050, and a fall in river flow of 25 to 50%. By 2022, 39% of the land was affected by desertification. Salt in the water is already a problem in the south, near Basra, and dust storms are growing. The two rivers are shared with neighbouring countries, so the water question also depends on them.",
+    "refs": [
+     33
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The balance between Baghdad, the Kurdistan Region and the armed groups is the open question. In November 2026 the prime minister ordered the federal Oil Ministry to manage the oilfields that remain under Kurdish security control and placed the region's border crossings under federal authority. On 1 December the two governments settled three of four old disputes. The deadline of 30 June 2027 for Iran-backed groups to disarm, and the fight over Jurf al-Sakhar, will show whether the state can bring them under its control. Basra has also proposed to become an autonomous region or independent.",
+    "refs": [
+     1,
+     21
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Iraq",
@@ -325,9 +516,87 @@
    "date": "2026-12-07"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "Iraqi conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383593085",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Iraq in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392716279",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Iraqi insurgency (2017–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392677538",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Popular Mobilization Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387329651",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Popular Mobilization Forces",
+   "url": "https://en.wikipedia.org/wiki/Popular_Mobilization_Forces",
+   "date": "2026-11-23",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Kata'ib Hezbollah",
+   "url": "https://en.wikipedia.org/wiki/Kata'ib_Hezbollah",
+   "date": "2026-12-18",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Islamic Resistance in Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391185627",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Spillover of the Syrian civil war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390308190",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Islamic State",
+   "url": "https://en.wikipedia.org/wiki/Islamic_State",
+   "date": "2026-12-18",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Kurdistan Workers' Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391597019",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Islamist insurgency in the Kurdistan Region",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391851244",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Tribal Mobilization",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381746823",
+   "date": "2026-10-24"
+  },
+  {
+   "title": "Nineveh Plain Protection Units",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382298602",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Kurdistan Freedom Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390896287",
+   "date": "2026-12-11"
   },
   {
    "title": "Badr Organization",
@@ -338,6 +607,53 @@
    "title": "Alliance of Nation State Forces",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389040709",
    "date": "2026-12-01"
+  },
+  {
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Iraq: overview",
+   "url": "https://www.worldbank.org/en/country/iraq/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391767761",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Energy in Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1319248048",
+   "date": "2025-10-28"
+  },
+  {
+   "title": "Climate change in Iraq",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370807303",
+   "date": "2026-08-23"
   },
   {
    "title": "Reconstruction and Development Coalition",

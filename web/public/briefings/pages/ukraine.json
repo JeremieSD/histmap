@@ -108,12 +108,12 @@
  "partiesNote": {
   "text": "No election has been held since 2019, and 60 of 450 seats are vacant. Several groups are parliamentary groups, not parties with a programme: Dovira, For the Future and Restoration of Ukraine back the government. The Opposition Platform – For Life, the pro-Russian party that held 43 seats after 2019, was banned after the invasion of 2022, and its former deputies sit in the Platform for Life and Peace. Smaller blocs of independents and others hold 38 seats.",
   "refs": [
-   7,
-   8,
-   9,
-   10,
-   11,
-   12
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
   ]
  },
  "parties": [
@@ -129,8 +129,8 @@
    ],
    "refs": [
     1,
-    7,
-    13
+    20,
+    26
    ]
   },
   {
@@ -144,8 +144,8 @@
     "Protect the Russian language and oppose the ban on the Ukrainian Orthodox Church (Moscow Patriarchate)"
    ],
    "refs": [
-    7,
-    8
+    20,
+    21
    ]
   },
   {
@@ -156,8 +156,8 @@
    "seats": 19,
    "aims": [],
    "refs": [
-    7,
-    9
+    20,
+    22
    ]
   },
   {
@@ -168,8 +168,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    7,
-    10
+    20,
+    23
    ]
   },
   {
@@ -180,8 +180,8 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    7,
-    11
+    20,
+    24
    ]
   },
   {
@@ -195,8 +195,8 @@
     "Privatise Ukrainian coal mines, with social support for the workers"
    ],
    "refs": [
-    7,
-    14
+    20,
+    27
    ]
   },
   {
@@ -211,8 +211,8 @@
     "Stronger anti-corruption bodies and an independent judiciary"
    ],
    "refs": [
-    7,
-    15
+    20,
+    28
    ]
   },
   {
@@ -227,11 +227,115 @@
     "Replace constituency seats with open-list proportional representation"
    ],
    "refs": [
-    7,
-    16
+    20,
+    29
    ]
   }
  ],
+ "armed": {
+  "text": "Ukraine is at war with Russia, which holds Crimea, parts of Donetsk and Luhansk, and large other areas that it took in the full invasion of February 2022. The war began in 2014. The Uppsala Conflict Data Program counts 90,345 deaths on Ukrainian ground in 2025 and 64,006 in the first three quarters of 2026. In the east, Russian-backed separatists proclaimed the Donetsk and Luhansk People's Republics in 2014. Besides the two armies, partisans act in the occupied areas, and units of Russian citizens that serve with Ukraine raid across the border into Russia.",
+  "refs": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Ukrainian resistance movement",
+    "short": null,
+    "stance": "allied",
+    "kind": "Partisans in occupied areas",
+    "area": "Russian-occupied Ukraine, mostly the Kherson and Zaporizhzhia regions, and Crimea",
+    "strength": null,
+    "aims": [
+     "Resist the Russian occupation: one group, the Berdiansk Partisan Army, has called on Russian troops to leave Berdiansk"
+    ],
+    "now": "Groups formed from mid-2022, among them Atesh, the Berdiansk Partisan Army and Zla Mavka. They gather intelligence and carry out sabotage and assassinations. Atesh reported sabotage of railway lines near the border between Kherson region and Crimea. They fight on Ukraine's side against Russia.",
+    "refs": [
+     7,
+     10,
+     11
+    ]
+   },
+   {
+    "name": "Russian Volunteer Corps",
+    "short": null,
+    "stance": "allied",
+    "kind": "Russian anti-Putin unit in Ukraine's army",
+    "area": "Raids across the Russian border",
+    "strength": null,
+    "aims": [
+     "Overthrow the government of Vladimir Putin",
+     "A Russian nation-state (its 2023 manifesto); members say they want a smaller ethnic Russian state and self-determination for Russia's ethnic minorities"
+    ],
+    "now": "A unit of Russian citizens in the International Legion of Ukraine's military intelligence, formed in August 2022. It has made border raids since May 2023, together with the Freedom of Russia Legion. Its commander Denis Kapustin has been called far-right or neo-Nazi; the group says it is right-wing conservative.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "name": "Freedom of Russia Legion",
+    "short": null,
+    "stance": "allied",
+    "kind": "Russian anti-Putin unit in Ukraine",
+    "area": "Based in Ukraine; raids into Russia's border regions",
+    "strength": "Two battalions, as the Legion claims",
+    "aims": [
+     "Repel the Russian invasion of Ukraine and depose the government of Vladimir Putin",
+     "A demilitarised zone along the Russian border"
+    ],
+    "now": "Formed in March 2022 from defectors from the Russian army and other volunteers. It has made border raids since May 2023 with the Russian Volunteer Corps. Russian state media and independent analysts doubt that it exists as a combat unit.",
+    "refs": [
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "The UN expects Ukraine to lose about a fifth of its people by 2050 and about six in ten by 2100. The size of that loss depends on whether refugees return and whether the war ends.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Ukraine's fertility rate was under 1.0 children per woman by 2024, one of the lowest in the world, and the UN uses 1.0 for 2026. The country had about 52 million people in 1993 and over 41 million before the invasion. The UN projection gives 39.5 million now, falling to 32.0 million in 2050 and 15.2 million in 2100. Counts differ widely because of the war: in 2023 Reuters said that the areas under Ukrainian control may have only 28 million people, after many left as refugees. How many come back is the main unknown. The median age rises from 42 to 51 by 2050, and the share over 65 from 19% to 29%. The World Bank already names severe labour shortages and the need to retrain returning soldiers.",
+    "refs": [
+     1,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI use is low: 9% of people aged 15 to 64 used a generative AI tool in early 2026, the same as a year before and half the world figure. The government has a Concept for the Development of AI to 2030, with an action plan for 2025 to 2026 that covers universities, cyber security, administration, regulation and defence. The Ministry of Digital Transformation is preparing a national AI strategy. Before 2022 Ukraine supplied about half of the world's neon gas and 40% of its krypton, which are needed to make chips. Defence is one of the fields in the state plan.",
+    "refs": [
+     5,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank puts the cost of rebuilding at almost 588 billion dollars over ten years, about three times Ukraine's 2025 GDP. Housing, transport and energy suffered most, and 14% of homes were damaged or destroyed. Growth is expected to slow to 1.2% in 2026, and money for 2027 is not yet secure. Private companies could pay about 40% of the costs, and EU accession is the declared goal of reform.",
+    "refs": [
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The World Bank calls Ukraine highly vulnerable to climate change. River water is expected to fall in summer, which is a risk for farming, mainly in the dry south, while crops in the north might gain from a longer growing season. About half of the electricity comes from nuclear power, including Europe's largest plant at Zaporizhzhia, and a quarter from coal. Under 10% of energy is renewable, and war has destroyed energy infrastructure. In 2022 the grid was cut from Russia and Belarus and joined to continental Europe. A renewable energy plan runs to 2030, and small solar systems improve security of supply.",
+    "refs": [
+     1,
+     19
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Ukraine",
@@ -262,6 +366,75 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Russo-Ukrainian war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392700450",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ukrainian resistance in Russian-occupied Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391133285",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Ukrainian resistance in Russian-occupied Ukraine",
+   "url": "https://en.wikipedia.org/wiki/Ukrainian_resistance_in_Russian-occupied_Ukraine",
+   "date": "2026-12-12",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Russian Volunteer Corps",
+   "url": "https://en.wikipedia.org/wiki/Russian_Volunteer_Corps",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Freedom of Russia Legion",
+   "url": "https://en.wikipedia.org/wiki/Freedom_of_Russia_Legion",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390102542",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Ukraine: overview",
+   "url": "https://www.worldbank.org/en/country/ukraine/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Ukraine",
+   "url": "https://oecd.ai/en/dashboards/national/ukraine",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Renewable energy in Ukraine",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388787481",
+   "date": "2026-11-30"
   },
   {
    "title": "Verkhovna Rada",

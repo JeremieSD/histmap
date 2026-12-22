@@ -56,8 +56,8 @@
    "text": "A general election is due in or before 2027, as the five-year term of parliament ends. No party won a majority in 2022, which is common, so another coalition is the usual result.",
    "refs": [
     1,
-    6,
-    7
+    11,
+    12
    ]
   },
   {
@@ -80,7 +80,7 @@
    "date": "2027-07",
    "text": "General election due in or before 2027",
    "refs": [
-    6
+    11
    ]
   }
  ],
@@ -114,10 +114,10 @@
    ],
    "refs": [
     3,
-    8,
-    9,
-    10,
-    11
+    20,
+    21,
+    22,
+    23
    ]
   },
   {
@@ -129,7 +129,7 @@
    "aims": [],
    "refs": [
     3,
-    12
+    24
    ]
   },
   {
@@ -141,7 +141,7 @@
    "aims": [],
    "refs": [
     3,
-    13
+    25
    ]
   },
   {
@@ -153,7 +153,7 @@
    "aims": [],
    "refs": [
     3,
-    14
+    26
    ]
   },
   {
@@ -165,7 +165,7 @@
    "aims": [],
    "refs": [
     3,
-    15
+    27
    ]
   },
   {
@@ -177,7 +177,7 @@
    "aims": [],
    "refs": [
     3,
-    16
+    28
    ]
   },
   {
@@ -189,7 +189,7 @@
    "aims": [],
    "refs": [
     3,
-    17
+    29
    ]
   },
   {
@@ -203,7 +203,7 @@
    ],
    "refs": [
     3,
-    18
+    30
    ]
   },
   {
@@ -215,7 +215,7 @@
    "aims": [],
    "refs": [
     3,
-    19
+    31
    ]
   },
   {
@@ -227,10 +227,71 @@
    "aims": [],
    "refs": [
     3,
-    20
+    32
    ]
   }
  ],
+ "armed": {
+  "text": "Ethnic violence, often inter-tribal warfare, has killed between 15,400 and 20,000 people since 1988. The conflict between the Yalingin and Yambalekin tribes, which began in 2021, has left 284 dead and 119,000 displaced. Counts of recent deaths differ widely: one conflict count gives 142 deaths from ethnic violence in 2025 and 235 in 2026, while the Uppsala Conflict Data Program counted 31 in 2025 and none in the first three quarters of 2026. Movements propose separate states for Bougainville, New Ireland and Morobe, and autonomy for Milne Bay, East New Britain, Hela and East Sepik. Crime rates are among the highest in the world.",
+  "refs": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Papua New Guinea will gain millions of people by 2050 in a country where most work is informal farming and few have reliable power. Whether the young population finds work depends on growth that has so far not reached incomes, and on a hard climate.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Papua New Guinea has 3.0 children on average, and the UN expects 2.4 in 2050 and 1.9 in 2100. The UN expects the population to grow from 11 million now to 15 million in 2050 and 19 million in 2100, and the median age to rise only from 23 to 29. The count itself is unsure: the national census was put off in 2020 and 2021, so estimates differ widely (8.95 million for 2020 by the UN, 11.8 million for 2021 by the government). The country has several thousand separate communities, most with only a few hundred people, and a growing young population will press on land and on services.",
+    "refs": [
+     1,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Few people use AI here: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The ILO counts 22% of workers in jobs that generative AI can change (2022), but only 2.1% in jobs where most tasks can be automated. Most workers farm, fish or work the forests informally, and minerals and energy bring the export income, so direct effects on jobs may be small. What matters more is access: the World Bank says that better electricity, telecommunications and transport are needed here, and without them AI can widen the gaps between countries.",
+    "refs": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth has been modest for 40 years and has not raised incomes per person much, according to the World Bank. It names the reasons: unstable macroeconomics, low productivity, dependence on natural resources and human capital that is not used well. Growth was 6.2% in 2025, with 3.8% expected in 2026. With a population that is still growing fast, income per person will rise only if growth outpaces it.",
+    "refs": [
+     5,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Papua New Guinea is highly exposed to floods, heat waves and landslides, and the climate is expected to cut crop yields: sweet potato yields could fall by 10% by 2050. Most people depend on subsistence farming, and food is grown for immediate use, so droughts and frost hit food security directly. Malaria may spread in the densely populated Highlands. Rough estimates say 40,000 people could be displaced by rising seas, and the Carteret Islands in Bougainville are among the best-known places at risk. The country has committed under the Paris Agreement to be carbon neutral by 2050, although its capacity to respond is limited.",
+    "refs": [
+     19
+    ]
+   },
+   {
+    "title": "Society",
+    "text": "Papua New Guinea has over 850 languages, several thousand separate communities, and identities based on kinship and place. The tribal fighting of the Yalingin and Yambalekin is one example. Parliament voted on 2 December 2026 not to ratify the 2019 Bougainville referendum, in which the island voted for independence, so the future of Bougainville's status is open.",
+    "refs": [
+     1,
+     7,
+     14,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Papua New Guinea",
@@ -258,6 +319,31 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Ethnic violence in Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370617188",
+   "date": "2026-08-22"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Crime in Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386765046",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -266,6 +352,43 @@
    "title": "Next Papua New Guinean general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1342082654",
    "date": "2026-03-06"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390957989",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Papua New Guinea: overview",
+   "url": "https://www.worldbank.org/en/country/png/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Papua New Guinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1312139388",
+   "date": "2025-09-18"
   },
   {
    "title": "Pangu Pati",

@@ -30,12 +30,13 @@
   },
   {
    "title": "Economy",
-   "text": "Algeria has the largest economy in the Maghreb and almost no foreign debt, but it lives on oil and gas, which gave 38% of state revenue in 2021. Efforts to diversify have done little for youth unemployment, which was 29.4% in 2025, or for housing shortages. In March 2026, during Ramadan, a cost-of-living crisis hit, with higher food prices after the fall of the dinar. On 24 July the United States imposed a 12.5% tariff on Algeria, while China removed its tariffs on Algerian goods until 2028.",
+   "text": "Algeria has the largest economy in the Maghreb and almost no foreign debt, but it lives on oil and gas, which the World Bank says gave 46% of budget revenue and 83% of exports between 2020 and 2024. Efforts to diversify have done little for youth unemployment, which was 29.4% in 2025, or for housing shortages. In March 2026, during Ramadan, a cost-of-living crisis hit, with higher food prices after the fall of the dinar. On 24 July the United States imposed a 12.5% tariff on Algeria, while China removed its tariffs on Algerian goods until 2028.",
    "refs": [
     1,
     2,
     4,
-    6
+    6,
+    7
    ]
   },
   {
@@ -61,14 +62,14 @@
    "refs": [
     1,
     3,
-    7
+    10
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays steady. The World Bank forecasts 3.7% for 2026, then 3.1% for 2027 and 2028.",
    "refs": [
-    9
+    11
    ]
   },
   {
@@ -85,7 +86,7 @@
    "text": "Latest date for the presidential election",
    "refs": [
     3,
-    7
+    10
    ]
   },
   {
@@ -93,7 +94,7 @@
    "text": "Next parliamentary election",
    "refs": [
     3,
-    8
+    12
    ]
   }
  ],
@@ -110,7 +111,7 @@
   "text": "The FLN and the Democratic National Rally form the government group in parliament. The Future Front and the National Construction Movement are also named among the parties in power, but parliament counts them in its opposition group; they are shown here as supporters. Independents hold 33 seats.",
   "refs": [
    3,
-   8
+   12
   ]
  },
  "parties": [
@@ -125,9 +126,9 @@
     "Diversify the economy around small and medium firms and agriculture"
    ],
    "refs": [
-    8,
-    10,
-    11
+    12,
+    21,
+    22
    ]
   },
   {
@@ -141,9 +142,9 @@
     "Consolidate state institutions, with stability and job security first"
    ],
    "refs": [
-    8,
-    11,
-    12
+    12,
+    22,
+    23
    ]
   },
   {
@@ -158,9 +159,9 @@
    ],
    "refs": [
     3,
-    8,
-    11,
-    13
+    12,
+    22,
+    24
    ]
   },
   {
@@ -175,9 +176,9 @@
    ],
    "refs": [
     3,
-    8,
-    14,
-    15
+    12,
+    25,
+    26
    ]
   },
   {
@@ -191,9 +192,9 @@
     "Take targeted measures for vulnerable groups and youth, and shift the economy step by step through entrepreneurship and new technology"
    ],
    "refs": [
-    8,
-    11,
-    16
+    12,
+    22,
+    27
    ]
   },
   {
@@ -204,8 +205,8 @@
    "seats": 15,
    "aims": [],
    "refs": [
-    8,
-    17
+    12,
+    28
    ]
   },
   {
@@ -216,8 +217,8 @@
    "seats": 12,
    "aims": [],
    "refs": [
-    8,
-    18
+    12,
+    29
    ]
   },
   {
@@ -230,11 +231,72 @@
     "Secularism (laïcité)"
    ],
    "refs": [
-    8,
-    19
+    12,
+    30
    ]
   }
  ],
+ "armed": {
+  "text": "The army still fights militants in Algeria: on 13 March 2026 it killed seven militants in two counter-terrorism operations in Tebessa Province, and three soldiers died. In April two bombers died in a suicide attack near a police station in Blida. Al-Qaeda in the Islamic Maghreb, which grew out of the Salafist Group for Preaching and Combat, is active across North Africa and the Sahel. The Movement for the Self-Determination of Kabylie, led by Ferhat Mehenni, seeks a state of Kabylia for the Kabyle Berbers and has a government in exile.",
+  "refs": [
+   2,
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Algeria will grow from 48 million to about 60 million people by 2050 and then stop growing, with far more old people. Whether work for its jobless young adults comes from outside oil and gas, which still bring most export income, will decide how it fares.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Algeria is at the end of fast growth. A woman has 2.6 children on average now, and the UN expects 2.0 in 2050. The population rises from 48 million to 59.6 million in 2050 and peaks near 65 million around 2090. The median age rises from 29 to 35 by 2050, and the share of people over 65 from 7% to 16%, so fewer workers will support each pensioner, while many young people still look for a first job: youth unemployment was 29.4% in 2025. Nine in ten people live along the Mediterranean coast on 12% of the land, so the pressure on housing and water will be felt mostly there.",
+    "refs": [
+     1,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "AI use is still low: 13% of people aged 15 to 64 used a generative AI tool in early 2026, up from 11% a year before, against 18.8% in the world (a Microsoft estimate). The state puts its effort into infrastructure and start-ups. It has 11 data centres and opened a National Center for Digital Services, and the telecom company Algerie Telecom announced a 1.5 billion dinar fund (about 11 million dollars) for start-ups in AI, cybersecurity and robotics. Worldwide, office work is the most exposed to generative AI, and weak infrastructure and missing skills slow the change. With youth unemployment at 29.4% in 2025, whether digital start-ups can create jobs fast enough is a key question.",
+    "refs": [
+     1,
+     6,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil and gas still carry the state: from 2020 to 2024 the sector gave 13% of GDP but 83% of exports and 46% of budget revenue. Algeria holds the tenth-largest proven gas reserves in the world, but the World Bank sees a need for private-sector growth and jobs outside hydrocarbons. Non-hydrocarbon exports tripled between 2017 and 2023 and non-hydrocarbon sectors grew 4.2% in 2025. Low productivity and bureaucracy are still obstacles. The World Bank says that diversification away from carbon-intensive growth and a gradual fiscal rebalancing will be crucial.",
+    "refs": [
+     6,
+     7,
+     18
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Most of Algeria is the Sahara, and heat and water shortages that are already severe are expected to get worse. Rain is expected to become less frequent but heavier. Wildfires in the north worsened in the heat of July 2023, and in August 2026 heatwave wildfires killed 12 people. The 1,600 km of Mediterranean coast, home to most people, faces erosion and rising seas. Only about 3% of electricity came from renewables in 2023, and fossil fuels are heavily subsidised. The state targets 15 gigawatts of solar power by 2035 and planned to commission nine solar plants of 1.48 GW in total by August 2026, set against about 27 GW of electricity capacity today.",
+    "refs": [
+     2,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Algeria's security looks south. On 25 October 2026 parliament authorised sending forces to Niger to protect the assets of the state oil company Sonatrach, while the war in the Sahel goes on, with jihadists of JNIM and Tuareg rebels fighting Mali's army. Whether troops go is for the president to decide. Algeria also hosts between 90,000 and 165,000 Sahrawi refugees from Western Sahara in camps in the west of the country.",
+    "refs": [
+     1,
+     2,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Algeria",
@@ -267,9 +329,30 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Algeria: overview",
+   "url": "https://www.worldbank.org/en/country/algeria/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Al-Qaeda in the Islamic Maghreb",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388584555",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "2029 Algerian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1308173217",
    "date": "2025-08-27"
+  },
+  {
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
+   "date": "2026-12-22"
   },
   {
    "title": "People's National Assembly",
@@ -277,9 +360,45 @@
    "date": "2026-12-22"
   },
   {
-   "title": "World Bank: World Development Indicators and Global Economic Prospects",
-   "url": "https://data.worldbank.org/",
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389455086",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Algeria",
+   "url": "https://oecd.ai/en/dashboards/national/algeria",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate change in Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386299550",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Energy in Algeria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392692122",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "War in the Sahel",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391352327",
+   "date": "2026-12-13"
   },
   {
    "title": "National Liberation Front (Algeria)",

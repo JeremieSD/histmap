@@ -3,13 +3,14 @@ import { expect, test } from '@playwright/test';
 
 test('the tabs go from the map to the countries and back to the same view', async ({ page }) => {
   await page.goto('/#lat=48&lon=11&z=4');
-  await page.waitForFunction(() => sessionStorage.getItem('histmap:view') !== null || !!document.querySelector('canvas'));
+  // The map saves its view itself, when it is ready and after each move.
+  const saved = () => page.evaluate(() => sessionStorage.getItem('histmap:view'));
+  await expect.poll(saved, { timeout: 30_000 }).toMatch(/lat=48\.0+&lon=11\.0+&z=4\.0+/);
   await page.keyboard.press('Tab');
   await expect(page.locator('#top .tabs [aria-current]')).toHaveText('Map');
-  await page.evaluate(() => sessionStorage.setItem('histmap:view', '#globe=earth&lat=48.0000&lon=11.0000&z=4.00'));
   await page.getByRole('link', { name: 'Countries' }).click();
   await expect(page.locator('h1')).toHaveText('Countries today');
-  await expect(page.locator('#tab-map')).toHaveAttribute('href', './#globe=earth&lat=48.0000&lon=11.0000&z=4.00');
+  await expect(page.locator('#tab-map')).toHaveAttribute('href', `./${await saved()}`);
 });
 
 test('a country opens from the list, with its parts, and the link is the country', async ({ page }) => {
@@ -21,7 +22,7 @@ test('a country opens from the list, with its parts, and the link is the country
   await expect(page).toHaveTitle('France – histmap');
   await expect(page.locator('main h1')).toContainText('France');
   await expect(page.locator('main h1')).toBeFocused();
-  for (const name of ['The situation now', 'What comes next', 'Parties and what they want', 'Sources']) {
+  for (const name of ['The situation now', 'Armed groups', 'What comes next', 'The long term', 'Parties and what they want', 'Sources']) {
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible();
   }
   await expect(page.locator('#list [aria-current]')).toHaveText('France');
@@ -29,6 +30,14 @@ test('a country opens from the list, with its parts, and the link is the country
   await page.locator('a[data-source]').first().click();
   await expect(page.locator('#source-1')).toBeFocused();
   await expect(page).toHaveURL(/#france$/);
+  // The names of the parts go to the parts; a pointer on a line shows the value of a year.
+  await page.getByRole('navigation', { name: 'Parts of this page' }).getByRole('link', { name: 'The long term' }).click();
+  await expect(page.locator('#long-term')).toBeFocused();
+  await expect(page).toHaveURL(/#france$/);
+  const chart = page.getByRole('img', { name: /^Children per woman/ });
+  const box = await chart.boundingBox();
+  await page.mouse.move(box.x + box.width - 2, box.y + box.height / 2);
+  await expect(page.locator('figure', { has: chart }).locator('.reading')).toHaveText(/^2100: \d\.\d \(projection\)$/);
   await expect(page.getByRole('link', { name: 'Show on the map' })).toHaveAttribute('href', /^\.\/#globe=earth&lat=[\d.]+&lon=/);
   await page.goBack();
   await expect(page.locator('h1')).toHaveText('Countries today');

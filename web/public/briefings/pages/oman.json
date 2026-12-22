@@ -52,7 +52,7 @@
    "text": "An election to the advisory Consultative Assembly takes place by October 2027. Parties are banned, so all candidates will run as independents.",
    "refs": [
     4,
-    8
+    11
    ]
   },
   {
@@ -76,7 +76,7 @@
    "text": "Latest date for the next Consultative Assembly election",
    "refs": [
     4,
-    8
+    11
    ]
   }
  ],
@@ -95,10 +95,60 @@
    3,
    4,
    5,
-   9
+   18
   ]
  },
  "parties": [],
+ "armed": {
+  "text": "No armed group fights the state in Oman. Since 1 March 2026, in the Iran war, Iranian drones and missiles have hit ports and industrial zones in Duqm, Salalah, Sohar and elsewhere, and Omani waters in the Strait of Hormuz. Counts of the dead differ: one account gives 14 civilians killed and 35 injured, while the Uppsala Conflict Data Program counted two deaths in the first three quarters of 2026. Oman, which hosted indirect US-Iran talks in February, takes part in defence only. Crime is low.",
+  "refs": [
+   2,
+   8,
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Oman's population is expected to grow by more than a third by 2050 and to keep growing to 2100, with an economy that still needs to move off oil. Whether Vision 2040 creates work for young Omanis decides how much the country depends on foreign workers and oil money.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Oman has 5.7 million people now, and the UN expects 7.8 million in 2050 and 12.1 million in 2100, with no peak in sight. Fertility is 2.4 children per woman and is expected to fall to 1.9 by 2050, so growth rests on the young age structure and on migration. The median age is 30 and only 3% are 65 or older, a share that is expected to reach 7% in 2050 and 16% in 2100, so pensions are not a pressure soon. The pressure is jobs: many young Omanis will look for work in a state that already employs most working Omanis, and migrants, 43.7% of residents at the 2014 census and mostly men from India, Bangladesh and Pakistan, fill much of the private sector.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Oman already uses generative AI more than the world average: 27% of people aged 15 to 64 used a tool in early 2026, up from 23% a year before, against 18.8% worldwide. The ILO reports that office work is the most exposed kind of work, and in high-income countries 34% of workers are in jobs that AI can change. Most employed Omanis work in the public sector, so clerical posts in government offices are where the first changes are likely. The state has put education first since 1970 to build a national workforce, and these skills decide who gains from AI.",
+    "refs": [
+     1,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oman Vision 2040, announced in 2020 under Sultan Qaboos and carried on by Sultan Haitham, aims to diversify the economy, society and culture in the years 2021 to 2040. Oil still gives about half of output and 64% of exports, and 45% of state income. The state has long tried to diversify through privatisation and \"Omanisation\" (more jobs for Omanis). Whether the plan works depends on whether firms outside the oil and public sectors create jobs for the growing number of young Omanis.",
+    "refs": [
+     1,
+     6,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Oman has one of the hottest climates in the world, with peaks of about 54 degrees in the hot season from May to September. Muscat gets about 100 mm of rain a year and some coastal places none, while the Dhofar region gets monsoon rains. Energy use almost doubled between 2010 and 2020, and the UN sustainability index rates the emissions per person from energy and fossil exports as very high. On the supply side, a 588 MW solar plant opened in 2024, the largest in the country.",
+    "refs": [
+     1,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Oman",
@@ -136,9 +186,55 @@
    "date": "2026-12-22"
   },
   {
+   "title": "2026 Iranian strikes on Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387968593",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Crime in Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1344094265",
+   "date": "2026-03-18"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391200340",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Oman Vision 2040",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391520999",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Energy in Oman",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1357160773",
+   "date": "2026-06-01"
   },
   {
    "title": "2023 Omani general election",

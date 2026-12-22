@@ -28,13 +28,14 @@
   },
   {
    "title": "Economy",
-   "text": "China is the second largest economy by nominal output and the largest by purchasing power. It makes about 28% of global manufacturing, and it is shifting towards electric vehicles, renewable energy and IT equipment. The OECD expects growth of 4.6% in 2026. Consumer prices rose only 0.1% in 2025. In July the United States put a 12.5% tariff on Chinese goods, and in the same month China halted helium exports. In December China extended visa-free entry to 49 countries until the end of 2028.",
+   "text": "China is the second largest economy by nominal output and the largest by purchasing power. It makes about 28% of global manufacturing, and it is shifting towards electric vehicles, renewable energy and IT equipment. The OECD expects growth of 4.6% in 2026 and the World Bank 4.5%, as weak domestic demand and a property downturn hold it back. Consumer prices rose only 0.1% in 2025. In July the United States put a 12.5% tariff on Chinese goods, and in the same month China halted helium exports. In December China extended visa-free entry to 49 countries until the end of 2028.",
    "refs": [
     1,
     2,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -58,13 +59,13 @@
    "text": "The party keeps full control. The National People's Congress is next elected in late 2027 or early 2028, and in March 2028 it elects the president and other top officials, whom the party leadership chooses.",
    "refs": [
     1,
-    7,
-    8
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows slowly: the OECD forecasts 4.6% in 2026, 4.3% in 2027 and 4.1% in 2028.",
+   "text": "Growth slows gradually: the OECD forecasts 4.6% in 2026, 4.3% in 2027 and 4.1% in 2028.",
    "refs": [
     6
    ]
@@ -82,15 +83,15 @@
    "date": "2027",
    "text": "Elections of deputies to the National People's Congress, expected between late 2027 and early 2028",
    "refs": [
-    7
+    13
    ]
   },
   {
    "date": "2028-03",
    "text": "National People's Congress session that elects the president and other state posts",
    "refs": [
-    7,
-    8
+    13,
+    14
    ]
   },
   {
@@ -114,9 +115,9 @@
   "text": "The CCP is the only ruling party. Eight minor \"democratic parties\" exist. They accept the leadership of the CCP and are not in opposition. Each holds roughly 14 to 60 of the 2,977 seats in the National People's Congress, and reported counts differ a little, so only the CCP figure is given here.",
   "refs": [
    1,
-   7,
-   9,
-   10
+   13,
+   23,
+   24
   ]
  },
  "parties": [
@@ -132,10 +133,62 @@
    ],
    "refs": [
     1,
-    9
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "Two armed conflicts touch China's borders: the civil war in Myanmar, and the border conflict with India, which is tied to the one over Kashmir. The border with India, disputed since 1962, has led to occasional military clashes. Beijing sees terrorism, separatism and religious extremism as linked threats and has run strike-hard campaigns, particularly in Xinjiang and the Tibetan provinces. The Turkistan Islamic Party, a Uyghur militant group based in Afghanistan, states the goal of an Islamic state in Xinjiang. China says it is the same as the East Turkestan Islamic Movement. The UN and the US State Department have labelled several Uyghur separatist movements as terrorist groups; China is accused of applying terrorism charges inconsistently.",
+  "refs": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "China's population is expected to fall from 1.41 billion to 1.26 billion by 2050, with almost a third of people aged 65 or more. Whether its growth can be paid for by fewer workers depends on productivity, on AI and on a shift from exports and investment to consumption.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "China's population has fallen since 2022, when deaths began to outnumber births; the official count was 1.404 billion in 2025, a little below the UN estimate of 1.41 billion for 2026. The fertility rate was below 1.0 in 2025, and the UN expects 1.0 in 2026 and only 1.3 by 2100. It projects 1.26 billion people in 2050 and 633 million in 2100; researchers from Victoria University and the Shanghai Academy of Social Sciences forecast 525 million. The median age rises from 41 to 52 by 2050, when 31% of people will be aged 65 or more and the working-age share will fall from 70% to 59%. Women often retire at 50 and men at 60, among the lowest ages of any major economy, and the state is urged to raise them. Fewer workers will support many more old people.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "China is a leader in AI alongside the United States, and the state plan of 2017 aims for world leadership in AI theory and technology by 2030, with an industry worth 1 trillion yuan. In early 2026, 16% of people aged 15 to 64 used a generative AI tool, close to the world level of 18.8% in mid-2026. The state sets the frame: it has had rules for generative AI since August 2023, and in April 2026 it ordered Meta to undo its 2 billion dollar purchase of the AI start-up Manus. US export controls on advanced chips since 2022 limit its access to them. Some analysts see AI as a way to offset the costs of an ageing workforce, but say low- and middle-income workers may lose most, and that AI industry is concentrated on the coast.",
+    "refs": [
+     1,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank says that growth based on investment and export manufacturing has largely reached its limits, and that an ageing, shrinking workforce slows growth, so China needs productivity gains and a shift to services, consumption and low-carbon industry. It expects 4.5% growth in 2026, with a property downturn and weak domestic demand. Debt is a constraint: total non-financial debt is about 312% of GDP, and household debt is over 60%.",
+    "refs": [
+     4,
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "China emits about a third of the world's carbon dioxide, and the state aims to peak emissions before 2030 and be carbon neutral by 2060; emissions may already have peaked in 2024. It added over 430 GW of renewable capacity in 2025 and makes 63% of the world's solar panels, but fossil fuels still give most of its power. The coast is exposed: Chinese research estimates that a one-metre rise in sea level would flood 92,000 square kilometres and displace 67 million people, and sinking land in the south-east makes it worse. 2025 was the hottest year on record, and in 2022 a heat wave lasted over nine weeks.",
+    "refs": [
+     7,
+     21,
+     22
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "China",
@@ -168,6 +221,37 @@
    "date": "2026-12-22"
   },
   {
+   "title": "China: overview",
+   "url": "https://www.worldbank.org/en/country/china/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Sino-Indian border dispute",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390031303",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Turkistan Islamic Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392702129",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Terrorism in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390298068",
+   "date": "2026-12-08"
+  },
+  {
    "title": "National People's Congress",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389778334",
    "date": "2026-12-05"
@@ -176,6 +260,46 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392724401",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Aging of China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384628871",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Artificial intelligence industry in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392432599",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391370023",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Renewable energy in China",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391645327",
+   "date": "2026-12-15"
   },
   {
    "title": "Chinese Communist Party",

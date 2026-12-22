@@ -33,9 +33,10 @@
   },
   {
    "title": "Security",
-   "text": "The war with Israel killed more than 3,000 people by 18 May. The US has mediated ceasefire deals since June, and Hezbollah rejected the June framework deal, which asks it to leave southern Lebanon. Israel said its forces will stay in Lebanon, but it has handed some of its buffer zone to Lebanese control, and the army has deployed there. Lebanon and Israel have agreed on a shortlist of states that could send forces to check Hezbollah’s disarmament. The UN Security Council confirmed that the UNIFIL peacekeeping mandate ends on 31 December, with withdrawal through 2027.",
+   "text": "The war with Israel has killed more than 4,000 people since March, and over a million people have fled. The US has mediated ceasefire deals since June, and Hezbollah rejected the June framework deal, which asks it to leave southern Lebanon. Israel said its forces will stay in Lebanon, but it has handed some of its buffer zone to Lebanese control, and the army has deployed there. Lebanon and Israel have agreed on a shortlist of states that could send forces to check Hezbollah's disarmament. The UN Security Council confirmed that the UNIFIL peacekeeping mandate ends on 31 December, with withdrawal through 2027.",
    "refs": [
-    1
+    1,
+    4
    ]
   },
   {
@@ -43,9 +44,9 @@
    "text": "Lebanon has been in a banking and debt crisis since 2019. The economy shrank by more than half between 2019 and 2021, and the UN says three of four people are poor. Inflation was 14.6% in 2025, and the economy grew by 4.2%. Saudi Arabia lifted its ban on Lebanese imports in June. Qatar offered in October to pay for repairs to the power sector and for rebuilding in the south.",
    "refs": [
     1,
-    4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -69,7 +70,7 @@
    "text": "The parliamentary election takes place in May 2028 and not before, because parliament voted a two-year extension in March 2026.",
    "refs": [
     2,
-    7
+    14
    ]
   },
   {
@@ -102,14 +103,14 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     2,
-    7
+    14
    ]
   },
   {
    "date": "2031-01",
    "text": "Presidential election by parliament",
    "refs": [
-    7
+    14
    ]
   }
  ],
@@ -123,10 +124,10 @@
   "seats": 128
  },
  "partiesNote": {
-  "text": "Seats are split equally between Christians and Muslims, and top offices are shared by religion: a Maronite Christian president, a Sunni prime minister and a Shia speaker. Most MPs sit in loose blocs and many are independents. The blocs are grouped as government, supporters and opposition, and the seats below are bloc counts.",
+  "text": "Seats are split equally between Christians and Muslims, and top offices are shared by religion: a Maronite Christian president, a Sunni prime minister and a Shia speaker. Most MPs sit in loose blocs and many are independents. The blocs are grouped as government, supporters and opposition, and the seats below are bloc counts, which include allies.",
   "refs": [
-   4,
-   8
+   5,
+   23
   ]
  },
  "parties": [
@@ -136,10 +137,17 @@
    "role": "government",
    "position": "Christian democratic, right-wing nationalist",
    "seats": 19,
-   "aims": [],
+   "aims": [
+    "Put all weapons in the hands of the state alone and dissolve every illegal armed and security group",
+    "Secure a lasting end to hostilities and the real exit of Israeli forces, then finish land and sea border marking",
+    "Launch an urgent reconstruction programme and an economic revival",
+    "Let expatriates vote for all 128 seats by cancelling Article 112, which limits them to six"
+   ],
    "refs": [
-    8,
-    9
+    23,
+    24,
+    25,
+    26
    ]
   },
   {
@@ -164,10 +172,14 @@
    "role": "government",
    "position": "Shia, Lebanese nationalist",
    "seats": 15,
-   "aims": [],
+   "aims": [
+    "Make any step on Hezbollah's weapons depend on Israel withdrawing first",
+    "Reach Israeli withdrawal through US pressure and an American-Iranian understanding, not talks under fire without national consensus"
+   ],
    "refs": [
-    8,
-    10
+    12,
+    13,
+    23
    ]
   },
   {
@@ -178,8 +190,8 @@
    "seats": 8,
    "aims": [],
    "refs": [
-    8,
-    11
+    23,
+    27
    ]
   },
   {
@@ -190,8 +202,8 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    8,
-    12
+    23,
+    28
    ]
   },
   {
@@ -202,8 +214,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    8,
-    13
+    23,
+    29
    ]
   },
   {
@@ -214,7 +226,7 @@
    "seats": 8,
    "aims": [],
    "refs": [
-    8
+    23
    ]
   },
   {
@@ -225,7 +237,7 @@
    "seats": 6,
    "aims": [],
    "refs": [
-    8
+    23
    ]
   },
   {
@@ -236,7 +248,7 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    8
+    23
    ]
   },
   {
@@ -247,7 +259,7 @@
    "seats": 4,
    "aims": [],
    "refs": [
-    8
+    23
    ]
   },
   {
@@ -256,13 +268,121 @@
    "role": "opposition",
    "position": "Christian democratic, Lebanese nationalist",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Put all weapons fully in the hands of the state and adopt a national defence strategy (2026)",
+    "Adopt wide administrative decentralisation and a trust fund (2025)",
+    "Return looted money to depositors and fight corruption (2025)",
+    "Send Syrian displaced people home at once and refuse the settlement of Palestinians (2025)"
+   ],
    "refs": [
-    8,
-    14
+    23,
+    30,
+    31,
+    32
    ]
   }
  ],
+ "armed": {
+  "text": "Hezbollah, a Shia party with an armed wing, fought Israel in a war that began on 2 March 2026 after the US and Israel attacked Iran, its main backer. Israel invaded the south and holds parts of it. More than 4,000 people died in Israeli strikes and over a million fled. A ceasefire agreed on 16 April has been extended several times, but Israeli airstrikes go on. The government has banned Hezbollah's military activity since March. Hamas, Palestinian Islamic Jihad, the PFLP and the Islamic Group of Lebanon are on Hezbollah's side. The Uppsala Conflict Data Program counted 4,621 deaths in the first three quarters of 2026, against 347 in 2025.",
+  "refs": [
+   3,
+   4,
+   8
+  ],
+  "groups": [
+   {
+    "name": "Hezbollah",
+    "short": "Hezbollah",
+    "stance": "truce",
+    "kind": "Shia Islamist party with an armed wing",
+    "area": "South Lebanon, parts of the north-east and the Dahieh suburb of Beirut",
+    "strength": null,
+    "aims": [
+     "A full truce and a full Israeli withdrawal from Lebanon",
+     "Fight US and Israeli imperialism (its 1985 manifesto); it rejects the existence of Israel and has dropped the aim of an Islamic republic in Lebanon",
+     "It has said it would discuss its weapons only after Israel withdraws and stops its strikes"
+    ],
+    "now": "Fought Israel in 2026 and rejected a US-backed framework in June that asks it to leave the south. The government has banned its military activity since March. Since December 2024 Syria has cracked down on Hezbollah-linked smugglers, and the Lebanese army has raided holdouts in the north.",
+    "refs": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "name": "Amal Movement",
+    "short": "Amal",
+    "stance": "other",
+    "kind": "Shia party with a militia",
+    "area": "Mainly the Shia community of Lebanon",
+    "strength": null,
+    "aims": [
+     "Israeli withdrawal before any step on Hezbollah's weapons"
+    ],
+    "now": "Hezbollah's ally, led since 1980 by the parliament speaker Nabih Berri. It is on Hezbollah's side in the 2026 war. Its ministers rejected the March ban on Hezbollah's armed activity because it did not depend on Israel withdrawing first. What its fighters did is not clear.",
+    "refs": [
+     4,
+     12,
+     13
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Lebanon will probably have fewer people after about 2080 and many more old people. A new war, empty state finances and a long-running power shortage mean that the numbers matter less than whether the country can rebuild at all.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Lebanon to grow from 5.9 million people now to 7.0 million in 2050, peak at about 7.5 million around 2080 and fall to 7.2 million by 2100. The fertility rate is 2.2 now and is expected to fall to 1.9 in 2050 and 1.7 in 2100. The median age rises from 29 to 36 by 2050 and 47 by 2100, and people aged 65 or more go from 11% to 29%. The UN count includes refugees: Lebanese nationals number about 4.7 million. These numbers predate the war of 2026, which displaced over a million people. Any projection is also shaky because Lebanon has had no census since 1932: the balance between sects is too sensitive. Over four million people of Lebanese origin live abroad, and they have no automatic right of return.",
+    "refs": [
+     4,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Lebanon uses generative AI more than most countries: 27% of people aged 15 to 64 used a tool in early 2026, against 18.8% worldwide. In the ILO's count 28% of workers held jobs that AI can change (2019), and 2% held jobs where most tasks can be automated. The power network is the weak base: supply falls short of demand, and the solar capacity that fills part of the gap, 1,300 MW at the end of 2023, was built by citizens and companies. Whether firms can invest in new tools also depends on a banking sector that has been insolvent since 2019.",
+    "refs": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Since 2019 Lebanon has been in the worst financial collapse in its history: the pound lost 98% of its value and the banking sector became insolvent. The World Bank put the cost of the 2023 to 2024 conflict at $14 billion and the needs of reconstruction at $11 billion. Reforms and growth picked up in the second half of 2025, but the World Bank expects the 2026 war to stop tourism, which drives growth, and to put the 2026 budget under strain. The long-term question is whether reconstruction money arrives, which the World Bank ties to reforms and political stability.",
+    "refs": [
+     20
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "More than 95% of the energy Lebanon used in 2017 came from oil, almost all imported, and shortages are frequent because the network was damaged in the civil war. The oil price therefore hits the current account and prices at once, as the World Bank notes for 2026. Solar power is the part that moved fast: capacity grew from 78 MW in 2019 to 1,300 MW at the end of 2023, helped by a net metering rule. At COP22 in 2016 Lebanon joined 47 other countries in a pledge to take all its energy from renewable sources by 2050. Forests cover only 13.4% of the land (2012) and burn in the long dry summer.",
+    "refs": [
+     5,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "What Lebanon looks like in 2050 depends first on whether the state gets the only say over weapons. Hezbollah has said it would talk about its arms only after Israel leaves, Israel said in June that its forces would stay, and the UN peacekeeping force UNIFIL, in the south since 1978, ends its mandate at the end of 2026. Parliament has extended its own term to 2028. The offices of president, prime minister and speaker are shared by religion, and with no census since 1932 the balance cannot be checked against a count.",
+    "refs": [
+     1,
+     4,
+     16,
+     22
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Lebanon",
@@ -280,6 +400,11 @@
    "date": "2026-12-21"
   },
   {
+   "title": "2026 Lebanon war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392565513",
+   "date": "2026-12-20"
+  },
+  {
    "title": "Lebanon",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392275233",
    "date": "2026-12-18"
@@ -295,9 +420,82 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "List of rebel groups that control territory",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Hezbollah–Syria clashes (2024–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392153119",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Hezbollah",
+   "url": "https://en.wikipedia.org/wiki/Hezbollah",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Amal Movement",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391466744",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Can Amal Help Lebanon Find a Way Out of War?",
+   "url": "https://newlinesmag.com/argument/can-amal-help-lebanon-find-a-way-out-of-war/",
+   "date": "2026-10-27",
+   "publisher": "New Lines Magazine"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391203897",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Energy in Lebanon",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382270744",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Lebanon: overview",
+   "url": "https://www.worldbank.org/en/country/lebanon/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Middle East and North Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Israeli–Lebanese conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391017255",
+   "date": "2026-12-11"
   },
   {
    "title": "Parliament of Lebanon",
@@ -310,9 +508,16 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Amal Movement",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391466744",
-   "date": "2026-12-14"
+   "title": "Geagea: limiting arms to the state and dissolving illegal armed groups is the test of the authorities (LF election machine launch)",
+   "url": "https://www.annahar.com/lebanon/politics/254232/جعجع-حصر-السلاح-وحل-التنظيمات-العسكرية-اختبار-لجدية-السلطة",
+   "date": null,
+   "publisher": "Annahar"
+  },
+  {
+   "title": "The Lebanese Forces prepare to bring expatriate voters home",
+   "url": "https://www.annahar.com/Lebanon/250424/الاغتراب-يعود-إلى-صناديق-الداخل-القوات-تستعد-لاستقدام-الناخبين",
+   "date": null,
+   "publisher": "Annahar"
   },
   {
    "title": "Progressive Socialist Party",
@@ -333,6 +538,18 @@
    "title": "Free Patriotic Movement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388981127",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Free Patriotic Movement leader Bassil on the pillars of the party programme",
+   "url": "https://www.annahar.com/lebanon/249933/باسيل-من-اهم-ركائز-برنامجنا-حصر-حماية-شعب-وارض-وحدود-لبنان-بجيشه-الوطني",
+   "date": "2025-10-11",
+   "publisher": "Annahar"
+  },
+  {
+   "title": "Bassil launches the \"Protecting Lebanon\" meeting",
+   "url": "https://www.almodon.com/politics/2026/07/30/%D8%A8%D8%A7%D8%B3%D9%8A%D9%84-%D9%81%D9%8A-%D9%84%D9%82%D8%A7%D8%A1-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%84%D9%8A%D8%B3-%D9%88%D8%B1%D9%82%D8%A9-%D9%85%D8%B3%D8%A7%D9%88%D9%85%D8%A9-%D8%A3%D9%88-%D9%85%D8%B3%D8%A7%D8%AD%D8%A9-%D9%84%D9%84%D8%AA%D9%84%D8%B2%D9%8A%D9%85",
+   "date": "2026-07-30",
+   "publisher": "Al-Modon"
   }
  ]
 }

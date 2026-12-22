@@ -81,8 +81,8 @@
   "text": "Political parties play no role in government. All members of the Legislative Council are appointed by the Sultan: 14 serve as ministers and 20 are non-partisan. Since 2008 the National Development Party has been the only legally registered party.",
   "refs": [
    4,
-   8,
-   9
+   15,
+   16
   ]
  },
  "parties": [
@@ -94,10 +94,48 @@
    "seats": null,
    "aims": [],
    "refs": [
-    8
+    15
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Brunei.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Brunei will be a smaller, older country: its population peaks near 2055 at about 521,000, and one person in five will be aged 65 or more by 2050. Its income depends on oil and gas, so the world's move away from fossil fuels matters more than any local change.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Brunei has about 470,000 people, and the UN expects the number to peak at 521,000 in 2055 and fall to 465,000 by 2100. The fertility rate of 1.7 children per woman is already below the 2.1 that keeps a population stable, and the UN expects 1.6 to the end of the century. The median age rises from 33 to 41 by 2050, and the share of people aged 65 or more from 8% to 19%, while the working-age share falls from 72% to 65%. A state that pays for free health care and education with oil and gas will have fewer workers for more older people. The country has a large group of foreign residents, which can also change these numbers.",
+    "refs": [
+     1,
+     9
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "The ILO counts 33% of workers in occupations that AI can change, above the world's 25%, and 11% in jobs where most tasks can be automated; a change of tasks is more likely than a loss of jobs, and office work is the most exposed. The Authority for Info-communications Technology Industry has published a principles-based guide on AI governance and ethics, with seven principles, for organisations that build or use AI; it is a guide, not a law. With a shrinking workforce, tools that raise output per worker may help a state that must keep its services going with fewer workers.",
+    "refs": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Brunei is low and small, so sea level rise is a serious problem, the average temperature rises by 0.25 degrees each decade, and El Niño years bring forest fires and haze. The country also depends on the fuels that cause the problem: they are an important export, and it would lose more than two thirds of its GDP growth if the world switched away from crude oil. Its emissions per person are about 16 tonnes, against 4 in Malaysia. Only 0.05% of its power came from renewable sources; the official aims for 2035 are 10% to 30% of generation. Protected forest covers 44% of the land.",
+    "refs": [
+     13,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Brunei",
@@ -133,6 +171,42 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Brunei",
+   "url": "https://oecd.ai/en/dashboards/national/brunei-darussalam",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate change in Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386298748",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Renewable energy in Brunei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388278162",
+   "date": "2026-11-27"
   },
   {
    "title": "National Development Party (Brunei)",

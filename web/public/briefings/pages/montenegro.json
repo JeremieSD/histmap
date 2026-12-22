@@ -57,7 +57,7 @@
    "refs": [
     2,
     3,
-    9
+    10
    ]
   },
   {
@@ -72,7 +72,7 @@
    "text": "Who leads the next government is undecided. It depends on the 2027 vote and on coalition talks. Every government since 2006 has needed at least three parties, and in 2023 the largest party won only 24 of 81 seats.",
    "refs": [
     1,
-    10
+    11
    ]
   }
  ],
@@ -83,14 +83,14 @@
    "refs": [
     2,
     3,
-    9
+    10
    ]
   },
   {
    "date": "2028-04",
    "text": "Latest date for the presidential election",
    "refs": [
-    9
+    10
    ]
   }
  ],
@@ -104,10 +104,10 @@
   "seats": 81
  },
  "partiesNote": {
-  "text": "Seats are those that each party holds now, not the 2023 list results: For the Future of Montenegro is a coalition whose members sit on both sides. New Serb Democracy is in government with 9 seats, and the Democratic People's Party is in opposition with 3. Four more votes for the government come from smaller groups and independents.",
+  "text": "Seats are those that each party holds now, not the results of the 2023 election: For the Future of Montenegro is a coalition whose members sit on both sides. New Serb Democracy is in government with 9 seats, and the Democratic People's Party is in opposition with 3. Four more votes for the government come from smaller groups and independents.",
   "refs": [
    2,
-   11
+   16
   ]
  },
  "parties": [
@@ -124,7 +124,7 @@
    ],
    "refs": [
     2,
-    12
+    17
    ]
   },
   {
@@ -141,7 +141,7 @@
    ],
    "refs": [
     2,
-    13
+    18
    ]
   },
   {
@@ -153,7 +153,7 @@
    "aims": [],
    "refs": [
     2,
-    14
+    19
    ]
   },
   {
@@ -170,8 +170,8 @@
    ],
    "refs": [
     2,
-    15,
-    16
+    20,
+    21
    ]
   },
   {
@@ -185,7 +185,7 @@
    ],
    "refs": [
     2,
-    17
+    22
    ]
   },
   {
@@ -197,7 +197,7 @@
    "aims": [],
    "refs": [
     2,
-    18
+    23
    ]
   },
   {
@@ -225,7 +225,7 @@
    "aims": [],
    "refs": [
     2,
-    19
+    24
    ]
   },
   {
@@ -241,7 +241,7 @@
    ],
    "refs": [
     2,
-    20
+    25
    ]
   },
   {
@@ -253,10 +253,54 @@
    "aims": [],
    "refs": [
     2,
-    21
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "There is no armed conflict on the territory of Montenegro.",
+  "refs": [
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Montenegro to lose about a sixth of its people by 2050, while EU accession, targeted for 2028, would shape its economy. A small, euro-using, tourism-heavy economy has few tools to meet shocks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Montenegro had 3.53 children per woman in 1960; now the rate is 1.8, below the 2.1 that keeps a population stable, and the UN expects 1.7 in 2050. The UN projects a fall from 626,000 people now to 533,000 in 2050 and 326,000 in 2100, and the census of 2023 counted 623,633. People aged 65 or more rise from 19% to 27% of the population by 2050, and the working-age share falls from 64% to 59%. The country has no ethnic majority: Montenegrins are 41.1% of the population and Serbs 32.9%. A smaller and older population means fewer workers and taxpayers.",
+    "refs": [
+     1,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "There is no national AI figure for Montenegro. The World Bank counts 4.5% of jobs in low- and middle-income countries, a group that includes Montenegro, as at risk of automation by generative AI, and 16.2% as jobs where AI can raise productivity. The economy is built on tourism and other services, so exposure will depend on how much of that work is routine office work. The same report warns that without reliable infrastructure, data and skills, AI can widen the gaps between countries.",
+    "refs": [
+     13,
+     14
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank describes Montenegro as small, open and service-based, with the euro and no monetary policy of its own, so public finances are the only tool against shocks. Large debt repayments fall due in 2027. The Europe Now reform of 2022 and 2024 raised net wages and pensions and cut labour taxes, which also reduced revenue from social contributions. Growth is expected to average about 3% in 2026 to 2028. All 33 negotiating chapters for EU membership are open, 18 are provisionally closed, and membership is targeted for 2028 if reforms continue.",
+    "refs": [
+     14
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Montenegro's CO2 emissions from coal grew 13% between 1990 and 2019, while those of most other European countries fell. The World Bank's country strategy stresses a green transition with renewable energy, energy efficiency, forestry and water management, and studies how workers can cope with extreme weather. A plan of 2023 would add an LNG terminal at the Port of Bar for gas imports.",
+    "refs": [
+     1,
+     14,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Montenegro",
@@ -299,6 +343,11 @@
    "date": "2026-08-27"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -307,6 +356,28 @@
    "title": "2023 Montenegrin parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392505927",
    "date": "2026-12-20"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Montenegro: overview",
+   "url": "https://www.worldbank.org/en/country/montenegro/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Europe",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380736481",
+   "date": "2026-10-17"
   },
   {
    "title": "For the Future of Montenegro",

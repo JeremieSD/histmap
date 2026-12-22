@@ -28,12 +28,13 @@
   },
   {
    "title": "Economy",
-   "text": "The OECD expects growth of 3.1% in 2026 after 3.5% in 2025. Inflation rose from 2.21% in February 2026 to 3.91% in May, driven by transport and fuel costs, and is projected at 3.8% for the year. Unemployment fell to 4.7% in mid-2026. In 2025 about 25.7% of Peruvians lived in poverty. The economy depends on commodity exports, which makes it vulnerable to price swings. The United States put a 12.5% tariff on Peru in July.",
+   "text": "The OECD expects growth of 3.1% in 2026 after 3.5% in 2025. Inflation rose from 2.21% in February 2026 to 3.91% in May, driven by transport and fuel costs, and the World Bank projects 4% for the year, above the central bank's range of 1% to 3%. Unemployment fell to 4.7% in mid-2026. By the national poverty line, 25.7% of Peruvians lived in poverty in 2025; the World Bank's higher figures use a line of US$8.30 a day. The economy depends on commodity exports, which makes it vulnerable to price swings. The United States put a 12.5% tariff on Peru in July.",
    "refs": [
     1,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -57,7 +58,7 @@
    "text": "The next general election is due in April 2031, because the president serves five years and cannot be re-elected right away.",
    "refs": [
     4,
-    7
+    15
    ]
   },
   {
@@ -73,7 +74,7 @@
    "refs": [
     2,
     4,
-    8
+    16
    ]
   }
  ],
@@ -82,7 +83,7 @@
    "date": "2031-04-13",
    "text": "Latest date for the next presidential and congressional elections",
    "refs": [
-    7
+    15
    ]
   }
  ],
@@ -98,7 +99,7 @@
  "partiesNote": {
   "text": "Parties in Peru are weak and tied to leaders. The political scientist Lucía Dammert calls them \"agglomerations of individual and group interests more than solid and representative parties\".",
   "refs": [
-   8
+   16
   ]
  },
  "parties": [
@@ -115,8 +116,8 @@
    ],
    "refs": [
     2,
-    9,
-    10
+    25,
+    26
    ]
   },
   {
@@ -131,8 +132,8 @@
    ],
    "refs": [
     2,
-    11,
-    12
+    27,
+    28
    ]
   },
   {
@@ -148,7 +149,7 @@
    ],
    "refs": [
     2,
-    13
+    29
    ]
   },
   {
@@ -163,7 +164,7 @@
    ],
    "refs": [
     2,
-    14
+    30
    ]
   },
   {
@@ -179,9 +180,9 @@
    ],
    "refs": [
     2,
-    15,
-    16,
-    17
+    31,
+    32,
+    33
    ]
   },
   {
@@ -195,10 +196,114 @@
    ],
    "refs": [
     2,
-    18
+    34
    ]
   }
  ],
+ "armed": {
+  "text": "A low-level conflict with the remnants of the Maoist Shining Path, whose war from 1980 killed 50,000 to 70,000 people, goes on in the VRAEM, a coca-growing zone. One count gives 47 deaths in 2025 and 44 in 2026. A separate security crisis, driven by organised crime, has grown since 2021: reports of extortion rose by almost 380% from 2021 to 2024, and homicides have doubled since before the pandemic. Gangs such as Tren de Aragua and Los Tiguerones, Comando Vermelho and illegal miners take part in this security crisis.",
+  "refs": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Militarized Communist Party of Peru",
+    "short": "MPCP",
+    "stance": "fights",
+    "kind": "Maoist guerrillas, successor to the Shining Path",
+    "area": "The VRAEM zone",
+    "strength": "About 300 members (2022)",
+    "aims": [
+     "Control of the drug trade in the VRAEM, taxing other traffickers",
+     "Says it seeks an agreement with the government through dialogue"
+    ],
+    "now": "Considered a terrorist organisation by the Peruvian government, and involved in coca production in its area. It has been led since its final split from the Shining Path by a man known as Comrade José. Tren de Aragua is among its rivals.",
+    "refs": [
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "name": "Tren de Aragua",
+    "short": null,
+    "stance": "other",
+    "kind": "Venezuelan crime syndicate",
+    "area": "Peru; also Venezuela, Colombia, Chile, Ecuador and other countries",
+    "strength": null,
+    "aims": [],
+    "now": "Has expanded its operations in Peru while extortion and violence rose between 2021 and 2025. The United States designated it a terrorist organisation in February 2025. Its leader, Niño Guerrero, died in June 2026.",
+    "refs": [
+     10,
+     12
+    ]
+   },
+   {
+    "name": "Plurinational Association of Tawantinsuyo Reservists",
+    "short": "ASPRET",
+    "stance": "allied",
+    "kind": "Ethnonationalist paramilitary group of veterans",
+    "area": "The VRAEM zone, with riots in Oxapampa and Puerto Bermúdez",
+    "strength": null,
+    "aims": [],
+    "now": "Led by a former soldier, Eddy Villarroel Medina, known as Comandante Sacha. Its primary objective is political power and the overthrow of the state. Counts of the conflict listed it as an opponent of the state from 2011 to 2023 and as an ally since. It denies links to Hezbollah.",
+    "refs": [
+     9,
+     14
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Peru will keep growing for four decades, to about 41.7 million people in 2066, while the Andes lose the glaciers that feed its dry coast, where half of the people live. Whether the state can turn stable finances into more formal jobs and better institutions decides the rest.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Peru has 1.9 children, just under the replacement level, and the UN expects 1.7 in 2050. The population is still growing, from 34.9 million now to 40.6 million in 2050 and a peak of 41.7 million in 2066. After that it falls to 38.2 million in 2100. The median age rises from 31 to 39 by 2050, and the share of people over 65 from 10% to 18%. The share of people of working age slips from 67% to 65% by 2050, so the number of workers grows only because the whole population does; the World Bank says the challenge is to give them more formal, quality jobs.",
+    "refs": [
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 16% of people aged 15 to 64 used a generative AI tool in early 2026, a little under the world figure of 18.8% by mid-2026. In 2025, 16% of workers were in occupations that AI can change, and 2.1% in occupations where most tasks could be automated. Peru has a risk-based AI law of 2023 with rules of 2025 that name the Presidency of the Council of Ministers as the authority, and a National AI Strategy for 2026 to 2030. State uses so far are practical: the electoral court's EleccIA assistant drafts rulings, and guidelines cover AI models that identify coca crops. The World Bank names more efficient digital technology in health, education and public administration as a goal, and a more digital economy for small firms.",
+    "refs": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Income per person rose from about US$2,100 in 2003 to more than US$8,400 in 2024. At the line of US$8.30 a day, poverty was 36.2% in 2024, and the World Bank expects 33.1% in 2026. But growth fell from 6.2% a year in 2005–2014 to 2.4% in 2015–2024. The World Bank names low productivity, informality, regional gaps, weak institutions and insecurity as the causes, and says Peru could become a high-income country within two decades with bold reforms. Public debt is low, at about 30% of GDP in 2025, so the state has room to invest in roads, water and energy.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Peru has 71% of the world's tropical glaciers, and their volume has fallen by 40% since 1970. Many areas depend on this meltwater. The dry coast, a desert with 52% of Peru's people on 12% of the land, gets nearly all its water from rivers that start in the Andes. Glacier melt means floods in the wet season now and less river water in the dry season later. On energy, supply is split about evenly between thermal and hydroelectric power, and gas from the Camisea field in the Amazon is used more. Wind and solar power are little used because of an inadequate regulatory framework, and rural access to electricity is still low.",
+    "refs": [
+     22,
+     23
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Peru has had a security crisis since 2021, with rising extortion and murder in Lima, Callao, La Libertad, Piura and Loreto. The World Bank counts weak institutions and insecurity among the reasons for slow growth. Several regions and peoples ask for autonomy or a state of their own, among them Aymara groups for a state called Qullasuyu, and the Wampis, Shipibo-Conibo and Asháninka for self-rule.",
+    "refs": [
+     7,
+     10,
+     24
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Peru",
@@ -231,6 +336,48 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Peru: overview",
+   "url": "https://www.worldbank.org/en/country/peru/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Internal conflict in Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383007048",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Peruvian security crisis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391260536",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Militarized Communist Party of Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383131421",
+   "date": "2026-11-01"
+  },
+  {
+   "title": "Tren de Aragua",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390348150",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Militarized Communist Party of Peru",
+   "url": "https://en.wikipedia.org/wiki/Militarized_Communist_Party_of_Peru",
+   "date": "2026-11-01",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Plurinational Association of Tawantinsuyo Reservists",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382734961",
+   "date": "2026-10-30"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -239,6 +386,46 @@
    "title": "Politics of Peru",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1374727282",
    "date": "2026-09-13"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Peru",
+   "url": "https://oecd.ai/en/dashboards/national/peru",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate of Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392021777",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Electricity sector in Peru",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390584768",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "List of active separatist movements in South America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325605",
+   "date": "2026-12-03"
   },
   {
    "title": "Popular Force",

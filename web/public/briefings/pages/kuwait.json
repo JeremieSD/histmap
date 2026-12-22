@@ -82,7 +82,7 @@
   "text": "No parliament sits now, so no party holds seats and none has a government role. The groups below are political blocs and movements, most of which won seats in the 2024 election. Independents won 38 of the 50 elected seats then.",
   "refs": [
    3,
-   5
+   14
   ]
  },
  "parties": [
@@ -96,8 +96,8 @@
     "Separation of the sexes at universities and limits on mixed sports, dancing and live music; it has already passed laws of this kind"
    ],
    "refs": [
-    5,
-    6
+    14,
+    15
    ]
   },
   {
@@ -112,9 +112,9 @@
     "Religious unity and the fight against extremism and sectarianism"
    ],
    "refs": [
-    5,
-    7,
-    8
+    14,
+    16,
+    17
    ]
   },
   {
@@ -128,7 +128,7 @@
     "Legal political parties and a return to the previous voting system (stated in 2013)"
    ],
    "refs": [
-    9
+    18
    ]
   },
   {
@@ -143,8 +143,8 @@
     "A national convention on economic, social and political issues"
    ],
    "refs": [
-    5,
-    10
+    14,
+    19
    ]
   },
   {
@@ -155,7 +155,7 @@
    "seats": null,
    "aims": [],
    "refs": [
-    11
+    20
    ]
   },
   {
@@ -166,11 +166,69 @@
    "seats": null,
    "aims": [],
    "refs": [
-    5,
-    12
+    14,
+    21
    ]
   }
  ],
+ "armed": {
+  "text": "No armed group fights the state in Kuwait. The armed conflict on its soil is a war between states: since 28 February 2026 Iran has fired missiles and drones at US bases and other targets in Kuwait, in the wider Iran war. Kuwait and Bahrain struck back at Iran in July. Kuwait has also seen terror attacks, including by ISIS and al-Qaeda; various attacks were linked to the Iran–Iraq War, the Gulf War and the later American military presence.",
+  "refs": [
+   2,
+   5,
+   6,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Kuwait will keep growing, but through migration, not births: its fertility rate is far below replacement. Heat, water and an oil-fired economy decide how well the state can pay for a population that is mostly foreign workers.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Kuwaiti women have 1.5 children on average, well below the 2.1 that keeps a population stable, and the UN expects the rate to stay near this level to 2100. Even so, the UN expects the population to grow from 5.1 million now to 6.4 million in 2050 and 9.6 million in 2100. With so few births, this growth would have to come from people moving in. Expatriates, mostly workers, already make up about 60% of residents; the government and some Kuwaitis see this share as a problem, and deportations rose in 2016. People aged 65 or more rise from 3% to 7% by 2050, so the cost of pensions and care for old people grows only slowly.",
+    "refs": [
+     1,
+     8,
+     9
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 21% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world level of 18.8%. The ILO finds that office work is the most exposed kind of work, and that in high-income countries such as Kuwait 34% of workers are in jobs that AI can change; exposed jobs are more likely to change than to disappear. More than 70% of state spending goes on public salaries and subsidies, so the change matters most for clerical posts in ministries and other public offices.",
+    "refs": [
+     1,
+     10,
+     11
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil made up about 89% of Kuwait's exports in 2019, so the budget follows the oil price and the oil route. The Iran war of 2026 showed the risk: the state oil company cut output because of attacks and the threat to shipping in the Strait of Hormuz. Kuwait Vision 2035, adopted in 2017, aims to turn the country into a globally competitive nation. Whether it can move spending away from salaries and subsidies before oil income weakens is the long-term test.",
+    "refs": [
+     1,
+     2,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Kuwait is a small desert country with some of the world's hottest summers, and temperatures of 53 to 54 degrees Celsius have become more common. Water is scarce and the country risks desertification. Kuwait also has the second highest emissions per person of 191 countries, 34.2 tonnes of CO2, and about 58% of its greenhouse gases come from making electricity and desalinated water by burning gas and oil products. Hotter summers will raise the need for both electricity and water. The government had proposed no limit on oil production for 2020 to 2035 and says it wants to diversify its energy sources.",
+    "refs": [
+     13
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Kuwait hosts the largest US military presence in the Middle East, over 14,000 troops, and this made it a target when Iran struck US bases in 2026. The Gulf Cooperation Council agreed in November 2026 to put its unified military command in Kuwait. Whether the Iran war ends decides how much the state spends on defence and how safe its airport, refineries and power plants are.",
+    "refs": [
+     2,
+     5,
+     7
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Kuwait",
@@ -191,6 +249,52 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Kuwait in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391474237",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Bahrain in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390703330",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Terrorism in Kuwait",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1329006013",
+   "date": "2025-12-23"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Kuwait",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389053564",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Kuwait Vision 2035",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1336877982",
+   "date": "2026-02-06"
+  },
+  {
+   "title": "Climate change in Kuwait",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385193038",
+   "date": "2026-11-12"
   },
   {
    "title": "2024 Kuwaiti general election",

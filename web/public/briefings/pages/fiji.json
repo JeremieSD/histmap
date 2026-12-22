@@ -105,7 +105,7 @@
   "refs": [
    2,
    3,
-   6
+   15
   ]
  },
  "parties": [
@@ -121,8 +121,8 @@
    ],
    "refs": [
     3,
-    7,
-    8
+    16,
+    17
    ]
   },
   {
@@ -138,9 +138,9 @@
    ],
    "refs": [
     2,
-    8,
-    9,
-    10
+    17,
+    18,
+    19
    ]
   },
   {
@@ -155,8 +155,8 @@
    ],
    "refs": [
     2,
-    11,
-    12
+    20,
+    21
    ]
   },
   {
@@ -165,10 +165,13 @@
    "role": "opposition",
    "position": null,
    "seats": 10,
-   "aims": [],
+   "aims": [
+    "Build the Labasa bypass to ease traffic in the north, as a priority of a People First government (2026)"
+   ],
    "refs": [
     3,
-    6
+    15,
+    22
    ]
   },
   {
@@ -183,6 +186,45 @@
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Fiji. Some movements propose autonomy, a separate state or independence for parts of the country, such as Rotuma, Vanua Levu and Ono-i-Lau.",
+  "refs": [
+   6,
+   7
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Fiji's population will stay near one million until the 2050s and then shrink slowly, and it remains young. Cyclones and rising seas threaten tourism, farming and fishing, the main sources of income, while few jobs are exposed to AI.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Fiji has 2.2 children on average, just above the 2.1 that keeps a population stable. The UN expects the rate to fall to 1.9 in 2050. The population then grows from 937,000 now to a peak of 1 million in 2054, and falls to 879,000 by 2100. The median age rises from 28 to 33 by 2050, and still only 11% of people are 65 or older. Two thirds of people are of working age, so Fiji has a long period with many workers for each dependant, if the economy gives them jobs.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "According to the ILO, 13% of workers in Fiji are in jobs that generative AI can change (2024), and only 1.2% in jobs where most tasks can be automated. That is well below the 34% for high-income countries, which fits an economy in which tourism, agriculture and fisheries are the largest parts of GDP. The more likely use of AI here is to help with tasks such as farm advice or health care, as in other developing economies, and that depends on reliable power and internet.",
+    "refs": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Fiji is highly exposed to rising seas, erosion and cyclones, and it emits about 0.004% of the world's greenhouse gases. Cyclone Winston, of category 5, affected about 350,000 people and caused damage of F$2.98 billion. Studies expect cyclones to become stronger, not more frequent. Tourism, agriculture and fisheries are among the most threatened. Fiji's Climate Change Act of 2021 commits it to generate all power from renewable sources by 2030, and renewables supplied 61.5% of its energy mix in 2021, up from 25% in 2019. It hopes for net-zero emissions by 2050.",
+    "refs": [
+     12,
+     14
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Fiji",
@@ -208,6 +250,53 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Fiji",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378628152",
+   "date": "2026-10-05"
+  },
+  {
+   "title": "Fiji",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392643232",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
   },
   {
    "title": "People First Party (Fiji)",
@@ -246,6 +335,12 @@
    "url": "https://www.fbcnews.com.fj/news/sodelpa-pushes-for-direct-landowner-benefits-from-minerals/",
    "date": null,
    "publisher": "Fijian Broadcasting Corporation"
+  },
+  {
+   "title": "People First pledges to prioritise Labasa bypass",
+   "url": "https://fijisun.com.fj/news/nation/people-first-pledges-to-prioritise-labasa-bypass",
+   "date": "2026-08-14",
+   "publisher": "Fiji Sun"
   }
  ]
 }

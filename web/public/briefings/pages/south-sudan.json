@@ -30,12 +30,13 @@
   },
   {
    "title": "Economy",
-   "text": "South Sudan is one of the poorest countries in the world, and oil gives more than 90% of state revenue. The economy shrank by 7.4% in 2024 and 7.7% in 2025, and inflation was 91.4% in 2024. The World Bank forecasts a jump of 20.3% in 2026. In March the government announced rotating power cuts in Juba because of the international energy crisis. Most cities lack electricity and running water.",
+   "text": "South Sudan is one of the poorest countries in the world, and oil gives more than 90% of state revenue. The economy shrank by 7.4% in 2024 and 7.7% in 2025, after the pipeline through Sudan shut down and oil output fell. Prices rose very fast: the World Bank says that food inflation, which it uses as its measure, averaged 234% in the fiscal year 2025. The World Bank forecasts a rebound of 20.3% in 2026 from this low base, if oil output stays steady. In March the government announced rotating power cuts in Juba because of the international energy crisis. Most cities lack electricity and running water.",
    "refs": [
     1,
     2,
     4,
-    5
+    5,
+    6
    ]
   }
  ],
@@ -57,7 +58,7 @@
   },
   {
    "likelihood": "likely",
-   "text": "The World Bank forecasts that output grows by 20.3% in 2026 after three years of contraction, then by only 2.4% in 2027. South Sudan depends heavily on oil, so the result is uncertain.",
+   "text": "The World Bank forecasts that output grows by 20.3% in 2026 after two years of contraction, then by only 2.4% in 2027. The rebound depends on oil flowing through Sudan, which is at war, so the result is uncertain.",
    "refs": [
     4,
     5
@@ -86,10 +87,10 @@
  "partiesNote": {
   "text": "Seats are those of the 550-member legislature set up under the 2018 peace deal. It was not elected: the last election was in 2010. Independents hold 30 seats and former detainees 10. Kiir's SPLM and the SPLM-IO of Riek Machar split in 2013 and fought a civil war. The SPLM-IO is both a party and an armed group. A new group, the Hope and Salvation Front/Army, began in January 2026.",
   "refs": [
-   6,
-   7,
-   8,
-   9
+   10,
+   13,
+   20,
+   21
   ]
  },
  "parties": [
@@ -104,9 +105,9 @@
     "Lead the government alone after the February 2027 elections, with other parties in opposition"
    ],
    "refs": [
-    6,
-    7,
-    10
+    20,
+    21,
+    22
    ]
   },
   {
@@ -120,7 +121,7 @@
     "Carrying out the reforms agreed in the peace process, which it says the government obstructs"
    ],
    "refs": [
-    8
+    10
    ]
   },
   {
@@ -134,9 +135,8 @@
     "Fight corruption in the state, according to its 2018 founding statement"
    ],
    "refs": [
-    6,
-    11,
-    12
+    20,
+    23
    ]
   },
   {
@@ -147,7 +147,7 @@
    "seats": 4,
    "aims": [],
    "refs": [
-    13
+    24
    ]
   },
   {
@@ -160,10 +160,134 @@
     "Challenge the government of Salva Kiir"
    ],
    "refs": [
-    9
+    13
    ]
   }
  ],
+ "armed": {
+  "text": "The civil war of 2013 to 2020 ended with a power-sharing deal, but in late December 2025 fighting began again in Jonglei State between the army and the SPLA-IO, the militia of the opposition party led by Riek Machar. The army launched Operation Enduring Peace in January 2026. Machar is in prison and on trial for treason. A new insurgent group, the Hope and Salvation Front/Army, began in January 2026. Communities also fight over cattle and grazing land, and in the disputed Abyei area. The Uppsala Conflict Data Program counts 607 deaths in 2025 and 126 in the first nine months of 2026, but single attacks killed more, among them at least 169 people in Abiemnom County in March.",
+  "refs": [
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "groups": [
+   {
+    "name": "Sudan People's Liberation Movement-in-Opposition",
+    "short": "SPLA-IO",
+    "stance": "fights",
+    "kind": "Main opposition party and its armed forces",
+    "area": "Jonglei State; it took the town of Panyume in Central Equatoria in January 2026",
+    "strength": null,
+    "aims": [
+     "Democratic reforms, as the party says"
+    ],
+    "now": "Launched an offensive in late December 2025 to take government strongholds in Jonglei, after the continued imprisonment and treason trial of its leader Riek Machar. The government says the country will not return to civil war. It retook the town of Akobo from government forces in April 2026.",
+    "refs": [
+     2,
+     8,
+     10,
+     14
+    ]
+   },
+   {
+    "name": "Nuer White Army",
+    "short": null,
+    "stance": "fights",
+    "kind": "Nuer community militia",
+    "area": "Central and eastern Greater Upper Nile, including Jonglei",
+    "strength": "About 25,000 (undated estimate)",
+    "aims": [
+     "Defence of Nuer cattle herds from neighbouring groups (its purpose since it formed around 1991)"
+    ],
+    "now": "Fights beside the SPLA-IO against the army in Jonglei in 2026. It started around 1991 to defend Nuer cattle from neighbours and to fight in the Sudanese civil war.",
+    "refs": [
+     8,
+     15
+    ]
+   },
+   {
+    "name": "Hope and Salvation Front/Army",
+    "short": "HSF/A",
+    "stance": "fights",
+    "kind": "Insurgent group and political party",
+    "area": "South Sudan",
+    "strength": null,
+    "aims": [
+     "Challenge the government of Salva Kiir"
+    ],
+    "now": "Founded on 26 January 2026 by Malang Kerubino to challenge the government of President Kiir. It holds no seats in the legislature.",
+    "refs": [
+     13
+    ]
+   },
+   {
+    "name": "Titweng",
+    "short": null,
+    "stance": "other",
+    "kind": "Twic Dinka militia",
+    "area": "Border between the Abyei area and Twic County",
+    "strength": null,
+    "aims": [],
+    "now": "Fights Ngok Dinka militias over control of the border of Abyei since 2022, and since September 2023 again after a ceasefire of May 2023. A unit of the army, the 3rd Division, joined the Twic side in November 2023. Ngok Dinka have suffered several massacres.",
+    "refs": [
+     9
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "South Sudan will grow from 12 million to about 18 million people by 2050, from a base where two-thirds of people need aid and most cities lack power. Whether elections and peace ever come, and whether oil keeps flowing, decides if these people get schools and work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "South Sudan is young: the median age is 19, and a woman has 3.6 children on average. The UN expects the rate to fall to 2.6 in 2050 and 1.9 in 2100, and the population to grow from about 12 million to 18 million in 2050 and 24 million in 2100. The country has been hit by war for all but 10 years since 1956; more than 2 million people died and more than 4 million have been displaced or have fled abroad. Whether the population in 2050 lives at home depends on peace: the economy is mostly rural and based on subsistence, and war has already displaced millions.",
+    "refs": [
+     1,
+     16
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. Most people work in subsistence farming and herding, and power and internet are weak, so AI has little direct effect on work now. The World Bank sees the gain for poorer countries in advice for farmers, medical diagnosis and teaching, but says AI can widen gaps where electricity, internet and skills are missing. For South Sudan, with salary arrears of 8 to 13 months and most cities without power, these basics come first.",
+    "refs": [
+     1,
+     6,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Oil is the base of the state: it gave more than 90% of state revenue, and the economy shrank when the pipeline through Sudan shut down in 2025. Production has since recovered to 157,000 barrels a day, protected by a security agreement for Sudan's export infrastructure. The World Bank says that the deficit is much larger than reported because of off-budget spending, that food inflation reached 234% in FY25 and that extreme poverty rose from 84% to 87% of people. A World Bank roadmap outlines how to restore budget discipline, but the outlook depends on peace, investment and a steady oil flow through Sudan, which is at war.",
+    "refs": [
+     1,
+     6
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "South Sudan is among the five countries most vulnerable to climate change. Temperatures rose by more than 0.4°C each decade over the past 30 years and are projected to rise by another 1 to 1.5°C by 2060. In the north-east, rain has fallen by 15 to 20%, while other regions get more frequent and severe floods. Droughts kill cattle, and the loss of cattle together with old rivalries raises the chance of cattle raids, revenge, displacement and new armed factions. This ties climate to security, in a country where cattle are the main measure of wealth.",
+    "refs": [
+     12,
+     19
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "The transition period of the 2018 peace agreement was extended to February 2027. The World Bank notes that the unification of armed forces and a permanent constitution are not yet done and that political events have slowed the process. The Jonglei fighting raises fears of a return to civil war, and of the country being drawn into the war in Sudan. Whether the vote planned for 2027 takes place and whether the provisions of the agreement are carried out will decide if the transition leads to a settled system.",
+    "refs": [
+     6,
+     8
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "South Sudan",
@@ -191,6 +315,79 @@
    "date": "2026-12-22"
   },
   {
+   "title": "South Sudan: overview",
+   "url": "https://www.worldbank.org/en/country/southsudan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Ethnic violence in South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390192252",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Jonglei clashes (2025–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388014460",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Abyei border conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384635312",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "Sudan People's Liberation Movement-in-Opposition",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390204973",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Climate change in South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370928274",
+   "date": "2026-08-23"
+  },
+  {
+   "title": "Hope and Salvation Front/Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040715",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sudan People's Liberation Movement-in-Opposition",
+   "url": "https://en.wikipedia.org/wiki/Sudan_People's_Liberation_Movement-in-Opposition",
+   "date": "2026-12-08",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Nuer White Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384638182",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Demographics of South Sudan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390963124",
+   "date": "2026-12-11"
+  },
+  {
    "title": "National Legislature (South Sudan)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390523142",
    "date": "2026-12-09"
@@ -199,16 +396,6 @@
    "title": "Sudan People's Liberation Movement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391324309",
    "date": "2026-12-13"
-  },
-  {
-   "title": "Sudan People's Liberation Movement-in-Opposition",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390204973",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Hope and Salvation Front/Army",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389040715",
-   "date": "2026-12-01"
   },
   {
    "title": "SPLM to revive 'taking towns to the villages' policy after elections, Makuei",
@@ -220,12 +407,6 @@
    "title": "South Sudan Opposition Alliance",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389027960",
    "date": "2026-12-01"
-  },
-  {
-   "title": "South Sudan Opposition Alliance",
-   "url": "https://en.wikipedia.org/w/index.php?title=South_Sudan_Opposition_Alliance&oldid=1389027960",
-   "date": "2026-12-01",
-   "publisher": "Wikipedia (English)"
   },
   {
    "title": "Democratic Change (South Sudan)",

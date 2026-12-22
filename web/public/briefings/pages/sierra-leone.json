@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bio, a former junta leader, has been president since 2018 and was re-elected in June 2023 with 56% of the vote. His Sierra Leone People's Party (SLPP) won 81 seats in parliament and the All People's Congress (APC) won 54. The APC contested the result and asked for a rerun, citing \"glaring irregularities\". European Union observers noted \"statistical inconsistencies\" in the published results, and the Carter Center and several Western governments voiced similar concerns. Bio is in his second and last five-year term.",
+   "text": "Bio, a former junta leader, has been president since 2018 and was re-elected in June 2023 with 56% of the vote. His Sierra Leone People's Party (SLPP) won 81 seats in parliament and the All People's Congress (APC) won 54. The APC contested the result and asked for a rerun, citing \"glaring irregularities\". European Union observers noted \"statistical inconsistencies\" in the published results, and the Carter Center and several Western governments voiced similar concerns. Bio is in his second and last five-year term. On 10 August 2026 parliament passed constitutional changes to the electoral system ahead of the 2028 elections, over opposition protests; Bio has sent the bill to the Supreme Court for an opinion.",
    "refs": [
     1,
     2,
@@ -28,12 +28,13 @@
   },
   {
    "title": "Economy",
-   "text": "The economy has recovered slowly since the civil war ended in 2002, with growth of 4 to 7% a year, and the World Bank expects 4% in 2026. Agriculture is the largest sector and about two thirds of people farm to feed their families, but unemployment is high among young people and ex-combatants. Mining, especially of diamonds, has long been a base of the economy, and the state depends heavily on minerals. In April 2026 the government gave Shell a permit for offshore surveys. Inflation was 7.5% in 2025.",
+   "text": "The economy has recovered slowly since the civil war ended in 2002. The World Bank puts growth at 4.8% in 2025 and expects 4% in 2026. Agriculture is the largest sector and about two thirds of people farm to feed their families, but unemployment is high among young people and ex-combatants. Mining, especially of diamonds, has long been a base of the economy, and the state depends heavily on minerals. In April 2026 the government gave Shell a permit for offshore surveys. Inflation fell to 4.4% in December 2025, but the Middle East crisis pushed it up to 15.7% in August 2026.",
    "refs": [
     1,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -51,12 +52,12 @@
    "refs": [
     1,
     2,
-    7
+    9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 4 to 5%: the World Bank forecasts 4% in 2026 and 4.7% in 2027.",
+   "text": "Growth stays near 4 to 5%: the World Bank forecasts 4% in 2026 and 4.7% in 2027, but high inflation and tight budgets weigh on it.",
    "refs": [
     6
    ]
@@ -66,8 +67,8 @@
    "text": "The result of the 2028 election is open. The SLPP and the APC are the two large parties, and the APC disputed the last result. Trust in the vote depends partly on whether the electoral commission publishes results polling station by polling station, as EU observers asked in 2023.",
    "refs": [
     3,
-    8,
-    9
+    10,
+    11
    ]
   }
  ],
@@ -76,7 +77,7 @@
    "date": "2028-06",
    "text": "Latest date for the presidential and parliamentary elections",
    "refs": [
-    7
+    9
    ]
   }
  ],
@@ -109,9 +110,9 @@
    ],
    "refs": [
     2,
-    8,
     10,
-    11
+    17,
+    18
    ]
   },
   {
@@ -128,11 +129,66 @@
    "refs": [
     2,
     3,
-    9,
-    11
+    11,
+    18
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Sierra Leone now. The civil war ended in 2002, and its effects still weigh on the country.",
+  "refs": [
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Sierra Leone will grow from 9 million to about 13 million people by 2050, most of them young, in a country where few homes have power and most people farm for their own food. Whether this becomes a gain or a strain depends on jobs, electricity and schools.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Sierra Leone has 3.5 children now, and the median age is 20. The UN expects the rate to fall to 2.5 in 2050 and 1.9 in 2100, and the population to rise from 9 million (a UN estimate; the World Bank figure is a little lower) to 13 million in 2050 and to peak at 16 million around 2092. Working-age people rise from 59% to 66% of the population by 2050. That share could help growth, but most people farm to feed their own families, unemployment is high among the young, and the level of education and infrastructure has declined sharply over the last 30 years, so every new year group of young people adds to the pressure for jobs.",
+    "refs": [
+     1,
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, about 10% of people aged 15 to 64 used a generative AI tool, against 19% worldwide. Most people farm, so few workers have jobs that AI changes directly. A World Bank report looks at how Sierra Leone can build the foundations to adopt AI, and the bank says that for poorer countries the gain lies in advice for farmers, health diagnosis and teaching. The limits are basic: in 2016 only about 12% of people had electricity, and most of that was in Freetown, so AI will probably reach the capital first.",
+    "refs": [
+     1,
+     7,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The government's Medium-Term National Development Plan for 2024 to 2030 sets the goals. Growth of 4.8% in 2025 relied less on iron ore and more on farming and manufacturing, and mining is expected to rebound in 2027. The World Bank warns of weak spots: the budget was balanced partly by cutting investment and building up unpaid bills, and the Middle East crisis pushed inflation from 6.4% in January 2026 to 15.7% in August. Its outlook rests on steady budget discipline and better tax collection. The country has diamonds, gold, bauxite and rutile, but the war and later epidemics held back its development.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Environmental damage already hurts people: forests are cut for timber, farmland and fuel, which erodes soil and removes wildlife habitat, and overfishing has cut fish stocks that feed people and give work. Drought in the region has added to health risks. Most people cook with firewood and charcoal, which harms the health of women and children, and in 2016 only about 12% of people had electricity. The World Bank lists climate shocks as a risk for farm growth.",
+    "refs": [
+     1,
+     7,
+     16
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "Peace has held since 2002, but politics are tense. After the election of 2023, regional bodies helped to bring an agreement for national unity. In August 2026 parliament passed changes to the electoral system ahead of the elections of 2028, and the opposition protested; the president sent the bill to the Supreme Court. The World Bank expects growth to soften slightly in 2028 because of electoral uncertainty.",
+    "refs": [
+     7
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Sierra Leone",
@@ -165,6 +221,17 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Sierra Leone: overview",
+   "url": "https://www.worldbank.org/en/country/sierraleone/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -178,6 +245,32 @@
    "title": "All People's Congress",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388976625",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391238066",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Environmental issues in Sierra Leone",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385213487",
+   "date": "2026-11-12"
   },
   {
    "title": "President Bio Outlines Progress, Promises More Reforms at State Opening of Parliament",

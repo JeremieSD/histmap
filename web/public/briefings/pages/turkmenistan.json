@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Serdar Berdimuhamedow became president in 2022, after his father Gurbanguly, who had ruled since 2007, stepped down. He won 73% of the vote in an election that many international observers called neither free nor fair. Since January 2023 a \"national leader\" chairs the People's Council, which can amend the constitution, and holds the supreme political authority; the father is the chairman of that council. No real opposition party is allowed, and every registered party supports the president. Opposition groups, such as the Republican Party, operate in exile, because all opposition inside the country is banned.",
+   "text": "Serdar Berdimuhamedow became president in 2022, after his father Gurbanguly, who had ruled since 2007, stepped down. He won 73% of the vote in an election that many international observers called neither free nor fair. Since January 2023 the father, now called the \"national leader\", has chaired the People's Council, which can amend the constitution and holds the highest political authority. No real opposition party is allowed, and every registered party supports the president. Opposition groups, such as the Republican Party, operate in exile, because all opposition inside the country is banned.",
    "refs": [
     1,
     2,
@@ -43,8 +43,8 @@
    "text": "The next votes bring no change of power. A parliamentary election is due around April 2028 and a presidential election by March 2029, and all registered parties back the president.",
    "refs": [
     2,
-    8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -68,15 +68,15 @@
    "date": "2028-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    8,
-    9
+    9,
+    10
    ]
   },
   {
    "date": "2029-03",
    "text": "Latest date for the next presidential election",
    "refs": [
-    8
+    9
    ]
   }
  ],
@@ -94,10 +94,10 @@
   "refs": [
    1,
    2,
-   9,
    10,
-   11,
-   12
+   18,
+   19,
+   20
   ]
  },
  "parties": [
@@ -111,7 +111,7 @@
     "Central planning of the economy, the basis of government services"
    ],
    "refs": [
-    13
+    21
    ]
   },
   {
@@ -124,9 +124,9 @@
     "Develop the agro-industrial sector, strengthen food security and carry out agricultural reforms"
    ],
    "refs": [
-    9,
-    11,
-    14
+    10,
+    19,
+    22
    ]
   },
   {
@@ -140,12 +140,57 @@
     "Secure the inviolability of property and protect the rights of industrialists and entrepreneurs"
    ],
    "refs": [
-    9,
-    12,
-    15
+    10,
+    20,
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Turkmenistan.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Turkmenistan will keep growing until about 2079, when the UN expects a peak of 10.3 million people, and its income will keep depending on gas. Water and the state's control of the economy limit what else can grow.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to grow from 7.7 million in 2026 to 9.6 million in 2050 and to peak at 10.3 million in 2079. The fertility rate falls from 2.6 children per woman to 2.1 in 2050, and the median age rises from 27 to 33. The working-age share stays near two thirds, so the workforce keeps growing for decades, while the share of people aged 65 or more more than doubles, from 5% to 11% by 2050. These are estimates with a weak base: the statistics office has published no birth and death figures since 1994.",
+    "refs": [
+     11,
+     12
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, a third of the world's 18.8% in mid-2026. The state dominates the economy (state companies had 59% of business turnover in 2023), so it sets the pace of any change. In a country where 42.5% of workers farm and the main income is gas, the direct effect of AI on jobs is likely to be small for now. The World Bank notes that missing electricity, internet and skills slow AI in poorer countries.",
+    "refs": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Turkmenistan has some of the largest proven natural gas reserves in the world, the fourth or fifth largest by different counts. The World Bank says that gas and oil exports give much of the population a basic standard of living, while diversification, public resource management and transparency of the state remain weak. From 1993 to 2018 the state gave people free gas and electricity. The World Bank wants a stronger private sector and better transport links for a landlocked country, and is helping the country prepare for WTO membership.",
+    "refs": [
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Turkmenistan is a desert country, and water decides its future. The Karakum Desert grows by hundreds of thousands of acres every year, because of inefficient irrigation and grazing. The Aral Sea is drying, and in Daşoguz province drinking water quality has fallen. Afghanistan is building a canal to take water from the Amu Darya, the river that Turkmen farms rely on. The World Bank points to sharp rises in temperature and more salt in the soil, and has started a feasibility study to modernise the Karakum Main Canal. Over 4 million tonnes of methane leaked or was vented in 2022, and the World Bank will help the country to reduce it.",
+    "refs": [
+     15,
+     17
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Turkmenistan",
@@ -183,6 +228,11 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -191,6 +241,43 @@
    "title": "Assembly of Turkmenistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747568",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387529804",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Turkmenistan: overview",
+   "url": "https://www.worldbank.org/en/country/turkmenistan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383664516",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Environmental issues in Turkmenistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379616983",
+   "date": "2026-10-11"
   },
   {
    "title": "2023 Turkmen parliamentary election",

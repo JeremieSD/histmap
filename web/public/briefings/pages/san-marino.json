@@ -71,7 +71,7 @@
    "text": "The next general election is due in June 2029, five years after the vote of 9 June 2024.",
    "refs": [
     3,
-    8
+    9
    ]
   }
  ],
@@ -88,7 +88,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    8
+    9
    ]
   }
  ],
@@ -105,8 +105,8 @@
   "text": "Libera San Marino and the Socialist Party ran on a shared list in 2024 and sit together with 10 seats. The Christian Democrats and the Reformist Alliance ran together as Democracy and Freedom. The Socialists and Democrats ran on a joint ticket with Libera and the Socialist Party.",
   "refs": [
    3,
-   9,
-   10
+   14,
+   15
   ]
  },
  "parties": [
@@ -123,8 +123,8 @@
    ],
    "refs": [
     3,
-    11,
-    12
+    16,
+    17
    ]
   },
   {
@@ -140,9 +140,9 @@
    ],
    "refs": [
     3,
-    10,
-    13,
-    14
+    15,
+    18,
+    19
    ]
   },
   {
@@ -158,7 +158,7 @@
    "refs": [
     3,
     6,
-    15
+    20
    ]
   },
   {
@@ -170,7 +170,7 @@
    "aims": [],
    "refs": [
     3,
-    9
+    14
    ]
   },
   {
@@ -186,8 +186,8 @@
    ],
    "refs": [
     3,
-    16,
-    17
+    21,
+    22
    ]
   },
   {
@@ -203,8 +203,8 @@
    ],
    "refs": [
     3,
-    18,
-    19
+    23,
+    24
    ]
   },
   {
@@ -218,10 +218,46 @@
    ],
    "refs": [
     3,
-    20
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in San Marino.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "San Marino's population stays near 34,000 until about 2050, but it gets much older: more than a third of people will be over 65. How the tiny state pays for pensions and care depends on its workers, and about one in six residents is not a Sammarinese citizen.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "San Marino has 1.2 children per woman, far below the 2.1 that keeps a population stable. Yet the UN expects the population to stay roughly steady: about 33,600 now and 33,700 in 2050, with a peak of 34,000 in 2043, then a fall to 31,200 by 2100. The median age is 49 and rises to 51. The share of people over 65 grows from 24% to 37% by 2050, while the working-age share drops from 65% to 52%. That leaves far fewer people of working age for each pensioner. In 2023 28,226 of 33,896 residents held Sammarinese citizenship, 4,881 were Italian citizens and 789 had other citizenships. Another 13,000 Sammarinese live abroad.",
+    "refs": [
+     1,
+     10
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "San Marino lives on finance, tourism and manufacturing. In high-income countries the ILO says that 34% of workers are in jobs that AI can change, and office work, such as in banks, is the most exposed; changed tasks are more likely than lost jobs. In technology, San Marino's telecom company offers data centre services and runs the .sm domain.",
+    "refs": [
+     11,
+     12
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "San Marino lies inland in the hills of central Italy, with warm to hot summers, cool winters and no dry month. Snow is common and heavy almost every winter above 400 metres. The country has no mineral resources, and most of its land is farmed or covered by woods, so land and weather are what its farms and tourism depend on.",
+    "refs": [
+     1,
+     13
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "San Marino",
@@ -261,9 +297,35 @@
    "publisher": "Libera San Marino"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Telecommunications in San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387832409",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Demographics of San Marino",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391704908",
+   "date": "2026-12-15"
   },
   {
    "title": "2024 San Marino general election",

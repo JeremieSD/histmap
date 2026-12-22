@@ -106,13 +106,62 @@
   "refs": [
    5,
    6,
+   18,
+   19,
+   20,
+   21
+  ]
+ },
+ "parties": [],
+ "armed": {
+  "text": "No armed group controls ground in Bahrain. The government has faced a Shia insurgency since February 2011, in which militant groups from the opposition seek to topple it with Iran's support. The Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. On 16 November 2026 Bahrain sentenced 64 Shias to life in prison for running a militant group connected to Iran's Quds Force. Iranian missiles and drones have hit Bahrain since 28 February 2026, in a war between states. A ceasefire is reported since 8 April, yet Iranian drone attacks on Bahrain continued in June, and Bahrain and Kuwait struck Iran in July.",
+  "refs": [
+   2,
    10,
    11,
    12,
    13
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Bahrain will have a larger and slightly older population in 2050, but its income rests on oil and gas reserves that are declining. How fast it moves into finance and other services, and how safe the island is from Iran, will decide how it looks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Bahrain has 1.8 children on average, and the UN expects 1.7 in 2050 and 1.6 in 2100. That is below the 2.1 that keeps a population stable, yet the UN still expects growth, from 1.68 million now to 2.14 million in 2050 and 3.09 million in 2100. With such low fertility, the growth must come from migration, so newcomers will make up more of the population. The population is young for now (median age 33, only 4% aged 65 or more), but the share of people over 65 doubles to 8% by 2050 and reaches 15% in 2100, while the working-age share falls from 78% to 74% and then 68%.",
+    "refs": [
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Bahrain is a high-income economy, where the ILO finds that 34% of workers are in jobs that generative AI can change. The state has tried to move beyond oil into finance, banking and tourism under Vision 2030, and office work in banks and services is the work that generative AI changes most in the world. That points to changed tasks in the sectors Bahrain wants to grow, more often than lost jobs. The island also hosts AI infrastructure: Iranian strikes hit Amazon Web Services servers there on 2 April 2026, so the safety of data centres depends on the security of the Gulf.",
+    "refs": [
+     1,
+     2,
+     15,
+     16
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Bahrain is a net energy exporter, but its oil and gas reserves are declining and its energy use per person is among the highest in the world. Oil still gave 60% of export income and 70% of government revenue. The government is diversifying its economy and its revenue, improving energy efficiency, importing more natural gas and looking at renewable energy. Its Vision 2030 plan promotes finance, banking and tourism. The war of 2026, which damaged the aluminium smelter, shows that a small island economy also depends on the safety of its shipping and industry.",
+    "refs": [
+     1,
+     2,
+     17
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Bahrain already has hot summers with very high humidity, because the sea around it is shallow and warms fast, and rain is minimal. Climate change brings more extreme heat, drought, flooding and dust storms, and sea level rise is a threat. These threats weigh on Bahrain's food and water security. It is a small emitter in total but was the second highest per person in 2023, with about 42 tonnes, mostly from fossil fuels in the energy sector. The state has committed to net zero by 2060 and a cut of 30% in emissions by 2035.",
+    "refs": [
+     1
+    ]
+   }
   ]
  },
- "parties": [],
  "sources": [
   {
    "title": "Bahrain",
@@ -158,6 +207,48 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Shia insurgency in Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389672617",
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Bahrain in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390703330",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "United Arab Emirates in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392768438",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Energy in Bahrain",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390279229",
+   "date": "2026-12-08"
   },
   {
    "title": "Progressive Democratic Tribune",

@@ -35,7 +35,7 @@
   },
   {
    "title": "Economy",
-   "text": "Oil and gas make up about 40% of GDP and 80% of exports, but only 5% of jobs. Income per person has stagnated and then fallen over the last ten years, and the country ranked 15th of 17 Caribbean states for its investment climate in 2024. The World Bank saw a contraction in 2025 and expects slow growth in 2026, with a faster recovery after that. On 24 July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in a supply chain.",
+   "text": "Oil and gas make up about 40% of GDP and 80% of exports, but only 5% of jobs. Income per person has stagnated and then fallen over the last ten years, and the country ranked 15th of 17 Caribbean states for its investment climate in 2024. The economy shrank by 0.5% in 2025, and the World Bank expects growth of only 0.7% in 2026, with a faster recovery after that. On 24 July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in a supply chain.",
    "refs": [
     2,
     4,
@@ -56,8 +56,8 @@
    "likelihood": "likely",
    "text": "The UNC keeps its majority in the House of Representatives for now. The next general election is due by April 2030, and the government holds 26 of 41 seats.",
    "refs": [
-    6,
-    7
+    9,
+    10
    ]
   },
   {
@@ -72,8 +72,8 @@
    "likelihood": "likely",
    "text": "The members of both houses of Parliament elect a president in January 2028, when the term of the present president ends.",
    "refs": [
-    6,
-    8
+    9,
+    11
    ]
   },
   {
@@ -89,14 +89,14 @@
    "date": "2028-01",
    "text": "Latest date for the next presidential election, by both houses of Parliament",
    "refs": [
-    6
+    9
    ]
   },
   {
    "date": "2030-04",
    "text": "Latest date for the next general election",
    "refs": [
-    6
+    9
    ]
   }
  ],
@@ -113,8 +113,8 @@
   "text": "The UNC won through an electoral alliance, the Coalition of Interests, with three small parties and four trade unions; only the UNC won seats. Party support has long followed ethnic lines: most Afro-Trinidadians back the PNM and most Indo-Trinidadians back the UNC.",
   "refs": [
    3,
-   9,
-   10
+   17,
+   18
   ]
  },
  "parties": [
@@ -131,9 +131,9 @@
     "Hold the fiscal 2027 deficit to TT$3.639 billion, 2.1% of GDP"
    ],
    "refs": [
-    10,
-    11,
-    12
+    18,
+    19,
+    20
    ]
   },
   {
@@ -142,9 +142,14 @@
    "role": "opposition",
    "position": "Centre to centre-left",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Create an elite tactical unit with polygraph-tested officers against high-priority criminal threats (2025 manifesto)",
+    "Set up a Ministry of Implementation and Efficiency to make sure government plans are carried out (2025 manifesto)"
+   ],
    "refs": [
-    13
+    21,
+    22,
+    23
    ]
   },
   {
@@ -159,10 +164,58 @@
     "Share power with the national Parliament on immigration, foreign relations and security"
    ],
    "refs": [
-    14
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Trinidad and Tobago. Gang violence and gun crime are significant: about 605 people were murdered in 2022, the highest number recorded. A common explanation is drugs and gang disputes, especially in the depressed communities of east Port of Spain, though some researchers say the role of drugs is overstated. The government declared a state of emergency over violent crime on 3 March 2026 and ended it on 17 September. On Tobago, four parties ask for greater autonomy or independence for the island.",
+  "refs": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects the population to shrink by about 40% by 2100 after a peak around 2028. Oil and gas give most export income but few jobs, so whether the country can find work beyond them decides how it copes with an older, smaller workforce.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to peak at 1.51 million around 2028 and then fall to 1.40 million in 2050 and 0.90 million in 2100. A woman has 1.5 children on average, against 5.4 in 1960. The median age rises from 38 to 46 by 2050, and the share of people aged 65 or more nearly doubles from 13% to 24%, while the share of working age falls from 69% to 63%. Emigration to the United States, Canada and the United Kingdom has long been high, so the fall depends partly on whether young people leave or return.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Oil and gas give about 40% of GDP and 80% of exports but only 5% of jobs, so most workers are in other sectors, where office and service tasks are the ones that AI changes most. The country has a well developed communications sector, which helps, but the World Bank says that in developing countries AI helps most with medical diagnosis and teaching, and that missing skills slow the change.",
+    "refs": [
+     1,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Trinidad and Tobago is a high-income economy, with income per person of about US$36,000, but income per person has stagnated and then fallen in the last ten years. The country has moved from oil to natural gas, and is the largest gas producer in the Caribbean. In 2024 it ranked 15th of 17 Caribbean states for its investment climate. Gas employs few people, so new jobs have to come from other sectors.",
+    "refs": [
+     1,
+     4
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "The two islands lie outside the main hurricane belt, though Hurricane Flora hit Tobago in 1963. The larger danger is the sea: the Bahamas and Trinidad and Tobago are named as the Caribbean states expected to be most affected by sea level rise, which could reach about 1.4 metres in the Caribbean by 2100. The economy is built on fossil fuels, so a world that burns less oil and gas is a risk of its own kind.",
+    "refs": [
+     1,
+     16
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Trinidad and Tobago",
@@ -190,6 +243,21 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in North America",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Crime in Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363924586",
+   "date": "2026-07-13"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -203,6 +271,33 @@
    "title": "2023 Trinidad and Tobago presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1377305211",
    "date": "2026-09-28"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Trinidad and Tobago",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392639508",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in the Caribbean",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390219742",
+   "date": "2026-12-08"
   },
   {
    "title": "Politics of Trinidad and Tobago",
@@ -229,6 +324,18 @@
    "title": "People's National Movement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392224504",
    "date": "2026-12-18"
+  },
+  {
+   "title": "PM promises new crime-fighting unit",
+   "url": "https://www.guardian.co.tt/news/pm-promises-new-crimefighting-unit-6.2.2279935.2f4282a653",
+   "date": "2025-04",
+   "publisher": "Guardian (Trinidad)"
+  },
+  {
+   "title": "Manifesto proposals on the economy",
+   "url": "https://www.guardian.co.tt/article/manifesto-proposals-on-the-economy-6.2.2286523.b8cd5bf990",
+   "date": "2025-04",
+   "publisher": "Guardian (Trinidad)"
   },
   {
    "title": "Tobago People's Party",

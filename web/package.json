@@ -29,6 +29,9 @@
     "deploy": "node scripts/deploy/deploy.mjs",
     "briefings:figures": "node scripts/briefings/figures.mjs",
     "briefings:dossiers": "node scripts/briefings/dossiers.mjs",
+    "briefings:long-term": "node scripts/briefings/long-term.mjs",
+    "briefings:dossiers-long": "node scripts/briefings/dossiers-long.mjs",
+    "briefings:quotes": "node scripts/briefings/quotes.mjs",
     "briefings:finish": "node scripts/briefings/finish.mjs"
   },
   "dependencies": {

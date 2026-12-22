@@ -57,8 +57,8 @@
    "likelihood": "likely",
    "text": "A presidential election takes place by January 2028. Pavel can run again, and said in January 2026 that he would if he has enough public support and good health.",
    "refs": [
-    8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -79,7 +79,7 @@
    "likelihood": "open",
    "text": "Who the government parties back for president is open. Babiš wants a joint candidate and does not plan to run himself, while Macinka said a candidate from civil society would be better.",
    "refs": [
-    9
+    10
    ]
   }
  ],
@@ -88,15 +88,15 @@
    "date": "2028-01",
    "text": "Latest date for the presidential election",
    "refs": [
-    8,
-    9
+    9,
+    10
    ]
   },
   {
    "date": "2029-10",
    "text": "Latest date for the next election to the Chamber of Deputies",
    "refs": [
-    10
+    11
    ]
   }
  ],
@@ -142,7 +142,7 @@
    ],
    "refs": [
     2,
-    11
+    19
    ]
   },
   {
@@ -158,7 +158,7 @@
    ],
    "refs": [
     2,
-    12
+    20
    ]
   },
   {
@@ -174,7 +174,7 @@
    ],
    "refs": [
     2,
-    13
+    21
    ]
   },
   {
@@ -191,7 +191,7 @@
    ],
    "refs": [
     2,
-    14
+    22
    ]
   },
   {
@@ -207,7 +207,7 @@
    ],
    "refs": [
     2,
-    15
+    23
    ]
   },
   {
@@ -223,8 +223,8 @@
    ],
    "refs": [
     2,
-    16,
-    17
+    24,
+    25
    ]
   },
   {
@@ -238,10 +238,49 @@
    ],
    "refs": [
     2,
-    18
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place on Czech territory.",
+  "refs": [
+   8
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Czechia has almost no unemployment and few children, so its export industry depends on workers who are getting scarcer. By 2050 nearly a third of people will be 65 or older, according to the UN, and new reactors and chip research are meant to support industry.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Czechia has about 10.5 million people, and the UN expects the number to fall from now on, to 9.83 million in 2050 and 8.23 million in 2100. The fertility rate has recovered from 1.15 in 2000 to 1.5 now, but this is still below the 2.1 that keeps a population stable. People aged 65 or more go from 21% to 30% by 2050, and the working-age share from 64% to 56%, so fewer workers will pay for pensions and care. In 2020 foreigners with legal residence were 5.1% of the population, led by Ukrainians and Slovaks, and Vietnamese form a long-standing community. With employers already short of workers, migration decides how many hands the export industry has.",
+    "refs": [
+     12,
+     13
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 30% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. 27% of workers are in occupations that it can change, and 4.2% in jobs where most tasks could be automated (2024). In a country with 2.8% unemployment and a lack of workers, AI is more likely to fill gaps than to create a queue at the labour office. The state updated its AI strategy in 2024 with a view to 2030, and a programme called TWIST, running from 2025 to 2031, funds industrial AI research, quantum technology and semiconductors. Foxconn makes electronics in Czechia, and Onsemi makes semiconductors there. The Government Analytical Office built a system of AI agents to check the regulated professions and find rules that could be simpler.",
+    "refs": [
+     4,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Nuclear power gave about 42% of electricity in 2025 and renewables 16.3%, with brown coal still used for electricity and district heating. In June 2025 the power company ČEZ signed a contract with Korea Hydro & Nuclear Power for two new reactors at Dukovany, and it plans a small modular reactor at Temelín with Rolls-Royce. Renewable energy comes mostly from bioenergy for heating. Since 2022 the country has replaced Russian crude oil by supplies through the TAL pipeline and Trieste, and it gets gas from Norway and LNG terminals.",
+    "refs": [
+     4,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in the Czech Republic",
@@ -279,6 +318,11 @@
    "date": "2026-12-01"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -292,6 +336,41 @@
    "title": "Next Czech parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392117360",
    "date": "2026-12-17"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of the Czech Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392598558",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of the Czech Republic",
+   "url": "https://oecd.ai/en/dashboards/national/czech-republic",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Renewable energy in the Czech Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384079768",
+   "date": "2026-11-06"
   },
   {
    "title": "Freedom and Direct Democracy",

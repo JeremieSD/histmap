@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Labor won the May 2025 election in a landslide, with 94 of 150 seats, a record for any party, equal to the Coalition in 1996. The opposition changed its leader: Angus Taylor replaced Sussan Ley as Liberal leader on 13 February 2026, and Matt Canavan became leader of the Nationals on 11 March. One Nation now holds two House seats and five Senate seats, and in August it won a state by-election in Western Australia. On 28 November the Liberal–National Coalition beat the Labor government of Victoria. Jess Wilson became premier, and the Greens are projected to form the opposition there, a first for a party other than Labor or the Coalition. On 21 December about 17,500 people protested against the new Victorian government's plan to repeal the Statewide Treaty Act 2025.",
+   "text": "Labor won the May 2025 election in a landslide, with 94 of 150 seats, which ties the most that any party has won, set by the Coalition in 1996. The opposition changed its leader: Angus Taylor replaced Sussan Ley as Liberal leader on 13 February 2026, and Matt Canavan became leader of the Nationals on 11 March. One Nation now holds two House seats and five Senate seats, and in August it won a state by-election in Western Australia. On 28 November the Liberal–National Coalition beat the Labor government of Victoria. Jess Wilson became premier, and the Greens are projected to form the opposition there, a first for a party other than Labor or the Coalition. On 21 December about 17,500 people protested against the new Victorian government's plan to repeal the Statewide Treaty Act 2025.",
    "refs": [
     1,
     2,
@@ -59,7 +59,7 @@
    "text": "The next federal election takes place by 23 September 2028. Labor seeks a third term and the Coalition under Angus Taylor challenges it, with the Greens, One Nation and others also running.",
    "refs": [
     3,
-    9
+    13
    ]
   },
   {
@@ -74,7 +74,7 @@
    "text": "Smaller parties keep challenging the two big blocs. One Nation went from no House seats at the 2025 election to two, and Community Strong, formed in June 2026 by Zali Steggall and Allegra Spender, already holds two.",
    "refs": [
     3,
-    10
+    14
    ]
   }
  ],
@@ -83,7 +83,7 @@
    "date": "2028-09-23",
    "text": "Latest date for the next federal election",
    "refs": [
-    9
+    13
    ]
   }
  ],
@@ -100,8 +100,8 @@
   "text": "The Liberal and National parties form the Coalition, which holds 41 House seats. Seats shown are those of each party in the House as of 26 November 2026. The other 15 seats are held by One Nation 2, Community Strong 2, the Greens 1, Katter's Australian Party 1, Centre Alliance 1 and eight independents.",
   "refs": [
    3,
-   9,
-   11
+   13,
+   25
   ]
  },
  "parties": [
@@ -120,7 +120,7 @@
    "refs": [
     1,
     2,
-    12
+    26
    ]
   },
   {
@@ -137,7 +137,7 @@
    "refs": [
     2,
     4,
-    11
+    25
    ]
   },
   {
@@ -168,7 +168,7 @@
    ],
    "refs": [
     3,
-    13
+    27
    ]
   },
   {
@@ -180,7 +180,7 @@
    "aims": [],
    "refs": [
     3,
-    10
+    14
    ]
   },
   {
@@ -197,10 +197,55 @@
    ],
    "refs": [
     3,
-    14
+    28
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Australia. The national terrorism threat level is set at \"probable\". On 14 December 2025 two gunmen motivated by the Islamic State killed 15 people at a Hanukkah celebration at Bondi Beach. In 2024 the government accused Iran of state-sponsored terrorism, for allegedly organising two arson attacks in Melbourne, on a kosher restaurant and a synagogue. Organised crime syndicates deal in drugs and racketeering. Aboriginal, Norfolk Island and some state-based movements propose self-rule or new states, and they work through political parties and advocacy groups.",
+  "refs": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Australia is a rich country whose population keeps growing until 2100, but only through migration, since it has 1.6 children per woman. Heat, drought and a long coast are the main risks.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "At 1.6 children per woman, Australia is below the 2.1 that keeps a population stable, and it stays there in the UN projection. Even so, the UN expects the population to grow from 27 million now to 33 million in 2050 and 43 million in 2100, because of migration: natural increase was only 107,400 in the year to March 2025, while net overseas migration set a record of 536,000 in 2022-23. 30% of residents were born overseas, a larger share than in any other country over 10 million people. The share aged 65 or more rises from 18% to 24% by 2050. With fewer working-age people for each retiree, tax revenue will come under pressure while pension and care costs grow.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Australia is among the heaviest users of AI: 40% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world level. In high-income countries 34% of workers are in jobs that generative AI can change, with office work the most exposed. The state's National AI Plan (2025) aims to raise productivity and skilled jobs and to share the gains widely. Australia had no AI-specific law as of 2025 and relies on laws such as the Privacy Act. It set a voluntary AI safety standard in 2024 and proposed that guardrails for high-risk AI could become mandatory. In July 2026 Albanese announced an Office of AI to set standards and to regulate data centres.",
+    "refs": [
+     1,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Australia is the driest inhabited continent, and heat, bushfires, drought and floods are all growing. Annual temperatures have risen by more than 1.5 degrees since the early 20th century, and rain in the south-west has fallen by 10 to 20% since the 1970s. Up to 247,600 houses are at risk from flooding if the sea rises by 1.1 metres. Over a third of electricity now comes from renewables, but black coal still gave 37% in 2021-22, and the grid operator AEMO says that coal power could end before 2040. Climate also ties Australia to its neighbours: under the Falepili Union, up to 280 people a year from Tuvalu may move to Australia.",
+    "refs": [
+     6,
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Australia",
@@ -243,6 +288,26 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Oceania",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390900852",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Terrorism in Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388422829",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Organised crime in Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388423155",
+   "date": "2026-11-28"
+  },
+  {
    "title": "Australian House of Representatives",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389346991",
    "date": "2026-12-03"
@@ -251,6 +316,57 @@
    "title": "Community Strong Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392542589",
    "date": "2026-12-20"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392172603",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ageing of Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370358196",
+   "date": "2026-08-20"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Australia",
+   "url": "https://oecd.ai/en/dashboards/national/australia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389841616",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Renewable energy in Australia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388033962",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Effects of climate change on small island countries",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
+   "date": "2026-11-23"
   },
   {
    "title": "Liberal–National Coalition",

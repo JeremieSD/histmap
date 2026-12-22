@@ -35,7 +35,7 @@
   },
   {
    "title": "Economy",
-   "text": "India is the sixth-largest economy by nominal output, and nearly 70% of GDP comes from domestic consumption. The OECD expects growth of 7.5% in 2026, after 7.8% in 2025. Inflation was low at 2.4% in 2025. In October a trade pact with New Zealand took effect, and on 14 December India and the United States signed an interim trade deal that aims at $500 billion of yearly trade by 2030.",
+   "text": "India ranks fifth or sixth among the world's economies, depending on the count, and nearly 70% of GDP comes from domestic consumption. The OECD expects growth of 7.5% in 2026, after 7.8% in 2025. Inflation was low at 2.4% in 2025. In October a trade pact with New Zealand took effect, and on 14 December India and the United States signed an interim trade deal that aims at $500 billion of yearly trade by 2030.",
    "refs": [
     1,
     6,
@@ -87,7 +87,7 @@
    "date": "2027-07",
    "text": "Next presidential election, by members of parliament and state assemblies",
    "refs": [
-    9
+    28
    ]
   },
   {
@@ -103,7 +103,7 @@
    "refs": [
     2,
     3,
-    9
+    28
    ]
   }
  ],
@@ -137,7 +137,7 @@
    ],
    "refs": [
     2,
-    10
+    40
    ]
   },
   {
@@ -163,7 +163,7 @@
    "aims": [],
    "refs": [
     2,
-    11
+    41
    ]
   },
   {
@@ -175,7 +175,7 @@
    "aims": [],
    "refs": [
     2,
-    12
+    42
    ]
   },
   {
@@ -189,7 +189,7 @@
    ],
    "refs": [
     2,
-    13
+    43
    ]
   },
   {
@@ -204,8 +204,8 @@
    ],
    "refs": [
     2,
-    14,
-    15
+    44,
+    45
    ]
   },
   {
@@ -217,7 +217,7 @@
    "aims": [],
    "refs": [
     2,
-    16
+    46
    ]
   },
   {
@@ -233,7 +233,7 @@
    ],
    "refs": [
     2,
-    17
+    47
    ]
   },
   {
@@ -249,6 +249,213 @@
    ]
   }
  ],
+ "armed": {
+  "text": "India has several separate armed conflicts. In the north-east, insurgency has declined rapidly since the mid-2010s, but separatist groups remain, and since May 2023 ethnic violence between Meitei and Kuki-Zo people in Manipur has killed 306 people by government count (as of 3 September 2026). In Jammu and Kashmir, Pakistan-based militant groups are engaged in the insurgency; Lashkar-e-Taiba, Jaish-e-Mohammed and Hizbul Mujahideen are linked to Pakistan's intelligence service, the ISI. India declared victory over the Maoist (Naxalite) insurgency on 30 March 2026, after almost 60 years; two of its commanders are still at large and say that they will fight on. The Uppsala Conflict Data Program counted 609 deaths in 2025 and 77 in the first nine months of 2026.",
+  "refs": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "groups": [
+   {
+    "name": "Lashkar-e-Taiba",
+    "short": "LeT",
+    "stance": "fights",
+    "kind": "Pakistani jihadists",
+    "area": "Jammu and Kashmir and attacks elsewhere in India; based in Muridke, Pakistan",
+    "strength": null,
+    "aims": [
+     "Merge the whole of Kashmir with Pakistan"
+    ],
+    "now": "The UN lists it as a terrorist group. It is blamed for the 2008 Mumbai attacks, the 2025 Pahalgam attack and the 2026 Kulgam attack, and is often described as a proxy that Pakistan's intelligence service uses against India. Indian security forces killed two of its commanders in 2026.",
+    "refs": [
+     1,
+     12,
+     18
+    ]
+   },
+   {
+    "name": "The Resistance Front",
+    "short": "TRF",
+    "stance": "fights",
+    "kind": "Kashmiri militants, offshoot of Lashkar-e-Taiba",
+    "area": "Jammu and Kashmir",
+    "strength": null,
+    "aims": [
+     "Freedom of Jammu and Kashmir from India, as the group presents itself"
+    ],
+    "now": "Formed after the 2019 abrogation of the special status of Jammu and Kashmir. It is blamed for attacks on civilians, including Kashmiri Hindus and tourists, and on security forces. India and the United States list it as a terrorist organisation. It calls the US listing politically motivated.",
+    "refs": [
+     19,
+     20
+    ]
+   },
+   {
+    "name": "Jaish-e-Mohammed",
+    "short": "JeM",
+    "stance": "fights",
+    "kind": "Pakistani jihadists",
+    "area": "Kashmir and attacks elsewhere in India; based in Bahawalpur, Pakistan",
+    "strength": null,
+    "aims": [
+     "Separate Jammu and Kashmir from India and join it to Pakistan"
+    ],
+    "now": "Has attacked civilian, economic and military targets in India since 2000. Pakistan banned it in 2002, but it has reportedly kept operating, and it is allegedly backed by Pakistan's intelligence service.",
+    "refs": [
+     13,
+     15
+    ]
+   },
+   {
+    "name": "Hizbul Mujahideen",
+    "short": "HM",
+    "stance": "fights",
+    "kind": "Kashmiri Islamist militants",
+    "area": "Jammu and Kashmir; headquartered in Muzaffarabad, in Pakistan-administered Kashmir",
+    "strength": null,
+    "aims": [
+     "Separate Kashmir from India and merge it with Pakistan"
+    ],
+    "now": "Fighting in the Kashmir insurgency since 1989 and claiming armed attacks there. India, the United States, the EU and Canada list it as a terrorist organisation.",
+    "refs": [
+     14,
+     15
+    ]
+   },
+   {
+    "name": "Kanglei Yawol Kanna Lup",
+    "short": "KYKL",
+    "stance": "fights",
+    "kind": "Meitei Maoist separatists",
+    "area": "Manipur",
+    "strength": "About 2,400 (2023)",
+    "aims": [
+     "Secession of Manipur from India"
+    ],
+    "now": "Banned by the Indian government. It is one of the Meitei groups in a state where ethnic violence has continued since May 2023; three people died in Manipur on 19 October 2026.",
+    "refs": [
+     1,
+     11,
+     15,
+     21
+    ]
+   },
+   {
+    "name": "Kuki National Army",
+    "short": "KNA",
+    "stance": "truce",
+    "kind": "Kuki-Zo militants",
+    "area": "Manipur hills; also Sagaing Region in Myanmar",
+    "strength": null,
+    "aims": [
+     "A Kuki homeland called Zale'n-gam in Manipur and parts of Myanmar"
+    ],
+    "now": "Has been a party to the Suspension of Operations agreement with India and Manipur since 22 August 2008, which confines its fighters to camps in the Manipur hills.",
+    "refs": [
+     15,
+     22
+    ]
+   },
+   {
+    "name": "National Socialist Council of Nagaland",
+    "short": "NSCN",
+    "stance": "truce",
+    "kind": "Naga separatists, in several factions",
+    "area": "Nagaland and the north-east of India; also north-west Myanmar",
+    "strength": "About 5,000 in the NSCN-IM faction; fewer than 500 in NSCN-K",
+    "aims": [
+     "Reportedly a sovereign Naga state, Nagalim, for all areas where Nagas live in India and Myanmar"
+    ],
+    "now": "Signed a peace accord with the Indian government. Only the K-YA faction is still actively fighting.",
+    "refs": [
+     10,
+     23,
+     24
+    ]
+   },
+   {
+    "name": "United Liberation Front of Asom",
+    "short": "ULFA-I",
+    "stance": "fights",
+    "kind": "Assamese separatists",
+    "area": "Assam; its fighters are based mostly in Myanmar",
+    "strength": "More than 1,000 (2020)",
+    "aims": [
+     "An independent, sovereign Assam for the indigenous Assamese people"
+    ],
+    "now": "A pro-truce faction has surrendered; the ULFA-I faction is still active. India banned it and has designated it a terrorist organisation since 1990.",
+    "refs": [
+     10,
+     25
+    ]
+   },
+   {
+    "name": "Babbar Khalsa",
+    "short": "BKI",
+    "stance": "other",
+    "kind": "Sikh separatists",
+    "area": "Punjab; also North America and Europe",
+    "strength": null,
+    "aims": [
+     "An independent Sikh state, Khalistan, in the Punjab region"
+    ],
+    "now": "Founded in 1978, it took part in the Punjab insurgency of the 1980s. The Indian Army suppressed the wider Khalistan movement. Several governments list it as a terrorist entity.",
+    "refs": [
+     26,
+     27
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "India is expected to peak at 1.7 billion people around 2061 and then shrink. Its large workforce in the next decades only becomes a gain if the economy makes jobs, especially for women, at a time when AI changes office and software work.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "India has about 1.48 billion people, and its fertility rate of 1.9 children per woman is already below the 2.1 that keeps a population stable. The UN expects the number to rise to 1.68 billion in 2050, peak at 1.70 billion in 2061 and fall to 1.51 billion by 2100. The median age goes from 29 to 38 by 2050, and the share of people over 65 from 8% to 15%. The number of children under 15 has been falling since 2011, so schools see fewer pupils while more people reach working age and then old age. About 69% of people are aged 15 to 64, a share that falls to 56% by 2100. The World Bank says the gain depends on raising women's participation in the labour force from 35.6% to 50% by 2047.",
+    "refs": [
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "India is both a large user and a producer of AI. About 18% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world figure. About 20% of workers (2025) are in jobs that AI can change, and 4.3% in jobs where most tasks can be automated. The country has the second-largest pool of AI talent, a large chip design workforce, and the most data centre capacity in Asia and the Pacific outside China. Its outsourcing industry has moved from call centres to software, consultancy and engineering, so software and services are where AI is most likely to change jobs. The state's approach is light: the AI Governance Guidelines of November 2025 are not a law, and India has no binding AI law, only rules since February 2026 on labelling AI-made content.",
+    "refs": [
+     6,
+     32,
+     33,
+     34,
+     35
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "India is the world's fifth-largest economy by the World Bank's count and aims to reach high-income status by 2047. To do so it needs average growth of 7.8% a year for two decades and a higher investment rate. Extreme poverty fell to 2.3% in 2022-23, but informal work, low female participation and unequal health and schooling remain. The country has the second-largest labour force, with 607 million workers, so the need for jobs is large, especially for women.",
+    "refs": [
+     6,
+     31
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "India is the third-largest emitter, about 7% of the world's total, though its per-person emissions are below the global average. It has committed to net zero by 2070. Renewables passed half of installed power capacity in 2025, five years ahead of schedule, but about 70% of power generated still comes from fossil fuels and nuclear. The danger at home is heat and water: the 2022 heatwave reached 51 °C and climate change made it far more likely, droughts are expected to grow in the north and north-west, and the retreat of Himalayan glaciers threatens the flow of the Ganges, the Brahmaputra and other rivers. The economy and farming depend on the monsoon and the rivers.",
+    "refs": [
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in India",
@@ -291,9 +498,162 @@
    "date": "2026-12-22"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Insurgency in Northeast India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392677171",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Manipur conflict (2023–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389186221",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Lashkar-e-Taiba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387794059",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Jaish-e-Mohammed",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388123727",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Hizbul Mujahideen",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391450550",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Uppsala Conflict Data Program, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Naxalite–Maoist insurgency",
+   "url": "https://en.wikipedia.org/wiki/Naxalite%E2%80%93Maoist_insurgency",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "India–Pakistan wars and conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392531686",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The Resistance Front",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391122067",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "The Resistance Front",
+   "url": "https://en.wikipedia.org/wiki/The_Resistance_Front",
+   "date": "2026-12-12",
+   "publisher": "Wikipedia"
+  },
+  {
+   "title": "Kanglei Yawol Kanna Lup",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383622276",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Kuki National Army",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388237931",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Naga conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379068393",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "National Socialist Council of Nagaland",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390366067",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "United Liberation Front of Asom",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388636181",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Separatist movements of India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392474369",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Babbar Khalsa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392401719",
+   "date": "2026-12-19"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392072464",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "India: overview",
+   "url": "https://www.worldbank.org/en/country/india/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Artificial intelligence industry in India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389640417",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Regulation of artificial intelligence",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392268548",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Climate change in India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392474310",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Climate change in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Sea level rise",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392616398",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Renewable energy in India",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388155027",
+   "date": "2026-11-26"
   },
   {
    "title": "Bharatiya Janata Party",

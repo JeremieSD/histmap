@@ -30,13 +30,14 @@
   },
   {
    "title": "Economy",
-   "text": "Serbia is an upper-middle-income country with a large services sector. Foreign-owned factories drive industry, above all car assembly and car parts, and exports reached $37.3 billion in 2025. Imports are larger than exports. Belgrade produces about 42% of national income. Unemployment is above 7%, and the 2026 IRI poll lists corruption, polarisation and the cost of living as the main concerns. The new majority promises to reduce fixed-term jobs and medicine prices.",
+   "text": "Serbia is an upper-middle-income country with a large services sector. Foreign-owned factories drive industry, above all car assembly and car parts, and exports reached $37.3 billion in 2025. Imports are larger than exports. Belgrade produces about 42% of national income. The World Bank says unemployment fell to 7.2% in the second quarter of 2026, and the 2026 IRI poll lists corruption, polarisation and the cost of living as the main concerns. The new majority promises to reduce fixed-term jobs and medicine prices.",
    "refs": [
     1,
     3,
     6,
     7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -94,8 +95,8 @@
    "date": "2030-10",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9,
-    10
+    12,
+    13
    ]
   }
  ],
@@ -113,7 +114,7 @@
   "refs": [
    1,
    4,
-   10
+   13
   ]
  },
  "parties": [
@@ -132,7 +133,7 @@
    "refs": [
     1,
     7,
-    10
+    13
    ]
   },
   {
@@ -146,8 +147,8 @@
     "In its 2012 campaign: lower subsidies and fewer MPs, ministries and agencies"
    ],
    "refs": [
-    10,
-    11
+    13,
+    21
    ]
   },
   {
@@ -161,8 +162,8 @@
     "Oppose European integration and keep closer ties with Russia"
    ],
    "refs": [
-    10,
-    12
+    13,
+    22
    ]
   },
   {
@@ -176,8 +177,8 @@
     "Socially conservative views"
    ],
    "refs": [
-    10,
-    13
+    13,
+    23
    ]
   },
   {
@@ -191,8 +192,8 @@
     "Serbian membership of the EU and NATO"
    ],
    "refs": [
-    10,
-    14
+    13,
+    24
    ]
   },
   {
@@ -207,8 +208,8 @@
     "Change the immigration system"
    ],
    "refs": [
-    10,
-    15
+    13,
+    25
    ]
   },
   {
@@ -223,11 +224,59 @@
     "Keep ties with Russia and China, and oppose recognition of Kosovo"
    ],
    "refs": [
-    10,
-    16
+    13,
+    26
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Serbia. Crime in Serbia includes organised crime, corruption and mass shootings, among others, and the police combat it.",
+  "refs": [
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "The UN expects Serbia to lose about a sixth of its people by 2050, because few children are born and many people leave. Whether the growing technology sector can offset a smaller workforce, and how well the country handles heat, drought and floods, will shape how it copes.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Serbia has 1.5 children per woman, and the UN expects the population to fall from 6.6 million now to 5.5 million in 2050 and 3.7 million in 2100. Emigration adds to this: for decades Serbia has lost about 12,000 people a year on net, and about 800,000 people born in Serbia live abroad. Russians who came after 2022, and South Asian workers, tipped the balance to a gain only in some years. The median age is 45, and by 2050 the share of people over 65 rises from 23% to 29%, while the working-age share falls from 62% to 58%. Youth unemployment was 22% in 2026, which the World Bank links to skills mismatches and few jobs.",
+    "refs": [
+     9,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "About 24% of people aged 15 to 64 used a generative AI tool in early 2026, up from 20% a year before. In 2019, about 25% of workers were in jobs that AI can change. The ICT sector is now Serbia's largest export category, and a large data centre in Kragujevac is planned to grow from 14 to 54 MW by 2030. An AI car insurance firm became Serbia's first start-up worth over a billion dollars in 2026. The state's AI strategy covered 2020 to 2025. Public AI projects include chatbots for state websites, tools to help vineyards and flood forecasting.",
+    "refs": [
+     1,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "The World Bank expects growth above 3% in 2026 after a weaker 2025, and 3 to 4% a year in the medium term, led by consumption. The risks are large state-owned firms and delayed reforms. Research spending is only 1% of GDP, below the European average of over 2%, and exports rely on foreign-owned car plants and metals. A shrinking working-age population will make skills and productivity matter more.",
+    "refs": [
+     1,
+     9
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Serbia has seen more heat waves, floods and droughts in recent years, and its warming trend is above the global one, above all in summer. Extreme weather cost 10.45 billion euros between 2020 and 2024, and droughts hit farming, fruit and wine. Floods are the main natural disaster and are expected to grow. Coal still gave 45% of energy in 2021, and renewables 16%. Only a small share of waste water is treated, and plans to cut air pollution would cost 2.6 billion euros. As an EU candidate, Serbia must also meet EU environmental standards.",
+    "refs": [
+     19,
+     20
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Serbia",
@@ -270,6 +319,22 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Serbia: overview",
+   "url": "https://www.worldbank.org/en/country/serbia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1361418237",
+   "date": "2026-06-27"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -278,6 +343,41 @@
    "title": "National Assembly (Serbia)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392711325",
    "date": "2026-12-21"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390079444",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "ILOSTAT: employment by exposure to generative AI",
+   "url": "https://ilostat.ilo.org/data/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Serbia",
+   "url": "https://oecd.ai/en/dashboards/national/serbia",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Environmental issues in Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391846144",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Energy in Serbia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385634691",
+   "date": "2026-11-14"
   },
   {
    "title": "Serbian Progressive Party",

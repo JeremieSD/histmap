@@ -29,27 +29,29 @@
   },
   {
    "title": "Economy",
-   "text": "Economic reforms since 2016 made the currency fully exchangeable and brought record foreign investment, with partners such as China, Russia, Turkey, Saudi Arabia and the UAE. Growth was 7.8% in 2025, and the World Bank forecasts 6.4% for 2026. Inflation was 8.8% in 2025. The country is a large producer of gold, gas and cotton, and its economy is the second largest in Central Asia after Kazakhstan.",
+   "text": "Economic reforms since 2016 made the currency fully exchangeable and brought record foreign investment, with partners such as China, Russia, Turkey, Saudi Arabia and the UAE. Growth was about 7.7% in 2025, and the World Bank now expects 7.9% for 2026. Inflation was 8.8% in 2025 and is expected to fall to about 7% in 2026. The country is a large producer of gold, gas and cotton, and its economy is the second largest in Central Asia after Kazakhstan.",
    "refs": [
     1,
     5,
-    6
+    6,
+    7
    ]
   },
   {
    "title": "Foreign relations",
    "text": "On 15 December 2026 Mirziyoyev and the leaders of the United States, Armenia, Azerbaijan, Kazakhstan and Turkey signed a declaration in Florida to expand the Trump Route, a planned trade and transit corridor that links Central Asia to Europe through the South Caucasus and bypasses Russia and Iran. In March the president of Tajikistan made a state visit to Tashkent, where a Tajik embassy was opened.",
    "refs": [
-    7
+    8
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Fast growth continues: the World Bank forecasts 6.7% in 2027 and 6.8% in 2028 after 6.4% in 2026.",
+   "text": "Fast growth continues: the World Bank expects 7.9% in 2026, driven by domestic demand, while slower growth in Russia and China and the conflict in the Middle East are the main risks.",
    "refs": [
-    6
+    6,
+    7
    ]
   },
   {
@@ -57,15 +59,15 @@
    "text": "The ruling party and its allies keep control of the parliament in the next election, due in October 2029. All parliamentary parties are loyal to the president and the OSCE saw no genuine choice in 2024.",
    "refs": [
     2,
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "likelihood": "possible",
    "text": "The Trump Route moves from declaration to building. It was only agreed in December 2026 and is still a planned corridor, so progress depends on later agreements.",
    "refs": [
-    7
+    8
    ]
   }
  ],
@@ -74,15 +76,15 @@
    "date": "2029-10",
    "text": "Parliamentary election",
    "refs": [
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "date": "2030-07",
    "text": "Latest date for the next presidential election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -100,9 +102,9 @@
   "refs": [
    2,
    4,
-   9,
-   10,
-   11
+   12,
+   19,
+   20
   ]
  },
  "parties": [
@@ -118,7 +120,7 @@
    ],
    "refs": [
     4,
-    9
+    12
    ]
   },
   {
@@ -133,8 +135,8 @@
     "A society built on a liberal market economy and growth of scientific and technical skills"
    ],
    "refs": [
-    9,
-    10
+    12,
+    19
    ]
   },
   {
@@ -148,8 +150,8 @@
     "A social market economy and a universal welfare state"
    ],
    "refs": [
-    9,
-    11
+    12,
+    20
    ]
   },
   {
@@ -163,8 +165,8 @@
     "Non-intervention in foreign policy"
    ],
    "refs": [
-    9,
-    12
+    12,
+    21
    ]
   },
   {
@@ -179,12 +181,58 @@
     "Limit transplanting of trees older than 10 years, and strip land rights from entrepreneurs who cut trees illegally for building"
    ],
    "refs": [
-    9,
-    13,
-    14
+    12,
+    22,
+    23
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Uzbekistan. The Islamic Movement of Uzbekistan, once the greatest threat to the Karimov government, has been greatly weakened since 2001. The largest attacks were the Tashkent bombings of 1999, the IMU invasions of 2000 to 2001 and the Tashkent attacks of 2004.",
+  "refs": [
+   9,
+   10
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Uzbekistan will be the largest country of Central Asia by far, with about 52 million people in 2050, and must create work for a young and growing workforce. Water, mostly used for cotton, and the pace of market reform decide how well it can.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects the population to grow from 37.7 million in 2026 to 52.2 million in 2050 and 74.4 million in 2100 (the World Bank gives 38.5 million for July 2026). The fertility rate of 3.4 children per woman is expected to fall to 2.6 in 2050. The median age stays near 27 to 28 until 2050, and the working-age share is about 62%, so a large group of young people looks for work every year. The country held its first census since independence in February 2026, and until then most figures were estimates, because the last census was in 1989. At least 10% of the labour force works abroad, mostly in Russia.",
+    "refs": [
+     7,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 7% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The state has moved on rules and plans: it adopted its first decree on AI to build a domestic AI sector, set up a research institute in Tashkent, and has a strategy for AI until 2030 that names health, education, farming, banking, energy, tax and customs. In April 2025 the Legislative Chamber approved in a first reading a bill on AI that would require labels on AI-made content; reported cases of fake AI content grew from 1,129 in 2023 to 3,553 in 2024. As the strategy aims at practical uses in public services, the first effects are likely to show there before they show in jobs.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Growth averaged 6% a year from 2017 to 2025 after market reforms, poverty fell from 17.0% to 5.8% between 2021 and 2025, and the middle class grew from 37% to over 72%. The World Bank says that 22% of people could still fall back into poverty, and that the economy must create more and better jobs by reducing state dominance and opening sectors. It expects that joining the WTO could add up to 17% to GDP. Remittances reached a record 9.2 billion dollars in the first half of 2026, so a weaker Russia is a risk. Public debt is about 28% of GDP.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Uzbekistan is highly exposed to water stress. Farming uses about 84% of the water, much of it for cotton, and the Aral Sea has shrunk to about 10% of its former area; salt and heavy elements in the soil are worst in Karakalpakstan. The World Bank expects that more than a fifth of the population of 2030, about 8 million people, will live in areas of very high climate risk, and cotton and fruit crops are expected to suffer. The country has no overarching national climate policy. In 2012 gas gave 73.8% of electricity and hydropower 21.4%.",
+    "refs": [
+     1,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Uzbekistan",
@@ -217,9 +265,25 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Uzbekistan: overview",
+   "url": "https://www.worldbank.org/en/country/uzbekistan/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "2026 in Uzbekistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392006140",
    "date": "2026-12-17"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Terrorism in Uzbekistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382725724",
+   "date": "2026-10-29"
   },
   {
    "title": "List of next general elections",
@@ -230,6 +294,36 @@
    "title": "Legislative Chamber of Uzbekistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
    "date": "2026-11-29"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Uzbekistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388374353",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OECD.AI: national AI policies of Uzbekistan",
+   "url": "https://oecd.ai/en/dashboards/national/uzbekistan",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Science and technology in Uzbekistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388525711",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Energy in Uzbekistan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1332746869",
+   "date": "2026-01-13"
   },
   {
    "title": "Milliy Tiklanish",

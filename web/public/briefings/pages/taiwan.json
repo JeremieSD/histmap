@@ -63,8 +63,8 @@
    "text": "Presidential and legislative elections are due by 15 January 2028, and the winner of the presidency is due to take office on 20 May 2028. Lai Ching-te may seek a second term.",
    "refs": [
     3,
-    6,
-    7
+    10,
+    11
    ]
   },
   {
@@ -72,14 +72,14 @@
    "text": "The government stays a minority until then. The Democratic Progressive Party has 51 seats against 62 for the Kuomintang and Taiwan People's Party, and the next vote is due in 2028.",
    "refs": [
     3,
-    8
+    12
    ]
   },
   {
    "likelihood": "possible",
    "text": "The rules of the presidential election change. Kuomintang legislators proposed a two-round system for 2028, but Democratic Progressive Party lawmakers call it unconstitutional, and another Kuomintang legislator worried about the cost.",
    "refs": [
-    7
+    11
    ]
   }
  ],
@@ -89,14 +89,14 @@
    "text": "Presidential and legislative elections",
    "refs": [
     3,
-    6
+    10
    ]
   },
   {
    "date": "2028-05-20",
    "text": "Inauguration of the president elected in 2028",
    "refs": [
-    7
+    11
    ]
   }
  ],
@@ -141,7 +141,7 @@
    ],
    "refs": [
     3,
-    9
+    20
    ]
   },
   {
@@ -157,7 +157,7 @@
    "refs": [
     3,
     5,
-    8
+    12
    ]
   },
   {
@@ -172,11 +172,71 @@
     "A more left-wing line than the Democratic Progressive Party on labour and welfare"
    ],
    "refs": [
-    10,
-    11
+    21,
+    22
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict is going on in Taiwan, although China claims sovereignty over the island. The Taiwan independence movement works through political parties and advocacy groups and has no known armed wing. The three largest triads are the Bamboo Union, the Four Seas Gang and the Heavenly Way Gang; triads in Taiwan have been investigated for links to the Chinese government. Crime rates are among the lowest in the world.",
+  "refs": [
+   4,
+   6,
+   7,
+   8,
+   9
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Taiwan will have fewer and much older people by 2050, while its economy leans ever more on a single industry: the chips that run AI. Its future depends on that industry and on the pressure from China.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Taiwan has fewer than one child per woman, far below the 2.1 that keeps a population stable. The UN expects the population to fall from 23 million now to 19 million in 2050 and 10 million in 2100. The median age rises from 45 to 56 by 2050, when 39% of people are 65 or older. Experts in Taiwan expect the number of dependants for every 100 workers to rise from 35 in 2018 to 93 by 2060. That puts the national health insurance and the support of old people under strain, since fewer workers will pay for them.",
+    "refs": [
+     1,
+     13,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "Taiwan is at the centre of AI, not only a user of it. It makes over 90% of the world's most advanced AI chips, and chips and other AI-related equipment are about 80% of exports, up from about half before the pandemic. Its other exports have fallen by 40% since 2022 under rising competition from China. In 2024 the state named semiconductors, AI, defence, cybersecurity and communications as its five trusted industries. About a third of people aged 15 to 64 used a generative AI tool in early 2026, well above the world level. Office work is the kind of job most exposed to change by AI. In Taiwan the larger risk is dependence: so much of the economy rests on the demand for one product.",
+    "refs": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "In January 2026 Taiwan agreed that its chip and technology firms will invest US$250 billion in the United States, in return for lower US tariffs. Taiwan's economy is therefore tied closely to the US market and to the AI boom. TSMC, the world's largest chip maker, is based here. Because chips are 80% of exports, a fall in AI demand or a new tariff dispute would reach the whole economy.",
+    "refs": [
+     1,
+     2,
+     15
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Sea level around Taiwan is rising at twice the global rate, according to a 2020 Greenpeace report. It says that six municipalities with more than 70% of the people are at risk from sea level and storm surges. Fewer typhoons now bring rain to the reservoirs, which led to water shortages and a drought. Hot days above 36 degrees in the plains could rise from under one a year in 2021 to 48 a year by 2100 if warming is not held to 1.5 degrees. Renewables gave 16.8% of electricity in 2024, well short of the 20% by 2025 that the state set as a target in 2021. The government's nuclear-free policy was challenged in a referendum in November 2026. The state has pledged to cut emissions by 20% by 2030 and 50% by 2050, against 2005.",
+    "refs": [
+     2,
+     18,
+     19
+    ]
+   },
+   {
+    "title": "Power and security",
+    "text": "China claims Taiwan, which the Republic of China government has governed since 1949, and the parties in Taiwan disagree on how to deal with that. Taiwan makes over 90% of the world's most advanced AI chips, so a crisis over the island would reach the world economy.",
+    "refs": [
+     7,
+     15
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Taiwan",
@@ -204,6 +264,26 @@
    "date": "2026-12-20"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Asia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Organized crime in Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1339086003",
+   "date": "2026-02-18"
+  },
+  {
+   "title": "Crime in Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1337384211",
+   "date": "2026-02-09"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -217,6 +297,42 @@
    "title": "Next Taiwanese legislative election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392054714",
    "date": "2026-12-17"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391890084",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Economy of Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390514897",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
+  },
+  {
+   "title": "Climate change in Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1311521392",
+   "date": "2025-09-15"
+  },
+  {
+   "title": "Renewable energy in Taiwan",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388695196",
+   "date": "2026-11-29"
   },
   {
    "title": "Kuomintang",

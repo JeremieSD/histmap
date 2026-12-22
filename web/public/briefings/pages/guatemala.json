@@ -2,7 +2,7 @@
  "id": "guatemala",
  "name": "Guatemala",
  "asOf": "2026-12-22",
- "summary": "President Bernardo Arévalo, an anti-corruption reformer, leads a bloc of 25 in the 160-seat Congress and cannot run again in the June 2027 election. His party was cancelled in March 2026. Prison revolts, gang violence and a new US tariff add to the pressure.",
+ "summary": "President Bernardo Arévalo, an anti-corruption reformer, leads a bloc of 24 in the 160-seat Congress and cannot run again in the June 2027 election. His party was cancelled in March 2026. Prison revolts, gang violence and a new US tariff add to the pressure.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -38,11 +38,12 @@
   },
   {
    "title": "Economy",
-   "text": "Guatemala has the largest economy in Central America, with growth of 4.3% in 2025. Still, 56% of people live in poverty, most jobs are informal, and money sent home from the United States is the largest source of foreign income. In July 2026 the United States put a 10% tariff on Guatemala, citing alleged forced labour in supply chains.",
+   "text": "Guatemala has the largest economy in Central America, with growth of 4.3% in 2025. Still, poverty is wide (56% by the national line in 2024; the World Bank counts 45% on less than US$8.30 a day), most jobs are informal, and money sent home from the United States is the largest source of foreign income. In July 2026 the United States put a 10% tariff on Guatemala, citing alleged forced labour in supply chains.",
    "refs": [
     1,
     2,
-    7
+    7,
+    8
    ]
   }
  ],
@@ -51,8 +52,8 @@
    "likelihood": "likely",
    "text": "A new president will be chosen in 2027, as Arévalo is barred from a second term. The election is in June 2027, with a runoff in August if nobody wins a majority.",
    "refs": [
-    8,
-    9
+    12,
+    13
    ]
   },
   {
@@ -66,7 +67,7 @@
    "likelihood": "possible",
    "text": "The legislative coalition of President Arévalo is expected to seek a reform of the Electoral Law before the 2027 vote.",
    "refs": [
-    8
+    12
    ]
   },
   {
@@ -75,7 +76,7 @@
    "refs": [
     4,
     6,
-    8
+    12
    ]
   }
  ],
@@ -84,14 +85,14 @@
    "date": "2027-06",
    "text": "General election: president, vice president, all 160 members of Congress and all mayors",
    "refs": [
-    8
+    12
    ]
   },
   {
    "date": "2027-08",
    "text": "Presidential runoff, if no candidate wins a majority in June",
    "refs": [
-    8
+    12
    ]
   }
  ],
@@ -119,10 +120,16 @@
    "role": "government",
    "position": "Centre-left, social democratic",
    "seats": 24,
-   "aims": [],
+   "aims": [
+    "Create a National Anti-Corruption System with an anti-corruption cabinet and an independent oversight commission (2023 plan)",
+    "Reform the Penal Code so that people convicted of corruption lose civil rights (\"civil death\") (2023 plan)",
+    "Build a public specialised cancer hospital, costing about Q800 million (2023 plan)"
+   ],
    "refs": [
     4,
-    6
+    6,
+    19,
+    20
    ]
   },
   {
@@ -134,7 +141,7 @@
    "aims": [],
    "refs": [
     4,
-    10
+    21
    ]
   },
   {
@@ -149,7 +156,7 @@
    ],
    "refs": [
     4,
-    11
+    22
    ]
   },
   {
@@ -164,8 +171,8 @@
    ],
    "refs": [
     4,
-    12,
-    13
+    23,
+    24
    ]
   },
   {
@@ -177,7 +184,7 @@
    "aims": [],
    "refs": [
     4,
-    14
+    25
    ]
   },
   {
@@ -189,7 +196,7 @@
    "aims": [],
    "refs": [
     4,
-    15
+    26
    ]
   },
   {
@@ -201,7 +208,7 @@
    "aims": [],
    "refs": [
     4,
-    16
+    27
    ]
   },
   {
@@ -224,7 +231,7 @@
    "aims": [],
    "refs": [
     4,
-    17
+    28
    ]
   },
   {
@@ -236,7 +243,7 @@
    "aims": [],
    "refs": [
     4,
-    18
+    29
    ]
   },
   {
@@ -248,7 +255,7 @@
    "aims": [],
    "refs": [
     4,
-    19
+    30
    ]
   },
   {
@@ -260,10 +267,84 @@
    "aims": [],
    "refs": [
     4,
-    20
+    31
    ]
   }
  ],
+ "armed": {
+  "text": "No civil war is going on in Guatemala, but violent crime and street gangs are a major security problem. Gang-affiliated inmates took 46 guards and staff hostage in three prisons in January 2026, and retaliatory attacks then killed at least seven police officers, according to the authorities; the president declared a 30-day state of emergency. Guatemala has one of the highest rates of violent crime and homicide in Latin America, and prison overcrowding has been linked to extortion and gang activity. The Mexican drug war also reaches into the country.",
+  "refs": [
+   9,
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "name": "Barrio 18",
+    "short": null,
+    "stance": "other",
+    "kind": "Street gang",
+    "area": "Three prisons in and around Guatemala City (riots of January 2026)",
+    "strength": null,
+    "aims": [],
+    "now": "Its leader Aldo Duppie is jailed. In January 2026 gang-affiliated inmates held 46 guards and staff hostage after administrators moved to limit the privileges of gang leaders, among them his. Retaliatory attacks followed.",
+    "refs": [
+     11
+    ]
+   },
+   {
+    "name": "Mara Salvatrucha",
+    "short": "MS-13",
+    "stance": "other",
+    "kind": "Street gang",
+    "area": "Guatemala",
+    "strength": null,
+    "aims": [],
+    "now": "The rival of Barrio 18. The United States named both gangs foreign terrorist organisations in September 2025, and Guatemala's Congress followed a month later.",
+    "refs": [
+     11
+    ]
+   }
+  ]
+ },
+ "longTerm": {
+  "summary": "Guatemala will keep growing until about 2077, from 19 million to almost 25 million people in 2050, and it stays young for decades. Whether it can give so many young people schooling, food and formal work, in a country where farms are hit by frost and drought, decides its future.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "Guatemala is young: the median age is 24, and the UN expects the 2.2 children per woman to fall to 1.9 in 2050. The population still grows from 19.0 million now to 24.7 million in 2050 and peaks at 27.2 million in 2077. The share of working age rises from 64% to 69% by 2050, so many young people will look for work each year. The World Bank says that high informality (64.9% in early 2026) and low productivity limit good jobs, and that women take part in the labour force far less than men.",
+    "refs": [
+     8,
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 16% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world, up from 14% a year earlier (Microsoft estimate). Most jobs are informal, low in productivity and, for about half of the workforce, in farming, so little of the work is of the office kind that AI changes first. Chronic malnutrition affects 46% of children under five, and the World Bank puts education and health first. Without reliable electricity, internet and skills, it warns, AI can widen the gap between countries.",
+    "refs": [
+     8,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Guatemala has the largest economy in Central America, with growth that averaged 3.6% a year in 2015 to 2025, supported by remittances and a young workforce, and public debt of only about 27% of GDP. Even so, the World Bank estimates that 45.4% of people will live on less than US$8.30 a day in 2026 (the national poverty line gives a higher share). It says that closing these gaps will need better education, health, infrastructure and institutions. The World Bank expects growth of about 3.8% a year in 2027 and 2028 as remittance growth moderates.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Guatemala is one of the 10 nations most vulnerable to climate change, and it ranked second on the Global Climate Risk Index in 2010. About half of the workforce is in farming. Hard frosts in the western highlands have become more frequent since 2013, and food shortages have grown in the dry corridor in the east and south. About 300,000 subsistence farmers reported crop loss from drought in 2018. Poor harvests have been named as one reason for migration to the United States. Guatemala emitted 40 million tonnes of greenhouse gases in 2011, 40% from land-use change and forestry.",
+    "refs": [
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Guatemala",
@@ -301,6 +382,28 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Guatemala: overview",
+   "url": "https://www.worldbank.org/en/country/guatemala/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Crime in Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389078659",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Guatemala's president declares 30-day state of emergency after prison riots",
+   "url": "https://www.aljazeera.com/news/2026/1/19/guatemalas-president-declares-30-day-state-of-emergency-after-prison-riots",
+   "date": "2026-01-19",
+   "publisher": "Al Jazeera"
+  },
+  {
    "title": "2027 Guatemalan general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391335170",
    "date": "2026-12-13"
@@ -309,6 +412,44 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391100446",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Climate change in Guatemala",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391829420",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Los ejes del plan de gobierno de Semilla",
+   "url": "https://www.prensalibre.com/guatemala/elecciones-generales-guatemala-2023/los-ejes-del-plan-de-gobierno-de-semilla/",
+   "date": "2023-08-15",
+   "publisher": "Prensa Libre"
+  },
+  {
+   "title": "Binomio presidencial de Semilla presenta plan anticorrupción",
+   "url": "https://emisorasunidas.com/2023/08/02/binomio-presidencial-semilla-plan-anticorrupcion/",
+   "date": "2023-08-02",
+   "publisher": "Emisoras Unidas"
   },
   {
    "title": "Vamos (Guatemala)",

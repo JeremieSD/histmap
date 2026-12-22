@@ -35,10 +35,11 @@
   },
   {
    "title": "Economy",
-   "text": "Mining is the largest sector, followed by public administration and manufacturing, and the economy is closely tied to South Africa. Unemployment is about 19%, and it is higher among young people. Poverty remains significant, and income inequality is among the highest in the world. Growth fell to 1.7% in 2025, and the World Bank expects it to recover to 2.7% in 2026.",
+   "text": "Mining is the largest sector, followed by public administration and manufacturing, and the economy is closely tied to South Africa. Unemployment is 36.9% of the working-age population, and it is higher among young people and women. Poverty remains significant, and income inequality is among the highest in the world. Growth fell to 1.7% in 2025, and the World Bank expects it to recover to 1.9% in 2026.",
    "refs": [
     1,
-    6
+    6,
+    7
    ]
   },
   {
@@ -46,9 +47,9 @@
    "text": "SWAPO seems to be losing support among young voters, who are unhappy with low employment: its vote share fell from 87% in 2014 to 56% in 2019. Land reform is a central theme of several opposition parties. In May 2026 a minibus and a truck crashed on the B1 highway near Otjiwarongo and 11 people died.",
    "refs": [
     3,
-    7,
     8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -57,17 +58,18 @@
    "refs": [
     1,
     4,
-    7
+    8
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth improves slowly: the World Bank forecasts 2.7% in 2026 and 3.4% in both 2027 and 2028, but high unemployment remains a pressure on the government.",
+   "text": "Growth improves slowly: the World Bank forecasts 1.9% in 2026 and 3.4% in both 2027 and 2028, but high unemployment remains a pressure on the government.",
    "refs": [
     1,
-    6
+    6,
+    7
    ]
   },
   {
@@ -77,7 +79,7 @@
     2,
     3,
     4,
-    10
+    13
    ]
   },
   {
@@ -95,7 +97,7 @@
    "text": "Latest date for the next general election; the Assembly's five-year term points to 2029",
    "refs": [
     2,
-    10
+    13
    ]
   }
  ],
@@ -147,7 +149,7 @@
    "refs": [
     2,
     5,
-    11
+    19
    ]
   },
   {
@@ -161,7 +163,7 @@
     "Youth empowerment and social reform"
    ],
    "refs": [
-    8
+    9
    ]
   },
   {
@@ -172,7 +174,7 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    12
+    20
    ]
   },
   {
@@ -186,7 +188,7 @@
     "Agrarian reform and a federal system"
    ],
    "refs": [
-    9
+    10
    ]
   },
   {
@@ -197,7 +199,7 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    13
+    21
    ]
   },
   {
@@ -211,7 +213,7 @@
     "An end to foreign exploitation of the country's natural resources"
    ],
    "refs": [
-    14
+    22
    ]
   },
   {
@@ -225,7 +227,7 @@
     "An end to Namibian trade and diplomatic ties with Israel, as it called for in 2009"
    ],
    "refs": [
-    15
+    23
    ]
   },
   {
@@ -236,7 +238,7 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    16
+    24
    ]
   },
   {
@@ -247,10 +249,57 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    17
+    25
    ]
   }
  ],
+ "armed": {
+  "text": "No armed conflict takes place in Namibia. Several groups ask for self-rule: a movement in the Caprivi Strip proposes a state called Zambesia (or the Caprivi Strip, or Barotseland) and has a militant group named the Caprivi Liberation Army, and the Baster people of Rehoboth, the Juǀʼhoansi of Tsumkwe and the Khwe of Bwabwata National Park ask for autonomy.",
+  "refs": [
+   11,
+   12
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Namibia is the driest country in Sub-Saharan Africa and has about 3 people per square kilometre. The state needs jobs for a population that is growing faster than planned, in a country where 37% of the working-age population is unemployed.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "The UN expects Namibia to grow from 3.15 million people in 2026 to 4.5 million in 2050 and 5.9 million in 2100. A woman has 3.1 children on average, falling to 2.4 in 2050. The 2023 census found a population about 15% above earlier projections, which makes the planning of schools, housing and jobs harder. The median age is 22. The share of working-age people rises from 60% to 66% by 2050, and with unemployment at 36.9% this means more young people looking for work in an economy that is not creating enough of it. Namibia has the second-lowest population density of any state, about 3 people per km2.",
+    "refs": [
+     1,
+     7,
+     14
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In early 2026, 15% of people aged 15 to 64 used a generative AI tool, up from 13% a year before and not far under the world figure of 18.8%. Namibia's first AI strategy, developed with 215 local experts and help from UNESCO and the UNDP, was close to the Cabinet in September 2026, when the government also opened a National AI Institute for research on water, energy, food and health. The minister for information technology has warned that workers who do not adapt risk being replaced. A Namibian academic sees data entry, bookkeeping and other clerical work as most exposed, and young and low-skilled workers as the ones hit hardest. They are also the ones who have the most trouble finding work now.",
+    "refs": [
+     7,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Namibia was moved from upper-middle to lower-middle income in 2025 because of slow growth and fast population growth. It is one of the most unequal countries in the world, with a Gini index of 59.1, and the economy depends on mining. Diamonds are losing ground to lab-grown stones, and gold output fell as the two largest mines went underground. Growth was 1.7% in 2025 and the World Bank expects 1.9% in 2026. Public debt is 67.5% of GDP and the deficit 6.5%. The sixth National Development Plan, launched in July 2025, aims at jobs and public services, and a National Energy Compact of December 2025 backs green industry, including green hydrogen.",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Namibia is the driest country in Sub-Saharan Africa. Temperatures have risen by 1.2 °C over the past century, and droughts and floods have become about 18% more frequent over four decades. Summer temperatures may rise by 1 to 3.5 °C by 2046–2065. People depend mostly on rain for water, especially in rural areas, and the coast faces salt water in its fresh water supply as the sea rises. An El Niño drought could weigh on the harvest of 2027. The state is working on grid expansion and energy storage with World Bank money, and on green hydrogen.",
+    "refs": [
+     7,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "Namibia",
@@ -283,6 +332,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Namibia: overview",
+   "url": "https://www.worldbank.org/en/country/namibia/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "2026 in Namibia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387795164",
    "date": "2026-11-25"
@@ -298,9 +353,46 @@
    "date": "2026-12-01"
   },
   {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Microsoft AI Diffusion, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "National AI Institute launched",
+   "url": "https://www.namibian.com.na/national-ai-institute-launched/",
+   "date": "2026-09-27",
+   "publisher": "The Namibian"
+  },
+  {
+   "title": "Finance, admin jobs at risk of AI, experts warn",
+   "url": "https://www.namibiansun.com/technology/finance-admin-jobs-at-risk-of-ai-experts-warn-nmh008201-1-9461",
+   "date": "2026-03-24",
+   "publisher": "Namibian Sun"
+  },
+  {
+   "title": "Climate change in Namibia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372137243",
+   "date": "2026-08-30"
   },
   {
    "title": "IPC Abridged Manifesto 2024: Strengthening democracy and building the future",

@@ -29,11 +29,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy rests on services, mainly commerce, transport and tourism, and imports most of its food. Money sent home by emigrants is about 20% of GDP. Growth was 6.3% in 2025 and the World Bank expects 4.8% in 2026. Inflation was 2.3% in 2025. Unemployment was 11.9%, and for young people 28.4%.",
+   "text": "The economy rests on services, mainly commerce, transport and tourism, and imports most of its food. Money sent home by emigrants is about 20% of GDP. Growth was 6.3% in 2025 and the World Bank expects 5.3% in 2026. Inflation was 2.3% in 2025 and fell to 0.4% in July 2026. Unemployment was 11.9%, and for young people 28.4%.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -52,14 +53,15 @@
    "refs": [
     2,
     3,
-    8
+    12
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank forecasts 4.8% in 2026, 5% in 2027 and 5.1% in 2028.",
+   "text": "Growth stays strong: the World Bank forecasts 5.3% in 2026 and about 5.1% a year over the medium term, driven by tourism and investment.",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -67,7 +69,7 @@
    "text": "How the MpD recovers is undecided. It lost the government and the presidential vote in 2026 and now sits in opposition under its leader Paulo Veiga.",
    "refs": [
     4,
-    9
+    13
    ]
   }
  ],
@@ -76,14 +78,14 @@
    "date": "2031-06",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    8
+    12
    ]
   },
   {
    "date": "2031-11",
    "text": "Next presidential election",
    "refs": [
-    8
+    12
    ]
   }
  ],
@@ -113,9 +115,9 @@
    "refs": [
     2,
     3,
-    10,
-    11,
-    12
+    19,
+    20,
+    21
    ]
   },
   {
@@ -130,9 +132,9 @@
    ],
    "refs": [
     2,
-    9,
     13,
-    14
+    22,
+    23
    ]
   },
   {
@@ -144,10 +146,56 @@
    "aims": [],
    "refs": [
     2,
-    15
+    24
    ]
   }
  ],
+ "armed": {
+  "text": "Cape Verde has no armed conflict on its territory. Cape Verdean organised crime is mostly street gangs. The islands are a transshipment point for cocaine, and gangs are active in Cape Verdean communities in New England, Rotterdam and Portugal. The Democratic and Independent Cape Verdean Union backs autonomy for the island of São Vicente.",
+  "refs": [
+   9,
+   10,
+   11
+  ],
+  "groups": []
+ },
+ "longTerm": {
+  "summary": "Cape Verde's population will peak around 2051 and then shrink as it ages, so a small tourism economy, with debt near 100% of GDP, must pay for a growing share of old people.",
+  "parts": [
+   {
+    "title": "Population",
+    "text": "A woman in Cape Verde has 1.5 children on average, well below the 2.1 that keeps a population stable, and the UN expects no recovery. The population peaks at about 566,000 around 2051, then falls. The median age rises from 30 to 41 by 2050, and people aged 65 or more grow from 7% to 16%, while the working-age share slips from 69% to 68%. After 2050 the squeeze gets harder: by 2100 the UN expects 36% aged 65 or more, so a small tourism economy must pay for many old people. Many people leave: of more than a million people of Cape Verdean ancestry, only a little over a third live on the islands, so migration both lowers the population and sends money home.",
+    "refs": [
+     14,
+     15
+    ]
+   },
+   {
+    "title": "AI and work",
+    "text": "In 2026 Cape Verde began work on a Data Strategy for public administration and on a national AI Strategy, to modernise the state and improve public services. With more than two thirds of the people working in tourism, the effects of AI are most likely to come through services and offices. The World Bank sees the main gains for poor countries in help with teaching, medical diagnosis and tax collection.",
+    "refs": [
+     8,
+     16,
+     17
+    ]
+   },
+   {
+    "title": "Economy",
+    "text": "Tourism employs more than two thirds of the people and gives about a quarter of GDP, or up to 44% with indirect effects. Arrivals reached a record 1.25 million in 2025. The World Bank expects growth of 5.3% in 2026 and about 5.1% later. Public debt was 99.9% of GDP in 2025 and is expected to fall to about 86% by 2028. Risks come from outside: a slowdown in Europe would hit tourism, growth and the balance with the rest of the world. Poverty fell from 35.5% in 2015 to 24.8% in 2023.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Cape Verde lies in the Sahelian semi-arid belt: rain is irregular, falls between August and October, and often comes as short heavy downpours. Less than 2% of the land is arable, so the islands import most of their food. They also have no significant fossil energy resources and import their fuel. In 2016, 81% of electricity came from thermal plants, 17% from wind and 1.4% from solar.",
+    "refs": [
+     5,
+     18
+    ]
+   }
+  ]
+ },
  "sources": [
   {
    "title": "2026 in Cape Verde",
@@ -185,6 +233,27 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Cape Verde: overview",
+   "url": "https://www.worldbank.org/en/country/caboverde/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "List of ongoing armed conflicts",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "List of active separatist movements in Africa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Cape Verdean organized crime",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356608201",
+   "date": "2026-05-28"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -193,6 +262,33 @@
    "title": "Movement for Democracy (Cape Verde)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388974676",
    "date": "2026-12-01"
+  },
+  {
+   "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
+   "url": "https://ourworldindata.org/grapher/population-with-un-projections",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demographics of Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391196992",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+   "date": "2026-08-04",
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Cape Verde launches national data and AI strategies to modernize public administration",
+   "url": "https://techafricanews.com/2026/05/04/cape-verde-launches-national-data-and-ai-strategies-to-modernize-public-administration/",
+   "date": "2026-05-04",
+   "publisher": "TechAfrica News"
+  },
+  {
+   "title": "Energy in Cape Verde",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379716831",
+   "date": "2026-10-11"
   },
   {
    "title": "African Party for the Independence of Cape Verde",
