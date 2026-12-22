@@ -1,0 +1,41 @@
+{
+ "id": "qatar",
+ "asOf": "2026-12-22",
+ "lead": "Qatar was once a dependency of Bahrain. A war in 1867–1868 set it apart under the Al Thani, the family that still rules, first under the Ottomans and then under Britain. In 1971 it chose to stand alone. Oil and gas made it rich, and it has followed its own course, even against its neighbours.",
+ "outline": "M251 259l14 7 21-83-14-6 12-55-27-28-29 0-16 21-3 34-15 7 3 55-1 7 19 41 29 0 7 0z",
+ "points": [
+  {"when":"628","title":"Eastern Arabia accepts Islam","text":"The Sasanians, who ruled Persia, then controlled the coasts of the Gulf, and many people in eastern Arabia were Christians. In 628 Muhammad sent an envoy to Munzir ibn Sawa, a ruler in the region. He accepted Islam, and most Arab tribes there did the same. From the 8th century on, Qatar grew into a centre of the pearl trade.","refs":[1],"map":null,"years":[628,628]},
+  {"when":"1783–1811","title":"Between Bahrain and a Saudi state","text":"The Al Khalifa, a family from Kuwait, had settled at Zubarah in Qatar in 1766. In 1783 clans from Qatar took Bahrain, and the Al Khalifa ruled both lands. The Emirate of Diriyah, a Saudi state, then pushed east and kept troops in Zubarah. When it reduced them in 1811, the Al Khalifa came back, and Qatar counted as a dependency of Bahrain.","refs":[1], "map": {"year":1799,"before":1778,"on":[["First Saudi state (Diriyah)","#a3a374"]],"land":"M600 480l0-168-12 11-82 29-204 3-6-21-64-20 1-14-33-3-26 40 38 61 68 74 24 8z", "states": [
+    ["Nejd","#43854b","M-120 480l424 0-24-8-68-74-38-61-71-51-71-8-45 13-26 40-21-7-60 26z"],
+    ["Bahrain","#0d8676","M234 115l7 0 2-21-15 0-17 35 22 0 1-14zM185 101l0-7 1-14-21 0-3 35 21 7 2-21z"],
+    ["Qajar Iran","#239f40","M247 -120l1 6-1 9 26 21 19 0 24 0 41 20 24 40 70 27 16 22 3 5 33 0 24-1 20 20 34 6 19-16 0-159zM382 -23l4 3 11 15 46 14 24 16-16-22-69-26z"],
+    ["First Saudi state (Diriyah)","#a3a374","M-120 350l60-26 21 7 26-40 45-13 71 8 97 11 33 3-1 14 64 20 6 21 204-3 82-29 12-11 0-104-61 82-21-7-2 21-94 2-50-13-31 27-36 1-6-28-43-7 11-48 16-20 3-35-14-6 12-55-27-28-14 0-15 0-16 21-1 14-2 20-15 7-4 48-7 0-4-34-27-21-11-41-14-7 15-7 3-34-13-14 2-21-12-9-12-9-49-38-10-34-35-7 10-28-18-20-114 0-14 63z"],
+    ["Ottoman Empire","#1c7471","M103 286l71 51 26-40-97-11zM110 7l12 9-7-8-5-1z"]
+  ]}},
+  {"when":"1867–1868","title":"A war separates Qatar from Bahrain","text":"When Qatari tribes rebelled, the Al Khalifa and the ruler of Abu Dhabi sent a fleet that looted Doha and Al Wakrah. The Qataris struck back. Britain imposed a peace in 1868 and negotiated with the sheikhs of Qatar, who were led by Mohammed bin Thani. In this way it accepted that Qatar was distinct from Bahrain. His family, the Al Thani, still rules.","refs":[1],"map":null,"years":[1867,1868]},
+  {"when":"1871–1916","title":"From Ottoman to British rule","text":"Under pressure from the Ottoman governor of Baghdad, the Al Thani accepted Ottoman rule in 1871. In 1893 their men defeated an Ottoman force, which opened the way to self-rule within the empire. The last Ottoman soldiers left Doha in 1915. A year later Qatar became a British protectorate: Britain took charge of foreign affairs and defence, and the Al Thani ruled at home.","refs":[1], "map": {"year":1873,"before":1870,"on":[["Ottoman Empire","#1c7471"]],"land":"M600 480l0-6-5 0-218-30-95-117 1-6-6 0-2 7-43-14 1-14-34-3-25 40 38 61 68 74 24 8z", "states": [
+    ["Nejd","#43854b","M-120 480l424 0-24-8-68-74-38-61-71-51-7 0-7 0-7-1-80-1-23 14-18 33-21-7-60 26z"],
+    ["Bahrain","#0d8676","M185 94l1-14-21 0-3 35 21 7 2-21 0-7z"],
+    ["Qatar (Al Thani)","#e69edd","M191 190l0 7-1 7 7 0 0 7-1 7 22 0 17-28 37-13 0-7 12-48-27-28-29 0-16 21-3 34-15 7-3 34z"],
+    ["Emirate of Nejd","#767c2f","M-120 350l60-26 21 7 18-33 23-14 80 1 7 1-20-21-5-28-34-21-82-194-13-7-21-69-19-21-1 7-14 21z"],
+    ["Ottoman Empire","#1c7471","M-117 -120l13 38-1 7 19 21 21 69 13 7 82 194 34 21 5 28 20 21 7 0 7 0 96 11 34 3-1 14 43 14 2-7 8-28-29-7 11-48 16-20 3-35-14-6 12-55-27-28-29 0-16 21-3 34-15 7-3 34 0 7-1 7-7 0-4-34-27-21-11-41-14-7 15-7 3-34-13-14 2-21-12-9-12-9-49-38-10-34-35-7 10-28-18-20zM103 286l71 51 25-40-96-11zM110 7l12 9-7-8-5-1z"],
+    ["Trucial States (British Empire)","#c8102e","M600 211l-21 16-17 42-23 21-21-7-2 21-94 2-50-13-31 27-36 1-6-28-14 0-2 28-1 6 95 117 218 30 5 0z"],
+    ["Qajar Iran","#239f40","M247 -120l1 6-1 9 26 21 19 0 24 0 41 20 24 40 70 27 16 22 3 5 33 0 24-1 20 20 34 6 19-16 0-159zM382 -23l4 3 11 15 46 14 24 16-16-22-69-26z"]
+  ]}},
+  {"when":"1939–1949","title":"Oil replaces pearls","text":"Oil was discovered in 1939, but the Second World War delayed its use. Exports began in 1949. The pearl trade was in decline by then, and oil became the main income of the country. It paid for the modernisation of the country, and in the 1950s and 1960s it brought rapid immigration.","refs":[1,2],"map":null,"years":[1939,1949]},
+  {"when":"1971","title":"Independent, but outside the Emirates","text":"In 1968 Britain announced that it would leave the Persian Gulf within three years. Qatar and eight other states under British protection, Bahrain among them, planned a federation, but could not agree on its terms. Qatar declared its independence alone on 3 September 1971. Seven of the other states went on to form the United Arab Emirates.","refs":[1,2], "map": {"year":1973,"before":1969,"on":[["Qatar","#8a1538"]],"land":"", "states": [
+    ["Saudi Arabia","#006c35","M-120 -120l0 600 429 0-11-40-24-55-46-106-15-4-6 0-12-4-7-9-10-13 1-21-18-33-4-30-16-13-7 5-12-32-7-13 5-9 8-29-13-18 5-12 10-2 3-13-18-21-38-9-10-13-10-3-7-14-8-9 8-11-10-7-26 1-2-5-7-32-15-24z"],
+    ["Pahlavi Iran","#239f40","M247 -120l1 6-1 9 26 21 19 0 24 0 41 20 24 40 70 27 16 22 3 5 33 0 24-1 20 20 34 6 19-16 0-159zM382 -23l4 3 11 15 46 14 24 16-16-22-69-26z"],
+    ["Bahrain","#ce1126","M185 94l1-14-21 0-3 35 21 7 2-21 0-7z"],
+    ["Qatar","#8a1538","M251 259l14 7 21-83-14-6 12-55-27-28-29 0-16 21-3 34-15 7 3 55-1 7 17 37 2 4 29 0 7 0zM213 255l0 20 15 4 16-1 10-18-10-1-29 0-2-4z"],
+    ["United Arab Emirates","#c8a050","M600 211l-21 16-17 42-23 21-21-7-2 21-7 0-87 2-50-13-20 17-11 10-36 1-13-28-7 0-2 28-1 6 21 14-1 14 28 20-1 14 21 14-1 13 21 21 230 36zM228 279l46 106 24 55 11 40 291 0 0-7-230-36-21-21 1-13-21-14 1-14-28-20 1-14-21-14 1-6-10 0 2-21-8 4-7-6-15-7-1-13-16 1zM339 320l13-10-9 2-4 8z"]
+  ]}},
+  {"when":"1995–2011","title":"Gas brings wealth and many foreigners","text":"Hamad bin Khalifa took power from his father in 1995 in a coup without bloodshed. The constitution of 2003 left the emir with almost all power. Gas from the North Field made the economy grow faster than any other in the 2000s. The population tripled from 2001 to 2011, mostly through foreigners. In 2003 the United States led its invasion of Iraq partly from Qatar.","refs":[1,2],"map":null,"years":[1995,2011]},
+  {"when":"2017–2021","title":"The neighbours close their borders to Qatar","text":"In June 2017 Saudi Arabia, the UAE, Bahrain and Egypt broke with Qatar and closed their land, sea and air to it. They accused it of supporting terrorism and criticised its ties with Iran. Qatar said it had helped Islamists such as the Muslim Brotherhood, but not al-Qaeda. It refused all demands and bought more from Iran and Turkey. The crisis ended in January 2021.","refs":[1,3],"map":null,"years":[2017,2021]}
+ ],
+ "sources": [
+  {"title":"Qatar","url":"https://en.wikipedia.org/w/index.php?oldid=1391461041","date":"2026-12-14"},
+  {"title":"History of Qatar","url":"https://en.wikipedia.org/w/index.php?oldid=1392328915","date":"2026-12-19"},
+  {"title":"Qatar diplomatic crisis","url":"https://en.wikipedia.org/w/index.php?oldid=1388371438","date":"2026-11-27"}
+ ]
+}

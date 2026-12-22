@@ -1,0 +1,48 @@
+{
+ "id": "barbados",
+ "asOf": "2026-12-22",
+ "lead": "Barbados was under English and then British rule from the 1620s to 1966. Sugar and slavery in the 17th century gave it a Black majority, while a small class of planters kept the power. The two main parties go back to the workers' protests of the 1930s. In 2021 the country replaced the British monarch with its own president.",
+ "outline": "M242 179l-2-4-3 0 0 8 1 2 7-2 0-4-3 0zM235 176l1 5 1 2-2-7zM222 180a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z",
+ "points": [
+  {"when":"1627","title":"English settlers found a colony","text":"Arawak people from South America had lived on the island, and Kalinago, or Caribs, often visited it. Spanish slave raids are thought to have reduced this population, and many fled to other islands. The first English settlement began in 1627. Tenants grew tobacco with indentured labourers, who were bound to work for five years. The House of Assembly, the parliament, was set up in 1639.","refs":[1],"map":null,"years":[1627,1627]},
+  {"when":"1640–1680","title":"Sugar turns the island into a slave society","text":"Sugar cane came from Dutch Brazil in 1640. At first servants from Europe did most of the work, many of them deported from Ireland. Then large plantations with African slaves replaced the small English farms. In 1644 about 800 of the 30,000 inhabitants were of African descent; by 1680 there were 46,000 enslaved Africans and 20,000 free whites. A special law controlled the slaves.","refs":[1], "map": {"year":1709,"before":1636,"on":[["English colonies","#c8102e"]],"land":"M-120 480l637 0-4-7-4-2-6 4-8-7-8-8-4-4-17 10-16-8-1-24-17-5-11-4 1 9-7 9-5-4-6 5-18 6-17-4-8 0-2-4-5 0 0-7-8-2-42 4-42 9-26-8-11-22 4-78-181 12-31 22-53 70-26-1-58-29zM165 29l1 4 3-2-3-3zM176 101l3 4 1 5 4-2 0-4-2-4-4-2zM166 219l4-1 2-5-4 0-2 6zM185 125l1 4 5 8 5 0 1-4-3-5-3-3-4-2zM133 39l3 3 4 3-2-4-3-3zM189 157l2 4 4-1 1-6-1-5-4 3-2 4zM183 179l3 2 2-3-1-5-4 4zM182 88l4 1-2-4zM167 77l1 7 2 3 4-2 0-4 4-2 7-2-3-3-3-4-4 0 0 6-6-3z", "states": [
+    ["Hispaniola (Spain)","#e3b505","M-4 0l1 12 8 5 5-2 10-1 10 2 5-1 4-3 4-7-7-4-21-3-6 0-8-1-5 3z"],
+    ["New Spain (Spain)","#e3b505","M-120 412l58 29 26 1 53-70 31-22 181-12-12-4-11-1-14 0-5 2-5 0-9-1-7-1 15-6 4-4 2-9 11-8-7-4-14-6-3-5-6-2-7 0-6-4-7 10-2-10-9-8-9-4 0-6 7 0 12 1 5-3-3-4-14-1-17 1-14 1-6-1-7 3-16 12-6 3-5 1-17-1-7-3-8-4-4-2-6-8-10-2-12 1-9 0-13 1-16 1-5-1-5-5-2-10-5-8-5-4-9-4-6-1-10-2-5 0-4-4-1-4 0-5-4-9-7-1-5 3-2 4 5 8 5 0 5 1 3 5-11 3-14 6zM157 283l5 1 4 0 7 0 5 0 6-2 1-7-2-5 0-5 4-7-8 1-7 0-5 2-4 2 4 1 2 4-1 4 2 4-5 2-5 3z"],
+    ["Essequibo","#19b49f","M225 416l11 22 26 8 42-8-6 0-10-11-15-6-2-8-5 2 4-24 1-5 1-11-2-6-9-10-11-7-6-5-6-3-8-5-5 77z"],
+    ["English colonies","#c8102e","M240 175l-5 0 3 10 7-2 0-4-5-4zM165 46l3 8 5 0-1-8-7 0zM77 29l-3-4-4 4 7 0z"],
+    ["Dutch colonies","#f47b20","M132 17l-1-8-5 0-1 8 7 0z"]
+  ]}},
+  {"when":"1816–1834","title":"Revolts, and the end of slavery","text":"In 1816 Bussa's rebellion, the largest slave revolt in the history of the island, was quickly put down. After another revolt in 1819 the heads of rebels were put on stakes. This brutality shocked many people in England and made the movement against slavery stronger. Slavery ended in 1834, but the planters kept the political and economic power, and most workers stayed poor.","refs":[1,2],"map":null,"years":[1816,1834]},
+  {"when":"1938–1955","title":"Unrest brings parties and the vote","text":"In the Great Depression of the 1930s people demanded better working conditions, trade unions and the vote, which only men with property had. A British commission of 1938 supported many of these reforms. The Barbados Labour Party was founded that year. All adults got the vote in 1950. Members who wanted independence sooner left it and founded the Democratic Labour Party in 1955.","refs":[1],"map":null,"years":[1938,1955]},
+  {"when":"1966","title":"Independence under Errol Barrow","text":"Barbados was in the West Indies Federation, a short-lived union of British colonies, from 1958 to 1962. It became independent on 30 November 1966, with Errol Barrow of the Democratic Labour Party as prime minister and Elizabeth II as queen. His government promoted industry and tourism, to depend less on farming. Barbados also helped to create CARICOM, the union of Caribbean states.","refs":[1], "map": {"year":1967,"before":1963,"on":[["Barbados","#00267f"]],"land":"", "states": [
+    ["Puerto Rico","#3c5aa6","M-4 0l1 12 8 5 5-2 10-1 10 2 5-1 4-3 4-7-7-4-21-3-6 0-8-1-5 3z"],
+    ["Netherlands Antilles","#f47b20","M124 11l1 6 7 0-8-6z"],
+    ["Venezuela","#7b1e3a","M-40 264l-7-4-1-19-21-12-8 1-11 0-1-4-4-2-2 4-6 1-5 0-9 3-3 3-2 144 11 4 9 11 3 8 5 3 0 4 5 2 36-1 9-4 17 3-4 19-8 6 0 11 1 34 101 1-2-5 5 5 14 0 81 0 9-3 5-7 17-4 7-11 0-8-20-17-2-11 7-7 0-12 7-7 9 0 10-6 0-4-10-9 0-9 25-17 2-10-12-9-8 4-6 0-10-2-3 3-6 1-8 0 10-2 0-4 5-2-1-11 9-6-2-9-17-4-3-7-12 2-3-3-5-3-5 2-4 4-5-15-5 0 0-4-7 0-1-5 15-1 14-1 2-6-20 0-22 1-20 0-7 0-2 7-6 1-4 3-7 2-8 5-4 3-10-3-17-5-12-12-7-2-11 1-44 3zM84 255l8 2 9-4-3-9-7 7-9-3 2 7zM-47 258l5 6 46-3-4 0-9 0-13 1-16 1-5-1-4-4zM51 279l10 3 4-3-14 0zM162 289l3 3 9-1-6-2-6 0z"],
+    ["Trinidad and Tobago","#ce1126","M176 269l0 6-7 2-2 7 11 0 13 0 2-9-3-8 5-9-22 0-2 6 5 5zM197 250l7 0 2-9-5 0-4 9zM157 283l5 1 4 0 7 0 5 0-11 0 2-7 7-2 0-4-5-7 2-5-6 2-4 2 4 1 2 4-1 4 2 4-5 2-5 3z"],
+    ["Guyana","#009e49","M275 389l-1-19-27-26-15-6-5 10-25 17 0 9 10 9 0 4-10 6-9 0-7 7 0 12-7 7 2 11 20 17 19 0 3 10-5 5 0 6 15 7 0 5 54 0 7-12-1-13 20-4-1-15 5-4 2-11-5-13-7 0-6-7-4-6-7-2-10-2-5-2z"],
+    ["Barbados","#00267f","M242 179l-2-4-5 0 3 10 7-2 0-4z"],
+    ["United States Virgin Islands","#009e49","M69 25l1 4 9-2-3-4-7 0z"],
+    ["Antigua and Barbuda","#ce1126","M165 48l3 6 5 0-1-8-7 0z"]
+  ]}},
+  {"when":"2021","title":"The monarchy ends and Barbados becomes a republic","text":"A referendum on a republic had been planned for 2008 but was never held. In 2020 the government announced the change, and parliament passed the law a year later. On 30 November 2021 Sandra Mason, until then the representative of the queen, became the first president. In a survey shortly before, 34% were for a republic, 12% were against it and 30% did not mind.","refs":[1,2], "map": {"year":2024,"before":2014,"on":[["Barbados","#00267f"]],"land":"", "states": [
+    ["Puerto Rico","#3c5aa6","M5 17l5-2 10-1 10 2 5-1 4-3 4-7-7-4-21-3-6 0-8-1-5 3 1 12 8 5z"],
+    ["Antigua and Barbuda","#ce1126","M165 29l1 4 3-2-3-3zM165 48l3 6 5 0-1-8-7 0z"],
+    ["Martinique","#2a5db0","M185 125l1 4 5 8 5 0 1-4-3-5-3-3-4-2z"],
+    ["Saint Kitts and Nevis","#009e49","M133 39l3 3 4 3-2-4-3-3z"],
+    ["Guadeloupe","#2a5db0","M182 88l4 1-2-4zM167 77l1 7 2 3 4-2 0-4 4-2 7-2-3-3-3-4-4 0 0 6-6-3z"],
+    ["Barbados","#00267f","M242 179l-2-4-5 0 2 8 8 0 0-4z"],
+    ["United States Virgin Islands","#009e49","M69 25l1 4 9-2-3-4-7 0z"],
+    ["Trinidad and Tobago","#ce1126","M176 269l0 6-7 2-2 7 11 0 13 0 2-9-3-8 5-9-22 0-2 6 5 5zM197 250l7 0 2-9-5 0-4 9zM157 283l5 1 4 0 7 0 5 0-11 0 2-7 7-2 0-4-5-7 2-5-6 2-4 2 4 1 2 4-1 4 2 4-5 2-5 3z"],
+    ["Saint Lucia","#65cfff","M198 155l0-4-6 0 1 11 5 0 0-5zM189 157l2 4 0-8-2 4z"],
+    ["Grenada","#ce1126","M168 213l-2 4 7 2 0-8-5 0z"],
+    ["Venezuela","#7b1e3a","M-40 264l-7-4-1-19-21-12-8 1-11 0-1-4-4-2-2 4-6 1-5 0-9 3-3 3-2 144 11 4 9 11 3 8 5 3 0 4 5 2 36-1 9-4 17 3-4 19-8 6 0 11 1 34 101 1-2-5 5 5 14 0 81 0 9-3 5-7 17-4 7-11 0-8-20-17-2-11 7-7 0-12 7-7 9 0 10-6 0-4-10-9 0-9 25-17 2-10-12-9-8 4-6 0-10-2-3 3-6 1-8 0 10-2 0-4 5-2-1-11 9-6-2-9-17-4-3-7-12 2-3-3-5-3-5 2-4 4-5-15-5 0 0-4-7 0-1-5 15-1 14-1 2-6-20 0-22 1-20 0-7 0-2 7-6 1-4 3-7 2-8 5-4 3-10-3-17-5-12-12-7-2-11 1-44 3zM84 255l8 2 9-4-3-9-7 7-9-3 2 7zM-47 258l5 6 46-3-4 0-9 0-13 1-16 1-5-1-4-4zM51 279l10 3 4-3-14 0zM162 289l3 3 9-1-6-2-6 0z"],
+    ["Guyana","#009e49","M275 389l-1-19-27-26-15-6-5 10-25 17 0 9 10 9 0 4-10 6-9 0-7 7 0 12-7 7 2 11 20 17 19 0 3 10-5 5 0 6 15 7 0 5 54 0 7-12-1-13 20-4-1-15 5-4 2-11-5-13-7 0-6-7-4-6-7-2-10-2-5-2z"],
+    ["Dominica","#006b3f","M177 104l3 7 7 1-3-15-7 0 0 4z"],
+    ["Saint Vincent and the Grenadines","#009e60","M186 183l4-2 0-9-5 2 0 7z"]
+  ]}}
+ ],
+ "sources": [
+  {"title":"Barbados","url":"https://en.wikipedia.org/w/index.php?oldid=1392242177","date":"2026-12-18"},
+  {"title":"History of Barbados","url":"https://en.wikipedia.org/w/index.php?oldid=1386855368","date":"2026-11-21"}
+ ]
+}

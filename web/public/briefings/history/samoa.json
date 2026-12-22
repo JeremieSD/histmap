@@ -1,0 +1,22 @@
+{
+ "id": "samoa",
+ "asOf": "2026-12-22",
+ "lead": "Germany and the United States divided the Samoan islands in 1899, and the eastern part is still American. New Zealand ruled the western part from 1914 to 1962, against a peaceful movement for independence. Two older things have lasted through all this: the order of chiefs, and the Christian faith that came in 1830.",
+ "outline": "M238 176l-3 0-2 1 1 3 2 0 2 1 1-3-1-2zM249 183l-3-1-2-1-3 0 2 2 3 1 2 0zM222 180a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z",
+ "points": [
+  {"when":"13th century","title":"A great family defeats the Tongans","text":"Samoa, Tonga and Fiji were close neighbours, with many marriages between them. In the 13th century the Malietoa family defeated the Tongans. It is still one of the two royal families of Samoa; the other is the Tupua family. Their four highest titles stand at the top of the matai system, the order of chiefs of today.","refs":[1],"map":null,"years":[1201,1300]},
+  {"when":"1830","title":"British missionaries bring Christianity","text":"John Williams of the London Missionary Society, a Christian mission from Britain, landed in Samoa in 1830. Until then Samoans had seen few Europeans; now missionaries, whalers and traders began to come. The new faith stayed. In June 2017 parliament changed the constitution and made Christianity the religion of the state.","refs":[1],"map":null,"years":[1830,1830]},
+  {"when":"1889–1899","title":"Three foreign powers divide the islands","text":"Germany, Britain and the United States gave weapons to rival sides in Samoan civil wars. In March 1889 a storm at Apia damaged or destroyed their warships when a big war seemed near. War came again in 1898. In December 1899 the powers divided the islands: Germany got the west, the United States the east. Britain withdrew for gains in Tonga and the Solomon Islands.","refs":[1],"map":null,"years":[1889,1899]},
+  {"when":"1914–1918","title":"New Zealand takes over, and influenza kills thousands","text":"New Zealand troops took the western islands from Germany in August 1914 without a fight. In November 1918 the New Zealand administration let a ship from Auckland land against the quarantine rules, and influenza spread. It killed between a fifth and more than a quarter of the people, by different counts. Samoans lost trust in New Zealand's rule. New Zealand apologised in 2002.","refs":[1],"map":null,"years":[1914,1918]},
+  {"when":"1929–1936","title":"Police shoot at a peaceful march","text":"The Mau, a non-violent movement for independence, began under German rule and grew in the 1920s. On 28 December 1929 it marched in Apia. When New Zealand police tried to arrest a man, a struggle began and they fired into the crowd. The leader, the high chief Tupua Tamasese Lealofi III, was shot dead, and ten others died. New Zealand recognised the movement in 1936.","refs":[1],"map":null,"years":[1929,1936]},
+  {"when":"1962","title":"Western Samoa becomes independent","text":"On 1 January 1962 Western Samoa became the first small island country in the Pacific to be independent. It signed a treaty of friendship with New Zealand in the same year. The holders of the four highest chiefly titles took the leading offices of the state. In 1997 the country dropped \"Western\" from its name, and American Samoa protested.","refs":[1], "map": {"year":1963,"before":1961,"on":[["Samoa","#ce1126"]],"land":"", "states": [
+    ["Fiji (United Kingdom)","#9a82ad","M123 239l-1-4-3-3-5-1-5 1-3 3-1 4 3 2 5 2 4-1 4-2zM138 215l-5 0-7 3-3 3 0 4 4-1 3-3 4 1 4 0 0-4-3 3 1-5z"],
+    ["Samoa","#ce1126","M249 183l-4-2-4 0 3 3 5 0zM238 176l-4 1 1 4 4 0-1-5z"],
+    ["New Hebrides (United Kingdom and France)","#f49eaa","M5 260l-2-6-3 4 5 2z"]
+  ]}},
+  {"when":"2021","title":"One party's long rule ends","text":"The Human Rights Protection Party had governed for nearly forty years when it narrowly lost the election of 2021 to a party called FAST. A constitutional crisis followed, until the Supreme Court ruled in July that the new government was lawful. Fiamē Naomi Mataʻafa became the first woman to be prime minister. The man she followed had been in office for 22 years.","refs":[1],"map":null,"years":[2021,2021]}
+ ],
+ "sources": [
+  {"title":"Samoa","url":"https://en.wikipedia.org/w/index.php?oldid=1392843586","date":"2026-12-22"}
+ ]
+}

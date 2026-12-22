@@ -23,14 +23,16 @@ npm run e2e        # end-to-end tests (Playwright, offline base map)
 
 ## Countries tab
 
-`countries.html` (`src/countries/`) shows for 197 countries the current situation, the armed groups and what they
-want, the outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with
-their aims. It is a page of its own that loads no map code. A country name of the today map opens its
-page; "Show on the map" goes back. The texts are static files in `public/briefings/` (in git):
+`countries.html` (`src/countries/`) shows for 197 countries the current situation, how the country got here (five to eight
+turning points, most of them with a small map of the borders of that year), the armed groups and what they want, the
+outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with their aims.
+It is a page of its own that loads no map code. A country name of the today map opens its page; "Show on the map" goes
+back. The texts are static files in `public/briefings/` (in git):
 
 | File | Contents |
 |---|---|
 | `pages/<id>.json` | One country: texts, parties, seats, sources, and `asOf`, the day it was written |
+| `history/<id>.json` | The turning points of one country: texts, own sources, and the small maps as SVG paths |
 | `index.json` | The list, the search words and the next votes (made from the pages) |
 | `figures.json` | Population, GDP per person, inflation, unemployment, growth with forecast (World Bank, OECD) |
 | `long-term.json` | Population, fertility rate and age from 1950 to 2100, users of generative AI, jobs that it can change, deaths in armed conflicts |
@@ -68,6 +70,23 @@ or a text that is too long. It cannot check the meaning: a second reader must co
 All countries at once take about 40 minutes of requests, because Wikipedia limits clients with no contact address (do
 not put a personal address in `fetch.mjs`). The texts are based on Wikipedia (the aims of
 many parties on programmes and news reports): they are under CC BY-SA 4.0.
+
+**The histories** have their own files and sources, so the weekly run does not touch them. They need the full border set
+(`npm run borders`, or `HISTMAP_BORDERS` = `public/data/borders` of another checkout):
+
+```bash
+npm run history:land                             # who held the land of each country in each year of the border data
+npm run history:dossiers -- france germany       # source text from English Wikipedia -> briefings-work/history/
+# an AI agent writes briefings-work/history/drafts/<id>.json by scripts/briefings/history/WRITING.md
+# a second one checks each draft by scripts/briefings/history/REVIEWING.md
+npm run history:finish -- --check france         # checks a draft and says which states its maps show
+npm run history:look -- france                   # the small maps as a picture
+npm run history:finish -- france germany         # writes public/briefings/history/<id>.json with the maps
+```
+
+`history:finish` refuses a year, a number or a name that is not in the sources, and a statement without a quote. The
+border data has errors: the maps are illustrations, never a source for a text. Correct a wrong name of a legend in
+`names.mjs`, and a wrong outline of today's country in `outlines.mjs` (Natural Earth; then `npm run history:outlines`).
 
 Sources of `long-term.json` (all CC BY 4.0): UN World Population Prospects 2024 (medium projection), Microsoft AI Diffusion
 and the Uppsala Conflict Data Program, from Our World in Data; ILOSTAT (employment by exposure to generative AI). The

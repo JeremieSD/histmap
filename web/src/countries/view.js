@@ -1,5 +1,5 @@
 // The DOM of the Countries tab. Page texts are data: they go in as text nodes, never as HTML.
-import { LIKELIHOOD, ROLES, STANCES, ageNotice, axisEnd, chamberSegments, formatDate, isoDay, lastDay, linePoints, nextVotes } from './model.js';
+import { LIKELIHOOD, ROLES, STANCES, ageNotice, axisEnd, chamberSegments, formatDate, isoDay, lastDay, linePoints, nextVotes, withHistory, yearName } from './model.js';
 
 /** An element: h('p', { class: 'x' }, 'text', child, ...); null children are left out. */
 export function h(tag, props = {}, ...children) {
@@ -56,7 +56,7 @@ export function homeView(entries, today = isoDay()) {
   return h(
     'article', { class: 'home' },
     h('h1', {}, 'Countries today'),
-    h('p', { class: 'summary' }, `Where ${entries.length} countries stand now, which armed groups are active, what is likely to come next and in the long term, and what each political party wants.`),
+    h('p', { class: 'summary' }, `Where ${entries.length} countries stand now, how they got here, which armed groups are active, what is likely to come next and in the long term, and what each political party wants.`),
     votes.length > 0 && h(
       'section', { 'aria-labelledby': 'votes' },
       h('h2', { id: 'votes' }, 'Next national votes'),
@@ -276,10 +276,52 @@ function partiesView(page) {
   );
 }
 
-const PARTS = { situation: 'The situation now', armed: 'Armed groups', outlook: 'What comes next', 'long-term': 'The long term', parties: 'Parties', sources: 'Sources' };
+/** The small map of a point: the states of that year, today's outline of the country on top. It opens the big map. */
+function historyMap({ map, when }, outline, name, mapAt) {
+  const year = yearName(map.year);
+  const states = map.on.map(([state]) => state);
+  return h(
+    'figure', { class: 'then' },
+    h('a', { href: mapAt?.(map.before ?? map.year, map.year), 'aria-label': `Open the map at the borders of ${year}` },
+      svg(
+        'svg', { viewBox: '0 0 480 360', role: 'img', 'aria-label': states.length ? `The land of ${name} in ${year}: ${states.join(', ')}` : `The borders round ${name} in ${year}` },
+        map.land && svg('path', { class: 'land', d: map.land }),
+        map.states.map(([state, colour, d]) => svg('path', { class: 'state', fill: colour, d }, svg('title', {}, state))),
+        svg('path', { class: 'outline', d: outline }),
+      )),
+    h('figcaption', {},
+      h('span', { class: 'borders' }, `Borders of ${year}`),
+      map.on.length > 0 && h('ul', {}, map.on.map(([state, colour]) => h('li', {}, h('span', { class: 'swatch-box', style: `background: ${colour}`, 'aria-hidden': 'true' }), state)))),
+  );
+}
 
-/** One country. `long` = long-term.json; `figures` = the numbers of this country, `figureSources` = where they come from. */
-export function countryView({ page, figures = {}, figureSources, long, local, colour, mapLink }, today = isoDay()) {
+function historyView({ lead, outline, points }, name, refsOf, mapAt) {
+  return h(
+    'section', { 'aria-labelledby': 'history' },
+    h('h2', { id: 'history', tabindex: '-1' }, 'How it got here'),
+    h('p', { class: 'lead' }, lead),
+    h('ol', { class: 'turns' }, points.map((p) => h(
+      'li', { class: p.map ? null : 'wide' },
+      h('div', {},
+        h('p', { class: 'when' }, p.when.replace(/^(early|mid|late)\b/, (w) => w[0].toUpperCase() + w.slice(1))),
+        h('h3', {}, p.title),
+        h('p', {}, p.text, refLinks(refsOf(p.refs))),
+        p.years && mapAt && h('p', { class: 'see' }, h('a', { href: mapAt(...p.years), 'aria-label': `Show on the map: ${p.when}` }, 'Show on the map'))),
+      p.map && historyMap(p, outline, name, mapAt),
+    ))),
+    points.some((p) => p.map) && h(
+      'p', { class: 'credit' }, `The light line is ${name} today. Old borders are approximate and can be wrong. Border data: `,
+      h('a', { href: 'https://github.com/Seshat-Global-History-Databank/cliopatria', target: '_blank', rel: 'noopener' }, 'Cliopatria'), ', CC BY 4.0, ',
+      h('a', { href: 'https://github.com/aourednik/historical-basemaps', target: '_blank', rel: 'noopener' }, 'Historical Basemaps'), ', GPL-3.0, and Natural Earth',
+    ),
+  );
+}
+
+const PARTS = { situation: 'The situation now', history: 'How it got here', armed: 'Armed groups', outlook: 'What comes next', 'long-term': 'The long term', parties: 'Parties', sources: 'Sources' };
+
+/** One country. `history` = history/<id>.json or null; `mapAt(from, to)` = the link to the big map in these years; `long` = long-term.json; `figures` = the numbers of this country, `figureSources` = where they come from. */
+export function countryView({ page, history, figures = {}, figureSources, long, local, colour, mapLink, mapAt }, today = isoDay()) {
+  const { sources, refsOf } = withHistory(page, history);
   const own = long?.countries[page.id];
   const notice = ageNotice(page, today);
   const calendar = page.calendar.filter((c) => lastDay(c.date) >= today);
@@ -290,13 +332,14 @@ export function countryView({ page, figures = {}, figureSources, long, local, co
     h('p', { class: 'written' }, `Written on ${formatDate(page.asOf)}. `, mapLink && h('a', { href: mapLink }, 'Show on the map')),
     notice && h('p', { class: 'notice', role: 'note' }, notice),
     h('p', { class: 'summary' }, page.summary),
-    h('nav', { class: 'parts', 'aria-label': 'Parts of this page' }, Object.entries(PARTS).map(([id, name]) => h('a', { href: `#${id}`, 'data-part': id }, name))),
+    h('nav', { class: 'parts', 'aria-label': 'Parts of this page' }, Object.entries(PARTS).filter(([id]) => id !== 'history' || history).map(([id, name]) => h('a', { href: `#${id}`, 'data-part': id }, name))),
     facts(page, figures, today),
     h(
       'section', { 'aria-labelledby': 'situation' },
       h('h2', { id: 'situation', tabindex: '-1' }, 'The situation now'),
       page.situation.map((s) => [h('h3', {}, s.title), h('p', {}, s.text, refLinks(s.refs))]),
     ),
+    history && historyView(history, page.name, refsOf, mapAt),
     armedView(page, own, long?.sources, long?.now),
     h(
       'section', { 'aria-labelledby': 'outlook' },
@@ -313,7 +356,7 @@ export function countryView({ page, figures = {}, figureSources, long, local, co
     h(
       'section', { class: 'sources', 'aria-labelledby': 'sources' },
       h('h2', { id: 'sources', tabindex: '-1' }, 'Sources'),
-      h('ol', {}, page.sources.map((s, i) => h(
+      h('ol', {}, sources.map((s, i) => h(
         'li', { id: `source-${i + 1}`, tabindex: '-1' },
         h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title), ` ${origin(s)}`,
       ))),

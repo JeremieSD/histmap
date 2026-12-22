@@ -1,0 +1,67 @@
+{
+ "id": "saint-kitts-and-nevis",
+ "asOf": "2026-12-22",
+ "lead": "Saint Kitts and Nevis were separate colonies until Britain joined them by force in the late 19th century. Nevis has long complained that the larger island dominates, so the constitution gives it its own government and the right to leave. Sugar was the main business from the 17th century to 2005; now tourism, export factories and banking matter more.",
+ "outline": "M241 180l-2-1-2-1 3 0 1 2zM222 180a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z",
+ "points": [
+  {"when":"1623–1626","title":"English and French settlers massacre the Kalinago","text":"The English settled on Saint Kitts in 1623 by agreement with Tegremante, a chief of the Kalinago, or Caribs. The French came in 1625, and the two nations divided the island. In 1626 they together massacred the Kalinago at a place now called Bloody Point; they claimed that the Kalinago had planned an attack. By 1640 the last free Kalinago had been moved to Dominica.","refs":[1,2],"map":null,"years":[1623,1626]},
+  {"when":"1640–1713","title":"Sugar, slavery and wars between two empires","text":"Sugar became the main crop about 1640. It made the planters rich, and at the end of the century there were twice as many slaves as Europeans on Saint Kitts. From this base the English settled Antigua and other islands, and the French settled Martinique and Guadeloupe. They fought several wars for Saint Kitts and Nevis, until France gave up its claim in 1713.","refs":[1,2], "map": {"year":1715,"before":1636,"on":[["Saint Kitts and Nevis (United Kingdom)","#c8102e"]],"land":"M458 480l15-15-3-5-4-11-1-6-4-11-19 1-15 1-29-6-41-7-23 0-18 8-26-7 4-74-104 8-18 12 26 26 2 18-39 50-62-4-20-18-6-59 25-10-5-7-43 13-35 42-24 53-2 8z", "states": [
+    ["Cuba (Spain)","#e3b505","M-102 64l7 4 12 3 5 1 6 2 7 5 4 3 7 2 8 0 5 2 1 5 1 6 5 4 4 1 6 0 5 2 3 4-8 8-3 3 7 1 8-1 7-1 7 1 9 3 5-1 9-2 8-1-5-6-4-3-4-2-6 0-5 0 2-7-11-4-13-5-6-2-2-5-4-3-7-5-10-4-6-2-4-2-7-7-3-3-8-2-5-2-6-1-6-2-4 0-7-1-6 0-9 0-7 1 0 12 7-5 6-1 9 1 5 2-6 4z"],
+    ["Saint-Domingue (France)","#00209f","M77 128l-6 0-8-3-6-1-6 0-4 1 2 4 7 1 5 5-2 6 6 6-6 4-6 0-9-2-5-1-8-2-3 3 9 8 4-2 9 0 5 2 7 0 7-1 8 6-3-12 3-5 0-12 0-5z"],
+    ["Santo Domingo (Spain)","#e3b505","M77 162l3 5 6-4 3-7 5-3 5 5 10-4 6-1 8 1 7 5 5-2 3-4-5-5-8-5-5-2-7-3-4-7-5 1-8-3-6-3-5 1-8 1 0 5 0 10-3 6 3 13z"],
+    ["Puerto Rico (Spain)","#cf7069","M164 166l8-2 6 1 5-2 2-4-4-3-12-1-8 0-2 4 0 4 5 3z"],
+    ["Trinidad","#0080ab","M270 303l-5 0-4 0-4 1 2 4 1 5-6 3 8 2 6-2-1-7 1-4z"],
+    ["Dutch Guiana","#f47b20","M294 348l-4 74 26 7 18-8 23 0 41 7 2-34-5-2-6 0-8 0-7 0-4 1-5 3-12-3-6 3-3-5-3-5-7-4-4-3-6-2-4 6-2-8 1-6-7-9-6-5-4-2-7-5z"],
+    ["New Spain (Spain)","#e3b505","M82 272l-5-3-25 26-9 41 7 41 43-13 5 7-25 10 6 59 20 18 62 4 39-50-2-18-26-26 18-12 104-8-7-3-6 0-8 0-6 2-5-1-4-1 9-3 3-8 6-4-4-3-8-3-5-4-4 0-4-2-3 6-2-6-5-5-5-2 4-3 7 0 3-3-10-1-10 0-8 1-8 1-9 7-6 2-9 0-4-1-5-2-6-6-6-1-7 0-5 1-7 0-9 1-6-4-1-5-3-5-8-4-10-2-5-2 0-5-3-6-6 1 1 7 5 0 3 4-7 1-9 4-9 3-9 3-1 4 3 5 5 8 3 8-1 5-5 3-6 2-3-3-2-6-4-7 5-10 2-3 0-8-2-6-1-5 7-4 8-1 1-6z"],
+    ["Viceroyalty of Peru (Spain)","#e3b505","M-120 338l4 6 7 5 2-6 4 11 4 3 4-1 4-3 5 0-1-4-4-4-3-6 3-3 6-1 5-3 0-5 8-2 4 0 4 2 4 4 3 4 5 3 4 3-5 1-1 6 4 7 2 7 3 4 6 6 1 5-3 4 5 7-5 4 2 10 1 8 0 4-3 6 5 5-5 12-4 8-4 5-5 1-8 0-3 6 2 5-5 1-5 1 1 4 0 5-4 3-11 4 76 0 2-8 24-53 35-42-7-41 9-41 25-26-4-1-4 2-6 6-4 4-7 2-4 2-7 4-5 0-7-1-4-1-2 5-3 7-2-4-4-2-5 1-3 3-5 3-2 4 0 6-2 6-1 7-6 0-8 8-3 2-4 3-2 4 3 7-3 3-4-6-3-5-4-3-4-7-5-5-5-4-7-2-6 0-7-3-15 6-5 0-11 5-10 0-3-4-4 1z"],
+    ["Barbados (United Kingdom)","#c8102e","M299 260l-1-4 1 4z"],
+    ["Dominica","#9fb5f3","M265 219l2-5-4-3 0 4 1 4z"],
+    ["Martinique","#2a5db0","M274 234l-1-4-2-4 0 7z"],
+    ["Saint Kitts and Nevis (United Kingdom)","#c8102e","M243 183l0-1-1-1-1 1 0 1 2 0zM240 179l-2-2-1 1 1 1 1 0 1 0 1 1-1-1z"],
+    ["Saint Lucia","#65cfff","M272 247l2-4-4 1z"],
+    ["Guadeloupe","#2a5db0","M265 198l-2-4-2 4-4-1 0 6 3-3 7-1z"],
+    ["Netherlands Antilles","#f47b20","M123 275l-3-4 1 4 5 3z"]
+  ]}},
+  {"when":"1776–1834","title":"The richest colony, and the end of slavery","text":"By 1776 slave labour had made Saint Kitts the richest British colony in the Caribbean for each inhabitant. Slavery ended in 1834, when 19,780 slaves were freed on Saint Kitts and 8,815 on Nevis. For four more years they had to work for their old owners, now for wages. The British government paid the planters large sums for their loss.","refs":[1,2], "map": {"year":1800,"before":1769,"on":[["Great Britain","#c8102e"]],"land":"", "states": [
+    ["Spain","#e3b505","M158 157l1 6 5 3 8-2 6 1 5-2 2-4-4-3-12-1-8 0zM-120 63l7-5 6-1 9 1 5 2-6 4 4 4 12 3 5 1 6 2 7 5 4 3 7 2 8 0 5 2 1 5 1 6 5 4 4 1 6 0 5 2 3 4-8 8-3 3 7 1 8-1 7-1 7 1 9 3 5-1 9-2 8-1-5-6-4-3-4-2-6 0-5 0 2-7-11-4-13-5-6-2-2-5-4-3-7-5-10-4-6-2-4-2-7-7-3-3-8-2-5-2-6-1-6-2-4 0-7-1-6 0-9 0-7 1zM74 150l4 7-1 4 3 6 6-4 3-7 5-3 5 5 10-4 6-1 8 1 7 5 5-2 3-4-5-5-8-5-5-2-7-3-4-7-5 1-8-3-6-3-5 1-8 1 4 12-4 2 0 7z"],
+    ["Viceroyalty of New Granada (Spain)","#e3b505","M-120 338l4 6 7 5 2-6 4 11 4 3 4-1 4-3 5 0-1-4-4-4-3-6 3-3 6-1 5-3 0-5 8-2 4 0 4 2 4 4 3 4 5 3 4 3-5 1-1 6 4 7 2 7 3 4 6 6 1 5-3 4 5 7-5 4 2 10 1 8 0 4-3 6 5 5-5 12-4 8-4 5-5 1-8 0-3 6 2 5-5 1-5 1 1 4 0 5-4 3-11 4 300 0 3-6 7-3 5-2 54-3 17 9 7 5 20 0 4-3 3-24-14-40-1-38 1-6-7-9-6-5-4-2-7-5-8-3-6 0-8 0-6 2-5-1-4-1 9-3 3-8 6-4-4-3-8-3-5-4-4 0-4-2-3 6-2-6-5-5-5-2 4-3 7 0 3-3-10-1-10 0-8 1-8 1-9 7-6 2-9 0-4-1-5-2-6-6-6-1-7 0-5 1-7 0-9 1-6-4-1-5-3-5-8-4-10-2-5-2 0-5-3-6-6 1 1 7 5 0 3 4-7 1-9 4-9 3-9 3-1 4 3 5 5 8 3 8-1 5-5 3-6 2-3-3-2-6-4-7 5-10 2-3 0-8-2-6-1-5 7-4 8-1 1-6-6-4-4-1-4 2-6 6-4 4-7 2-4 2-7 4-5 0-7-1-4-1-2 5-3 7-2-4-4-2-5 1-3 3-5 3-2 4 0 6-2 6-1 7-6 0-8 8-3 2-4 3-2 4 3 7-3 3-4-6-3-5-4-3-4-7-5-5-5-4-7-2-6 0-7-3-15 6-5 0-11 5-10 0-3-4-4 1zM252 317l4 1 6 0 6-2-1-7 1-4-7-2-4 1 2 4 1 5-6 3z"],
+    ["Dominica","#9fb5f3","M262 213l2 3 2-4z"],
+    ["Netherlands Antilles","#f47b20","M120 271l3 5 4 2-3-3-3-3z"],
+    ["Bahamas","#cf7069","M44 103l5 2 5-1 2-3-4 0-4-2-4 4zM36 80l5-3 3-3 0-4 0 4-6 4zM20 50l2 5 1 5 3 3-3-4-2-8zM14 31l2 3 2 4 3 3-2-4-2-4zM-1 12l2 4 4 2 3 3-1 5 2-4-3-4-4-3-3-3z"],
+    ["Saint-Domingue (France)","#00209f","M56 148l2-5-9-1 7 6zM70 157l6 4 2-4-3-5 3-6 3-6-3-12-12-1-4-3-10-1-4 2 11 7 1 11 7 7-16 2-19-6-4 2 1 6 8 5 5-3 28 1z"],
+    ["French colonies","#2a5db0","M260 206l3-5 5-1-3-5-8 3 1 6z"],
+    ["Great Britain","#c8102e","M296 255l1 4 1-4zM270 244l4-1-4 1z"]
+  ]}},
+  {"when":"1882–1883","title":"Britain joins Nevis to Saint Kitts","text":"The two islands are only two miles apart, but each had its own identity and its own government. In 1882 and 1883 Britain forced them into one colony, together with the island of Anguilla, under an assembly on Saint Kitts. People on Nevis and Anguilla later complained that Saint Kitts dominated the union.","refs":[1,2],"map":null,"years":[1882,1883]},
+  {"when":"1935–1952","title":"Sugar workers strike, organise and vote","text":"In the Great Depression, in 1935, the sugar workers went on strike. The labour movement grew, and in the 1940s it created the Labour Party, led by Robert Bradshaw. The people got the right to vote in 1951, and the first election was in 1952. Bradshaw led the colony until 1978. Families of former estate owners founded a rival party, the People's Action Movement.","refs":[1,2],"map":null,"years":[1935,1952]},
+  {"when":"1967–1980","title":"Anguilla breaks away","text":"The three islands were in the West Indies Federation, a union of British colonies in the Caribbean, from 1958 to 1962. In 1967 they became one \"associated state\" with control of its internal affairs. Anguilla did not accept rule from Saint Kitts, and declared its independence in the same year. Britain took control of Anguilla in 1971, and formally separated it in 1980.","refs":[1],"map":null,"years":[1967,1980]},
+  {"when":"1983–1998","title":"Independence, with a way out for Nevis","text":"Saint Kitts and Nevis became independent on 19 September 1983, with the British monarch as head of state. The constitution gives Nevis its own premier and assembly, and the right to leave if two thirds of the voters there want it. In a referendum in 1998, 62% voted to leave. This was a majority, but not enough, and the two islands stayed together.","refs":[1], "map": {"year":1994,"before":1979,"on":[["Saint Kitts and Nevis","#009e49"]],"land":"", "states": [
+    ["Puerto Rico","#3c5aa6","M164 166l8-2 6 1 5-2 2-4-4-3-12-1-8 0-2 4 0 4 5 3z"],
+    ["Antigua and Barbuda","#ce1126","M255 182l2 4 2-5-4 0z"],
+    ["Martinique","#2a5db0","M274 234l-1-4-2-4 0 7z"],
+    ["Saint Kitts and Nevis","#009e49","M243 183l0-1-1-1-1 1 0 1 2 0zM240 179l-2-2-1 1 1 1 1 0 1 0 1 1-1-1z"],
+    ["Guadeloupe","#2a5db0","M265 198l-2-4-2 4-4-1 0 6 3-3 7-1z"],
+    ["Netherlands Antilles","#f47b20","M120 271l3 5 4 2-3-3-3-3z"],
+    ["Dominican Republic","#ce1126","M119 137l-6 0-1-6-7 0-10-6-16 0 2 15-4 3 0 6-4 1 5 7-1 4 2 7 5 2 6-12 5-2 14 3 2-3 13 0 5 2 4 2 3-4 4-4-6-4-8-4-8-2 8-2-7-3z"],
+    ["Republic of Colombia","#003893","M158 479l-3-4-4-16-10-6 8-9 0-6-5-3-2-5-1-20 1-6 4-4 3-10-10-2-5 2-21 1-3-4-4-6-6-6-8-3-28 0-3-5-6-5-1-6 4-7-2-7-5-8-5-6-4 2 5-13 1-9 5-11 11-8 4-4 12-4 4-4 0-6-5-2-9-1-7 4-1 5-11 4-6 5-16 1-6 6-4-2-8-1-6 4-4 4-2 3-2 14-1 5-8 2-4 7-12 6 1 9-5-4-3-6-3 6 4 5-5 11-5-2-5 7 5 4 5 10-3 9 4 5-4 2 1 27-3 4 3 5 3 4-10 9-3 10-11 0-6 3 1 10-8 1 3 5 11 11 161 0 0-6 30 0 3-3 8 2 7-6 4 4 1 9 4 0z"],
+    ["Republic of Haiti","#00209f","M56 148l2-5-9-1 7 6zM78 146l3-6-3-12-11-1-5-3-10-1-4 2 11 7 0 7 7 10-10 2-5 1-5-3-8-1-6-2-4 2 1 6 4 1 4 4 5-3 28 1 6 4 2-4-5-7 4-1z"],
+    ["Cuba","#cf142b","M-59 58l-11-4-11-2-20-5-9 3-8-1-2 16 4-2 2-3 5-2 14 1 3 4-8-1 4 5 5 2 11 4 7 1 6 4 3 3 5 0 7 5 10 0 2 5 3 8 6 5 13 1 1 5-8 4-2 6 13 1 8-2 12 1 10 3 21-4-4-4-7-8-14-2-1-8-4 1-7-4-9-2-4-4-10-6 0-6-6 1-10-7-12-3-8-9z"],
+    ["Trinidad and Tobago","#ce1126","M263 309l-4 4 6 4 7 0 1-5-2-5 3-5-12 0 1 7zM275 297l4 0 1-5-5 5zM252 317l4 1 6 0-3-5 4-1-3-6-3-2 2 4 1 5-6 3z"],
+    ["Guyana","#009e49","M321 376l-1-11-16-14-8-4-3 6-15 10 1 5 5 5-5 6-6 0-4 4 1 7-4 4 1 6 12 10 11 0 1 6-2 6 8 3 0 5 2 6-4 3 0 5-4 17 4 5 1 8 7 6 17 0 18-7 3-3 14 1-4-5 0-6-6-6-2-9-7-2-8-10 0-6 4-6 0-7 11-3-1-8 4-9-3-7-4 0-3-4-6-4-6-2z"],
+    ["Barbados","#00267f","M301 257l-4-3 1 5 4 0z"],
+    ["United States Virgin Islands","#009e49","M200 170l6 1-6-2z"],
+    ["Saint Vincent and the Grenadines","#009e60","M268 260l2-7-4 2 2 3z"],
+    ["The Bahamas","#00abc9","M22 39l-1-4-4-2 1 5 1 4 3-3zM49 98l-4 3 2 3 7 0 4-1-3-4-6-1zM43 75l-4 3 4-1 4-2-3-5-1 4zM25 55l-2 6 4 3-2-4 0-5z"],
+    ["Grenada","#ce1126","M258 277l3 3 0-4z"],
+    ["Dominica","#006b3f","M263 214l1 5 5 0-3-8-4 0z"],
+    ["Saint Lucia","#65cfff","M275 244l-3-3 0 6 3-3z"],
+    ["Venezuela","#7b1e3a","M140 307l-5-2 0-11-13-7-4 1-6 0-3-4-5 3-7 2-5 2-8 1-8 7-2-5-5-3-1-4-4 2-11 8-5 11-1 9-7 10 6 1 5 6 2 7 3 5-2 10 1 6 6 5 3 5 28 0 8 3 6 6 1 5 3 4 24 0 5-2 10 2-3 10-4 4 0 6 0 20 2 5 5 3 0 6-8 6 10 9 4 16 3 4 51 1 2-6 4-3 10-4 0-5-11-1-5-22-7-5-2-7 11 2 3 4 13 1 5 5 4 1 4-9 13 0 9-4 3-4 10-2 4-6 0-5-12-10-1-6 4-4-1-7 4-4 6 0 5-3-5-8-1-5 15-10 1-6-7-4-5 2-9-1-5 2-4 0 5-1 3-4 0-6 5-3-2-5-9-3-4-3-5 1-3-4-5 1-5-5-7-3 8-3 9-1-11-3-12 0-12 1-4 1-5 3-3 3-7 3-8 0-10-3-7-6-4-2-6 1-25 2zM211 301l4 1 5-2-1-5-4 4-6-2 2 4zM109 284l-1-7-1-4-6 0-2 7 0 5 9-1zM135 304l3 3 27-2-8 1-7 0-9 1-6-3z"]
+  ]}},
+  {"when":"2005","title":"The sugar industry closes","text":"Sugar had been the main crop for 365 years. But world prices fell, the industry was in decline for a long time, and in the end it lived only on money from the state. The Labour government closed it completely in 2005. Tourism, factories that produce for export, and offshore banking, which serves foreign clients, have taken larger roles in the economy.","refs":[1,2,3],"map":null,"years":[2005,2005]}
+ ],
+ "sources": [
+  {"title":"Saint Kitts and Nevis","url":"https://en.wikipedia.org/w/index.php?oldid=1392085449","date":"2026-12-17"},
+  {"title":"History of Saint Kitts and Nevis","url":"https://en.wikipedia.org/w/index.php?oldid=1388270104","date":"2026-11-27"},
+  {"title":"Economy of Saint Kitts and Nevis","url":"https://en.wikipedia.org/w/index.php?oldid=1378386013","date":"2026-10-04"}
+ ]
+}

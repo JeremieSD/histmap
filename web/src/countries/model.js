@@ -112,3 +112,17 @@ export function nextVotes(entries, today = isoDay(), days = 365) {
   return entries.filter((e) => e.next && !e.next.by && e.next.date.length > 4 && lastDay(e.next.date) >= today && e.next.date <= until)
     .sort((a, b) => lastDay(a.next.date).localeCompare(lastDay(b.next.date)) || a.name.localeCompare(b.name));
 }
+
+/** A year of the border data (0 = 1 BCE) for a reader. */
+export const yearName = (y) => (y < 1 ? `${1 - y} BCE` : String(y));
+
+/** The history has its own sources, so that a new version of the page does not change it. The page shows one list:
+ *  { sources, refsOf(refs of the history) -> their numbers in that list }. */
+export function withHistory(page, history) {
+  const sources = [...page.sources];
+  const numbers = (history?.sources ?? []).map((s) => {
+    const at = sources.findIndex((x) => x.url === s.url);
+    return at < 0 ? sources.push(s) : at + 1;
+  });
+  return { sources, refsOf: (refs) => refs.map((r) => numbers[r - 1]).sort((a, b) => a - b) };
+}

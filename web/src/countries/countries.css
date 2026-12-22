@@ -105,6 +105,28 @@ figcaption strong { font-weight: 600; color: var(--parchment); }
 .table thead th, .table thead td { border-bottom-color: var(--rule); }
 .table tbody th, .table thead td { text-align: left; padding-left: 0; }
 
+/* How it got here: the text on the left, the borders after the event on the right */
+.turns { list-style: none; margin: 28px 0 0; padding: 0; }
+.turns > li { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 0 32px; margin: 0 0 36px; }
+.turns > .wide { grid-template-columns: minmax(0, 1fr); }
+#page .turns .when { margin: 0; font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1; color: var(--parchment); font-variant-numeric: lining-nums; }
+#page .turns h3 { margin: 6px 0 4px; line-height: 1.3; }
+#page .turns p { margin: 0; }
+#page .turns .see { margin-top: 4px; font-size: 16px; }
+.then { margin: 3px 0 0; }
+.then a { display: block; }
+.then svg { display: block; width: 100%; background: #0d1533; outline: 1px solid var(--rule); outline-offset: -1px; }
+.then a:hover svg { outline-color: var(--gilt); }
+.then .land { fill: #232c4b; }
+.then .state { fill-opacity: 0.66; stroke: #0d1533; stroke-width: 1.5; stroke-linejoin: round; }
+.then .state:hover { fill-opacity: 0.85; }
+.then .outline { fill: none; stroke: var(--parchment); stroke-width: 3; stroke-linejoin: round; pointer-events: none; }
+.then figcaption { margin-top: 6px; font-size: 15px; line-height: 1.35; font-variant-numeric: lining-nums; }
+.then .borders { color: var(--parchment); }
+.then ul { list-style: none; margin: 2px 0 0; padding: 0; }
+.then li { padding-left: 19px; text-indent: -19px; }
+.then .swatch-box { opacity: 0.8; }
+
 /* The balance of the chamber */
 .strip { position: relative; display: flex; height: 24px; margin: 16px 0 14px; }
 .strip .seats { box-sizing: border-box; border-right: 2px solid var(--space); }
@@ -151,6 +173,11 @@ figcaption strong { font-weight: 600; color: var(--parchment); }
   body[data-view='home'] #page { order: 1; padding-bottom: 32px; }
   body[data-view='home'] #list { order: 2; padding-bottom: 64px; }
   body[data-view='home'] #index.searching #list { order: 0; padding: 0; }
+}
+@media (max-width: 620px) {
+  .turns > li { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 32px; }
+  .then { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 14px; }
+  .then figcaption { margin: 0; }
 }
 @media (max-width: 480px) {
   .facts div { grid-template-columns: 8rem minmax(0, 1fr); }

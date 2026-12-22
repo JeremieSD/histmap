@@ -60,12 +60,14 @@ async function showPage(first = false) {
   let view;
   if (entry) {
     try {
-      const [page, figures, long] = await Promise.all([once(`pages/${id}.json`), once('figures.json').catch(() => null), once('long-term.json').catch(() => null)]);
+      const [page, history, figures, long] = await Promise.all([once(`pages/${id}.json`), once(`history/${id}.json`).catch(() => null), once('figures.json').catch(() => null), once('long-term.json').catch(() => null)]);
       const own = figures?.countries[id] ?? {};
       const at = own.at;
       view = countryView({
-        page, figures: own, figureSources: figures?.sources, long, ...onMap.get(id),
+        page, history, figures: own, figureSources: figures?.sources, long, ...onMap.get(id),
         mapLink: at && `./#globe=earth&lat=${at[0]}&lon=${at[1]}&z=${at[2]}`,
+        // u=0: only the items that have a date in these years.
+        mapAt: at && ((from, to) => `./#globe=earth&lat=${at[0]}&lon=${at[1]}&z=${at[2]}&y=${from},${to}&u=0`),
       });
     } catch {
       view = errorView('The file of this country is not available now. Check the connection and open the country again.');

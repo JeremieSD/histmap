@@ -1,0 +1,30 @@
+{
+ "id": "jamaica",
+ "asOf": "2026-12-22",
+ "lead": "Under Spain the Taíno of Jamaica almost disappeared, and Britain then made the island a sugar colony with almost twenty Black people for each white one. Slave revolts helped to end slavery in 1834. The two big parties come from the time of the workers' riots of the 1930s, and their rivalry has often been violent.",
+ "outline": "M319 211l36-7-11-28-80-34-105-7-22 17-5 5-7 6 9 13 23 0 34 35 30 0 8 0 1 2 8 12 22 0-1-14 21-7 31 7 8 0zM221 211l9 2-1-2-8 0zM131 156l6-4-6 4z",
+ "points": [
+  {"when":"1509–1655","title":"Spanish rule and the first Maroons","text":"At their height the Taíno of Jamaica are thought to have been some 60,000 people. After the first Spanish settlement of 1509 they died in large numbers from new diseases and slavery, and the Spanish brought slaves from Africa. Many of these escaped to the mountains and mixed with the last Taíno. Their free communities are known as the Maroons.","refs":[1],"map":null,"years":[1509,1655]},
+  {"when":"1655–1670","title":"The English take the island from Spain","text":"An English force invaded in 1655, and Spain formally accepted the loss of the island in 1670. To keep the Spanish away, the English supported pirates, whose port, Port Royal, became known for its lawlessness. By the early 1670s enslaved Africans, brought for the sugar plantations, were the majority of the population. Sugar later replaced piracy as the main source of income.","refs":[1,2], "map": {"year":1709,"before":1650,"on":[["English colonies","#c8102e"]],"land":"", "states": [
+    ["English colonies","#c8102e","M238 225l22 0-1-14 21-7 31 7 8 0 36-7-11-28-80-34-105-7-34 28 9 13 23 0 34 35 38 0 9 14z"]
+  ]}},
+  {"when":"18th century","title":"Sugar, slave revolts and free Maroons","text":"Britain brought hundreds of thousands of enslaved Africans to the sugar plantations. They rose more than a dozen times in this century, and in the end there were almost 20 Black people for each white one. The Maroons fought the British until treaties of 1739 and 1740 ended their first war. In 1760 they helped the British to defeat a large slave revolt.","refs":[1,2], "map": {"year":1783,"before":1700,"on":[["Great Britain","#c8102e"]],"land":"", "states": [
+    ["Great Britain","#c8102e","M131 156l7 10 21 4 21 18 11 13 32 11 13 2 14-6 11-12 25-3 34 14 15-3 2-10-13-13-30-13-44-17-62-12-32 3-25 14z"]
+  ]}},
+  {"when":"1831–1838","title":"The Baptist War and the end of slavery","text":"In 1831 the preacher Samuel Sharpe led a huge slave revolt, called the Baptist War. Hundreds of people died, and the planters took a harsh revenge. The events made the movement against slavery in Britain stronger. Slavery was outlawed in 1834, and full freedom came in 1838. Many freed people refused to work on the plantations, so workers were brought from India and China.","refs":[1,2], "map": {"year":1840,"before":1830,"on":[["United Kingdom","#c8102e"]],"land":"", "states": [
+    ["United Kingdom","#c8102e","M131 156l7 10 21 4 21 18 11 13 32 11 13 2 14-6 11-12 25-3 34 14 15-3 2-10-13-13-30-13-44-17-62-12-32 3-25 14z"]
+  ]}},
+  {"when":"1865–1866","title":"The Morant Bay revolt brings direct British rule","text":"Poverty and discrimination against the Black majority led to a revolt at Morant Bay in 1865, with Paul Bogle as its leader. The governor put it down with such brutality that Britain called him back. In 1866 Jamaica became a crown colony. The next governor made social and political reforms, but kept the island under firm British rule.","refs":[1],"map":null,"years":[1865,1866]},
+  {"when":"1938–1944","title":"Riots lead to two parties and the vote","text":"The Great Depression hit Jamaica hard, and in 1938 a strike turned into a riot. A British commission then called for reforms. In 1944 all adults could elect a new House of Representatives. The two parties that still lead politics come from this time: the Jamaica Labour Party of Alexander Bustamante and the People's National Party of Norman Manley.","refs":[1], "map": {"year":1945,"before":1936,"on":[["Jamaica (United Kingdom)","#c8102e"]],"land":"", "states": [
+    ["Jamaica (United Kingdom)","#c8102e","M236 214l14-6 11-12 25-3 34 14 15-3 2-10-13-13-30-13-44-17-62-12-32 3-25 14 7 10 21 4 21 18 11 13 32 11 13 2z"]
+  ]}},
+  {"when":"1962","title":"Independence after leaving the federation","text":"In 1958 Jamaica joined the West Indies Federation, a union of British colonies, but in 1961 a small majority voted to leave. Jamaica became independent on 6 August 1962, with the British monarch as head of state. Bauxite, the ore of aluminium, and tourism brought growth of about 6% a year, but many felt that the poor of the capital, Kingston, had no share.","refs":[1], "map": {"year":1963,"before":1961,"on":[["Jamaica","#009b3a"]],"land":"", "states": [
+    ["Jamaica","#009b3a","M319 211l36-7-11-28-80-34-105-7-22 17-5 5-7 6 9 13 23 0 34 35 30 0 8 0 9 14 22 0-1-14 21-7 31 7 8 0z"]
+  ]}},
+  {"when":"1972–2010","title":"Debt, party rivalry and gangs","text":"The government of Michael Manley, elected in 1972, made social reforms, but by 1980 the economy was about 25% smaller. Political and gang violence grew strongly. In the 1980s high debt made the next government borrow from the International Monetary Fund and cut spending. Political violence fell later, but in 2010 an operation to arrest the drug lord Christopher Coke cost over 70 lives.","refs":[1],"map":null,"years":[1972,2010]}
+ ],
+ "sources": [
+  {"title":"Jamaica","url":"https://en.wikipedia.org/w/index.php?oldid=1392616610","date":"2026-12-21"},
+  {"title":"History of Jamaica","url":"https://en.wikipedia.org/w/index.php?oldid=1391946834","date":"2026-12-16"}
+ ]
+}

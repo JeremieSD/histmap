@@ -39,6 +39,10 @@ A run has at most 10 pages. An unapproved update of the week before is no proble
      first results.
    - When a source is not enough (a vote of the last days), use the web by the rules of `RESEARCHING.md`: the election
      commission or two news agencies, with an entry in `programmes/<id>.json`.
+   - The history ("How it got here") is not in the draft: it has its own file, and it does not follow the news. Change it
+     only when something ends or begins that will still explain the country in ten years (a new state, a new regime, the
+     end of a war): then correct `briefings-work/history/drafts/<id>.json` by `history/WRITING.md` and run
+     `npm run history:finish -- <id>`. One more point must take the place of a weaker one: eight is the limit.
    - A change in `armed` needs its proof: add it to `briefings-work/verify/<id>.json` (`PROVING.md`).
 6. Another agent, which did not write the drafts, reads the pages with changed texts by `REVIEWING.md`. It gets the ids
    and corrects in place. One agent is enough for five pages. It must not run git commands.

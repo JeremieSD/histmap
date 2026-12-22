@@ -35,7 +35,12 @@
     "briefings:long-term": "node scripts/briefings/long-term.mjs",
     "briefings:dossiers-long": "node scripts/briefings/dossiers-long.mjs",
     "briefings:quotes": "node scripts/briefings/quotes.mjs",
-    "briefings:finish": "node scripts/briefings/finish.mjs"
+    "briefings:finish": "node scripts/briefings/finish.mjs",
+    "history:outlines": "node scripts/briefings/history/outlines.mjs",
+    "history:land": "node scripts/briefings/history/land.mjs",
+    "history:dossiers": "node scripts/briefings/history/dossiers.mjs",
+    "history:look": "node scripts/briefings/history/look.mjs",
+    "history:finish": "node scripts/briefings/history/finish.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",

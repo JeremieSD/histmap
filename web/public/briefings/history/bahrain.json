@@ -1,0 +1,43 @@
+{
+ "id": "bahrain",
+ "asOf": "2026-12-22",
+ "lead": "Iran ruled these islands for most of two centuries and strengthened Shia Islam there. Then Arab clans from Qatar took them in 1783, and a Sunni family, the Al Khalifa, still rules, first with British help and now with Saudi help. The gap between the rulers and many Shia Bahrainis, and the quarrel with Iran, go back to that time.",
+ "outline": "M251 173l1-14-21 0-3 35 21 7 1-21 1-7z",
+ "points": [
+  {"when":"628","title":"The local ruler accepts Islam","text":"The people of the islands were then Christian Arabs, Persians, Jews and farmers who spoke Aramaic. Muslim accounts say that Muhammad sent an envoy in 628, and that the local ruler, Munzir ibn Sawa, became a Muslim and the entire area with him. Later, several Muslim dynasties from eastern Arabia held the islands.","refs":[1],"map":null,"years":[628,628]},
+  {"when":"1521–1602","title":"Portugal takes the islands, then Iran","text":"The Portuguese seized Bahrain in 1521 and held it for about 80 years. In 1602 Abbas I, ruler of Safavid Iran, drove them out, and this strengthened Shia Islam on the islands. Persian rulers kept Bahrain for most of the next two centuries, often through Sunni Arab clans who governed for them.","refs":[1], "map": {"year":1609,"before":1519,"on":[["Safavid Iran","#239f40"]],"land":"M-120 -120l0 600 720 0 0-96-14 1-10-8 1 14-32 7-60-9-3 5-10 2-26-5-18 2-10-5-8 3-4 10-31 5-17-6-2 13-57-20 1-14-23-21-36 58-84-60-28-178-88-67-72-188-7-12-14-30-8-1z", "states": [
+    ["Safavid Iran","#239f40","M250 180l1-7 1-14-21 0-3 35 21 7 1-21zM600 -120l-335 0-1 5 10 3 10 4 2 21 2 13 16 22 9 12-1 5 0 9 26 20 19 0 24 0 41 20 24 40 70 27 16 22 4 5 33-1 24-1 7 7zM357 -6l16 3 42 20 22 28 9 9-24-40-41-20-24 0zM447 55l4 3 11 15 47 14 23 16-16-22-69-26z"],
+    ["Ottoman Empire","#1c7471","M200 104l-13-9-12-9-49-37-10-34-35-8 9-20 1-7-38-42 2-20-14-7 3-21-14-7-37-3 1 9 20 14-9 14 14 0 4 35 20 7 7 69 48 21 19 21-1 13 59 56-20 61 34 21 43 96 15 14 25 23 5 4 23 21-1 14 57 20-1-13-3-28-29-7 11-48 16-21 2-34-14-7 12-55-27-27-29 0-16 21-3 34-15 7-3 48-8 0-4-34-27-21-11-41-14-7 15-7 3-34-13-14 2-21zM-60 -120l8 1 14 30 7 12 72 188 88 67 28 178 84 60 36-58-5-4-11-4-7-9-7-10-15-14-43-96-34-21 20-61-59-56 1-13-19-21-48-21-7-69-20-7-4-35-14 0 9-14-20-14-1-9zM175 86l12 9-7-8-5-1z"]
+  ]}},
+  {"when":"1783–1820","title":"The Al Khalifa come from Qatar","text":"In 1783 the Bani Utbah, Arab clans with their centre at Zubarah in Qatar, took Bahrain from the man who held it for Iran. Many families from Qatar then settled on the islands. One of them, the House of Khalifa, moved there in 1799, and Britain recognised it as the ruling family in 1820. It still rules today.","refs":[1], "map": {"year":1799,"before":1778,"on":[["Bahrain","#0d8676"]],"land":"", "states": [
+    ["Nejd","#43854b","M-120 480l402 0-3-3-38-61-71-50-72-8-44 13-26 41-21-8-61 27-35-8-31 17z"],
+    ["Bahrain","#0d8676","M300 194l7 0 2-21-15 0-17 34 22 0 1-13zM250 180l1-7 1-14-21 0-3 35 21 7 1-21z"],
+    ["Qajar Iran","#239f40","M265 -120l-1 5 10 3 10 4 2 21 2 13 16 22 9 12-1 5 0 9 26 20 19 0 24 0 41 20 24 40 70 27 16 22 4 5 33-1 24-1 7 7 0-233zM357 -6l16 3 42 20 22 28 9 9-24-40-41-20-24 0zM447 55l4 3 11 15 47 14 23 16-16-22-69-26z"],
+    ["First Saudi state (Diriyah)","#a3a374","M-120 440l31-17 35 8 61-27 21 8 26-41 44-13 72 8 96 10 34 3-1 14 64 20 6 20 205-3 26-10 0-55-16-4-1 20-94 2-50-12-31 28-36 0-6-27-43-7 11-48 16-21 2-34-14-7 12-55-27-27-14 0-15 0-16 21-1 13-2 21-15 7-3 48-8 0-4-34-27-21-11-41-14-7 15-7 3-34-13-14 2-21-13-9-12-9-49-37-10-34-35-8 10-27-38-42 2-20-14-7-4-28-7 0-35-1-24 20-3 19-26 118-22 6-17 21-23-1z"],
+    ["Ottoman Empire","#1c7471","M175 86l12 9-7-8-5-1z"]
+  ]}},
+  {"when":"1868–1892","title":"Under British protection","text":"After a war between Bahrain and Qatar, Britain made a new treaty with the Al Khalifa in 1868. It promised to protect Bahrain and to support the family's rule. In return, the ruler could deal with other governments only if Britain agreed. More treaties in 1880 and 1892 completed the protectorate. In 1923 the British replaced the ruler with his son.","refs":[1], "map": {"year":1880,"before":1866,"on":[["Bahrain","#0d8676"]],"land":"", "states": [
+    ["Arabia","#82c687","M-120 -120l0 185 23 1 17-21 22-6 17-27 1-7 19 21 21 69 14 7 82 194 35 21 5 27 20 21-7 0-80-1-23 14-18 34-21-8-61 27-35-8-31 17 0 40 530 0-11-14-66 1-29-55-43-28-20 32-84-60-28-178-88-67-72-188-7-12-14-30-8-1z"],
+    ["Ottoman Empire","#2a8a4a","M-60 -120l8 1 14 30 7 12 72 188 88 67 28 178 84 60 20-32 19-30-6 0-13-4-7-9-9-13 1-21-18-33-5-30-16-13-7 5-12-32-8-12 6-10 8-28-14-19 5-12 10-1 3-14-18-21-37-8-10-13-10-4-8-13-8-9 9-12-11-6-26 1-2-5-7-32-16-24-11-31-1-6-14-45z"],
+    ["Bahrain","#0d8676","M251 173l1-14-21 0-3 35 21 7 1-21 1-7z"],
+    ["Qatar (Al Thani)","#e69edd","M258 269l-1 7 0 7 7 0-1 7 0 7 9 0 12 0 17-28 34-13 4-8 11-48-27-27-29 0-16 21-3 34-15 7-2 34zM272 297l1 6 7 21 0 30 31 16 0-14 12-20 14-23 4-18-5-12-1-27-34 13-17 28-12 0z"],
+    ["Trucial States (British Empire)","#c8102e","M261 384l43 28 29 55 66-1-50-60 1-6-10 0 2-22-8 5-7-6-16-7-31-16-19 30z"],
+    ["Qajar Iran","#239f40","M265 -120l-1 5 10 3 10 4 2 21 2 13 16 22 9 12-1 5 0 9 26 20 19 0 24 0 41 20 24 40 70 27 16 22 4 5 33-1 24-1 7 7 0-233zM357 -6l16 3 42 20 22 28 9 9-24-40-41-20-24 0zM447 55l4 3 11 15 47 14 23 16-16-22-69-26z"],
+    ["Emirate of Nejd","#767c2f","M-97 66l-23-1 0 375 31-17 35 8 61-27 21 8 18-34 23-14 80 1 7 0-20-21-5-27-35-21-82-194-14-7-21-69-19-21-1 7-17 27-22 6-17 21z"]
+  ]}},
+  {"when":"1932","title":"Oil is found","text":"Before that, the islands lived mostly from pearls: until the First World War about 400 boats went out to hunt them. In 1932 a daughter company of Standard Oil of California found oil. It was the first find in the Persian Gulf outside Iran, and it opened an era of growth that changed the country.","refs":[1,2],"map":null,"years":[1932,1932]},
+  {"when":"1971","title":"Independence, and no union with Iran","text":"Iran claimed Bahrain, and had asked for the islands at the League of Nations in 1927. In the end the shah accepted a referendum held by the United Nations, and Bahrain declared its independence on 15 August 1971. When civil war drove the banks out of Lebanon, the island replaced Beirut as the financial centre of the Middle East.","refs":[1], "map": {"year":1973,"before":1969,"on":[["Bahrain","#ce1126"]],"land":"", "states": [
+    ["Saudi Arabia","#006c35","M-120 -120l0 600 469 0-8-17-46-105-15-4-6 0-13-4-7-9-9-13 1-21-18-33-5-30-16-13-7 5-12-32-8-12 6-10 8-28-14-19 5-12 10-1 3-14-18-21-37-8-10-13-10-4-8-13-8-9 9-12-11-6-26 1-2-5-7-32-16-24-11-31-1-6-28 1-45-3-7-12-14-30-8-1z"],
+    ["Pahlavi Iran","#239f40","M265 -120l-1 5 10 3 10 4 2 21 2 13 16 22 9 12-1 5 0 9 26 20 19 0 24 0 41 20 24 40 70 27 16 22 4 5 33-1 24-1 7 7 0-233zM357 -6l16 3 42 20 22 28 9 9-24-40-41-20-24 0zM447 55l4 3 11 15 47 14 23 16-16-22-69-26z"],
+    ["Bahrain","#ce1126","M251 173l1-14-21 0-3 35 21 7 1-21 1-7z"],
+    ["Qatar","#8a1538","M318 338l14 6 20-82-14-7 12-55-27-27-29 0-16 21-3 34-15 7 3 55 0 7 17 37 1 4 29 0 8 0zM280 334l0 20 15 4 16-2 10-17-11-1-29 0-1-4z"],
+    ["United Arab Emirates","#c8a050","M295 358l46 105 8 17 67 0-20-13 1-13-28-21 1-13-21-14 1-6-10 0 2-22-8 5-7-6-16-7 0-14-16 2z"]
+  ]}},
+  {"when":"1981–2002","title":"A failed coup, unrest and reforms","text":"After the revolution of 1979 in Iran, a Shia group tried in 1981 to take power for a cleric living in Iran, but failed. From 1994 leftists, liberals and religious groups protested together, and about forty people died. Hamad, ruler from 1999 and king from 2002, freed political prisoners, let women vote and held elections. In 2001 the United States named Bahrain a major ally.","refs":[1],"map":null,"years":[1981,2002]},
+  {"when":"2011","title":"An uprising is put down with Saudi help","text":"In early 2011, during the Arab Spring, many Shia Bahrainis protested against their Sunni rulers. The government asked Saudi Arabia and other Gulf states for help and declared a state of emergency. It arrested thousands of people, and torture was systematic. By 2014 over 80 civilians and 13 policemen had been killed. Bahrain still depends on Saudi Arabia and the UAE for money and defence.","refs":[1],"map":null,"years":[2011,2011]}
+ ],
+ "sources": [
+  {"title":"Bahrain","url":"https://en.wikipedia.org/w/index.php?oldid=1391098676","date":"2026-12-12"},
+  {"title":"History of Bahrain","url":"https://en.wikipedia.org/w/index.php?oldid=1391611465","date":"2026-12-15"}
+ ]
+}

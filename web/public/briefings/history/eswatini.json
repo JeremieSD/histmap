@@ -1,0 +1,36 @@
+{
+ "id": "eswatini",
+ "asOf": "2026-12-22",
+ "lead": "The Dlamini kings built this state in the 18th and 19th centuries and kept their throne under Boer and British rule. Much of the land went to Europeans in that time. Soon after independence in 1968 the king suspended the constitution. Calls to share this power have come back again and again since then.",
+ "outline": "M269 262l14-6 5-42 14-6-3-76-23-21-65-13-33 62 3 54 22 21 1 14 58 13 7 0z",
+ "points": [
+  {"when":"18th century","title":"The Dlamini kings settle the country","text":"The ancestors of the Swazi lived near Delagoa Bay, now in Mozambique. Their kings, of the Dlamini family, led them away to be independent, and war with the Ndwandwe people pushed them north to what is now Eswatini. Ngwane III is counted as the first king of the present kingdom. His people then conquered clans that already lived there and made them part of it.","refs":[1],"map":null,"years":[1701,1800]},
+  {"when":"1850s","title":"Mswati II makes a larger kingdom","text":"Under King Mswati II the kingdom grew to twice the size of today's country. In the 1850s he attacked clans that had kept much freedom of their own and put them under his control. He also took in new people, by conquest or because they looked for safety. The names Swaziland and Eswatini both come from his name.","refs":[1],"map":null,"years":[1850,1859]},
+  {"when":"1881–1894","title":"Land rights for Europeans, then Boer rule","text":"Britain recognised Swazi independence in 1881 and again in 1884. But King Mbandzeni gave Europeans many concessions, rights to farmland, grazing and minerals. After his death a special court had to settle the disputes about them. In 1894 the country was put under the South African Republic, a state of the Boers, the descendants of Dutch settlers.","refs":[1], "map": {"year":1895,"before":1880,"on":[["South African Republic","#6a8a4a"]],"land":"M343 325l0 6 7-2 7-8 16-41 6-41-11-1 0 4 0 7 0 7-7 0 0 7 1 7 0 7 0 7-7-1 1 7 0 7 0 7-7 0 0 7 1 7 0 7-7 0zM296 -120l-5 74-4 61 9 51 148-103 31-83z", "states": [
+    ["Mozambique (Portugal)","#843c3d","M277 105l22 27 3 76 72 7 0 7 0 7 1 7-8 0 12 3 2-16 7-49-2-16-25-17-12-16 15-24 28-32 39-25 30-10 35-14 56-19 29-15 19-16 0-90-125 0-31 83-148 103 0 4-19 34z"],
+    ["Orange Free State","#4297a1","M-13 416l14 0 6-14 28-8 12-20 21-8-2-34 14-14-2-20-68-61-50 1-30-20-13 7-24-26-13 0 0 245 2-5 42-16 13-6 6-14 15 0 21-1 8 14z"],
+    ["Natal","#dcae6a","M250 448l-30-28-65-20-30-41-2-27-24-41-21 7 2 20-14 14 2 34-21 8-12 20-28 8-6 14 1 13 18 14 26 20-1 17 184 0 21-26 0-6z"],
+    ["South African Republic","#6a8a4a","M374 215l-72-7-3-76-22-27 19-35 0-4-9-51 5-61-7 0-10-62-9-12-386 0 0 319 13 0 24 26 13-7 30 20 50-1 68 61 21-7 24 41 105-35 19-35 36-6-12 48 58 27 8 14 7 0-1-7 0-7 0-6 7 0 0-7-1-7 0-7 7 0 0-7 0-7-1-7 7 1 0-7 0-7-1-7 0-7 7 0 0-7 0-7 0-4 7-2-1-7 0-7 0-7z"],
+    ["Zululand","#4a3a2a","M312 420l6-20 14-7 3-26 2-15 0-7-8-14-58-27 12-48-36 6-19 35-105 35 2 27 30 41 65 20 30 28 7 0 0-7 7 0 7 0-1-7 7 0 7 0 7 0 0-7 0-7 7 0 7 0 5 0z"]
+  ]}},
+  {"when":"1903–1910","title":"British rule and a divided land","text":"Britain took over in 1903, after its victory over the Boers. It kept most of the concessions and divided the land: by 1910 about 38% was set aside for the Swazi. The queen, who ruled because the king was still a child, encouraged her people to work in the Transvaal, in South Africa, and buy land back. By 1964 the Swazi share was 56%.","refs":[1], "map": {"year":1914,"before":1900,"on":[["Swaziland (United Kingdom)","#a48850"],["South Africa (United Kingdom)","#c8102e"]],"land":"", "states": [
+    ["Mozambique (Portugal)","#843c3d","M270 -120l9 15 14 45 6 33 3 36-2 63-2 39 4 15 3 14-3 24 11 43 3 18 8-2 57 0 7-49-2-16-25-17-12-16 15-24 28-32 39-25 30-10 35-14 56-19 29-15 19-16 0-90z"],
+    ["South Africa (United Kingdom)","#c8102e","M-120 -120l0 600 365 0 13-20 39-28 24-21 11-17 5-23-9-26 4-11 18-5 7-8 16-41 8-57-57 0-8 2-6 1-13 9-3 9-3 29-26 0-28-5-20-16-13-22-17-32 0-16 12-27 29-47 12-10 62 28-4-15 2-39 2-63-3-36-6-33-14-45-9-15z"],
+    ["Swaziland (United Kingdom)","#a48850","M302 126l-62-28-12 10-29 47-12 27 0 16 17 32 13 22 20 16 28 5 26 0 3-29 3-9 13-9 6-1-3-18-11-43 3-24-3-14z"]
+  ]}},
+  {"when":"1968","title":"Independence with a strong king","text":"King Sobhuza II had resisted plans to join his country to the Union of South Africa, and his influence grew. Britain wrote a constitution with an elected council, and the king's own council opposed it. Elections were held all the same, in 1964 and 1967. In 1968 Swaziland became independent, with a parliament and with Sobhuza on the throne.","refs":[1], "map": {"year":1969,"before":1967,"on":[["Swaziland","#3e5eb9"]],"land":"", "states": [
+    ["Mozambique (Portugal)","#fce100","M270 -120l9 15 14 45 6 33 3 36-2 63-2 39 4 15 3 14-3 24 11 43 1 8 10 0 7 0 7 0 7 0 7 0 8 0 7 0 7 0 0 7 7 1 7-49-2-16-25-17-12-16 15-24 28-32 39-25 30-10 35-14 56-19 29-15 19-16 0-90z"],
+    ["South Africa","#007a4d","M-120 -120l0 600 353 0 18-19-1-13 67-34 18-35 3-6-1-28 7 0 3-15 27-107 0-8-7 0-7 0-8 0-7 0-7 0-7 0-7 0-7 0-8-1 0-6-7 0-14 6-5 42-14 6-7 0-58-13-1-14-22-21-3-54 33-62 65 13 20-41-9-55 5-61-7 0-10-62-9-12zM266 -120l9 12 10 62 7 0-5 61 9 55-20 41 7 7 19 8-4-15 2-39 2-63-3-36-6-33-14-45-9-15zM347 330l10-9 16-41 8-57-7 0-27 107z"],
+    ["Swaziland","#3e5eb9","M262 262l7 0 14-6 5-42 14-6-3-76-16-14-7-7-65-13-33 62 3 54 22 21 1 14 58 13zM283 118l16 14 3 76 7 0 0 6 5 1-1-8-11-43 3-24-3-14-19-8z"]
+  ]}},
+  {"when":"1972–1986","title":"The king rules by decree","text":"After the elections of 1972 Sobhuza II suspended the constitution. He ruled by decree until he died in 1982, after almost 83 years as king. The royal council then removed one queen who ruled as regent and put another in her place. The son of the second, Mswati III, was crowned in 1986.","refs":[1],"map":null,"years":[1972,1986]},
+  {"when":"2005–2021","title":"A new constitution, but the protests go on","text":"After strikes and student protests in the 1990s, a new constitution came in 2005. It left unclear whether political parties are allowed. In 2018 the king gave the country its Swazi name, Eswatini. In June 2021 protests for democracy turned into riots, and security forces killed at least 20 people.","refs":[1], "map": {"year":2024,"before":2000,"on":[["Eswatini","#3e5eb9"]],"land":"", "states": [
+    ["South Africa","#007a4d","M269 262l-7 0-58-13-1-14-22-21-3-54 33-62 65 13 20-41-9-55 5-61-7 0-10-62-9-12-386 0 0 600 353 0 18-19-1-13 67-34 18-35 3-6-1-28 7 0 3-15 27-107 0-8-7 0-7 0-8 0-7 0-7 0-7 0-7 0-7 0-8-1 0-6-7 0-14 6-5 42-14 6zM347 330l10-9 16-41 8-57-7 0-27 107z"],
+    ["Mozambique","#fce100","M266 -120l9 12 10 62 7 0-5 61 9 55-20 41 23 21 3 76 7 0 0 6 8 1 7 0 7 0 7 0 7 0 7 0 8 0 7 0 7 0 0-7 7 0-2-55-1-7-29-20 20-48 78-47 112-34 17-5 24-18 0-94zM350 124l14-23 28-32 39-25 30-10 35-14 56-19 7-4-112 34-78 47-19 46zM374 208l0 7 0 7 7 1 7-49-2-16-7-5 2 55-7 0z"],
+    ["Eswatini","#3e5eb9","M269 262l14-6 5-42 14-6-3-76-23-21-65-13-33 62 3 54 22 21 1 14 58 13 7 0z"]
+  ]}}
+ ],
+ "sources": [
+  {"title":"Eswatini","url":"https://en.wikipedia.org/w/index.php?oldid=1392544908","date":"2026-12-20"}
+ ]
+}

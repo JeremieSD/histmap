@@ -1,0 +1,66 @@
+{
+ "id": "saint-lucia",
+ "asOf": "2026-12-22",
+ "lead": "France and Britain took Saint Lucia from each other again and again, until it stayed British in 1814. By then sugar had made enslaved Africans the great majority of its people. The island left slavery in 1838 and the colonial empire in 1979, and its economy went from sugar to bananas and then to tourism.",
+ "outline": "M244 179l0-4-3 0-3 0-1 2 2 9 6-1-1-4 0-2zM235 180l1 3 1 1 2 1-2-8-1 3zM238 175l3 0 0-2-3 2zM222 180a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z",
+ "points": [
+  {"when":"1605–1674","title":"The Kalinago hold out, then France wins","text":"The Kalinago, whom Europeans called Caribs, had taken the island from the Arawaks about 800 CE. They drove away English settlers in 1605 and again in 1640. The French claimed the island in 1650 and signed a treaty with the Caribs in 1660. England still tried to take it several times, but in 1674 it became a colony of the French crown.","refs":[1,2],"map":null,"years":[1605,1674]},
+  {"when":"1730–1779","title":"Sugar fills the island with slaves","text":"In 1730 only 463 people lived on Saint Lucia. From 1765 the French planted sugar cane on large estates, and by 1779 there were 19,230 people, of whom 16,003 were slaves. Britain wanted this rich island too. In the 18th century it changed hands or was declared neutral a dozen times, but the French settlements remained.","refs":[1,2], "map": {"year":1757,"before":1727,"on":[["French colonies","#2a5db0"]],"land":"", "states": [
+    ["Santo Domingo (Spain)","#e3b505","M-106 14l7 11-2 7 5 11 4 2 6-10 6-11 9-5 5 0 4 8 6 1 11-8 5-1 5 0 4 2 11-1 6 1 6 9 8-4 2-4 0-7-6-6-12-7-9-3-5-2-7-5-5-5-2-6-10 0-14-5-4-5-5 1-6 2-4 0-6-3-7 4 5 20-5 5 0 4 0 8-6 1z"],
+    ["Puerto Rico (Spain)","#cf7069","M41 25l1 12 9 5 5-2 9-1 11 2 4-1 5-3 3-7-7-5-21-2-6 0-7-1-6 3z"],
+    ["Trinidad","#0080ab","M204 307l5 1 4 0 7 0 4 0 7-2 1-7-2-5 0-5 4-7-8 1-7 0-5 2-4 2 4 0 2 4-1 5 2 4-5 2-5 3z"],
+    ["New Spain (Spain)","#e3b505","M-120 402l46-14 8 14-45 16 7 62 211 0 5-7-4-31-44-46 31-22 181-13-12-4-11-1-14 1-5 2-5 0-9-1-7-1 15-7 4-3 2-10 11-7-7-5-14-5-3-6-6-1-7 0-6-4-7 10-3-10-8-8-9-4 0-6 7 0 12 1 5-3-3-4-14-1-17 1-14 1-7-1-7 3-15 12-6 3-6 1-16-1-7-2-8-4-4-3-6-7-11-2-11 0-9 1-14 1-15 1-5-1-5-5-2-10-6-8-4-4-9-4-7-1-10-2-5 0-3-4-1-4 0-5-5-8-7-2-5 3-1 4 4 8 6 0 5 1 3 5-12 3-16 7-16 4-15 6 1 6 0 4 2 6 8 14 3 5 2 9-1 8-9 6-10 4-5-6-3-11-1-27 6-7 2-6-2-8-2-5-2-6-2-7 2-5 11-4 13-2 4-5-2-5-9-8-19 20z"],
+    ["Antigua and Barbuda","#ce1126","M210 73l4 3 3-3-4-2-3 2zM210 53l1 4 4-2-4-3z"],
+    ["Barbados (United Kingdom)","#c8102e","M282 200l0 4 3 3 4-2-4-4-2-3z"],
+    ["Saint Kitts and Nevis (United Kingdom)","#c8102e","M179 63l3 3 3 3-1-4-4-3z"],
+    ["Virgin Islands (United Kingdom)","#c8102e","M114 52l4 0 5-1-4-2-4 0z"],
+    ["Netherlands Antilles","#f47b20","M-4 231l4 2 1 4 3-5-6-3z"],
+    ["French colonies","#2a5db0","M215 235l-2 6 7 2-1-8-4 0zM232 207l4-2 0-9-5 2 1 7zM244 179l0-4-6 0 1 11 6-1-1-4zM235 160l7 1 2-10-5-4-6 0 2 11zM223 127l3 8 7 1-3-15-7 0 0 4zM223 97l-6 2-3 10 5 3 4-8 9-2-5-9-5 0 1 4zM176 33l-4 4 5 2-1-6zM231 149l1 4 3 5-3-11zM235 180l2 4 0-7-2 3zM213 101l1 6-1-7zM227 112l5 1-2-4z"]
+  ]}},
+  {"when":"1794–1814","title":"Freedom won and lost between two empires","text":"Revolutionary France abolished slavery in 1794, but the British captured the island in the same year. Escaped slaves and French soldiers fought from the forests, and France won it back in 1795. The British returned in 1796. A peace treaty gave the island to France in 1802, and Napoleon brought slavery back. Britain took it in 1803 and kept it in the treaty of 1814.","refs":[1,2], "map": {"year":1800,"before":1788,"on":[["Great Britain","#c8102e"]],"land":"", "states": [
+    ["Spain","#e3b505","M41 25l1 12 9 5 5-2 9-1 11 2 4-1 5-3 3-7-7-5-21-2-6 0-7-1-6 3zM-106 14l7 11-2 7 5 11 4 2 6-10 6-11 9-5 5 0 4 8 6 1 11-8 5-1 5 0 4 2 11-1 6 1 6 9 8-4 2-4 0-7-6-6-12-7-9-3-5-2-7-5-5-5-2-6-10 0-14-5-4-5-5 1-6 2-4 0-6-3-7 4 5 20-5 5 2 6-2 6-6 1z"],
+    ["Viceroyalty of New Granada (Spain)","#e3b505","M-120 480l440 0-1-4-1-66 1-11-2-6-9-10-10-8-7-4-6-4-7-5-14-5-11-1-14 1-5 2-5 0-9-1-7-1 15-7 4-3 2-10 11-7-7-5-14-5-3-6-6-1-7 0-6-4-7 10-3-10-8-8-9-4 0-6 7 0 12 1 5-3-3-4-14-1-17 1-14 1-7-1-7 3-15 12-6 3-6 1-16-1-7-2-8-4-4-3-6-7-11-2-11 0-9 1-14 1-15 1-5-1-5-5-2-10-6-8-4-4-9-4-7-1-10-2-5 0-3-4-1-4 0-5-5-8-7-2-5 3-1 4 4 8 6 0 5 1 3 5-12 3-16 7-16 4-15 6 1 6 0 4 2 6 8 14 3 5 2 9-1 8-9 6-10 4-5-6-3-11-1-27 6-7 2-6-2-8-2-5-2-6-2-7 2-5 11-4 13-2 4-5-2-5-9-8-9 0-7 2zM204 307l5 1 4 0 7 0 4 0 7-2 1-7-2-5 0-5 4-7-8 1-7 0-5 2-4 2 4 0 2 4-1 5 2 4-5 2-5 3z"],
+    ["Dominica","#9fb5f3","M222 125l2 4 2 5 4-2 0-5-2-3-4-2z"],
+    ["Netherlands Antilles","#f47b20","M-4 231l4 2 1 4 3-5-6-3z"],
+    ["Dutch colonies","#f47b20","M177 39l-8-4 1 5 4 1z"],
+    ["French colonies","#2a5db0","M219 112l4-8 9-2-5-9-5 0 1 4-10 3 1 10 5 2zM172 37l5 2-1-6-4 4z"],
+    ["Great Britain","#c8102e","M212 242l5 0 1-5-4 0-2 5zM282 200l0 4 3 3 4-2-4-4-2-3zM229 203l3 2 2-4-1-4-4 3zM235 180l2 4 4 0 1-6-1-5-3 3-2 4zM114 52l4 0 5-1-4-2-4 0zM210 73l4 3 3-3-4-2-3 2zM210 53l1 4 4-2-4-3zM179 63l3 3 3 3-1-4-4-3z"]
+  ]}},
+  {"when":"1834–1838","title":"Slavery ends in two steps","text":"Britain abolished slavery in 1834, but the former slaves had to work for their old masters for four more years. Full freedom came in 1838. By that time people of African descent far outnumbered those of European descent, and a small group of Caribs was left. New workers came under contract: Indians, and Africans whom the British navy had freed from illegal slave ships.","refs":[1],"map":null,"years":[1834,1838]},
+  {"when":"1951–1979","title":"From the first general vote to independence","text":"All adults got the vote in 1951. Saint Lucia joined the West Indies Federation, a union of British colonies in the Caribbean, in 1958, but it fell apart in 1962 after Jamaica had left. From 1967 the island governed itself, while Britain kept foreign affairs and defence. It became independent in peace on 22 February 1979, with the British monarch as head of state.","refs":[1,2], "map": {"year":1979,"before":1950,"on":[["Saint Lucia","#65cfff"]],"land":"", "states": [
+    ["Puerto Rico","#3c5aa6","M41 25l1 12 9 5 5-2 9-1 11 2 4-1 5-3 3-7-7-5-21-2-6 0-7-1-6 3z"],
+    ["Netherlands Antilles","#f47b20","M5 231l-8-2 3 9 5 0 0-7zM169 35l1 6 7 0-8-6z"],
+    ["Venezuela","#7b1e3a","M7 289l-7-4-1-20-22-11-8 1-11 1 0-5-5-2-1 4-7 1-4 0-9 3-4 3-4 1-13 1-6 4-9 8-6 0 2-8-8-5-2-8-2 150 43 0 15 4 9 12 3 8 5 3 0 4 5 2 36-1 10-4 17 3-5 19-7 6 0 11-2 10 239 0 1-10-20-17-3-10 7-7 0-13 7-6 10 0 9-7 0-4-10-8 0-9 26-17 2-11-13-8-8 3-6 0-10-1-3 3-6 1-8 0 10-2 0-4 5-3-1-10 9-7-2-8-17-5-3-6-12 2-3-3-5-3-5 2-4 4-5-15-5 0 0-4-8 0 0-5 14-1 15-1 2-6-20 0-22 1-21 0-6 1-3 6-5 1-4 3-7 2-8 6-4 3-10-4-17-5-12-11-7-3-11 1-44 4zM131 279l7 2 10-4-3-9-7 7-10-2 3 6zM0 283l5 6 46-4-4 0-9 1-14 1-15 1-5-1-4-4zM98 303l10 4 4-3-14-1zM209 313l3 3 9-1-6-2-6 0z"],
+    ["Dominican Republic","#ce1126","M-28 -9l-9 0-3-11-12 0-17-10-27-1-2 4 3 22-6 6 0 4 1 7-7 2 8 11-2 8 3 11 10 5 10-21 9-4 4 0 1 5 18 0 5-6 23 1 8 4 7 2 6-5 5 0 1-9-10-6 0-5-14-2-14-3 4-1 9-3 0-4-12-1z"],
+    ["Trinidad and Tobago","#ce1126","M223 293l0 6-7 2-2 7 11 0 13 0 2-9-3-9 4-8-21 0-2 6 5 5zM243 273l8 0 1-8-4 0-5 8zM204 307l5 1 4 0 7 0 4 0-10 0 2-7 7-2 0-4-5-7 1-5-5 2-4 2 4 0 2 4-1 5 2 4-5 2-5 3z"],
+    ["Barbados","#00267f","M289 202l-3-4-5 0 3 11 7-2 0-5z"],
+    ["United States Virgin Islands","#009e49","M115 49l0 4 9-1-2-5-8 0z"],
+    ["Antigua and Barbuda","#ce1126","M211 72l3 6 4 0 0-8-8 0z"],
+    ["Saint Vincent and the Grenadines","#009e60","M232 207l4-2 0-9-7 2 3 7z"],
+    ["Grenada","#ce1126","M215 237l-2 4 7 2-1-8-4 0z"],
+    ["Dominica","#006b3f","M223 127l3 9 7 0-3-15-7 0 0 4z"],
+    ["Saint Lucia","#65cfff","M244 179l0-4-7 0 3 13 5-3-1-4z"]
+  ]}},
+  {"when":"1982–2010","title":"Bananas give way to tourism","text":"Bananas had been a bigger export than sugar since 1957. After 1982, under John Compton of the United Workers Party, they became the main source of income. In the 1990s and 2000s, under Kenny Anthony of the Labour Party, tourism began to take their place. The economy grew more slowly after the attacks of 2001 in the United States, and again in the world recession.","refs":[1,2], "map": {"year":2010,"before":1979,"on":[["Saint Lucia","#65cfff"]],"land":"", "states": [
+    ["Puerto Rico","#3c5aa6","M51 42l5-2 9-1 11 2 4-1 5-3 3-7-7-5-21-2-6 0-7-1-6 3 1 12 9 5z"],
+    ["Antigua and Barbuda","#ce1126","M210 53l1 4 4-2-4-3zM211 72l3 6 4 0 0-8-8 0z"],
+    ["Martinique","#2a5db0","M231 149l1 4 5 8 5 0 1-5-3-4-3-4-4-1z"],
+    ["Saint Kitts and Nevis","#009e49","M179 63l3 3 3 3-1-4-4-3z"],
+    ["Guadeloupe","#2a5db0","M227 112l5 1-2-4zM213 101l1 6 2 4 4-2 0-4 3-2 8-2-4-3-2-4-4 0 0 6-6-3z"],
+    ["Netherlands Antilles","#f47b20","M-4 231l4 2 1 4 3-5-6-3z"],
+    ["Dominican Republic","#ce1126","M-28 -9l-9 0-3-11-12 0-17-10-27-1-2 4 3 22-6 6 0 4 1 7-7 2 8 11-2 8 3 11 10 5 10-21 9-4 4 0 1 5 18 0 5-6 23 1 8 4 7 2 6-5 5 0 1-9-10-6 0-5-14-2-14-3 4-1 9-3 0-4-12-1z"],
+    ["Trinidad and Tobago","#ce1126","M223 293l0 6-7 2-2 7 11 0 13 0 2-9-3-9 4-8-21 0-2 6 5 5zM243 273l8 0 1-8-4 0-5 8zM204 307l5 1 4 0 7 0 4 0-10 0 2-7 7-2 0-4-5-7 1-5-5 2-4 2 4 0 2 4-1 5 2 4-5 2-5 3z"],
+    ["Barbados","#00267f","M289 202l-3-4-5 0 3 9 7 0 0-5z"],
+    ["United States Virgin Islands","#009e49","M115 49l0 4 9-1-2-5-8 0z"],
+    ["Saint Vincent and the Grenadines","#009e60","M232 207l4-2 0-9-5 2 1 7z"],
+    ["Grenada","#ce1126","M215 237l-2 4 7 2-1-8-4 0z"],
+    ["Dominica","#006b3f","M223 127l3 8 7 1-3-15-7 0 0 4z"],
+    ["Saint Lucia","#65cfff","M244 179l0-4-6 0 1 11 6-1-1-4zM235 180l2 4 0-7-2 3z"],
+    ["Venezuela","#7b1e3a","M7 289l-7-4-1-20-22-11-8 1-11 1 0-5-5-2-1 4-7 1-4 0-9 3-4 3-4 1-13 1-6 4-9 8-6 0 2-8-8-5-2-8-2 150 43 0 15 4 9 12 3 8 5 3 0 4 5 2 36-1 10-4 17 3-5 19-7 6 0 11-2 10 239 0 1-10-20-17-3-10 7-7 0-13 7-6 10 0 9-7 0-4-10-8 0-9 26-17 2-11-13-8-8 3-6 0-10-1-3 3-6 1-8 0 10-2 0-4 5-3-1-10 9-7-2-8-17-5-3-6-12 2-3-3-5-3-5 2-4 4-5-15-5 0 0-4-8 0 0-5 14-1 15-1 2-6-20 0-22 1-21 0-6 1-3 6-5 1-4 3-7 2-8 6-4 3-10-4-17-5-12-11-7-3-11 1-44 4zM131 279l7 2 10-4-3-9-7 7-10-2 3 6zM0 283l5 6 46-4-4 0-9 1-14 1-15 1-5-1-4-4zM98 303l10 4 4-3-14-1zM209 313l3 3 9-1-6-2-6 0z"]
+  ]}}
+ ],
+ "sources": [
+  {"title":"Saint Lucia","url":"https://en.wikipedia.org/w/index.php?oldid=1392614909","date":"2026-12-21"},
+  {"title":"History of Saint Lucia","url":"https://en.wikipedia.org/w/index.php?oldid=1392619428","date":"2026-12-21"}
+ ]
+}
