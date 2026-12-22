@@ -24,11 +24,13 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The state is split under the Dayton Agreement of 1995 into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and power is shared among Bosniaks, Serbs and Croats. A High Representative chosen by an international council supervises peace and has wide powers, including the dismissal of officials. Christian Schmidt announced his resignation in May 2026, and an acting High Representative, Louis Crishock, now holds the post. General elections took place on 4 October 2026, with the lowest turnout ever, about 43%. Denis Bećirović and Željka Cvijanović were re-elected to the three-member presidency, and Darijana Filipović replaced Željko Komšić as Croat member. The Party of Democratic Action and the SNSD again won the most seats in the House of Representatives.",
+   "text": "The state is split under the Dayton Agreement of 1995 into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and power is shared among Bosniaks, Serbs and Croats. An international High Representative supervises peace and can dismiss officials. Christian Schmidt announced his resignation in May 2026, and Louis Crishock now holds the post as acting High Representative. General elections took place on 4 October 2026, with record-low turnout, about 43%. Denis Bećirović and Željka Cvijanović were re-elected to the three-member presidency, and Darijana Filipović replaced Željko Komšić as Croat member. The Party of Democratic Action and the SNSD again won the most seats in the House of Representatives. In Republika Srpska, Savo Minić of the SNSD is the new president, and the assembly elected Igor Dodik of the same party as prime minister on 16 December.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
@@ -36,8 +38,8 @@
    "text": "The economy is a developing one that depends on its trade with the European Union and its neighbours. Growth was 2.4% in 2025. Inflation was 4%, and unemployment 11%. A trade deficit is financed by money sent home by emigrants, and the country relies on foreign aid. Complex politics strains economic and fiscal policy. In April 2026 Bosnia and Croatia signed an agreement to build a gas pipeline that links Bosnia to the LNG terminal on the island of Krk.",
    "refs": [
     2,
-    4,
-    5
+    6,
+    7
    ]
   },
   {
@@ -52,7 +54,7 @@
    "text": "The country seeks to join the European Union, and several parties name EU or NATO membership as a goal. The Alliance of Independent Social Democrats, which governs Republika Srpska, wants special parallel relations with Serbia and says that NATO is no longer a guarantor of peace. On 29 November 2026 Bosnia expelled four Iranian nationals, three of them diplomats, on suspicion of spying.",
    "refs": [
     2,
-    6
+    4
    ]
   }
  ],
@@ -70,7 +72,7 @@
    "text": "It is open which parties form the next state government. The Troika alliance said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, and the new House of Representatives has 16 parties and no clear majority bloc.",
    "refs": [
     3,
-    10
+    11
    ]
   },
   {
@@ -86,8 +88,8 @@
    "date": "2030-10-06",
    "text": "Next general election, including the presidency",
    "refs": [
-    10,
-    11
+    11,
+    12
    ]
   }
  ],
@@ -105,7 +107,7 @@
   "refs": [
    1,
    3,
-   11
+   12
   ]
  },
  "parties": [
@@ -121,8 +123,8 @@
     "Describes Kosovo as a false state"
    ],
    "refs": [
-    6,
-    10
+    4,
+    11
    ]
   },
   {
@@ -137,10 +139,10 @@
     "Pass the judicial laws needed to open EU accession talks"
    ],
    "refs": [
-    10,
-    18,
+    11,
     19,
-    20
+    20,
+    21
    ]
   },
   {
@@ -151,8 +153,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    11,
-    21
+    12,
+    22
    ]
   },
   {
@@ -167,8 +169,8 @@
     "Promote Bosniak identity and the Bosnian language"
    ],
    "refs": [
-    10,
-    22
+    11,
+    23
    ]
   },
   {
@@ -183,8 +185,8 @@
     "No privatisation of public goods"
    ],
    "refs": [
-    10,
-    23
+    11,
+    24
    ]
   },
   {
@@ -197,8 +199,8 @@
     "Oppose splitting political power along ethnic lines through the two entities"
    ],
    "refs": [
-    10,
-    24
+    11,
+    25
    ]
   },
   {
@@ -209,8 +211,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    10,
-    25
+    11,
+    26
    ]
   },
   {
@@ -221,8 +223,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    10,
-    26
+    11,
+    27
    ]
   },
   {
@@ -233,8 +235,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    10,
-    27
+    11,
+    28
    ]
   },
   {
@@ -245,8 +247,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    10,
-    28
+    11,
+    29
    ]
   },
   {
@@ -257,8 +259,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    10,
-    29
+    11,
+    30
    ]
   },
   {
@@ -274,8 +276,8 @@
     "Membership of the EU and of NATO"
    ],
    "refs": [
-    10,
-    30
+    11,
+    31
    ]
   },
   {
@@ -286,18 +288,18 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    10,
-    31
+    11,
+    32
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Bosnia and Herzegovina. The United Nations found low levels of terrorism there between the late 2010s and the early 2020s. The separatist movement in Republika Srpska, the entity of the Bosnian Serbs, is linked to its government and to parties such as the SNSD, with independence or union with Serbia as the proposed outcome. The SNSD itself supports \"special parallel relations\" with Serbia, and has threatened many times that Republika Srpska will secede.",
   "refs": [
-   6,
-   7,
+   4,
    8,
-   9
+   9,
+   10
   ],
   "groups": []
  },
@@ -309,33 +311,33 @@
     "text": "The war of the 1990s and emigration have already cut the population: the census of 2013 counted 3.53 million, about 20% fewer than in 1991. The UN counts 3.11 million for 2026 and expects 2.46 million in 2050 and 1.37 million in 2100. A woman has 1.5 children on average. The median age goes from 46 to 52, and people aged 65 or more from 23% to 34% by 2050, while the working-age share falls from 64% to 54%. Fewer workers will have to support a growing number of pensioners, in a country where the public sector is large. The World Bank says that the country cannot afford to keep losing its people, and that it must give them reasons to stay.",
     "refs": [
      1,
-     12,
-     13
+     13,
+     14
     ]
    },
    {
     "title": "AI and work",
     "text": "About 22% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world 18.8%. A quarter of workers are in occupations that it can change, and 3.4% in jobs where most tasks could be automated (2025). The country has a cheap and well-skilled workforce, but unemployment is 11.2%, know-how is slowly getting out of date, e-government is weak, and the economy needs foreign firms to invest in industries where it can compete. Manufacturing is weak, while hotels and restaurants are growing, so the first effects of AI are likelier in offices than on factory floors. Where AI helps, the gain is in productivity, since the workforce is shrinking.",
     "refs": [
-     4,
-     13,
+     6,
      14,
      15,
-     16
+     16,
+     17
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was stable at around 3% in recent years, and 2.3% to 2.4% in the first half of 2026. This is too low: at that rate, the World Bank says, it would take over 100 years to reach EU living standards. The model rests on consumption, money sent home by emigrants and a large public sector, and it has not produced much investment, exports or good jobs. About 40% of adults say they could not cover expenses for more than a month if they lost their main income. Political uncertainty slows reform, and the aim of EU membership depends on reforms that the state has to agree on.",
     "refs": [
-     13
+     14
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The country is vulnerable to climate change and has little capacity to adapt. It warmed between 1961 and 2016, and rain became more intense. The drought of 2012 and the floods of 2014 did severe economic harm, and flood control has not been updated or maintained since the war of the 1990s, although many towns lie next to rivers. Farming, which supports a mostly rural population, is affected, as are tourism and energy. Rivers are also an asset: more water raised electricity production and exports.",
     "refs": [
-     17
+     18
     ]
    }
   ]
@@ -357,6 +359,16 @@
    "date": "2026-11-28"
   },
   {
+   "title": "Alliance of Independent Social Democrats",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821823",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Portal:Current events/2026 December 16",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392795934",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Economy of Bosnia and Herzegovina",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1385323910",
    "date": "2026-11-12"
@@ -364,11 +376,6 @@
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Alliance of Independent Social Democrats",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392821823",
    "date": "2026-12-22"
   },
   {

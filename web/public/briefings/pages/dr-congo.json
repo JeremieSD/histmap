@@ -28,9 +28,11 @@
   },
   {
    "title": "Security",
-   "text": "The M23 rebels occupy Goma and other ground in the east. In October the former president Joseph Kabila announced a rebel group, the Front for the Refoundation of the Nation, that includes the AFC and M23; the United States sanctioned him in April. The army retook Uvira in January and a drone strike killed the M23 spokesperson in February. The ADF and CODECO armed groups killed dozens of civilians in Ituri and North Kivu. Uganda said in November that it would withdraw its forces from Lubero.",
+   "text": "The M23 rebels occupy Goma and other ground in the east. In October the former president Joseph Kabila announced a rebel group, the Front for the Refoundation of the Nation, that includes the AFC and M23; the United States sanctioned him in April. The army retook Uvira in January and a drone strike killed the M23 spokesperson in February. In December the rebels took the town of Sange in South Kivu and moved on Uvira again; on 21 December they were less than 30 km away, local sources said. The ADF and CODECO armed groups killed dozens of civilians in Ituri and North Kivu. Uganda said in November that it would withdraw its forces from Lubero.",
    "refs": [
-    2
+    2,
+    4,
+    5
    ]
   },
   {
@@ -61,7 +63,7 @@
    "text": "The next general elections are due in December 2028. The 2023 vote saw alleged fraud, and the insurgency in the east continues.",
    "refs": [
     3,
-    25
+    27
    ]
   },
   {
@@ -69,14 +71,15 @@
    "text": "The economy keeps growing fast: the World Bank projects growth to average 5.1% a year in 2026–2028. Growth rests on mining, which creates few jobs, and most people remain poor.",
    "refs": [
     1,
-    7
+    9
    ]
   },
   {
    "likelihood": "open",
-   "text": "Nobody can say when the conflict in the east and the Ebola epidemic will end. Both depend on the fighting around Goma and the Ituri region and on how well the health response works.",
+   "text": "Nobody can say when the conflict in the east and the Ebola epidemic will end. Both depend on the fighting around Goma, Uvira and the Ituri region and on how well the health response works.",
    "refs": [
-    2
+    2,
+    5
    ]
   }
  ],
@@ -85,8 +88,8 @@
    "date": "2028-12",
    "text": "Latest date for the next presidential and parliamentary elections",
    "refs": [
-    25,
-    26
+    27,
+    28
    ]
   }
  ],
@@ -104,7 +107,7 @@
   "refs": [
    2,
    3,
-   26
+   28
   ]
  },
  "parties": [
@@ -118,9 +121,9 @@
     "Give President Tshisekedi 'additional time' beyond the end of his last term in 2028, because of the war in the east"
    ],
    "refs": [
-    26,
-    33,
-    34
+    28,
+    35,
+    36
    ]
   },
   {
@@ -131,8 +134,8 @@
    "seats": 19,
    "aims": [],
    "refs": [
-    26,
-    35
+    28,
+    37
    ]
   },
   {
@@ -143,8 +146,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    26,
-    36
+    28,
+    38
    ]
   },
   {
@@ -158,7 +161,7 @@
     "More transparency and accountability in government"
    ],
    "refs": [
-    37
+    39
    ]
   },
   {
@@ -169,7 +172,7 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    38
+    40
    ]
   }
  ],
@@ -177,12 +180,12 @@
   "text": "More than 120 armed groups are active in the east. The Uppsala Conflict Data Program counted 8,860 deaths in armed conflict in 2025 and 2,374 in the first three quarters of 2026 (provisional). The main war is with the M23 rebels, who hold Goma. The DRC, the UN and the United States say that Rwanda backs them and fights beside them; Rwanda denies supporting the group. Rwanda and the DRC signed a peace agreement on 27 June 2025, but fighting goes on and Rwandan troops remain there. Talks in Doha move slowly. Burundi has sent troops to help the army, and Uganda has had forces in the east. Joseph Kabila founded a rebel coalition, the FRN, on 12 October 2026.",
   "refs": [
    2,
-   4,
-   5,
    6,
    7,
    8,
-   9
+   9,
+   10,
+   11
   ],
   "groups": [
    {
@@ -195,14 +198,16 @@
     "aims": [
      "Stated at its start: human rights, democracy and good governance"
     ],
-    "now": "Joined the Front for the Refoundation of the Nation, founded by former president Joseph Kabila on 12 October 2026. Withdrew from Uvira in January, and the army retook the city.",
+    "now": "Joined the Front for the Refoundation of the Nation, founded by former president Joseph Kabila on 12 October 2026. Withdrew from Uvira in January, and the army retook the city. In December the coalition took the town of Sange and came within 30 km of Uvira again.",
     "refs": [
      2,
+     4,
      5,
-     6,
-     9,
-     10,
-     11
+     7,
+     8,
+     11,
+     12,
+     13
     ]
    },
    {
@@ -218,10 +223,10 @@
     "now": "Its larger faction pledged allegiance to Islamic State in 2019. It killed at least 43 civilians in Mambasa on 2 April 2026 and 33 in North Kivu on 6 November. The UN sanctions the group.",
     "refs": [
      2,
-     8,
-     12,
-     13,
-     14
+     10,
+     14,
+     15,
+     16
     ]
    },
    {
@@ -237,7 +242,7 @@
     "now": "An attack by CODECO on 9 May 2026 killed at least 69 people in Ituri.",
     "refs": [
      2,
-     15
+     17
     ]
    },
    {
@@ -250,7 +255,7 @@
     "aims": [],
     "now": "Has attacked the army and Teke civilians since June 2022, as Yaka and other groups move into land that the Teke traditionally live on. The Catholic Church counts more than 3,000 dead and 550,400 displaced.",
     "refs": [
-     16
+     18
     ]
    },
    {
@@ -263,8 +268,8 @@
     "aims": [],
     "now": "Began as a self-defence militia against ethnic violence and land conflicts and is now an affiliate of M23 in the war with the army.",
     "refs": [
-     5,
-     17
+     7,
+     19
     ]
    },
    {
@@ -277,8 +282,8 @@
     "aims": [],
     "now": "Rwanda and M23 accuse the DRC of working with it, and the DRC denies this. It is one of the last Rwandan rebel groups in the DRC.",
     "refs": [
-     5,
-     18
+     7,
+     20
     ]
    },
    {
@@ -293,10 +298,10 @@
     ],
     "now": "Has fought on the side of the army against M23 since March 2024. Its members include the NDC-Renovated, which holds large parts of North Kivu, and RUD-Urunana.",
     "refs": [
-     6,
-     19,
-     20,
-     21
+     8,
+     21,
+     22,
+     23
     ]
    },
    {
@@ -311,9 +316,9 @@
     ],
     "now": "Fighters under Gédéon Kyungu Mutanga captured Mitwaba on 29 January 2022 and again declared the aim of independence for Katanga. The Katanga insurgency has gone on in various forms since 1963, and a new group, the MDKC, joined it in 2026.",
     "refs": [
-     22,
-     23,
-     24
+     24,
+     25,
+     26
     ]
    }
   ]
@@ -326,7 +331,7 @@
     "text": "A woman in the DRC has 5.8 children on average, and the median age is 16. The UN expects the population to grow from 116 million now to 218 million in 2050 and 431 million in 2100, when the fertility rate would reach 2.2. Half of the people are of working age now, and the UN expects 59% by 2050. That gives the country a large workforce, but only if schools, power and jobs grow as quickly. Only 12% of formal workers are in the social security fund, so most people have no pension or other protection.",
     "refs": [
      1,
-     27
+     29
     ]
    },
    {
@@ -334,34 +339,34 @@
     "text": "Few jobs in the DRC are open to change by AI. About 8% of workers had an occupation that generative AI can change in 2020, and 0.5% one where most tasks can be automated. In early 2026 about 9% of people aged 15 to 64 used a generative AI tool, half the world figure of 18.8%. The limit is power: less than a quarter of the people have electricity, and 52% have water services. The World Bank sees the gain for poor countries in help with medical diagnosis, farm advice, teaching and tax collection, but only where electricity, internet and skills exist. The African Union has a continental AI strategy.",
     "refs": [
      1,
-     28,
-     29,
      30,
      31,
-     32
+     32,
+     33,
+     34
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was 5.5% in 2025, and the World Bank expects an average of 5.1% in 2026–2028, led by mining. Mining creates few jobs: poverty is 81.1% at $3 a day. The World Bank says that the gain has to come from other sectors, as mining output growth slows when the big projects mature. Conflict in the east raises the security spending that the state could use elsewhere. A new economic agreement of November 2025 aims to stabilise trade and resources across the border.",
     "refs": [
-     7
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The DRC holds the largest forest carbon store in Africa, about 23 billion tonnes. Over 70% of its greenhouse gas emissions come from land use, mostly from clearing forest for charcoal and slash-and-burn farms. Projections expect more drought and less rain in the west by 2100, and the coast is expected to recede by 50 to 100 metres. The 2021 climate plan promises a 21% cut by 2030 if international help comes. A 1 GW solar plant is in development, and the African Development Bank aims to raise the share of people with electricity, now under a quarter.",
     "refs": [
-     30
+     32
     ]
    },
    {
     "title": "Power and security",
     "text": "In the east, more than 120 armed groups act, key territories remain under rebel influence, and the peace deals of 2025 have not brought disarmament or the integration of fighters. Separatist movements exist in Katanga, Kivu, Kasai and Équateur, and the one in Katanga has armed groups. In the long run the question is whether Kinshasa can extend its power over a country this large, or whether regional powers and rebels keep deciding who rules the east.",
     "refs": [
-     6,
-     7,
-     23
+     8,
+     9,
+     25
     ]
    }
   ]
@@ -381,6 +386,16 @@
    "title": "2023 Democratic Republic of the Congo general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1377039087",
    "date": "2026-09-27"
+  },
+  {
+   "title": "Portal:Current events/2026 December 20",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392840800",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Portal:Current events/2026 December 21",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392881645",
+   "date": "2026-12-22"
   },
   {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
