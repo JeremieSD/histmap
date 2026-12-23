@@ -32,6 +32,15 @@ export function about() {
   );
 }
 
+/** The same for the pages of old states. */
+export function aboutOld() {
+  return h(
+    'p', { class: 'about' },
+    'An AI model (Claude) writes these pages from articles of the English Wikipedia, and a script checks the names and numbers against them. Historians do not agree on many dates and borders of old states. '
+    + 'Check the sources before you rely on a detail. The text is available under ', outLink('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0'), '.',
+  );
+}
+
 /** The properties of an element that is right only until a day, or only after a day. The page is made on one day and read
  *  on another: clock.js looks again in the browser. */
 export const timed = ({ until, after }, today) => ({ 'data-until': until, 'data-after': after, hidden: !inTime({ until, after }, today) });

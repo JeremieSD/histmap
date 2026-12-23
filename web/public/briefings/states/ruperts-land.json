@@ -1,0 +1,16 @@
+{
+ "id": "ruperts-land",
+ "name": "Rupert's Land",
+ "asOf": "2026-12-23",
+ "when": "1670–1870",
+ "years": [1670,1870],
+ "summary": "More than a third of today's Canada, owned for 200 years by a trading company. The Hudson's Bay Company received it from the king of England in 1670 and wanted one thing from it above all: furs.",
+ "facts": [["Capital","York Factory, the seat of the company"],["Government","The Hudson's Bay Company, under the British crown"]],
+ "parts": {"began":"An English ship, the Nonsuch, came back from Hudson Bay in 1669 with furs. England was not ready to set up a government there. So in 1670 King Charles II gave all land whose rivers run into the bay to a company under his cousin, Prince Rupert. By the European rules of the time only the claims of other Christian nations counted.","height":"The company hired many workers from the First Nations and the Métis, people of mixed origin. For a long time it had hardly any courts: only three trials are known before the 19th century. It fought the North West Company for the fur trade, even with weapons, until the two were joined in 1821. Then its monopoly reached the Pacific.","ended":"Canada wanted the land. In 1869 the company gave its charter back to the British crown, and Canada paid it £300,000. The people of the Red River Colony, near today's Winnipeg, set up their own government until Canada had negotiated with them. On 15 July 1870 the land became part of Canada.","left":"Manitoba, most of Saskatchewan and parts of Alberta, Ontario, Quebec and Nunavut were once Rupert's Land. The company kept its best trading posts and a twentieth of the land for settlers. The rights of the indigenous peoples to their old land stayed an open question in Canadian courts."},
+ "before": [["First Nations",null]],
+ "after": [["Canada","country/canada"]],
+ "today": {"part":["canada","united-states"]},
+ "map": null,
+ "area": [[1715,971000],[1718,971000],[1727,971000],[1738,971000],[1748,971000],[1757,970000],[1769,971000],[1778,971000],[1783,7920000],[1788,7920000],[1799,7920000],[1800,7920000],[1803,7920000],[1805,7920000],[1806,7920000],[1807,7920000],[1809,7920000],[1811,7920000],[1812,7920000],[1814,7920000]],
+ "sources": [{"title":"Rupert's Land","url":"https://en.wikipedia.org/w/index.php?oldid=1392435714","date":"2026-12-19"}]
+}

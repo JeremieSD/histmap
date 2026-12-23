@@ -79,7 +79,7 @@ export function pointsIn(polygons, n = 150) {
 
 const PAD = 60; // map units outside the picture that a polygon keeps, so that its cut edge does not show
 /** Cuts a ring to a box (Sutherland-Hodgman). */
-function clip(ring, [x0, y0, x1, y1]) {
+export function clip(ring, [x0, y0, x1, y1]) {
   let points = ring;
   for (const [axis, limit, keep] of [[0, x0, 1], [0, x1, -1], [1, y0, 1], [1, y1, -1]]) {
     const out = [];
@@ -127,7 +127,7 @@ export function smallView(polygonsOfCountry, at, everywhere) {
 }
 
 /** Rings as an SVG path: cut to the picture, points nearer than `least` units left out, whole half units. */
-function pathOf(polygons, toView, least, smallest) {
+export function pathOf(polygons, toView, least, smallest) {
   let d = '';
   for (const { rings } of polygons) {
     for (const ring of rings) {

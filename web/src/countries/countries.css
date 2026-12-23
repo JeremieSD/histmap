@@ -255,13 +255,40 @@ body[data-view='compare'] #page { max-width: none; }
 /* Forecasts */
 .claims { list-style: none; margin: 8px 0 16px; padding: 0; }
 .claims li { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0 16px; padding: 8px 0; border-top: 1px solid rgba(201, 165, 74, 0.16); }
-.claims .word { display: block; font-size: 16px; font-style: italic; }
+.chance { display: block; font-variant-numeric: lining-nums; font-size: 17px; color: var(--parchment); }
+.chance::after { content: ''; display: block; width: 5rem; height: 4px; margin-top: 1px; background: linear-gradient(90deg, var(--government) var(--p), rgba(216, 204, 176, 0.2) var(--p)); }
+.why { display: block; font-size: 16px; }
+.claims-here .test { display: block; font-size: 16px; }
+.claims-here .chance { margin-top: 2px; }
+.bands td { white-space: nowrap; }
+.bands thead th:first-child { text-align: left; padding-left: 0; }
+#page .after { margin-top: 14px; }
 .claims .test { display: block; font-size: 16px; }
 .claims .outcome { display: block; font-weight: 600; color: var(--parchment); }
 .forecasts details { margin: 10px 0; }
 .forecasts summary { font-size: 19px; }
 .count { color: var(--ink); font-size: 16px; font-variant-numeric: lining-nums; }
 .over { font-size: 16px; font-style: italic; color: var(--ink); }
+
+/* Old states */
+.eras { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 40px; }
+.eras li { break-inside: avoid; padding: 4px 0; line-height: 1.3; }
+.dates { display: block; font-size: 15px; color: rgba(216, 204, 176, 0.85); font-variant-numeric: lining-nums; }
+#page .old-state .when { margin: 10px 0 0; font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1; font-variant-numeric: lining-nums; }
+#page .old-map { margin: 0 0 24px; }
+.old-map svg { display: block; width: 100%; background: #0d1533; outline: 1px solid var(--rule); outline-offset: -1px; }
+.old-map .land { fill: #232c4b; }
+.old-map .state { fill-opacity: 0.45; stroke: #0d1533; stroke-width: 1; stroke-linejoin: round; }
+.old-map .outline { fill: rgba(239, 227, 196, 0.12); stroke: var(--parchment); stroke-width: 1.6; stroke-linejoin: round; pointer-events: none; }
+.old-map .now { fill: none; stroke: #fff; stroke-opacity: 0.6; stroke-width: 0.8; stroke-dasharray: 3 2.4; pointer-events: none; }
+.old-map text { fill: #e6dcc2; font-family: var(--serif); paint-order: stroke; stroke: #0d1533; stroke-opacity: 0.75; stroke-width: 2.4px; pointer-events: none; }
+.old-map .it { fill: #fff; font-family: var(--display); font-weight: 600; }
+.old-map figcaption { margin-top: 8px; }
+.area { max-width: 34rem; }
+.area svg { display: block; width: 100%; height: auto; margin-top: 6px; overflow: visible; }
+.area path { fill: var(--government); fill-opacity: 0.55; }
+.area .grid { stroke: rgba(216, 204, 176, 0.28); stroke-width: 1; }
+.area .tick { font: 14px var(--serif); fill: var(--ink); font-variant-numeric: lining-nums; }
 
 @media (max-width: 860px) {
   #bar { padding: 10px 18px; }
@@ -285,10 +312,11 @@ body[data-view='compare'] #page { max-width: none; }
   .then figcaption { margin: 0; }
 }
 @media (max-width: 480px) {
+  .eras { columns: 1; }
   #bar { padding: 8px 18px; }
-  #bar .tabs { gap: 11px; font-size: 15px; }
+  #bar .tabs { gap: 2px 14px; flex-wrap: wrap; font-size: 15px; }
   .claims li, .by-country { grid-template-columns: minmax(0, 1fr); }
-  .claims .word { display: inline; margin-left: 8px; }
+  .claims .who { display: flex; gap: 14px; align-items: baseline; }
   .by-country dt, .by-country dd { grid-column: 1; }
   .by-country dt:not(:first-child) + dd { border-top: 0; }
   .every th, .every td { padding-left: 16px; }

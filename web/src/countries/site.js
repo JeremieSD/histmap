@@ -7,6 +7,7 @@ import { groupView, groupsView } from './groups-view.js';
 import { countryPageId } from './ids.js';
 import { linksFrom, rootOf } from './links.js';
 import { findCountries, isoDay } from './model.js';
+import { stateView, statesView } from './states-view.js';
 import { countryView, homeView, listView } from './view.js';
 
 /** Page id -> local name and colour on the "today" map. */
@@ -27,7 +28,7 @@ export const brief = (text, most = 300) => {
 };
 
 /** The addresses of all pages. `get(path)` = a file of public/briefings/. */
-export const routesOf = (get) => ['countries', 'compare', 'groups', 'forecasts', ...get('index.json').map((e) => `country/${e.id}`), ...get('groups/index.json').map((g) => `group/${g.id}`)];
+export const routesOf = (get) => ['countries', 'compare', 'groups', 'forecasts', 'states', ...get('index.json').map((e) => `country/${e.id}`), ...get('groups/index.json').map((g) => `group/${g.id}`), ...get('states/index.json').map((s) => `state/${s.id}`)];
 
 const PAGES = {
   countries({ get, links, today }) {
@@ -72,10 +73,25 @@ const PAGES = {
       body: groupView({ group, groups: get('groups/index.json'), pages: group.on.map(([c]) => get(`pages/${c}.json`)), world: get('world.json'), links }, today),
     };
   },
+  states({ get, links }) {
+    const entries = get('states/index.json');
+    return {
+      title: 'Old states', description: `${entries.length} kingdoms, empires and colonies of the past: how each one began and ended, a map of its land, and the countries that are there now.`,
+      image: 'states', view: 'states', body: statesView({ entries, links }), written: newest(entries.map((e) => e.asOf)),
+    };
+  },
+  state({ get, links, id }) {
+    const state = get(`states/${id}.json`);
+    const nameOf = (country) => get('index.json').find((e) => e.id === country).name;
+    return {
+      title: `${state.name} (${state.when}): how it began and ended`, description: brief(state.summary), image: 'states', view: 'state', written: state.asOf,
+      body: stateView({ state, nameOf, links }),
+    };
+  },
   forecasts({ get, links, today }) {
     const forecasts = get('forecasts.json');
     return {
-      title: 'Forecasts and what became of them', description: 'What we call likely or possible for 197 countries, the day on which each forecast is tested, and how many were right.',
+      title: 'Forecasts and what became of them', description: `${forecasts.items.length.toLocaleString('en')} forecasts for 197 countries, each with a percentage and a day on which it is tested, and how many of them came true.`,
       image: 'forecasts', view: 'forecasts', body: forecastsView({ forecasts, entries: get('index.json'), links }, today), written: newest(forecasts.items.map((f) => f.result?.on ?? f.said)),
     };
   },

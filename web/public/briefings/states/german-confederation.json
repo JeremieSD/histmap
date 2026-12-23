@@ -1,0 +1,16 @@
+{
+ "id": "german-confederation",
+ "name": "German Confederation",
+ "asOf": "2026-12-23",
+ "when": "1815–1866",
+ "years": [1815,1866],
+ "summary": "A league of 39 sovereign states, most of them German-speaking, that took the place of the Holy Roman Empire after Napoleon. It was not a state and had no head. It depended on two rivals, Austria and Prussia, and a war between them ended it.",
+ "facts": [["Capital","Frankfurt, the seat of its assembly"],["Languages","German, Low German, Czech, Slovene, Polish, Limburgish and others"],["Religion","Catholic and Protestant"],["Government","League of sovereign states with an assembly under the chair of Austria"]],
+ "parts": {"began":"The Holy Roman Empire ended in 1806, when its emperor lost to Napoleon and abdicated. The league of German states that Napoleon made fell with him. In 1815 the Congress of Vienna joined the German states, now 39 instead of more than 300, in a new league. The kings of Great Britain and Denmark had a seat too, as rulers of Hanover and Holstein.","height":"It was mainly a military alliance against attacks and revolts. Its one organ was an assembly of envoys, who had to be unanimous on the most important questions. In the revolution of 1848 a parliament in Frankfurt tried to turn the league into one German state with a liberal constitution. Austria, Prussia and Russia crushed the revolution, and the league was restored in 1850.","ended":"Austria and Prussia both wanted to lead the German states. In 1866 they went to war, each with allies from the league. Prussia won, and Austria had to accept that the league was dissolved. Prussia annexed Hanover, Holstein, Nassau, Electoral Hesse and Frankfurt, and in 1867 it joined the states north of the river Main in a new federation under its own lead.","left":"The new federation became the German Empire in 1871 and is the root of the German state of today. The Bundesrat, where the German states are represented, goes back to the assembly of the old league. Germans remember the league mainly as a tool against liberal and national movements."},
+ "before": [["Holy Roman Empire","state/holy-roman-empire"],["Confederation of the Rhine",null]],
+ "after": [["North German Confederation",null],["Austrian Empire","state/austrian-empire"],["Bavaria","state/bavaria"]],
+ "today": {"part":["germany","austria","czechia","slovenia","luxembourg","liechtenstein","netherlands","belgium","poland","italy","croatia"]},
+ "map": null,
+ "area": [[1866,456000]],
+ "sources": [{"title":"German Confederation","url":"https://en.wikipedia.org/w/index.php?oldid=1392911957","date":"2026-12-22"}]
+}

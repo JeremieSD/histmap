@@ -1,0 +1,16 @@
+{
+ "id": "khwarezm",
+ "name": "Khwarazmian Empire",
+ "asOf": "2026-12-23",
+ "when": "1077–1231",
+ "years": [1077,1231],
+ "summary": "A province of Central Asia whose governors became shahs and, by about 1217, masters of the most powerful state in and around Persia. Then the people of a Mongol trading caravan were killed there, and Genghis Khan conquered most of the empire in two years.",
+ "facts": [["Main cities","Ray (the largest), Samarkand, Bukhara, Otrar"],["Languages","Persian (official), Arabic, Turkic languages"],["Religion","Sunni Islam"],["Government","Absolute monarchy under a shah"],["Founder","Anushtegin Gharchai"]],
+ "parts": {"began":"Gurganj was the main city of Khwarazm, a province of the Seljuk Empire. In 1077 the province was given to Anushtegin, a former Turkic slave who kept the sultan’s royal vessels; its income paid for his office. His family kept the post. His grandson Atsiz played the Seljuks against the Qara Khitai, and when he died in 1156 the state was in fact independent.","height":"In 1194 Shah Tekish defeated the last Seljuk sultan in Iran. His son Muhammad II took Samarkand and the lands of the Ghurids, and by 1217 western Iran as well. The shahs had a huge army of horsemen, most of them Kipchak Turks. People in Iran hated these soldiers and killed many of them when Tekish died in 1200.","ended":"One of Muhammad’s governors accused a Mongol trading caravan of spying; its people were killed. Genghis Khan answered in 1219 with more than 100,000 men, who sacked Bukhara, Samarkand and other cities and killed their people. The shah died on an island in the Caspian Sea. His son Jalal al-Din fought on in western Iran and the Caucasus until he was murdered in 1231.","left":"The land became part of the Mongol Empire, and its richest cities had been plundered. The title Khwarazmshah, “shah of Khwarazm”, was much older than this dynasty: it was first used in the year 305. Jalal al-Din was the last man who bore it."},
+ "before": [["Seljuk Empire","state/seljuks"],["Qara Khitai","state/kara-khitai"],["Ghurid dynasty",null],["Kara-Khanid Khanate","state/kara-khanids"]],
+ "after": [["Mongol Empire","state/mongol-empire"]],
+ "today": {"part":["iran","turkmenistan","uzbekistan","kazakhstan","afghanistan"]},
+ "map": null,
+ "area": [[1099,616000],[1100,616000],[1111,616000],[1169,489000],[1192,489000],[1200,692000],[1220,372000],[1241,271000],[1272,271000]],
+ "sources": [{"title":"Khwarazmian Empire","url":"https://en.wikipedia.org/w/index.php?oldid=1392820315","date":"2026-12-22"},{"title":"Mongol invasion of the Khwarazmian Empire","url":"https://en.wikipedia.org/wiki/Mongol_invasion_of_the_Khwarazmian_Empire","date":"2026-12-23"}]
+}

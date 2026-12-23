@@ -1,0 +1,16 @@
+{
+ "id": "umayyad",
+ "name": "Umayyad Caliphate",
+ "asOf": "2026-12-23",
+ "when": "661–750",
+ "years": [661,750],
+ "summary": "The second Islamic caliphate: an empire whose ruler, the caliph, led the community that Muhammad had founded. The Umayyad family ruled it from Damascus. Its armies reached Spain in the west and Sindh in the east, and it was one of the largest empires in history.",
+ "facts": [["Capital","Damascus; from 744 Harran"],["Languages","Arabic; at first also Greek, Middle Persian and Coptic in the offices"],["Religion","Islam (state); most people were still Christians"],["Government","Hereditary monarchy under a caliph"],["Founder","Mu’awiya I"]],
+ "parts": {"began":"The Umayyads were a leading family of Mecca. They opposed Muhammad until he took the city in 630, and then became Muslims. One of them, Mu’awiya, was the governor of Syria. He won the first civil war among the Muslims after a rebel had murdered his opponent Ali in 661. Later he named his own son as the next caliph and made the office hereditary.","height":"By about 720 the empire was at its largest, from Spain and North Africa to Central Asia and Sindh. Christians and Jews kept their religion if they paid a special tax, the jizya, and some Christians held high offices. Under Caliph Abd al-Malik the state got its own gold coin, the dinar, and the Dome of the Rock was built in Jerusalem.","ended":"Constant wars used up its means, Arab tribes were rivals, and many converts were angry because they were taxed and treated as lesser Muslims. A revolt that had grown strong in Khurasan, in the east, brought down the last caliph, Marwan II, in 750. The victors, the Abbasids, killed most of his family. One prince founded a new state at Córdoba in 756.","left":"Arabic became the language of government under the Umayyads and began to spread through the Levant, Mesopotamia and North Africa. Their time formed Islamic art and architecture. Shia Muslims remember them as tyrants, because their troops killed Husayn, the grandson of Muhammad; modern Arab nationalists count their time among the great ages of the Arabs."},
+ "before": [["Rashidun Caliphate",null],["Visigothic Kingdom","state/visigoths"],["Exarchate of Africa",null]],
+ "after": [["Abbasid Caliphate","state/abbasid"],["Emirate and Caliphate of Córdoba","state/cordoba"]],
+ "today": {"part":["syria","lebanon","jordan","israel","palestine","iraq","iran","saudi-arabia","yemen","egypt","libya","tunisia","algeria","morocco","spain","portugal","armenia","turkmenistan","uzbekistan","pakistan"]},
+ "map": null,
+ "area": [[700,1110000],[724,1650000],[741,1650000]],
+ "sources": [{"title":"Umayyad Caliphate","url":"https://en.wikipedia.org/w/index.php?oldid=1392474484","date":"2026-12-20"}]
+}

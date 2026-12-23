@@ -1,0 +1,16 @@
+{
+ "id": "new-france",
+ "name": "New France",
+ "asOf": "2026-12-23",
+ "when": "1534–1763",
+ "years": [1534,1763],
+ "summary": "The French colonies in North America. At their largest they reached from Newfoundland to the Prairies and from Hudson Bay to the Gulf of Mexico, but few French people lived there: about one for every twenty-three settlers in the British colonies.",
+ "facts": [["Capital","Quebec"],["Languages","French"],["Religion","Catholic"],["Government","Colonies of the king of France; a royal province from 1663"]],
+ "parts": {"began":"Jacques Cartier claimed the land for France in 1534, but the first settlements failed. Traders came for furs, which they got from the indigenous peoples. In 1608 Samuel de Champlain and others founded Quebec with 28 men. The town grew slowly: in 1630 it had only 103 colonists.","height":"In 1663 Louis XIV took the colony away from a trading company and made it a royal province. He sent soldiers and about 800 single women, the \"King's Daughters\". In 1682 France claimed the whole valley of the Mississippi as Louisiana. Around 1712 there were five colonies, and the Saint Lawrence and Mississippi rivers were the roads between them.","ended":"In 1713 France gave up its claims to Acadia, Newfoundland and Hudson Bay to Britain. From 1755 the British expelled the French-speaking Acadians. After the Seven Years' War, in 1763, Britain received Canada and the land east of the Mississippi, and Spain the land west of it. Napoleon got the western part back and sold it to the United States in 1803.","left":"Quebec is still mostly French-speaking. Descendants of the expelled Acadians live in eastern Canada, Maine and Louisiana, and many places in the United States have French names. Canadians still argue about what the British conquest meant. France keeps a few small islands near Newfoundland, Saint Pierre and Miquelon."},
+ "before": [["Indigenous peoples of North America",null]],
+ "after": [["Great Britain",null],["Spanish Empire","state/spanish-empire"],["Canada","country/canada"],["United States","country/united-states"]],
+ "today": {"part":["canada","united-states"]},
+ "map": null,
+ "area": [[1609,2680],[1619,15800],[1629,734],[1636,23100],[1648,32700],[1650,53900],[1659,53900],[1662,53900],[1677,53900],[1687,53900],[1696,53900],[1700,53900],[1709,53900],[1715,44400],[1718,44400],[1727,44400],[1738,44400],[1748,44400],[1757,294000],[1769,146000],[1778,146000],[1783,3190000],[1788,3190000],[1799,3110000],[1800,3080000],[1803,3080000],[1805,3080000],[1806,3080000],[1807,3080000],[1809,3080000],[1811,3080000],[1812,3000000],[1814,3000000]],
+ "sources": [{"title":"New France","url":"https://en.wikipedia.org/w/index.php?oldid=1392523491","date":"2026-12-20"}]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "chavin",
+ "name": "Chavín culture",
+ "asOf": "2026-12-23",
+ "when": "c. 900–250 BCE",
+ "years": [-899,-249],
+ "summary": "A culture of the northern highlands of Peru, known for the great stone temple of Chavín de Huántar, 3,150 metres above the sea. Its art was the first style to spread widely over the Andes, and war seems to have mattered little to its people.",
+ "facts": [["Main cities","Chavín de Huántar, a temple centre"],["Languages","Unknown; perhaps an early form of Quechua"],["Religion","Several gods, above all a figure now called the Lanzón"],["Government","Probably a small elite of religious leaders"]],
+ "parts": {"began":"Around 900 BCE people began to build a temple where two mountain rivers meet, at a crossing of the trade roads between the desert coast and the Amazon jungle. Older cultures of the region had already made pottery and public buildings. The Chavín people lived mainly from potatoes and quinoa, which stand the frost. Llamas carried their loads and gave them meat.","height":"From about 500 BCE a larger temple was added to the old one, and its square could hold 5,200 people. In the old temple stood the Lanzón, a carved stone 4.5 metres tall that was believed to be an oracle. Music and a drug made from cactus were part of the rites. The Chavín style spread from the far north to the south of Peru.","ended":"In its last stage, from about 400 BCE, something close to a town had grown up, with small villages on the heights around it. The culture ended around 250 BCE, and building at the temple stopped at about the same time. The people had no writing, so nobody knows even what they called themselves.","left":"The temple is a World Heritage Site. In 2018 archaeologists with robots found graves in its underground passages, probably of the people who built it. The language of the Chavín is still a matter of debate."},
+ "before": [["Kotosh Religious Tradition",null]],
+ "after": [["Moche culture","state/moche"],["Nazca culture","state/nazca"]],
+ "today": {"all":[],"most":[],"part":["peru"]},
+ "map": {"year":-499,"own":"M261 81l-149-1-16 55 38 80 87 65 149-73 14-112-123-14z","land":"M-75 -51l10 14 15 20 27 38 7 9 25 45 35 70 25 45 18 33 6 14 0 14-1 19 18 11 10 9 48 97 6 8 22 31 134-177-211-279-194-21zM-120 -120l0 17 8 4 16 15 21 33 194 21 211 279-132 180 8 19 0 32 394 0 0-600z","states":[["Chavin","#cf7069","M261 81l-149-1-16 55 38 80 87 65 149-73 14-112-123-14z"]],"today":"M-120 -120l0 25 31 23 10 26 11 4 10 36 49 56 9 40 41 71-1 15 46 76-2 26 38 25 3 36 26 20 4 20 11 5 9 31 20 25 2 31-5 0-1 9 409 0 0-318-6 6-24 10-46-1-9-25-21-21-51-5 8-36-22-15-9-31-27-26 1-20-16-10 0-16 18-10 2-35 42-30 1-17zM600 -120l-159 0-1 17-42 30-2 35-18 10 0 16 16 10-1 20 27 26 9 31 22 15-8 36 51 5 21 21 9 25 46 1 24-10 6-6z","labels":[["Chavín culture",231,180,22,1],["Manioc farmers",368,118,18,0],["El Paraiso",209,256,18,0]],"at":[-10.1,-75.8,6]},
+ "area": [[-999,84500],[-899,84500],[-799,84500],[-749,84500],[-699,84500],[-674,84500],[-614,84500],[-599,84500],[-529,84500],[-499,84500],[-479,84500],[-403,84500],[-399,84500],[-365,84500],[-322,84500],[-306,84500],[-299,84500],[-255,84500],[-201,84500],[-199,84500],[-163,84500],[-109,84500],[-99,84500],[-62,84500],[-13,84500]],
+ "sources": [{"title":"Chavín culture","url":"https://en.wikipedia.org/w/index.php?oldid=1365963586","date":"2026-07-25"}]
+}

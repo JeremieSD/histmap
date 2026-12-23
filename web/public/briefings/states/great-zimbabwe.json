@@ -1,0 +1,16 @@
+{
+ "id": "great-zimbabwe",
+ "name": "Great Zimbabwe",
+ "asOf": "2026-12-23",
+ "when": "13th–16th centuries",
+ "years": [1201,1600],
+ "summary": "A Shona kingdom in what is now Zimbabwe, known by the name of its capital, the largest stone structure of southern Africa before colonial times. It traded gold through the Swahili towns into the Indian Ocean.",
+ "facts": [["Capital","Great Zimbabwe"],["Religion","Shona traditional religion"],["Government","Monarchy under a king, the mambo"]],
+ "parts": {"began":"Shona speakers had lived at the site since about 1000. They farmed and kept cattle, and the ruling family used its wealth to build stone walls without mortar that hid it from public view. Around 1300 the gold merchants took a new route and passed by Mapungubwe, the older power to the south. Great Zimbabwe took its place.","height":"At its peak the capital had about 10,000 people. The king probably lived in the Great Enclosure at its centre, where rituals were held, and the common people lived around it. More than 150 smaller stone centres belonged to the state. The kings did not run the mines, but they controlled the trade: gold went out, and Chinese and Persian pottery came in.","ended":"Nobody knows exactly why it declined. Tired soil, too many people, and less demand for gold from the early 15th century probably all had a part. In one tradition a prince, Nyatsimba Mutota, went north to look for salt and founded Mutapa. By the 16th century Mutapa and Butua were the main powers, and later the capital was abandoned.","left":"Europeans looted the ruins from the 1890s to the 1920s, and the colonial government pressed archaeologists to deny that Africans had built them. Since the 1950s scholars have agreed that they did. For the clans of the area it is a sacred place."},
+ "before": [["Kingdom of Mapungubwe",null]],
+ "after": [["Mutapa Empire","state/mutapa"],["Kingdom of Butua",null]],
+ "today": {"part":["zimbabwe"]},
+ "map": null,
+ "area": [[1000,212000],[1018,212000],[1046,212000],[1072,212000],[1099,212000],[1100,212000],[1111,212000],[1147,212000],[1169,212000],[1192,212000],[1200,212000],[1220,212000],[1241,212000],[1272,212000],[1279,212000],[1294,212000],[1300,212000],[1314,212000],[1344,212000],[1363,212000],[1395,212000],[1400,212000],[1422,212000],[1440,212000],[1468,212000]],
+ "sources": [{"title":"Kingdom of Great Zimbabwe","url":"https://en.wikipedia.org/w/index.php?oldid=1387846767","date":"2026-11-25"}]
+}

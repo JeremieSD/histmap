@@ -1,0 +1,16 @@
+{
+ "id": "napoleon",
+ "name": "First French Empire",
+ "asOf": "2026-12-23",
+ "when": "1804–1815",
+ "years": [1804,1815],
+ "summary": "The empire of Napoleon Bonaparte, who for about ten years dominated much of mainland Europe. His armies carried French law and the end of noble privileges into many countries, until defeats from Russia to Waterloo brought him down.",
+ "facts": [["Capital","Paris"],["Languages","French"],["Government","Absolute monarchy under an emperor"],["Founder","Napoleon Bonaparte"]],
+ "parts": {"began":"In November 1799 troops led by Napoleon Bonaparte overthrew the government of the French Republic. A vote of the people followed in 1802, with more than 3.6 million for him and 8,272 against, and he became Consul for life. On 18 May 1804 the Senate gave him the title of emperor. Until 1808 the state still called itself the French Republic.","height":"Between 1805 and 1807 Napoleon defeated Austria, Russia and Prussia. He put his relatives on the thrones of Naples, Holland, Westphalia and later Spain. In 1812 the empire itself had 130 departments (districts) and over 44 million people. In the lands under French influence, the Napoleonic Code made people more equal before the law and allowed divorce.","ended":"Russia broke Napoleon’s blockade of British trade, and he invaded it in 1812. He lost nearly his whole army there. A coalition beat him at Leipzig in 1813, took Paris in March 1814 and forced him to abdicate. In 1815 he returned for about a hundred days, lost the Battle of Waterloo and was exiled to the island of Saint Helena.","left":"The Congress of Vienna redrew the borders of Europe, and until 1853 no major war between the great powers followed. In Spanish and Portuguese America, the wars set off movements for independence. In France, his nephew Napoleon III ruled a second empire from 1852 to 1870."},
+ "before": [["French First Republic",null],["Kingdom of Holland",null]],
+ "after": [["Kingdom of France","state/france-kingdom"],["United Kingdom of the Netherlands",null],["Luxembourg","country/luxembourg"]],
+ "today": {"part":["france","belgium","netherlands","luxembourg","germany","switzerland","italy","slovenia","croatia"]},
+ "map": null,
+ "area": [[1800,541000],[1803,540000],[1805,540000],[1806,540000],[1807,540000],[1809,541000],[1811,541000],[1812,541000],[1814,497000]],
+ "sources": [{"title":"First French Empire","url":"https://en.wikipedia.org/w/index.php?oldid=1391835969","date":"2026-12-16"},{"title":"Napoleonic Wars","url":"https://en.wikipedia.org/w/index.php?oldid=1392956291","date":"2026-12-23"},{"title":"Departments of France","url":"https://en.wikipedia.org/wiki/Departments_of_France","date":"2026-12-23"},{"title":"Illyrian Provinces","url":"https://en.wikipedia.org/wiki/Illyrian_Provinces","date":"2026-12-23"}]
+}

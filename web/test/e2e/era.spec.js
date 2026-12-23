@@ -1146,6 +1146,36 @@ test('a click on a country name of the today map opens its page in the Countries
   await expect(page.locator('main h1')).toContainText('Spain');
 });
 
+test('a click on an old state opens its panel, and the panel opens its page', async ({ page }) => {
+  await open(page, '#lat=39&lon=33&z=5&y=1600,1700'); // Anatolia, with the borders of 1500
+  await expect.poll(() => era(page)).toBe('blaeu');
+  await expect.poll(() => borders(page)).toEqual({ start: null, end: 1500 });
+  await idle(page);
+  // A place on the land of the state without a marker near it: the click on a marker is for the marker
+  const at = await page.evaluate(() => {
+    const { map, layer } = { map: window.histmap.map, layer: window.histmap.map.getStyle().layers.map((l) => l.id).find((id) => /^fills(~|$)/.test(id)) };
+    const canvas = map.getCanvas();
+    const box = canvas.getBoundingClientRect();
+    for (let y = 80; y < box.height - 80; y += 20) {
+      for (let x = 80; x < box.width - 80; x += 20) {
+        if (document.elementFromPoint(box.left + x, box.top + y) !== canvas) continue;
+        if (map.queryRenderedFeatures([[x - 30, y - 30], [x + 30, y + 30]], { layers: ['items-circles'] }).length) continue;
+        if (map.queryRenderedFeatures([x, y], { layers: [layer] })[0]?.properties.name === 'Ottoman Empire') return { x: box.left + x, y: box.top + y };
+      }
+    }
+    return null;
+  });
+  expect(at).not.toBeNull();
+  await page.mouse.click(at.x, at.y);
+  await expect(page.locator('#info-heading')).toHaveText('Ottoman Empire');
+  await expect(page.locator('#info-group')).toHaveText('An old state');
+  await expect(page.locator('#info-dates')).toContainText('1922');
+  await expect(page.locator('#info-extract')).not.toHaveText('Loading summary…');
+  await page.locator('#info-page').click();
+  await expect(page).toHaveURL(/\/state\/ottoman-empire$/);
+  await expect(page.locator('main h1')).toHaveText('Ottoman Empire');
+});
+
 test('hover on a country name gives the local and the English name; a marker under the pointer wins', async ({ page }) => {
   await open(page, '#lat=40&lon=-3.5&z=5&y=2000,2024');
   await expect.poll(() => era(page)).toBe('today');

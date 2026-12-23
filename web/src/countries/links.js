@@ -7,6 +7,8 @@ export const linksFrom = (root) => ({
   groups: `${root}groups`,
   group: (id) => `${root}group/${id}`,
   forecasts: `${root}forecasts`,
+  states: `${root}states`,
+  state: (id) => `${root}state/${id}`,
   /** `query`: { by, region, with: [id] } */
   compare: (query = {}) => {
     const q = Object.entries(query).filter(([, v]) => v?.length).map(([k, v]) => `${k}=${[v].flat().map(encodeURIComponent).join(',')}`).join('&');

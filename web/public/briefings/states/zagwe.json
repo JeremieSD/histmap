@@ -1,0 +1,16 @@
+{
+ "id": "zagwe",
+ "name": "Zagwe dynasty",
+ "asOf": "2026-12-23",
+ "when": "c. 1137–1270",
+ "years": [1137,1270],
+ "summary": "An Agaw dynasty that ruled the highlands of northern Ethiopia and Eritrea between the end of Aksum and the rise of the Solomonic emperors. Its King Lalibela is known for churches that were cut out of the rock.",
+ "facts": [["Capital","Adefa"],["Languages","Agaw, Amharic, Ge'ez, Tigrinya"],["Religion","Ethiopian Orthodox Christianity"],["Government","Absolute monarchy"],["Founder","Mara Takla Haymanot"]],
+ "parts": {"began":"The start is told in several ways. In one tradition, Mara Takla Haymanot, a general from Lasta, married the daughter of the last king of Aksum and then overthrew him. Others say that he ended the rule of the heirs of a queen, Gudit, in 1137. Even the number of the later kings is disputed: the lists have from five to sixteen names.","height":"The centre was Lasta, and the kings' power probably reached north into Eritrea and west towards Lake Tana. In the late 12th century King Lalibela enlarged his capital after the model of Jerusalem and gave its places names from there. The rock churches are ascribed to him. Abroad, only Egypt and Jerusalem seem to have had regular contact with the kingdom.","ended":"The Zagwe were perhaps weak in war: a campaign against Damot, the strongest state of the region, failed. In 1270 the Amhara ruler Yekuno Amlak, with the guidance of a saint of the church, killed the last Zagwe king in the Battle of Ansata. The winners called the dead king only \"the Unknown\", and his real name is lost.","left":"The rock churches of Lalibela, each carved as one block of stone, which keep the name of the king. The name Zagwe probably means \"of the Agaw\", the people of the dynasty."},
+ "before": [["Kingdom of Aksum","state/aksum"]],
+ "after": [["Ethiopian Empire","state/ethiopian-empire"]],
+ "today": {"part":["ethiopia","eritrea"]},
+ "map": null,
+ "area": [[947,15900],[970,15900],[990,15900],[1000,15900],[1018,15900],[1046,15900],[1072,15900],[1099,15900],[1100,15900],[1111,15900],[1147,15900],[1169,15900],[1192,15900],[1200,15900],[1220,15900],[1241,15900]],
+ "sources": [{"title":"Zagwe dynasty","url":"https://en.wikipedia.org/w/index.php?oldid=1383128896","date":"2026-11-01"}]
+}

@@ -7,7 +7,7 @@ import { COUNTRY_LIST } from '../../scripts/briefings/countries.mjs';
 import { checkForecasts, checkResult, keyOf } from '../../scripts/briefings/forecasts/check.mjs';
 import { GROUP_LIST } from '../../scripts/briefings/groups/list.mjs';
 import { setClock } from '../../src/countries/clock.js';
-import { forecastsView, rateOf, scoreOf } from '../../src/countries/forecasts-view.js';
+import { BANDS, forecastsView, rateOf, scoreOf } from '../../src/countries/forecasts-view.js';
 import { groupView, groupsView } from '../../src/countries/groups-view.js';
 import { all, h } from '../../src/countries/html.js';
 import { groupAnchor, linksFrom, rootOf } from '../../src/countries/links.js';
@@ -60,27 +60,36 @@ describe('a page that is read on another day', () => {
 });
 
 describe('forecasts', () => {
-  const claim = (more = {}) => ({ id: 'mali-1', country: 'mali', said: '2026-12-22', likelihood: 'likely', of: ['x'], claim: 'Mali does something that we can see.', by: '2027-06', test: 'News of that month', result: null, ...more });
+  const claim = (more = {}) => ({ id: 'mali-1', country: 'mali', said: '2026-12-22', likelihood: 'likely', of: ['x'], claim: 'Mali does something that we can see.', by: '2027-06', test: 'News of that month', p: 70, result: null, ...more });
   const result = (outcome, on = '2027-06-30') => ({ outcome, on, text: 'It came as we said it would.', source: { title: 'News', publisher: 'Reuters', url: 'https://example.org/' } });
   const links = linksFrom('./');
   const view = (items, today) => dom(forecastsView({ forecasts: { items, noTest: {} }, entries: get('index.json'), links }, today));
 
   it('counts the results, and gives a rate only for ten or more', () => {
-    const score = scoreOf([claim({ result: result('right') }), claim({ result: result('wrong') }), claim(), claim({ likelihood: 'possible' })]);
-    expect(score).toEqual({ likely: { right: 1, wrong: 1, unclear: 0, waiting: 1 }, possible: { right: 0, wrong: 0, unclear: 0, waiting: 1 } });
-    expect(rateOf(score.likely)).toBeNull();
+    const score = scoreOf([claim({ result: result('right') }), claim({ result: result('wrong'), p: 80 }), claim(), claim({ p: 5 }), claim({ p: 99, plan: true })]);
+    expect(score.bands[3]).toEqual({ low: 61, high: 80, right: 1, wrong: 1, unclear: 0, waiting: 1, said: 75 });
+    expect(score.bands[0]).toMatchObject({ low: 1, high: 20, waiting: 1, said: null });
+    expect(score).toMatchObject({ tested: 2, error: null, plans: { waiting: 1 } });
+    expect(rateOf(score.bands[3])).toBeNull();
     expect(rateOf({ right: 9, wrong: 3 })).toBe(75);
   });
+  it('has one number for all results: 0 is perfect, 0.25 is no better than a coin', () => {
+    const ten = (p, outcome) => scoreOf(Array.from({ length: 10 }, () => claim({ p, result: result(outcome) }))).error;
+    expect(ten(50, 'right')).toBeCloseTo(0.25);
+    expect(ten(90, 'right')).toBeCloseTo(0.01);
+    expect(ten(90, 'wrong')).toBeCloseTo(0.81);
+    expect(BANDS.flatMap(([low, high]) => [low, high])).toEqual([1, 20, 21, 40, 41, 60, 61, 80, 81, 99]);
+  });
   it('says when nothing is tested, then shows the results with their source', () => {
-    expect(view([claim()], '2026-12-23').textContent).toContain('Nobody can say yet. We wrote the first 1 on 22 December 2026, and the first date comes on 30 June 2027.');
+    expect(view([claim()], '2026-12-23').textContent).toContain('Nobody can say yet how good we are. We wrote the first 1 on 22 December 2026, and the first date comes on 30 June 2027.');
     const el = view([claim({ result: result('wrong') }), claim({ id: 'mali-2' }), claim({ id: 'mali-3', by: '2027-05' })], '2027-06-15');
-    expect(el.querySelector('#results').parentElement.textContent).toMatch(/Wrong.*Mali.*Likely.*It came as we said it would\. Reuters 30 June 2027/);
+    expect(el.querySelector('#results').parentElement.textContent).toMatch(/Did not.*Mali.*70%.*It came as we said it would\. Reuters 30 June 2027/);
     expect(el.querySelector('#waiting').parentElement.textContent).toMatch(/The date is over.*By the end of June 2027/);
   });
   it('a country page has its claims and its old results', () => {
     const el = dom(countryView({ page: get('pages/mali.json'), links, claims: [claim(), claim({ id: 'mali-2', result: result('right') })] }, '2027-07-01'));
-    expect(el.querySelector('.checks').textContent).toContain('June 2027Mali does something that we can see. News of that month');
-    expect(el.querySelector('.expected .right').textContent).toMatch(/^RightMali does something.*Source$/);
+    expect(el.querySelector('.checks').textContent).toContain('June 202770%Mali does something that we can see. We check: News of that month');
+    expect(el.querySelector('.expected .right').textContent).toMatch(/^Came trueMali does something.*We said 70%.*Source$/);
   });
   it('a result needs its day, what happened and a source', () => {
     expect(checkResult(result('right'), '2026-12-22')).toEqual([]);

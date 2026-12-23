@@ -45,7 +45,7 @@ test('a country opens from the list at its own address, with its parts', async (
   await expect(reading).toHaveText(/^Fertility rate/);
   await expect(page.getByRole('link', { name: 'Show on the map', exact: true })).toHaveAttribute('href', /^\.\.\/#globe=earth&lat=[\d.]+&lon=/);
   // The sentences that we test later.
-  await page.getByText('How we will check these forecasts').click();
+  await page.getByText(/^Our forecasts with a percentage/).click();
   await expect(page.locator('.checks dd').first()).toBeVisible();
   expect(errors).toEqual([]);
 });
@@ -146,6 +146,23 @@ test('armed groups: the list, a group in more than one country, and its places',
   await expect(page).toHaveURL(/\/group\/boko-haram$/);
 });
 
+test('old states: the list, a page, its map and its links', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/states');
+  await page.locator('.eras').getByRole('link', { name: 'Ottoman Empire', exact: true }).click();
+  await expect(page).toHaveURL(/\/state\/ottoman-empire$/);
+  await expect(page.locator('main h1')).toHaveText('Ottoman Empire');
+  await expect(page.locator('.old-map svg .outline')).toBeVisible();
+  await expect(page.locator('.old-map a')).toHaveAttribute('href', /^\.\.\/#globe=earth&lat=[\d.]+&lon=[\d.]+&z=[\d.]+&y=\d+,\d+$/);
+  await page.locator('section[aria-labelledby=today]').getByRole('link', { name: 'Turkey', exact: true }).click();
+  await expect(page).toHaveURL(/\/country\/turkey#history$/);
+  // The search finds an old state by a name of the map.
+  await page.locator('#find').fill('ottoman');
+  await expect(page.locator('#list').getByRole('link', { name: 'Ottoman Empire' })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
 test('forecasts: the score and the next dates', async ({ page }) => {
   await page.goto('/forecasts');
   await expect(page.locator('#score')).toHaveText('How good are they?');
@@ -164,7 +181,7 @@ test('a page reads its own day: past votes go away', async ({ page }) => {
 
 test('on a phone nothing is wider than the screen, and the list hides behind a page', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 });
-  for (const path of ['countries', 'country/united-states', 'country/bosnia-and-herzegovina', 'country/iraq', 'country/malaysia', 'compare?with=bosnia-and-herzegovina,saint-vincent,poland', 'groups', 'group/jnim', 'forecasts']) {
+  for (const path of ['countries', 'country/united-states', 'country/bosnia-and-herzegovina', 'country/iraq', 'country/malaysia', 'compare?with=bosnia-and-herzegovina,saint-vincent,poland', 'groups', 'group/jnim', 'forecasts', 'states', 'state/ottoman-empire']) {
     await page.goto(`/${path}`);
     await expect(page.locator('main h1')).toBeVisible();
     if (path.startsWith('compare')) await expect(page.locator('.picked li')).toHaveCount(3);

@@ -1,0 +1,16 @@
+{
+ "id": "thirteen-colonies",
+ "name": "Thirteen Colonies",
+ "asOf": "2026-12-23",
+ "when": "1607–1783",
+ "years": [1607,1783],
+ "summary": "British colonies on the Atlantic coast of North America that broke away and became the United States. Between 1625 and 1775 they grew from about two thousand people to 2.4 million, and most of the Native Americans of the region lost their land.",
+ "facts": [["Languages","English"],["Religion","Mostly Protestant"],["Government","Separate colonies under the British king, with elected assemblies"]],
+ "parts": {"began":"The first was Virginia, at Jamestown, in 1607. Maryland, Pennsylvania and the colonies of New England were founded largely for reasons of religion, others for business. The land between, with New York, had been a Dutch colony until England conquered it; a treaty of 1667 confirmed this. Georgia, in 1732, was the last.","height":"By 1770 the colonies produced forty percent of the output of the whole British Empire. Slavery was legal in all of them, and the South above all lived from the work of enslaved people. Each colony had its own government, local elections were lively, and London's wish for more control met resistance.","ended":"A war against France, from 1754 to 1763, left Britain with large debts. It put new taxes on the colonists, who answered that they had no vote in Parliament. Fighting began in 1775, and on 4 July 1776 the colonies declared independence. With French help they won the decisive battle at Yorktown in 1781. Britain accepted the result in 1783.","left":"The colonies became the first states of the United States, a republic without a king, nobles or a national church. Britain changed its colonial policy after the defeat; historians call this the end of the First British Empire."},
+ "before": [["Indigenous peoples of North America",null],["New Netherland",null]],
+ "after": [["United States","country/united-states"]],
+ "today": {"part":["united-states"]},
+ "map": null,
+ "area": [[1650,86900],[1659,86300],[1662,86300],[1677,93300],[1687,93300],[1696,93300],[1700,93300],[1709,281000],[1715,195000],[1718,195000],[1727,195000],[1738,195000],[1748,195000],[1757,195000],[1769,197000],[1778,1510]],
+ "sources": [{"title":"Thirteen Colonies","url":"https://en.wikipedia.org/w/index.php?oldid=1392507543","date":"2026-12-20"},{"title":"Conquest of New Netherland","url":"https://en.wikipedia.org/wiki/Conquest_of_New_Netherland","date":"2026-12-23"}]
+}

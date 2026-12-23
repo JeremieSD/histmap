@@ -1,0 +1,16 @@
+{
+ "id": "rio-de-la-plata",
+ "name": "Viceroyalty of the Río de la Plata",
+ "asOf": "2026-12-23",
+ "when": "1776–1825",
+ "years": [1776,1825],
+ "summary": "The last and shortest-lived viceroyalty of Spain in the Americas, with Buenos Aires as its capital. It covered about the land of today's Argentina, Uruguay, Paraguay and Bolivia. A revolution in 1810 broke it apart.",
+ "facts": [["Capital","Buenos Aires, Montevideo"],["Languages","Spanish and native languages"],["Religion","Catholicism"],["Government","A viceroy under the king of Spain"]],
+ "parts": {"began":"Buenos Aires had become a place of smugglers, and Spain feared the British and the Portuguese in the region. In 1776 the king took these lands from the Viceroyalty of Peru and sent Pedro de Cevallos with 116 ships against the Portuguese. In 1777 Portugal gave up Colonia del Sacramento, its town on the other side of the river mouth.","height":"Gold and silver from Potosí now left through Buenos Aires, and the merchants of Lima lost by it. From 1780 to 1782 native people in the highlands rose in a great revolt. British troops took Buenos Aires in 1806 and attacked again in 1807. Local militias defeated them without help from Spain. Now the Criollos, people of Spanish descent, trusted their own strength.","ended":"When the king of Spain had lost his throne, the Criollos of Buenos Aires removed the viceroy in May 1810. Paraguay went its own way in 1811, and the highlands of today's Bolivia fell to the Viceroyalty of Peru. Montevideo surrendered in 1814. After that the viceroyalty existed only on paper, until 1825.","left":"Argentina, Bolivia, Paraguay and Uruguay are its successors. Spain recognised them only between 1860 and 1882. The Plaza de Mayo in Buenos Aires has its name from the revolution of May 1810. Two islands off Africa that Portugal gave to Spain in 1777 now belong to Equatorial Guinea."},
+ "before": [["Viceroyalty of Peru","state/peru-viceroyalty"]],
+ "after": [["United Provinces of the Río de la Plata",null],["Argentina","country/argentina"],["Bolivia","country/bolivia"],["Paraguay","country/paraguay"],["Uruguay","country/uruguay"]],
+ "today": {"part":["argentina","bolivia","paraguay","uruguay","chile"]},
+ "map": null,
+ "area": [[1783,2360000],[1788,2360000],[1799,2360000],[1800,2360000],[1803,2360000],[1805,2360000],[1806,2360000],[1807,2360000],[1809,2360000]],
+ "sources": [{"title":"Viceroyalty of the Río de la Plata","url":"https://en.wikipedia.org/w/index.php?oldid=1392488052","date":"2026-12-20"}]
+}

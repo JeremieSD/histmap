@@ -1,0 +1,16 @@
+{
+ "id": "ragusa",
+ "name": "Republic of Ragusa",
+ "asOf": "2026-12-23",
+ "when": "1358–1808",
+ "years": [1358,1808],
+ "summary": "A small trading republic around the city of Dubrovnik on the Adriatic coast, governed by its noble families. It paid tribute to one great power after another, ran its own affairs, and sent its ships and consuls far beyond the Adriatic.",
+ "facts": [["Capital","Ragusa, today Dubrovnik"],["Religion","Catholicism"],["Government","Republic of noble families, headed by a rector"]],
+ "parts": {"began":"By a Byzantine account, people from a destroyed Greek city founded Ragusa in the 7th century; it may be older. It was under Byzantium until 1204 and then under Venice, which used it as a base for the trade in slaves from the Balkans. In 1358 Venice had to give up the coast, and Ragusa governed itself under the distant king of Hungary.","height":"Its trade was at its best in the 15th and 16th centuries, when it was a serious rival of Venice. From 1458 it paid the Ottoman sultan a yearly tribute, 12,500 gold coins in 1481, but was almost independent. The sultans let it trade even with their enemies, because its ships brought them goods from there.","ended":"An earthquake in 1667 killed about 2,000 people in the city, among them many nobles and the head of state. Later the republic turned to the Habsburgs for protection. Napoleon's troops occupied it in 1806, and Russians and Montenegrins besieged them there. In 1808 a French marshal abolished the republic and joined it to Napoleon's Kingdom of Italy.","left":"In 1814 the nobles tried to bring the republic back, but the Congress of Vienna gave its land to the Habsburgs, who kept it until 1918. The city is Dubrovnik in the far south of Croatia. The motto of the republic said that liberty is not well sold for all the gold."},
+ "before": [["Republic of Venice","state/venice"]],
+ "after": [["Napoleonic Kingdom of Italy",null],["Illyrian Provinces",null],["Habsburg Monarchy","state/habsburg"]],
+ "today": {"part":["croatia"]},
+ "map": null,
+ "area": [[1395,566],[1400,566],[1422,2270],[1440,2840],[1468,2840],[1492,2840],[1497,2840],[1500,2840],[1507,2840],[1519,2840],[1529,2840],[1530,2840],[1534,2840],[1547,2840],[1556,2840],[1564,2840],[1579,2840],[1588,2840],[1595,2840],[1600,2840],[1609,2840],[1619,2840],[1629,2840],[1636,2840],[1648,2840],[1650,2840],[1659,2840],[1662,2840],[1677,2840],[1687,2840],[1696,2840],[1700,2840],[1709,2840],[1715,2840],[1718,2840],[1727,2840],[1738,2840],[1748,2840],[1757,2840],[1769,2840],[1778,2840],[1783,2840],[1788,2840],[1799,2840],[1800,2840],[1803,2840],[1805,2840],[1806,2840],[1807,2840]],
+ "sources": [{"title":"Republic of Ragusa","url":"https://en.wikipedia.org/w/index.php?oldid=1383046107","date":"2026-10-31"}]
+}

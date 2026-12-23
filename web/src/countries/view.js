@@ -3,6 +3,7 @@ import { lineChart } from './charts.js';
 import { about, compact, credit, minus, number, outLink, refLinks, sourceList, timed } from './format.js';
 import { h } from './html.js';
 import { groupAnchor } from './links.js';
+import { chance } from './forecasts-view.js';
 import { LIKELIHOOD, OUTCOMES, ROLES, STANCES, chamberSegments, formatDate, isoDay, lastDay, nextVotes, notices, withHistory, yearName } from './model.js';
 
 /** The countries by region (or, with a search, the hits in one list). */
@@ -28,7 +29,8 @@ export function homeView({ entries, links }, today = isoDay()) {
     h('ul', { class: 'ways' },
       h('li', {}, h('a', { href: links.compare() }, 'Compare countries'), ' on a world map and side by side, from births to unemployment.'),
       h('li', {}, h('a', { href: links.groups }, 'Armed groups'), ' by country, with a page for each group that is active in more than one.'),
-      h('li', {}, h('a', { href: links.forecasts }, 'Forecasts'), ': each one has a date on which we check if it was right.')),
+      h('li', {}, h('a', { href: links.forecasts }, 'Forecasts'), ': each one has a percentage, and a date on which we check it.'),
+      h('li', {}, h('a', { href: links.states }, 'Old states'), ', from Sumer to Yugoslavia, and who is on their land now.')),
     votes.length > 0 && h(
       'section', { 'aria-labelledby': 'votes' },
       h('h2', { id: 'votes' }, 'Next national votes'),
@@ -265,13 +267,13 @@ function checksView(claims, links, today) {
   return [
     tested.length > 0 && [
       h('h3', {}, 'Our earlier forecasts'),
-      h('ul', { class: 'expected' }, tested.map((c) => h('li', { class: c.result.outcome }, h('b', {}, OUTCOMES[c.result.outcome]), h('span', {}, c.claim, ' ', h('em', {}, c.result.text, ' '), outLink(c.result.source.url, 'Source'))))),
+      h('ul', { class: 'expected' }, tested.map((c) => h('li', { class: c.result.outcome }, h('b', {}, OUTCOMES[c.result.outcome]), h('span', {}, c.claim, ` We said ${c.p}%. `, h('em', {}, c.result.text, ' '), outLink(c.result.source.url, 'Source'))))),
     ],
     waiting.length > 0 && h(
       'details', { class: 'checks' },
-      h('summary', {}, 'How we will check these forecasts'),
-      h('dl', { class: 'calendar' }, waiting.map((c) => [h('dt', {}, formatDate(c.by)), h('dd', {}, c.claim, h('span', { class: 'test' }, ' ', c.test))])),
-      h('p', { class: 'see' }, h('a', { href: links.forecasts }, 'Forecasts of all countries')),
+      h('summary', {}, `Our forecasts with a percentage: ${waiting.length}`),
+      h('dl', { class: 'calendar claims-here' }, waiting.map((c) => [h('dt', {}, formatDate(c.by), chance(c.p)), h('dd', {}, c.claim, c.why && h('span', { class: 'why' }, ' ', c.why), h('span', { class: 'test' }, ' We check: ', c.test))])),
+      h('p', { class: 'see' }, h('a', { href: links.forecasts }, 'The forecasts of all countries, and how good they are')),
     ),
   ];
 }

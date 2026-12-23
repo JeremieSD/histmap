@@ -1,0 +1,16 @@
+{
+ "id": "jurchen-jin",
+ "name": "Jurchen Jin dynasty",
+ "asOf": "2026-12-23",
+ "when": "1115–1234",
+ "years": [1115,1234],
+ "summary": "The empire of the Jurchens, a people of Manchuria. They overthrew the Liao dynasty, which had ruled them, and then took northern China from the Song. They held it for about a century, until the Mongols destroyed their state.",
+ "facts": [["Capital","Huiningfu, Zhongdu, Kaifeng, Caizhou"],["Languages","Chinese, Jurchen, Khitan"],["Religion","Buddhism, Taoism, Confucianism, Chinese folk religion"],["Founder","Aguda (Emperor Taizu)"]],
+ "parts": {"began":"In the middle of the 11th century the Jurchen tribes had no script, no calendar and no offices of state. The Liao dynasty took yearly tribute from them by force, and they hated it. The Wanyan clan became the strongest among them. Its chief Aguda rebelled and founded the Jin dynasty in 1115, and ten years later the Liao empire was gone.","height":"The Jin took Kaifeng, the Song capital, in 1127. By a treaty of 1142 the Huai River became the border, and the Song had to pay a tribute of silver and silk each year. North of it the empire reached as far as Outer Manchuria, and it had about 53 million people in 1186. Its emperors took on many Han Chinese customs.","ended":"In 1210 Genghis Khan heard that the Jin suffered from a severe famine, and the next year the Mongols laid waste the north. Rebellions, coups and defections made things worse, and by 1224 only a small state around the Yellow River was left. The Jin fought back with thunder crash bombs. Kaifeng held out for a year; the last refuge, Caizhou, fell in 1234.","left":"Most of the land passed to the Mongol Empire. The Jin time had seen a revival of Confucianism, a code of 1202 that brought older laws together, and new work on the Great Wall, which was meant to stop the Mongols."},
+ "before": [["Liao dynasty","state/liao"],["Song dynasty","state/song"]],
+ "after": [["Mongol Empire","state/mongol-empire"],["Song dynasty","state/song"]],
+ "today": {"part":["china","north-korea","russia"]},
+ "map": null,
+ "area": [[1147,765000],[1169,765000],[1192,765000],[1200,765000],[1220,765000],[1241,790000],[1272,790000]],
+ "sources": [{"title":"Jin dynasty (1115–1234)","url":"https://en.wikipedia.org/w/index.php?oldid=1389843297","date":"2026-12-06"}]
+}

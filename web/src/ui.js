@@ -530,7 +530,14 @@ export function openPanel(model, { backLabel = null, onBack = null } = {}) {
   const img = $('info-image');
   img.hidden = true;
   img.removeAttribute('src'); // no flash of the previous item's image
-  $('info-link').href = model.articleUrl;
+  const page = $('info-page');
+  if (page) {
+    page.hidden = !model.page;
+    page.href = model.page?.href ?? '';
+    page.textContent = model.page?.text ?? '';
+  }
+  $('info-link').hidden = !model.articleUrl;
+  $('info-link').href = model.articleUrl ?? '';
   $('info-heading').focus();
 }
 
@@ -556,7 +563,10 @@ export function showSummary(qid, summary) {
   }
   extract.classList.remove('unavailable');
   extract.textContent = summary.extract;
-  $('info-link').href = summary.url;
+  if (summary.url) {
+    $('info-link').href = summary.url;
+    $('info-link').hidden = false;
+  }
   const img = $('info-image');
   if (summary.thumbnail) {
     img.src = summary.thumbnail;

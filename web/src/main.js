@@ -44,6 +44,7 @@ import {
 import { createSearchApi } from './search-api.js';
 import { normalizeQuery, parseSearchIndex, rangeForItem, searchPlaces } from './search.js';
 import { pickWheelItems, wheelLayout } from './wheel.js';
+import { stateHover, stateOf, statePanel, stateSummary } from './state-panel.js';
 import { debounce, perFrame, throttle, trailing } from './schedule.js';
 import { fetchSummary } from './wiki.js';
 import { workerCountFor } from './workers.js';
@@ -119,6 +120,13 @@ function checkPalette(url) {
 
 async function getJson(path) {
   const res = await fetch(dataUrl(path));
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+/** A file of the country pages (public/briefings/): they are a part of the site, not of the map data. */
+async function loadBriefing(path) {
+  const res = await fetch(`./briefings/${path}`);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
@@ -506,6 +514,7 @@ async function start() {
     });
   }
 
+  let stateTable = null; // public/briefings/states/map.json, from the first use of a name of an old map
   let lastWheel = null; // { point, items, more } of the last opened wheel, for "Back to N places"
   let playTimer = null;
   let playingStep = false;
@@ -1231,15 +1240,16 @@ async function start() {
 
   if (matchMedia('(hover: hover)').matches) {
     // A marker under the pointer gives its hover text; else the topmost map name (a city, province or
-    // country name of the era style) gives "Local (English)". The map names have it only in the today
-    // era: the older eras write the names in their own style, and a second text would not match the map.
+    // country name of the era style) gives "Local (English)". The older eras write the names in their own style: there only the
+    // name of a state gives a text, its name on its page and its years.
     // The query runs at most once per frame, on the last pointer position; not while the map moves or a
     // mouse button is down (a drag pans the map).
     let hoverPoint = null;
     const updateHover = perFrame(() => {
       const point = hoverPoint;
       if (!point) return;
-      const layers = HOVER_LAYERS.map(liveLayer).filter((id) => map.getLayer(id) && (id === CIRCLE_LAYER || shownEra === 'today'));
+      const today = shownEra === 'today';
+      const layers = HOVER_LAYERS.map(liveLayer).filter((id) => map.getLayer(id) && (id === CIRCLE_LAYER || today || canonicalId(id) === 'country-names'));
       const hits = layers.length && pointOnGlobe(map, point) ? map.queryRenderedFeatures(point, { layers }) : [];
       const marker = hits.find((f) => f.layer.id === CIRCLE_LAYER);
       map.getCanvas().style.cursor = marker ? 'pointer' : '';
@@ -1247,6 +1257,14 @@ async function start() {
         const stackCount = new Set(markersNear(point).map((f) => f.properties.qid)).size;
         const base = hoverText(marker.properties);
         showHover(stackCount > 1 ? `${base} (+${stackCount - 1} more)` : base, point.x, point.y);
+        return;
+      }
+      if (!today) {
+        const state = hits.length ? oldStateOf(hits[0].properties.name, map.unproject(point)) : null;
+        if (state) {
+          map.getCanvas().style.cursor = 'pointer';
+          showHover(stateHover(state), point.x, point.y);
+        } else hideHover();
         return;
       }
       const named = hits.find((f) => nameHoverText(canonicalId(f.layer.id), f.properties));
@@ -1314,6 +1332,38 @@ async function start() {
     return top && canonicalId(top.layer.id) === 'country-names' ? countryPageId(top.properties.name) : null;
   }
 
+  /** What the name of an old border map opens (state-panel.js), or null; also null until the table is there. */
+  function oldStateOf(name, { lng, lat }) {
+    if (!stateTable) {
+      loadBriefing('states/map.json').then((table) => { stateTable = table; }).catch(() => {});
+      return null;
+    }
+    return name && bordersShown.end !== null ? stateOf(stateTable, { name, year: bordersShown.end, lon: ((lng + 540) % 360) - 180, lat }) : null;
+  }
+  /** The name of the state at the point of an old map: the name that the reader clicks, or the coloured land. */
+  function oldNameAt(point) {
+    for (const layer of ['country-names', 'fills']) {
+      const id = liveLayer(layer);
+      const [top] = id && map.getLayer(id) ? map.queryRenderedFeatures(point, { layers: [id] }) : [];
+      if (top?.properties.name) return top.properties.name;
+    }
+    return null;
+  }
+  async function openOldState(e) {
+    const name = oldNameAt(e.point);
+    if (!name) return;
+    stateTable ??= await loadBriefing('states/map.json').catch(() => null);
+    const state = oldStateOf(name, e.lngLat);
+    if (!state) return;
+    setItemLink(undefined);
+    lastWheel = null;
+    hideHover();
+    select(null);
+    const model = statePanel(state);
+    openPanel(model);
+    showSummary(model.qid, await stateSummary(state, loadBriefing));
+  }
+
   map.on('click', (e) => {
     closeWheel();
     if (!map.getLayer(CIRCLE_LAYER) || !pointOnGlobe(map, e.point)) return;
@@ -1321,6 +1371,7 @@ async function start() {
     if (items.length === 0) {
       const id = countryPageAt(e.point);
       if (id) location.assign(`./country/${id}`);
+      else if (shownEra !== 'today') openOldState(e);
       return;
     }
     if (items.length === 1) {

@@ -24,6 +24,7 @@ const css = `${faces}
   svg { position: absolute; }
   .own { right: 0; top: 0; width: 560px; height: 420px; }
   .own .land { fill: #26305a; stroke: #0d1533; stroke-width: 1; } .own .it { stroke: #efe3c4; stroke-width: 1.5; stroke-linejoin: round; }
+  .old { inset: 0; width: 100%; height: 100%; } .old path { stroke: #0d1533; stroke-width: 0.5; stroke-linejoin: round; } .old .land { fill: #26305a; } .old .it { fill: none; stroke: #efe3c4; stroke-width: 1.2; }
   .fade { position: absolute; inset: 0; background: linear-gradient(90deg, #0d1533 30%, rgba(13, 21, 51, 0) 46%), linear-gradient(0deg, rgba(7, 11, 26, 0.75), rgba(7, 11, 26, 0) 34%); }
   .fade.low { background: linear-gradient(0deg, rgba(7, 11, 26, 0.95) 12%, rgba(7, 11, 26, 0) 60%); }
   h1 { position: absolute; left: 32px; right: 32px; bottom: 24px; margin: 0; font-size: 76px; line-height: 0.95; letter-spacing: -0.01em; }
@@ -50,6 +51,8 @@ const cards = new Map([
   ['compare', () => card('Compare countries', byNumber('fertility'), true)],
   ['groups', () => card('Armed groups', byNumber('deaths'), true)],
   ['forecasts', () => card('Forecasts', byNumber('vote'), true)],
+  // The world of the year 200, each state in its colour on the globe.
+  ['states', () => { const { land, states, own } = get('states/roman-empire.json').map; return card('Old states', h('svg', { class: 'old', viewBox: '0 40 480 252' }, h('path', { class: 'land', d: land }), states.map(([, fill, d]) => h('path', { fill, d })), h('path', { class: 'it', d: own })), true); }],
 ]);
 for (const { id, name } of entries) {
   cards.set(id, () => {

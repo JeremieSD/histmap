@@ -46,7 +46,10 @@
     "history:land": "node scripts/briefings/history/land.mjs",
     "history:dossiers": "node scripts/briefings/history/dossiers.mjs",
     "history:look": "node scripts/briefings/history/look.mjs",
-    "history:finish": "node scripts/briefings/history/finish.mjs"
+    "history:finish": "node scripts/briefings/history/finish.mjs",
+    "old-states:land": "node scripts/old-states/land.mjs",
+    "old-states:dossiers": "node scripts/old-states/dossiers.mjs",
+    "old-states:finish": "node scripts/old-states/finish.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",

@@ -1,0 +1,16 @@
+{
+ "id": "nazca",
+ "name": "Nazca culture",
+ "asOf": "2026-12-23",
+ "when": "c. 100 BCE–750 CE",
+ "years": [-99,750],
+ "summary": "A people of the dry south coast of Peru, famous for the Nazca Lines: long lines and giant animals drawn on the desert floor. Nobody knows what the lines were for. Some of their underground water channels still work.",
+ "facts": [["Main cities","Cahuachi, a ceremonial centre"],["Religion","Gods of nature, asked to make the crops grow"],["Government","Local chiefdoms"]],
+ "parts": {"began":"The Nazca culture grew out of the older Paracas culture of the same coast from about 100 BCE. Its people lived under local chiefs. They turned the hills of Cahuachi into mounds in the shape of pyramids. It was no town: people from the villages came there for ceremonies and feasts, where they could get fine painted pots.","height":"The Nazca grew maize, beans and squash in a desert. Later, probably between 450 and 550, they dug channels to reach water under the ground. Their potters used at least 12 colours. The lines could be made with a rope between two posts: people took away the red stones beside it, and the light earth showed. Cut-off human heads had a place in their rites.","ended":"The decline began around 500. Heavy floods are thought to have ruined the land. The Nazca may have made this worse themselves, because they had cut down trees that held the soil, to plant maize and cotton. By 750 their society had fallen. Power had moved to the Wari, a culture of the highlands.","left":"Several dozen of the underground channels, called puquios, still work. Experts still argue about the purpose of the lines. A province of Peru has the name Nazca, and people in the region weave in much the same way today."},
+ "before": [["Paracas culture",null],["Chavín culture","state/chavin"]],
+ "after": [["Wari Empire","state/wari"]],
+ "today": {"all":[],"most":[],"part":["peru"]},
+ "map": {"year":400,"own":"M205 72l-48 51 0 25 0 14 13 23 19 23 39 36 3 2 40 30 17 12 12-32 23-39-23-41-30-14 1-14-66-76z","land":"M105 -120l42 53 27 89-47 48 21 28 9 20 0 5 48-51 66 76-1 14 30 14 23 41-23 39-12 32 24 16 26 12 27 12 22 12 27 16 19 10 16 9 15 9 18 8 9 13 7 22 10 8 44 22 9 10 4 13 35 0 0-600z","states":[["Moche","#a3a374","M127 70l47-48-27-89-42-53-76 0 17 31 5 13 1 13-2 18 18 9 9 9 45 89 5 8z"],["Nazca","#43854b","M205 72l-48 51 0 25 0 14 13 23 19 23 39 36 43 32 17 12 12-32 23-39-23-41-30-14 1-14-66-76z"]],"today":"M10 -120l35 58-1 24 35 23 2 33 25 18 4 19 10 5 8 28 18 23 3 29-5 0-3 28 19 14-1 9 23 28 11 0 28 29 8 18 30 10 4 9 30 10 23 23 54 20 14 14 40 10 27 28 30 10-1 9 9 5 11 29 25 10 8 14 10 0 12 13 10 0 30-17 5-9 0-5 0-16 0-139-11 0 2-14 9 0 0-14-1-10 1-320-7 0-12 9-25-10 2-55z","labels":[["Nazca culture",220,174,22,1],["Moche",133,33,18,0]],"at":[-14.3,-75.1,6]},
+ "area": [[-99,40400],[-62,40400],[-13,40400],[0,40400],[23,40400],[43,40400],[68,40400],[91,40400],[100,40400],[117,40400],[127,40400],[165,40400],[197,40400],[200,40400],[224,40400],[247,40400],[270,40400],[299,40400],[300,40400],[324,40400],[347,40400],[373,40400],[397,40400],[400,40400],[417,40400],[443,40400],[469,40400],[490,40400],[500,40400],[523,40400],[546,40400],[569,40400],[592,40400]],
+ "sources": [{"title":"Nazca culture","url":"https://en.wikipedia.org/w/index.php?oldid=1376028463","date":"2026-09-21"}]
+}

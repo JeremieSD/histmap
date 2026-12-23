@@ -1,0 +1,16 @@
+{
+ "id": "ahom",
+ "name": "Ahom kingdom",
+ "asOf": "2026-12-23",
+ "when": "1228–1826",
+ "years": [1228,1826],
+ "summary": "A kingdom of rice growers in the Brahmaputra Valley, in the far northeast of India, founded by a Tai prince who came over the mountains. It lasted almost six centuries, stopped the Mughal Empire more than once, and gave Assam its name.",
+ "facts": [["Capital","Charaideo, Garhgaon, Rangpur, Jorhat"],["Languages","Assamese, Ahom, Sanskrit"],["Religion","Ahom religion, later Hinduism"],["Government","Monarchy with a strong nobility"],["Founder","Sukapha"]],
+ "parts": {"began":"In 1228 Sukapha, a Tai prince, crossed the Patkai mountains with about 9,000 people. He did not come to raid but to settle on unused land and farm. He made friends with local people who joined him and killed those who opposed him. Over time the Ahom turned marsh and forest into flat, flooded rice fields.","height":"In the early 16th century King Suhungmung doubled the size of the kingdom. He took over the Chutiya kingdom and used its nobles, warriors and skilled people. In the 17th century the Mughals attacked again and again, and in 1662 they even occupied the capital. But in 1682 they were beaten, and the Manas river became the western border.","ended":"The persecution of a religious community led to the Moamoria rebellion of 1769. In decades of war and massacre perhaps half of the people died, and central power collapsed. Rivals for the throne called in the Burmese, who invaded from 1817 and killed or enslaved many. Britain fought them, and in 1826, by the Treaty of Yandabo, the East India Company got control.","left":"Assam, today a state of India, has its name from the Ahom. The flat rice land of the upper valley is largely their work. It was a kingdom of many peoples: in the censuses of 1872 and 1881 the Tai Ahom themselves were less than a tenth of the population there."},
+ "before": [["Kamarupa Kingdom",null]],
+ "after": [["Konbaung dynasty","state/konbaung"],["East India Company rule in India","state/east-india-company"]],
+ "today": {"part":["india","myanmar"]},
+ "map": null,
+ "area": [[1815,216000],[1820,218000],[1822,218000],[1824,218000],[1825,218000]],
+ "sources": [{"title":"Ahom kingdom","url":"https://en.wikipedia.org/w/index.php?oldid=1392402287","date":"2026-12-19"},{"title":"Moamoria rebellion","url":"https://en.wikipedia.org/wiki/Moamoria_rebellion","date":"2026-12-23"},{"title":"Burmese invasions of Assam","url":"https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam","date":"2026-12-23"}]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "habsburg-netherlands",
+ "name": "Habsburg Netherlands",
+ "asOf": "2026-12-23",
+ "when": "1482–1797",
+ "years": [1482,1797],
+ "summary": "The provinces of the Low Countries that the Habsburg family inherited in 1482. A hundred years later the north rebelled and became the Dutch Republic. The south stayed with the Habsburgs, first those of Spain, then those of Austria, until France took it.",
+ "facts": [["Capital","Mechelen, Brussels from 1530"],["Languages","Dutch, French, Walloon, Low Saxon, West Frisian, Luxembourgish"],["Religion","Roman Catholicism; Protestantism was popular too"],["Government","Group of provinces under one Habsburg prince"]],
+ "parts": {"began":"Mary of Burgundy ruled the Low Countries. When she died in 1482, her lands passed to her son Philip. His father was Maximilian of the House of Habsburg, and so the rule of that family began. The Flemish cities rebelled and Utrecht had a civil war, but by the end of the century the land was quiet again.","height":"Philip’s son Charles, born in Ghent, became duke in 1506 at the age of six, later also king of Spain and Holy Roman Emperor. He bought Friesland, gained Utrecht, Groningen and Gelderland, and made Brussels one of his capitals. In 1549 he joined all these lands, the Seventeen Provinces, into one unit that only a single prince could hold.","ended":"Charles’s son, Philip II of Spain, persecuted Protestants, and this set off a revolt. In 1581 seven provinces in the north declared their independence. The south remained Spanish and came to Austria in 1714. In 1794 the army of revolutionary France defeated the Austrians there and France annexed the land. Austria gave up its claim in 1797.","left":"After 1581 the Low Countries were two: the Dutch Republic in the north, and in the south provinces such as Brabant, Hainaut, Namur and Luxembourg. The south is today mostly Belgium and Luxembourg. In 1784 Emperor Joseph II tried to exchange the south for Bavaria, but the plan failed."},
+ "before": [["Burgundian State","state/burgundy"]],
+ "after": [["Dutch Republic","state/dutch-republic"],["French First Republic",null]],
+ "today": {"part":["netherlands","belgium","luxembourg","france"]},
+ "map": null,
+ "area": [[1556,60400],[1564,60400],[1579,42700],[1588,49400],[1595,46500],[1600,42200],[1609,42200],[1619,42200],[1629,42200],[1636,42200],[1648,36800],[1715,29900],[1718,29900],[1727,29900],[1738,29900],[1748,29900],[1757,25500],[1769,29900],[1778,29900],[1783,29900],[1788,29900],[1799,30400],[1800,30400],[1803,30400],[1805,30400],[1806,30400],[1807,30400],[1809,30400],[1811,30400],[1812,30400]],
+ "sources": [{"title":"Habsburg Netherlands","url":"https://en.wikipedia.org/w/index.php?oldid=1391686231","date":"2026-12-15"},{"title":"Seventeen Provinces","url":"https://en.wikipedia.org/wiki/Seventeen_Provinces","date":"2026-12-23"},{"title":"Southern Netherlands","url":"https://en.wikipedia.org/wiki/Southern_Netherlands","date":"2026-12-23"}]
+}

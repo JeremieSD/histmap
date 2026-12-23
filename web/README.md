@@ -31,7 +31,8 @@ The tab is a set of static HTML pages that load no map code (`src/countries/`, `
 | `country/<id>` | One country: the current situation, how it got here (five to eight turning points, most of them with a small map of the borders of that year), the armed groups, the outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with their aims |
 | `compare` | A world map coloured by one of 14 numbers, up to four countries side by side, and a table to sort. The address keeps the choice: `compare?by=gdp&region=Europe&with=poland,germany` |
 | `groups`, `group/<id>` | All armed groups by country; one page for each group that is active in more than one |
-| `forecasts` | Each "likely" and "possible" statement as a sentence that will be right or wrong on a certain day, and the results |
+| `forecasts` | Each "likely" and "possible" statement as a sentence that will be right or wrong on a certain day, with a percentage, the results and the score |
+| `states`, `state/<id>` | The list of 402 old states; one page for each: how it began and ended, a small map, and the countries that are on its land now |
 
 `src/countries/site.js` makes a page from the files below as HTML text (`html.js`). The build (`scripts/pages/plugin.mjs`)
 takes `countries.html` as the form and writes one file for each address, with its own title, link preview and canonical
@@ -40,7 +41,8 @@ without a script; the script adds the search, the pointer on the charts, the pag
 (`clock.js`). Old links `countries.html#poland` go to the new address. `HISTMAP_SITE` changes the address in the previews
 and in the sitemap (default: the live site).
 
-A country name of the today map opens its page; "Show on the map" goes back. The texts are static files in
+A country name of the today map opens its page; "Show on the map" goes back. On the maps of older years a click on a name or on the
+land of a state opens the info panel with a link to its page (`src/state-panel.js`). The texts are static files in
 `public/briefings/` (in git):
 
 | File | Contents |
@@ -48,7 +50,8 @@ A country name of the today map opens its page; "Show on the map" goes back. The
 | `pages/<id>.json` | One country: texts, parties, seats, sources, and `asOf`, the day it was written |
 | `history/<id>.json` | The turning points of one country: texts, own sources, and the small maps as SVG paths |
 | `groups/<id>.json` | One armed group that is active in more than one country, and `groups/index.json`, the list |
-| `forecasts.json` | The claims that we test later, and their results |
+| `forecasts.json` | The claims that we test later, how sure we are of each one (`p`), and their results |
+| `states/<id>.json` | One old state, with its small map as SVG paths; `states/index.json`, the list; `states/map.json`, what a click on a name of an old border map opens |
 | `world.json` | The world map as SVG paths (Natural Earth, Equal Earth projection) |
 | `cards/<id>.jpg` | The pictures of the link previews (`npm run briefings:cards`; the build has no browser) |
 | `index.json` | The list, the search words and the next votes (made from the pages) |
@@ -67,6 +70,8 @@ npm run briefings:changes                        # what differs from the live si
 ```
 
 `due` compares the leaders and the election dates on Wikipedia with `scripts/briefings/watch.json` (in git, the last look).
+The run starts each week in the cloud and ends with a pull request. Its work files (source texts and proofs of the live pages) are on
+the branch `claude/briefings-work`.
 A run has at most 10 pages: the wrong ones first, then the oldest, so that each page gets its turn about every 24 weeks.
 To write pages from nothing (all, or only some ids):
 
@@ -106,6 +111,19 @@ npm run history:finish -- france germany         # writes public/briefings/histo
 `history:finish` refuses a year, a number or a name that is not in the sources, and a statement without a quote. The
 border data has errors: the maps are illustrations, never a source for a text. Correct a wrong name of a legend in
 `names.mjs`, and a wrong outline of today's country in `outlines.mjs` (Natural Earth; then `npm run history:outlines`).
+
+**The old states** are in `scripts/old-states/list.txt`: the id, the name, the article, and the names of the border data that belong to it
+(with years or a place, when one name means two states). A line with `~` has no page: a click opens its article. The weekly run does not
+touch them:
+
+```bash
+npm run old-states:land                          # the land of each state in each year -> briefings-work/states/land.json
+npm run old-states:dossiers -- sumer elam        # source text from English Wikipedia -> briefings-work/states/dossiers/
+# an AI agent writes briefings-work/states/drafts/<id>.json by scripts/old-states/WRITING.md
+# a second one checks each draft by scripts/old-states/REVIEWING.md
+npm run old-states:finish -- --check sumer       # checks a draft and says which countries are on its land now
+npm run old-states:finish                        # writes all pages, the list and the names of the map
+```
 
 Sources of `long-term.json` (all CC BY 4.0): UN World Population Prospects 2024 (medium projection), Microsoft AI Diffusion
 and the Uppsala Conflict Data Program, from Our World in Data; ILOSTAT (employment by exposure to generative AI). The

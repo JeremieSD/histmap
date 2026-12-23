@@ -1,0 +1,16 @@
+{
+ "id": "wassoulou",
+ "name": "Wassoulou Empire",
+ "asOf": "2026-12-23",
+ "when": "c. 1878–1898",
+ "years": [1878,1898],
+ "summary": "The empire of one man, Samori Ture, in today's Guinea and its neighbours. From 1882 to 1898 he held off the French army with rifles, cavalry and sudden raids. When they came too close, he moved his whole state to the east.",
+ "facts": [["Capital","Bissandugu, from 1895 Dabakala in the east"],["Languages","Mandinka, Arabic (official)"],["Religion","Sunni Islam"],["Government","Monarchy under Samori, called faama and later almamy"],["Founder","Samori Ture"]],
+ "parts": {"began":"When Umar Tall, the conqueror of the lands to the north, died in 1864, local leaders had room to act for themselves. Samori Ture started with a small band of fighters. He won land by force and by alliances with powerful families, and took the gold mines of Bure. By 1878 he had declared himself emperor.","height":"In 1882 French guns cut down Samori's men when they charged. He changed to surprise attacks and drove the French back to the Niger River. In 1885 he forced people in Wassoulou to become Muslims, and brutally put down their revolt. His empire was largest in 1887, when he besieged Sikasso, a rival capital. The siege failed after 15 months of hunger, disease and revolt.","ended":"France took his cities in 1891 and 1892. Samori burned the land behind him and rebuilt his state further east, around the trading city of Kong. When Kong rebelled in 1897, he destroyed it. In 1898 he fled towards Liberia through unknown mountains, and thousands of his people starved. The French captured him on 29 September.","left":"The land became French, with a part in British Sierra Leone. The first president of independent Guinea was a great-grandson of Samori. He himself was known as the African leader who could stand up to the invaders, but his army also twice laid waste the rebel region of Wassoulou, which gives the empire its name."},
+ "before": [["Baté Empire",null],["Toucouleur Empire","state/toucouleur"],["Kong Empire",null]],
+ "after": [["French West Africa","state/french-west-africa"],["Sierra Leone","country/sierra-leone"]],
+ "today": {"part":["guinea","mali","ivory-coast","sierra-leone"]},
+ "map": null,
+ "area": [[1878,43200],[1880,43200],[1885,43200],[1890,43200],[1895,43200],[1898,43200],[1900,178000],[1905,178000],[1908,178000],[1911,178000],[1912,178000],[1913,178000]],
+ "sources": [{"title":"Samorian State","url":"https://en.wikipedia.org/w/index.php?oldid=1375991973","date":"2026-09-21"},{"title":"Samori Ture","url":"https://en.wikipedia.org/wiki/Samori_Ture","date":"2026-12-23"}]
+}

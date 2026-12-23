@@ -1,0 +1,16 @@
+{
+ "id": "toungoo",
+ "name": "Toungoo Empire",
+ "asOf": "2026-12-23",
+ "when": "1510–1599",
+ "years": [1510,1599],
+ "summary": "In the 16th century a small town in central Burma became the centre of an empire over Burma, Siam and Laos, said to be the largest in the history of Southeast Asia. It hung on one king, Bayinnaung, and fell apart within 18 years of his death.",
+ "facts": [["Capital","Toungoo; from 1539 Pegu (now Bago)"],["Languages","Burmese"],["Religion","Theravada Buddhism"],["Government","Monarchy; vassal kings bound to the ruler by personal loyalty"],["Founder","Mingyi Nyo"]],
+ "parts": {"began":"Toungoo was a minor vassal of the kingdom of Ava. Burmans who fled from Shan raids in the north had made it grow. Its lord Mingyi Nyo declared it independent in 1510. The next king, Tabinshwehti, conquered the rich ports of Lower Burma by 1541. Now he could pay for Portuguese guns and soldiers, and he took the land up to Pagan.","height":"Bayinnaung, king from 1550 to 1581, had to begin again after a collapse. By 1565 he had conquered most of mainland Southeast Asia, with the Shan states, Siam, and Lan Xang, now Laos. He spent the next ten years putting down rebellions. In 1576 he even sent soldiers to Ceylon, to protect Buddhism there against the Portuguese, as he said.","ended":"The vassals had been loyal to Bayinnaung, not to his state. His son Nanda Bayin attacked Siam five times between 1584 and 1593 and failed each time, and men fled from his army to become monks or slaves for debt. By 1597 all the vassals had left. In 1599 rebels from Toungoo and the king of Arakan took Pegu; then they burned it.","left":"By 1622 a branch of the family had united Burma again, without Siam and Laos, and this second Toungoo kingdom was strong until the 18th century. The time of many small kingdoms in the region was over."},
+ "before": [["Kingdom of Ava","state/ava"],["Hanthawaddy Kingdom","state/hanthawaddy"],["Shan States",null],["Lan Na","state/lan-na"],["Ayutthaya Kingdom","state/ayutthaya"]],
+ "after": [["Ayutthaya Kingdom","state/ayutthaya"],["Lan Xang","state/lan-xang"],["Restored Toungoo dynasty",null],["Arakan",null]],
+ "today": {"part":["myanmar","thailand","laos"]},
+ "map": null,
+ "area": [[1492,138000],[1497,138000],[1500,138000],[1507,199000],[1519,199000],[1529,61800],[1530,154000],[1534,154000],[1547,291000],[1556,252000],[1564,260000],[1579,262000],[1588,260000],[1595,227000],[1600,162000],[1609,162000],[1619,162000],[1629,162000],[1636,162000],[1648,162000]],
+ "sources": [{"title":"First Toungoo Empire","url":"https://en.wikipedia.org/w/index.php?oldid=1348207724","date":"2026-04-11"}]
+}

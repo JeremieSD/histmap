@@ -1,0 +1,16 @@
+{
+ "id": "ayyubids",
+ "name": "Ayyubid dynasty",
+ "asOf": "2026-12-23",
+ "when": "1171–1260",
+ "years": [1171,1260],
+ "summary": "The dynasty of Saladin, the Kurdish officer who became sultan of Egypt and Syria and took Jerusalem from the crusaders in 1187. His relatives shared his lands among themselves, and under them Egypt became the leading Sunni power of the region.",
+ "facts": [["Capital","Cairo; Damascus (1174–1218); Aleppo (1250–1260)"],["Languages","Arabic; Kurdish in the ruling family"],["Religion","Sunni Islam"],["Government","Sultanate, shared among princes of one family"],["Founder","Saladin"]],
+ "parts": {"began":"Nur al-Din, the ruler of Syria, sent an army to Egypt in 1164 to keep the crusaders out, and Saladin was one of its officers. In 1169 he became vizier of the Shia caliph in Cairo. When that caliph died in 1171, Saladin ended the Fatimid caliphate and recognised the Sunni caliph in Baghdad. After Nur al-Din’s death in 1174 he became sultan himself.","height":"Saladin won most of Syria, and his brother conquered Yemen. In 1187 he defeated the crusaders at Hattin and took Jerusalem. He gave the provinces to his relatives, who ruled them almost as they liked. The Ayyubids built many madrasas, schools of Islamic law, to strengthen Sunni Islam in a country that had had Shia rulers, and trade and learning did well.","ended":"After Saladin died in 1193, his sons, his brother and later his nephews fought over the lands, and Yemen, the Hejaz and parts of Mesopotamia were lost. In Egypt the Mamluk generals, who had just beaten back a crusade, overthrew the sultan around 1250. In 1260 the Mongols sacked Aleppo and took most of what remained.","left":"Egypt stayed the main Sunni power of the region until 1517. Ayyubid princes held the town of Hama until 1341, and others a castle in southeastern Anatolia until the early 16th century. Saladin is buried next to the Umayyad Mosque in Damascus, and Kurds, Turks, Arabs and people in the West admire him."},
+ "before": [["Fatimid Caliphate","state/fatimids"],["Zengid dynasty","state/zengids"],["Kingdom of Jerusalem","state/jerusalem"]],
+ "after": [["Mamluk Sultanate","state/mamluks"],["Rasulid dynasty",null]],
+ "today": {"part":["egypt","syria","lebanon","jordan","israel","palestine","yemen","saudi-arabia","libya","turkey"]},
+ "map": null,
+ "area": [[1192,1520000],[1200,1520000],[1220,1520000],[1241,1430000]],
+ "sources": [{"title":"Ayyubid dynasty","url":"https://en.wikipedia.org/w/index.php?oldid=1389843639","date":"2026-12-06"},{"title":"Saladin","url":"https://en.wikipedia.org/w/index.php?oldid=1389823878","date":"2026-12-05"}]
+}

@@ -1,0 +1,933 @@
+# The old states with a page: id | name | article of the English Wikipedia | names in the border data
+# A name can have years: `Egypt@-2999..-2700` (astronomical: 1 BCE is 0, 2700 BCE is -2699). The first line that fits wins.
+
+## Middle East and Egypt
+sumer | Sumer | Sumer | Sumerian City-States; Ur
+elam | Elam | Elam | Elam
+akkad | Akkadian Empire | Akkadian Empire | Akkadian Empire
+old-egypt | Early and Old Kingdom Egypt | Old Kingdom of Egypt | Egypt@-3999..-2000; Early Dynastic Period of Egypt; Old Kingdom of Egypt; Lower Egypt; Upper Egypt
+middle-egypt | Middle Kingdom of Egypt | Middle Kingdom of Egypt | Middle Kingdom of Egypt; Egypt@-1999..-1550
+hyksos | Hyksos | Hyksos | Hyksos; Fifteenth Dynasty of Egypt
+new-egypt | New Kingdom of Egypt | New Kingdom of Egypt | New Kingdom of Egypt; Egypt@-1549..-1070
+late-egypt | Late Egypt | Late Period of ancient Egypt | Twenty-second Dynasty of Egypt; Twenty-third Dynasty of Egypt; Twenty-sixth Dynasty of Egypt; Thirtieth Dynasty of Egypt; Egypt@-1069..-331
+ptolemaic-egypt | Ptolemaic Egypt | Ptolemaic Kingdom | Ptolemaic Kingdom
+babylonia | Babylonia | Babylonia | Babylonia
+neo-babylon | Neo-Babylonian Empire | Neo-Babylonian Empire | Neo-Babylonian Empire
+assyria | Assyria | Assyria | Assyria
+neo-assyria | Neo-Assyrian Empire | Neo-Assyrian Empire | Neo-Assyrian Empire
+hittites | Hittite Empire | Hittites | Hittites
+mitanni | Mitanni | Mitanni | Mitanni
+phoenicia | Phoenicia | Phoenicia | Phoenicia
+israel-judah | Israel and Judah | History of ancient Israel and Judah | Kingdom of David and Solomon; Kingdom of Israel; Kingdom of Judah
+judea | Hasmonean and Herodian Judea | Hasmonean dynasty | Judea
+urartu | Urartu | Urartu | Urartu; Kingdom of Urartu
+phrygia | Phrygia | Phrygia | Phrygia
+lydia | Lydia | Lydia | Lydia
+medes | Median Kingdom | Medes | Median Kingdom
+achaemenid | Achaemenid Empire | Achaemenid Empire | Achaemenid Empire
+alexander | Empire of Alexander the Great | Macedonia (ancient kingdom) | Empire of Alexander; Macedonian Empire@-335..-300
+seleucid | Seleucid Empire | Seleucid Empire | Seleucid Empire; Seleucid Kingdom
+~ | Kingdom of Pergamon | Kingdom of Pergamon | Kingdom of Pergamon
+pontus | Kingdom of Pontus | Kingdom of Pontus | Kingdom of Pontus
+cappadocia | Kingdom of Cappadocia | Kingdom of Cappadocia | Cappadocia@-400..20; Kingdom of Cappadocia
+parthia | Parthian Empire | Parthian Empire | Parthian Empire; Parthia
+sasanian | Sasanian Empire | Sasanian Empire | Sasanian Empire; Sasanian dependencies
+armenia-ancient | Kingdom of Armenia | Kingdom of Armenia (antiquity) | Kingdom of Armenia; Armenia@-400..460
+cilician-armenia | Armenian Kingdom of Cilicia | Armenian Kingdom of Cilicia | Armenian Kingdom of Cilicia
+~ | Bagratid Armenia | Bagratid Armenia | Bagratid Armenia
+nabataea | Nabataean Kingdom | Nabataean Kingdom | Nabatean Kingdom; Nabataeans
+saba | Saba | Sheba | Saba; Sabaeans
+himyar | Himyar | Himyarite Kingdom | Himyarite Kingdom
+~ | Hadhramaut | Hadhramaut | Hadhramaut
+~ | Ghassanids | Ghassanids | Ghassanids
+~ | Lakhmid Kingdom | Lakhmid kingdom | Lakhmid Kingdom
+umayyad | Umayyad Caliphate | Umayyad Caliphate | Umayyad Caliphate
+abbasid | Abbasid Caliphate | Abbasid Caliphate | Abbasid Caliphate; Abbasid Caliphate/Buyid Dynasty
+buyids | Buyid dynasty | Buyid dynasty | Buyid Dynasty; Buyid dynasty; Buyid Emirate; Buwayhid Emirates@900..1063
+samanids | Samanid Empire | Samanid Empire | Samanid Empire
+saffarids | Saffarid dynasty | Saffarid dynasty | Saffarid Dynasty; Saffarids
+~ | Hamdanid dynasty | Hamdanid dynasty | Hamdanid Emirates
+fatimids | Fatimid Caliphate | Fatimid Caliphate | Fatimid Caliphate
+ghaznavids | Ghaznavid Empire | Ghaznavids | Ghaznavid Emirate; Ghaznavid Empire
+seljuks | Seljuk Empire | Seljuk Empire | Seljuk Empire; Great Seljuk Empire; Seljuk Dynasty
+rum | Seljuk Sultanate of Rum | Sultanate of Rum | Sultanate of Rum; Seljuk Caliphate
+zengids | Zengid dynasty | Zengid dynasty | Zengid dynasty
+jerusalem | Kingdom of Jerusalem | Kingdom of Jerusalem | Kingdom of Jerusalem
+ayyubids | Ayyubid dynasty | Ayyubid dynasty | Fatimid Caliphate@1172..1250
+khwarezm | Khwarazmian Empire | Khwarazmian Empire | Khwarezmid Dynasty; Khwarazmian dynasty
+mamluks | Mamluk Sultanate | Mamluk Sultanate | Mamluk Sultanate; Mamluke Sultanate
+ilkhanate | Ilkhanate | Ilkhanate | Ilkhanate
+~ | Jalayirid Sultanate | Jalayirid Sultanate | Jalayirid Sultanate
+timurids | Timurid Empire | Timurid Empire | Timurid Empire
+qara-qoyunlu | Qara Qoyunlu | Qara Qoyunlu | Qara Qoyunlu
+aq-qoyunlu | Aq Qoyunlu | Aq Qoyunlu | Aq Qoyunlu
+ottoman-empire | Ottoman Empire | Ottoman Empire | Ottoman Empire; Ottoman Sultanate; Ottoman Tripolitania; Bulgar Khanate@1397..1800
+~ | Karamanids | Karamanids | Beylik of Karaman
+safavids | Safavid Iran | Safavid Iran | Safavid Dynasty; Safavid Empire
+hotaki | Hotaki Empire | Hotak dynasty | Hotaki Dynasty
+zand | Zand dynasty | Zand Iran | Zand Dynasty
+qajars | Qajar Iran | Qajar Iran | Qajar Dynasty; Dutch East Indies@1895..1895
+pahlavi | Pahlavi Iran | Pahlavi Iran | Pahlavi Dynasty
+~ | Rasulid dynasty | Rasulid dynasty | Rasulid Dynasty
+yemen-imamate | Zaydi imamate of Yemen | Yemeni Zaidi State | Qasimids; Imamate of Yemen
+diriyah | First Saudi state | First Saudi state | Emirate of Diriyah
+nejd | Second Saudi state | Emirate of Nejd | Emirate of Nejd; Nejd
+~ | Emirate of Jabal Shammar | Emirate of Jabal Shammar | Emirate of Jabal Shammar
+oman-empire | Omani Empire | Omani Empire | Yarubid dynasty; Oman@1650..1856; Omani Slave Coast; Sultanate of Oman@1748..1856
+muhammad-ali-egypt | Egypt of Muhammad Ali | History of Egypt under the Muhammad Ali dynasty | Muhammad Ali dynasty; Khedivate of Egypt; Egypt@1800..1922
+mandate-syria | French Mandate for Syria and Lebanon | Mandate for Syria and the Lebanon | French Mandate for Syria and Lebanon
+united-arab-republic | United Arab Republic | United Arab Republic | United Arab Republic
+south-yemen | South Yemen | South Yemen | People's Democratic Republic of Yemen
+north-yemen | North Yemen | Yemen Arab Republic | North Yemen
+
+## Europe
+minoans | Minoan civilization | Minoan civilization | Minoan; Minoan civilization
+mycenae | Mycenaean Greece | Mycenaean Greece | Mycenaean Greece
+greek-city-states | Greek city-states | Ancient Greece | Greek City-States; Greek city-states; Greek colonies; Greek Colonies; Peloponnesian League; Second Athenian League
+macedon | Macedon | Macedonia (ancient kingdom) | Macedonian Empire; Antigonid Macedonia; Kingdom of Antigonus; Macedon and Hellenic League
+~ | Bosporan Kingdom | Bosporan Kingdom | Bosporan Kingdom; Cimmerian Bosporus; Bosporian Kingdom
+~ | Odrysian Kingdom | Odrysian kingdom | Odrysian Kingdom; Thracian Kingdom
+dacia | Dacia | Dacia | Dacia; Dacians
+etruscans | Etruscans | Etruscan civilization | Etruscans
+carthage | Carthage | Ancient Carthage | Carthaginian Empire; Carthage
+roman-republic | Roman Republic | Roman Republic | Roman Republic; Rome@-600..-27
+roman-empire | Roman Empire | Roman Empire | Roman Empire; Rome (Diocletianus); Rome (Maximian); Rome (Constantinus); Rome (Galerius)
+gallic-empire | Gallic Empire | Gallic Empire | Gallic Empire
+western-rome | Western Roman Empire | Western Roman Empire | Western Roman Empire
+byzantium | Byzantine Empire | Byzantine Empire | Byzantine Empire; Eastern Roman Empire
+huns | Hunnic Empire | Huns | Hunnic Empire
+visigoths | Visigothic Kingdom | Visigothic Kingdom | Visigothic Kingdom; Visigoths
+ostrogoths | Ostrogothic Kingdom | Ostrogothic Kingdom | Ostrogothic Kingdom; Ostrogoths
+vandals | Vandal Kingdom | Vandal Kingdom | Vandal Kingdom; Vandals
+~ | Kingdom of the Suebi | Kingdom of the Suebi | Kingdom of the Suebi
+~ | Kingdom of the Burgundians | Kingdom of the Burgundians | Burgundian Kingdom; Burgundians
+lombards | Kingdom of the Lombards | Kingdom of the Lombards | Kingdom of Italy@500..774; Lombards; Lombard duchies
+franks | Frankish Empire | Francia | Kingdom of the Franks; Frankish Kingdom; Franks; Salian Franks; Carolingian Empire; Neustria; Kingdom of Neustria; Ripuarian Franks
+west-francia | West Francia | West Francia | West Franks
+east-francia | East Francia | East Francia | East Franks; East Francia; Kingdom of Germany
+avars | Avar Khaganate | Pannonian Avars | Avar Khaganate; Avars
+khazars | Khazar Khaganate | Khazars | Khazars; Khazaria
+~ | Old Great Bulgaria | Old Great Bulgaria | Old Great Bulgaria
+volga-bulgaria | Volga Bulgaria | Volga Bulgaria | Volga Bulgars; Volga Bulgaria
+first-bulgaria | First Bulgarian Empire | First Bulgarian Empire | First Bulgarian Empire; Bulgars; Danube Bulgars; Bulgar Khanate@1000..1018
+second-bulgaria | Second Bulgarian Empire | Second Bulgarian Empire | Second Bulgarian Empire; Bulgar Khanate@1185..1396
+great-moravia | Great Moravia | Great Moravia | Great Moravia
+northumbria | Northumbria | Northumbria | Kingdom of Northumbria; Northumbria
+mercia | Mercia | Mercia | Kingdom of Mercia; Mercia
+wessex | Wessex | Wessex | Kingdom of Wessex; Wessex
+england | Kingdom of England | Kingdom of England | Kingdom of England; Norman England; England; Commonwealth of England
+north-sea-empire | North Sea Empire | North Sea Empire | North Sea Empire
+angevin-empire | Angevin Empire | Angevin Empire | Angevin Empire
+scotland | Kingdom of Scotland | Kingdom of Scotland | Kingdom of Scotland; Kingdom of Alba; Scotland
+gwynedd | Kingdom of Gwynedd | Kingdom of Gwynedd | Kingdom of Gwynedd
+gaelic-ireland | Gaelic Ireland | Gaelic Ireland | Irlanda; Celtic kingdoms
+iceland-commonwealth | Icelandic Commonwealth | Icelandic Commonwealth | Icelandic Commonwealth
+norway-medieval | Kingdom of Norway | Kingdom of Norway (872–1397) | Old Kingdom of Norway
+kalmar-union | Kalmar Union | Kalmar Union | Kalmar Union
+denmark-norway | Denmark–Norway | Denmark–Norway | Denmark-Norway@1500..1814
+swedish-empire | Swedish Empire | Swedish Empire | Swedish Empire@1611..1721; Sweden@1611..1721
+sweden-norway | Union of Sweden and Norway | Union between Sweden and Norway | United Kingdoms of Sweden and Norway
+holy-roman-empire | Holy Roman Empire | Holy Roman Empire | Holy Roman Empire; Holy Roman Empire Minor States
+bohemia | Kingdom of Bohemia | Kingdom of Bohemia | Kingdom of Bohemia; Duchy of Bohemia
+brittany | Duchy of Brittany | Duchy of Brittany | Duchy of Brittany; Britany; Kingdom of Brittany; Breton Kingdoms
+normandy | Duchy of Normandy | Duchy of Normandy | Duchy of Normandy
+aquitaine | Duchy of Aquitaine | Duchy of Aquitaine | Duchy of Aquitaine
+~ | County of Toulouse | County of Toulouse | County of Toulouse; Comté de Toulouse
+burgundy | Burgundian State | Burgundian State | Duchy of Burgundy; Burgandy
+arles | Kingdom of Burgundy (Arles) | Kingdom of Burgundy | Kingdom of Arles; Upper Burgundy; Lower Burgundy; Kingdom of Lower Burgundy
+france-kingdom | Kingdom of France | Kingdom of France | Kingdom of France; House of Bourbon; France@987..1791
+napoleon | First French Empire | First French Empire | France@1800..1814
+swiss-confederacy | Old Swiss Confederacy | Old Swiss Confederacy | Swiss Confederation@1290..1798
+savoy | Duchy of Savoy | Duchy of Savoy | County of Savoy; House of Savoy; Savoy; Sardinia-Piedmont
+milan | Duchy of Milan | Duchy of Milan | Duchy of Milan; Milan
+venice | Republic of Venice | Republic of Venice | Republic of Venice; Venice
+genoa | Republic of Genoa | Republic of Genoa | Republic of Genoa; Genoa
+florence | Florence and Tuscany | Republic of Florence | Republic of Florence; Tuscany; Grand Duchy of Tuscany
+~ | Republic of Pisa | Republic of Pisa | Republic of Pisa
+papal-states | Papal States | Papal States | Papal States
+sicily | Kingdom of Sicily | Kingdom of Sicily | Kingdom of Sicily; Norman Italy; Sicily; House of Anjou-Sicily
+naples | Kingdom of Naples | Kingdom of Naples | Kingdom of Naples; Naples; Capetian House of Anjou; House of Valois-Anjou; Kingdom of Naples (Napoleonic)
+two-sicilies | Kingdom of the Two Sicilies | Kingdom of the Two Sicilies | Kingdom of the Two Sicilies
+sardinia | Kingdom of Sardinia | Kingdom of Sardinia (1720–1861) | Kingdom of Sardinia; Sardinia@1720..1862
+cordoba | Emirate and Caliphate of Córdoba | Caliphate of Córdoba | Caliphate of Córdoba; Emirate of Córdoba
+asturias | Kingdom of Asturias | Kingdom of Asturias | Kingdom of Asturias
+leon | Kingdom of León | Kingdom of León | Kingdom of León; León
+castile | Crown of Castile | Crown of Castile | Kingdom of Castile; Castile; Castille; Castilla
+aragon | Crown of Aragon | Crown of Aragon | Crown of Aragon; Aragón; Kingdom of Aragon; County of Barcelona
+navarre | Kingdom of Navarre | Kingdom of Navarre | Kingdom of Navarre; Navarre; Kingdom of Pamplona
+granada | Emirate of Granada | Emirate of Granada | Emirate of Granada
+spanish-empire | Spanish Empire | Spanish Empire | Spanish Empire; Spain@1500..1808
+portuguese-empire | Portuguese Empire | Portuguese Empire | Portuguese Empire; Portuguese Colonies; Portuguese Africa
+dutch-republic | Dutch Republic | Dutch Republic | Dutch Republic; Batavian Republic; Netherlands@1581..1814
+habsburg-netherlands | Habsburg Netherlands | Habsburg Netherlands | Habsburg Netherlands; Austrian Netherlands
+great-britain | Great Britain and the United Kingdom to 1922 | United Kingdom of Great Britain and Ireland | United Kingdom of Great Britain and Ireland@1801..1921; Kingdom of Great Britain@1707..1922; British Empire; United Kingdom@1707..1922
+habsburg | Habsburg Monarchy | Habsburg monarchy | Habsburg Monarchy; Austrian Empire@1500..1804; House of Habsburg
+austrian-empire | Austrian Empire | Austrian Empire | Austrian Empire@1804..1867
+austria-hungary | Austria-Hungary | Austria-Hungary | Austria-Hungary; Austria Hungary; Austro-Hungarian Empire
+hungary-kingdom | Kingdom of Hungary | Kingdom of Hungary | Kingdom of Hungary; Principality of Hungary; Hungary@1000..1541
+transylvania | Principality of Transylvania | Principality of Transylvania (1570–1711) | Principality of Transylvania; Eastern Hungarian Kingdom
+croatia-medieval | Medieval Croatia | Kingdom of Croatia (925–1102) | Kingdom of Croatia; Croatian kingdom; Duchy of Croatia; Croatia@800..1200
+bosnia-medieval | Kingdom of Bosnia | Kingdom of Bosnia | Kingdom of Bosnia; Banate of Bosnia
+serbian-empire | Medieval Serbia | Serbian Empire | Serbian Empire; Principality of Serbia; Kingdom of Serbia@1192..1460
+ragusa | Republic of Ragusa | Republic of Ragusa | Republic of Ragusa
+~ | Despotate of Epirus | Despotate of Epirus | Despotate of Epirus
+nicaea | Empire of Nicaea | Empire of Nicaea | Nicaean Empire
+latin-empire | Latin Empire | Latin Empire | Latin Empire
+trebizond | Empire of Trebizond | Empire of Trebizond | Empire of Trebizond
+cyprus-kingdom | Kingdom of Cyprus | Kingdom of Cyprus | Kingdom of Cyprus
+wallachia | Wallachia | Wallachia | Principality of Wallachia
+moldavia | Moldavia | Moldavia | Principality of Moldavia
+poland-kingdom | Kingdom of Poland | Kingdom of Poland | Kingdom of Poland; Poland@960..1569
+~ | Duchy of Masovia | Duchy of Masovia | Duchy of Masovia
+~ | Duchy of Silesia | Duchy of Silesia | Duchy of Silesia; Duchy of Wrocław
+lithuania | Grand Duchy of Lithuania | Grand Duchy of Lithuania | Grand Duchy of Lithuania
+poland-lithuania | Poland–Lithuania | Polish–Lithuanian Commonwealth | Polish-Lithuanian Commonwealth; House of Jagiellon
+teutonic-order | State of the Teutonic Order | State of the Teutonic Order | Teutonic Order
+livonia | Livonian Confederation | Livonian Confederation | Livonian Conference
+kievan-rus | Kievan Rus' | Kievan Rus' | Kievan Rus'; Kyivan Rus; Principality of Kiev
+novgorod | Novgorod Republic | Novgorod Republic | Novgorod Republic; Novgorod
+~ | Pskov Republic | Pskov Republic | Pskov Republic
+vladimir-suzdal | Vladimir-Suzdal | Vladimir-Suzdal | Principality of Vladimir-Suzdal; Principality of Rostov-Suzdal
+galicia-volhynia | Galicia–Volhynia | Kingdom of Galicia–Volhynia | Principality of Galicia-Volhynia; Galicia-Volhynia; Principality of Volhynia; Principality of Halych
+~ | Principality of Chernigov | Principality of Chernigov | Principality of Chernigov
+~ | Principality of Smolensk | Principality of Smolensk | Principality of Smolensk
+~ | Principality of Ryazan | Principality of Ryazan | Ryazan; Principality of Ryazan
+moscow | Grand Principality of Moscow | Grand Principality of Moscow | Grand Principality of Moscow; Grand Duchy of Moscow
+tsardom-of-russia | Tsardom of Russia | Tsardom of Russia | Tsardom of Muscovy; Tsardom of Russia
+russian-empire | Russian Empire | Russian Empire | Russian Empire
+zaporozhian-host | Cossack Hetmanate | Cossack Hetmanate | Zaporozhian Cossacks
+golden-horde | Golden Horde | Golden Horde | Golden Horde; Khanate of the Golden Horde; White Horde; Blue Horde
+crimea | Crimean Khanate | Crimean Khanate | Crimean Khanate
+kazan | Khanate of Kazan | Khanate of Kazan | Khanate of Kazan; Kazan Khanate
+~ | Astrakhan Khanate | Astrakhan Khanate | Astrakhan Khanate
+~ | Nogai Horde | Nogai Horde | Nogai Horde; Small Horde
+~ | Kalmyk Khanate | Kalmyk Khanate | Kalmyk Khanate
+georgia-kingdom | Kingdom of Georgia | Kingdom of Georgia | Kingdom of Georgia; Georgia@1000..1500
+brandenburg | Brandenburg | Margraviate of Brandenburg | Margraviate of Brandenburg; Electorate of Brandenburg; Brandenburg; House of Ascania
+prussia | Prussia | Kingdom of Prussia | Kingdom of Prussia; Prussia; Brandenburg-Prussia; Duchy of Prussia
+saxony | Saxony | Electorate of Saxony | Electorate of Saxony; Kingdom of Saxony; Saxony
+bavaria | Bavaria | Duchy of Bavaria | Duchy of Bavaria; Kingdom of Bavaria; Bavaria; Bavarians
+~ | Hanover | Kingdom of Hanover | Hanover; Electorate of Hanover
+german-confederation | German Confederation | German Confederation | German Confederation
+german-empire | German Empire | German Empire | German Empire
+weimar | Weimar Republic | Weimar Republic | Weimar Republic
+nazi-germany | Nazi Germany | Nazi Germany | Nazi Germany; Germany@1933..1945
+second-french-empire | Second French Empire | Second French Empire | Second French Empire
+soviet-union | Soviet Union | Soviet Union | USSR; Union of Soviet Socialist Republics; White Russia@1920..1991
+czechoslovakia | Czechoslovakia | Czechoslovakia | Czechoslovakia
+yugoslavia | Yugoslavia | Yugoslavia | Yugoslavia; Socialist Federal Republic of Yugoslavia; Serbia-Montenegro
+east-germany | East Germany | East Germany | German Democratic Republic
+interwar-poland | Second Polish Republic | Second Polish Republic | Second Polish Republic
+
+## Central Asia and the steppe
+scythia | Scythians | Scythians | Scythians; Scythia
+xiongnu | Xiongnu | Xiongnu | Xiongnu; Southern Xiongnu
+xianbei | Xianbei | Xianbei state | Xianbei
+bactria | Greco-Bactrian Kingdom | Greco-Bactrian Kingdom | Greco-Bactrian Kingdom; Bactria
+indo-greeks | Indo-Greek Kingdom | Indo-Greek Kingdom | Indo-Greeks
+kushan | Kushan Empire | Kushan Empire | Kushan Empire; Eastern Kushans; Western Kushans; Kushan Principalities
+indo-scythians | Indo-Scythians | Indo-Scythians | Indo-Scythians; Saka Kingdom
+hephthalites | Hephthalites | Hephthalites | White Huns
+rouran | Rouran Khaganate | Rouran Khaganate | Rouran Khaganate; Ruanruan
+gokturks | First Turkic Khaganate | First Turkic Khaganate | Göktürk Khaganate; Eastern Göktürks; Göktürks; Turks
+western-turks | Western Turkic Khaganate | Western Turkic Khaganate | Western Göktürks; Western Gokturk Khaganate
+~ | Turk Shahis | Turk Shahis | Turk Shahis
+uyghurs | Uyghur Khaganate | Uyghur Khaganate | Uyghur Khaganate; Uyghurs
+~ | Qocho | Qocho | Qocho Kingdom
+~ | Kingdom of Khotan | Kingdom of Khotan | Kingdom of Khotan
+~ | Karluk Yabghu | Karluk Yabghu | Karluks; Qarlugs
+kara-khanids | Kara-Khanid Khanate | Kara-Khanid Khanate | Kara-Khanids; Eastern Kara-Khanids; Western Karakhanid Khanate; Karkhanids
+kara-khitai | Qara Khitai | Qara Khitai | Kara-Khitans; Kara Khitai Khaganate
+yenisei-kyrgyz | Yenisei Kyrgyz Khaganate | Yenisei Kyrgyz Khaganate | Yenisei Kyrgyz
+kimeks | Kimeks and Kipchaks | Kimek–Kipchak confederation | Kimek-Kipchak confederation; Kimek-Kipchak khaganate; Cuman Khanates
+mongol-empire | Mongol Empire | Mongol Empire | Mongol Empire
+chagatai | Chagatai Khanate | Chagatai Khanate | Chagatai Khanate; Moghulistan; Eastern Moghulistan; Western Moghulistan; Eastern Chagatai Khanate
+northern-yuan | Northern Yuan | Northern Yuan | Northern Yuan; Mongol Khanate; Tümed
+~ | Four Oirat | Four Oirat | Four Oirats; Oirat Confederation
+sibir | Khanate of Sibir | Khanate of Sibir | Khanate of Sibir
+kazakh | Kazakh Khanate | Kazakh Khanate | Kazakh Khanate; Quazaq Khanate
+bukhara | Khanate and Emirate of Bukhara | Khanate of Bukhara | Khanate of Bukhara; Emirate of Bukhara; Bokhara Khanate; Shaybanids
+khiva | Khanate of Khiva | Khanate of Khiva | Khanate of Khiva; Khiva Khanate
+kokand | Khanate of Kokand | Khanate of Kokand | Khanate of Kokand
+dzungar | Dzungar Khanate | Dzungar Khanate | Dzungar Khanate
+durrani | Durrani Empire | Durrani Empire | Durrani Empire; Durrani Dynasty
+
+## South Asia
+indus | Indus Valley Civilisation | Indus Valley Civilisation | Indus Valley Civilization; Indus valley civilization
+mahajanapadas | Mahajanapadas | Mahajanapadas | Mahajanapadas; Kosala; Avanti; Kasi; Pancala; Surasena; Kuru; Gandhāra; Janapada of Aśmaka
+magadha | Magadha | Magadha (Mahajanapada) | Magadha; Magadha - Shaishunaga dynasty; Nanda Empire
+maurya | Maurya Empire | Maurya Empire | Mauryan Empire; Maurya Empire
+~ | Shunga Empire | Shunga Empire | Shunga Empire; Kanva Dynasty
+satavahana | Satavahana dynasty | Satavahana dynasty | Satavahana Dynasty; Satavahanihara
+western-satraps | Western Satraps | Western Satraps | Western Satraps
+kalinga | Kalinga | Kalinga (region) | Kalinga
+gupta | Gupta Empire | Gupta Empire | Gupta Empire
+~ | Vakataka dynasty | Vakataka dynasty | Vakataka Kingdom; Vakataka
+pallava | Pallava dynasty | Pallava dynasty | Late Pallava Empire; Pallavas; Pallava state; Pallava
+chalukya | Chalukya dynasty | Chalukya dynasty | Chalukya Dynasty; Chalukyas; Western Chalukya Empire
+rashtrakuta | Rashtrakutas | Rashtrakutas | Rashtrakuta state; Rashtrakuta; Rashtrakuta Dynasty
+pratihara | Gurjara-Pratihara dynasty | Gurjara-Pratihara dynasty | Gurjara Pratihara; Gurjara-Pratihara Dynasty; Pratiharas
+pala | Pala Empire | Pala Empire | Pala Empire; Palas
+~ | Sena dynasty | Sena dynasty | Sena Dynasty; Senas
+chola | Chola Empire | Chola Empire | Chola Empire; Cholas; Chola; Early Cholas
+pandya | Pandya dynasty | Pandya dynasty | Pandya Empire; Pandya Dynasty; Early Pandyas; Pandya state; Pandyas
+~ | Chera dynasty | Chera dynasty | Early Cheras; Cheras
+~ | Hoysala Kingdom | Hoysala Kingdom | Hoysala Kingdom
+~ | Seuna (Yadava) dynasty | Seuna (Yadava) dynasty | Yadava Dynasty
+~ | Kakatiya dynasty | Kakatiya dynasty | Kakatiya Dynasty
+rajputs | Rajput kingdoms | List of Rajput dynasties and states | Rajput kingdoms; Rajput Clans and Small States; Rajputana; Rajastan; Chauhan Dynasty; Chauhans; Rajputs
+~ | Kamarupa | Kamarupa | Kamarupa Kingdom; Kamarupa
+ahom | Ahom kingdom | Ahom kingdom | Assam@1228..1826
+eastern-ganga | Eastern Ganga dynasty | Eastern Ganga dynasty | Eastern Ganga Kingdom; Orissa
+anuradhapura | Anuradhapura Kingdom | Anuradhapura Kingdom | Anurādhapura; Simhala
+~ | Kingdom of Polonnaruwa | Kingdom of Polonnaruwa | Kingdom of Polonnaruwa
+kandy | Kingdom of Kandy | Kingdom of Kandy | Kandy
+delhi | Delhi Sultanate | Delhi Sultanate | Sultanate of Delhi; Khalji Dynasty; Mamluk Dynasty; Tughlaq Dynasty; Sayyid Dynasty; Lodi Dynasty
+bengal-sultanate | Bengal Sultanate | Bengal Sultanate | Sultanate of Bengal; Hussain Shahi Dynasty
+bahmani | Bahmani Sultanate | Bahmani Kingdom | Bahmani Sultanate
+deccan-sultanates | Deccan sultanates | Deccan sultanates | Golconda Sultanate; Golkonda; Bijapur Sultanate; Bijapur; Ahmadnagar Sultanate; Ahmadnagar; Berar Sultanate; Bidar Sultanate; Bidar
+gujarat | Gujarat Sultanate | Gujarat Sultanate | Gujarat
+vijayanagara | Vijayanagara Empire | Vijayanagara Empire | Vijayanagara; Vijayanagara Empire
+mughals | Mughal Empire | Mughal Empire | Mughal Empire
+marathas | Maratha Empire | Maratha Confederacy | Maratha Empire; Maratha Confederacy
+mysore | Kingdom of Mysore | Kingdom of Mysore | Kingdom of Mysore; Mysore; Mysore (Indian princely state)
+hyderabad | Hyderabad | Hyderabad State | Hyderabad State; Nizam's Dominions
+sikh-empire | Sikh Empire | Sikh Empire | Sikh Empire; Sikhs; Sikh Confederacy
+east-india-company | East India Company rule in India | Company rule in India | British East India Company; India@1783..1858; Bengal@1757..1858
+british-india | British India | British Raj | British Raj; India@1859..1947
+
+## East Asia
+shang | Shang dynasty | Shang dynasty | Shang Dynasty
+zhou | Zhou dynasty | Zhou dynasty | Zhou Dynasty; Zhoa; Zhou states; Later Zhou
+warring-states | Chinese Warring States | Warring States period | Jin@-800..-370; Han@-420..-202; Zhao; Wei; Chu; Yan; Qi; Song; Lu; Wey; Yue; Wu@-600..-470; Zheng; Chen; Zhu; Xu; Teng
+qin | Qin | Qin (state) | Qin
+han-dynasty | Han dynasty | Han dynasty | Han Dynasty; Han Empire; Han
+~ | Nanyue | Nanyue | Nanyue; Nan-Yue
+three-kingdoms | Three Kingdoms of China | Three Kingdoms | Cao Wei; Eastern Wu; Shu Han; Cao Cao
+jin-dynasty | Jin dynasty (266–420) | Jin dynasty (266–420) | Western Jin; Jin Empire; Jin@265..420
+sixteen-kingdoms | Sixteen Kingdoms | Sixteen Kingdoms | Sixteen Kingdoms; Former Qin; Later Zhao; Former Zhao; Han Zhao; Former Liang; Former Yan; Later Yan; Later Qin; Western Qin; Northern Liang; Cheng Han; Later Liang; Northern Yan
+northern-wei | Northern Wei | Northern Wei | Northern Wei; Toba Wei; Eastern Wei; Western Wei; Northern Qi; Northern Zhou
+southern-dynasties | Southern dynasties of China | Northern and Southern dynasties | Liu Song Dynasty; Southern Qi; Liang Dynasty; Chen Dynasty
+sui | Sui dynasty | Sui dynasty | Sui Dynasty@581..617
+tang | Tang dynasty | Tang dynasty | Tang Dynasty; Sui Empire; Sui Dynasty@618..907
+tibetan-empire | Tibetan Empire | Tibetan Empire | Tibetan Empire; Tufan Empire
+~ | Tuyuhun | Tuyuhun | Tuyuhun
+nanzhao | Nanzhao | Nanzhao | Nanzhao; Nan Chao@700..937; Nan-Zhao
+dali | Dali Kingdom | Dali Kingdom | Kingdom of Dali; Nan Chao
+ten-kingdoms | Five Dynasties and Ten Kingdoms | Five Dynasties and Ten Kingdoms period | Later Liang Dynasty; Tang Empire; Former Jin; Later Han; Southern Han; Southern Wu; Southern Tang; Former Shu; Later Shu; Wuyue; Min; Southern Chu; Jingnan
+liao | Liao dynasty | Liao dynasty | Liao Dynasty; Khitans
+song | Song dynasty | Song dynasty | Northern Song; Southern Song
+western-xia | Western Xia | Western Xia | Western Xia; Xixia; Xia
+jurchen-jin | Jurchen Jin dynasty | Jin dynasty (1115–1234) | Liao@1115..1300
+yuan | Yuan dynasty | Yuan dynasty | Yuan Dynasty; Great Khanate@1271..1367
+ming | Ming dynasty | Ming dynasty | Ming Dynasty; Southern Ming; Great Khanate@1368..1500
+qing | Qing dynasty | Qing dynasty | Qing Dynasty; Manchu Empire; Qing Empire; Later Jin Dynasty
+taiping | Taiping Heavenly Kingdom | Taiping Heavenly Kingdom | Taiping Heavenly Kingdom
+republic-of-china | Republic of China on the mainland | Republic of China (1912–1949) | Chinese Warlords; Chinese warlords; China@1912..1949; Kuomintang; Republic of China@1912..1949
+tibet | Tibet | History of Tibet | Tibet
+manchukuo | Manchuria and Manchukuo | Manchukuo | Manchuria
+gojoseon | Gojoseon | Gojoseon | Gojoseon
+goguryeo | Goguryeo | Goguryeo | Goguryeo; Koguryo
+baekje | Baekje | Baekje | Baekje; Paekche
+silla | Silla | Silla | Silla; Unified Silla
+balhae | Balhae | Balhae | Balhae
+goryeo | Goryeo | Goryeo | Goryeo; Korea@918..1392
+joseon | Joseon | Joseon | Joseon; Korean Empire; Great Khanate@1392..1500[124.3,30,132,43]
+ancient-japan | Ancient Japan | Yamato period | Asuka Japan; Yamato; Nara Japan; Heian Japan
+kamakura | Kamakura shogunate | Kamakura shogunate | Kamakura Shogunate
+ashikaga | Ashikaga shogunate and the Warring States | Ashikaga shogunate | Ashikaga Shogunate; Warring States Japan
+tokugawa | Tokugawa shogunate | Tokugawa shogunate | Tokugawa Shogunate
+empire-of-japan | Empire of Japan | Empire of Japan | Empire of Japan
+ryukyu | Ryukyu Kingdom | Ryukyu Kingdom | Ryukyu Kingdom
+
+## South-East Asia
+funan | Funan | Kingdom of Funan | Funan
+chenla | Chenla | Chenla | Chenla; Chen-La; Land Chenla; Water Chenla
+champa | Champa | Champa | Chámpa; Champa
+dvaravati | Dvaravati | Dvaravati | Dvaravati; Mon States[98.6,10,106,20]; Mon state[98.6,10,106,20]
+khmer-empire | Khmer Empire | Khmer Empire | Khmer Empire@800..1450
+cambodia-post-angkor | Cambodia after Angkor | Post-Angkor period | Khmer Empire; Cambodia@1450..1863
+srivijaya | Srivijaya | Srivijaya | Srivijaya; Srivijaya Empire
+mataram-hindu | Mataram Kingdom | Mataram kingdom | Mataram; Mataram Kingdom
+kediri | Kediri Kingdom | Kediri Kingdom | Kediri; Kediri Kingdom; East Java; Singhasari; Kingdom of Janggala
+majapahit | Majapahit | Majapahit | Majapahit
+~ | Sunda Kingdom | Sunda Kingdom | Sunda Kingdom; Tarumanagara
+mataram-sultanate | Mataram Sultanate | Mataram Sultanate | Mataram Sultanate
+~ | Demak Sultanate | Demak Sultanate | Demak Sultanate
+aceh | Aceh Sultanate | Aceh Sultanate | Sultanate of Aceh@1500..1904; Aceh@1490..1904
+malacca | Malacca Sultanate | Malacca Sultanate | Sultanate of Malacca@1400..1511; Malacca@1400..1511
+~ | Johor Sultanate | Johor Sultanate | Sultanate of Johor
+brunei-empire | Bruneian Sultanate | Bruneian Sultanate (1368–1888) | Sultanate of Brunei@1360..1888
+~ | Sultanate of Sulu | Sultanate of Sulu | Sultanate of Sulu
+~ | Sultanate of Maguindanao | Sultanate of Maguindanao | Sultanate of Maguindanao
+dutch-east-indies | Dutch East Indies | Dutch East Indies | Dutch East Indies; Qajar Dynasty@1895..1895
+pyu | Pyu city-states | Pyu city-states | Pyu City-States; Pyu state
+pagan | Pagan Kingdom | Pagan kingdom | Pagan Kingdom; Kingdom of Pagan; Bagan; Pagan
+ava | Kingdom of Ava | Kingdom of Ava | Ava Kingdom; Ava
+hanthawaddy | Hanthawaddy Kingdom | Hanthawaddy kingdom | Hanthawaddy Kingdom
+~ | Kingdom of Mrauk U | Mrauk-U Kingdom | Kingdom of Mrauk U; Arakan@1430..1785
+toungoo | Toungoo Empire | First Toungoo Empire | Burmese kingdoms; Pegu@1547..1599; First Toungoo Empire
+konbaung | Konbaung dynasty | Konbaung dynasty | Konbaung Dynasty; Burma@1752..1885
+sukhothai | Sukhothai Kingdom | Sukhothai Kingdom | Sukhothai Kingdom; Sukhothai; Kingdom of Sukhotai
+lan-na | Lan Na | Lan Na | Lan Na Kingdom; Lan Na; Chiangmai
+ayutthaya | Ayutthaya Kingdom | Ayutthaya Kingdom | Ayutthaya Kingdom; Ayutthaya
+siam | Siam | Rattanakosin Kingdom (1782–1932) | Rattanakosin Kingdom; Thonburi Kingdom; Siam
+lan-xang | Lan Xang | Lan Xang | Lan Xang; Vientiane; Kingdom of Luang Phrabang; Kingdom of Champasak
+dai-viet | Đại Việt | Đại Việt | Đại Việt; Ngô Dynasty; Lê Dynasty; Trịnh lords; Nguyễn lords; Tây Sơn dynasty
+nguyen | Nguyễn dynasty | Nguyễn dynasty | Nguyễn dynasty; Annam
+french-indochina | French Indochina | French Indochina | French Indochina; French Indo-China
+south-vietnam | South Vietnam | South Vietnam | Republic of Vietnam
+north-vietnam | North Vietnam | North Vietnam | Democratic Republic of Vietnam
+
+## Africa
+kerma | Kerma | Kerma culture | Kerma
+kush | Kingdom of Kush | Kingdom of Kush | Kingdom of Kush; Kush; Meroe
+aksum | Kingdom of Aksum | Kingdom of Aksum | Axum; Kingdom of Axum
+nubia-makuria | Makuria | Makuria | Makuria; Makkura; Makuria Kingdom; Nobatia
+~ | Alodia | Alodia | Alodia; Alwa
+zagwe | Zagwe dynasty | Zagwe dynasty | Zagwe dynasty
+ethiopian-empire | Ethiopian Empire | Ethiopian Empire | Ethiopian Empire; Ethiopia@1270..1974
+adal | Adal Sultanate | Adal Sultanate | Adal Sultanate; Adal; Sultanate of Harar
+~ | Sultanate of Ifat | Sultanate of Ifat | Ifat; Ifat Sultanate
+funj | Funj Sultanate | Funj Sultanate | Funj Sultanate; Funj
+darfur | Sultanate of Darfur | Sultanate of Darfur | Sultanate of Darfur; Darfur
+swahili | Swahili city-states | Swahili coast | Islamic city-states
+zanzibar | Sultanate of Zanzibar | Sultanate of Zanzibar | Sultanate of Zanzibar; Zanzibar; Sultinate of Zanzibar; People's Republic of Zanzibar
+great-zimbabwe | Great Zimbabwe | Kingdom of Zimbabwe | Great Zimbabwe
+mutapa | Mutapa Empire | Mutapa Empire | Mwenemutapa
+~ | Rozvi Empire | Rozvi Empire | Rozwi
+merina | Merina Kingdom | Merina Kingdom | Merina Kingdom; Imerina
+kongo | Kingdom of Kongo | Kingdom of Kongo | Kingdom of Kongo
+luba | Luba Empire | Kingdom of Luba | Luba
+lunda | Lunda Empire | Lunda Empire | Lunda; Kingdom of Lunda
+buganda | Buganda | Buganda | Buganda
+~ | Bunyoro | Bunyoro | Bunyoro
+~ | Lozi Kingdom | Barotseland | Lozi; Barotse
+zulu | Zulu Kingdom | Zulu Kingdom | Zulu; Zululand
+boer-republics | Boer republics | Boer republics | South African Republic; Transvaal; Free Orange State; Orange Free State; Natalia Republic
+cape-colony | Cape Colony | Cape Colony | Cape Colony; Dutch Cape Colony
+numidia | Numidia | Numidia | Kingdom of Numidia; Numidia; Kingdom of Syphax; Kingdom of Gala
+mauretania | Mauretania | Mauretania | Mauretania
+idrisids | Idrisid dynasty | Idrisid dynasty | Idrisids; Idrisid Caliphate
+~ | Rustamid dynasty | Rustamid dynasty | Rustamid dynasty
+aghlabids | Aghlabids | Aghlabids | Aghlabid Dynasty; Aghlabid Emirate
+~ | Tulunids | Tulunids | Tulunids
+almoravids | Almoravid dynasty | Almoravid dynasty | Almoravid Dynasty
+almohads | Almohad Caliphate | Almohad Caliphate | Almohad Caliphate
+hafsids | Hafsid dynasty | Hafsid dynasty | Hafsid Dynasty; Hafsid Caliphate
+~ | Zayyanid dynasty | Zayyanid dynasty | Zayyanid dynasty; Zayyanid Caliphate
+marinids | Marinid Sultanate | Marinid Sultanate | Marinid Sultanate; Wattasid dynasty
+saadi | Saadi Sultanate | Saadi Sultanate | Saadi Sultanate@1500..1660
+algiers | Regency of Algiers | Regency of Algiers | Regency of Algiers; Algiers
+tunis | Beylik of Tunis | Beylik of Tunis | Beylik of Tunis
+ghana-empire | Ghana Empire | Ghana Empire | Ghana Empire; Empire of Ghana
+mali-empire | Mali Empire | Mali Empire | Mali Empire; Mali@1230..1670
+songhai | Songhai Empire | Songhai Empire | Songhai Empire; Songhai
+kanem | Kanem–Bornu Empire | Kanem–Bornu Empire | Kanem; Kanem-Bornu; Bornu Empire; Empire of Kanem
+hausa | Hausa Kingdoms | Hausa Kingdoms | Hausa States
+sokoto | Sokoto Caliphate | Sokoto Caliphate | Sokoto Caliphate
+mossi | Mossi Kingdoms | Mossi Kingdoms | Mossi States
+segu | Bamana Empire | Bamana Empire | Segu; Bamana Empire; Kaarta
+~ | Massina Empire | Massina Empire | Massina Empire
+toucouleur | Toucouleur Empire | Toucouleur Empire | Tukular Caliphate
+wassoulou | Wassoulou Empire | Wassoulou Empire | First Samori Empire; Wassoulou Empire
+ashanti | Asante Empire | Asante Empire | Ashanti Empire; Asante
+dahomey | Kingdom of Dahomey | Dahomey | Dahomey
+oyo | Oyo Empire | Oyo Empire | Oyo; Oyo Empire
+benin-kingdom | Kingdom of Benin | Kingdom of Benin | Benin@1180..1900
+wadai | Wadai Sultanate | Wadai Sultanate | Wadai Empire; Wadai
+congo-free-state | Congo Free State and Belgian Congo | Belgian Congo | Belgian Congo; Zaire (Belgium)
+french-west-africa | French West Africa | French West Africa | French West Africa
+french-equatorial-africa | French Equatorial Africa | French Equatorial Africa | French Equatorial Africa
+german-east-africa | German East Africa | German East Africa | German E. Africa (Tanganyika)
+rhodesia | Rhodesia | Rhodesia | Rhodesia@1965..1979; Zimbabwe Rhodesia
+anglo-egyptian-sudan | Anglo-Egyptian Sudan | Anglo-Egyptian Sudan | Anglo-Egyptian Sudan; Sudan@1899..1955
+
+## The Americas and the Pacific
+norte-chico | Caral–Supe civilization | Caral–Supe civilization | Norte Chico
+chavin | Chavín culture | Chavín culture | Chavin
+moche | Moche culture | Moche culture | Moche
+nazca | Nazca culture | Nazca culture | Nazca
+tiwanaku | Tiwanaku | Tiwanaku Empire | Tiahuanaco Empire
+wari | Wari Empire | Wari Empire | Huari Empire
+chimu | Chimor | Chimor | Chimú Empire; Chimu Empire; Chimor; Chimú
+inca | Inca Empire | Inca Empire | Inca Empire
+olmec | Olmecs | Olmecs | Olmec; Olmec Civilization
+zapotec | Zapotec civilization | Zapotec civilization | Zapotec Civilization; Zapotec Empire; Monte Albán; Zapotec
+teotihuacan | Teotihuacan | Teotihuacan | Teotihuacan
+maya | Maya city-states | Maya civilization | Mayan City-States; Later Mayan City-States; Maya chiefdoms and states; Maya city-states; Mayas; Itza Mayans
+toltec | Toltec Empire | Toltec Empire | Toltec Empire; Toltec
+~ | Mixtec states | Mixtecs | Mixtec Empire
+tarascan | Tarascan (Purépecha) Empire | Purépecha Empire | Michoacán
+aztec | Aztec Empire | Aztec Empire | Aztec Triple Alliance; Aztec Empire
+haudenosaunee | Iroquois Confederacy | Iroquois | Haudenosaunee; Iroquois
+new-spain | New Spain | Viceroyalty of New Spain | Viceroyalty of New Spain@1521..1821
+peru-viceroyalty | Viceroyalty of Peru | Viceroyalty of Peru | Viceroyalty of Peru@1542..1824
+new-granada | Viceroyalty of New Granada | Viceroyalty of New Granada | Viceroyalty of New Granada@1717..1820
+rio-de-la-plata | Viceroyalty of the Río de la Plata | Viceroyalty of the Río de la Plata | Viceroyalty of the Río de la Plata
+colonial-brazil | Colonial Brazil | Colonial Brazil | Viceroyalty of Brazil; Portuguese Brazil
+new-france | New France | New France | New France; Luisiana; Louisiana
+thirteen-colonies | Thirteen Colonies | Thirteen Colonies | British American colonies; English Colonial Empire; Virginia; Massachusetts Bay
+ruperts-land | Rupert's Land | Rupert's Land | Rupert's Land
+empire-of-brazil | Empire of Brazil | Empire of Brazil | Empire of Brazil
+gran-colombia | Gran Colombia | Gran Colombia | Viceroyalty of New Granada@1821..1822
+central-america | Federal Republic of Central America | Federal Republic of Central America | United Provinces of Central America
+peru-bolivia | Peru–Bolivian Confederation | Peru–Bolivian Confederation | Peru-Bolivian Confederation
+texas | Republic of Texas | Republic of Texas | Republic of Texas
+confederacy | Confederate States of America | Confederate States of America | Confederate States of America
+~ | First Mexican Empire | First Mexican Empire | First Mexican Empire
+second-mexican-empire | Second Mexican Empire | Second Mexican Empire | Second Mexican Empire
+tonga-empire | Tuʻi Tonga Empire | Tuʻi Tonga Empire | Tuʻi Tonga Empire
+hawaii | Hawaiian Kingdom | Hawaiian Kingdom | Kingdom of Hawaï'i; Kingdom of Hawaii
+
+## No page of their own: a click shows the article
+~ | Neo-Hittite states | Syro-Hittite states | Neo-Hittite states
+~ | Minaeans | Ma'in | Minaeans; Maan
+~ | Qataban | Qataban | Qataban
+~ | House of Suren | House of Suren | Suren Kingdom
+~ | Kidarites | Kidarites | Kidarites
+~ | Kushano-Sasanian Kingdom | Kushano-Sasanian Kingdom | Indo-Sasanian Empire
+~ | Indo-Parthian Kingdom | Indo-Parthian Kingdom | Indo-Parthians
+~ | Zhangzhung | Zhangzhung | Zhangzhung Kingdom
+~ | Protectorate of the Western Regions | Protectorate of the Western Regions | Protectorate of the Western Regions
+~ | Maitraka dynasty | Maitraka dynasty | Maitraka Dynasty; Vallabhi
+~ | Kanauj | Kannauj | Kanauj
+~ | Chaulukya dynasty | Chaulukya dynasty | Chaulukya Dynasty
+~ | Habbari dynasty | Habbari dynasty | Sind-Habbari Dynasty
+~ | Samma dynasty | Samma dynasty | Sind-Samma Dynasty
+~ | Kashmir Sultanate | Kashmir Sultanate | Kashmiri Sultanate
+~ | Karkota dynasty | Karkota dynasty | Karkota Dynasty
+~ | Lohara dynasty | Lohara dynasty | Lohara Dynasty
+~ | Paramara dynasty | Paramara dynasty | Paramara Dynasty
+~ | Maukhari dynasty | Maukhari dynasty | Maukhari Dynasty
+~ | Kadamba dynasty | Kadamba dynasty | Kadamba Empire
+~ | Kalabhra dynasty | Kalabhra dynasty | Kalabhra Dynasty
+~ | Gahadavala dynasty | Gahadavala dynasty | Gahadavala Dynasty
+~ | Chandelas of Jejakabhukti | Chandelas of Jejakabhukti | Chandela Kingdom
+~ | Hindu Shahis | Hindu Shahis | Hindu Shahis
+~ | Talpur dynasty | Talpur dynasty | Talpur Dynasty
+~ | Gorkha Kingdom | Gorkha Kingdom | Gorkha Kingdom
+~ | Hariphunchai | Hariphunchai | Haripuñjaya; Harapunchai
+~ | Lavo Kingdom | Lavo Kingdom | Lavo Kingdom; Lavo
+~ | Shan States | Shan States | Shan States; Shan states
+~ | Palembang Sultanate | Palembang Sultanate | Sultanate of Palembang
+~ | Banten Sultanate | Banten Sultanate | Sultanate of Banten
+~ | Ziyadid dynasty | Ziyadid dynasty | Ziyadid dynasty
+~ | Mahdids | Mahdids | Mahdids
+~ | Najahid dynasty | Najahid dynasty | Najahid Dynasty
+~ | Hammadid dynasty | Hammadid dynasty | Hammadid Dynasty
+~ | Takrur | Takrur | Takrur; Tekrur
+~ | Cyrenaica | Cyrenaica | Cyrenaica
+~ | Sultanate of Aussa | Sultanate of Aussa | Awsa
+~ | Karamanli dynasty | Karamanli dynasty | Karamanli Dynasty
+~ | Shirvanshah | Shirvanshahs | Shirvan
+~ | Germiyanids | Germiyanids | Germiyanids
+~ | Kurt dynasty | Kurt dynasty | Kartids
+~ | Sarbadars | Sarbadars | Sarbadars
+~ | Media Atropatene | Atropatene | Atropatene
+~ | Caucasian Albania | Caucasian Albania | Caucasian Albania
+~ | Wusun | Wusun | Wusun
+~ | Yueban | Yueban | Yueban
+~ | Türgesh | Türgesh | Türgesh
+~ | Ganzhou Uyghur Kingdom | Ganzhou Uyghur Kingdom | Ganzhou Kingdom
+~ | Khoshut Khanate | Khoshut Khanate | Khoshut Khanate
+~ | Minyue | Minyue | Minyue; Min-Yue
+~ | Dál Riata | Dál Riata | Dál Riata
+~ | Far Eastern Republic | Far Eastern Republic | Far Eastern SSR
+~ | Kingdom of Hejaz | Kingdom of Hejaz | Hejaz@1916..1932; Kingdom of Hejaz
+~ | Dutch Brazil | Dutch Brazil | Dutch Brazil
+~ | New South Wales (colony) | Colony of New South Wales | New South Wales; New South Wales (UK)
+~ | Oghuz Yabgu State | Oghuz Yabgu State | Oghuz Turks
+~ | Bactria–Margiana Archaeological Complex | Bactria–Margiana Archaeological Complex | Oxus
+~ | Canaan | Canaan | Canaan
+
+## More names that open their article
+~ | Restored Toungoo dynasty | Restored Toungoo dynasty | Pegu@1600..1648; Ava@1600..1748
+~ | Thaton Kingdom | Thaton Kingdom | Mon States; Mon state
+~ | Rhodesia (region) | Rhodesia (region) | Rhodesia@1914..1964
+~ | Southern Rhodesia | Southern Rhodesia | Southern Rhodesia
+~ | Kingdom of Iberia | Kingdom of Iberia | Caucasian Iberia
+~ | Duchy of Sandomierz | Duchy of Sandomierz | Duchy of Sandomierz
+~ | Principality of Minsk | Principality of Minsk | Principality of Minsk
+~ | Tahirid Sultanate | Tahirid Sultanate | Tahirid Sultanate
+~ | Lazica | Lazica | Lazica
+~ | Chandra dynasty | Chandra dynasty | Chandra Dynasty
+~ | County of Foix | County of Foix | County of Foix
+~ | Principality of Pereyaslavl | Principality of Pereyaslavl | Principality of Pereyaslavl
+~ | Pinya kingdom | Pinya kingdom | Kingdom of Pinya
+~ | Jaunpur Sultanate | Jaunpur Sultanate | Jaunpur Sultanate
+~ | County of Flanders | County of Flanders | County of Flanders
+~ | Judicate of Arborea | Judicate of Arborea | Giudicato of Arborea
+~ | Duchy of Benevento | Duchy of Benevento | Duchy of Benevento
+~ | Osroene | Osroene | Kingdom of Osroene
+~ | Kedah Sultanate | Kedah Sultanate | Sultanate of Kedah
+~ | Gutian rule in Mesopotamia | Gutian rule in Mesopotamia | Gutian Dynasty
+~ | Sultanate of Banjar | Sultanate of Banjar | Sultanate of Banjar
+~ | Kong Empire | Kong Empire | Kong Empire
+~ | Carnatic Sultanate | Carnatic Sultanate | Carnatic Sultanate
+~ | Rus' Khaganate | Rus' Khaganate | Rus' Khaganate
+~ | Uyunid Emirate | Uyunid Emirate | Uyunid Emirate
+~ | Classic Veracruz culture | Classic Veracruz culture | Classic Veracruz Culture
+~ | Barghawata | Barghawata | Barghawata
+~ | Aydinids | Aydinids | Beylik of Aydin
+~ | Galuh Kingdom | Galuh Kingdom | Galuh Kingdom
+~ | Taifa of Badajoz | Taifa of Badajoz | Taifa of Badajoz
+~ | Western Ganga dynasty | Western Ganga dynasty | Western Gangas
+~ | Taifa of Murcia | Taifa of Murcia | Taifa of Murcia
+~ | Nawab of Awadh | Nawab of Awadh | Nawab of Awadh
+~ | Tippu Tip's state | Tippu Tip's state | Sultanate of Utetera
+~ | Kingdom of Sophene | Kingdom of Sophene | Kingdom of Sophene
+~ | Taifa of Dénia | Taifa of Dénia | Taifa of Dénia
+~ | Byeonhan confederacy | Byeonhan confederacy | Byeonhan
+~ | Kazembe | Kazembe | Kazembe
+~ | Duchy of Gascony | Duchy of Gascony | Duchy of Gascony
+~ | Utpala dynasty | Utpala dynasty | Utpala Dynasty
+~ | Danishmendids | Danishmendids | Danishmendids
+~ | Kingdom of Bithynia | Kingdom of Bithynia | Kingdom of Bithynia
+~ | Âu Lạc | Âu Lạc | Âu Lạc
+~ | Candar dynasty | Candar dynasty | Beylik of Isfendiyar; Beylik of Sinop
+~ | Taifa of Toledo | Taifa of Toledo | Taifa of Toledo
+~ | Early Lý dynasty | Early Lý dynasty | Early Lý Dynasty
+~ | County of Champagne | County of Champagne | County of Champagne
+~ | Gepids | Gepids | Kingdom of the Gepids
+~ | Raj of Sarawak | Raj of Sarawak | Kingdom of Sarawak
+~ | Panthay Rebellion | Panthay Rebellion | Panthay Rebellion
+~ | Jaffna kingdom | Jaffna kingdom | Jaffna kingdom
+~ | Blambangan Kingdom | Blambangan Kingdom | Blambangan Kingdom
+~ | Jambi Sultanate | Jambi Sultanate | Sultanate of Jambi
+~ | Sosso Empire | Sosso Empire | Sosso Empire
+~ | Duchy of Thuringia | Duchy of Thuringia | Duchy of Thuringia
+~ | County of Nevers | County of Nevers | County of Nevers
+~ | Ankole | Ankole | Nkore
+~ | Muslim Sicily | Muslim Sicily | Emirate of Sicily
+~ | Taifa of Valencia | Taifa of Valencia | Taifa of Valencia
+~ | Sultanate of Cirebon | Sultanate of Cirebon | Sultanate of Cirebon
+~ | County of Anjou | County of Anjou | County of Anjou
+~ | Adiabene | Adiabene | Kingdom of Adiabene
+~ | Beylik of Dulkadir | Beylik of Dulkadir | Beylik of Dulkadir
+~ | History of Auvergne | History of Auvergne | County of Auvergne
+~ | Kingdom of Vaspurakan | Kingdom of Vaspurakan | Kingdom of Vaspurakan
+~ | Carantania | Carantania | Carantania
+~ | Sagaing kingdom | Sagaing kingdom | Sagaing Kingdom
+~ | Principality of Salerno | Principality of Salerno | Principality of Salerno
+~ | Kingdom of Galicia | Kingdom of Galicia | Kingdom of Galicia
+~ | Electorate of Trier | Electorate of Trier | Electorate of Trier
+~ | County of Urgell | County of Urgell | County of Urgell
+~ | Principality of Peremyshl | Principality of Peremyshl | Principality of Peremyshl
+~ | Kingdom of the Iberians | Kingdom of the Iberians | Kingdom of the Iberians
+~ | Khadga dynasty | Khadga dynasty | Khadga Dynasty
+~ | County of Ribagorza | County of Ribagorza | County of Ribagorza
+~ | Oudh State | Oudh State | Oudh
+~ | Duchy of Lorraine | Duchy of Lorraine | Duchy of Lorraine
+~ | Principality of Mingrelia | Principality of Mingrelia | Principality of Mingrelia
+~ | County of Périgord | County of Périgord | County of Périgord
+~ | Vermandois | Vermandois | County of Vermandois
+~ | Duchy of Swabia | Duchy of Swabia | Duchy of Swabia
+~ | County of Armagnac | County of Armagnac | County of Armagnac
+~ | Myinsaing Kingdom | Myinsaing Kingdom | Myinsaing Kingdom
+~ | Riau-Lingga Sultanate | Riau-Lingga Sultanate | Riau-Lingga Sultanate
+~ | Principality of Kiev | Principality of Kiev | Principality of Kyiv
+~ | Kingdom of Kakheti | Kingdom of Kakheti | Kingdom of Kakheti
+~ | Taifa of Zaragoza | Taifa of Zaragoza | Taifa of Zaragoza
+~ | Kingdom of East Anglia | Kingdom of East Anglia | Kingdom of East Anglia
+~ | Kingdom of Imereti | Kingdom of Imereti | Kingdom of Imereti
+~ | Principality of Turov | Principality of Turov | Principality of Turov and Pinsk; Principality of Turov
+~ | Judicate of Cagliari | Judicate of Cagliari | Giudicato of Cagliari
+~ | Taifa of Seville | Taifa of Seville | Taifa of Seville
+~ | Principality of Abkhazia | Principality of Abkhazia | Principality of Abkhazia
+~ | Judicate of Logudoro | Judicate of Logudoro | Giudicato of Logudoro
+~ | Principality of Drutsk | Principality of Drutsk | Principality of Drutsk
+~ | People's Republic of Kampuchea | People's Republic of Kampuchea | People's Republic of Kampuchea
+~ | Majeerteen Sultanate | Majeerteen Sultanate | Majeerteen Sultanate
+~ | Principality of Achaea | Principality of Achaea | Principality of Achaea
+~ | Zirid dynasty | Zirid dynasty | Zirid dynasty
+~ | Beylik of Teke | Beylik of Teke | Beylik of Teke
+~ | Kingdom of Powys | Kingdom of Powys | Kingdom of Powys
+~ | Riograndense Republic | Riograndense Republic | Riograndense Republic
+~ | Principality of Vitebsk | Principality of Vitebsk | Principality of Vitebsk
+~ | Principality of Terebovlia | Principality of Terebovlia | Principality of Terebovlia
+~ | Bima Sultanate | Bima Sultanate | Sultanate of Bima
+~ | Principality of Antioch | Principality of Antioch | Principality of Antioch
+~ | Counts of Berga | Counts of Berga | County of Berga
+~ | Dendi (province) | Dendi (province) | Dendi Kingdom
+~ | Sultan of Terengganu | Sultan of Terengganu | Sultanate of Terengganu
+~ | Principality of Jersika | Principality of Jersika | Principality of Jersika
+~ | Sixteenth Dynasty of Egypt | Sixteenth Dynasty of Egypt | Sixteenth Dynasty of Egypt
+~ | County of Edessa | County of Edessa | County of Edessa
+~ | Patani Kingdom | Patani Kingdom | Patani Kingdom
+~ | Touraine | Touraine | County of Touraine
+~ | Rabih az-Zubayr | Rabih az-Zubayr | Rabih az-Zubayr
+~ | Samudera Pasai Sultanate | Samudera Pasai Sultanate | Samudera Pasai Sultanate
+~ | Duchy of Opole | Duchy of Opole | Duchy of Opole
+~ | Qasim Khanate | Qasim Khanate | Qasim Khanate
+~ | Duklja | Duklja | Kingdom of Duklja
+~ | Thanjavur Nayak kingdom | Thanjavur Nayak kingdom | Nayaks of Thanjavur
+~ | Emirate of Nekor | Emirate of Nekor | Emirate of Nekor
+~ | Taifa of Almería | Taifa of Almería | Taifa of Almería
+~ | Sultanate of Hobyo | Sultanate of Hobyo | Sultanate of Hobyo
+~ | Maine (province) | Maine (province) | County of Maine
+~ | Brycheiniog | Brycheiniog | Kingdom of Brycheiniog
+~ | Taifa of Granada | Taifa of Granada | Taifa of Granada
+~ | Thanjavur Maratha kingdom | Thanjavur Maratha kingdom | Thanjavur Maratha Kingdom
+~ | Achaean League | Achaean League | Achaean League
+~ | Ziyarid dynasty | Ziyarid dynasty | Ziyarid dynasty
+~ | Principality of Iberia | Principality of Iberia | Principality of Iberia
+~ | Hamidids | Hamidids | Beylik of Hamid
+~ | Principality of Guria | Principality of Guria | Principality of Guria
+~ | Duchy of Courland and Semigallia | Duchy of Courland and Semigallia | Duchy of Courland
+~ | Samtskhe-Saatabago | Samtskhe-Saatabago | Samtskhe-Saatabago
+~ | Judicate of Gallura | Judicate of Gallura | Giudicato of Gallura
+~ | Injuids | Injuids | Injuids
+~ | Sarukhanids | Sarukhanids | Beylik of Saruhan
+~ | Illyrian kingdom | Illyrian kingdom | Illyrian Kingdom
+~ | Sultan of Selangor | Sultan of Selangor | Sultanate of Selangor
+~ | Travancore | Travancore | Travancore
+~ | Pahang Sultanate | Pahang Sultanate | Pahang Sultanate
+~ | Kingdom of Morgannwg | Kingdom of Morgannwg | Kingdom of Morgannwg
+~ | Seisyllwg | Seisyllwg | Kingdom of Seisyllwg
+~ | Tamna | Tamna | Tamna
+~ | Dumnonia | Dumnonia | Dumnonia
+~ | Kingdom of Sussex | Kingdom of Sussex | Kingdom of Sussex
+~ | Kingdom of the Isles | Kingdom of the Isles | Kingdom of the Isles; Kingdom of Mann
+~ | Kingdom of Kartli | Kingdom of Kartli | Kingdom of Kartli
+~ | Commagene | Commagene | Kingdom of Commagene
+~ | Grand Duchy of Hesse | Grand Duchy of Hesse | Grand Duchy of Hesse
+~ | County of Poitou | County of Poitou | County of Poitou
+~ | County of Tripoli | County of Tripoli | County of Tripoli
+~ | Later Paekche | Later Paekche | Hubaekje
+~ | Realm of Stefan Dragutin | Realm of Stefan Dragutin | Kingdom of Syrmia
+~ | Sultanate of Sambas | Sultanate of Sambas | Sultanate of Sambas
+~ | Caucasian Imamate | Caucasian Imamate | Caucasian Imamate
+~ | County of Burgundy | County of Burgundy | Free County of Burgundy
+~ | Zachlumia | Zachlumia | Chelmia
+~ | Grand Duchy of Baden | Grand Duchy of Baden | Grand Duchy of Baden
+~ | Kingdom of Kent | Kingdom of Kent | Kingdom of Kent; Kent
+~ | Prome kingdom | Prome kingdom | Prome Kingdom
+~ | Duchy of Mecklenburg | Duchy of Mecklenburg | Duchy of Mecklenburg
+~ | Deira | Deira | Kingdom of Deira
+~ | Duchy of Nassau | Duchy of Nassau | Duchy of Nassau
+~ | Aetolian League | Aetolian League | Aetolian League
+~ | Grand Duchy of Berg | Grand Duchy of Berg | Grand Duchy of Berg
+~ | Kingdom of Kakheti-Hereti | Kingdom of Kakheti-Hereti | Kakheti-Hereti
+~ | Electorate of Hesse | Electorate of Hesse | Electorate of Hesse
+~ | Kingdom of Majorca | Kingdom of Majorca | Kingdom of Majorca
+~ | Sultanate of Damagaram | Sultanate of Damagaram | Sultanate of Damagaram
+~ | Taifa of Carmona | Taifa of Carmona | Taifa of Carmona
+~ | Taifa of Albarracín | Taifa of Albarracín | Taifa of Albarracín
+~ | Duchy of Athens | Duchy of Athens | Duchy of Athens
+~ | Taifa of Córdoba | Taifa of Córdoba | Taifa of Córdoba
+~ | County of Artois | County of Artois | County of Artois
+~ | Western Chalukya Empire | Western Chalukya Empire | Western Chalukyas
+~ | Ba'athist Syria | Ba'athist Syria | Ba'athist Syria
+~ | Duchy of Warsaw | Duchy of Warsaw | Duchy of Warsaw
+~ | Duchy of Spoleto | Duchy of Spoleto | Duchy of Spoleto
+~ | Kingdom of Gwent | Kingdom of Gwent | Kingdom of Gwent
+~ | Emirate of Crete | Emirate of Crete | Emirate of Crete
+~ | Negeri Sembilan | Negeri Sembilan | Negeri Sembilan
+~ | Despotate of Dobruja | Despotate of Dobruja | Despotate of Dobruja
+~ | Principality of Nitra | Principality of Nitra | Principality of Nitra
+~ | Helvetic Republic | Helvetic Republic | Helvetic Republic
+~ | Republic of Baja California | Republic of Baja California | Republic of Baja California
+~ | Rheged | Rheged | Kingdom of Rheged
+~ | Menteshe | Menteshe | Beylik of Menteshe
+~ | Togoland | Togoland | Togoland
+~ | Kingdom of Ndongo | Kingdom of Ndongo | Ndongo
+~ | County of Pallars | County of Pallars | County of Pallars
+~ | Bernicia | Bernicia | Kingdom of Bernicia
+~ | Karasids | Karasids | Beylik of Karasi
+~ | Taifa of Tortosa | Taifa of Tortosa | Taifa of Tortosa
+~ | Cebu (historical polity) | Cebu (historical polity) | Rajahnate of Cebu
+~ | Duchy of Naples | Duchy of Naples | Duchy of Naples
+~ | County of Pallars Sobirà | County of Pallars Sobirà | County of Pallars Sobirà
+~ | Duchy of Styria | Duchy of Styria | Duchy of Styria
+~ | Duchy of Głogów | Duchy of Głogów | Duchy of Głogów
+~ | Northern Han | Northern Han | Northern Han
+~ | Ukrainian People's Republic | Ukrainian People's Republic | Ukrainian People's Republic
+~ | Kingdom of Essex | Kingdom of Essex | Kingdom of Essex; Essex
+~ | Principality of Beloozero | Principality of Beloozero | Principality of Beloozero
+~ | Vermont Republic | Vermont Republic | Vermont Republic
+~ | Duchy of Oldenburg | Duchy of Oldenburg | Duchy of Oldenburg
+~ | County of Besalú | County of Besalú | County of Besalú
+~ | Sultanate of Gowa | Sultanate of Gowa | Sultanate of Gowa
+~ | Kingdom of Lindsey | Kingdom of Lindsey | Kingdom of Lindsey
+~ | Namayan | Namayan | Namayan
+~ | Duchy of Modena and Reggio | Duchy of Modena and Reggio | Duchy of Modena and Reggio; Modena
+~ | Kingdom of Thessalonica | Kingdom of Thessalonica | Kingdom of Thessalonica
+~ | Duchy of Parma and Piacenza | Duchy of Parma and Piacenza | Duchy of Parma and Piacenza; Parma
+~ | Taifa of Saltés and Huelva | Taifa of Saltés and Huelva | Taifa of Saltés and Huelva
+~ | Taifa of Silves | Taifa of Silves | Taifa of Silves
+~ | Zurayid dynasty | Zurayid dynasty | Zurayid dynasty
+~ | Despotate of Arta | Despotate of Arta | Despotate of Arta
+~ | Saxe-Weimar-Eisenach | Saxe-Weimar-Eisenach | Grand Duchy of Saxe-Weimar-Eisenach
+~ | Principality of Svaneti | Principality of Svaneti | Principality of Svaneti
+~ | County of Osona | County of Osona | County of Osona
+~ | County of Aragon | County of Aragon | County of Aragon
+~ | Taifa of Algeciras | Taifa of Algeciras | Taifa of Algeciras
+~ | Duchy of Luxembourg | Duchy of Luxembourg | Duchy of Luxembourg
+~ | Duchy of Brunswick | Duchy of Brunswick | Duchy of Brunswick
+~ | Kingdom of Dambadeniya | Kingdom of Dambadeniya | Kingdom of Dambadeniya
+~ | Sur Empire | Sur Empire | Sur Empire
+~ | Taifa of Arcos | Taifa of Arcos | Taifa of Arcos
+~ | Kampili kingdom | Kampili kingdom | Kampili Kingdom
+~ | Hwicce | Hwicce | Hwicce
+~ | Taifa of Alpuente | Taifa of Alpuente | Taifa of Alpuente
+~ | Shunten dynasty | Shunten dynasty | Shunten Dynasty
+~ | Phayao Kingdom | Phayao Kingdom | Phayao Kingdom
+~ | Opobo | Opobo | Opobo
+~ | County of Pallars Jussà | County of Pallars Jussà | County of Pallars Jussà
+~ | Empire of Thessalonica | Empire of Thessalonica | Empire of Thessalonica
+~ | Principality of Koknese | Principality of Koknese | Principality of Koknese
+~ | Duchy of Schleswig | Duchy of Schleswig | Schleswig
+~ | Saxe-Altenburg | Saxe-Altenburg | Saxe-Altenburg
+~ | Northern Cyprus | Northern Cyprus | Turkish Republic of Northern Cyprus
+~ | Principality of Reuss-Gera | Principality of Reuss-Gera | Principality of Reuss-Gera
+~ | Free City of Lübeck | Free City of Lübeck | Free City of Lübeck
+~ | Principality of Theodoro | Principality of Theodoro | Principality of Theodoro
+~ | Duchy of Kuyavia | Duchy of Kuyavia | Duchy of Kuyavia
+~ | Azerbaijan Democratic Republic | Azerbaijan Democratic Republic | Azerbaijan Democratic Republic
+~ | Kingdom of Fiji | Kingdom of Fiji | Kingdom of Fiji
+~ | Emirate of Tbilisi | Emirate of Tbilisi | Emirate of Tiflis
+~ | Saxe-Meiningen | Saxe-Meiningen | Saxe-Meiningen
+~ | Principality of Valona | Principality of Valona | Principality of Valona and Kanina; Principality of Valona
+~ | Duchy of Anhalt | Duchy of Anhalt | Duchy of Anhalt
+~ | Duchy of the Archipelago | Duchy of the Archipelago | Duchy of the Archipelago
+~ | Taifa of Santa Maria do Algarve | Taifa of Santa Maria do Algarve | Taifa of Santa Maria do Algarve
+~ | Taifa of Niebla | Taifa of Niebla | Taifa of Niebla
+~ | Principality of Lippe | Principality of Lippe | Lippe-Detmold; Principality of Lippe
+~ | Hamburg | Hamburg | Free City of Hamburg
+~ | Grand Duchy of Würzburg | Grand Duchy of Würzburg | Grand Duchy of Würzburg
+~ | Republic of Hawaii | Republic of Hawaii | Republic of Hawai'i
+~ | Kingdom of Württemberg | Kingdom of Württemberg | Kingdom of Württemberg; Württemberg
+~ | Duchy of Legnica | Duchy of Legnica | Duchy of Legnica
+~ | Kingdom of Singapura | Kingdom of Singapura | Kingdom of Singapura
+~ | Taifa of Morón | Taifa of Morón | Taifa of Morón
+~ | Duchy of Racibórz | Duchy of Racibórz | Duchy of Racibórz
+~ | Duchy of Saint Sava | Duchy of Saint Sava | Duchy of Saint Sava
+~ | Republic of the Seven Tithings | Republic of the Seven Tithings | Republic of the Seven Zenden
+~ | Principality of Waldeck and Pyrmont | Principality of Waldeck and Pyrmont | Principality of Waldeck and Pyrmont
+~ | Hohenzollern-Sigmaringen | Hohenzollern-Sigmaringen | Principality of Hohenzollern-Sigmaringen
+~ | Septinsular Republic | Septinsular Republic | Septinsular Republic
+~ | Cretan State | Cretan State | Cretan State
+~ | County of Boulogne | County of Boulogne | County of Boulogne
+~ | Free City of Cracow | Free City of Cracow | Free City of Krakow
+~ | Nanzan | Nanzan | Nanzan
+~ | Nieuwe Republiek | Nieuwe Republiek | Nieuwe Republiek
+~ | Taifa of Tejada | Taifa of Tejada | Taifa of Tejada
+~ | Principality of Orange | Principality of Orange | Principality of Orange
+~ | Duchy of Bytom | Duchy of Bytom | Duchy of Bytom
+~ | Principality of Capua | Principality of Capua | Principality of Capua
+~ | Republic of the Rif | Republic of the Rif | Republic of the Rif
+~ | Duchy of Jawor | Duchy of Jawor | Duchy of Jawor
+~ | California Republic | California Republic | California Republic
+~ | Saar Protectorate | Saar Protectorate | Saar Protectorate
+~ | Bremen (state) | Bremen (state) | Free City of Bremen
+~ | Taifa of Ronda | Taifa of Ronda | Taifa of Ronda
+~ | Electorate of Salzburg | Electorate of Salzburg | Electorate of Salzburg
+~ | Cispadane Republic | Cispadane Republic | Cispadane Republic
+~ | Electorate of Baden | Electorate of Baden | Electorate of Baden
+~ | Ligurian Republic | Ligurian Republic | Ligurian Republic
+~ | Saxe-Coburg and Gotha | Saxe-Coburg and Gotha | Saxe-Coburg and Gotha
+~ | Chūzan | Chūzan | Chūzan
+~ | Free City of Frankfurt | Free City of Frankfurt | Free City of Frankfurt
+~ | Duchy of Amalfi | Duchy of Amalfi | Republic of Amalfi
+~ | Schaumburg-Lippe | Schaumburg-Lippe | Schaumburg-Lippe
+~ | Principality of Lichtenberg | Principality of Lichtenberg | Principality of Lichtenberg
+~ | Philistia | Philistia | Philistia
+~ | Northern Fujiwara | Northern Fujiwara | Northern Fujiwara
+~ | Chobanids | Chobanids | Chobanids
+~ | Calusa | Calusa | Calusa
+~ | Frisian Kingdom | Frisian Kingdom | Magna Frisia
+~ | Li Zicheng | Li Zicheng | Li Zicheng
+~ | Ramadanid Emirate | Ramadanid Emirate | Ramadanid Emirate
+~ | Cochinchina | Cochinchina | Cochin China
+~ | Obotrites | Obotrites | Obotrites
+~ | Vasconia | Vasconia | Vasconia
+~ | Griqualand West | Griqualand West | Griqualand West
+~ | Patriarchate of Aquileia | Patriarchate of Aquileia | Patriarchate of Aquileia
+~ | Samnites | Samnites | Samnites
+~ | Livonian Brothers of the Sword | Livonian Brothers of the Sword | Livonian Brothers of the Sword
+~ | Ngwato tribe | Ngwato tribe | Ngwato
+~ | Tsardom of Vidin | Tsardom of Vidin | Despotate of Vidin
+~ | Imamate of Oman | Imamate of Oman | Imamate of Oman
+~ | Provisional Priamurye Government | Provisional Priamurye Government | Provisional Priamurye Government
+~ | Margraviate of Moravia | Margraviate of Moravia | Margraviate of Moravia
+~ | Kutai | Kutai | Kutai Kingdom
+~ | Mosquito Coast | Mosquito Coast | Mosquito Coast
+~ | Republic of the Rio Grande | Republic of the Rio Grande | Republic of the Rio Grande
+~ | Catalan Company | Catalan Company | Catalan Company
+~ | Corsican Republic | Corsican Republic | Corsican Republic
+~ | Eshrefids | Eshrefids | Eshrefids
+~ | Roman Kingdom | Roman Kingdom | Roman Kingdom
+~ | Vatsa | Vatsa | Vatsa
+~ | Surakarta Sunanate | Surakarta Sunanate | Surakarta Sunanate
+~ | Rugiland | Rugiland | Rugiland
+~ | Hokuzan | Hokuzan | Hokuzan
+~ | Golconda | Golconda | Golconda
+~ | Danish India | Danish India | Danish India
+~ | Comtat Venaissin | Comtat Venaissin | Comtat Venaissin
+~ | Jesuit missions among the Guaraní | Jesuit missions among the Guaraní | Jesuit Reducciones
+~ | Aymara lordships | Aymara lordships | Aymara kingdoms
+~ | Don Cossacks | Don Cossacks | Don Cossacks
+~ | Galatia | Galatia | Galatia
+~ | Colchis | Colchis | Colchis
+~ | Qarmatians | Qarmatians | Qarmatians
+~ | Jinhan confederacy | Jinhan confederacy | Jinhan
+~ | Norse settlements in Greenland | Norse settlements in Greenland | Norse Greenland
+~ | Sloboda Ukraine | Sloboda Ukraine | Sloboda Ukraine
+~ | Khwarazm | Khwarazm | Kwarezm
+~ | Paphlagonia | Paphlagonia | Paphlagonia
+~ | Pomerania | Pomerania | Pomerania
+~ | Khanates of the Caucasus | Khanates of the Caucasus | Khanates of the Caucasus
+~ | State of Buenos Aires | State of Buenos Aires | State of Buenos Aires
+~ | Nawabs of Bengal | Nawabs of Bengal | Nawabs of Bengal
+~ | Federation of Malaya | Federation of Malaya | Federation of Malaya
+~ | Hungarian People's Republic | Hungarian People's Republic | Hungarian People's Republic
+~ | Tangier International Zone | Tangier International Zone | Tangier International Zone
+~ | Kingdom of Strathclyde | Kingdom of Strathclyde | Strathclyde
+~ | Imamate of Futa Toro | Imamate of Futa Toro | Futa Toro
+~ | Imamate of Futa Jallon | Imamate of Futa Jallon | Futa Jalon
+~ | Principality of Tver | Principality of Tver | Tver
+~ | Zhongshan (state) | Zhongshan (state) | Zhongshan
+~ | Principality of Nizhny Novgorod-Suzdal | Principality of Nizhny Novgorod-Suzdal | Nizhny Novgorod
+~ | Kingdom of Cusco | Kingdom of Cusco | Cuzco
+~ | Emirate of Asir | Emirate of Asir | Asir
+~ | Democratic Kampuchea | Democratic Kampuchea | Khmer Rouge
+~ | Kingdom of Cochin | Kingdom of Cochin | Cochin
+~ | Muisca confederations | Muisca confederations | Muisca
+~ | Bahawalpur (princely state) | Bahawalpur (princely state) | Bahawalpur
+~ | Republic of Lucca | Republic of Lucca | Lucca
+~ | Duchy of Florence | Duchy of Florence | Florence
+~ | Duchy of Holstein | Duchy of Holstein | Holstein
+~ | Margraviate of Baden | Margraviate of Baden | Baden
+~ | Mahra Sultanate | Mahra Sultanate | Mahra
+~ | Yogyakarta Sultanate | Yogyakarta Sultanate | Sultan of Yogyakarta
+~ | Chechen Republic of Ichkeria | Chechen Republic of Ichkeria | Chechen Republic
+~ | Emirate of Derbent | Emirate of Derbent | Derbent
+~ | Portuguese India | Portuguese India | Goa
+~ | Duchy of Brabant | Duchy of Brabant | County of Brabant
+~ | Emirate of Multan | Emirate of Multan | Multan
+~ | Free City of Danzig | Free City of Danzig | Free City of Danzig@1920..1940
+~ | Maynila (historical polity) | Maynila (historical polity) | Maynila
+~ | Sultan of Kelantan | Sultan of Kelantan | Kelantan
+~ | Yeke Kingdom | Yeke Kingdom | Yeke
+~ | Sultanate of Bagirmi | Sultanate of Bagirmi | Bagirmi
+~ | Mahan confederacy | Mahan confederacy | Mahan
+~ | Mazun (historical region) | Mazun (historical region) | Mazun
+~ | Muzaffarids (Iran) | Muzaffarids (Iran) | Muzaffarids
+~ | Kingdom of Damot | Kingdom of Damot | Damot
+~ | Lysimachus | Lysimachus | Kingdom of Lysimachus
+~ | Marcomanni | Marcomanni | Boihaenum
+~ | Principality of Polotsk | Principality of Polotsk | Principality of Polotsky
+~ | Alamannia | Alamannia | Kingdom of Alamannia
+~ | Kalachuris of Tripuri | Kalachuris of Tripuri | Klachuris
+~ | Somavamshi dynasty | Somavamshi dynasty | Somvamsis
+~ | Nabhani dynasty | Nabhani dynasty | Nabhani Dynasty
+~ | Tabal (state) | Tabal (state) | Tabal Kingdom
+~ | Dabuyid dynasty | Dabuyid dynasty | Dabuyid Dynasty
+~ | Soomra dynasty | Soomra dynasty | Soomra Emirate
+~ | Yaudheya | Yaudheya | Yaudheya Republic
+~ | Ruwallah | Ruwallah | Emirate of Bin Shal'an
+~ | Jin (Korean state) | Jin (Korean state) | Korean Jin
+~ | County of Blois | County of Blois | County of Blôis
+~ | Mirambo | Mirambo | Mirambo Unyanyembe Ukimbu
+~ | Usfurids | Usfurids | Bahrani Dynasty

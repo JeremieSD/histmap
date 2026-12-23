@@ -339,8 +339,9 @@ body[data-globe-kind='planet'] #play-toggle { display: none; }
 #info-group { font-variant: small-caps; letter-spacing: 0.06em; font-size: 13px; margin: 2px 0 8px; }
 #info-extract { font-size: 15px; line-height: 1.45; margin: 8px 0 10px; }
 #info-extract.loading, #info-extract.unavailable { font-style: italic; opacity: 0.72; }
-#info-link { color: var(--gilt); }
-#info-link:hover { color: var(--parchment); }
+#info-page, #info-link { color: var(--gilt); }
+#info-page:hover, #info-link:hover { color: var(--parchment); }
+#info-page { display: block; margin-bottom: 6px; }
 #info-close { float: right; background: none; border: 0; color: var(--parchment); font-size: 22px; line-height: 1; cursor: pointer; }
 
 .maplibregl-ctrl-group {

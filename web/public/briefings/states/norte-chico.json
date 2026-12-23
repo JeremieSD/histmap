@@ -1,0 +1,16 @@
+{
+ "id": "norte-chico",
+ "name": "Caral–Supe civilization",
+ "asOf": "2026-12-23",
+ "when": "c. 3500–1800 BCE",
+ "years": [-3499,-1799],
+ "summary": "The oldest known civilization of the Americas, in a few dry river valleys on the coast of Peru. Its people built great platforms and round sunken squares in the time of the Egyptian pyramids, but they made no pottery.",
+ "facts": [["Main cities","Caral, Huaricanga, Aspero"],["Religion","Unknown; perhaps the worship of common gods"],["Government","Unknown; it is presumed to have been well organised"]],
+ "parts": {"began":"This coast is extremely dry, but rivers bring down melted snow from the Andes. People led the water to their fields through canals, and towns appeared. The first known city, Huaricanga, dates from about 3500 BCE. From about 3100 BCE people built large works together in many places. Whether towns on the coast and inland grew up at the same time is disputed.","height":"The civilization spread most between 2500 and 2000 BCE, when most people lived in large inland towns such as Caral. There were as many as thirty big centres close together. The inland towns ate fish and shellfish from the coast, and the people probably made textiles. No forts and no weapons have been found.","ended":"A long drought around 2200 BCE is thought to have emptied Caral. The people moved and built new places in the same style. Reliefs in one of them, Vichama, show starving figures and a toad struck by lightning, perhaps in the hope of rain. From about 1800 BCE stronger centres to the north, south and east took the lead.","left":"People who left for better land took their knowledge of canals with them. The ruins became widely known only after the late 1990s, through the archaeologist Ruth Shady. They showed that complex society in Peru is more than a thousand years older than the Chavín culture, once thought to be the first."},
+ "before": [],
+ "after": [["Chavín culture","state/chavin"]],
+ "today": {"part":["peru"]},
+ "map": null,
+ "area": [[-2999,294000],[-2699,294000],[-2499,294000],[-2249,294000],[-2199,294000],[-2099,294000],[-1999,294000],[-1749,294000],[-1699,294000],[-1599,294000]],
+ "sources": [{"title":"Caral–Supe civilization","url":"https://en.wikipedia.org/w/index.php?oldid=1392685012","date":"2026-12-21"}]
+}

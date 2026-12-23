@@ -35,10 +35,11 @@ if (route === 'countries' && location.hash) {
   if ([...list.querySelectorAll('a')].some((a) => a.getAttribute('href') === links.country(id))) location.replace(links.country(id));
 }
 
-/** The list for the search: the countries with their leaders, parties and groups, and the groups that have a page. */
+/** The list for the search: the countries with their leaders, parties and groups, the groups that have a page, and the old states. */
 async function entries() {
-  const [countries, groups] = await Promise.all([load('index.json'), load('groups/index.json').catch(() => [])]);
-  return [...countries, ...groups.map((g) => ({ id: null, name: g.name, find: g.short ? [g.short] : [], href: links.group(g.id), group: true }))];
+  const [countries, groups, states] = await Promise.all([load('index.json'), load('groups/index.json').catch(() => []), load('states/index.json').catch(() => [])]);
+  return [...countries, ...groups.map((g) => ({ id: null, name: g.name, find: g.short ? [g.short] : [], href: links.group(g.id), what: 'Armed group' })),
+    ...states.map((s) => ({ id: null, name: s.name, find: s.find, href: links.state(s.id), what: s.when }))];
 }
 const full = list.innerHTML; // the list by region, from the build
 const id = route.startsWith('country/') ? route.split('/')[1] : null;
@@ -51,7 +52,7 @@ async function search() {
   try {
     const hits = findCountries(await entries(), query);
     if (turn !== asked) return; // a newer search runs
-    list.innerHTML = listView(hits.map((x) => (x.entry.group ? { ...x, via: 'Armed group' } : x)), id, false, links);
+    list.innerHTML = listView(hits.map((x) => (x.entry.what ? { ...x, via: x.entry.what } : x)), id, false, links);
     $('found').textContent = `${hits.length || 'No'} ${hits.length === 1 ? 'result' : 'results'}`;
   } catch {
     $('found').textContent = 'The search does not work now. Check the connection.';

@@ -1,0 +1,16 @@
+{
+ "id": "zaporozhian-host",
+ "name": "Cossack Hetmanate",
+ "asOf": "2026-12-23",
+ "when": "1648–1764",
+ "years": [1648,1764],
+ "summary": "A state that the Cossacks, the free fighting men of the Dnieper borderlands, set up in today's Ukraine when they rose against Poland. It soon came under the protection of Moscow and lost its self-rule to Russia step by step. Its official name was the Zaporozhian Host.",
+ "facts": [["Capital","Chyhyryn, Baturyn (from 1663), Hlukhiv (from 1708)"],["Languages","Ruthenian (Old Ukrainian), Polish and Latin in official use"],["Religion","Eastern Orthodox"],["Government","Rule by the army under an elected leader, the hetman"],["Founder","Bohdan Khmelnytsky"]],
+ "parts": {"began":"In 1648 the Cossacks in the Ukrainian lands of Poland–Lithuania rose under Bohdan Khmelnytsky, and many Polish people and Jews were killed in massacres. A treaty in 1649 left them three provinces that Polish troops could not enter. The war went on, and their Tatar allies from Crimea let them down several times. In 1654 Khmelnytsky therefore put his state under the tsar in Moscow.","height":"It was largest in its first twenty years, on both banks of the Dnieper, and at times it was independent in all but name. An elected hetman and his officers ruled it, and it was divided into regiments as an army is. Later, the language that people spoke was written down and used in official papers.","ended":"After Khmelnytsky died in 1657, thirty years of civil war followed. In 1667 Poland and Russia split the land along the Dnieper without asking the Cossacks. Hetman Ivan Mazepa tried to break with Russia in 1708, with Swedish help, and failed. Catherine II abolished the office of hetman in 1764 and the last of the old administration in 1781.","left":"Serfdom came to its lands in 1783, and most of its leading families became Russian nobles. Some of their descendants were pioneers of the Ukrainian national movement in the 19th century. The memory of the Cossack state has inspired attempts to found an independent Ukraine since then."},
+ "before": [["Poland–Lithuania","state/poland-lithuania"],["Zaporozhian Sich",null]],
+ "after": [["Russian Empire","state/russian-empire"],["Poland–Lithuania","state/poland-lithuania"]],
+ "today": {"part":["ukraine","belarus","russia","moldova"]},
+ "map": null,
+ "area": [[1662,123000],[1677,122000],[1687,121000],[1696,121000],[1700,121000],[1709,121000],[1715,121000],[1718,121000],[1727,121000],[1738,121000],[1748,121000],[1757,99400],[1769,99400]],
+ "sources": [{"title":"Cossack Hetmanate","url":"https://en.wikipedia.org/w/index.php?oldid=1392696980","date":"2026-12-21"},{"title":"Khmelnytsky Uprising","url":"https://en.wikipedia.org/wiki/Khmelnytsky_Uprising","date":"2026-12-23"}]
+}

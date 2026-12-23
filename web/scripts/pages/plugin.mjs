@@ -32,7 +32,7 @@ export function headOf(route, page) {
     h('title', {}, `${page.title} – histmap`),
     meta('description', page.description),
     h('link', { rel: 'canonical', href: SITE + route }),
-    meta('og:site_name', 'histmap'), meta('og:type', page.view === 'country' || page.view === 'group' ? 'article' : 'website'),
+    meta('og:site_name', 'histmap'), meta('og:type', ['country', 'group', 'state'].includes(page.view) ? 'article' : 'website'),
     meta('og:title', page.title), meta('og:description', page.description), meta('og:url', SITE + route),
     ...(existsSync(`${root}public/${card}`) ? [meta('og:image', SITE + card), meta('og:image:width', CARD.width), meta('og:image:height', CARD.height), meta('twitter:card', 'summary_large_image')] : [meta('twitter:card', 'summary')]),
     page.written && meta('article:modified_time', page.written),
@@ -40,8 +40,8 @@ export function headOf(route, page) {
 }
 
 /** The pages of the header: [address, name]. The first two are also the tabs of the map. */
-const TABS = [['countries', 'Countries'], ['compare', 'Compare'], ['groups', 'Armed groups'], ['forecasts', 'Forecasts']];
-const TAB_OF = { country: 'countries', group: 'groups' };
+const TABS = [['countries', 'Countries'], ['compare', 'Compare'], ['groups', 'Armed groups'], ['forecasts', 'Forecasts'], ['states', 'Old states']];
+const TAB_OF = { country: 'countries', group: 'groups', state: 'states' };
 function tabs(route) {
   const { root: up } = linksFrom(rootOf(route));
   const [kind, id] = route.split('/');

@@ -1,0 +1,16 @@
+{
+ "id": "hyksos",
+ "name": "Hyksos",
+ "asOf": "2026-12-23",
+ "when": "c. 1650–1540 BCE",
+ "years": [-1649,-1539],
+ "summary": "Kings of Near Eastern origin who ruled the north of Egypt from the city of Avaris in the Nile Delta. They were the first foreign rulers in Egypt, and later Egyptians remembered them as cruel invaders, a picture that most scholars now doubt.",
+ "facts": [["Capital","Avaris"],["Languages","A Western Semitic language"],["Government","Monarchy; the kings are counted as Egypt's Fifteenth Dynasty"]],
+ "parts": {"began":"People from Canaan had lived in and around Avaris for more than 150 years before the Hyksos kings. As Egypt broke up into several kingdoms after about 1725 BCE, a new line of kings took power there. An old history tells of an invasion, but bones and houses point to slow settlement.","height":"Six Hyksos kings ruled for about 108 years. They held the Delta and the Nile valley as far south as Cusae, while Egyptian kings ruled in Thebes. How far their power really reached is not certain. They mixed Canaanite and Egyptian customs. The horse and the chariot may have come to Egypt with them, but this is disputed.","ended":"The kings of Thebes went to war with them. Around 1542 BCE Kamose attacked towns loyal to the Hyksos, and Ahmose I finished the war and united Egypt. A later history says that all of them were driven out to the east, but finds suggest that many stayed in Egypt as craftsmen.","left":"Later pharaohs condemned them and seem to have tried to wipe out the memory of their rule. The account of Manetho, an Egyptian priest who wrote nearly 1,300 years later, made them known as violent conquerors until modern times. Digging at Avaris since 1966 has changed that picture."},
+ "before": [["Middle Kingdom of Egypt","state/middle-egypt"]],
+ "after": [["New Kingdom of Egypt","state/new-egypt"]],
+ "today": {"part":["egypt"]},
+ "map": null,
+ "area": [[-1749,57100],[-1699,109000],[-1599,189000],[-1499,69100]],
+ "sources": [{"title":"Hyksos","url":"https://en.wikipedia.org/w/index.php?oldid=1388717328","date":"2026-11-29"}]
+}

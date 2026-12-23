@@ -1,0 +1,16 @@
+{
+ "id": "hotaki",
+ "name": "Hotaki Empire",
+ "asOf": "2026-12-23",
+ "when": "1709–1738",
+ "years": [1709,1738],
+ "summary": "An Afghan dynasty from Kandahar that first threw off the rule of the Safavid shahs of Iran and then took their throne. It held most of Iran for seven years, never won over the Persians, and lost Kandahar itself in 1738.",
+ "facts": [["Capital","Kandahar; Isfahan (1722–1729)"],["Languages","Pashto, Persian"],["Religion","Sunni Islam"],["Government","Absolute monarchy"],["Founder","Mirwais Hotak"]],
+ "parts": {"began":"Kandahar was the easternmost province of Safavid Iran. Its Afghan tribes were Sunni Muslims and the shahs were Shia, and a Georgian governor sent by the shah ruled them with brutality. Mirwais Hotak, a rich Pashtun who had been mayor of the city, killed the governor in an ambush in 1709. The Safavids sent armies against him, but they could not take Kandahar back.","height":"Mirwais’s son Mahmud invaded Iran, and in 1722 he besieged the capital, Isfahan, for about six months. The people ate rats and dogs before the shah gave up his crown to Mahmud. For seven years the Hotakis ruled most of Iran. Most Persians saw them as usurpers. Thousands of civilians in Isfahan were massacred, and the family itself was split by murder.","ended":"Nader, an Iranian commander who fought for the Safavids and later became shah himself, defeated the second Hotaki shah, Ashraf, at Damghan in 1729 and drove the Afghans out of Iran. The family still held Kandahar. In 1738 Nader took that city too, after a long siege, destroyed it, and built a new town nearby that he named after himself.","left":"Nader gave the area of Kandahar to another Afghan people, the Abdalis, and pushed the Ghilji Pashtuns, the people of the Hotakis, back to Kalat-i Ghilji. The two groups live in this arrangement to the present day."},
+ "before": [["Safavid Iran","state/safavids"]],
+ "after": [["Afsharid Iran",null]],
+ "today": {"part":["afghanistan","iran"]},
+ "map": null,
+ "area": [[1709,4630],[1715,150000],[1718,555000],[1727,2440000]],
+ "sources": [{"title":"Hotak dynasty","url":"https://en.wikipedia.org/w/index.php?oldid=1387112295","date":"2026-11-22"}]
+}
