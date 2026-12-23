@@ -185,6 +185,6 @@
     { "id": "inner-mongolia", "name": "Inner Mongolia", "en": "Inner Mongolia (the leagues and banners)", "from": 1636, "to": 1917, "seeds": [[111.7, 40.8], [113.1, 41.0], [116.5, 42.2], [117.0, 43.3], [119.1, 41.6], [122.2, 43.6], [122.0, 46.1], [116.1, 43.9], [109.9, 40.65], [108.5, 39.2], [105.7, 38.8], [101.1, 41.9], [107.4, 40.8], [112.0, 43.6], [118.0, 45.5]] },
     { "id": "xinjiang", "name": "Xinjiang", "en": "Xinjiang (the governor of Ili, a province from 1884)", "from": 1762, "to": 1912, "units": ["CN-65"], "maxKm": 600 },
     { "id": "qinghai", "name": "Qinghai", "en": "Qinghai (the amban of Xining)", "from": 1724, "to": 1917, "units": ["CN-63"] },
-    { "id": "tibet-qing", "name": "Tibet", "en": "Tibet (the ambans of Lhasa)", "from": 1720, "to": 1912, "units": ["CN-54"], "maxKm": 300 }
+    { "id": "tibet-qing", "name": "Tibet", "en": "Tibet (the ambans of Lhasa)", "from": 1720, "to": 1912, "units": ["CN-54"], "maxKm": 150 }
   ]
 }
