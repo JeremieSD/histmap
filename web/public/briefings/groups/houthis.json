@@ -72,23 +72,25 @@
   },
   {
    "title": "Friends and enemies",
-   "text": "Iran is the main supporter of the Houthis, and Hezbollah in Lebanon has trained them. How much Iran commands them is disputed. Yemen's government side says that an Iranian officer led their offensive of September 2026; Iran denies any part in it and calls the Houthis independent actors. A UN report of 2024 called their links with al-Shabaab in Somalia \"transactional or opportunistic, and not ideological\". They used to fight al-Qaeda in Yemen, but have had a ceasefire with it since 2022. Their main enemies are Yemen's internationally recognised government and the coalition led by Saudi Arabia. The United States helps the coalition with intelligence but has not joined the fighting. The US, Saudi Arabia, the United Arab Emirates and several other countries list the Houthis as a terrorist organisation.",
+   "text": "Iran is the main supporter of the Houthis, and Hezbollah in Lebanon has trained them. How much Iran commands them is disputed. Yemen's government side says that an Iranian officer led their offensive of September 2026; Iran denies it and calls the Houthis independent. A UN report of August 2026 says that they reportedly trained 150 to 400 al-Shabaab fighters from Somalia and now work with al-Qaeda in Yemen, which they once fought. UN experts on Somalia see only trade between them and al-Shabaab. Their main enemies are Yemen's internationally recognised government and the coalition led by Saudi Arabia. The United States helps the coalition with intelligence but has not joined the fighting. The US, Saudi Arabia, the United Arab Emirates and several other countries list the group as terrorist.",
    "refs": [
     1,
     7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Where it stands now",
-   "text": "In March 2026 the Houthis fired missiles at Israel to support Iran in its war with Israel and the United States. In July a truce that had calmed Yemen since 2022 fell apart. Sanaa's airport was bombed; the Houthis blamed Saudi Arabia, though Yemen's government claimed the strike, and declared a blockade of Saudi ships. On 3 September they began an offensive. They took the port of Mocha and the coast beside the Bab al-Mandab Strait, a main route of world trade. Since October they have surrounded Taiz, where the UN now warns of famine. They fire missiles at Saudi Arabia, and Saudi-led aircraft bomb them. They have sent a ceasefire proposal through Oman. They want a direct deal with Saudi Arabia, which insists that Yemen's government takes part.",
+   "text": "In March 2026 the Houthis fired missiles at Israel to support Iran in its war with Israel and the United States. In July a truce that had calmed Yemen since 2022 fell apart. Sanaa's airport was bombed. Yemen's government claimed the strike, but the Houthis blamed Saudi Arabia and declared a blockade of Saudi ships. On 3 September they began an offensive. They took the port of Mocha and the coast beside the Bab al-Mandab Strait, a main route of world trade. Since October they have surrounded Taiz, where the UN now warns of famine. They fire missiles at Saudi Arabia, and Saudi-led aircraft bomb them. They have sent a ceasefire proposal through Oman. They want a direct deal with Saudi Arabia, which insists that Yemen's government takes part.",
    "refs": [
     2,
     4,
     5,
-    9,
-    10,
-    11
+    11,
+    12,
+    13
    ]
   }
  ],
@@ -103,7 +105,7 @@
   },
   {
    "group": "al-shabaab",
-   "how": "Smuggling and arms links, reported by the UN"
+   "how": "Trade and reported training, according to UN reports"
   }
  ],
  "sources": [
@@ -151,6 +153,18 @@
    "title": "2026 Yemen offensives",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392967823",
    "date": "2026-12-23"
+  },
+  {
+   "title": "Thirty-eighth report of the Monitoring Team on ISIL and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "Report of the Panel of Experts on Somalia (S/2026/846)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/846&l=en&t=pdf",
+   "date": "2026-10-23",
+   "publisher": "UN Security Council"
   },
   {
    "title": "Houthis in the 2026 Iran war",
