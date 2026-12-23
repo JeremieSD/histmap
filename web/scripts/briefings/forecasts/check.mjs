@@ -1,6 +1,8 @@
 // The forecasts of the site and their results: public/briefings/forecasts.json.
-//   { items: [{ id, country, said, likelihood, of: [key of the statement], claim, by, test, result }], noTest: { key: why } }
-// A claim stays for ever, also when the page has another text later: only so the results say how good the forecasts are.
+//   { items: [{ id, country, said, likelihood?, of: [key of the statement], claim, by, test, p, why?, plan?, who?, result }], noTest: { key: why } }
+// `p` = how sure we are that the claim comes true, in %. `plan`: the claim only says that a planned vote takes place; it is
+// not in the score. `who`: the leader whose stay the claim is about. `of` is empty for a claim that no statement makes.
+// A claim and its `p` stay for ever, also when the page has another text later: only so the results say how good we are.
 import { createHash } from 'node:crypto';
 import { isDate, lastDay } from '../../../src/countries/model.js';
 
@@ -14,8 +16,11 @@ export const keyOf = (country, text) => createHash('sha1').update(`${country}\n$
 /** The statements of a page that need a test. */
 export const statementsOf = (page) => page.expected.map((e, i) => ({ ...e, n: i + 1, key: keyOf(page.id, e.text) })).filter((e) => e.likelihood !== 'open');
 
-/** One claim { claim, by, test } said on a day. @returns {string[]} the problems */
-export function checkClaim({ claim, by, test }, said) {
+/** The percentage of a claim. @returns {string[]} the problems */
+export const checkChance = (p) => (Number.isInteger(p) && p >= 1 && p <= 99 ? [] : [`p: "${p}" is not a whole number from 1 to 99`]);
+
+/** One claim { claim, by, test, p, why?, who? } said on a day. @returns {string[]} the problems */
+export function checkClaim({ claim, by, test, p, why, who }, said) {
   const bad = [];
   const text = (v, where, min, max) => {
     if (typeof v !== 'string' || !v.trim()) { bad.push(`${where}: no text`); return; }
@@ -25,6 +30,9 @@ export function checkClaim({ claim, by, test }, said) {
   text(claim, 'claim', 7, 32);
   text(test, 'test', 3, 16);
   if (/\b(likely|probably|possibly|might|may|could|should|is expected)\b/.test(claim ?? '')) bad.push('claim: "likely", "may" or "could" cannot be tested; say what happens');
+  bad.push(...checkChance(p));
+  if (why !== undefined) text(why, 'why', 6, 32);
+  if (who !== undefined && !claim?.includes(who)) bad.push(`who: "${who}" is not in the claim`);
   if (!isDate(by)) bad.push(`by: "${by}" is not a date`);
   else {
     if (lastDay(by) <= said) bad.push(`by: ${by} is not after the statement`);
@@ -42,6 +50,12 @@ export function checkResult({ outcome, on, text, source }, said) {
   if (!source?.title || !/^https?:\/\/\S+$/.test(source?.url ?? '')) bad.push('source: title and url are necessary');
   return bad;
 }
+
+/** The claims about a leader who is no longer on the page of the country: the answer is known before the day. */
+export const decidedEarly = ({ items }, pages) => {
+  const leaders = new Map(pages.map((p) => [p.id, new Set(p.leaders.map((l) => l.name))]));
+  return items.filter((f) => f.who && !f.result && !leaders.get(f.country)?.has(f.who));
+};
 
 /** The claims whose day is over and that have no result. */
 export const dueClaims = ({ items }, today) => items.filter((f) => !f.result && lastDay(f.by) < today).sort((a, b) => lastDay(a.by).localeCompare(lastDay(b.by)));
@@ -73,8 +87,9 @@ export function checkForecasts({ items, noTest }, pages) {
     if (seen.has(f.id)) bad.push(`${f.id}: two times`);
     seen.add(f.id);
     if (!byCountry.has(f.country)) bad.push(`${f.id}: no country "${f.country}"`);
-    if (!['likely', 'possible'].includes(f.likelihood)) bad.push(`${f.id}: likelihood "${f.likelihood}"`);
-    if (!Array.isArray(f.of) || !f.of.length) bad.push(`${f.id}: no statement`);
+    if (!Array.isArray(f.of)) bad.push(`${f.id}: no list of statements`);
+    else if (f.of.length ? !['likely', 'possible'].includes(f.likelihood) : f.likelihood !== undefined) bad.push(`${f.id}: likelihood "${f.likelihood}"`);
+    if (f.plan !== undefined && f.plan !== true) bad.push(`${f.id}: plan is true or not there`);
     bad.push(...checkClaim(f, f.said).map((b) => `${f.id}: ${b}`));
     if (f.result) bad.push(...checkResult(f.result, f.said).map((b) => `${f.id}: ${b}`));
   }

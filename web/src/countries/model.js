@@ -24,7 +24,7 @@ export const TOPICS = ['Population', 'AI and work', 'Economy', 'Climate and ener
 export const LIKELIHOOD = { likely: 'Likely', possible: 'Possible', open: 'Open question' };
 
 /** How a forecast ended. */
-export const OUTCOMES = { right: 'Right', wrong: 'Wrong', unclear: 'Not clear' };
+export const OUTCOMES = { right: 'Came true', wrong: 'Did not', unclear: 'Not clear' };
 
 /** A page older than this says so. */
 export const OLD_AFTER_DAYS = 180;

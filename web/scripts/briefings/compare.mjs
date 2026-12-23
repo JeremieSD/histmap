@@ -43,7 +43,7 @@ export function compareForecasts(before, after) {
   const old = new Map(before.items.map((f) => [f.id, f]));
   return [
     ...after.items.filter((f) => f.result && !old.get(f.id)?.result).map((f) => `${f.result.outcome.toUpperCase()}: ${f.claim} (${f.result.text})`),
-    ...after.items.filter((f) => !old.has(f.id)).map((f) => `New, by ${formatDate(f.by)}: ${f.claim}`),
+    ...after.items.filter((f) => !old.has(f.id)).map((f) => `New, ${f.p}% by ${formatDate(f.by)}: ${f.claim}`),
   ];
 }
 

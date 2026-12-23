@@ -7,7 +7,7 @@ import { existsSync, mkdirSync, readFileSync, renameSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { COUNTRY_LIST } from '../countries.mjs';
 import { isoDay } from '../../../src/countries/model.js';
-import { addResults, checkClaim, statementsOf } from './check.mjs';
+import { addResults, checkChance, checkClaim, statementsOf } from './check.mjs';
 import { FILE, readForecasts, saveForecasts } from './store.mjs';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
@@ -34,7 +34,25 @@ for (const { id } of COUNTRY_LIST.filter((c) => (ids.length ? ids.includes(c.id)
     const page = readJson(`${root}public/briefings/pages/${id}.json`);
     const statements = statementsOf(page);
     const known = new Set([...forecasts.items.flatMap((f) => f.of), ...Object.keys(forecasts.noTest)]);
-    const draft = readJson(draftOf(id));
+    const input = readJson(draftOf(id));
+    const { claims: draft = [], rate = {}, add = [] } = Array.isArray(input) ? { claims: input } : input;
+    const put = (c, more, where) => {
+      bad.push(...checkClaim(c, isoDay()).map((b) => `${where}, ${b}`));
+      if (c.why === undefined) bad.push(`${where}, why: no text`);
+      if (forecasts.items.some((f) => f.country === id && f.claim === c.claim?.trim())) { bad.push(`${where}: this claim is there already`); return; }
+      const n = 1 + Math.max(0, ...forecasts.items.filter((f) => f.country === id).map((f) => Number(f.id.slice(id.length + 1))));
+      forecasts.items.push({ id: `${id}-${n}`, country: id, said: isoDay(), ...more, claim: `${c.claim}`.trim(), by: c.by, test: `${c.test}`.trim(), p: c.p, why: `${c.why}`.trim(), ...(c.who && { who: c.who }), ...(c.plan && { plan: true }), result: null });
+    };
+    // The claims of the first day had no percentage.
+    for (const f of forecasts.items.filter((x) => x.country === id && x.p === undefined && !x.result)) {
+      const r = rate[f.id];
+      bad.push(...checkChance(r?.p).map((b) => `rate ${f.id}, ${b}`));
+      const { result, ...rest } = f;
+      for (const k of Object.keys(f)) delete f[k];
+      Object.assign(f, rest, { p: r?.p }, r?.plan && { plan: true }, r?.who && { who: r.who }, { result });
+      if (r?.who && !f.claim.includes(r.who)) bad.push(`rate ${f.id}: "${r.who}" is not in the claim`);
+    }
+    for (const x of Object.keys(rate)) if (!forecasts.items.some((f) => f.id === x && f.country === id)) bad.push(`rate ${x}: no such claim`);
     for (const x of draft) if (!statements.some((s) => s.n === x.of)) bad.push(`of ${x.of}: is no "likely" or "possible" item`);
     for (const s of statements) {
       const entry = draft.filter((x) => x.of === s.n);
@@ -57,12 +75,9 @@ for (const { id } of COUNTRY_LIST.filter((c) => (ids.length ? ids.includes(c.id)
         continue;
       }
       if (!Array.isArray(claims) || !claims.length || claims.length > 2) { bad.push(`item ${s.n}: one or two claims`); continue; }
-      for (const c of claims) {
-        bad.push(...checkClaim(c, page.asOf).map((b) => `item ${s.n}, ${b}`));
-        const n = 1 + Math.max(0, ...forecasts.items.filter((f) => f.country === id).map((f) => Number(f.id.slice(id.length + 1))));
-        forecasts.items.push({ id: `${id}-${n}`, country: id, said: page.asOf, likelihood: s.likelihood, of: [s.key], claim: c.claim.trim(), by: c.by, test: c.test.trim(), result: null });
-      }
+      for (const c of claims) put(c, { likelihood: s.likelihood, of: [s.key] }, `item ${s.n}`);
     }
+    add.forEach((c, i) => put(c, { of: [] }, `add ${i + 1}`));
   } catch (e) {
     bad.push(e.message);
   }

@@ -1,14 +1,14 @@
 // The rules for the forecasts and for the pages of the armed groups, and all pages in public/briefings/groups/.
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { addResults, checkClaim, checkForecasts, dueClaims, keyOf, newStatements } from '../../scripts/briefings/forecasts/check.mjs';
+import { addResults, checkClaim, checkForecasts, decidedEarly, dueClaims, keyOf, newStatements } from '../../scripts/briefings/forecasts/check.mjs';
 import { checkGroup, checkGroupSources, checkMore } from '../../scripts/briefings/groups/check.mjs';
 import { GROUP_LIST } from '../../scripts/briefings/groups/list.mjs';
 
 const words = (n) => `${'word '.repeat(n - 1)}word.`;
 
 describe('claims', () => {
-  const claim = { claim: 'Mali holds no presidential election before the end of 2027.', by: '2027', test: 'News from Mali in 2027' };
+  const claim = { claim: 'Mali holds no presidential election before the end of 2027.', by: '2027', test: 'News from Mali in 2027', p: 90 };
   const text = 'The junta stays, and no vote takes place.';
   const page = { id: 'mali', asOf: '2026-12-22', expected: [{ likelihood: 'likely', text }, { likelihood: 'open', text: 'Nobody knows.' }] };
   const stored = { ...claim, id: 'mali-1', country: 'mali', said: '2026-12-22', likelihood: 'likely', of: [keyOf('mali', text)], result: null };
@@ -20,6 +20,8 @@ describe('claims', () => {
     expect(checkClaim({ ...claim, by: '2026-12-22' }, '2026-12-22').join()).toContain('not after');
     expect(checkClaim({ ...claim, by: '2040' }, '2026-12-22').join()).toContain('too far');
     expect(checkClaim({ ...claim, test: 'Ask' }, '2026-12-22').join()).toContain('1 words');
+    for (const p of [undefined, 0, 100, 72.5, '70']) expect(checkClaim({ ...claim, p }, '2026-12-22').join()).toContain('whole number');
+    expect(checkClaim({ ...claim, who: 'Assimi Goïta' }, '2026-12-22').join()).toContain('not in the claim');
   });
   it('come up for a test when their whole day, month or year is over', () => {
     expect(dueClaims({ items: [stored] }, '2027-12-31')).toEqual([]);
@@ -32,6 +34,13 @@ describe('claims', () => {
     expect(checkForecasts({ items: [stored], noTest: {} }, [changed])).toEqual(['mali: statement 1 of "expected" has no claim']);
     expect(newStatements({ items: [stored], noTest: {} }, [changed])).toMatchObject([{ statements: [{ n: 1 }], waiting: [{ id: 'mali-1' }] }]);
     expect(newStatements({ items: [stored], noTest: {} }, [page])).toEqual([]);
+  });
+  it('about a leader who is gone can be decided before their day', () => {
+    const items = [{ ...stored, who: 'Assimi Goïta' }];
+    const pages = (name) => [{ id: 'mali', leaders: [{ role: 'President', name }] }];
+    expect(decidedEarly({ items }, pages('Assimi Goïta'))).toEqual([]);
+    expect(decidedEarly({ items }, pages('Another Person'))).toEqual(items);
+    expect(decidedEarly({ items: [stored] }, pages('Another Person'))).toEqual([]);
   });
   it('get one result, which stays', () => {
     const forecasts = { items: [structuredClone(stored)] };
