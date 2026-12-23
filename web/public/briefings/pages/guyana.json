@@ -24,30 +24,35 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Ali's People's Progressive Party/Civic (PPP/C) won the election of 1 September 2025 and holds 36 of the 65 seats in the National Assembly. A new party, We Invest in Nationhood (WIN), founded in June 2025 by the US-sanctioned businessman Azruddin Mohamed, came second with 16 seats. For the first time the long-time opposition party PNCR did not lead the opposition. Mohamed became Leader of the Opposition in January 2026. Politics is divided along ethnic lines: the PPP/C draws its base from Indo-Guyanese voters and the PNCR mainly from Afro-Guyanese voters. The newspaper Stabroek News, in print since 1986, stopped publishing on 15 March. King Charles III made a state visit on 30 and 31 October.",
+   "text": "President Ali's People's Progressive Party/Civic (PPP/C) won the election of 1 September 2025 and holds 36 of the 65 seats in the National Assembly. A new party, We Invest in Nationhood (WIN), founded in June 2025 by the US-sanctioned businessman Azruddin Mohamed, came second with 16 seats. Mohamed became Leader of the Opposition in January 2026. Since 30 October he has been in prison, charged over leaked police video, and on 22 December the High Court rejected his request for bail. In December the government put off the local elections without a new date: the elections commission has not met since September 2025. Politics is divided along ethnic lines: the PPP/C draws its base from Indo-Guyanese voters and the old opposition party PNCR mainly from Afro-Guyanese voters. The newspaper Stabroek News, in print since 1986, stopped publishing on 15 March.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "Offshore oil, produced since 2019, has changed the economy. The World Bank says real GDP grew 43.8% in 2024 and 19.3% in 2025, and its newest forecast is 23.7% in 2026; older forecasts were lower. The country produced 261.1 million barrels of oil in 2025, and the non-oil economy also grew fast. The Natural Resource Fund, which holds oil income, had $3.25 billion at the end of 2025 and about $4.3 billion in June 2026. The World Bank names overheating, falling oil prices and weaker non-oil competitiveness as the main risks. The United States put a 12.5% tariff on Guyana in July.",
-   "refs": [
-    1,
+    5,
     6,
     7,
     8
    ]
   },
   {
-   "title": "Security",
-   "text": "Guyana and Venezuela dispute their border. On the Cuyuni River, which marks it, a soldier was injured in a shooting during a patrol in May, and unidentified gunmen fired on a Guyana Defence Force boat on 29 May. In January the government suspended the licences of 107 Brazilian miners who did not declare or sell their gold.",
+   "title": "Economy",
+   "text": "Offshore oil, produced since 2019, has changed the economy. The World Bank says real GDP grew 43.8% in 2024 and 19.3% in 2025, and its newest forecast is 23.7% in 2026. The government says that growth was 33.3% in the first half of 2026 and expects 20.8% for the year. The country produced 261.1 million barrels of oil in 2025, and the non-oil economy also grew fast. The Natural Resource Fund, which holds oil income, had $3.25 billion at the end of 2025 and about $4.3 billion in June 2026. The World Bank names overheating, falling oil prices and weaker non-oil competitiveness as the main risks. The United States put a 12.5% tariff on Guyana in July.",
    "refs": [
-    1
+    1,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Security",
+   "text": "Guyana and Venezuela dispute their border, and the International Court of Justice held hearings on the case in May. On the Cuyuni River, which marks it, a soldier was injured in a shooting during a patrol in May, and unidentified gunmen fired on a Guyana Defence Force boat on 29 May. In January the government suspended the licences of 107 Brazilian miners who did not declare or sell their gold.",
+   "refs": [
+    1,
+    13
    ]
   },
   {
@@ -55,17 +60,18 @@
    "text": "On 19 July the passenger ferry MV Barima capsized near Charity and at least 73 people died. Unemployment was 12% in 2025 and inflation 3.3%, in a country of about 836,000 people.",
    "refs": [
     1,
-    7
+    10
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth stays very fast but uneven, driven by oil. The newest World Bank forecast is 23.7% in 2026, 18.7% in 2027 and 15.3% in 2028.",
+   "text": "Growth stays very fast but uneven, driven by oil. The newest World Bank forecast is 23.7% in 2026, 18.7% in 2027 and 15.3% in 2028. The government expects 20.8% in 2026.",
    "refs": [
-    7,
-    8
+    10,
+    11,
+    12
    ]
   },
   {
@@ -73,7 +79,7 @@
    "text": "The next general election is due in September 2030. The PPP/C has a majority of 36 of 65 seats until then.",
    "refs": [
     2,
-    11
+    16
    ]
   },
   {
@@ -85,10 +91,12 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open how the government deals with WIN's proposal to renegotiate terms with ExxonMobil for a larger share of oil money. This depends on how strong WIN's 16 seats make it, and on what oil prices do.",
+   "text": "It is open how strong the main opposition party, WIN, stays. It has 16 seats and wants a larger share of the oil money from ExxonMobil. Its leader, Azruddin Mohamed, has been in prison since 30 October 2026, and his trial is expected from 12 January 2027.",
    "refs": [
     5,
-    6
+    6,
+    7,
+    9
    ]
   }
  ],
@@ -97,7 +105,7 @@
    "date": "2030-09",
    "text": "Latest date for the next general election",
    "refs": [
-    11
+    16
    ]
   }
  ],
@@ -126,7 +134,7 @@
    "refs": [
     2,
     4,
-    18
+    23
    ]
   },
   {
@@ -159,8 +167,8 @@
    ],
    "refs": [
     2,
-    19,
-    20
+    24,
+    25
    ]
   }
  ],
@@ -168,8 +176,8 @@
   "text": "No armed conflict is going on in Guyana. On the disputed border with Venezuela, in May 2026 a soldier was wounded in a shooting during a patrol on the Cuyuni River, and unidentified gunmen fired on a Guyana Defence Force patrol boat there. The Amerindian People's Association has proposed autonomy for Indigenous peoples.",
   "refs": [
    1,
-   9,
-   10
+   14,
+   15
   ],
   "groups": []
  },
@@ -180,42 +188,42 @@
     "title": "Population",
     "text": "Guyana has about 841,000 people, and the UN expects 941,000 in 2050, a peak of about 960,000 in 2067, then a fall to 889,000 in 2100. A woman has 2.3 children now, and 2.0 in 2050. The median age rises from 27 to 32 by 2050, and the share of people over 65 from 7% to 11%. Working-age people stay at about two thirds, so the country keeps a young workforce, while the World Bank lists shortages of skilled labour as a risk for the oil economy. About 90% of Guyanese live on a narrow coastal strip, which is about 10% of the land, so growth means more pressure on the same coast.",
     "refs": [
-     6,
-     12
+     9,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2024, 24% of workers were in occupations that AI can change, and 4.1% in occupations where most tasks could be automated. Two things hold back wider use. Electricity is unreliable, and many firms run their own diesel generators. The World Bank also lists shortages of skilled workers as a risk for the oil economy, and it supports a project for secondary and technical training. Whether oil income pays for training and power may matter more for work here than the technology itself.",
     "refs": [
-     8,
-     13,
-     14,
-     15
+     11,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "Offshore oil, which the World Bank says has driven growth since 2019, made Guyana a high-income country in 2023. The World Bank expects crude output to rise from 0.92 million barrels a day in 2026 to 1.30 million in 2028, and growth of 23.7% in 2026, with non-oil growth of 10.6%. The Natural Resource Fund held about US$4.3 billion in June 2026, 16% of GDP. The risks that the World Bank names are a rising currency that weakens other industries, wage pressure, delays in big projects and swings in the oil price. The World Bank says the state uses the income to address gaps in roads and human capital, and the stated aim is a wider non-oil economy.",
     "refs": [
-     8
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Forests cover 87% of Guyana, but the danger is on the coast. About 56% of the people live where sea level rise matters, and much of Georgetown is already below sea level. The World Bank calls coastal flooding the main environmental challenge for the capital and for farming along the Atlantic coast. The power system is a second weak point: most of its 226 MW comes from diesel generators, and about 40% of the electricity is lost, according to an older estimate.",
     "refs": [
-     8,
-     15,
-     16
+     11,
+     20,
+     21
     ]
    },
    {
     "title": "Society",
     "text": "Guyana has no ethnic majority. In the 2002 census, Indo-Guyanese made up 43.5%, Afro-Guyanese 30.2%, people of mixed heritage 16.7% and Indigenous peoples 10.5%. Indigenous peoples are the majority in the southern interior, far from the coast where most services are. Politics follows these lines, with the two long-time large parties each drawing mostly on one group.",
     "refs": [
-     6,
-     17
+     9,
+     22
     ]
    }
   ]
@@ -247,6 +255,24 @@
    "date": "2026-12-01"
   },
   {
+   "title": "High Court dismisses Azruddin Mohamed's constitutional bail application",
+   "url": "https://demerarawaves.com/2026/12/22/high-court-dismisses-azruddin-mohameds-constitutional-bail-application/",
+   "date": "2026-12-22",
+   "publisher": "Demerara Waves"
+  },
+  {
+   "title": "Guyana Opposition leader remains in jail for Christmas",
+   "url": "https://www.stvincenttimes.com/guyana-opposition-leader-remains-in-jail-for-christmas/",
+   "date": "2026-12-22",
+   "publisher": "St Vincent Times"
+  },
+  {
+   "title": "Guyana postpones local government elections, new date pending",
+   "url": "https://www.caribbeannationalweekly.com/posts/guyana-postpones-local-government-elections-new-date-pending",
+   "date": "2026-12-18",
+   "publisher": "Caribbean National Weekly"
+  },
+  {
    "title": "Guyana",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391524400",
    "date": "2026-12-14"
@@ -261,6 +287,18 @@
    "url": "https://www.worldbank.org/en/country/guyana/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Guyana economy grows 33.3% in first half of 2026",
+   "url": "https://www.caribbeannationalweekly.com/posts/guyana-economy-grows-333-in-first-half-of-2026",
+   "date": "2026-09-15",
+   "publisher": "Caribbean National Weekly"
+  },
+  {
+   "title": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+   "url": "https://www.icj-cij.org/case/171",
+   "date": "2026-05",
+   "publisher": "International Court of Justice"
   },
   {
    "title": "List of ongoing armed conflicts",

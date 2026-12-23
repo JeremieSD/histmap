@@ -2,7 +2,7 @@
  "id": "chile",
  "name": "Chile",
  "asOf": "2026-12-22",
- "summary": "José Antonio Kast, a conservative president, took office in March 2026 after a landslide win. His camp has no majority of its own in the Chamber, and the economy has lost speed in 2026: forecasts range from a small fall (OECD) to 0.8% growth (World Bank).",
+ "summary": "José Antonio Kast, a conservative president, took office in March 2026 after a landslide win. His camp has no majority of its own in the Chamber, and the economy has lost speed: the central bank expects it to shrink by 0.5% in 2026.",
  "system": "Unitary presidential republic",
  "leaders": [
   {
@@ -14,38 +14,42 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Kast beat the Communist Party's Jeannette Jara in the runoff of 14 December 2025 with 58% of the vote, and took office on 11 March 2026. He founded the Republican Party in 2019 and left it to govern as an independent. His government has 67 of the 155 seats in the Chamber of Deputies, with the National Libertarian Party adding 8, and the opposition has 65. The People's Party holds 15 seats and sits as an independent bloc. In the Senate the left and the right each have 25 of the 50 seats.",
+   "text": "Kast beat the Communist Party's Jeannette Jara in the runoff of 14 December 2025 with 58% of the vote, and took office on 11 March 2026. He founded the Republican Party in 2019 and left it to govern as an independent. His government has 67 of the 155 seats in the Chamber of Deputies, with the National Libertarian Party adding 8, and the opposition has 65. The People's Party holds 15 seats and sits as an independent bloc. In the Senate the left and the right each have 25 of the 50 seats. In October Kast signed his main law, which lowers the company tax in steps from 27% to 23% by 2029.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "The OECD expects the economy to shrink by 0.6% in 2026 after growth of 2.6% in 2025, while the newer World Bank forecast is growth of 0.8%. The World Bank says that unemployment rose from 8.0% in December 2025 to 9.4% in June 2026, and that inflation rose to 4.3% because of higher oil prices. Copper makes up about 60% of exports. Kast suspended 43 environmental regulations on 17 March. In July the United States put a 12.5% tariff on Chile. In November Chile signed an economic partnership agreement with the Philippines.",
+   "text": "The central bank said in December that the economy will shrink by 0.5% in 2026, after growth of 2.6% in 2025, mainly because mining output falls by about 7.5%. The OECD expects a similar fall of 0.6%; the World Bank had still forecast growth of 0.8%. Unemployment rose from 8.0% in December 2025 to 10.0% in August to October 2026, says the statistics office. Inflation was 4.8% in November, mostly because of dearer fuel. Copper makes up about 60% of exports. Kast suspended 43 environmental regulations on 17 March. In July the United States put a 12.5% tariff on Chile. In November Chile signed an economic partnership agreement with the Philippines.",
    "refs": [
     1,
-    4,
     5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Society",
    "text": "Wildfires in January left at least 18 people dead and more than 50,000 displaced in the Biobío and Ñuble regions. In December a court sentenced seven former firefighters and forestry officials for the fires of 2024. On 18 December a chemical spill from the Los Bronces mine reached a tributary of the Mapocho River, and the authority suspended the mine for 10 days.",
    "refs": [
-    4
+    5
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The economy weakens before it recovers. The OECD forecasts a fall of 0.6% in 2026, then growth of 2.3% in 2027 and 2.9% in 2028; the World Bank expects growth of 0.8% in 2026 and 3.0% in 2027.",
+   "text": "The economy weakens before it recovers. The central bank expects a fall of 0.5% in 2026 and the OECD one of 0.6%, then growth of 2.3% in 2027 and 2.9% in 2028. The World Bank is more hopeful, with growth of 0.8% in 2026 and 3.0% in 2027.",
    "refs": [
-    6
+    7,
+    9
    ]
   },
   {
@@ -53,7 +57,7 @@
    "text": "The next presidential and parliamentary elections are due by November 2029. Kast's term runs from 2026 to 2030.",
    "refs": [
     2,
-    12
+    15
    ]
   },
   {
@@ -70,7 +74,7 @@
    "date": "2029-11",
    "text": "Latest date for the next presidential and parliamentary elections",
    "refs": [
-    12
+    15
    ]
   }
  ],
@@ -87,7 +91,7 @@
   "text": "The Party of the People sits as an independent bloc, tied to neither the government nor the opposition; it appears below as opposition only because no other role fits. The National Libertarian Party split from the Republicans and backs the government without joining it.",
   "refs": [
    2,
-   21
+   24
   ]
  },
  "parties": [
@@ -104,7 +108,7 @@
    ],
    "refs": [
     2,
-    22
+    25
    ]
   },
   {
@@ -119,8 +123,8 @@
    ],
    "refs": [
     2,
-    23,
-    24
+    26,
+    27
    ]
   },
   {
@@ -136,8 +140,8 @@
    ],
    "refs": [
     2,
-    25,
-    26
+    28,
+    29
    ]
   },
   {
@@ -146,11 +150,17 @@
    "role": "support",
    "position": "Libertarian, ultraconservative",
    "seats": 8,
-   "aims": [],
+   "aims": [
+    "End the property tax on a family's first home for owners of all ages (2026)",
+    "Abolish 16 ministries and cut the number of public workers by 200,000 (2025 campaign)",
+    "Sell a part of the state copper company Codelco and the oil company ENAP, and all of the public broadcaster TVN (2025 campaign)"
+   ],
    "refs": [
     2,
     3,
-    21
+    24,
+    30,
+    31
    ]
   },
   {
@@ -164,7 +174,7 @@
    ],
    "refs": [
     2,
-    27
+    32
    ]
   },
   {
@@ -179,8 +189,8 @@
    ],
    "refs": [
     2,
-    28,
-    29
+    33,
+    34
    ]
   },
   {
@@ -189,11 +199,17 @@
    "role": "opposition",
    "position": "Communist, reformist",
    "seats": 12,
-   "aims": [],
+   "aims": [
+    "A tax on large fortunes to pay for health care, instead of the lower tax on companies (2026)",
+    "An emergency family income from the state for people without work (2026)",
+    "A stronger state subsidy for jobs, and direct state purchases from small firms and small farms (2026)"
+   ],
    "refs": [
     2,
     3,
-    30
+    35,
+    36,
+    37
    ]
   },
   {
@@ -207,7 +223,7 @@
    ],
    "refs": [
     2,
-    31
+    38
    ]
   },
   {
@@ -222,7 +238,7 @@
    ],
    "refs": [
     2,
-    32
+    39
    ]
   },
   {
@@ -238,18 +254,18 @@
    ],
    "refs": [
     2,
-    33,
-    34
+    40,
+    41
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Chile. In the south, in the Arauco and Malleco provinces, the long Mapuche land conflict goes on: some Mapuche groups burn trucks and property of forestry firms, and in 2022 the Chamber of Deputies declared four of them terrorist organisations, while other Mapuche groups use talks and non-violent means. Bombings of public places, banks and cash machines have also happened since the 1980s. Several Mapuche groups, among them Resistencia Ancestral Mapuche, press for a state or an autonomous area called Wallmapu.",
   "refs": [
-   8,
-   9,
-   10,
-   11
+   11,
+   12,
+   13,
+   14
   ],
   "groups": [
    {
@@ -264,8 +280,8 @@
     ],
     "now": "Has used violent tactics since 1998, such as burning trucks and property of forestry firms. The Chamber of Deputies declared it, with three other groups, an illegal terrorist organisation in May 2022.",
     "refs": [
-     9,
-     11
+     12,
+     14
     ]
    }
   ]
@@ -277,44 +293,44 @@
     "title": "Population",
     "text": "A woman in Chile has 1.1 children on average, about half of what keeps a population stable, and the UN expects only 1.2 in 2050. It expects the population to peak at 20.5 million in 2041 and to fall to 13.4 million in 2100 (the 2024 census counted 18.5 million, lower than the UN estimate for 2026). By 2050 the median age rises from 37 to 49 and people over 65 grow from 15% to 27%, so fewer workers will support more pensioners. Migration works against the fall: since democracy returned, Chile has had more people arriving than leaving, and in the 2017 census about 1.2 million Latin American immigrants lived there, the largest group Venezuelan. Whether this continues will decide how fast the workforce shrinks.",
     "refs": [
-     13,
-     14
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "AI use is above the world average: 23% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2022, 28% of workers were in occupations that AI can change, but only 2.5% in occupations where most tasks could be automated. Chile has a national AI policy for 2021 to 2030. Its researchers at CENIA, the National Center of Artificial Intelligence, launched Latam-GPT in 2026, an open-source language model trained on Latin American culture. The state tests AI to check public procurement, where human experts cover less than 1% of cases. The World Bank sees AI, together with critical minerals, as a chance for better jobs. Unemployment rose from 8.0% in December 2025 to 9.4% in June 2026, so new jobs are needed first.",
     "refs": [
-     4,
-     7,
-     15,
-     16,
-     17
-    ]
-   },
-   {
-    "title": "Economy",
-    "text": "Chile became a high-income country and the first in South America to join the OECD, but its growth has lost speed: income per person grew 3.2% a year in the 2000s and 1.6% from 2020 to 2025. The World Bank expects only 0.8% growth in 2026 and 3.0% in 2027, when mining recovers. Public debt is near the self-imposed ceiling of 45% of GDP, and the credit rating has been cut by two notches, which limits room to spend. Poverty is the lowest in the region, but 15% to 30% of households still lack something basic, such as housing, work or security.",
-    "refs": [
-     7
-    ]
-   },
-   {
-    "title": "Climate and energy",
-    "text": "Chile expects more wildfires, floods, landslides and droughts, and rising seas; farming, fisheries and water supply are the most exposed. Desertification threatens 27% to 43% of the land of Chile, Bolivia, Ecuador and Peru. On energy Chile has moved fast: wind and solar made more power than coal in 2022, and in 2024 new renewables gave 59% of the electricity. Chile has committed to net zero by 2050. In March 2026 President Kast suspended 43 environmental regulations.",
-    "refs": [
-     4,
+     5,
+     8,
      18,
      19,
      20
     ]
    },
    {
+    "title": "Economy",
+    "text": "Chile became a high-income country and the first in South America to join the OECD, but its growth has lost speed: income per person grew 3.2% a year in the 2000s and 1.6% from 2020 to 2025. The World Bank expects only 0.8% growth in 2026 and 3.0% in 2027, when mining recovers. Public debt is near the self-imposed ceiling of 45% of GDP, and the credit rating has been cut by two notches, which limits room to spend. Poverty is the lowest in the region, but 15% to 30% of households still lack something basic, such as housing, work or security.",
+    "refs": [
+     8
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Chile expects more wildfires, floods, landslides and droughts, and rising seas; farming, fisheries and water supply are the most exposed. Desertification threatens 27% to 43% of the land of Chile, Bolivia, Ecuador and Peru. On energy Chile has moved fast: wind and solar made more power than coal in 2022, and in 2024 new renewables gave 59% of the electricity. Chile has committed to net zero by 2050. In March 2026 President Kast suspended 43 environmental regulations.",
+    "refs": [
+     5,
+     21,
+     22,
+     23
+    ]
+   },
+   {
     "title": "Society",
     "text": "Several regional movements want self-rule: Mapuche groups propose Wallmapu, and others propose a state of Patagonia or autonomy for Chiloé, Arica y Parinacota and Magallanes, and more autonomy for Aysén. In Greater Santiago, 28% and 31% of the residents of two central communes, Santiago Centro and Independencia, were Latin American immigrants in 2017.",
     "refs": [
-     9,
-     14
+     12,
+     17
     ]
    }
   ]
@@ -336,6 +352,12 @@
    "date": "2026-10-01"
   },
   {
+   "title": "Mega reforma de Kast: ¿Cuáles son las primeras normas que entrarán en vigencia tras su promulgación?",
+   "url": "https://www.cnnchile.com/negocios/megareforma-kast-primeras-normas-vigencia-tras-promulgacion/",
+   "date": "2026-10-09",
+   "publisher": "CNN Chile"
+  },
+  {
    "title": "2026 in Chile",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392493573",
    "date": "2026-12-20"
@@ -355,6 +377,18 @@
    "url": "https://www.worldbank.org/en/country/chile/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "IPoM de diciembre proyecta que inflación llegará al 5% y economía chilena caerá 0,5% en 2026",
+   "url": "https://www.24horas.cl/actualidad/economia/ipom-de-diciembre-proyecta-que-economia-chilena-caera",
+   "date": "2026-12-16",
+   "publisher": "24 Horas (TVN)"
+  },
+  {
+   "title": "Encuesta Nacional de Empleo, trimestre agosto-octubre 2026",
+   "url": "https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/presentacion-empleo-aso-26_v1.pdf?sfvrsn=e63f9201_2",
+   "date": "2026-11-27",
+   "publisher": "Instituto Nacional de Estadísticas (INE)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -455,6 +489,18 @@
    "publisher": "Renovación Nacional"
   },
   {
+   "title": "\"Vamos a eliminar 16 ministerios\": Kaiser rectifica propuestas y defiende privatización de Codelco, ENAP y TVN",
+   "url": "https://www.meganoticias.cl/nacional/496867-johannes-kaiser-vamos-a-eliminar-16-ministerios-rectifica-propuestas-privatizacion-codelco-enap-tvn-brk-27-08-2025.html",
+   "date": "2025-08-27",
+   "publisher": "Meganoticias"
+  },
+  {
+   "title": "Johannes Kaiser exige a Kast cumplir promesa de campaña sobre \"eliminar contribuciones a la primera vivienda para todos\"",
+   "url": "https://www.meganoticias.cl/nacional/520125-kaiser-exige-a-kast-cumplir-promesa-sobre-contribuciones-y-respalda-en-general-la-ley-de-reconstruccion.html",
+   "date": "2026-04-22",
+   "publisher": "Meganoticias"
+  },
+  {
    "title": "Frente Amplio (Chilean political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389038001",
    "date": "2026-12-01"
@@ -474,6 +520,18 @@
    "title": "Communist Party of Chile",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388978238",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Bancadas legislativas y dirección del PC fijaron posición común frente a megaproyecto del gobierno",
+   "url": "https://elsiglo.cl/bancadas-legislativas-y-direccion-del-pc-fijaron-posicion-comun-frente-a-megaproyecto-del-gobierno/",
+   "date": "2026-07-09",
+   "publisher": "El Siglo"
+  },
+  {
+   "title": "PC propone un IFE para cesantes: \"Que vaya directo y al hueso a la gente que está sufriendo\"",
+   "url": "https://www.24horas.cl/actualidad/politica/pc-propone-un-ife-para-cesantes",
+   "date": "2026-10-13",
+   "publisher": "24 Horas (TVN)"
   },
   {
    "title": "Party for Democracy (Chile)",

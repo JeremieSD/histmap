@@ -19,21 +19,23 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "No party won a majority in the election of 25 May 2025. The National Democratic Party (NDP) won 18 of the 51 seats and the Progressive Reform Party (VHP) of outgoing president Chan Santokhi won 17. The NDP formed a coalition with five parties, including the General Liberation and Development Party and the National Party of Suriname. The six parties together hold 34 seats. NDP leader Jennifer Geerlings-Simons became the first woman president of the country. The VHP is the opposition. Chan Santokhi stopped being its chairman on 30 March 2026.",
+   "text": "No party won a majority in the election of 25 May 2025. The National Democratic Party (NDP) won 18 of the 51 seats and the Progressive Reform Party (VHP) of outgoing president Chan Santokhi won 17. The NDP formed a coalition with five parties, including the General Liberation and Development Party and the National Party of Suriname. The six parties together hold 34 seats. In September 2026 Ronnie Brunswijk, whose General Liberation and Development Party has 6 of them, threatened to leave because of a dispute about posts. NDP leader Jennifer Geerlings-Simons became the first woman president of the country. The VHP is the opposition. Chan Santokhi stopped being its chairman on 30 March 2026.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Gold makes up 60% to 80% of export earnings, and oil adds about 10% of GDP, with the state company Staatsolie as the main producer. Bauxite ended as a main earner after Alcoa stopped its operations. Inflation was 9.2% in 2025 and unemployment 7.8%; the World Bank says inflation averaged about 11% in the first half of 2026, because of weather damage and higher energy prices. The World Bank's newest overview puts growth at 2.7% in 2025 and expects 3.9% in 2026, helped by investment ahead of offshore oil in 2028.",
+   "text": "Gold makes up 60% to 80% of export earnings, and oil adds about 10% of GDP, with the state company Staatsolie as the main producer. Bauxite ended as a main earner after Alcoa stopped its operations. Inflation was 9.2% in 2025 and unemployment 7.8%; the World Bank says inflation averaged about 11% in the first half of 2026, because of weather damage and higher energy prices. It fell to 7.3% in September, says the Suriname Economic Oversight Board, which warns that the exchange rate is still fragile. The World Bank's newest overview puts growth at 2.7% in 2025 and expects 3.9% in 2026, helped by investment ahead of offshore oil in 2028.",
    "refs": [
-    4,
     5,
     6,
-    7
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -43,24 +45,25 @@
    "text": "The coalition governs with 34 of 51 seats until the next election, due on 25 May 2030.",
    "refs": [
     1,
-    9
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth speeds up with oil: the World Bank forecasts 3.9% in 2026 and 4.6% in 2027, followed by a sharp jump to 21.5% in 2028 when offshore oil production starts.",
    "refs": [
-    6,
-    7
+    7,
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how long the six-party coalition stays together. The NDP has only 18 of its 34 seats, and its partners each represent a different community, such as Maroon or Javanese Surinamese voters.",
+   "text": "It is open how long the six-party coalition stays together. The NDP has only 18 of its 34 seats, and its partners each represent a different community. In September 2026 one of them, the ABOP, threatened to leave.",
    "refs": [
     1,
-    10,
-    11
+    4,
+    12,
+    13
    ]
   }
  ],
@@ -70,7 +73,7 @@
    "text": "Latest date for the next parliamentary election and the election of the president",
    "refs": [
     1,
-    9
+    11
    ]
   }
  ],
@@ -86,7 +89,7 @@
  "partiesNote": {
   "text": "The National Assembly elects the president by a two-thirds vote. If it cannot agree, a larger People's Assembly, which adds regional and municipal members, votes by simple majority.",
   "refs": [
-   4
+   5
   ]
  },
  "parties": [
@@ -103,8 +106,8 @@
    ],
    "refs": [
     1,
-    19,
-    20
+    21,
+    22
    ]
   },
   {
@@ -120,8 +123,8 @@
    ],
    "refs": [
     1,
-    10,
-    21
+    12,
+    23
    ]
   },
   {
@@ -136,8 +139,8 @@
    ],
    "refs": [
     1,
-    22,
-    23
+    24,
+    25
    ]
   },
   {
@@ -146,10 +149,16 @@
    "role": "government",
    "position": "Javanese Surinamese interests",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "A state old-age pension of about 200 US dollars a month that rises with inflation, with free medical care (2025 campaign)",
+    "Free education at all levels and more student finance (2025 programme)",
+    "Revise the constitution and strengthen local government (2025 programme)"
+   ],
    "refs": [
     1,
-    11
+    13,
+    26,
+    27
    ]
   },
   {
@@ -158,10 +167,15 @@
    "role": "government",
    "position": "Social democratic",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Give the districts their own budgets, an elected head and a strong district parliament (2025 campaign)",
+    "Lower taxes on work, profit and dividends, and act against tax evasion (2025 campaign)"
+   ],
    "refs": [
     1,
-    24
+    26,
+    28,
+    29
    ]
   },
   {
@@ -170,10 +184,15 @@
    "role": "government",
    "position": "Christian democratic",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Less power for the president, more for parliament, and a direct election of the head of state (2025 programme)",
+    "An anti-corruption task force, compulsory declarations of assets and an online portal with all state spending (2025 programme)",
+    "Give out state land through a digital register, and take it back after misuse (2025 programme)"
+   ],
    "refs": [
     1,
-    25
+    26,
+    30
    ]
   },
   {
@@ -189,15 +208,15 @@
    "refs": [
     1,
     3,
-    26,
-    27
+    31,
+    32
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Suriname.",
   "refs": [
-   8
+   10
   ],
   "groups": []
  },
@@ -208,42 +227,42 @@
     "title": "Population",
     "text": "Suriname is small: about 645,000 people by the UN estimate, while the national estimate for 2022 was 624,900. A woman has 2.2 children on average, near the level that keeps a population stable, and the UN expects the rate to fall to 1.9 in 2050. The population then grows only slowly, to 734,000 in 2050, and peaks at about 753,000 in 2071 before it falls to 709,000 in 2100. The median age rises from 29 to 36 by 2050, and the share of people over 65 from 9% to 15%, a slow ageing. Birth rates differ by group: in 2012 Maroon women had 4.5 children and Indo-Surinamese women 1.8.",
     "refs": [
-     12,
-     13
+     14,
+     15
     ]
    },
    {
     "title": "AI and work",
     "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, while the world figure was 18.8% by mid-2026. In 2016, 24% of workers were in occupations that AI can change, and 5% in occupations where most tasks could be automated. Suriname has an economy of mining and, soon, oil, and its problem is skills: the World Bank says that shortages of skilled workers hold back growth. The World Bank's report on AI names tax collection as one area where AI can help developing countries, and better tax collection is a priority of the Surinamese government.",
     "refs": [
-     7,
-     14,
-     15,
-     16
+     8,
+     16,
+     17,
+     18
     ]
    },
    {
     "title": "Economy",
     "text": "Mining gives nearly half of public revenue and more than 80% of exports. Offshore oil production is expected from 2028, and the World Bank projects growth of 21.5% in that year. The income can bring central government debt down from 106% of GDP in March 2026 to about 67% by 2028, and poverty from 19.6% to 14.3%. The World Bank also warns of Dutch disease (a rising currency and oil income that hurt other industries), and of weak governance. By a wider measure that counts health, schooling and nutrition, 46.5% of people were poor in 2022, mostly in the interior. Whether oil income creates work and pays for services there will decide this.",
     "refs": [
-     7
+     8
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Forest covers 94.5% of the country, and Suriname has claimed a net-negative carbon economy since at least 2014. Gold mining and logging threaten this forest. The danger lies on the coast: 90% of human activity is on the low northern coast, and 68% of the population lives in areas at risk from sea level rise. Rivers flooded in 2006 and 2015 and people died. In its 2020 pledge, Suriname promised 35% renewable energy by 2030. Salt water and floods will test farming, which made up 9% of GDP in 2012.",
     "refs": [
-     7,
-     17,
-     18
+     8,
+     19,
+     20
     ]
    },
    {
     "title": "Society",
     "text": "No ethnic group is a majority in Suriname, and many institutions, including political parties, follow ethnic lines. Most people live in the coastal plain, and Paramaribo has nearly half of the population. The groups have different birth rates, so the balance between them can change slowly. With parties that follow these lines, new income, such as oil, may be argued over by communities as well as by parties.",
     "refs": [
-     4,
-     13
+     5,
+     15
     ]
    }
   ]
@@ -265,6 +284,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Brunswijk houdt vertrek ABOP uit coalitie open: \"Als de emmer overloopt, gaan we eruit\"",
+   "url": "https://www.srherald.com/suriname/2026/09/24/brunswijk-houdt-vertrek-abop-uit-coalitie-open-als-de-emmer-overloopt-gaan-we-eruit/",
+   "date": "2026-09-24",
+   "publisher": "Suriname Herald"
+  },
+  {
    "title": "Suriname",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391618344",
    "date": "2026-12-15"
@@ -284,6 +309,12 @@
    "url": "https://www.worldbank.org/en/country/suriname/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Inflatie in Suriname daalt verder, maar SEOB waarschuwt voor kwetsbaar economisch herstel",
+   "url": "https://www.gfcnieuws.com/inflatie-in-suriname-daalt-verder-maar-seob-waarschuwt-voor-kwetsbaar-economisch-herstel/",
+   "date": "2026-12-06",
+   "publisher": "GFC Nieuws"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -370,9 +401,27 @@
    "publisher": "Suriname Herald"
   },
   {
+   "title": "Vergelijking verkiezingsprogramma's 2025",
+   "url": "https://binisuriname.sr/data/images/publicaties/Wie%20scoort%20wie%20Faalt%20Verkiezingsprogrammas%202025.pdf",
+   "date": "2025-05",
+   "publisher": "Burger Initiatief voor Participatie en Goed Bestuur (BINI)"
+  },
+  {
+   "title": "Pertjajah Luhur belooft hogere AOV na verkiezingen 2025",
+   "url": "https://www.gfcnieuws.com/pertjajah-luhur-belooft-hogere-aov-na-verkiezingen-2025/",
+   "date": "2025-01-07",
+   "publisher": "GFC Nieuws"
+  },
+  {
    "title": "Brotherhood and Unity in Politics",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388982316",
    "date": "2026-12-01"
+  },
+  {
+   "title": "BEP wil radicale koerswijziging",
+   "url": "https://www.surinametimes.com/artikel/bep-wil-radicale-koerswijziging",
+   "date": "2025-05",
+   "publisher": "Times of Suriname"
   },
   {
    "title": "Alternative 2020",

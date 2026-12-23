@@ -19,29 +19,34 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Orsi of the Broad Front beat Álvaro Delgado of the Republican Coalition in the runoff of 24 November 2024 and took office on 1 March 2025. The left-wing coalition returned to power after five years in opposition. In the 99-seat Chamber of Representatives the Broad Front has 48 seats, and the right-wing Republican Coalition, which is the opposition, has 49. Two seats belong to the new party Sovereign Identity. In the Senate the Broad Front has 16 of the 30 elected seats, and Vice President Carolina Cosse, who is from the same party, also votes there.",
+   "text": "Orsi of the Broad Front beat Álvaro Delgado of the Republican Coalition in the runoff of 24 November 2024 and took office on 1 March 2025. The left-wing coalition returned to power after five years in opposition. In the 99-seat Chamber of Representatives the Broad Front has 48 seats, and the right-wing Republican Coalition, which is the opposition, has 49. Two seats belong to the new party Sovereign Identity. In August 2026 the yearly budget bill passed the Chamber by only 50 votes to 49, with the two votes of Open Cabildo, a member of the Republican Coalition. In the Senate the Broad Front has 16 of the 30 elected seats, and Vice President Carolina Cosse, who is from the same party, also votes there.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026. The World Bank says inflation was 3.6% in 2025, below the central bank's target, and unemployment was 7.5%. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
+   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026; the economy minister expects 1.3% to 1.4%. After a fall in the second quarter, the economy was 1.5% larger in the third quarter than a year before, says the central bank. Inflation rose from 3.6% in 2025, below the central bank's target, to 5.04% in November 2026. Unemployment was 7.5% in 2025. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
    "refs": [
-    5,
-    6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
    "title": "Foreign relations",
    "text": "The EU–Mercosur trade agreement was ratified by Uruguay on 26 February and took effect on 1 May. Montevideo hosted the 69th summit of the Mercosur heads of state on 4 December. Pope Leo XIV arrived in Montevideo on 6 November as part of a 12-day tour of Latin America.",
    "refs": [
-    5
+    7
    ]
   }
  ],
@@ -51,22 +56,25 @@
    "text": "Uruguay votes for president and Parliament on 28 October 2029. Orsi cannot run again, because the constitution bars immediate re-election, so the Broad Front must choose a new candidate.",
    "refs": [
     1,
-    10,
-    11
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low: the World Bank forecasts 1.6% in 2026, 1.9% in 2027 and 2.1% in 2028.",
+   "text": "Growth stays low: the World Bank forecasts 1.6% in 2026, 1.9% in 2027 and 2.1% in 2028. The economy minister expects 1.3% to 1.4% in 2026.",
    "refs": [
-    7
+    9,
+    12
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the government passes laws. The Broad Front has 48 of 99 seats in the Chamber, while the Republican Coalition has 49, and Sovereign Identity holds the other 2 seats, so close votes can depend on it.",
+   "text": "It is open how the government passes laws. The Broad Front has a majority in the Senate but only 48 of 99 seats in the Chamber. In August 2026 the budget bill passed there by 50 votes to 49, with the two votes of Open Cabildo.",
    "refs": [
-    2
+    2,
+    5,
+    6
    ]
   }
  ],
@@ -75,7 +83,7 @@
    "date": "2029-10-28",
    "text": "Presidential and parliamentary election",
    "refs": [
-    10
+    15
    ]
   }
  ],
@@ -92,7 +100,7 @@
   "text": "The National Party, the Colorado Party, Open Cabildo and the Independent Party form the Republican Coalition, which has 49 seats in the Chamber and is led by former president Luis Lacalle Pou. The two seats of Sovereign Identity belong to neither bloc.",
   "refs": [
    2,
-   20
+   25
   ]
  },
  "parties": [
@@ -110,7 +118,7 @@
    "refs": [
     2,
     4,
-    21
+    26
    ]
   },
   {
@@ -125,9 +133,9 @@
    ],
    "refs": [
     2,
-    22,
-    23,
-    24
+    27,
+    28,
+    29
    ]
   },
   {
@@ -142,9 +150,9 @@
    ],
    "refs": [
     2,
-    24,
-    25,
-    26
+    29,
+    30,
+    31
    ]
   },
   {
@@ -159,7 +167,7 @@
    ],
    "refs": [
     2,
-    27
+    32
    ]
   },
   {
@@ -168,17 +176,25 @@
    "role": "opposition",
    "position": "Far-right, anti-establishment",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "Make vaccination a medical act on which parents decide freely",
+    "Abolish the National Human Rights Institution and the parliamentary commissioner",
+    "No pay for local mayors and councillors",
+    "Open the sessions of parliamentary committees to the public"
+   ],
    "refs": [
     2,
-    28
+    33,
+    34,
+    35,
+    36
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Uruguay.",
   "refs": [
-   9
+   14
   ],
   "groups": []
  },
@@ -189,28 +205,28 @@
     "title": "Population",
     "text": "A woman in Uruguay has 1.4 children, far under the 2.1 that keeps a population stable, and the UN expects the rate to stay there until 2050 and to reach only 1.5 in 2100. The population of 3.38 million has stopped growing. The UN expects 3.25 million in 2050 and 2.25 million in 2100. The median age rises from 37 to 45 by 2050, and the share of people over 65 from 16% to 23%, while the share of people of working age falls from 66% to 63%. This means fewer young people to fill schools and jobs and more retired people to support. Emigration adds to this: an estimated 500,000 Uruguayans left over four decades, mostly for Argentina, Brazil and Europe.",
     "refs": [
-     12,
-     13
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "Uruguay is above the world average in AI use: 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2025, 29% of workers were in occupations that AI can change, and 8.3% in occupations where most tasks could be automated. The state has a National AI Strategy for 2024 to 2030, run by the digital government agency AGESIC, and a 2023 law that gave AGESIC the task of building it. In June 2024 AGESIC gave Parliament recommendations for a regulatory framework. In 2026 an agreement was made for a 500 MW data centre complex with 350 MW of solar power, which fits a country whose electricity is almost all renewable.",
     "refs": [
-     6,
-     12,
-     14,
-     15,
-     16,
-     17
+     8,
+     17,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
     "text": "Uruguay is a high-income country with strong institutions and the largest middle class in the region, but growth has been slow since 2015. The World Bank expects 1.6% in 2026 and about 2% in the medium term. It names weak school results for the income level and limited links to the world economy as structural problems. Poverty is twice as high among children and Afro-descendant people. The World Bank says that the slowdown is a challenge for public finances; an older population may add to that, through the cost of pensions and health care.",
     "refs": [
-     8,
-     12
+     10,
+     17
     ]
    },
    {
@@ -218,9 +234,9 @@
     "text": "Uruguay has already done the hardest part of the energy change: 98% of its electricity came from renewable sources in 2025, mostly hydropower, wind and biomass. Hydropower depends on rain, and a historic drought from October 2022 to August 2023 cut growth to 0.8%. Temperatures are expected to rise by 3 °C by 2100, with more rain; the floods of 2018 in Uruguay and Argentina caused about US$2.5 billion of damage. The largest source of emissions is now transport, which made up about 60% of emissions in 2019, so the next step is in cars and trucks, not in power.",
     "refs": [
      1,
-     8,
-     18,
-     19
+     10,
+     23,
+     24
     ]
    }
   ]
@@ -247,6 +263,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Diputados aprobó en general la Rendición de Cuentas tras una sesión de más de 18 horas",
+   "url": "https://www.subrayado.com.uy/diputados-aprobo-general-la-rendicion-cuentas-una-sesion-mas-18-horas-n1015604",
+   "date": "2026-08-18",
+   "publisher": "Subrayado"
+  },
+  {
+   "title": "La Cámara de Senadores aprobó en general la Rendición de Cuentas solo con los votos del Frente Amplio",
+   "url": "https://ladiaria.com.uy/politica/articulo/2026/9/la-camara-de-senadores-aprobo-en-general-la-rendicion-de-cuentas-solo-con-los-votos-del-frente-amplio/",
+   "date": "2026-09-22",
+   "publisher": "la diaria"
+  },
+  {
    "title": "2026 in Uruguay",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392604481",
    "date": "2026-12-21"
@@ -266,6 +294,24 @@
    "url": "https://www.worldbank.org/en/country/uruguay/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "El PIB creció 1,5% interanual en el tercer trimestre y la actividad económica subió 1,1% frente al trimestre previo, según el BCU",
+   "url": "https://ladiaria.com.uy/economia/articulo/2026/12/el-pib-crecio-15-interanual-en-el-tercer-trimestre-y-la-actividad-economica-subio-11-frente-al-trimestre-previo-segun-el-bcu/",
+   "date": "2026-12-16",
+   "publisher": "la diaria"
+  },
+  {
+   "title": "La economía uruguaya recuperó impulso en el tercer trimestre, pero crecerá menos de lo esperado en 2026",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/17/la-economia-uruguaya-recupero-impulso-en-el-tercer-trimestre-pero-crecera-menos-de-lo-esperado-en-2026/",
+   "date": "2026-12-17",
+   "publisher": "Infobae"
+  },
+  {
+   "title": "Índice de Precios del Consumo (IPC) Noviembre 2026",
+   "url": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones/indice-precios-del-consumo-ipc-noviembre-2026",
+   "date": "2026-12",
+   "publisher": "Instituto Nacional de Estadística (INE)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -370,6 +416,24 @@
    "title": "Sovereign Identity",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389038591",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Un semestre con la familia Salle en el Parlamento",
+   "url": "https://www.elobservador.com.uy/nacional/un-semestre-la-familia-salle-el-parlamento-el-libro-que-le-recomendo-oddone-los-20-masones-colorados-y-la-trastienda-politica-n6014051",
+   "date": null,
+   "publisher": "El Observador"
+  },
+  {
+   "title": "\"Acomodo político\": Salle criticó Comisionado Parlamentario para la Niñez y Adolescencia",
+   "url": "https://www.montevideo.com.uy/Noticias/-Acomodo-politico--Salle-critico-Comisionado-Parlamentario-para-la-Ninez-y-Adolescencia-uc961486",
+   "date": null,
+   "publisher": "Montevideo Portal"
+  },
+  {
+   "title": "\"La República necesita más luz\": Salle busca que sesiones de comisiones sean públicas",
+   "url": "https://www.montevideo.com.uy/Noticias/-La-Republica-necesita-mas-luz--Salle-busca-que-sesiones-de-comisiones-sean-publicas-uc935947",
+   "date": null,
+   "publisher": "Montevideo Portal"
   }
  ]
 }

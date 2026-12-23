@@ -19,34 +19,41 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Noboa won the runoff of 13 April 2025 with 55.63% of the vote against Luisa González of the Citizen Revolution Movement. International observers called the vote free and fair and rejected her claims of fraud. In the National Assembly his National Democratic Action (ADN) has 66 of 151 seats and the Citizen Revolution Movement, led by former president Rafael Correa, has 65. Independent groups, such as Pachakutik and the Christian Social Party, hold the balance with 19 seats.",
+   "text": "Noboa won the runoff of 13 April 2025 with 55.63% of the vote against Luisa González of the Citizen Revolution Movement. International observers called the vote free and fair and rejected her claims of fraud. In the National Assembly his National Democratic Action (ADN) has 66 of 151 seats and the Citizen Revolution Movement, led by former president Rafael Correa, has 65. Independent groups, such as Pachakutik and the Christian Social Party, hold the balance with 19 seats. In the local elections of 29 November ADN won 23 mayoralties, among them Guayaquil. Candidates of the Citizen Revolution won 44, among them Quito, but on the lists of other parties: the electoral court suspended the movement in March because of a money-laundering investigation, for which González is in detention, and in December extended this to up to 24 months.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Security",
-   "text": "Criminal gangs and drug trafficking are the main problem. On 14 March the government began a nightly curfew in four provinces, and on 17 March it sent 75,000 soldiers and police officers to enforce it. On 6 March the United States bombed a camp of FARC dissidents near the Colombian border, at Ecuador's request, after joint anti-drug operations began on 2 March. In February police arrested the mayor of Guayaquil and ten others in a money-laundering investigation.",
+   "text": "Criminal gangs and drug trafficking are the main problem. On 14 March the government began a nightly curfew in four provinces, and on 17 March it sent 75,000 soldiers and police officers to enforce it. On 6 March the United States bombed a camp of FARC dissidents near the Colombian border, at Ecuador's request, after joint anti-drug operations began on 2 March. The interior ministry counted 6,286 homicides from January to September, 8% fewer than in the same months of 2025. In February police arrested the mayor of Guayaquil and ten others in a money-laundering investigation.",
    "refs": [
-    1
+    1,
+    6
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Ecuador has moved closer to the United States and Israel. In August Israel signed deals on counterterrorism and economic ties with Ecuador. In March Ecuador expelled the Cuban ambassador and his staff. A trade fight with Colombia began in January, with a 30% tariff on each side. In March Colombia accused Ecuador of an airstrike on the border that killed 27 people. The United States put a 10% tariff on Ecuador in July.",
+   "text": "Ecuador has moved closer to the United States and Israel. In August Israel signed deals on counterterrorism and economic ties with Ecuador. In March Ecuador expelled the Cuban ambassador and his staff. A trade fight with Colombia began in January with a 30% tariff on each side, and both lifted their tariffs in June. In March Colombia accused Ecuador of an airstrike on the border that killed 27 people. The United States put a 10% tariff on Ecuador in July.",
    "refs": [
-    1
+    1,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "The World Bank estimates that growth rose to 3.7% in 2025, and its newer overview expects 2.8% in 2026. Inflation was 0.7% and unemployment 3.3% in 2025. Oil, bananas and shrimp are main exports; oil gave about a third of export earnings in 2017.",
+   "text": "The World Bank estimates that growth rose to 3.7% in 2025, and its newer overview expects 2.8% in 2026. The central bank expects 2.7% and warns that a strong El Niño could take 1.4 points off growth in 2027. Inflation rose from 0.7% in 2025 to 2% in November 2026, as fuel became dearer, and unemployment was 2.8%, says the statistics office. Oil, bananas and shrimp are main exports; oil gave about a third of export earnings in 2017.",
    "refs": [
-    4,
-    5,
-    6
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   }
  ],
@@ -60,17 +67,18 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays steady: the World Bank expects 2.8% in 2026, after 3.7% in 2025.",
+   "text": "Growth slows: the World Bank expects 2.8% in 2026, after 3.7% in 2025. The central bank expects 2.7%, and warns that a strong El Niño could take 1.4% off growth in 2027.",
    "refs": [
-    5,
-    6
+    9,
+    10,
+    13
    ]
   },
   {
    "likelihood": "likely",
    "text": "Ecuador votes for president and the National Assembly in 2029; the legal term ends in May 2029.",
    "refs": [
-    19
+    28
    ]
   },
   {
@@ -86,7 +94,7 @@
    "date": "2029-05",
    "text": "Latest date for the next presidential and National Assembly elections",
    "refs": [
-    19
+    28
    ]
   }
  ],
@@ -118,8 +126,8 @@
    ],
    "refs": [
     2,
-    28,
-    29
+    37,
+    38
    ]
   },
   {
@@ -134,8 +142,8 @@
    ],
    "refs": [
     2,
-    30,
-    31
+    39,
+    40
    ]
   },
   {
@@ -149,7 +157,7 @@
    ],
    "refs": [
     2,
-    32
+    41
    ]
   },
   {
@@ -158,10 +166,15 @@
    "role": "opposition",
    "position": "Centre-right",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Lower taxes, and more oil production outside the Yasuní ITT field (2025 campaign)",
+    "Police patrols in every neighbourhood, and prisons under the control of police and soldiers (2025 campaign)",
+    "A referendum on prison for corrupt judges and prosecutors who let criminals go free (2025 campaign)"
+   ],
    "refs": [
     2,
-    33
+    42,
+    43
    ]
   },
   {
@@ -177,7 +190,7 @@
    ],
    "refs": [
     2,
-    34
+    44
    ]
   }
  ],
@@ -185,12 +198,12 @@
   "text": "Since 9 January 2024 the government has treated organised crime groups as a war: it declared an internal state of war after the leader of Los Choneros escaped from prison. The fighting began in the prisons after the murder of a gang leader in December 2020. One count of ongoing conflicts gives 4,059 deaths in 2025 and 3,556 in 2026. The Uppsala Conflict Data Program counted far fewer: 353 deaths in 2025 and 54 up to September 2026 (provisional). Since March 2026 US forces take part in the fight at the government's request. A small communist insurgency, begun in 1993, also goes on.",
   "refs": [
    1,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
   ],
   "groups": [
    {
@@ -205,10 +218,10 @@
     ],
     "now": "The most notable opponent in the government's war. Its leader José Adolfo Macías Villamar escaped from prison in Guayaquil in January 2024, which led to the state of war; he was later captured and extradited. It is at war with the groups that split from it in 2020.",
     "refs": [
-     9,
-     10,
-     13,
-     14
+     16,
+     17,
+     20,
+     21
     ]
    },
    {
@@ -223,8 +236,8 @@
     ],
     "now": "Broke away from Los Choneros in 2020 and fights it for the prisons and the drug trade. It hires out hitmen, exports cocaine and has allies in Mexico and Colombia.",
     "refs": [
-     9,
-     15
+     16,
+     22
     ]
    },
    {
@@ -239,8 +252,8 @@
     ],
     "now": "Split from Los Choneros in 2020 and is its rival. It is allied with Los Lobos and Los Chone Killers.",
     "refs": [
-     9,
-     16
+     16,
+     23
     ]
    },
    {
@@ -249,15 +262,17 @@
     "stance": "fights",
     "kind": "Criminal group of FARC dissidents and former paramilitaries",
     "area": "Putumayo in Colombia and the Colombia–Ecuador border",
-    "strength": null,
+    "strength": "Around 1,000 fighters in all countries (2026, Colombian prosecutors)",
     "aims": [
      "Control of the movement of people and goods in its areas"
     ],
-    "now": "Produces and traffics in cocaine and marijuana, and sets curfews and roadblocks in its areas. US forces bombed it on 6 March 2026, when the US campaign Operation Southern Spear reached Ecuador.",
+    "now": "Lives from cocaine, marijuana and illegal gold, also in mining areas that it shares with Los Lobos in Ecuador. US forces bombed it on 6 March 2026, when the US campaign Operation Southern Spear reached Ecuador. Its chief, known as Araña, was extradited in September 2026.",
     "refs": [
-     11,
-     17,
-     18
+     18,
+     24,
+     25,
+     26,
+     27
     ]
    }
   ]
@@ -269,26 +284,26 @@
     "title": "Population",
     "text": "A woman in Ecuador has 1.8 children, below the 2.1 that keeps a population stable, and the UN expects 1.7 in 2050. The population still grows, from 18.4 million to 21.3 million in 2050, with a peak of 21.7 million around 2063. The median age rises from 30 to 40 by 2050, and the share of people over 65 from 9% to 17%, so the country will have to pay for old age while more than half of the work is still informal. About 11% of Ecuadorians, 1.5 million people, live abroad, mainly in Spain and the United States; an older estimate puts their remittances at 1.7 billion dollars a year, which one million people rely on. Migration therefore both drains workers and supports many families.",
     "refs": [
-     20,
-     21
+     29,
+     30
     ]
    },
    {
     "title": "AI and work",
     "text": "About 20% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world level of 18.8% by mid-2026. In 2025, 20% of workers were in occupations that AI can change and 1.1% in occupations where most tasks could be automated, below the world figure of 25% exposed. The only state AI rules are internal ones of one agency, the Superintendency of Economic Competition, which set an ethics code for its staff and opened an AI laboratory in 2025. The World Bank lists insecurity, energy limits and gaps in skills, together with informal work above 50%, as the brakes on development.",
     "refs": [
-     6,
-     22,
-     23,
-     24,
-     25
+     10,
+     31,
+     32,
+     33,
+     34
     ]
    },
    {
     "title": "Economy",
     "text": "Ecuador lives on oil, bananas, cocoa, shrimp and tourism, so it depends on world prices and natural disasters. Dollarisation since 2000 has kept inflation low. An IMF programme of US$5 billion was approved in May 2024, and in January 2026 Ecuador sold a US$4 billion bond, its first since 2019. The World Bank expects growth of 2.8% in 2026. One in five people is poor and one in ten extremely poor. The World Bank says that the economy needs security and more private investment for stronger growth.",
     "refs": [
-     6
+     10
     ]
    },
    {
@@ -296,16 +311,16 @@
     "text": "The main danger is the loss of the Andean glaciers, which supply 50% to 90% of the fresh water of Ecuador. By the end of 2018 the country had lost on average 53% of its glacier coverage, and the Carihuairazo glacier had lost 96% of its surface. The water supply is expected to keep falling. Droughts, floods and landslides come from the steep valleys and from weak land planning, and areas where about 20% of the people live are very vulnerable, mostly poorer regions on the coast and in the east. Ecuador has potential in hydro, solar and wind power. Its dependence on neighbours showed in January 2026, when Colombia suspended electricity sales in a trade dispute.",
     "refs": [
      1,
-     6,
-     26
+     10,
+     35
     ]
    },
    {
     "title": "Power and security",
     "text": "Ecuador was known as a peaceful country until the mid-2010s. The prison system was said to be out of state control in a 2022 report of the Inter-American Commission on Human Rights, and the gangs have used the dollar to launder money. Whether the state's war, with US help, ends the gangs or only changes their shape is the main open question: coca production is growing in neighbouring Colombia and Peru, and cocaine leaves Ecuador by sea from its Pacific ports.",
     "refs": [
-     9,
-     27
+     16,
+     36
     ]
    }
   ]
@@ -327,6 +342,30 @@
    "date": "2026-10-03"
   },
   {
+   "title": "Elecciones 2026: La alianza correísta consiguió 44 alcaldías y ADN se quedó con 23",
+   "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-alcaldias-cantones-correismo-adn-quito-guayaqui-138416/",
+   "date": "2026-12-09",
+   "publisher": "Primicias"
+  },
+  {
+   "title": "TCE suspende por 15 meses más a la Revolución Ciudadana, tras pedido de la Fiscalía",
+   "url": "https://www.primicias.ec/politica/tce-extiende-suspension-revolucion-ciudadana-fiscalia-correismo-138753/",
+   "date": "2026-12-05",
+   "publisher": "Primicias"
+  },
+  {
+   "title": "Los homicidios bajan en Ecuador, pero la violencia se ensaña con provincias como El Oro y Azuay",
+   "url": "https://www.extra.ec/noticia/ecuador/homicidios-bajan-ecuador-violencia-ensana-provincias-oro-165762_amp.html",
+   "date": "2026-10-23",
+   "publisher": "Extra"
+  },
+  {
+   "title": "Colombia elimina los aranceles a las importaciones de productos de Ecuador",
+   "url": "https://www.primicias.ec/economia/colombia-retira-aranceles-ecuador-impuestos-tasa-seguridad-petro-noboa-124952/",
+   "date": "2026-06-09",
+   "publisher": "Primicias"
+  },
+  {
    "title": "Economy of Ecuador",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392623991",
    "date": "2026-12-21"
@@ -341,6 +380,24 @@
    "url": "https://www.worldbank.org/en/country/ecuador/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Los precios de las gasolinas y el diésel han aumentado 16,4% en un año, según el INEC",
+   "url": "https://www.primicias.ec/economia/inflacion-anual-ecuador-noviembre-inec-combustibles-gasolina-alimentos-139387/",
+   "date": "2026-12-14",
+   "publisher": "Primicias"
+  },
+  {
+   "title": "Ecuador registra una tasa de desempleo del 2,8%, pero entre los jóvenes alcanza el 6,7%",
+   "url": "https://www.teleamazonas.com/actualidad/noticias/economia/desempleo-ecuador-empleo-adecuado-inec-136471/",
+   "date": "2026-12-21",
+   "publisher": "Teleamazonas"
+  },
+  {
+   "title": "Ecuador eleva a 2,7% su previsión de crecimiento para 2026, pero alerta por El Niño en 2027",
+   "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-eleva-a-27-su-prevision-de-crecimiento-para-2026-pero-alerta-por-el-nino-en-2027/",
+   "date": "2026-09-23",
+   "publisher": "Bloomberg Línea"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -403,6 +460,18 @@
    "url": "https://en.wikipedia.org/wiki/Comandos_de_la_Frontera",
    "date": "2026-11-24",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Border Command",
+   "url": "https://insightcrime.org/colombia-organized-crime-news/border-command/",
+   "date": "2026-10-01",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Crime Presence in the Amazon 2026",
+   "url": "https://amazonunderworld.org/crime-presence-in-the-amazon-2026/",
+   "date": "2026-10-28",
+   "publisher": "Amazon Underworld"
   },
   {
    "title": "List of next general elections",
@@ -481,6 +550,12 @@
    "title": "Christian Social Party (Ecuador)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388978726",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Henry Kronfle, PSC. ¿Quién es y qué propone el presidenciable?",
+   "url": "https://www.teleamazonas.com/henry-kronfle-propuestas-elecciones-2025/",
+   "date": "2025-01-24",
+   "publisher": "Teleamazonas"
   },
   {
    "title": "Popular Unity (Ecuador)",

@@ -19,23 +19,29 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "On 5 and 6 November 2026 the collapse of Ueno Bank led to a banking crisis. President Santiago Peña announced his resignation and Congress voted to impeach him, and he was placed under house arrest. Vice President Pedro Alliana, also of the Colorado Party, became president on 6 November, and Antonio Barrios became vice president. The Colorado Party holds 48 of the 80 seats in the Chamber of Deputies. Analysts say it keeps power through clientelism, and corruption is widespread; in 2024 the Economist Intelligence Unit rated Paraguay a \"hybrid regime\".",
+   "text": "On 5 and 6 November 2026 the collapse of Ueno Bank led to a banking crisis. President Santiago Peña announced his resignation and Congress removed him. He is in detention, charged with breach of trust and money laundering. Vice President Pedro Alliana, also of the Colorado Party, became president on 6 November, and Antonio Barrios became vice president. The Colorado Party holds 48 of the 80 seats in the Chamber of Deputies. Analysts say it keeps power through clientelism, and corruption is widespread; in 2024 the Economist Intelligence Unit rated Paraguay a \"hybrid regime\". In the municipal elections of 4 October 2026 the party won 187 of 263 districts but lost the capital, Asunción. On 15 December 27 opposition groups agreed to run with one joint candidate for president in 2028.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy grew quickly: the World Bank estimates 6.6% in 2025 and expects growth to average 4.3% a year in 2026 to 2028. Growth rests on agricultural exports, mainly soybeans; inflation was 4% in 2025. The EU–Mercosur trade agreement was signed in Asunción in January, ratified in March and took effect on 1 May. Land is very unequal: official figures say 5% of landowners hold 90% of the land.",
+   "text": "The economy grew by 7.1% in 2025, says the central bank; the World Bank estimates 6.6%. The central bank expects 5% in 2026 but only 3.5% in 2027, because of the fall of Ueno Bank, which froze the money of millions of customers, and the storms of El Niño. The World Bank expects an average of 4.3% a year in 2026 to 2028. Growth rests on agricultural exports, mainly soybeans. Inflation fell from 4% in 2025 to 2.2% in November 2026. The EU–Mercosur trade agreement was signed in Asunción in January, ratified in March and took effect on 1 May. Land is very unequal: official figures say 5% of landowners hold 90% of the land.",
    "refs": [
     1,
-    6,
-    7,
-    8
+    10,
+    11,
+    12,
+    13,
+    14
    ]
   },
   {
@@ -52,23 +58,26 @@
    "text": "Paraguay votes for president and Congress in April 2028, the latest legal date. The Colorado Party has held the presidency since 1948, except from 2008 to 2013, and is the dominant party.",
    "refs": [
     5,
-    16
+    22
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank expects it to average 4.3% a year in 2026 to 2028.",
+   "text": "Growth stays good but slows in 2027: the World Bank expects an average of 4.3% a year in 2026 to 2028. The central bank expects 5% in 2026 and 3.5% in 2027, because of the bank crisis and the rains of El Niño.",
    "refs": [
-    7,
-    8
+    11,
+    12,
+    13
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how far the banking crisis hurts the Colorado Party. Ueno Bank collapsed, and Peña left office. The effect depends on how the case against him goes and on whether the party keeps its majority.",
+   "text": "It is open how far the banking crisis hurts the Colorado Party. Former president Peña is in detention over Ueno Bank. In October 2026 the party won 187 of 263 districts but lost the capital, Asunción. In December, 27 opposition groups agreed on one joint ticket for 2028.",
    "refs": [
     1,
-    3
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -77,7 +86,7 @@
    "date": "2028-04",
    "text": "Latest date for the next presidential and congressional elections",
    "refs": [
-    16
+    22
    ]
   }
  ],
@@ -106,9 +115,9 @@
    "refs": [
     3,
     5,
-    26,
-    27,
-    28
+    32,
+    33,
+    34
    ]
   },
   {
@@ -117,10 +126,16 @@
    "role": "opposition",
    "position": "Liberal, progressive; the leading opposition",
    "seats": 22,
-   "aims": [],
+   "aims": [
+    "One joint opposition ticket for the election of 2028, with a liberal as candidate for president or vice president",
+    "Paper ballots again, instead of voting machines, in elections for a single post such as mayor (2025)"
+   ],
    "refs": [
     3,
-    29
+    9,
+    35,
+    36,
+    37
    ]
   },
   {
@@ -129,20 +144,27 @@
    "role": "opposition",
    "position": "Far-right, populist",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Tax soy with at least 30% and use a \"soy bank\" to support other kinds of farming (2023 campaign)",
+    "A new constitution under which the people elect the Supreme Court and the attorney general (2023 campaign)",
+    "Join the police and the armed forces in one militarised force (2023 campaign)"
+   ],
    "refs": [
     3,
-    30
+    38,
+    39,
+    40,
+    41
    ]
   }
  ],
  "armed": {
   "text": "A small guerrilla conflict has gone on in the north-east since 2005, with 166 or more deaths so far; two deaths in 2025 and one in 2026 are counted. The Paraguayan People's Army (EPP) fights the army, the police and a joint task force. A splinter group, the Armed Peasant Association, was nearly destroyed in 2021 and was believed defunct by mid-2024. Another splinter group, the Army of Marshal López, took part from 2016 to 2026. The Brazilian gangs Primeiro Comando da Capital and Comando Vermelho also stand against the state in this conflict.",
   "refs": [
-   9,
-   10,
-   11,
-   12
+   15,
+   16,
+   17,
+   18
   ],
   "groups": [
    {
@@ -157,10 +179,10 @@
     ],
     "now": "Has fought since 2005 with kidnappings, bombings, arson and shootings; its campaign up to summer 2014 caused at least 145 deaths, mostly ranchers, guards and police. The government suspects ties to the FARC of Colombia, which deny them. Deaths fell to two in 2025 and one in 2026.",
     "refs": [
-     9,
-     10,
-     13,
-     14
+     15,
+     16,
+     19,
+     20
     ]
    },
    {
@@ -175,9 +197,9 @@
     ],
     "now": "Named with Comando Vermelho as an opponent of the state in the Paraguayan conflict. Its allies include the EPP and the Paraguayan Clan Insfran.",
     "refs": [
-     10,
-     11,
-     15
+     16,
+     17,
+     21
     ]
    }
   ]
@@ -189,44 +211,44 @@
     "title": "Population",
     "text": "Paraguay is still growing fast. A woman has 2.4 children, and the UN expects the rate to fall to 2.0 in 2050 and 1.8 in 2100. The population rises from 7.1 million to 8.6 million in 2050, peaks at about 9.3 million in 2078 and falls to 9.05 million in 2100. The median age is 27 and rises to 34 by 2050, so the country has some decades with a young workforce. Most people live in the east, within 160 km of the capital Asunción; the Chaco in the north-west, 60% of the land, has less than 4% of the people.",
     "refs": [
-     17,
-     18
+     23,
+     24
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 12% of people aged 15 to 64 used a generative AI tool, up from 10% a year before and under the world figure of 18.8%. About 62% of the workforce is in informal jobs, which affect women and young people most, so wider use of AI would reach only part of the workforce. Paraguay lives on soybeans, beef and hydropower. The World Bank expects the gain for countries like it to come in help for what workers do, such as advice for farmers, more than in replaced workers. Power is less of a limit than in many developing countries, because Paraguay has a hydropower surplus.",
     "refs": [
-     8,
-     19,
-     20,
-     21
+     12,
+     25,
+     26,
+     27
     ]
    },
    {
     "title": "Economy",
     "text": "Paraguay grew by 6.6% in 2025, and the World Bank expects an average of 4.3% in 2026 to 2028. Public debt is low, at 41.3% of GDP in 2025, and Moody's gave it an investment-grade rating in 2024, with S&P following in December 2025. Poverty, measured at the line of US$8.30 a day, fell from nearly half of the people in 2003 to about 16.8%. The weak point is work: about 62% of the workforce is informal, and public services and infrastructure need to be better before firms can create more good jobs. The World Bank also ties the country's exposure to extreme weather to a need for more diversification.",
     "refs": [
-     8
+     12
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Paraguay has some of the cleanest electricity in the world. Most of its power comes from hydropower, and 76% of all energy is renewable (40% hydropower and 36% biomass). In 2016 it made 63 billion kWh and used only 15 billion, selling the rest to Brazil, Argentina and Uruguay. The weak side is the land: more than half of the land in Paraguay is degraded by desertification, deforestation is made worse by the use of firewood, and winds bring sudden swings of temperature and storms. The World Bank calls the country highly vulnerable to extreme weather, which hits a farm-based economy first.",
     "refs": [
-     8,
-     21,
-     22,
-     23,
-     24
+     12,
+     27,
+     28,
+     29,
+     30
     ]
    },
    {
     "title": "Society",
     "text": "Paraguay is unusual in its language: Guaraní, an Indigenous language, is spoken by 90% of the people, and Spanish by about 75%. Both are official. Most people are mestizo, of mixed Spanish and Guaraní descent. The population is spread unevenly, so new demand for schools and services is likely to concentrate around Asunción and the east.",
     "refs": [
-     18,
-     25
+     24,
+     31
     ]
    }
   ]
@@ -258,6 +280,30 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Juez de Paraguay ordena prisión preventiva para expresidente Peña",
+   "url": "https://www.teletica.com/bbc-news-mundo/juez-de-paraguay-ordena-prision-preventiva-para-expresidente-pena_420744",
+   "date": "2026-11-07",
+   "publisher": "Teletica (BBC News Mundo)"
+  },
+  {
+   "title": "Ordenan arresto domiciliario con tobillera para la exprimera dama paraguaya por caso Ueno Bank",
+   "url": "https://www.emol.com/noticias/Internacional/2026/12/02/1218920/arresto-domiciliario-exprimera-dama-paraguay.html",
+   "date": "2026-12-02",
+   "publisher": "Emol"
+  },
+  {
+   "title": "La ANR ganó en 187 municipios, 25 más que en el 2021",
+   "url": "https://www.ultimahora.com/la-anr-gano-en-187-municipios-25-mas-que-en-el-2021",
+   "date": "2026-10-05",
+   "publisher": "Última Hora"
+  },
+  {
+   "title": "27 partidos y movimientos de oposición firman acuerdo de unidad con miras al 2028",
+   "url": "https://www.ultimahora.com/27-partidos-y-movimientos-de-oposicion-firman-acuerdo-de-unidad-con-miras-al-2028",
+   "date": "2026-12-15",
+   "publisher": "Última Hora"
+  },
+  {
    "title": "Economy of Paraguay",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392528482",
    "date": "2026-12-20"
@@ -272,6 +318,18 @@
    "url": "https://www.worldbank.org/en/country/paraguay/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Banco Central de Paraguay prevé que el PIB se desacelere al 3,5 % en 2027",
+   "url": "https://www.infobae.com/america/agencias/2026/12/15/banco-central-de-paraguay-preve-que-el-pib-se-desacelere-al-35-en-2027/",
+   "date": "2026-12-15",
+   "publisher": "Infobae (EFE)"
+  },
+  {
+   "title": "La carne y las verduras llevaron la inflación de noviembre al 0,6%, la más alta desde abril",
+   "url": "https://infonegocios.com.py/default/la-carne-y-las-verduras-llevaron-la-inflacion-de-noviembre-al-0-6-la-mas-alta-desde-abril",
+   "date": "2026-12",
+   "publisher": "InfoNegocios"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -386,9 +444,39 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Comité del PLRA propone volver a las papeletas",
+   "url": "https://www.ultimahora.com/comite-del-plra-propone-volver-a-las-papeletas",
+   "date": "2025-12-01",
+   "publisher": "Última Hora"
+  },
+  {
+   "title": "PLRA define su hoja de ruta: primero las municipales, después el 2028",
+   "url": "https://www.lanacion.com.py/politica/2026/04/19/plra-define-su-hoja-de-ruta-primero-las-municipales-despues-el-2028/",
+   "date": "2026-04-19",
+   "publisher": "La Nación (Paraguay)"
+  },
+  {
    "title": "National Crusade Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389035094",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Payo Cubas arremete contra latifundios y anuncia resistencia ciudadana",
+   "url": "https://www.ultimahora.com/payo-cubas-arremete-contra-latifundios-y-anuncia-resistencia-ciudadana-n3056183.html",
+   "date": "2023-04-04",
+   "publisher": "Última Hora"
+  },
+  {
+   "title": "Payo Cubas propone reforma constitucional y fortalecer el anarquismo",
+   "url": "https://www.ultimahora.com/payo-cubas-propone-reforma-constitucional-y-fortalecer-el-anarquismo-n3056192",
+   "date": "2023-04-04",
+   "publisher": "Última Hora"
+  },
+  {
+   "title": "Payo Cubas propone una drástica reforma constitucional para el 2024",
+   "url": "https://www.lanacion.com.py/politica/2023/04/05/payo-cubas-propone-una-drastica-reforma-constitucional-para-el-2024/",
+   "date": "2023-04-05",
+   "publisher": "La Nación (Paraguay)"
   }
  ]
 }

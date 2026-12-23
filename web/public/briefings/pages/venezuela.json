@@ -19,29 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "On 3 January 2026 the United States struck targets in Venezuela and captured Maduro and his wife, who were flown to New York to face drug-trafficking charges. The Supreme Tribunal of Justice named Vice President Delcy Rodríguez acting president and the armed forces backed her. Experts in international law and speakers at the United Nations questioned the legality of the operation. On 7 March US President Donald Trump said the United States formally recognises her government; the US has also called for a transition to free and fair elections. The ruling alliance holds 256 of the 285 seats in the National Assembly, after a May 2025 vote that many opposition politicians boycotted and that was not expected to be free or fair. International monitors called the 2024 presidential election, which the official count gave to Maduro, neither free nor fair.",
+   "text": "On 3 January 2026 the United States struck targets in Venezuela and captured Maduro and his wife, who face drug-trafficking charges in New York. The Supreme Tribunal of Justice named Vice President Delcy Rodríguez acting president and the armed forces backed her. Experts in international law questioned the legality of the operation. The United States recognised her government in March. No date for a presidential election is set. In December US Secretary of State Marco Rubio said that a new supreme court and a new electoral council must come first, then a vote within six months. The ruling alliance holds 256 of the 285 seats in the National Assembly, after a May 2025 vote that many opposition politicians boycotted and that was not expected to be free or fair. International monitors called the 2024 presidential election neither free nor fair.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Society",
-   "text": "Rodríguez released political prisoners in stages: 112 on 12 January, and she signed an amnesty law on 20 February. About 214 prisoners at the Rodeo I prison went on hunger strike for release under it. Opposition leader Juan Pablo Guanipa was arrested on 8 February hours after his release from prison. On 15 December she pardoned about 1,000 people held for acts of violence and political destabilisation. Opposition leader María Corina Machado came back from exile on 25 October, and Edmundo González, who says he won the 2024 election, returned on 3 December. A pair of earthquakes on 24 June killed at least 2,295 people.",
+   "text": "Rodríguez released political prisoners in stages: 112 on 12 January, and she signed an amnesty law on 20 February. About 214 prisoners at the Rodeo I prison went on hunger strike for release under it. Opposition leader Juan Pablo Guanipa was arrested on 8 February hours after his release from prison. On 14 December she announced a pardon for more than 1,000 people accused of political violence, many of them already free under conditions. The rights group Foro Penal counts 1,562 releases in 2026 and says that 94 political prisoners are still in prison. Opposition leader María Corina Machado came back from exile on 25 October, and Edmundo González, who says he won the 2024 election, returned on 3 December. A pair of earthquakes on 24 June killed at least 2,295 people.",
    "refs": [
-    1
+    1,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy depends on oil, and GDP fell by about 80% in less than a decade after 2013. The World Bank estimates growth of 1.6% in 2025, and inflation was 252% that year. On 29 January Rodríguez signed a law that lets private companies produce and sell Venezuelan oil. On 29 August Trump said the two countries agreed that the US would control 65 billion barrels of Venezuela's oil reserves. In July the United States put a 12.5% tariff on Venezuela.",
+   "text": "The economy depends on oil, and GDP fell by about 80% in less than a decade after 2013. The World Bank estimates growth of 1.6% in 2025, and inflation was 252% that year. In November 2026 prices were 306.8% higher than a year before, but they rose by only 3.7% in the month, the least in 26 months, says the central bank. On 29 January Rodríguez signed a law that lets private companies produce and sell Venezuelan oil. On 29 August Trump said the two countries agreed that the US would control 65 billion barrels of Venezuela's oil reserves. In July the United States put a 12.5% tariff on Venezuela.",
    "refs": [
     1,
-    6,
-    7
+    9,
+    10,
+    11
    ]
   },
   {
@@ -55,17 +59,17 @@
  "expected": [
   {
    "likelihood": "open",
-   "text": "When a new presidential election takes place is not set. Machado spoke in February of an election within 9 to 10 months, but Jorge Rodríguez ruled out one in the near future, and Delcy Rodríguez said a free and fair vote would be part of a \"political dialogue\". The outcome depends on that dialogue and on pressure from Washington.",
+   "text": "The date of a new presidential election is not set. On 9 December 2026 the US Secretary of State, Marco Rubio, named the steps that Washington expects: a new Supreme Court, a new electoral council and then a vote within six months. US officials speak of late 2027 or early 2028.",
    "refs": [
-    5
+    6
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Venezuela is due to elect its National Assembly in May 2030.",
+   "text": "Venezuela is due to elect its next National Assembly in 2030, five years after the vote of May 2025.",
    "refs": [
     2,
-    23
+    29
    ]
   },
   {
@@ -78,16 +82,16 @@
  ],
  "calendar": [
   {
-   "date": "2030-05",
-   "text": "Latest date for the next National Assembly election",
+   "date": "2030",
+   "text": "Next National Assembly election",
    "refs": [
     2,
-    23
+    29
    ]
   }
  ],
  "next": {
-  "date": "2030-05",
+  "date": "2030",
   "what": "National Assembly election",
   "by": true
  },
@@ -100,8 +104,8 @@
   "refs": [
    2,
    3,
-   33,
-   34
+   39,
+   40
   ]
  },
  "parties": [
@@ -120,9 +124,9 @@
    "refs": [
     1,
     2,
-    35,
-    36,
-    37
+    41,
+    42,
+    43
    ]
   },
   {
@@ -138,7 +142,7 @@
    ],
    "refs": [
     2,
-    38
+    44
    ]
   },
   {
@@ -147,10 +151,16 @@
    "role": "opposition",
    "position": "Social democratic, centre-left",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "End the unlimited re-election of the president: a term of five years, with one re-election (2026)",
+    "Bring back a parliament with two chambers (2026)",
+    "Fix a share of the state budget in the constitution for a yearly raise of wages and pensions (2026)",
+    "Cut the number of ministries (2026)"
+   ],
    "refs": [
     2,
-    39
+    45,
+    46
    ]
   },
   {
@@ -162,20 +172,20 @@
    "aims": [],
    "refs": [
     2,
-    40
+    47
    ]
   }
  ],
  "armed": {
   "text": "Several fights overlap in Venezuela. The United States has struck boats since September 2025 and captured President Nicolás Maduro on 3 January 2026; Delcy Rodríguez then became acting president. It calls the Cartel of the Suns a terrorist group, while experts say the name stands for a network of corrupt officials. In the south-east, Pemon Indigenous people and the army clash over mining. On the Colombian border, the ELN and other groups fight in the Catatumbo area. One count gives 2,602 deaths in the Venezuelan conflict in 2025 and 435 in 2026. The Uppsala Conflict Data Program counts 4 in 2025 and 81 up to September 2026 (provisional).",
   "refs": [
-   8,
-   9,
-   10,
-   11,
    12,
    13,
-   14
+   14,
+   15,
+   16,
+   17,
+   18
   ],
   "groups": [
    {
@@ -189,13 +199,14 @@
      "A Christian and communist regime in Colombia",
      "In January 2026 it said it would like to work with Colombia’s new government, after the elections, on fighting poverty, protecting ecosystems and ending the drug trade in rural areas"
     ],
-    "now": "Grew in 2026 and fights rival armed groups in the Catatumbo area. Venezuela has reportedly carried out military operations against it since October 2026. Colombia, the United States, Canada, New Zealand and the EU class it as a terrorist group.",
+    "now": "Fights rival armed groups in the Catatumbo area. On 30 October 2026 Venezuela bombed one of its camps in Apure state, its first major attack on the group. Colombia, the United States, Canada, New Zealand and the EU class it as a terrorist group.",
     "refs": [
-     10,
-     11,
+     14,
      15,
-     16,
-     17
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -206,10 +217,11 @@
     "area": "Venezuela; also Colombia, Peru, Chile, Ecuador and other countries",
     "strength": "More than 7,000 members (no year given)",
     "aims": [],
-    "now": "The United States designated it a terrorist organisation in February 2025, and says it is linked to Venezuela's state, which the US intelligence community disputes. Its leader, Niño Guerrero, was killed in an airstrike on 12 June 2026, in a joint operation of the United States and Venezuela.",
+    "now": "The United States calls it a terrorist organisation linked to Venezuela's state, but US intelligence agencies dispute the link. Its leader, Niño Guerrero, was killed in June 2026 in a joint US and Venezuelan airstrike. US court files now name Johan Petrica as leader.",
     "refs": [
-     12,
-     18
+     16,
+     23,
+     24
     ]
    },
    {
@@ -224,11 +236,11 @@
     ],
     "now": "By 2017 they operated in 16 states, and InSight Crime counted 46 groups in the 23 de Enero neighbourhood in 2018. Some members work for the intelligence services. After Maduro’s capture the Chavista government remained in place, and Maduro loyalists were purged.",
     "refs": [
-     9,
-     10,
-     19,
-     20,
-     21
+     13,
+     14,
+     25,
+     26,
+     27
     ]
    },
    {
@@ -241,7 +253,7 @@
     "aims": [],
     "now": "Controls smuggling of fuel, weapons, minerals and cattle, and takes part in drug trafficking, extortion and kidnapping. Its rivals include Tren de Aragua and the Clan del Golfo.",
     "refs": [
-     22
+     28
     ]
    }
   ]
@@ -253,18 +265,18 @@
     "title": "Population",
     "text": "Venezuela's number of people fell after 2015, when the UN counts 30.6 million, to about 28.4 million in 2020, as millions left: more than 9.1 million Venezuelans were displaced by May 2025. The UN expects the population to grow again to 31.1 million in 2050 and to peak at 31.2 million in 2057, then to slip to 28.3 million in 2100. The birth rate is 2.0 children per woman and falls to 1.8 by 2050. The median age rises from 30 to 36, and the share of people over 65 from 10% to 16%, so pensions will matter more. Whether emigrants return will matter as much as births, and nobody can predict it.",
     "refs": [
-     9,
-     24
+     13,
+     30
     ]
    },
    {
     "title": "AI and work",
     "text": "AI is little used in Venezuela: 10% of people aged 15 to 64 used a generative AI tool in early 2026, up from 8% a year before and about half of the world figure of 18.8%. The World Bank warns that countries without reliable electricity, internet, data and skills can fall further behind. Venezuela is coming out of years of economic collapse, so the recovery of the economy and the power supply may matter more for work than AI.",
     "refs": [
-     9,
-     25,
-     26,
-     27
+     13,
+     31,
+     32,
+     33
     ]
    },
    {
@@ -272,27 +284,27 @@
     "text": "Venezuela has the largest proven oil reserves in the world, but oil production fell as the state failed to maintain or invest. The crisis since 2010 was the worst economic crisis in the history of Venezuela. Shortages and hyperinflation have ended, but inflation stays high. In 2026 the government opened oil to private companies, and ties with the United States returned. The future then depends on how much oil production recovers, who controls it and whether income reaches people and not only the state.",
     "refs": [
      1,
-     9,
-     27
+     13,
+     33
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Oil and natural gas dominate energy use in Venezuela, and hydropower has a major role in electricity. About 6% of the population lives in areas exposed to sea level rise, a small share next to Guyana and Suriname. Most Venezuelans live in the north: 73% within 100 km of the coast, and almost half of the land south of the Orinoco holds only 5% of the people.",
     "refs": [
-     27,
-     28,
-     29
+     33,
+     34,
+     35
     ]
    },
    {
     "title": "Society",
     "text": "Venezuela is among the most urbanised countries in Latin America, with about 93% of people in cities of the north. It has long been a destination for migrants, especially Colombians displaced by the war there, and is now a country of emigration. Movements in Zulia and Nueva Esparta ask for a state or autonomy, and in Amazonas Indigenous peoples ask for autonomy.",
     "refs": [
-     29,
-     30,
-     31,
-     32
+     35,
+     36,
+     37,
+     38
     ]
    }
   ]
@@ -324,6 +336,24 @@
    "date": "2026-12-14"
   },
   {
+   "title": "When Will Venezuela Hold Elections? Three Steps Come First",
+   "url": "https://www.riotimesonline.com/venezuela-elections-when-2026/",
+   "date": "2026-12-10",
+   "publisher": "The Rio Times"
+  },
+  {
+   "title": "Foro Penal contabiliza en Venezuela más de 1.500 presos políticos liberados en 2026",
+   "url": "https://www.swissinfo.ch/spa/foro-penal-contabiliza-en-venezuela-m%c3%a1s-de-1%2e500-presos-pol%c3%adticos-liberados-en-2026/92580000",
+   "date": "2026-12-21",
+   "publisher": "Swissinfo (EFE)"
+  },
+  {
+   "title": "Venezuela confirma la liberación de 229 presos políticos tras el indulto",
+   "url": "https://www.elcomercio.com/actualidad/mundo/venezuela-confirma-liberacion-229-presos-politicos-tras-indulto/",
+   "date": "2026-12-17",
+   "publisher": "El Comercio (EFE)"
+  },
+  {
    "title": "Economy of Venezuela",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388120066",
    "date": "2026-11-26"
@@ -332,6 +362,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "La inflación baja, pero Venezuela todavía no consigue estabilizar el poder adquisitivo",
+   "url": "https://www.bloomberglinea.com/economia/la-inflacion-baja-pero-venezuela-todavia-no-consigue-estabilizar-el-poder-adquisitivo/",
+   "date": "2026-12-04",
+   "publisher": "Bloomberg Línea"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -385,9 +421,21 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "Venezuela's Airstrike on the ELN Tests 2 Decades of Chavista Tolerance",
+   "url": "https://insightcrime.org/news/venezuelas-airstrike-the-eln-tests-decades-chavista-tolerance/",
+   "date": "2026-11-05",
+   "publisher": "InSight Crime"
+  },
+  {
    "title": "Tren de Aragua",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390348150",
    "date": "2026-12-09"
+  },
+  {
+   "title": "EEUU aumenta las recompensas para capturar a presuntos líderes del Tren de Aragua",
+   "url": "https://www.france24.com/es/minuto-a-minuto/20261106-eeuu-aumenta-las-recompensas-para-capturar-a-presuntos-l%C3%ADderes-del-tren-de-aragua",
+   "date": "2026-11-06",
+   "publisher": "AFP (France 24)"
   },
   {
    "title": "Colectivo (Venezuela)",
@@ -496,6 +544,12 @@
    "title": "Democratic Action (Venezuela)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388976517",
    "date": "2026-12-01"
+  },
+  {
+   "title": "AD de Bernabé Gutiérrez propone reforma constitucional sin reelección indefinida y menos ministerios",
+   "url": "https://efectococuyo.com/politica/ad-de-bernabe-gutierrez-propone-reforma-constitucional-sin-reeleccion-indefinida-y-menos-ministerios/",
+   "date": "2026-06-17",
+   "publisher": "Efecto Cocuyo"
   },
   {
    "title": "Neighborhood Force",
