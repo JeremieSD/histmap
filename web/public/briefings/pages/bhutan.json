@@ -19,21 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bhutan has been a constitutional monarchy with elected parliaments since 2008. The King is head of state, and the Prime Minister leads the government. Tshering Tobgay and his People's Democratic Party (PDP) came back to power after the election of November 2023 and January 2024. The PDP has 31 of the 47 seats in the National Assembly, and the Bhutan Tendrel Party has the other 16. Bhutan was classed as an electoral democracy for 2024 by the V-Dem institute.",
+   "text": "Bhutan has been a constitutional monarchy with elected parliaments since 2008. The King is head of state, and the Prime Minister leads the government. Tshering Tobgay and his People's Democratic Party (PDP) came back to power after the election of November 2023 and January 2024. The PDP has 31 of the 47 seats in the National Assembly, and the Bhutan Tendrel Party has the other 16. In 2026 the Assembly voted to raise the basic pay of public servants by 20%, and in December the National Council, the upper house, asked how the state can pay for this without less money for development. Bhutan was classed as an electoral democracy for 2024 by the V-Dem institute.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is small: about $3.9 billion in 2026. Agriculture and forestry give a living to more than half of the people, and hydropower sales to India and tourism are other parts of it. Bhutan is closely tied to India by trade and by its currency, which is fixed to the Indian rupee. Growth was about 8% in 2025, driven by new hydropower plants, and the World Bank forecasts 7.1% for 2026. Rough mountains make roads and other building costly, and detailed controls and unclear policies hold back foreign investment.",
+   "text": "The economy is small: about $3.9 billion in 2026. Agriculture and forestry give a living to more than half of the people, and hydropower sales to India and tourism are other parts of it. Bhutan is closely tied to India by trade and by its currency, which is fixed to the Indian rupee. Growth was about 8% in 2025, driven by new hydropower plants, and the World Bank forecasts 7.1% for 2026. It was 7.26% in the third quarter, mainly from hydropower. Inflation was 5.27% in October, with large rises in transport and housing. Rough mountains make roads and other building costly, and detailed controls and unclear policies hold back foreign investment.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -50,14 +55,15 @@
    "text": "Tobgay's government stays in office until the next National Assembly election, due in January 2029.",
    "refs": [
     3,
-    11
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays high: the World Bank forecasts 7.1% in 2026 and 6.4% in 2027.",
+   "text": "Growth stays high: the World Bank forecasts 7.1% for the fiscal year to June 2026 and 6.4% for the year after. In the third quarter of 2026 growth was 7.3%.",
    "refs": [
-    6
+    8,
+    9
    ]
   }
  ],
@@ -66,7 +72,7 @@
    "date": "2029-01",
    "text": "Latest date for the next National Assembly election",
    "refs": [
-    11
+    16
    ]
   }
  ],
@@ -84,7 +90,7 @@
   "refs": [
    3,
    4,
-   16
+   22
   ]
  },
  "parties": [
@@ -101,8 +107,8 @@
    ],
    "refs": [
     3,
-    17,
-    18
+    23,
+    24
    ]
   },
   {
@@ -118,18 +124,18 @@
    ],
    "refs": [
     3,
-    19,
-    20
+    25,
+    26
    ]
   }
  ],
  "armed": {
   "text": "Bhutan has a low crime rate, and violent crime is very uncommon. The insurgencies of India reach Bhutan too. In the long insurgency in northeast India, Bhutan stands on India's side. ULFA, an Assamese separatist group, has been based in Myanmar, Bangladesh, Bhutan and China. A report on crime in Bhutan calls terrorism by groups from neighbouring countries that are illegally camped in the nation the most serious threat to its security.",
   "refs": [
-   7,
-   8,
-   9,
-   10
+   12,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -140,16 +146,17 @@
     "title": "Population",
     "text": "Bhutan's fertility has fallen from 6.7 children per woman in 1960 to 1.4 now, far below the 2.1 that keeps a population stable, and the UN expects 1.5 for the rest of the century. The population of about 802,000 grows only to 882,000 by 2050, peaks at 884,000 in 2052 and then falls to 690,000 by 2100. The median age rises from 31 to 42 by 2050, and the share of people over 65 from 7% to 16%. In such a small country, even small emigration changes the numbers. The World Bank notes rising youth unemployment and outmigration, so a young, educated workforce may leave before it is old.",
     "refs": [
-     12,
-     13
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
-    "text": "About 19% of workers (2024) have jobs that AI can change, and 0.9% have jobs where most tasks can be automated. Unemployment is only 3.8%, but 20.6% of young people had no job in late 2025, and the World Bank names creating opportunities for them as a key challenge. Office work is the most exposed kind of work worldwide, so young people who look for office jobs could feel the change first, in a group that already has high unemployment.",
+    "text": "About 19% of workers (2024) have jobs that AI can change, and 0.9% have jobs where most tasks can be automated. Unemployment was only 2.7% in the second quarter of 2026, but 13.4% among people aged 15 to 24, and the World Bank names creating opportunities for them as a key challenge. Office work is the most exposed kind of work worldwide, so young people who look for office jobs could feel the change first, in a group that already has high unemployment.",
     "refs": [
-     13,
-     14
+     18,
+     19,
+     20
     ]
    },
    {
@@ -157,7 +164,7 @@
     "text": "Hydropower is the engine. Growth was 8.1% in the year to mid-2025 as new plants such as Puna-II opened, and the World Bank expects 7.1% in FY25/26 and 6.4% the year after under the 13th Five-Year Plan. Bhutan graduated from the UN list of least developed countries in December 2023. Its ties to India are close: India is its main trading partner, aid source and the market for its power. Poverty varies widely, from 1.5% in Thimphu to 41.4% in Zhemgang. The risks are the reliance on one export, the dependence on India, and youth who leave.",
     "refs": [
      1,
-     13
+     18
     ]
    },
    {
@@ -165,8 +172,8 @@
     "text": "Bhutan is carbon-neutral overall, a net sink for greenhouse gases, and nearly all homes have clean electricity. But it is among the countries most exposed to climate change. Glaciers are retreating, and floods from glacial lakes have become more frequent in the past three decades, though the Department of Energy says most rivers react more to changing rainfall. Farmers already see double harvests in late autumn and fewer mature crops, and nearby Indian regions project yield losses of 10% to 40%. Water shortages are spreading in villages and in Thimphu. Hydropower, about 2,000 megawatts in 2015 and with potential for 30,000, is the main export.",
     "refs": [
      1,
-     13,
-     15
+     18,
+     21
     ]
    }
   ]
@@ -193,6 +200,18 @@
    "date": "2026-12-02"
   },
   {
+   "title": "Bhutan's new pay structure raises basic pay to 20 percent, cuts allowances for top officials",
+   "url": "https://asianews.network/bhutans-new-pay-structure-raises-basic-pay-to-20-percent-cuts-allowances-for-top-officials/",
+   "date": null,
+   "publisher": "Asia News Network"
+  },
+  {
+   "title": "National Council questions sustainability of revised pay structure",
+   "url": "https://www.bbs.bt/249871/",
+   "date": "2026-12-14",
+   "publisher": "Bhutan Broadcasting Service"
+  },
+  {
    "title": "Economy of Bhutan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392558311",
    "date": "2026-12-20"
@@ -201,6 +220,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Q3, Gross Domestic Product, 2026",
+   "url": "https://nsb.gov.bt/q3-gross-domestic-product2026/",
+   "date": "2026-11-30",
+   "publisher": "National Statistics Bureau of Bhutan"
+  },
+  {
+   "title": "Bhutan's economy grows by Nu 11bn in third quarter",
+   "url": "https://www.bbs.bt/250162/",
+   "date": "2026-12-19",
+   "publisher": "Bhutan Broadcasting Service"
+  },
+  {
+   "title": "CPI Report October 2026",
+   "url": "https://nsb.gov.bt/wp-content/uploads/2026/11/CPI_Report_Oct_2026.pdf",
+   "date": "2026-11",
+   "publisher": "National Statistics Bureau of Bhutan"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -242,6 +279,12 @@
    "title": "ILOSTAT: employment by exposure to generative AI",
    "url": "https://ilostat.ilo.org/data/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Youth unemployment stays high despite drop in overall unemployment",
+   "url": "https://www.bbs.bt/244577/",
+   "date": "2026-07-28",
+   "publisher": "Bhutan Broadcasting Service"
   },
   {
    "title": "Environmental issues in Bhutan",

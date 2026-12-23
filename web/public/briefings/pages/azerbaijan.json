@@ -24,22 +24,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Ilham Aliyev has been president since 2003 and won a fifth term in February 2024 with over 92% of the vote. His New Azerbaijan Party holds 68 of 125 seats, and independents hold 44. Since 2010 no real opposition party has held a seat; the other parties in parliament support the government. Freedom House calls the country \"not free\", and Amnesty International and Human Rights Watch say that elections are not free or fair. On 8 December 2026 a Baku court sentenced the opposition leader Ali Karimli to 17 years in prison. In February a court gave Ruben Vardanyan, the former state minister of the Armenian-led breakaway state of Artsakh, which Azerbaijan took in 2023, 20 years in prison. The leading opposition party, the Popular Front, did not take part in the 2024 parliamentary election.",
+   "text": "Ilham Aliyev has been president since 2003 and won a fifth term in February 2024 with over 92% of the vote. His New Azerbaijan Party holds 68 of 125 seats, and independents hold 44. Since 2010 no real opposition party has held a seat; the other parties in parliament support the government. Freedom House calls the country \"not free\", and Amnesty International and Human Rights Watch say that elections are not free or fair. On 8 December 2026 a Baku court sentenced the opposition leader Ali Karimli to 17 years in prison after a closed trial. In February a court gave Ruben Vardanyan, the former state minister of the Armenian-led breakaway state of Artsakh, which Azerbaijan took in 2023, 20 years in prison. The leading opposition party, the Popular Front, did not take part in the 2024 parliamentary election.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Azerbaijan depends on oil and gas. They make up 90% of export revenue and about 60% of state finances. Growth has slowed since 2014 and was 1.4% in 2025, and the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28. State-owned companies dominate, and more than half of the formal workforce works for the government. Corruption and inequality are widespread.",
+   "text": "Azerbaijan depends on oil and gas. They make up 90% of export revenue and about 60% of state finances. Growth has slowed since 2014 and was 1.4% in 2025, and the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28. The statistics office reports more, 2.1% for January to November 2026, because the economy outside oil and gas grew by 3.3%. Consumer prices rose by 5.6%. State-owned companies dominate, and more than half of the formal workforce works for the government. Corruption and inequality are widespread.",
    "refs": [
-    6,
-    7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -57,15 +61,16 @@
    "refs": [
     3,
     4,
-    14
+    18
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low: the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28, because oil output is lower and non-oil growth is slow.",
+   "text": "Growth stays low: the World Bank expects 1.2% in 2026 and an average of 1.8% in 2027–28, because oil output is lower and non-oil growth is slow. The first eleven months of 2026 went better, with 2.1%.",
    "refs": [
-    7,
-    8
+    9,
+    10,
+    11
    ]
   },
   {
@@ -81,14 +86,14 @@
    "date": "2029-11-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    14
+    18
    ]
   },
   {
    "date": "2031-02-07",
    "text": "Latest date for the next presidential election",
    "refs": [
-    14
+    18
    ]
   }
  ],
@@ -105,7 +110,7 @@
   "text": "No opposition party has held seats since 2010; the small parties in parliament support the government, and 44 members are independents. The Azerbaijani Popular Front Party, the leading opposition party, did not take part in the 2024 election, and Musavat won no seats.",
   "refs": [
    4,
-   21
+   25
   ]
  },
  "parties": [
@@ -122,7 +127,7 @@
    "refs": [
     1,
     4,
-    22
+    26
    ]
   },
   {
@@ -134,7 +139,7 @@
    "aims": [],
    "refs": [
     4,
-    23
+    27
    ]
   },
   {
@@ -146,18 +151,18 @@
    "aims": [],
    "refs": [
     4,
-    24
+    28
    ]
   }
  ],
  "armed": {
   "text": "Azerbaijan has regained control of all of Nagorno-Karabakh, after wars in 1988 to 1994 and in 2020 and an offensive in 2023, and the breakaway Republic of Artsakh dissolved on 1 January 2024. Azerbaijan and Armenia initialled a peace agreement on 8 August 2025; it awaits signature and ratification. A border dispute continues: Azerbaijani soldiers crossed into Armenia in May 2021, and they still occupy at least 215 square kilometres of internationally recognised Armenian land. A low-level Islamist insurgency, mainly in Qusar District, has been active since 2024.",
   "refs": [
-   9,
-   10,
-   11,
-   12,
-   13
+   13,
+   14,
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -170,8 +175,8 @@
     "aims": [],
     "now": "Has fought the government in a low-level insurgency since August 2024, mostly in Qusar District. Russia took part on the government's side in February 2025 only.",
     "refs": [
-     9,
-     11
+     13,
+     15
     ]
    }
   ]
@@ -183,7 +188,7 @@
     "title": "Population",
     "text": "Azerbaijan has about 10.5 million people, and the UN expects it to grow only until about 2050, to 11.2 million, and then to fall to 10.0 million by 2100. A woman has 1.7 children, below the 2.1 that keeps a population stable, and the UN expects 1.6 for the rest of the century. The median age rises from 34 to 40 by 2050. The share of people over 65 goes from 10% to 18%, while the share of working age falls from 70% to 65%. So fewer workers will support more pensioners.",
     "refs": [
-     15
+     19
     ]
    },
    {
@@ -191,10 +196,10 @@
     "text": "About 18% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world figure of 18.8%. The state set out an Artificial Intelligence Strategy for 2025 to 2028, with high-performance computing, language tools for Azerbaijani, talent, and rules for ethical AI due in 2025 to 2027. In July 2026 a law created a regulatory sandbox where AI products can be tested under supervision. The state's own platforms lead the way: the iDost assistant gives labour and social services online, and the ASAN AI Hub links ministries, start-ups and researchers. Because the state employs more than half of the formal workforce, government choices will set much of the pace for the jobs that AI changes.",
     "refs": [
      1,
-     6,
-     16,
-     17,
-     18
+     8,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -202,16 +207,16 @@
     "text": "Oil and gas make up two thirds of the economy, which makes Azerbaijan one of the ten most fossil-fuel-dependent economies in the world. Growth was only 1.4% in 2025 because of lower oil output, and the World Bank expects 1.2% in 2026 and 1.8% a year in 2027 and 2028. The State Oil Fund holds $73.5 billion, about as much as a year of the whole economy. A National Development Strategy for 2027 to 2030 is meant to carry the reforms that diversification needs. The Southern Gas Corridor takes gas from the Shah Deniz field to Europe. Whether new routes, such as the US-backed trade link through the South Caucasus, bring non-oil growth is open.",
     "refs": [
      1,
-     8,
-     19
+     10,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Azerbaijan was 1.3 °C hotter by 2010, and the Caspian Sea is shrinking. It is a large producer of fossil fuels and hosted the COP29 climate conference in Baku in 2024. It has no net-zero target, but its second national climate pledge aims at a 40% cut in emissions against 1990, and the government aims for 30% renewable electricity by 2030. Critics say that environmental activists are repressed and that media freedom is limited, including on climate issues.",
     "refs": [
-     19,
-     20
+     23,
+     24
     ]
    }
   ]
@@ -243,6 +248,18 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Azerbaijan Sentences Opposition Leader to 17 years",
+   "url": "https://www.hrw.org/news/2026/12/10/azerbaijan-sentences-opposition-leader-to-17-years",
+   "date": "2026-12-10",
+   "publisher": "Human Rights Watch"
+  },
+  {
+   "title": "Azerbaijani Opposition Leader Sentenced To 17 Years In Prison",
+   "url": "https://www.rferl.org/a/azerbaijan-opposition-leader-sentenced-to-17-years-in-prison/33915656.html",
+   "date": "2026-12-08",
+   "publisher": "Radio Free Europe/Radio Liberty"
+  },
+  {
    "title": "Economy of Azerbaijan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392299921",
    "date": "2026-12-18"
@@ -257,6 +274,18 @@
    "url": "https://www.worldbank.org/en/country/azerbaijan/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Azerbaijan's economic growth accelerates",
+   "url": "https://en.apa.az/finance/azerbaijans-economic-growth-accelerates-541082",
+   "date": "2026-12-09",
+   "publisher": "APA"
+  },
+  {
+   "title": "Finance and credit: main indicators",
+   "url": "https://stat.gov.az/source/finance/?lang=en",
+   "date": null,
+   "publisher": "State Statistical Committee of Azerbaijan"
   },
   {
    "title": "List of ongoing armed conflicts",

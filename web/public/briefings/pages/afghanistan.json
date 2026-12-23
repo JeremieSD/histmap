@@ -30,18 +30,23 @@
   },
   {
    "title": "Security",
-   "text": "In late February 2026 Pakistan declared \"open war\" on the Taliban, and Pakistani air strikes hit Kabul, Kandahar and other places. About 100,000 civilians were displaced by early March, and a suspected Pakistani strike on a drug clinic in Kabul killed at least 100 people. A ceasefire in March was short, and Pakistan struck again in June, September and October after militant attacks inside Pakistan. Inside Afghanistan, Islamic State claimed a bombing in Kabul in January, and the Taliban killed a senior commander of the National Resistance Front in August.",
+   "text": "In late February 2026 Pakistan declared \"open war\" on the Taliban, and Pakistani air strikes hit Kabul, Kandahar and other places. About 100,000 civilians were displaced by early March, and a suspected Pakistani strike on a drug clinic in Kabul killed at least 100 people. A ceasefire in March was short, and Pakistan struck again in June, September, October and December after militant attacks inside Pakistan. In December the Taliban said that a strike in Paktika killed 12 civilians; Pakistan said that it killed 19 people at sites of the Pakistani Taliban. Inside Afghanistan, Islamic State claimed a bombing in Kabul in January, and the Taliban killed a senior commander of the National Resistance Front in August.",
    "refs": [
-    2
+    2,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Afghanistan is among the least developed countries. About 48% of people live below the poverty line, and 13.4% of workers were unemployed in 2025. Exports are mostly farm, mineral and textile products. A hunger crisis continued in 2025 and 2026. The World Bank expects growth of 4% in 2026. In October 2026 the Taliban opened a gravel road to the Chinese border, but China kept the border closed to trade.",
+   "text": "Afghanistan is among the least developed countries. About 48% of people live below the poverty line, and 13.4% of workers were unemployed in 2025. Exports are mostly farm, mineral and textile products. A hunger crisis continued in 2025 and 2026. The World Bank expects growth of 3% in 2026, after 4.8% in 2025, as foreign aid falls. Trade with Pakistan has been stopped since October 2025. In October 2026 the Taliban opened a gravel road to the Chinese border, but China kept the border closed to trade.",
    "refs": [
     2,
-    6,
-    7
+    9,
+    10,
+    11,
+    12
    ]
   }
  ],
@@ -57,9 +62,9 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays modest: the World Bank forecasts 4% in 2026 and 3.9% in 2027.",
+   "text": "Growth slows: the World Bank now expects 3% in 2026, after 4.8% in 2025, because of less foreign aid, trouble with trade and weak investment.",
    "refs": [
-    7
+    11
    ]
   },
   {
@@ -79,7 +84,7 @@
    2,
    4,
    5,
-   32
+   38
   ]
  },
  "parties": [
@@ -96,19 +101,22 @@
    "refs": [
     1,
     4,
-    33,
-    34
+    39,
+    40
    ]
   }
  ],
  "armed": {
-  "text": "The Taliban govern the whole country and face several armed enemies. Since February 2026 they have also been at war with Pakistan, which began with Pakistani air strikes on alleged camps of the Pakistani Taliban and of Islamic State in eastern Afghanistan. Two short ceasefires in March and May did not last, and fighting flared again in September after an attack in Kohat, Pakistan. UNAMA counted 358 Afghan civilians killed in this war; the Afghan government says 779. The Uppsala Conflict Data Program counted 743 conflict deaths in Afghanistan in the first nine months of 2026, against 330 in all of 2025.",
+  "text": "The Taliban govern the whole country and face several armed enemies. Since February 2026 they have also been at war with Pakistan, which began with Pakistani air strikes on alleged camps of the Pakistani Taliban and of Islamic State in eastern Afghanistan. A three-day ceasefire in March and another in May did not last; fighting flared again in September, and new Pakistani strikes came in December. UNAMA counted 358 Afghan civilians killed in this war; the Afghan government says 779. The Uppsala Conflict Data Program counted 743 conflict deaths in Afghanistan in the first nine months of 2026, against 330 in all of 2025.",
   "refs": [
+   6,
+   7,
    8,
-   9,
-   10,
-   11,
-   12
+   13,
+   14,
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -121,12 +129,13 @@
     "aims": [
      "A caliphate under a strict form of Islamic law, in the region and then worldwide"
     ],
-    "now": "The Islamic State claimed a bombing at a restaurant in Kabul that killed seven people on 19 January 2026. ISKP has attacked civilians in Afghanistan and Pakistan, mostly Shia Muslims, politicians and government employees, and is an enemy of the Taliban.",
+    "now": "Killed 12 people in a bombing at a Chinese restaurant in Kabul on 19 January 2026. It has attacked civilians in Afghanistan and Pakistan, mostly Shia Muslims, politicians and government employees, and is an enemy of the Taliban.",
     "refs": [
      2,
-     10,
-     11,
-     13
+     15,
+     16,
+     18,
+     19
     ]
    },
    {
@@ -142,8 +151,8 @@
     "now": "Led by Ahmad Massoud, who is in Tajikistan. It carries out hit-and-run attacks on the Taliban. The Taliban killed one of its senior commanders in an ambush in Parwan on 19 August 2026.",
     "refs": [
      2,
-     9,
-     14
+     14,
+     20
     ]
    },
    {
@@ -159,9 +168,9 @@
     ],
     "now": "Founded in 2022 by Yasin Zia, a former army chief of staff. A UN Security Council report of 2026 called it the largest anti-Taliban group. It has cooperated with the NRF.",
     "refs": [
-     9,
-     15,
-     16
+     14,
+     21,
+     22
     ]
    },
    {
@@ -174,10 +183,10 @@
     "aims": [],
     "now": "Founded in July 2026 and led by Qayyum Malang, a former special forces commander. It fights in the same republican insurgency as the Afghanistan United Front and the Afghanistan Liberation Movement.",
     "refs": [
-     9,
-     17,
-     18,
-     19
+     14,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -186,16 +195,17 @@
     "stance": "other",
     "kind": "Pakistani jihadists",
     "area": "Based in eastern Afghanistan; attacks in Khyber Pakhtunkhwa and Balochistan in Pakistan",
-    "strength": null,
+    "strength": "6,000 to 7,000 fighters in Afghanistan (2026, UN)",
     "aims": [
      "Overthrow the Pakistani government and set up an Islamic state in Pakistan"
     ],
-    "now": "Pakistan says it is the reason for its air strikes on Afghan soil. A UN report of July 2024 called it the largest terrorist group in Afghanistan. It has sworn loyalty to the Taliban but has its own command. Its leader is Noor Wali Mehsud.",
+    "now": "Pakistan says it is the reason for its air strikes on Afghan soil. The UN calls it the most active terrorist group based there and says that the Taliban support it, which they deny. It has its own command. Its leader is Noor Wali Mehsud.",
     "refs": [
-     10,
-     20,
-     21,
-     22
+     15,
+     19,
+     26,
+     27,
+     28
     ]
    },
    {
@@ -204,15 +214,16 @@
     "stance": "allied",
     "kind": "Tajik jihadists",
     "area": "Northern Afghanistan, near the border with Tajikistan",
-    "strength": "About 100",
+    "strength": "100 to 500 by recent estimates; under 100 in 2017",
     "aims": [
      "Overthrow of the government of Tajikistan and an Islamic emirate there"
     ],
-    "now": "As of July 2021, its members have served as partial border security for the Taliban government. Tajikistan accuses the Taliban of sheltering such militants; the Taliban accuse Tajikistan of training anti-Taliban groups.",
+    "now": "Patrols important parts of the border with Tajikistan for the Taliban, and its members have Afghan passports, says the UN. It took part in attacks inside Tajikistan since 2025. The Taliban deny that such groups are on their soil.",
     "refs": [
-     9,
-     23,
-     24
+     14,
+     19,
+     29,
+     30
     ]
    }
   ]
@@ -224,35 +235,35 @@
     "title": "Population",
     "text": "A woman in Afghanistan has 4.6 children on average, and the median age is 17. The UN expects the rate to fall to 3.1 in 2050 and 2.1 in 2100. Even so, the population grows from 45 million now to 77 million in 2050 and 130 million in 2100 (another estimate for 2025 is higher, about 49.5 million). By 2050 63% of people are of working age, up from 55%. This is a large group of young people in a country where income per head has stagnated and where women face limits on work, so a large part of this growth is not in the labour market. Record return migration in 2025 also added to the pressure on jobs.",
     "refs": [
-     25,
-     26,
-     27
+     31,
+     32,
+     33
     ]
    },
    {
     "title": "AI and work",
     "text": "Afghanistan is far from the AI economy: 6% of people aged 15 to 64 used a generative AI tool in early 2026, a third of the world average of 18.8%. About 14% of workers (2021) are in jobs that AI can change. The things that decide the pace are elsewhere. Most electricity is imported from neighbouring countries, the banking sector is fragile, and tens of thousands of skilled Afghans left after 2021. Restrictions on the work of women also keep many possible workers out of the jobs that AI changes or creates.",
     "refs": [
-     26,
-     28,
-     29,
-     30
+     32,
+     34,
+     35,
+     36
     ]
    },
    {
     "title": "Economy",
     "text": "The economy has been reshaped since 2021, when aid fell and the central bank's assets were frozen. Growth recovered to 2.5% in 2024 and 4.3% in 2025, led by farming, mining, construction and services, and by demand from returnees. The World Bank forecasts about 4% a year after that. It warns of falling aid, a weak banking sector and a widening trade deficit. With rapid population growth, income per head has not risen. Whether the economy can grow faster depends on aid, on banking reform and on trade routes, such as the planned CASA-1000 power line from Tajikistan and Kyrgyzstan to Pakistan across Afghan land.",
     "refs": [
-     7,
-     26
+     10,
+     32
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Afghanistan emits very little but is among the countries least prepared for climate change. Temperatures have risen by 1.8 °C since 1950, severe drought now covers 25 of 34 provinces and affects over half of the people, and the World Bank expects more warming than the global average, up to 2.0 to 6.2 °C by 2090 depending on the scenario. More drought means more food insecurity, and this could lead to more opium poppy, which resists drought. The country has large potential in solar and hydropower, although it imports most of its power now.",
     "refs": [
-     30,
-     31
+     36,
+     37
     ]
    }
   ]
@@ -284,6 +295,24 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan",
+   "url": "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php",
+   "date": "2026-12-10",
+   "publisher": "FDD Long War Journal"
+  },
+  {
+   "title": "New Pakistan strike kills 12 civilians, Taliban spokesperson says",
+   "url": "https://amu.tv/259380/",
+   "date": "2026-12-23",
+   "publisher": "Amu TV"
+  },
+  {
+   "title": "Pakistan says it struck two sites in eastern Afghanistan",
+   "url": "https://www.arabnews.pk/world/pakistan-says-it-struck-two-sites-in-eastern-afghanistan-3010836",
+   "date": "2026-12-23",
+   "publisher": "Arab News (Reuters)"
+  },
+  {
    "title": "Economy of Afghanistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391407957",
    "date": "2026-12-14"
@@ -292,6 +321,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank: Afghanistan's recovery slows as trade deficit tops $1 billion",
+   "url": "https://amu.tv/259259/",
+   "date": "2026-12-21",
+   "publisher": "Amu TV"
+  },
+  {
+   "title": "Trade With Afghanistan Will Remain Suspended Until Attacks Stop, Says Pakistan",
+   "url": "https://www.afintl.com/en/202611099194",
+   "date": "2026-11-09",
+   "publisher": "Afghanistan International"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -322,6 +363,12 @@
    "title": "Islamic State – Khorasan Province",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388130448",
    "date": "2026-11-26"
+  },
+  {
+   "title": "Seventeenth report of the Analytical Support and Sanctions Monitoring Team (Taliban sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/928&l=en&t=pdf",
+   "date": "2026-12-03",
+   "publisher": "United Nations Security Council"
   },
   {
    "title": "National Resistance Front",

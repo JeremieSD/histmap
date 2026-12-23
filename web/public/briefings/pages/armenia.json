@@ -19,30 +19,35 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Civil Contract has governed since 2018. On 7 June 2026 it won 49.8% of the vote and 64 of 105 seats. The pro-Russian Strong Armenia of businessman Samvel Karapetyan came second with 29 seats, and the Armenia Alliance of former president Robert Kocharyan won 12. Reuters, citing Western intelligence officials, reported a heavy Russian covert effort against Pashinyan. A monitoring group accused the government of political persecution of the opposition. Karapetyan was under house arrest through the election, and leaders of the Armenian Apostolic Church were jailed after what the government calls a coup attempt in 2025. On 29 October a brawl broke out in the National Assembly.",
+   "text": "Civil Contract has governed since 2018. On 7 June 2026 it won 49.8% of the vote and 64 of 105 seats. The pro-Russian Strong Armenia of businessman Samvel Karapetyan came second with 29 seats, and the Armenia Alliance of former president Robert Kocharyan won 12. Reuters, citing Western intelligence officials, reported a heavy Russian covert effort against Pashinyan. A monitoring group accused the government of political persecution of the opposition. Karapetyan was under house arrest through the election, and leaders of the Armenian Apostolic Church were jailed after what the government calls a coup attempt in 2025. Pashinyan wants a referendum on a new constitution in 2027, but he needs opposition votes in parliament to call it, and in December all 41 opposition members pledged to refuse.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Armenia has a market economy led by services, and IT is a growing sector. Growth has been fast, at 7.1% in 2025 and 6% in the first half of 2026, but 12.9% of workers had no job. Most energy comes from fuel imported from Russia, and this includes gas and nuclear fuel. In 2026 Russia banned the import of Armenian mineral water, some wine and cognac, and fish from most plants, while Turkey lifted its limits on direct trade in May.",
+   "text": "Armenia has a market economy led by services, and IT is a growing sector. Growth has been fast, at 7.1% in 2025 and 6% in the first half of 2026, but 12.9% of workers had no job. Inflation was 4.3% in November, above the target of 3%, and in December the central bank raised its rate to 7.25%. Most energy comes from fuel imported from Russia, and this includes gas and nuclear fuel. In 2026 Russia banned the import of Armenian mineral water, some wine and cognac, and fish from most plants, while Turkey lifted its limits on direct trade in May.",
    "refs": [
     1,
-    5,
-    6,
     7,
-    8
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Armenia deepened its ties with the West in 2026. US Vice President JD Vance visited Yerevan in February, and the two countries signed a civil nuclear agreement. The first EU–Armenia summit took place in Yerevan in May. In May the Eurasian Economic Union, a Russian-led trade bloc, asked Armenia to hold a referendum on joining the EU and on staying in the union. On 15 December Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan signed a US-led declaration on a trade route that links Central Asia to Europe and avoids Russia and Iran.",
+   "text": "Armenia deepened its ties with the West in 2026. US Vice President JD Vance visited Yerevan in February, and the two countries signed a civil nuclear agreement. The first EU–Armenia summit took place in Yerevan in May. In May the Eurasian Economic Union, a Russian-led trade bloc, asked Armenia to hold a referendum on joining the EU and on staying in the union; Pashinyan now proposes one for 2027. Azerbaijan demands a new Armenian constitution before it signs the peace treaty. On 15 December Armenia, Azerbaijan, Turkey, Kazakhstan and Uzbekistan signed a US-led declaration on a trade route that links Central Asia to Europe and avoids Russia and Iran.",
    "refs": [
-    1
+    1,
+    5,
+    6
    ]
   }
  ],
@@ -52,40 +57,48 @@
    "text": "Pashinyan governs with a majority for the term of the new parliament. The next parliamentary election is due in June 2031, and the president is next chosen by parliament in 2029.",
    "refs": [
     2,
-    12,
-    13
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays above 5%: the World Bank expects 5.6% in 2026 and between 5% and 6% a year after that. A wider trade deficit, higher inflation and the trade limits set by Russia are the main risks.",
    "refs": [
-    7,
-    8
+    9,
+    10
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how far Armenia leaves Russia's orbit. It has deepened ties with the EU, the US and Turkey, but Russia has put trade limits on Armenian goods and the Eurasian Economic Union has asked for a referendum on the question.",
+   "text": "It is open how far Armenia leaves Russia's orbit. It has deepened ties with the EU, the US and Turkey, but Russia has put trade limits on Armenian goods. Pashinyan wants a referendum in 2027 on the choice between the EU and the Russian-led Eurasian Economic Union, on the same day as one on a new constitution.",
    "refs": [
-    1
+    1,
+    5
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2027",
+   "text": "Two referendums that the prime minister wants, on a new constitution and on the EU or the Eurasian Economic Union",
+   "refs": [
+    5
+   ]
+  },
+  {
    "date": "2029-02-11",
    "text": "Latest date for the next presidential election, held by the National Assembly",
    "refs": [
-    12,
-    13
+    15,
+    16
    ]
   },
   {
    "date": "2031-06-14",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    12
+    15
    ]
   }
  ],
@@ -118,7 +131,7 @@
    ],
    "refs": [
     1,
-    21
+    24
    ]
   },
   {
@@ -148,16 +161,16 @@
    ],
    "refs": [
     2,
-    22
+    25
    ]
   }
  ],
  "armed": {
   "text": "No armed group is known to fight the Armenian state. The conflict is with the neighbouring state, Azerbaijan. Azerbaijan won back Nagorno-Karabakh in 2023, the Armenians of the region were expelled, and the breakaway Republic of Artsakh dissolved on 1 January 2024. A border dispute remains: Azerbaijani soldiers crossed several kilometres into Armenia in May 2021, and Azerbaijan still occupies at least 215 square kilometres of internationally recognised Armenian land. The two states initialled a peace agreement on 8 August 2025, which still awaits signature and ratification. Fighting killed 8 people in 2025 and 3 in 2026.",
   "refs": [
-   9,
-   10,
-   11
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -168,44 +181,44 @@
     "title": "Population",
     "text": "Armenia's population has fallen since its peak of 3.6 million in 1992, and the UN expects the fall to continue: from 2.9 million now to 2.5 million in 2050 and 1.7 million in 2100. (A national figure for 2025 is 3.1 million.) A woman has 1.7 children, well under the 2.1 that keep the number stable, and the UN expects no rise. The median age goes from 37 to 45 by 2050, the share of people over 65 from 15% to 24%, and the share of working age from 66% to 61%. So fewer workers will carry the pensions and health care of more old people. Emigration, mostly to Russia, has slowed since the 2000s, and some Armenians are now returning.",
     "refs": [
-     14,
-     15
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "About 7% of people aged 15 to 64 used a generative AI tool in early 2026, well below the world figure of 18.8%. Armenia's strength lies in its technical skills: a university chair in the Synopsys programme trains chip and electronic design specialists, and IT is a growing sector. The state's Digital Agenda 2030 aims at reforms in digital skills, infrastructure and cyber security. A shrinking and ageing workforce makes these skills more valuable, but it also makes it harder to replace those who leave.",
     "refs": [
-     5,
-     16,
-     17,
-     18
+     7,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Armenia grew 7.1% in 2025 and the World Bank expects 5.6% in 2026, helped by tourists, remittances and rising wages. Even so, 46.5% of people lived below the upper-middle-income poverty line in 2025, and the World Bank expects this to fall only to 43.7% by 2028. Most energy comes from fuel imported from Russia, and Russia has put limits on trade in 2026. The United States backs a transit route through southern Armenia, TRIPP, which would link Azerbaijan to its exclave of Nakhichevan and could end Armenia's isolation, if the peace agreement holds.",
     "refs": [
-     5,
-     8
+     7,
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The main danger is water. The average temperature has risen by more than 1.2 °C since 1929, snow melts earlier and falls less, and river flow is projected to fall by 14% to 39% by 2070 or 2100. This hits the farming regions that depend on irrigation. More than 17,000 hectares of forest, 5% to 5.5%, may disappear. Its emissions are below the world average, because so much of its energy is natural gas, and it has geothermal, hydro, solar and wind resources. It still gets most of its energy from Russian fuel, including gas and nuclear fuel.",
     "refs": [
-     5,
-     19,
-     20
+     7,
+     22,
+     23
     ]
    },
    {
     "title": "Power and security",
     "text": "Armenia's future depends on peace with its neighbours. A signed peace agreement with Azerbaijan, normal relations and TRIPP would open its borders and trade, and the World Bank lists this as the main upside. The downside is renewed fighting, a worse dispute with Russia, which did not help Armenia in the clashes of 2021 and 2022, and tension at home: an opposition leader under house arrest and Church leaders jailed after what the government calls a coup attempt. The country is also moving closer to the European Union, which it has formally started a process toward, but it is not a candidate.",
     "refs": [
-     5,
-     8,
-     10
+     7,
+     10,
+     13
     ]
    }
   ]
@@ -232,6 +245,18 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Pashinian Pushes For Referendums On EU Integration, Azerbaijan Peace Deal",
+   "url": "https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html",
+   "date": "2026-12-10",
+   "publisher": "Radio Free Europe/Radio Liberty"
+  },
+  {
+   "title": "Armenian opposition signs declaration vowing not to vote for constitution referendum",
+   "url": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/",
+   "date": "2026-12-17",
+   "publisher": "OC Media"
+  },
+  {
    "title": "Armenia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390469012",
    "date": "2026-12-09"
@@ -251,6 +276,12 @@
    "url": "https://www.worldbank.org/en/country/armenia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Eurasian Development Bank comments on Armenia's decision to raise refinancing rate",
+   "url": "https://news.am/en/news/1082573",
+   "date": "2026-12-21",
+   "publisher": "NEWS.am"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -2,7 +2,7 @@
  "id": "zambia",
  "name": "Zambia",
  "asOf": "2026-12-22",
- "summary": "President Hakainde Hichilema won a second term in August 2026 with about 61% of the vote. His main rival, Brian Mundubile, was arrested during the count and is charged with treason. Debt, living costs and power shortages are the main economic issues.",
+ "summary": "President Hakainde Hichilema won a second term in August 2026 with about 61% of the vote. His main rival, Brian Mundubile, was arrested two weeks later and is charged with treason. Debt, living costs and power shortages are the main economic issues.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Hichilema won the election of 13 August 2026 in the first round with 60.64% of the vote, against 37.72% for Brian Mundubile of the National Reconciliation Party for Unity and Prosperity (NRPUP). International observers said that the vote was free and transparent but not fair, because of the misuse of state resources and limits on opposition campaigns. Mundubile was arrested in a raid during the count, and refused to accept the result. He alleged Tanzanian interference and was charged with treason on 30 August. Hichilema's party, the UPND, holds a majority in the National Assembly. Hichilema was sworn in on 1 September.",
+   "text": "Hichilema won the election of 13 August 2026 in the first round with 60.64% of the vote, against 37.72% for Brian Mundubile of the National Reconciliation Party for Unity and Prosperity (NRPUP). International observers said that the vote was free and transparent but not fair, because of the misuse of state resources and limits on opposition campaigns. Mundubile did not accept the result. His home was raided after the vote, and two weeks later he gave himself up and was charged with treason. In December the High Court granted him bail, but the Supreme Court stopped it. On 22 December the National Assembly, where Hichilema's party, the UPND, has a majority, asked for a law to end the two-term limit for presidents.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Zambia defaulted on its debt in 2020, and Hichilema's government has since restructured it and tried to attract investment and raise copper output. Copper and cobalt are the main exports, so prices decide much of the outlook. Inflation was 13.9% in 2025. The World Bank says that the economy grew 7.7% in the first quarter of 2026, led by farming, and that public debt fell from 133.4% of GDP in 2023 to an estimated 93.4% in 2025. The cost of living, unemployment, poverty and electricity shortages remain the main worries, especially for young and low-income voters, and the gains of recovery have not reached all households.",
+   "text": "Zambia defaulted on its debt in 2020, and Hichilema's government has since restructured it and tried to attract investment and raise copper output. Copper and cobalt are the main exports, so prices decide much of the outlook. Inflation fell from 13.9% in 2025 to 6.4% in November 2026, and in December the IMF approved a new loan of $1.43 billion. The World Bank says that the economy grew 7.7% in the first quarter of 2026, led by farming, and that public debt fell from 133.4% of GDP in 2023 to an estimated 93.4% in 2025. The cost of living, unemployment, poverty and electricity shortages remain the main worries, especially for young and low-income voters, and the gains of recovery have not reached all households.",
    "refs": [
     3,
-    4,
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -42,8 +47,8 @@
    "text": "Freedom House calls Zambia \"Partly Free\" and notes limits on opposition gatherings and uneven use of public order laws. The government has prosecuted critics for inciting disorder. In February 2026 police arrested the secretary general of the National Democratic Congress over an altered picture of the president.",
    "refs": [
     1,
-    4,
-    8
+    7,
+    13
    ]
   }
  ],
@@ -53,24 +58,33 @@
    "text": "Hichilema governs with a clear majority in the National Assembly until the next general election in August 2031.",
    "refs": [
     2,
-    11
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays moderate: the World Bank expects growth to average 5.2% a year in 2026 to 2028, too slow to cut poverty quickly. The copper price, rain and electricity supply affect the outcome.",
+   "text": "Growth stays moderate: the World Bank expects growth to average 5.2% a year in 2026 to 2028, too slow to cut poverty quickly, and the IMF 5.6% in 2026 and 4.9% in 2027. The copper price, rain and electricity supply affect the outcome.",
    "refs": [
-    5,
-    6,
-    7
+    8,
+    9,
+    10,
+    12
    ]
   },
   {
    "likelihood": "open",
-   "text": "The treason case against Mundubile will show how far the government pursues its main opponent. It is not known when a court will rule, and Mundubile has refused to accept the election result.",
+   "text": "The treason case against Mundubile will show how far the government pursues its main opponent. He has bail in this case but stays in prison because of a second case, which goes on in January 2027. It is not known when a court will rule.",
    "refs": [
     1,
-    3
+    3,
+    4
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is open whether Zambia ends the limit of two terms for its president. In December 2026 parliament asked the government for a bill to remove it. The bill can come in 2027 at the earliest and needs two-thirds of the members.",
+   "refs": [
+    6
    ]
   }
  ],
@@ -80,7 +94,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     2,
-    11
+    16
    ]
   }
  ],
@@ -98,7 +112,7 @@
   "refs": [
    2,
    3,
-   21
+   26
   ]
  },
  "parties": [
@@ -115,7 +129,7 @@
    "refs": [
     2,
     3,
-    22
+    27
    ]
   },
   {
@@ -132,9 +146,9 @@
    "refs": [
     2,
     3,
-    21,
-    23,
-    24
+    26,
+    28,
+    29
    ]
   },
   {
@@ -146,16 +160,16 @@
    "aims": [],
    "refs": [
     2,
-    25
+    30
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on Zambian territory. The nearest thing is separatist movements of ethnic groups: Barotseland for the Barotse (Lozi), Cuundu for the Tonga and Ulubemba for the Bemba. Each proposes a state of its own.",
   "refs": [
-   4,
-   9,
-   10
+   7,
+   14,
+   15
   ],
   "groups": []
  },
@@ -166,21 +180,21 @@
     "title": "Population",
     "text": "Zambia is one of the youngest countries in the world: the median age is 18. A woman has about 3.9 children now, down from about 7 in 1980. The UN expects 2.8 in 2050 and 2.1, the level that keeps a population stable, only around 2100. So the population grows from 22.5 million now to 38 million in 2050 and 64 million in 2100 (the 2022 census counted 19.6 million, four years earlier). By 2050 the share of people aged 15 to 64 rises from 57% to 63%. The World Bank expects the population to double in about 25 years, which adds pressure on jobs, health care and other services. Rural women have more children than urban women, and Zambia is already one of the most urbanised countries in sub-Saharan Africa.",
     "refs": [
-     4,
      7,
-     12,
-     13
+     10,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "About 13% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 11% of workers (2024) are in jobs that AI can change, and 0.4% in jobs where most tasks can be automated. The state has a National Artificial Intelligence Strategy for 2024 to 2026, led by the Ministry of Technology and Science, with a National AI Council, a regulatory sandbox for digital innovation, and training in digital skills for public servants. The strategy period ends in 2026, so what follows is still open. Power cuts and the lack of reliable electricity in rural schools slow the use of AI in the places where farm advice and teaching could help most.",
     "refs": [
-     7,
-     14,
-     15,
-     16,
-     17
+     10,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -188,18 +202,18 @@
     "text": "Copper and cobalt carry the economy, so world prices and mining output set much of the pace. Zambia defaulted on its debt in 2020; public debt has fallen to an estimated 93.4% of the economy in 2025 after restructuring deals with creditors. The World Bank expects growth of 5.2% a year in 2026 to 2028 and says this is too slow to cut poverty fast. Three quarters of the poor live in rural areas. A record maize harvest of nearly 5 million tonnes in 2026 helped, but the economy remains tied to rain, copper prices and the cost of energy and fertiliser.",
     "refs": [
      3,
-     5,
-     7
+     8,
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Most people live from rain-fed farming, so changes in rainfall are the main danger. Research suggests that by 2050 the temperature rises by about 1.8 °C and rainfall falls slightly, with more droughts and floods. The World Bank names a possible El Niño drought as a main risk for harvests, food and electricity supply. Zambia could be self-sufficient in electricity, coal, biomass and renewable energy, but not in petroleum, and much of this potential is unused. Its emissions are small, about 90 million tonnes of CO2-equivalent in 2024, and have fallen over ten years as investment went to solar and other renewable power.",
     "refs": [
-     7,
-     18,
-     19,
-     20
+     10,
+     23,
+     24,
+     25
     ]
    }
   ]
@@ -221,6 +235,24 @@
    "date": "2026-12-07"
   },
   {
+   "title": "Zambia opposition leader granted bail but remains behind bars",
+   "url": "https://www.africanews.com/2026/12/18/zambia-opposition-leader-granted-bail-but-remains-behind-bars/",
+   "date": "2026-12-18",
+   "publisher": "Africanews (AFP)"
+  },
+  {
+   "title": "Treason battle continues as Supreme Court blocks Mundubile, Zulu's release",
+   "url": "https://diggers.news/local/2026/12/20/treason-battle-continues-as-supreme-court-blocks-mundubile-zulus-release/",
+   "date": "2026-12-20",
+   "publisher": "News Diggers"
+  },
+  {
+   "title": "Zambian parliament calls for end to presidential term limits",
+   "url": "https://www.africanews.com/2026/12/23/zambian-parliament-calls-for-end-to-presidential-term-limits/",
+   "date": "2026-12-23",
+   "publisher": "Africanews (AFP)"
+  },
+  {
    "title": "Zambia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391157462",
    "date": "2026-12-12"
@@ -240,6 +272,18 @@
    "url": "https://www.worldbank.org/en/country/zambia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Inflation rises to 6.4%",
+   "url": "https://diggers.news/business/2026/11/27/inflation-rises-to-6-4/",
+   "date": "2026-11-27",
+   "publisher": "News Diggers"
+  },
+  {
+   "title": "Zambia: IMF Approves $1.43b Loan for Zambia As Economy Heads for 5.6 Percent Growth",
+   "url": "https://allafrica.com/stories/202612160437.html",
+   "date": "2026-12-16",
+   "publisher": "allAfrica"
   },
   {
    "title": "Politics of Zambia",

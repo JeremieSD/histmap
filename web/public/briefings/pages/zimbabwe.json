@@ -19,23 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "ZANU–PF has ruled since independence in 1980 and holds 194 of 280 seats in the National Assembly. In June 2026 Parliament passed a constitutional amendment, and Mnangagwa signed it on 7 July. It lengthens the terms of the president and Parliament from five to seven years, ends direct election of the president, and lets Parliament choose the president in a joint sitting. Mnangagwa could not run for a third term, but transitional rules let him stay until 2030, and the election due in 2028 moves to 2030. Critics call the change a \"constitutional coup\"; supporters say it brings stability. ZANU–PF is divided between supporters of Mnangagwa and supporters of Vice-President Chiwenga, and this has shaped the debate on succession and term extensions.",
+   "text": "ZANU–PF has ruled since independence in 1980 and holds 194 of 280 seats in the National Assembly. In June 2026 Parliament passed a constitutional amendment, and Mnangagwa signed it on 7 July. It lengthens the terms of the president and Parliament from five to seven years, ends direct election of the president, and lets Parliament choose the president in a joint sitting. Mnangagwa could not run for a third term, but transitional rules let him stay until 2030, and the election due in 2028 moves to 2030. Critics call the change a \"constitutional coup\"; supporters say it brings stability. The Constitutional Court heard two challenges in November and has not ruled yet. ZANU–PF is divided between supporters of Mnangagwa and supporters of Vice-President Chiwenga, and this has shaped the debate on succession and term extensions.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Zimbabwe has faced a long crisis with high inflation and an unstable currency. Inflation in the local currency fell to 2.9% in August 2026, the lowest rate in more than three decades. The government has been working to phase out the US dollar by 2030. In 2025 over a third of the people lacked enough food. Gold and other minerals and farm goods drive exports. In February 2026 the government stopped the export of raw minerals and lithium concentrate. A nationwide blackout followed a technical fault on the grid in July. The World Bank expects growth to slow after 8.3% in 2025.",
+   "text": "Zimbabwe has faced a long crisis with high inflation and an unstable currency. Inflation in the local currency fell to 2.9% in August 2026, the lowest rate in more than three decades, and rose to 4.3% in October. The government has been working to phase out the US dollar by 2030. In 2025 over a third of the people lacked enough food. Gold and other minerals and farm goods drive exports. In February 2026 the government stopped the export of raw minerals and lithium concentrate. A nationwide blackout followed a technical fault on the grid in July. Growth was 8.3% in 2025; the government expects 5% in 2026 and 3.5% in 2027, because a drought threatens harvests and power supply.",
    "refs": [
     1,
     3,
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -49,17 +53,19 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Mnangagwa stays president until 2030. The first indirect election of a president by a joint sitting of Parliament follows the general election, which must be held by 5 August 2030.",
+   "text": "Mnangagwa stays president until 2030, unless the Constitutional Court strikes down the longer terms; it heard two challenges in November 2026 and has not ruled. The first indirect election of a president by a joint sitting of Parliament follows the general election, which must be held by 5 August 2030.",
    "refs": [
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows: the World Bank forecasts 4.6% in 2026 and 4.2% in 2027.",
+   "text": "Growth slows: the World Bank forecasts 4.6% in 2026 and 4.2% in 2027. The government expects 5% and only 3.5%, because of a drought caused by El Niño.",
    "refs": [
-    6
+    8,
+    11
    ]
   },
   {
@@ -94,9 +100,9 @@
   "text": "Reports of the opposition's seats differ slightly (85 or 86 for the CCC); one seat is vacant. Observers said the 2023 election was not free and fair. ZANU–PF has won every election since independence.",
   "refs": [
    2,
-   11,
-   16,
-   17
+   15,
+   20,
+   21
   ]
  },
  "parties": [
@@ -112,7 +118,7 @@
    ],
    "refs": [
     3,
-    18
+    22
    ]
   },
   {
@@ -127,16 +133,16 @@
    ],
    "refs": [
     2,
-    17,
-    19
+    21,
+    23
    ]
   }
  ],
  "armed": {
   "text": "Zimbabwe is not at war inside its borders. In Matabeleland, home of the Matabele people, some movements want a separate state called Mthwakazi. Two parties back the idea, and a group called the Mthwakazi Liberation Front is described as militant. In Manicaland Province, some Shona people ask for autonomy.",
   "refs": [
-   8,
-   9
+   12,
+   13
   ],
   "groups": []
  },
@@ -147,9 +153,9 @@
     "title": "Population",
     "text": "A woman in Zimbabwe has 3.6 children on average now, far fewer than the 7.2 of 1960. The UN expects 2.7 in 2050 and 2.0 in 2100. The population grows from 17.3 million now to 25.9 million in 2050 and 37 million in 2100. The median age is 18 and rises to 24 by 2050. The share of people aged 15 to 64 rises from 57% to 63% by 2050. This is a country with a well-educated workforce, with one adult in 11 holding a degree, so the main question is whether the economy has work at that level, or whether the young leave.",
     "refs": [
-     7,
-     10,
-     11
+     9,
+     14,
+     15
     ]
    },
    {
@@ -157,10 +163,10 @@
     "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, half of the world average of 18.8%. Zimbabwe published its National Artificial Intelligence Strategy for 2026 to 2030 under the Ministry of Information Communication Technology. It names talent, infrastructure and \"computational sovereignty\", meaning control of its own computing, as pillars. The country has a base for this in its education, where one adult in 11 holds a degree. But a lack of researchers and a power system that cannot meet demand hold it back: the grid gave out in a nationwide blackout in July 2026, and one in five people has no electricity.",
     "refs": [
      1,
-     11,
-     12,
-     13,
-     14
+     15,
+     16,
+     17,
+     18
     ]
    },
    {
@@ -168,17 +174,17 @@
     "text": "After two decades of instability, growth rose from 1.7% in 2024 to 8.3% in 2025, led by farming and high mining prices, and inflation fell to 2.9% in August 2026. The World Bank calls the recovery delicate, and says public debt is unsustainable. The government aims for upper-middle-income status by 2030 under its National Development Vision 2030. Poverty stays tied to low-productivity farming and to drought. The effect of the suspension of raw mineral and lithium concentrate exports in February 2026 is not yet clear.",
     "refs": [
      1,
-     7,
-     11
+     9,
+     15
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Water is the main danger. The World Bank expects climate change to cut water available per person by 38% by 2050, and simulations show river runoff down by 50% by 2075, most of all in the Runde and Mzingwane catchments in the south. Droughts already recur, and the country relies mostly on surface water. The power supply is weak as well: one hydropower plant and four coal plants give 2,240 megawatts, which is too little for demand, only 79.9% of people have electricity, and firewood use drives deforestation. Zimbabwe's own emissions are very small.",
     "refs": [
-     11,
-     14,
-     15
+     15,
+     18,
+     19
     ]
    }
   ]
@@ -205,6 +211,18 @@
    "date": "2026-09-09"
   },
   {
+   "title": "Zimbabwe: Constitutional Court Reserves Judgment in Challenges to Mnangagwa's Term Extension",
+   "url": "https://allafrica.com/stories/202611190059.html",
+   "date": "2026-11-19",
+   "publisher": "allAfrica"
+  },
+  {
+   "title": "Zimbabwe Court Challenges Renew Diaspora Scrutiny of the 2030 Amendment",
+   "url": "https://allafrica.com/stories/202611300051.html",
+   "date": "2026-11-30",
+   "publisher": "allAfrica"
+  },
+  {
    "title": "Economy of Zimbabwe",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391010435",
    "date": "2026-12-11"
@@ -219,6 +237,18 @@
    "url": "https://www.worldbank.org/en/country/zimbabwe/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Zimbabwe: ZWG Annual Inflation Climbs to 4,3 Percent",
+   "url": "https://allafrica.com/stories/202610270290.html",
+   "date": "2026-10-27",
+   "publisher": "allAfrica"
+  },
+  {
+   "title": "Zimbabwe 2027 budget targets 3.5% growth amid drought",
+   "url": "https://furtherafrica.com/2026/11/23/zimbabwe-2027-budget-targets-3-5-growth-amid-drought/",
+   "date": "2026-11-23",
+   "publisher": "FurtherAfrica"
   },
   {
    "title": "List of ongoing armed conflicts",
