@@ -36,19 +36,22 @@
   },
   {
    "title": "Economy",
-   "text": "The economy relies on oil, especially in Abu Dhabi, while Dubai has diversified. The World Bank expects growth to fall from 6.2% in 2025 to 2.4% in 2026, and then to rise to 4.1% in 2027. The UAE left OPEC on 1 May. The United States put a 12.5% tariff on the UAE in July, citing alleged forced labour in supply chains. Unemployment was 2.2% in 2025. Foreign workers need a visa to stay, so the number of workers adjusts quickly to the economy.",
+   "text": "The economy relies on oil, especially in Abu Dhabi, while Dubai has diversified. The World Bank expects growth to fall from 6.2% in 2025 to 2.4% in 2026, and then to rise to 4.1% in 2027. The UAE’s central bank expects only 1.6% in 2026, but 10.4% in 2027 thanks to much more oil. The UAE left OPEC on 1 May. The United States put a 12.5% tariff on the UAE in July, citing alleged forced labour in supply chains. Unemployment was 2.2% in 2025. Foreign workers need a visa to stay, so the number of workers adjusts quickly to the economy.",
    "refs": [
     1,
     2,
     5,
-    6
+    6,
+    7
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "In August the UAE stopped all trade and financial dealings with Iran, and in September it banned Bank Melli Iran and Iranian flights. The United States approved a $1 billion munitions sale in October. The UAE has quarrels in Africa: Somalia expelled its ambassador in November, Algeria cut diplomatic ties in September, and in December the UAE left the group working for peace in Sudan.",
+   "text": "In August the UAE stopped all trade and financial dealings with Iran, and in September it banned Bank Melli Iran and Iranian flights. The United States approved a $1 billion munitions sale in October. The UAE has quarrels in Africa: Somalia expelled its ambassador in November, Algeria cut diplomatic ties in September, and on 2 December the UAE left the Quad, the group with the United States, Saudi Arabia and Egypt that works for peace in Sudan, because the others did not share its plan.",
    "refs": [
-    2
+    2,
+    8,
+    9
    ]
   }
  ],
@@ -58,8 +61,8 @@
    "text": "The Federal National Council is chosen by October 2027. In 2023, 20 of its 40 members were elected and the rulers appointed the rest. All candidates run as independents.",
    "refs": [
     4,
-    9,
-    10
+    12,
+    13
    ]
   },
   {
@@ -67,7 +70,7 @@
    "text": "The Federal Supreme Council elects the president again in May 2027, the end of the five-year term. By convention the post goes to the ruler of Abu Dhabi.",
    "refs": [
     3,
-    9
+    12
    ]
   },
   {
@@ -85,15 +88,15 @@
    "text": "The Federal Supreme Council elects the president, five years after the vote of May 2022",
    "refs": [
     3,
-    9
+    12
    ]
   },
   {
    "date": "2027-10",
    "text": "Latest date for the election of the Federal National Council",
    "refs": [
-    9,
-    10
+    12,
+    13
    ]
   }
  ],
@@ -118,8 +121,8 @@
   "text": "The UAE has no rebel or militant group at war with the state. The conflict that touched the country is a war between states: after the US-Israeli strikes on Iran, Iran fired missiles and drones at the UAE from 28 February 2026 (CNN counts about 2,500), and a ceasefire began on 8 April. The UAE said in August that it had repelled new attacks. The Uppsala Conflict Data Program counted 15 deaths on UAE territory in the first three quarters of 2026 and none in 2025.",
   "refs": [
    2,
-   7,
-   8
+   10,
+   11
   ],
   "groups": []
  },
@@ -130,8 +133,8 @@
     "title": "Population",
     "text": "A woman in the UAE has 1.2 children on average, far below the 2.1 that keeps a population stable, and the UN expects only 1.3 in 2050. Yet it also expects the population to grow from 11.6 million now to 15.4 million in 2050 and 26 million in 2100. Most residents come from South Asia and the Middle East, so the growth rests on people arriving for work, not on births. Because of this the country stays young: about 82% are of working age and only 2% are 65 or older, a share that stays the same until 2050. Pensions and care for the old become a question only in the second half of the century, when the older share reaches 11%.",
     "refs": [
-     11,
-     12
+     14,
+     15
     ]
    },
    {
@@ -139,10 +142,10 @@
     "text": "Far more people use AI in the UAE than in most of the world. Microsoft estimates that 70% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The state has pushed this since its 2017 National Strategy for Artificial Intelligence, which aims at world leadership by 2031. In 2024 it issued a charter of 12 principles for AI, and in 2026 it merged its AI office into a new Artificial Intelligence and Data Authority. About 30% of workers are in jobs that AI can change, but only 2.8% in jobs where most tasks can be automated. Schools are in focus: a programme launched in 2025 aims to train 5,000 teachers in the use of AI, and the state invests in digital infrastructure to diversify the economy.",
     "refs": [
      5,
-     13,
-     14,
-     15,
-     16
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -157,8 +160,8 @@
     "text": "The UAE is a hot desert country, with average highs above 45 °C on the coast in July and August. Climate change adds water stress, rising seas, dust storms and extreme heat, and the Gulf waters have warmed by 0.2 to 0.6 °C every ten years for the last 50 years. Rising seas threaten the coastal cities, and heat and drought threaten farming and fishing. The country is also among the top emitters per person: 21.8 tonnes of CO2 in 2021, mostly from oil and gas. It aims at 40% fewer greenhouse gas emissions by 2030. Its answer is nuclear and solar power: four reactors at Barakah have worked fully since March 2024, and solar gave 8.3% of electricity in 2023, up from 0.3% in 2014. Still, fossil fuels, mainly gas, were about 75% of power capacity in 2024.",
     "refs": [
      1,
-     17,
-     18
+     20,
+     21
     ]
    }
   ]
@@ -193,6 +196,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UAE Central Bank raises 2027 GDP growth forecast to 10.4%",
+   "url": "https://www.khaleejtimes.com/uae-central-bank-raises-2027-gdp-growth-forecast-to-104",
+   "date": "2026-10-01",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "UAE withdraws from Sudan Quad with immediate effect",
+   "url": "https://www.khaleejtimes.com/uae/uae-to-withdraw-from-sudan-quartet-with-immediate-effect",
+   "date": "2026-12-02",
+   "publisher": "Khaleej Times"
+  },
+  {
+   "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+   "url": "https://aljazeera.com/amp/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+   "date": "2026-12-02",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "United Arab Emirates in the 2026 Iran war",

@@ -1,0 +1,148 @@
+{
+ "id": "primeiro-comando-da-capital",
+ "name": "Primeiro Comando da Capital",
+ "short": "PCC",
+ "on": [
+  [
+   "brazil",
+   "Primeiro Comando da Capital"
+  ],
+  [
+   "paraguay",
+   "Primeiro Comando da Capital"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Brazilian drug gang, born in prison",
+ "summary": "Brazil's largest criminal organisation. Prisoners in the state of São Paulo founded it in 1993, and its leaders still run it from their cells. It sends cocaine from neighbouring countries to Europe and has put money into fuel, finance and transport. The United States named it a terrorist organisation in 2026, over Brazil's protest.",
+ "facts": [
+  [
+   "Founded",
+   "31 August 1993, in Taubaté prison, São Paulo state"
+  ],
+  [
+   "Leader",
+   "Marcos Willians Herbas Camacho, known as Marcola, in prison"
+  ],
+  [
+   "Strength",
+   "40,000 members and 60,000 contractors (2023, The Economist)"
+  ],
+  [
+   "Allies",
+   "The 'Ndrangheta, an Italian mafia"
+  ],
+  [
+   "Money",
+   "Cocaine exports, drug sales, members' fees, companies that launder money"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "In October 1992 Brazilian security forces killed over 100 prisoners after a riot in the Carandiru prison in São Paulo. The next year, on 31 August 1993, eight inmates of the prison of Taubaté founded the PCC. They wanted justice for the killings and better conditions in the prisons. In prisons without order the group protected inmates, made rules and punished those who broke them. Members paid a monthly fee, which went to lawyers and to families in need. The state moved the leaders to prisons in other parts of Brazil, but this only spread the idea. In the early 2000s the PCC also grew outside, in the poor districts of São Paulo, and took over the sale of drugs there.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The PCC began as a movement for the rights of prisoners. Today it is above all a business that wants to control the drug market and the routes abroad. It prefers quiet deals to open war, because fighting costs money and draws the police. In prisons and poor districts it acts like a second state: it settles quarrels, sets rules and punishes. Its written statute threatens members who disobey with death. Researchers say that its control is one reason why murders in São Paulo have fallen so much since the 2000s: the group does not want killings that disturb its trade. It has also tried to win influence over politics, and companies under its control have won public contracts, for example for city buses.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "The Economist put the PCC at 40,000 members and 60,000 contractors in 2023. A prosecutor who has followed it for over 20 years estimates its income at about 2 billion dollars a year. The PCC buys cocaine in Bolivia, Colombia and Peru. Much of it passes through Paraguay and Santos, South America's biggest port, on its way to Europe. In 2023 it ran more than half of Brazil's drug exports to that continent. It hides its profits in petrol stations, investment funds and online payment firms: investigators found 5 billion dollars that passed through such firms in four years. It can also be very violent. In May 2006 it attacked police stations and buses for days, to stop the transfer of its leaders to stricter prisons.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The great rival is Comando Vermelho, the \"Red Command\", from Rio de Janeiro. A truce of 20 years between the two ended in late 2016, and the prison riots that followed left hundreds dead. A new truce in February 2025 lasted two months at most. Abroad, the main partner is the 'Ndrangheta, a mafia from southern Italy, which helps to bring the cocaine to Europe. Brazil's Federal Police says that the PCC also does business with the Lebanese group Hezbollah, in smuggled cigarettes, weapons and hidden money. A Brazilian report of 2021 said that it worked with jailed members of the Venezuelan gang Tren de Aragua in the north of Brazil, but how close they are is unclear.",
+   "refs": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "Marcola took over in 2002 and still leads the PCC from prison. In 2024 other leaders turned against him and called him an informer, but most members outside stayed loyal and his main opponents were expelled. The group now works in more than 20 countries. In September 2026 Chile arrested seven people in what its police called the first PCC cell found there. The United States named the PCC a terrorist organisation on 28 May 2026. Brazil's president, Lula da Silva, called this interference in his country's affairs. Argentina made the same decision in December. In and around Brasília police arrested about 90 people linked to the PCC in 2026. But InSight Crime, which studies organised crime, says that it has grown in spite of every blow.",
+   "refs": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "tren-de-aragua",
+   "how": "Said to have worked together in northern Brazil; extent unclear"
+  },
+  {
+   "group": "hezbollah",
+   "how": "Business ties, according to Brazil's Federal Police"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Primeiro Comando da Capital",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392783516",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "First Capital Command (PCC): Brazil's Most Powerful Criminal Organization",
+   "url": "https://insightcrime.org/brazil-organized-crime-news/first-capital-command-pcc-profile/",
+   "date": "2026-09-28",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "US Terrorism Designations Will Hit the PCC's Money—and Everyone Else's",
+   "url": "https://insightcrime.org/news/us-terrorism-designations-will-hit-the-pccs-money-and-everyone-elses/",
+   "date": "2026-06-01",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Así es como Comandos de Frontera, el grupo armado al mando de Araña, ha saqueado la Amazonía",
+   "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/comandos-de-frontera-de-arana-y-la-red-criminal-que-saquea-la-amazonia-narcotrafico-y-mineria-ilegal-paz-total-de-petro/",
+   "date": "2026-05-13",
+   "publisher": "El Espectador, on a report of the Crisis Group"
+  },
+  {
+   "title": "Tren de Aragua",
+   "url": "https://insightcrime.org/venezuela-organized-crime-news/tren-de-aragua/",
+   "date": "2026-07-23",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Lula rejects U.S. terrorist designation of Brazil criminal gangs",
+   "url": "https://srnnews.com/lula-rejects-u-s-terrorist-designation-of-brazil-criminal-gangs/",
+   "date": "2026-05-29",
+   "publisher": "Reuters (SRN News)"
+  },
+  {
+   "title": "Argentina declara PCC e Comando Vermelho organizações terroristas",
+   "url": "https://sbtnews.sbt.com.br/noticia/mundo/argentina-declara-pcc-e-comando-vermelho-organizacoes-terroristas",
+   "date": "2026-12-14",
+   "publisher": "SBT News"
+  },
+  {
+   "title": "Ofensiva contra PCC no DF resultou em prisão de 90 pessoas ligadas à facção",
+   "url": "https://www.metropoles.com/distrito-federal/ofensiva-contra-pcc-no-df-resultou-em-prisao-de-90-pessoas-ligadas-a-faccao",
+   "date": "2026-12-15",
+   "publisher": "Metrópoles"
+  }
+ ]
+}

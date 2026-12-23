@@ -19,26 +19,32 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Prime Minister Evika Siliņa resigned on 14 May 2026 after the Progressives withdrew their support, and the Saeima confirmed Andris Kulbergs of the United List on 28 May. In the election of 3 October the United List won a plurality of 41 of the 100 seats. It governs with the National Alliance, which has 10 seats, so the government has 51 seats in all. The opposition is split among Latvia First, the Sovereign Power–Alliance of Young Latvians group, the Progressives and New Unity.",
+   "text": "Prime Minister Evika Siliņa resigned on 14 May 2026 after the Progressives withdrew their support, and the Saeima confirmed Andris Kulbergs of the United List on 28 May. In the election of 3 October the United List won a plurality of 41 of the 100 seats. On 17 November the Saeima approved Kulbergs's second cabinet, with the National Alliance, which has 10 seats. The government has 51 seats in all, and about seven members of Latvia First support it tacitly. The opposition is split among Latvia First, the Sovereign Power–Alliance of Young Latvians group, the Progressives and New Unity.",
    "refs": [
     1,
-    2
+    2,
+    3
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth recovered to 2.2% in 2025 after 0.5% in 2024, and the OECD expects 3.0% in 2026. Consumer prices rose by 3.7% in 2025 and unemployment was 6.6%. Latvia is a small, open economy that has used the euro since 2014. Transit services, timber, food and machinery are among its main sectors.",
+   "text": "Growth recovered to 2.2% in 2025 after 0.5% in 2024, and the OECD expects 3.0% in 2026; output in the first nine months was 2.8% higher than a year before. Prices were 3.5% higher in November than a year before, and unemployment was 6.7% in the third quarter. The 2027 budget is late: the government plans to send it to the Saeima on 10 February. Latvia is a small, open economy that has used the euro since 2014. Transit services, timber, food and machinery are among its main sectors.",
    "refs": [
-    3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Security",
-   "text": "Drones came into Latvia several times in 2026. A suspected Ukrainian drone crashed in Krāslava in March, and a drone from Russia crashed in Rēzekne in May. Defence Minister Andris Sprūds resigned after that incident. NATO fighter jets shot down a drone over Latvian airspace on 8 June and another on 14 August; the Latvian Army blamed Russian interference both times.",
+   "text": "Drones came into Latvia several times in 2026. A suspected Ukrainian drone crashed in Krāslava in March, and a drone from Russia crashed in Rēzekne in May. Defence Minister Andris Sprūds resigned after that incident. NATO fighter jets shot down a drone over Latvian airspace on 8 June and another on 14 August; the Latvian Army blamed Russian interference both times. Defence spending is 4.73% of output and is expected to pass 5% in 2027.",
    "refs": [
-    1
+    1,
+    3
    ]
   },
   {
@@ -46,24 +52,24 @@
    "text": "Latvia has held a two-year non-permanent seat on the UN Security Council since 2 January 2026. In March it boycotted the opening ceremony of the Winter Paralympics because Russian athletes could compete under the Russian flag. The United List, the largest governing party, supports a stronger NATO presence in the region and is generally pro-Ukraine.",
    "refs": [
     1,
-    6
+    11
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The Saeima is due to elect a president around May 2027, four years after it chose Edgars Rinkēvičs. The date is the latest due date.",
+   "text": "The Saeima is due to elect a president around May 2027, four years after it chose Edgars Rinkēvičs.",
    "refs": [
-    9,
-    10
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy keeps growing: the OECD forecasts growth of 3.0% in 2026, 2.1% in 2027 and 2.3% in 2028.",
    "refs": [
-    5
+    6
    ]
   },
   {
@@ -87,15 +93,15 @@
    "date": "2027-05",
    "text": "Latest date for the presidential election by the Saeima",
    "refs": [
-    9
+    14
    ]
   },
   {
    "date": "2030-10-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9,
-    11
+    14,
+    16
    ]
   }
  ],
@@ -112,10 +118,10 @@
   "text": "The United List is an alliance of the Latvian Green Party, the Latvian Association of Regions and the Liepāja Party. The seats of Sovereign Power are those of its group with the Alliance of Young Latvians. The Latvian Russian Union is also part of that group. New Unity is an alliance that includes Unity.",
   "refs": [
    2,
-   6,
-   20,
-   21,
-   22
+   11,
+   25,
+   26,
+   27
   ]
  },
  "parties": [
@@ -133,7 +139,7 @@
    ],
    "refs": [
     2,
-    6
+    11
    ]
   },
   {
@@ -149,7 +155,7 @@
    ],
    "refs": [
     2,
-    23
+    28
    ]
   },
   {
@@ -166,7 +172,7 @@
    ],
    "refs": [
     2,
-    24
+    29
    ]
   },
   {
@@ -181,9 +187,9 @@
    ],
    "refs": [
     2,
-    20,
-    22,
-    25
+    25,
+    27,
+    30
    ]
   },
   {
@@ -200,7 +206,7 @@
    ],
    "refs": [
     2,
-    26
+    31
    ]
   },
   {
@@ -217,7 +223,7 @@
    ],
    "refs": [
     2,
-    21
+    26
    ]
   }
  ],
@@ -225,8 +231,8 @@
   "text": "No armed conflict is going on in Latvia. The nearest danger comes from drones: in 2026 a drone from Russia crashed at Rēzekne in May, and NATO fighter jets shot down drones over Latvia in June and August, which the Latvian Army blamed on Russian interference. The defence minister resigned on 10 May after the prime minister demanded it following the Rēzekne incident. In March a suspected Ukrainian drone crashed in Krāslava. Organised crime groups use Latvia as a transit route for drugs, arms and smuggling.",
   "refs": [
    1,
-   7,
-   8
+   12,
+   13
   ],
   "groups": []
  },
@@ -237,27 +243,27 @@
     "title": "Population",
     "text": "Latvia's population has fallen since 1990 because of low birth rates, high death rates and emigration, and it is one of the fastest-shrinking in the world. A woman has 1.4 children on average now, and the UN expects the rate to stay near 1.4 in 2050. It projects a fall from 1.84 million people now to 1.51 million in 2050 and 0.93 million in 2100. People aged 65 or more rise from 23% to 29% by 2050, and those aged 15 to 64 fall from 62% to 58%, so fewer workers will pay for more pensions and the schools in smaller towns will have fewer pupils. Immigration has been the main source of population growth in recent years, but the numbers are modest: at the end of 2024 there were 85,978 foreigners with temporary and 45,731 with permanent residence permits.",
     "refs": [
-     12,
-     13,
-     14
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "The International Labour Organization (ILO) counts 27% of Latvian workers (2024) in occupations that generative AI can change, and 2.7% in jobs where most tasks could be automated. The state published its AI strategy in February 2020, and its projects are practical: an AI pilot answers taxpayers' questions about labour taxes, and a video system supports traffic and parking management in smart-city projects. Latvia also plans to join the EU's Chips Joint Undertaking and to set up a national semiconductor competence centre. Because the workforce will shrink, tools like these could help fill gaps in public services.",
     "refs": [
-     12,
-     15,
-     16
+     17,
+     20,
+     21
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Latvia is a net energy importer. It has taken the EU target of 50% renewable energy by 2030, and its plan for 2021 to 2030 aims to cut greenhouse gas emissions by 65% from the 1990 level, with carbon neutrality by 2050. Forests cover 56% of the land, and 2019 was the warmest year ever recorded there. Latvian firms are among those in Europe that report the fewest effects from weather events.",
     "refs": [
-     17,
-     18,
-     19
+     22,
+     23,
+     24
     ]
    }
   ]
@@ -274,6 +280,12 @@
    "date": "2026-11-29"
   },
   {
+   "title": "Latvia: New government, same prime minister. Kulbergs's second cabinet",
+   "url": "https://www.osw.waw.pl/en/publikacja/34476/pdf",
+   "date": "2026-11-20",
+   "publisher": "Centre for Eastern Studies (OSW)"
+  },
+  {
    "title": "Economy of Latvia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388159048",
    "date": "2026-11-26"
@@ -287,6 +299,30 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Gada 3. ceturksnī IKP palielinājies par 2,2%",
+   "url": "https://lvportals.lv/dienaskartiba/397875-gada-3-ceturksni-ikp-palielinajies-par-22-2026",
+   "date": "2026",
+   "publisher": "LV portāls (Central Statistical Bureau)"
+  },
+  {
+   "title": "Novembrī vidējais patēriņa cenu līmenis palielinājās par 0,2%",
+   "url": "https://lvportals.lv/dienaskartiba/398062-novembri-videjais-paterina-cenu-limenis-palielinajas-par-02-2026",
+   "date": "2026-12",
+   "publisher": "LV portāls (Central Statistical Bureau)"
+  },
+  {
+   "title": "Gada 3. ceturksnī Latvijā bija nodarbināti 66,1% iedzīvotāju",
+   "url": "https://lvportals.lv/dienaskartiba/397065-gada-3-ceturksni-latvija-bija-nodarbinati-661-iedzivotaju-2026",
+   "date": "2026-11",
+   "publisher": "LV portāls (Central Statistical Bureau)"
+  },
+  {
+   "title": "Valdība aktualizējusi 2027. gada budžeta sagatavošanas grafiku",
+   "url": "https://lvportals.lv/dienaskartiba/397751-valdiba-aktualizejusi-2027-gada-budzeta-sagatavosanas-grafiku-2026",
+   "date": "2026-12-01",
+   "publisher": "LV portāls (Latvian government)"
   },
   {
    "title": "United List",

@@ -19,23 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Party for Freedom (PVV) left the Schoof coalition in June 2025 over asylum policy, and the cabinet resigned. In the early election of 29 October 2025, Democrats 66 (D66) and the PVV each won 26 seats, and D66 had more votes. Rob Jetten became prime minister on 23 February 2026, leading a coalition of D66, VVD and CDA with 66 of 150 seats, a minority. In January 2026 seven PVV members left the party's group and formed their own. The Labour Party and GroenLinks merged in July 2026 into Progressief Nederland, which has 20 seats.",
+   "text": "The Party for Freedom (PVV) left the Schoof coalition in June 2025 over asylum policy, and the cabinet resigned. In the early election of 29 October 2025, Democrats 66 (D66) and the PVV each won 26 seats, and D66 had more votes. Rob Jetten became prime minister on 23 February 2026, leading a coalition of D66, VVD and CDA with 66 of 150 seats, a minority. In November 2026 the coalition almost broke: the tax plan passed by 76 votes to 74 with the help of opposition parties, while the VVD voted against it. After talks the three parties went on together, and the Senate passed the plan in December. The Labour Party and GroenLinks merged in July 2026 into Progressief Nederland, which has 20 seats.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "The Netherlands is a rich, open trading economy. Rotterdam is Europe's largest seaport, and Amsterdam is a financial and business centre. It depends heavily on foreign trade. Inflation was 3.2% in 2025 and unemployment 3.9%. The OECD expects growth of 1.8% in 2026, slowing to 1.2% in 2027.",
+   "text": "The Netherlands is a rich, open trading economy. Rotterdam is Europe's largest seaport, and Amsterdam is a financial and business centre. It depends heavily on foreign trade. Unemployment was 3.9% in 2025. Inflation was 3.4% in November 2026, and output grew by 0.6% in the third quarter, says the statistics office CBS. The OECD expects growth of 1.8% in 2026, slowing to 1.2% in 2027.",
    "refs": [
-    7,
-    8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -58,7 +62,7 @@
    "likelihood": "likely",
    "text": "The economy grows slowly. The OECD forecasts 1.8% growth in 2026, then 1.2% in 2027 and 1.3% in 2028.",
    "refs": [
-    9
+    11
    ]
   },
   {
@@ -71,10 +75,11 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open whether the minority cabinet lasts until 2030. It has 66 of 150 seats, so it needs votes from other parties, and the last cabinet fell in 2025 after only about a year.",
+   "text": "It is open whether the minority cabinet lasts until 2030. It has 66 of 150 seats, so it needs votes from other parties. In November the coalition almost broke, and the last cabinet fell in 2025 after only about a year.",
    "refs": [
     3,
-    4
+    4,
+    7
    ]
   }
  ],
@@ -102,7 +107,7 @@
   "refs": [
    3,
    6,
-   24
+   28
   ]
  },
  "parties": [
@@ -120,7 +125,7 @@
    ],
    "refs": [
     3,
-    25
+    29
    ]
   },
   {
@@ -137,7 +142,7 @@
    ],
    "refs": [
     3,
-    26
+    30
    ]
   },
   {
@@ -152,7 +157,7 @@
    ],
    "refs": [
     3,
-    27
+    31
    ]
   },
   {
@@ -169,7 +174,7 @@
    "refs": [
     3,
     6,
-    28
+    32
    ]
   },
   {
@@ -185,7 +190,7 @@
    ],
    "refs": [
     3,
-    29
+    33
    ]
   },
   {
@@ -201,7 +206,7 @@
    ],
    "refs": [
     3,
-    30
+    34
    ]
   },
   {
@@ -217,7 +222,7 @@
    ],
    "refs": [
     3,
-    31
+    35
    ]
   },
   {
@@ -226,10 +231,16 @@
    "role": "opposition",
    "position": "Right-wing populist, conservative liberal",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "Control over immigration and the borders",
+    "Lower taxes and charges for citizens and businesses",
+    "Be a party that has members and works with other parties, unlike the PVV"
+   ],
    "refs": [
     3,
-    24
+    28,
+    36,
+    37
    ]
   },
   {
@@ -246,7 +257,7 @@
    ],
    "refs": [
     3,
-    32
+    38
    ]
   },
   {
@@ -262,7 +273,7 @@
    ],
    "refs": [
     3,
-    33
+    39
    ]
   },
   {
@@ -278,7 +289,7 @@
    ],
    "refs": [
     3,
-    34
+    40
    ]
   },
   {
@@ -294,7 +305,7 @@
    ],
    "refs": [
     3,
-    35
+    41
    ]
   },
   {
@@ -310,7 +321,7 @@
    ],
    "refs": [
     3,
-    36
+    42
    ]
   },
   {
@@ -326,7 +337,7 @@
    ],
    "refs": [
     3,
-    37
+    43
    ]
   }
  ],
@@ -334,10 +345,10 @@
   "text": "No armed conflict is going on in the Netherlands. Organised crime, known as penose, is the criminal underworld of Amsterdam and other large cities. In March 2026 a synagogue in Rotterdam was hit by a suspected arson attack, and an explosion lightly damaged a Jewish school in Amsterdam. On 7 May a man was arrested on suspicion of a bomb attack on the D66 party headquarters in The Hague. Parties in Frisia and in some of the Caribbean parts of the Kingdom, such as Curaçao and Aruba, ask for more autonomy or independence.",
   "refs": [
    1,
-   10,
-   11,
-   12,
-   13
+   14,
+   15,
+   16,
+   17
   ],
   "groups": []
  },
@@ -348,30 +359,30 @@
     "title": "Population",
     "text": "The Dutch birth rate fell from 3.12 children per woman in 1960 to 1.4 now, and the UN expects only 1.5 in 2050. The population still grows, from 18.45 million now to a peak of 19.07 million in 2041, then falls to 17.5 million in 2100. Immigration has risen, but growth has been very low because of the low birth rate. People aged 65 or more rise from 21% to 26% by 2050, and the share aged 15 to 64 falls from 64% to 60%. The Dutch planning and statistics offices have warned that fewer workers will have to pay for the old-age pensions of more people. The state pension age rose to 67 in 2024.",
     "refs": [
-     7,
-     14,
-     15,
-     16
+     9,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Dutch workers adopt AI quickly: 42% of people aged 15 to 64 used a generative AI tool in early 2026, up from 36% a year earlier and more than twice the world figure of 18.8%. The International Labour Organization (ILO) counts 41% of workers in occupations that generative AI can change, and 4.9% in jobs where most tasks could be automated. The government published a vision on generative AI as one of the first EU states, and its projects are practical, from a writing tool for civil servants in Tilburg to a forecaster for traffic on the A12 motorway and technology for farming and water management. A falling working-age share will make workers scarcer, so whether AI fills gaps or replaces jobs here is still open.",
     "refs": [
-     16,
-     17,
-     18,
-     19
+     20,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The Netherlands is very vulnerable to rising seas: large parts were reclaimed from the sea or lie near sea level, and the delta is subsiding. The average temperature rose by more than 2 °C between 1901 and 2020, with more droughts and heatwaves. The Climate Act of 2019 sets a cut of 49% in emissions by 2030 and 95% by 2050 against 1990; by 2021 CO2 emissions were down 14%. Renewables gave only 15% of energy in 2022, and Eurostat ranked the country last in the EU in the shift away from fossil energy. In 2018 the government decided to replace natural gas as the main energy source with electrification. Gas production had caused earthquakes that damaged homes. Cattle are one reason for high emissions per person.",
     "refs": [
-     20,
-     21,
-     22,
-     23
+     24,
+     25,
+     26,
+     27
     ]
    }
   ]
@@ -408,6 +419,18 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Kabinet-Jetten (2026-heden)",
+   "url": "https://www.parlement.com/kabinet-jetten-2026-heden",
+   "date": null,
+   "publisher": "Parlement.com"
+  },
+  {
+   "title": "Senaat stemt voor Pakket Belastingplan 2027",
+   "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_stemt_voor_pakket",
+   "date": "2026-12-15",
+   "publisher": "Eerste Kamer (Senate of the Netherlands)"
+  },
+  {
    "title": "Economy of the Netherlands",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387568547",
    "date": "2026-11-24"
@@ -421,6 +444,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Inflation down to 3.4 percent in November",
+   "url": "https://www.cbs.nl/en-gb/news/2026/50/inflation-down-to-3-4-percent-in-november",
+   "date": "2026-12-08",
+   "publisher": "Statistics Netherlands (CBS)"
+  },
+  {
+   "title": "Economie groeit met 0,6 procent in derde kwartaal 2026",
+   "url": "https://www.cbs.nl/nl-nl/nieuws/2026/44/economie-groeit-met-0-6-procent-in-derde-kwartaal-2026",
+   "date": "2026-10-30",
+   "publisher": "Statistics Netherlands (CBS)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -532,6 +567,18 @@
    "title": "Forum for Democracy",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392657514",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Rita Verdonk coach van nieuwe partij Markuszower 'De Nederlandse Alliantie'",
+   "url": "https://nos.nl/artikel/2611342-rita-verdonk-coach-van-nieuwe-partij-markuszower-de-nederlandse-alliantie",
+   "date": "2026-04-20",
+   "publisher": "NOS"
+  },
+  {
+   "title": "De Nederlandse Alliantie",
+   "url": "https://www.parlement.com/de-nederlandse-alliantie",
+   "date": null,
+   "publisher": "Parlement.com"
   },
   {
    "title": "Socialist Party (Netherlands)",

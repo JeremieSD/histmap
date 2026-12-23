@@ -2,7 +2,7 @@
  "id": "monaco",
  "name": "Monaco",
  "asOf": "2026-12-22",
- "summary": "Monaco is a small monarchy ruled by Prince Albert II, with a government led by a Minister of State. One list, the Monegasque National Union, holds all 24 seats in parliament. The next election is due by February 2028.",
+ "summary": "Monaco is a small monarchy ruled by Prince Albert II, with a government led by a Minister of State. One list won all 24 seats in parliament in 2023, but three councillors now form an opposition group. The next election is due by February 2028.",
  "system": "Constitutional monarchy",
  "leaders": [
   {
@@ -24,20 +24,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Prince is head of state and shares his power of veto with the National Council, a parliament of 24 members. The Minister of State leads the government and is not elected; Freedom House deducted points for this. Christophe Mirmand has held that office since July 2025. In the election of February 2023 the Monegasque National Union won all 24 seats. It is a joint list of three parties. The only other list, New Ideas for Monaco, won none. Parties other than this list play almost no part in the council now.",
+   "text": "The Prince is head of state and shares his power of veto with the National Council, a parliament of 24 members. The Minister of State leads the government and is not elected; Freedom House deducted points for this. Christophe Mirmand has held that office since July 2025. In the election of February 2023 the Monegasque National Union, a joint list of three parties, won all 24 seats. In February 2026 two councillors left it and formed the opposition group En Avant Monaco with a former president of the council. On 17 December 2026 the council passed the budget for 2027 with 19 votes for, one against and two abstentions.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Monaco is among the richest places in the world, with output per person of 312,317 US dollars in 2025. Its economy rests on tourism and banking. The state has no income tax and low business taxes, and it attracts wealthy residents and foreign companies. It also uses the euro and has a customs union with France. Over 48,000 workers commute each day from France and Italy. Growth was 1.7% in 2025.",
+   "text": "Monaco is among the richest places in the world, with output per person of 312,317 US dollars in 2025. Its economy rests on tourism and banking. The state has no income tax and low business taxes, and it attracts wealthy residents and foreign companies. It also uses the euro and has a customs union with France. Over 48,000 workers commute each day from France and Italy. Growth was 1.7% in 2025. Business revenue was 20.3% lower in the first quarter of 2026 than a year before, says the statistics office IMSEE.",
    "refs": [
     1,
-    4,
-    5
+    7,
+    8,
+    9
    ]
   },
   {
@@ -45,25 +49,27 @@
    "text": "Monaco is the most densely populated country in the world and one of the most expensive places to buy property. Pope Leo XIV made a one-day visit on 28 March 2026. On 29 June 2026 an explosion in a residential building injured three people, among them the Ukrainian businessman Vadym Iermolaiev.",
    "refs": [
     1,
-    6
+    10
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The Monegasque National Union stays in control of the National Council until the next election. It holds all 24 seats, and the election is due by February 2028.",
+   "text": "The Monegasque National Union stays in control of the National Council until the next election. It won all 24 seats in 2023, and it keeps a clear majority after three councillors formed an opposition group. The election is due by February 2028.",
    "refs": [
     2,
-    8
+    4,
+    6,
+    12
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy stays tied to tourism and banking. Growth was 1.7% in 2025, much lower than the 8.8% of 2024.",
    "refs": [
-    4,
-    5
+    7,
+    8
    ]
   },
   {
@@ -80,7 +86,7 @@
    "date": "2028-02",
    "text": "Latest date for the next election of the National Council",
    "refs": [
-    8
+    12
    ]
   }
  ],
@@ -94,10 +100,13 @@
   "seats": 24
  },
  "partiesNote": {
-  "text": "Monaco has no party in opposition inside the National Council. The Monegasque National Union is a joint list of three parties: Priorité Monaco has 13 seats, Horizon Monaco 8 and Union Monégasque 3. The Minister of State, who leads the government, is not elected.",
+  "text": "The Monegasque National Union is a joint list of three parties. In the 2023 election Priorité Monaco won 13 seats, Horizon Monaco 8 and Union Monégasque 3. The three councillors of En Avant Monaco were elected on this list and formed their own group in February 2026. The Minister of State, who leads the government, is not elected.",
   "refs": [
    1,
-   2
+   2,
+   4,
+   6,
+   16
   ]
  },
  "parties": [
@@ -106,7 +115,7 @@
    "short": "UNM",
    "role": "government",
    "position": "Conservative, liberal, monarchist, Eurosceptic",
-   "seats": 24,
+   "seats": 21,
    "aims": [
     "Create a state housing agency (Agence Domaniale) with one entry point for all housing requests and more choice for Monegasques",
     "Plan about 100 new state homes a year over ten years so that no housing shortage returns",
@@ -116,15 +125,33 @@
    "refs": [
     1,
     2,
-    12,
-    13
+    4,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "En Avant Monaco",
+   "short": null,
+   "role": "opposition",
+   "position": null,
+   "seats": 3,
+   "aims": [
+    "Write ethics rules for members of the National Council into law, with public declarations of interests and independent control",
+    "Table a new bill every 45 days, above all on social matters",
+    "Keep the leaders of Monaco’s institutions away from election meetings in other countries"
+   ],
+   "refs": [
+    4,
+    6,
+    16
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the territory of Monaco.",
   "refs": [
-   7
+   11
   ],
   "groups": []
  },
@@ -136,7 +163,7 @@
     "text": "Monaco has a very old population: the median age is 53 and 35% of people are 65 or more. The UN projection shows the opposite trend for the next decades: the median age falls to 43 by 2050 and the share of people aged 65 or more to 28%, with a fertility rate of 2.1 children per woman, the level that keeps a population stable. It projects 38,100 people now, 36,800 in 2050 and 47,500 in 2100; another UN estimate gave 36,297 for mid-2023, so counts of so small a state differ. Monaco has the world's highest life expectancy at nearly 90 years. Only 24.1% of residents are Monégasques; French (21.8%) and Italian (19.5%) nationals are nearly as many.",
     "refs": [
      1,
-     9
+     13
     ]
    },
    {
@@ -144,7 +171,7 @@
     "text": "There is no separate AI figure for Monaco. In high-income countries about 34% of workers are in jobs that generative AI can change, and office work is the most exposed. Monaco's economy rests on tourism and banking, and over 48,000 workers commute in every day, so banking and other offices are where a change in tasks is most likely to show first. Exposed does not mean lost: a change of tasks is more likely than the loss of a job.",
     "refs": [
      1,
-     10
+     14
     ]
    },
    {
@@ -152,7 +179,7 @@
     "text": "Monaco has no fossil fuels and relies entirely on imports of electricity, gas and fuels from France; its emissions are counted in France's statistics. Its Mediterranean climate has warm, dry summers and very mild winters. The sole power company, SMEG, is 60% owned by Engie and 20% by the state, and runs the grid. A waste-to-energy plant at Fontvieille, seaWergie, provides heating and cooling to homes and businesses there.",
     "refs": [
      1,
-     11
+     15
     ]
    }
   ]
@@ -174,6 +201,24 @@
    "date": "2026-10-27"
   },
   {
+   "title": "Conseil national : les tensions politiques s’exacerbent à l’approche des élections de 2028",
+   "url": "https://monaco-hebdo.com/dossier/conseil-national-les-tensions-politiques-sexacerbent-a-lapproche-des-elections-de-2028/",
+   "date": "2026-12-17",
+   "publisher": "Monaco Hebdo"
+  },
+  {
+   "title": "Monaco : le Conseil National adopte le Budget Primitif 2027 et maintient le cashback Carlo",
+   "url": "https://radio-monaco.com/monaco-le-conseil-national-adopte-le-budget-primitif-2027-et-maintient-le-cashback-carlo/",
+   "date": "2026-12-18",
+   "publisher": "Radio Monaco"
+  },
+  {
+   "title": "Conseil national : Régis Bergonzi et Roland Mouflard quittent le groupe de la majorité",
+   "url": "https://monaco-hebdo.com/politique/conseil-national-regis-bergonzi-et-roland-mouflard-quittent-le-groupe-de-la-majorite/",
+   "date": "2026-02-12",
+   "publisher": "Monaco Hebdo"
+  },
+  {
    "title": "Economy of Monaco",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389513066",
    "date": "2026-12-04"
@@ -182,6 +227,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Monaco’s economy slows as construction declines and property market pause weigh on revenue",
+   "url": "https://monacolife.net/monacos-economy-slows-as-construction-declines-and-property-market-pause-weigh-on-revenue/",
+   "date": "2026-06-22",
+   "publisher": "Monaco Life"
   },
   {
    "title": "2026 in Monaco",
@@ -213,6 +264,12 @@
    "title": "Energy in Monaco",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1336705926",
    "date": "2026-02-05"
+  },
+  {
+   "title": "Déontologie : le Conseil national divisé sur le renforcement des règles applicables à ses élus",
+   "url": "https://monaco-hebdo.com/politique/deontologie-le-conseil-national-divise-sur-le-renforcement-des-regles-applicables-a-ses-elus/",
+   "date": "2026-12-05",
+   "publisher": "Monaco Hebdo"
   },
   {
    "title": "Monegasque National Union",

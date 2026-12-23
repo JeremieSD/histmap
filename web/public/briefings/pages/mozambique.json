@@ -19,38 +19,42 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "FRELIMO was declared the winner of the election of October 2024, and its candidate Daniel Chapo became president. Venâncio Mondlane, who ran for the party PODEMOS, disputed the result and said his own data showed 53% of the vote for him. The Episcopal Conference of Mozambique and the European Union also questioned the result. Deadly protests followed, and at least 400 people died, mostly demonstrators killed by police and army forces. The Economist Democracy Index calls the country an authoritarian regime because of election manipulation, and FRELIMO holds 171 of 250 seats.",
+   "text": "FRELIMO was declared the winner of the election of October 2024, and its candidate Daniel Chapo became president. Venâncio Mondlane, who ran for the party PODEMOS, disputed the result and said his own data showed 53% of the vote for him. The Episcopal Conference of Mozambique and the European Union also questioned the result. Deadly protests followed, and at least 400 people died, mostly demonstrators killed by police and army forces. The Economist Democracy Index calls the country an authoritarian regime because of election manipulation, and FRELIMO holds 171 of 250 seats. In December 2026 it passed the budget for 2027 alone, and all three opposition parties in parliament voted against it.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Mozambique is a low-income country, and most workers farm small plots to feed their families. The economy shrank in 2025 and the World Bank expects growth of only 0.6% in 2026. A big gas project in Cabo Delgado province, run by TotalEnergies, restarted in January 2026 after a pause of five years caused by the Battle of Palma. The country depends on foreign aid for much of its budget.",
+   "text": "Mozambique is a low-income country, and most workers farm small plots to feed their families. The economy shrank in 2025 and the World Bank expects growth of only 0.6% in 2026. In the third quarter output was 0.9% higher than a year before, and inflation was 6.3% in October, says the statistics institute. A big gas project in Cabo Delgado province, run by TotalEnergies, restarted in January 2026 after a pause of five years caused by the Battle of Palma. The country depends on foreign aid for much of its budget.",
    "refs": [
-    4,
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Society",
    "text": "Disasters hit the country in 2026. Floods killed at least 13 people, mostly in Maputo, in January, and Cyclone Gezani killed at least four people in Inhambane province in February. In June unidentified gunmen shot dead the bishop of Quelimane, Osório Citora Afonso, in his residence.",
    "refs": [
-    5
+    6
    ]
   },
   {
    "title": "Security",
-   "text": "An Islamist insurgency has gone on in the gas-rich province of Cabo Delgado since 2017, and low-level attacks continue there and in the neighbouring provinces of Niassa and Nampula. The party RENAMO fought a smaller insurgency from 2013 to 2019.",
+   "text": "An Islamist insurgency has gone on in the gas-rich province of Cabo Delgado since 2017, and attacks continue there and in the neighbouring provinces of Niassa and Nampula. New attacks in Cabo Delgado drove almost 55,000 people from their homes between 28 November and 7 December 2026, says the UN. The party RENAMO fought a smaller insurgency from 2013 to 2019.",
    "refs": [
     1,
     3,
-    5
+    6,
+    12
    ]
   }
  ],
@@ -59,8 +63,8 @@
    "likelihood": "likely",
    "text": "Growth stays low. The World Bank forecasts 0.6% in 2026 and 2.5% by 2028, after a fall of 0.2% in 2025.",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -68,8 +72,8 @@
    "text": "The next general election takes place by October 2029. FRELIMO, with 171 of 250 seats, goes into it as the dominant party.",
    "refs": [
     2,
-    14,
-    15
+    18,
+    19
    ]
   },
   {
@@ -86,8 +90,8 @@
    "date": "2029-10",
    "text": "Latest date for the general election (president and parliament)",
    "refs": [
-    14,
-    15
+    18,
+    19
    ]
   }
  ],
@@ -105,7 +109,7 @@
   "refs": [
    1,
    2,
-   23
+   27
   ]
  },
  "parties": [
@@ -122,9 +126,9 @@
    ],
    "refs": [
     2,
-    23,
-    24,
-    25
+    27,
+    28,
+    29
    ]
   },
   {
@@ -141,9 +145,9 @@
    "refs": [
     2,
     3,
-    26,
-    27,
-    28
+    30,
+    31,
+    32
    ]
   },
   {
@@ -159,9 +163,9 @@
    ],
    "refs": [
     2,
-    29,
-    30,
-    31
+    33,
+    34,
+    35
    ]
   },
   {
@@ -170,20 +174,27 @@
    "role": "opposition",
    "position": "Christian democratic",
    "seats": 8,
-   "aims": [],
+   "aims": [
+    "Lower value added tax and personal income tax (2024 campaign)",
+    "Forbid party cells in public institutions by law (2024 campaign)",
+    "Spend more on social protection and hire more new teachers than the 2,920 in the 2027 budget"
+   ],
    "refs": [
     2,
-    32
+    4,
+    36,
+    37
    ]
   }
  ],
  "armed": {
-  "text": "An Islamist insurgency has gone on in the gas-rich province of Cabo Delgado since October 2017. Rwandan troops have fought beside the Mozambican army since 2021, and a force of the Southern African Development Community was also sent. They have taken back many towns, but attacks continue at a lower level, and have spread to the neighbouring provinces of Niassa and Nampula. According to ACLED, 6,570 people have been killed, among them 2,759 civilians, and about 1.5 million have been displaced (August 2026). The Uppsala Conflict Data Program counted 610 deaths in 2025 and 216 in the first three quarters of 2026 (provisional).",
+  "text": "An Islamist insurgency has gone on in the gas-rich province of Cabo Delgado since October 2017. Rwandan troops have fought beside the Mozambican army since 2021, and a force of the Southern African Development Community was also sent. They have taken back many towns, but a new wave of attacks displaced almost 55,000 people in late 2026. Attacks have also spread to the neighbouring provinces of Niassa and Nampula. According to ACLED, 6,570 people have been killed, among them 2,759 civilians, and about 1.5 million have been displaced (August 2026). The Uppsala Conflict Data Program counted 610 deaths in 2025 and 216 in the first three quarters of 2026 (provisional).",
   "refs": [
-   8,
    9,
-   10,
-   11
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -196,11 +207,12 @@
     "aims": [
      "An Islamic state in the region, in place of the secular FRELIMO government"
     ],
-    "now": "Has lost ground to the army and its allies, but still carries out low-level attacks. Since 2019 the Islamic State has claimed it as part of its Central Africa Province, but not all members may back it. It has no formal link to the Somali al-Shabaab.",
+    "now": "Has lost ground to the army and its allies, but its attacks displaced almost 55,000 people in late 2026. Since 2019 the Islamic State has claimed it as part of its Central Africa Province, but not all members may back it. It has no formal link to the Somali al-Shabaab.",
     "refs": [
-     8,
-     10,
-     12
+     9,
+     12,
+     14,
+     16
     ]
    },
    {
@@ -213,8 +225,8 @@
     "aims": [],
     "now": "A pro-government militia from the late 1980s and early 1990s that has been active since November 2022, in the fight against the insurgents.",
     "refs": [
-     10,
-     13
+     14,
+     17
     ]
    }
   ]
@@ -226,35 +238,35 @@
     "title": "Population",
     "text": "The UN expects Mozambique to grow from 36.6 million people in 2026 to 63.5 million in 2050, and to 104 million in 2100. Official counts are lower, at about 33 million. A woman has 4.5 children on average, falling to 2.9 in 2050. The median age is 17, and the working-age share rises from 53% to 62% by 2050. Two thirds of the people live in rural areas, and agriculture employs over 70% of all people, with informal work above 80% of all jobs. So most new workers will probably find work in farming or informal jobs.",
     "refs": [
-     8,
-     16
+     9,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "AI touches few jobs today: in 2022 about 6% of workers were in occupations that it can change, and 0.3% in jobs where most tasks could be automated. In early 2026, 11% of people aged 15 to 64 used a generative AI tool. The state institute for information technology put a draft national AI strategy out for public consultation from 4 May to 4 June 2026, and invited firms to build data centres in the country. Low human capital and skills are among the constraints on growth that the World Bank names, and they limit what AI can bring.",
     "refs": [
-     8,
-     17,
-     18,
-     19
+     9,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Economy",
     "text": "The economy contracted by 0.2% in 2025, and the World Bank projects only 0.6% growth in 2026 and 2.5% by 2028, while the population grows much faster. Poverty rose from 48.4% in 2014/15 to 62.9% in 2022, after the hidden debt crisis, COVID-19 and disasters, and real income per person fell between 2016 and 2024. The hope rests on liquefied natural gas: construction is resuming, and managing its revenue well is one of the World Bank's priorities. Delays to the gas projects or new violence in the north are named as risks.",
     "refs": [
-     8
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Mozambique has a long coast and a large share of its people live in low-lying areas, so cyclones, floods and storm surges are the main threat. Cyclones Idai and Kenneth struck in 2019. A 2015 study estimated that climate change could make the economy up to 13% smaller in 2050 than it would be otherwise, and by 2100 Mozambique is likely to have one of the largest numbers of people hit by yearly flooding in Africa. The state and civil society plan early-warning systems, flood defences and the resettlement of at-risk communities. On energy, the country has large potential, with hydropower now the largest source, and gas plants are expected to supply 44% of generation from 2020 to 2030 according to a plan quoted in a 2021 report.",
     "refs": [
-     4,
-     20,
-     21,
-     22
+     5,
+     24,
+     25,
+     26
     ]
    }
   ]
@@ -274,6 +286,12 @@
    "title": "2024 Mozambican general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1359717044",
    "date": "2026-06-16"
+  },
+  {
+   "title": "Mozambique: 2027 State Budget approved in parliament",
+   "url": "https://clubofmozambique.com/news/mozambique-2027-state-budget-approved-in-parliament/",
+   "date": "2026-12-10",
+   "publisher": "Club of Mozambique"
   },
   {
    "title": "Mozambique",
@@ -300,6 +318,24 @@
    "url": "https://www.worldbank.org/en/country/mozambique/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Serviços, consumo e investimento impulsionam economia moçambicana no terceiro trimestre",
+   "url": "https://www.rtp.pt/noticias/economia/servicos-consumo-e-investimento-impulsionam-economia-mocambicana-no-terceiro-trimestre_n1782846",
+   "date": "2026-12-02",
+   "publisher": "RTP"
+  },
+  {
+   "title": "Inflação mensal acelera em Moçambique, mas taxa homóloga mantém-se nos 6,32%",
+   "url": "https://forbesafricalusofona.com/?p=178681",
+   "date": "2026-11-09",
+   "publisher": "Forbes África Lusófona"
+  },
+  {
+   "title": "Insurgent Attacks Displace Nearly 55,000 in Northern Mozambique: UN",
+   "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+   "date": "2026-12-09",
+   "publisher": "The Defense Post"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -427,6 +463,12 @@
    "title": "Democratic Movement of Mozambique",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389006301",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Mozambique Elections: Simango promises to lower VAT and IRPS tax rates",
+   "url": "https://clubofmozambique.com/news/mozambique-elections-simango-promises-to-lower-vat-and-irps-tax-rates/",
+   "date": "2024-08-20",
+   "publisher": "Club of Mozambique"
   }
  ]
 }

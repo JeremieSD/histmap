@@ -5,11 +5,11 @@
 // where a country page has it: country = name on that page; country = ...
 const TABLE = `
 jnim|Jama'at Nusrat al-Islam wal-Muslimin|JNIM|Jama'at Nusrat al-Islam wal-Muslimin|Mali fuel blockade;Iyad Ag Ghaly;JNIM–ISSP war|benin burkina-faso mali niger togo
-islamic-state-sahel|Islamic State – Sahel Province|ISSP|Islamic State – Sahel Province|JNIM–ISSP war;War in the Sahel|benin burkina-faso mali niger
+islamic-state-sahel|Islamic State – Sahel Province|ISSP|Islamic State – Sahel Province|JNIM–ISSP war;War in the Sahel|benin burkina-faso mali niger nigeria
 islamic-state-west-africa|Islamic State – West Africa Province|ISWAP|Islamic State – West Africa Province|Boko Haram–ISWAP conflict;Boko Haram insurgency|cameroon chad niger nigeria
 islamic-state|Islamic State|IS|Islamic State|Iraqi insurgency (2017–present);Islamic State – Turkey Province;Islamic State insurgency in Syria (2019–present)|iraq jordan syria turkey
 allied-democratic-forces|Allied Democratic Forces|ADF|Allied Democratic Forces|Allied Democratic Forces insurgency;Islamic State – Central Africa Province|dr-congo uganda
-boko-haram|Boko Haram|JAS|Boko Haram|Boko Haram insurgency;Boko Haram–ISWAP conflict|cameroon chad nigeria
+boko-haram|Boko Haram|JAS|Boko Haram|Boko Haram insurgency;Boko Haram–ISWAP conflict|cameroon chad niger nigeria
 islamic-resistance-in-iraq|Islamic Resistance in Iraq|IRI|Islamic Resistance in Iraq|Iraq in the 2026 Iran war;Kata'ib Hezbollah;Popular Mobilization Forces|iraq israel jordan
 islamic-state-khorasan|Islamic State – Khorasan Province|ISKP|Islamic State – Khorasan Province|Islamic State–Taliban conflict;2026 Afghanistan–Pakistan war|afghanistan pakistan
 pakistani-taliban|Pakistani Taliban|TTP|Pakistani Taliban|2026 Afghanistan–Pakistan war;Insurgency in Khyber Pakhtunkhwa|afghanistan=Tehreek-e-Taliban Pakistan pakistan=Tehrik-i-Taliban Pakistan

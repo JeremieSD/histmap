@@ -2,7 +2,7 @@
  "id": "liechtenstein",
  "name": "Liechtenstein",
  "asOf": "2026-12-22",
- "summary": "Liechtenstein is a small principality where the prince keeps wide powers and a coalition of the two big parties governs under Prime Minister Brigitte Haas. In August 2026 the princely house changed the succession law so that women can become prince.",
+ "summary": "Liechtenstein is a small principality where the prince keeps wide powers and a coalition of the two big parties governs under Prime Minister Brigitte Haas. In 2026 the princely house opened the succession to women, and Hereditary Prince Alois vetoed a law to legalise abortion.",
  "system": "Constitutional monarchy",
  "leaders": [
   {
@@ -24,21 +24,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Patriotic Union (VU) and the Progressive Citizens' Party (FBP) govern together, with 17 of the 25 seats in the Landtag. Brigitte Haas, the first woman to be prime minister, has led the government since April 2025. Hereditary Prince Alois acts as regent for his father, Prince Hans-Adam II. The prince can veto laws, dismiss the government and rule by emergency decree, powers that voters confirmed in referendums in 2003 and 2012. The Council of Europe's Venice Commission said that several provisions did not meet European democratic standards, while Freedom House says that rights and freedoms are generally well protected. On 15 August 2026 the House of Liechtenstein changed the succession law: women can become prince, starting with the heirs of Alois.",
+   "text": "The Patriotic Union (VU) and the Progressive Citizens' Party (FBP) govern together, with 17 of the 25 seats in the Landtag. Brigitte Haas, the first woman to be prime minister, has led the government since April 2025. Hereditary Prince Alois acts as regent for his father, Prince Hans-Adam II. The prince can veto laws, dismiss the government and rule by emergency decree, powers that voters confirmed in referendums in 2003 and 2012. The Venice Commission said that several provisions did not meet European democratic standards, while Freedom House says that rights are generally well protected. In October 2026 Alois vetoed legal abortion in the first three months, which the Landtag had passed by 13 votes to 12. In August the princely house opened the succession to women, but only for descendants of Alois's children born from now on.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Liechtenstein is a rich, highly industrial country with a financial services sector. Output per person was about $220,000 in 2024. It has a customs union with Switzerland and uses the Swiss franc. It belongs to the European Economic Area and the Schengen Area but not to the EU. It imports more than 85% of its energy. Hilti, a maker of power tools, is the largest employer.",
+   "text": "Liechtenstein is a rich, highly industrial country with a financial services sector. Output per person was about $220,000 in 2024. In spring 2026 the Office of Statistics called the economic situation tense: employment and exports fell, and the sales of the 25 largest companies dropped by 8.7%. It has a customs union with Switzerland and uses the Swiss franc. It belongs to the European Economic Area and the Schengen Area but not to the EU. It imports more than 85% of its energy. Hilti, a maker of power tools, is the largest employer.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -48,14 +51,15 @@
    "text": "The next Landtag election is held by February 2029. The VU and FBP, which have 17 of 25 seats, are able to govern until then.",
    "refs": [
     3,
-    8
+    11
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The new succession law lets women become prince, beginning with the heirs of Hereditary Prince Alois.",
+   "text": "The new succession rule lets women head the country, but only from a later generation. It holds for descendants of the children of Hereditary Prince Alois who are born in the future.",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
@@ -63,7 +67,7 @@
    "text": "Citizens use popular initiatives again to change laws against the wish of parliament. The Democrats for Liechtenstein won votes this way in 2022 and 2024.",
    "refs": [
     1,
-    9
+    12
    ]
   }
  ],
@@ -73,7 +77,7 @@
    "text": "Landtag election, latest expected date",
    "refs": [
     3,
-    8
+    11
    ]
   }
  ],
@@ -105,7 +109,7 @@
    ],
    "refs": [
     3,
-    14
+    17
    ]
   },
   {
@@ -121,7 +125,7 @@
    ],
    "refs": [
     3,
-    15
+    18
    ]
   },
   {
@@ -137,7 +141,7 @@
    ],
    "refs": [
     3,
-    9
+    12
    ]
   },
   {
@@ -154,14 +158,14 @@
    ],
    "refs": [
     3,
-    16
+    19
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the territory of Liechtenstein.",
   "refs": [
-   7
+   10
   ],
   "groups": []
  },
@@ -173,8 +177,8 @@
     "text": "Liechtenstein had 40,400 people in 2026, and the UN expects 43,000 in 2050 and 43,600 in 2100, with growth that levels off in the 2040s. A woman has 1.5 children on average, well under the 2.1 that keeps a population stable, so any growth depends on people moving in: a third of residents are foreign-born, and they make up two-thirds of the workforce. The share of people aged 65 or more rises from 22% to 30% by 2050, and the working-age share falls from 64% to 57%. Because most workers come from Germany, Austria, Switzerland and elsewhere, the size of the workforce depends on whether those workers keep coming.",
     "refs": [
      1,
-     10,
-     11
+     13,
+     14
     ]
    },
    {
@@ -182,7 +186,7 @@
     "text": "There is no national figure for Liechtenstein. In high-income countries about 34% of workers are in jobs that generative AI can change, and office work is the most exposed. Liechtenstein is a rich, industrial country with a large financial services sector, where much of the work is office work. Two-thirds of its workforce is foreign-born, so employers can adapt by recruiting fewer people abroad. Whether AI reduces the demand for workers or only changes their tasks depends on the employers.",
     "refs": [
      1,
-     12
+     15
     ]
    },
    {
@@ -190,7 +194,7 @@
     "text": "Liechtenstein has no fossil fuels of its own and imports gas, fuels and part of its electricity: its own plants covered a little under a quarter of the electricity supply in 2016. Its mild alpine climate, shaped by the warm foehn wind, gives a long growing season. Renewable efforts have branched out into solar energy, mostly on the roofs of buildings and not in dedicated solar plants. The energy supply therefore depends on imports.",
     "refs": [
      1,
-     13
+     16
     ]
    }
   ]
@@ -217,6 +221,18 @@
    "date": "2026-12-06"
   },
   {
+   "title": "Erbprinz-Veto: Abtreibungen bleiben in Liechtenstein verboten",
+   "url": "https://www.srf.ch/news/international/veto-des-erbprinzen-schwangerschaftsabbrueche-bleiben-in-liechtenstein-verboten",
+   "date": "2026-10-21",
+   "publisher": "Schweizer Radio und Fernsehen (SRF)"
+  },
+  {
+   "title": "Medienmitteilung aus dem Fürstenhaus: Fürstliches Haus Liechtenstein stärkt langfristige Ausrichtung",
+   "url": "https://fuerstenhaus.li/wp-content/uploads/2026/08/20260815-Medienmitteilung-aus-dem-Furstenhaus-Novellierung-des-Hausgesetzes-ohne-Sperrfrist.pdf",
+   "date": "2026-08-15",
+   "publisher": "Princely House of Liechtenstein"
+  },
+  {
    "title": "Economy of Liechtenstein",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391835335",
    "date": "2026-12-16"
@@ -225,6 +241,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Spring 2026 economic report published",
+   "url": "https://www.llv.li/en/news/economic-report-fruehling-2026-published",
+   "date": "2026",
+   "publisher": "Liechtenstein National Administration"
   },
   {
    "title": "List of ongoing armed conflicts",

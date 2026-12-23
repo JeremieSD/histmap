@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The pope holds all legislative, executive and judicial power over the city-state. He is chosen by the cardinals under the age of 80, who vote in a conclave and need a two-thirds majority. Raffaella Petrini, appointed in 2025, runs the state day to day as President of the Governorate. In 2026 Leo XIV made changes in the leadership of the Church. He named a new head of the office for charity in March and a new head of the office for communication in June, and in October the cardinals elected Luis Antonio Tagle as their Dean. In May he issued his first encyclical, Magnifica Humanitas, which expresses concern about artificial intelligence.",
+   "text": "The pope holds all legislative, executive and judicial power over the city-state. He is chosen by the cardinals under the age of 80, who vote in a conclave and need a two-thirds majority. Raffaella Petrini, appointed in 2025, runs the state day to day as President of the Governorate. In 2026 Leo XIV made changes in the leadership of the Church. He named a new head of the office for charity in March and a new head of the office for communication in June, and in October the cardinals elected Luis Antonio Tagle as their Dean. In May he issued his first encyclical, Magnifica Humanitas, which expresses concern about artificial intelligence. After lung cancer surgery in October he is back at work: on 21 December he spoke to the Curia and asked for joint action against abuse.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The small state lives on income from stamps, coins, medals and souvenirs, museum fees and publication sales. It uses the euro under an agreement with the EU. Italy gives it subsidies, such as free water and tax exemptions. The Vatican Bank, the IOR, runs worldwide financial business. A financial case against Cardinal Giovanni Angelo Becciu was declared a mistrial in March because of procedural errors, and a new trial was set for 22 June 2026.",
+   "text": "The small state lives on income from stamps, coins, medals and souvenirs, museum fees and publication sales. It uses the euro under an agreement with the EU. Italy gives it subsidies, such as free water and tax exemptions. The Vatican Bank, the IOR, runs worldwide financial business and made a profit of 51 million euros in 2025. In the financial case against Cardinal Giovanni Angelo Becciu the appeal court found procedural errors in March 2026 and ordered parts of the trial to be repeated. The first verdict keeps its legal effects, and the next hearings are from 26 to 29 January 2027.",
    "refs": [
     1,
     2,
-    5
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -48,20 +52,30 @@
  "expected": [
   {
    "likelihood": "open",
-   "text": "The pope's health is the main unknown. On 13 October the Vatican said surgery had confirmed lung cancer and removed the lower lobe of his right lung. How he recovers, and whether his treatment limits his duties, will decide how long he can lead the Church at full strength.",
+   "text": "The pope's health is the main unknown. On 13 October the Vatican said surgery had confirmed lung cancer and removed the lower lobe of his right lung. He was back at work in December. How he recovers, and whether his treatment limits his duties, will decide how long he can lead the Church at full strength.",
    "refs": [
-    2
+    2,
+    5
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Cardinal Becciu is convicted of financial misconduct is undecided. The first case was declared a mistrial in March 2026 because of procedural errors, and a new trial was set for 22 June 2026. Its result is not known.",
+   "text": "Whether the conviction of Cardinal Becciu for financial misconduct stands is undecided. In March 2026 the appeal court cancelled a part of the first trial because of errors in the procedure, and it hears the case from 26 to 29 January 2027.",
    "refs": [
-    2
+    7,
+    8
    ]
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "date": "2027-01-26",
+   "text": "Hearings start in the appeal of Cardinal Giovanni Angelo Becciu, until 29 January",
+   "refs": [
+    7
+   ]
+  }
+ ],
  "next": null,
  "chamber": {
   "name": "Pontifical Commission for Vatican City State",
@@ -78,8 +92,8 @@
  "armed": {
   "text": "No armed conflict takes place on the territory of Vatican City. The crime that does occur is mostly purse snatching, pickpocketing and shoplifting by non-residents, especially in St. Peter's Square.",
   "refs": [
-   6,
-   7
+   10,
+   11
   ],
   "groups": []
  },
@@ -91,7 +105,7 @@
     "text": "Vatican City is the smallest country in the world, with an estimated 506 residents in 2026, counting non-citizens. Another 372 citizens live abroad, mostly diplomats of the Holy See and cardinals in Rome. Citizens, residents and places of worship are all Catholic. The residents are clergy, other religious members and lay employees such as the Swiss Guard, with their families. The number therefore follows the staff that the Church places there, not births: in 2019 only 20 children of Swiss Guards lived in the state. About 6.8 million tourists visit each year, far more than the residents.",
     "refs": [
      1,
-     8
+     12
     ]
    },
    {
@@ -99,9 +113,9 @@
     "text": "The Vatican has no economy of offices and call centres to protect or to change, so its role in AI is moral. In May 2026 Pope Leo XIV issued his first encyclical, Magnifica Humanitas, on the protection of human dignity in the era of AI. It asks for ethical governance, regulation, education and international cooperation, and warns against inequality, exclusion and the dominance of technology. The state itself employs clergy, religious members and lay staff. Worldwide, clerical office work is the kind of job that generative AI changes most.",
     "refs": [
      2,
-     8,
-     9,
-     10
+     12,
+     13,
+     14
     ]
    },
    {
@@ -109,7 +123,7 @@
     "text": "The climate is the same as in Rome: mild, rainy winters and hot, dry summers. A temperature of 40.8 C on 28 June 2022 was the highest ever recorded. The state has taken small steps on energy: it put solar panels on the roof of the Paul VI Audience Hall in 2008. A plan of 2007 to become the first carbon neutral state, by offsetting emissions with a forest in Hungary, came to nothing.",
     "refs": [
      1,
-     8
+     12
     ]
    }
   ]
@@ -136,9 +150,33 @@
    "date": "2026-12-07"
   },
   {
+   "title": "Il Papa alla Curia Romana: costruire l'unità nella Chiesa per il bene dell'umanità",
+   "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-auguri-natale-curia-romana-2026.html",
+   "date": "2026-12-21",
+   "publisher": "Vatican News"
+  },
+  {
    "title": "Economy of Vatican City",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386485980",
    "date": "2026-11-18"
+  },
+  {
+   "title": "Processo Becciu: appello in Vaticano, udienze a fine gennaio",
+   "url": "https://www.agensir.it/quotidiano/2026/10/29/processo-in-vaticano-card-becciu-non-ce-vera-giustizia-se-non-ce-una-giustizia-giusta-udienze-a-fine-gennaio/",
+   "date": "2026-10-29",
+   "publisher": "AgenSIR"
+  },
+  {
+   "title": "Vice de forme en première instance dans le procès sur les fonds du Saint-Siège",
+   "url": "https://www.vaticannews.va/fr/vatican/news/2026-03/sloane-avenue-proces-cour-appel-vatican-vice-de-forme.html",
+   "date": "2026-03-17",
+   "publisher": "Vatican News"
+  },
+  {
+   "title": "Lo Ior dà al Papa 24 milioni di euro: il bilancio del 2025",
+   "url": "https://quifinanza.it/economia/finanza/ior-bilancio-2025-papa/993115/amp/",
+   "date": "2026-05-11",
+   "publisher": "QuiFinanza"
   },
   {
    "title": "List of ongoing armed conflicts",

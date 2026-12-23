@@ -19,29 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bio, a former junta leader, has been president since 2018 and was re-elected in June 2023 with 56% of the vote. His Sierra Leone People's Party (SLPP) won 81 seats in parliament and the All People's Congress (APC) won 54. The APC contested the result and asked for a rerun, citing \"glaring irregularities\". European Union observers noted \"statistical inconsistencies\" in the published results, and the Carter Center and several Western governments voiced similar concerns. Bio is in his second and last five-year term. On 10 August 2026 parliament passed constitutional changes to the electoral system ahead of the 2028 elections, over opposition protests; Bio has sent the bill to the Supreme Court for an opinion.",
+   "text": "Bio, a former junta leader, has been president since 2018 and was re-elected in June 2023 with 56% of the vote. His Sierra Leone People's Party (SLPP) won 81 seats in parliament and the All People's Congress (APC) won 54. The APC contested the result and asked for a rerun, citing \"glaring irregularities\". European Union observers noted \"statistical inconsistencies\" in the results. Bio is in his second and last five-year term. On 10 August 2026 parliament passed changes to the constitution: a candidate would need half of the votes, not 55%, to win the presidency, and parliament would keep proportional voting. The APC left the chamber and says that the two-thirds majority was missing. Bio has not signed the bill and has asked the Supreme Court for an opinion.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy has recovered slowly since the civil war ended in 2002. The World Bank puts growth at 4.8% in 2025 and expects 4% in 2026. Agriculture is the largest sector and about two thirds of people farm to feed their families, but unemployment is high among young people and ex-combatants. Mining, especially of diamonds, has long been a base of the economy, and the state depends heavily on minerals. In April 2026 the government gave Shell a permit for offshore surveys. Inflation fell to 4.4% in December 2025, but the Middle East crisis pushed it up to 15.7% in August 2026.",
+   "text": "The economy has recovered slowly since the civil war ended in 2002. The World Bank puts growth at 4.8% in 2025 and expects 4% in 2026. Agriculture is the largest sector and about two thirds of people farm to feed their families, but unemployment is high among young people and ex-combatants. Mining, especially of diamonds, has long been a base of the economy, and the state depends heavily on minerals. In April 2026 the government gave Shell a permit for offshore surveys. Inflation fell to 4.4% in December 2025, but new taxes and dear fuel in the Middle East crisis pushed it up to 15.7% in August 2026. The government spends about 1.6 million US dollars a month to keep fuel cheaper.",
    "refs": [
     1,
-    4,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Foreign relations",
    "text": "In February 2026 Guinean forces held 16 Sierra Leonean soldiers at the border for five days. In May Sierra Leone began to accept migrants deported from the United States. In July the member states of ECOWAS signed an agreement in Freetown that supports the planned African Atlantic Gas Pipeline.",
    "refs": [
-    4
+    6
    ]
   }
  ],
@@ -52,14 +56,14 @@
    "refs": [
     1,
     2,
-    9
+    13
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays near 4 to 5%: the World Bank forecasts 4% in 2026 and 4.7% in 2027, but high inflation and tight budgets weigh on it.",
    "refs": [
-    6
+    8
    ]
   },
   {
@@ -67,8 +71,8 @@
    "text": "The result of the 2028 election is open. The SLPP and the APC are the two large parties, and the APC disputed the last result. Trust in the vote depends partly on whether the electoral commission publishes results polling station by polling station, as EU observers asked in 2023.",
    "refs": [
     3,
-    10,
-    11
+    14,
+    15
    ]
   }
  ],
@@ -77,7 +81,7 @@
    "date": "2028-06",
    "text": "Latest date for the presidential and parliamentary elections",
    "refs": [
-    9
+    13
    ]
   }
  ],
@@ -110,9 +114,9 @@
    ],
    "refs": [
     2,
-    10,
-    17,
-    18
+    14,
+    21,
+    22
    ]
   },
   {
@@ -129,16 +133,16 @@
    "refs": [
     2,
     3,
-    11,
-    18
+    15,
+    22
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Sierra Leone now. The civil war ended in 2002, and its effects still weigh on the country.",
   "refs": [
-   7,
-   8
+   9,
+   12
   ],
   "groups": []
  },
@@ -150,8 +154,8 @@
     "text": "A woman in Sierra Leone has 3.5 children now, and the median age is 20. The UN expects the rate to fall to 2.5 in 2050 and 1.9 in 2100, and the population to rise from 9 million (a UN estimate; the World Bank figure is a little lower) to 13 million in 2050 and to peak at 16 million around 2092. Working-age people rise from 59% to 66% of the population by 2050. That share could help growth, but most people farm to feed their own families, unemployment is high among the young, and the level of education and infrastructure has declined sharply over the last 30 years, so every new year group of young people adds to the pressure for jobs.",
     "refs": [
      1,
-     12,
-     13
+     16,
+     17
     ]
    },
    {
@@ -159,16 +163,16 @@
     "text": "In early 2026, about 10% of people aged 15 to 64 used a generative AI tool, against 19% worldwide. Most people farm, so few workers have jobs that AI changes directly. A World Bank report looks at how Sierra Leone can build the foundations to adopt AI, and the bank says that for poorer countries the gain lies in advice for farmers, health diagnosis and teaching. The limits are basic: in 2016 only about 12% of people had electricity, and most of that was in Freetown, so AI will probably reach the capital first.",
     "refs": [
      1,
-     7,
-     14,
-     15
+     9,
+     18,
+     19
     ]
    },
    {
     "title": "Economy",
     "text": "The government's Medium-Term National Development Plan for 2024 to 2030 sets the goals. Growth of 4.8% in 2025 relied less on iron ore and more on farming and manufacturing, and mining is expected to rebound in 2027. The World Bank warns of weak spots: the budget was balanced partly by cutting investment and building up unpaid bills, and the Middle East crisis pushed inflation from 6.4% in January 2026 to 15.7% in August. Its outlook rests on steady budget discipline and better tax collection. The country has diamonds, gold, bauxite and rutile, but the war and later epidemics held back its development.",
     "refs": [
-     7
+     9
     ]
    },
    {
@@ -176,15 +180,15 @@
     "text": "Environmental damage already hurts people: forests are cut for timber, farmland and fuel, which erodes soil and removes wildlife habitat, and overfishing has cut fish stocks that feed people and give work. Drought in the region has added to health risks. Most people cook with firewood and charcoal, which harms the health of women and children, and in 2016 only about 12% of people had electricity. The World Bank lists climate shocks as a risk for farm growth.",
     "refs": [
      1,
-     7,
-     16
+     9,
+     20
     ]
    },
    {
     "title": "Power and security",
     "text": "Peace has held since 2002, but politics are tense. After the election of 2023, regional bodies helped to bring an agreement for national unity. In August 2026 parliament passed changes to the electoral system ahead of the elections of 2028, and the opposition protested; the president sent the bill to the Supreme Court. The World Bank expects growth to soften slightly in 2028 because of electoral uncertainty.",
     "refs": [
-     7
+     9
     ]
    }
   ]
@@ -206,6 +210,18 @@
    "date": "2026-09-28"
   },
   {
+   "title": "Sierra Leone: Bio delays signature and refers to Supreme Court",
+   "url": "https://beninwebtv.bj/en/sierra-leone-bio-delays-signature-and-refers-to-supreme-court/",
+   "date": "2026-09-15",
+   "publisher": "Benin Web TV"
+  },
+  {
+   "title": "Sierra Leone President Refers Constitutional Amendment to Supreme Court",
+   "url": "https://von.gov.ng/?p=639035",
+   "date": "2026-09-15",
+   "publisher": "Voice of Nigeria"
+  },
+  {
    "title": "2026 in Sierra Leone",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1366695723",
    "date": "2026-07-29"
@@ -225,6 +241,18 @@
    "url": "https://www.worldbank.org/en/country/sierraleone/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Bank of Sierra Leone Holds Policy Rate at 16.75%",
+   "url": "https://forumnews-sl.com/bank-of-sierra-leone-holds-policy-rate-at-16-75/",
+   "date": "2026-04-02",
+   "publisher": "Forum News"
+  },
+  {
+   "title": "Despite Global Price Surge… Bio's Govt Continues to Subsidize Fuel",
+   "url": "https://thetimes-sierraleone.com/despite-global-price-surge/",
+   "date": "2026-09-25",
+   "publisher": "The Times Sierra Leone"
   },
   {
    "title": "List of ongoing armed conflicts",

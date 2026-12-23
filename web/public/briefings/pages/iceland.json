@@ -19,22 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Kristrún Frostadóttir has led a coalition of the Social Democratic Alliance, Viðreisn and the People's Party since December 2024. The three parties hold 34 of the 63 seats, and two more members support them on confidence and budget votes. The Independence Party, long the leading party, is now in opposition. On 29 August 2026 a referendum on restarting talks to join the EU ended with 52.8% of voters against. Municipal elections took place on 16 May.",
+   "text": "Kristrún Frostadóttir has led a coalition of the Social Democratic Alliance, Viðreisn and the People's Party since December 2024. The three parties hold 34 of the 63 seats, and two more members support them on confidence and budget votes. The Independence Party, long the leading party, is now in opposition. On 29 August 2026 an advisory referendum on restarting talks to join the EU ended with 52.8% of voters against. Municipal elections took place on 16 May.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Iceland is a rich country: output per person was about $98,000 in 2025. The economy rests on tourism, fish, aluminium and renewable energy. It shrank by 0.9% in 2024 and grew by 1.1% in 2025. Consumer prices rose by 4.1% in 2025, while unemployment stayed low at 3.6%. Iceland keeps its own currency, the króna.",
+   "text": "Iceland is a rich country: output per person was about $98,000 in 2025. The economy rests on tourism, fish, aluminium and renewable energy. It shrank by 0.9% in 2024 and grew by 1.1% in 2025, but in the third quarter of 2026 output was 4.2% lower than a year before, says Statistics Iceland. Unemployment rose to 7.5% in November, and prices were 5.2% higher in December than a year before. Iceland keeps its own currency, the króna.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -42,8 +46,8 @@
    "text": "In February 2026 Europol announced that it had dismantled a network that smuggled cocaine into Iceland, with 24 arrests. In April 2026 the People's Party lost its deputy leader, Guðmundur Ingi Kristinsson, who left the party. The Progressive Party chose a new chair, Lilja Dögg Alfreðsdóttir, in February.",
    "refs": [
     2,
-    8,
-    9
+    12,
+    13
    ]
   },
   {
@@ -59,15 +63,16 @@
    "likelihood": "likely",
    "text": "Iceland elects a president in June 2028 and a new parliament by 2 December 2028. The coalition faces voters in both.",
    "refs": [
-    13,
-    14
+    17,
+    18
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth picks up: the OECD forecasts 1.4% in 2026, 1.7% in 2027 and 2.8% in 2028.",
+   "text": "Growth returns after a weak 2026. Output was 0.6% lower in the first nine months than a year before. The OECD, which had forecast 1.4% for 2026, expects 1.7% in 2027 and 2.8% in 2028.",
    "refs": [
-    7
+    8,
+    9
    ]
   },
   {
@@ -76,7 +81,7 @@
    "refs": [
     2,
     4,
-    15
+    19
    ]
   }
  ],
@@ -85,15 +90,15 @@
    "date": "2028-06",
    "text": "Presidential election",
    "refs": [
-    13
+    17
    ]
   },
   {
    "date": "2028-12-02",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    13,
-    14
+    17,
+    18
    ]
   }
  ],
@@ -122,7 +127,7 @@
    "refs": [
     3,
     4,
-    24
+    28
    ]
   },
   {
@@ -139,7 +144,7 @@
    ],
    "refs": [
     3,
-    15
+    19
    ]
   },
   {
@@ -156,7 +161,7 @@
    ],
    "refs": [
     3,
-    8
+    12
    ]
   },
   {
@@ -173,8 +178,8 @@
    ],
    "refs": [
     3,
-    25,
-    26
+    29,
+    30
    ]
   },
   {
@@ -191,7 +196,7 @@
    ],
    "refs": [
     3,
-    27
+    31
    ]
   },
   {
@@ -200,19 +205,25 @@
    "role": "opposition",
    "position": "Centre to centre-right, agrarian",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "Let all home buyers get loans that are not tied to inflation, with fixed long-term interest rates",
+    "Limit the rise of the kilometre charge, fixed duties and the carbon tax to 2.5%",
+    "Raise the tax-free threshold a little faster than prices",
+    "Keep the power company Landsvirkjun in public ownership"
+   ],
    "refs": [
     3,
-    9
+    13,
+    32
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Iceland, which the Global Peace Index 2025 ranks as the most peaceful country, as it has every year since 2008. The nearest thing to a threat was an alleged plot in September 2022: on 21 September the police arrested two people and seized dozens of firearms, and the plot was believed to include attacks on members of the police and on the parliament, the Alþingi.",
   "refs": [
-   10,
-   11,
-   12
+   14,
+   15,
+   16
   ],
   "groups": []
  },
@@ -223,26 +234,26 @@
     "title": "Population",
     "text": "Iceland had 4.26 children per woman in 1960; now the rate is 1.5, below the 2.1 that keeps a population stable. The UN still expects the population to grow from 402,000 now to a peak of 433,000 in 2049, and then to fall to 363,000 in 2100; the national count for 2026 is a little lower, at 394,000. With so few births, growth depends on people who move in, and 19.6% of residents were immigrants in 2026. The median age rises from 37 to 45 in 2050, and the share of people aged 65 or more from 16% to 24%. A small labour market with so many foreign-born residents depends on whether migrants keep coming.",
     "refs": [
-     16,
-     17
+     20,
+     21
     ]
    },
    {
     "title": "AI and work",
     "text": "The International Labour Organization (ILO) counts 33% of Icelandic workers (2023) in occupations that generative AI can change, and 2.6% in jobs where most tasks could be automated. The state has an AI strategy, and the tax authority uses a prediction model that finds undisclosed rental income on tax forms before they are submitted; it brought substantial gains in tax collection and freed staff for harder cases. Iceland also has a role in the industry itself: most of the growth in its international internet capacity comes from investment in data centres, not from home users.",
     "refs": [
-     18,
-     19,
-     20
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Iceland starts from an unusual place: hydropower (70.5%) and geothermal energy (29.4%) gave almost all of its electricity in 2025, and renewables provide about 85% of all primary energy. The rest is imported oil, used by road transport and the fishing fleet, and these are the largest obstacles to the government's aim of carbon neutrality by 2040. Heavy industry causes 40% of the country's greenhouse gas emissions. The climate target therefore depends less on the power grid than on how fast cars, trucks and boats change to electricity or other fuels.",
     "refs": [
-     21,
-     22,
-     23
+     25,
+     26,
+     27
     ]
    }
   ]
@@ -269,6 +280,12 @@
    "date": "2026-09-05"
   },
   {
+   "title": "The National Electoral Commission announces the results of the referendum",
+   "url": "https://island.is/en/p/public-referendum-2026/news/the-national-electoral-commission-announces-the-results-of-the-referendum",
+   "date": "2026-09-22",
+   "publisher": "National Electoral Commission of Iceland"
+  },
+  {
    "title": "Economy of Iceland",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1384920593",
    "date": "2026-11-10"
@@ -282,6 +299,24 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "GDP decreased by 4.2% in the third quarter",
+   "url": "https://www.statice.is/publications/news-archive/national-accounts/national-accounts-3rd-quarter-2026/",
+   "date": "2026-11-30",
+   "publisher": "Statistics Iceland"
+  },
+  {
+   "title": "Unemployment 7.5% in November",
+   "url": "https://statice.is/publications/news-archive/labour-market/labour-market-in-november-2026/",
+   "date": "2026-12",
+   "publisher": "Statistics Iceland"
+  },
+  {
+   "title": "Consumer prices up by 0.53% between months",
+   "url": "https://statice.is/publications/news-archive/prices/consumer-price-index-in-december-2026/",
+   "date": "2026-12",
+   "publisher": "Statistics Iceland"
   },
   {
    "title": "People's Party (Iceland)",
@@ -384,6 +419,12 @@
    "title": "Centre Party (Iceland)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1379710327",
    "date": "2026-10-11"
+  },
+  {
+   "title": "Stjórnmálaályktun miðstjórnar Framsóknar 7.-8. nóvember 2026",
+   "url": "https://www.framsokn.is/blog/stjornmalaalyktun-midstjorn-2026",
+   "date": "2026-11-08",
+   "publisher": "Framsókn (Progressive Party)"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "denmark",
  "name": "Denmark",
  "asOf": "2026-12-22",
- "summary": "Denmark is led by Prime Minister Mette Frederiksen, whose Social Democrats lost seats in the March 2026 election and now govern with three other centre and left parties. Pressure from the United States over Greenland and higher defence costs shape the agenda.",
+ "summary": "Denmark is led by Prime Minister Mette Frederiksen, whose Social Democrats lost seats in the March 2026 election and now govern with three other centre and left parties. A dispute with the United States over Greenland, eased by a deal in September, and defence costs shape the agenda.",
  "system": "Parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,29 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Frederiksen called an early election, held on 24 March 2026, after a crisis over Greenland gave her a boost. The Social Democrats stayed the largest party with 38 seats but won 21.9% of the vote, their lowest since 1903. Their old partners Venstre and the Moderates also lost seats, and no bloc had a majority. The Green Left became the second-largest party. Frederiksen now leads a government of the Social Democrats, the Green Left, the Moderates and the Social Liberals, which has 82 of 179 seats and relies on support from the Red–Green Alliance and others.",
+   "text": "Frederiksen called an early election, held on 24 March 2026, after a crisis over Greenland gave her a boost. The Social Democrats stayed the largest party with 38 seats but won 21.9% of the vote, their lowest since 1903. Their old partners Venstre and the Moderates also lost seats, and no bloc had a majority. The Green Left became the second-largest party. Frederiksen now leads a government of the Social Democrats, the Green Left, the Moderates and the Social Liberals, which has 82 of 179 seats and was formed with support from the Red–Green Alliance and The Alternative.",
    "refs": [
     1,
     2,
-    3
-   ]
-  },
-  {
-   "title": "Foreign relations",
-   "text": "The United States raised the idea of taking over Greenland, a self-ruling part of the Danish realm. In January the US government refused to rule out military action, and thousands of people protested in Copenhagen and Nuuk. On 19 September the US and Denmark agreed on security guarantees over Greenland. Denmark also agreed with France on strategic nuclear deterrence, though French nuclear weapons will not be placed on Danish soil. In September it sanctioned products from Israeli settlements in the West Bank and summoned the Russian ambassador after a Russian frigate fired flares at a Danish helicopter.",
-   "refs": [
-    2,
+    3,
     4
    ]
   },
   {
-   "title": "Economy",
-   "text": "Denmark is a rich economy with high taxes and generous public services. Growth was 3.5% in 2025, and the OECD expects 4.2% in 2026. Inflation was 1.9% and unemployment 5.5%. Defence costs are a new strain: in November students protested against a government proposal to cut student subsidies to free money for defence.",
+   "title": "Foreign relations",
+   "text": "The United States raised the idea of taking over Greenland, a self-ruling part of the Danish realm. In January the US government refused to rule out military action, and thousands of people protested in Copenhagen and Nuuk. A deal signed on 22 September eased the dispute: Greenland stays in the realm, and US forces may open two more defence areas there. The Folketing ratified it on 19 November by 109 votes to 0. Denmark also agreed with France on strategic nuclear deterrence, though French nuclear weapons will not be placed on Danish soil. In September it sanctioned products from Israeli settlements in the West Bank and summoned the Russian ambassador after a Russian frigate fired flares at a Danish helicopter.",
    "refs": [
-    4,
+    2,
     5,
-    6,
-    7
+    6
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Denmark is a rich economy with high taxes and generous public services. Growth was 3.5% in 2025, and the OECD expects 4.2% in 2026. Output rose by 0.9% in the third quarter of 2026, mainly thanks to the medicine industry, says the statistics office. Inflation was 2.3% in November. Defence costs are a new strain: in November students protested against a government proposal to cut student subsidies to free money for defence.",
+   "refs": [
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -50,7 +54,7 @@
    "likelihood": "likely",
    "text": "Growth is strong in 2026 and then slows: the OECD forecasts 4.2% in 2026, 1.9% in 2027 and 2.1% in 2028.",
    "refs": [
-    7
+    9
    ]
   },
   {
@@ -66,15 +70,16 @@
    "text": "It is open how stable the four-party government is. It has 82 of 179 seats and needs the Red–Green Alliance and other supporting parties to pass laws, and it must pay for higher defence costs, which already led to student protests over cuts to subsidies.",
    "refs": [
     1,
-    4
+    5
    ]
   },
   {
    "likelihood": "open",
-   "text": "The future of Greenland in the dispute with the United States is not settled. In January the US government refused to rule out military action to take control of the island, and in September the two countries agreed on security guarantees for Greenland.",
+   "text": "It is open whether the deal on Greenland ends the dispute with the United States for good. It was signed in September and ratified in November, and Greenland stays in the Danish realm. The terms for the two new US defence areas are not agreed yet.",
    "refs": [
     2,
-    4
+    5,
+    6
    ]
   }
  ],
@@ -83,7 +88,7 @@
    "date": "2029-08",
    "text": "Ban on mink farming takes effect",
    "refs": [
-    4
+    5
    ]
   },
   {
@@ -91,7 +96,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    11
+    15
    ]
   }
  ],
@@ -125,7 +130,7 @@
    ],
    "refs": [
     1,
-    23
+    27
    ]
   },
   {
@@ -141,7 +146,7 @@
    ],
    "refs": [
     1,
-    24
+    28
    ]
   },
   {
@@ -156,8 +161,8 @@
    ],
    "refs": [
     1,
-    25,
-    26
+    29,
+    30
    ]
   },
   {
@@ -173,9 +178,9 @@
    ],
    "refs": [
     1,
-    27,
-    28,
-    29
+    31,
+    32,
+    33
    ]
   },
   {
@@ -191,7 +196,7 @@
    ],
    "refs": [
     1,
-    30
+    34
    ]
   },
   {
@@ -205,7 +210,7 @@
    ],
    "refs": [
     1,
-    31
+    35
    ]
   },
   {
@@ -220,7 +225,7 @@
    ],
    "refs": [
     1,
-    32
+    36
    ]
   },
   {
@@ -236,7 +241,7 @@
    ],
    "refs": [
     1,
-    33
+    37
    ]
   },
   {
@@ -252,7 +257,7 @@
    ],
    "refs": [
     1,
-    34
+    38
    ]
   },
   {
@@ -268,7 +273,7 @@
    ],
    "refs": [
     1,
-    35
+    39
    ]
   },
   {
@@ -285,17 +290,18 @@
    ],
    "refs": [
     1,
-    36
+    40
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict takes place in Denmark. On 3 February 2026 a Copenhagen court convicted two Swedish nationals of a grenade attack near the Israeli embassy in 2024 and sentenced them to up to 14 years. Independence movements exist in two parts of the Danish realm, and both work through political parties. In Greenland, Inuit Ataqatigiit, Siumut, Naleraq and Nunatta Qitornai back independence. In the Faroe Islands, five parties, including the Republican Party and the People's Party, back independence or more self-government. Greenland is also the object of a proposed US takeover.",
+  "text": "No armed conflict takes place in Denmark. On 3 February 2026 a Copenhagen court convicted two Swedish nationals of a grenade attack near the Israeli embassy in 2024 and sentenced them to up to 14 years. Independence movements exist in two parts of the Danish realm, and both work through political parties. In Greenland, Inuit Ataqatigiit, Siumut, Naleraq and Nunatta Qitornai back independence. In the Faroe Islands, five parties, including the Republican Party and the People's Party, back independence or more self-government. The United States wanted to take over Greenland, but a deal of September 2026 leaves it in the Danish realm.",
   "refs": [
-   4,
-   8,
-   9,
-   10
+   5,
+   6,
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -306,24 +312,14 @@
     "title": "Population",
     "text": "Denmark has about 6 million people. In 2022 deaths outnumbered births for the first time since 1988, so growth now comes from migration: 14% of residents were born abroad in January 2024, and many recent arrivals are Ukrainians. A woman has 1.5 children on average. The UN expects a peak of 6.14 million in 2042 and 5.86 million in 2100. The ageing is gradual: people aged 65 or more go from 21% to 26% by 2050, and the working-age share from 63% to 60%. Because the working-age share falls only a little, the number of workers depends mostly on whether migrants keep arriving and find work.",
     "refs": [
-     12,
-     13,
-     14
-    ]
-   },
-   {
-    "title": "AI and work",
-    "text": "Danish firms use AI far more than European ones: 24% of enterprises, against 8% in the EU, and Denmark is second in the EU for digital integration. Among people aged 15 to 64, 31% used a generative AI tool in early 2026, against 18.8% worldwide. About 36% of workers are in occupations that it can change, and 6.7% in jobs where most tasks could be automated (2024). The International Labour Organization (ILO) says office work is the most exposed, and the state wants Denmark to lead in AI in the public sector. Its national strategy of 2019 has 24 initiatives, and other measures aim at a legal basis for authorities to use AI with personal data and a digital assistant for citizens and firms.",
-    "refs": [
-     15,
      16,
      17,
      18
     ]
    },
    {
-    "title": "Climate and energy",
-    "text": "The Climate Act of 2020 commits Denmark to cut emissions by 70% by 2030 against 1990 and to be climate neutral by 2050. Renewable sources produced 81% of its electricity in 2022 and are expected to provide all of it from 2030. Across all energy use, including heating and transport, the share was 34% in 2021, and the goal is 100% in 2050. District heating, where one plant heats whole towns through insulated pipes, is a main part of the heating plan. The hottest day on record, 37.0 °C, came in 2026, and a stretch of coast at Nørlev Strand is named among the coasts most exposed to sea-level rise.",
+    "title": "AI and work",
+    "text": "Danish firms use AI far more than European ones: 24% of enterprises, against 8% in the EU, and Denmark is second in the EU for digital integration. Among people aged 15 to 64, 31% used a generative AI tool in early 2026, against 18.8% worldwide. About 36% of workers are in occupations that it can change, and 6.7% in jobs where most tasks could be automated (2024). The International Labour Organization (ILO) says office work is the most exposed, and the state wants Denmark to lead in AI in the public sector. Its national strategy of 2019 has 24 initiatives, and other measures aim at a legal basis for authorities to use AI with personal data and a digital assistant for citizens and firms.",
     "refs": [
      19,
      20,
@@ -332,11 +328,21 @@
     ]
    },
    {
+    "title": "Climate and energy",
+    "text": "The Climate Act of 2020 commits Denmark to cut emissions by 70% by 2030 against 1990 and to be climate neutral by 2050. Renewable sources produced 81% of its electricity in 2022 and are expected to provide all of it from 2030. Across all energy use, including heating and transport, the share was 34% in 2021, and the goal is 100% in 2050. District heating, where one plant heats whole towns through insulated pipes, is a main part of the heating plan. The hottest day on record, 37.0 °C, came in 2026, and a stretch of coast at Nørlev Strand is named among the coasts most exposed to sea-level rise.",
+    "refs": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   {
     "title": "Power and security",
     "text": "Greenland is a self-ruling part of the realm, and its main parties back independence. In 2026 the United States raised the idea of taking Greenland and did not rule out force in January, and in September the two states agreed on security guarantees. Denmark also agreed with France on nuclear deterrence, without French weapons on Danish soil. These steps point to higher defence spending in the years ahead, which the government must weigh against its welfare budget.",
     "refs": [
-     4,
-     10
+     5,
+     14
     ]
    }
   ]
@@ -358,9 +364,21 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Regeringen Mette Frederiksen III",
+   "url": "https://lex.dk/Regeringen_Mette_Frederiksen_III",
+   "date": "2026-10-30",
+   "publisher": "Lex (Danish national encyclopedia)"
+  },
+  {
    "title": "2026 in Denmark",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392212307",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Danish parliament ratifies expanded US military access to Greenland",
+   "url": "https://www.arctictoday.com/danish-parliament-ratifies-expanded-us-military-access-to-greenland/",
+   "date": "2026-11-19",
+   "publisher": "ArcticToday"
   },
   {
    "title": "Economy of Denmark",
@@ -376,6 +394,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "BNP-vækst på 0,9 pct. i tredje kvartal",
+   "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53770",
+   "date": "2026-12-22",
+   "publisher": "Danmarks Statistik"
+  },
+  {
+   "title": "Inflationen steg i november",
+   "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53349",
+   "date": "2026-12-10",
+   "publisher": "Danmarks Statistik"
   },
   {
    "title": "List of ongoing armed conflicts",

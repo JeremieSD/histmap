@@ -19,29 +19,35 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Alliance du Changement, led by Ramgoolam and made up of the Labour Party, the Mauritian Militant Movement (MMM) and two smaller parties, won the election of November 2024 by a landslide. It took all but one of the 21 constituencies and ended the rule of Pravind Jugnauth. The opposition now has only six seats. The election followed a deal with the United Kingdom on the Chagos Archipelago dispute, and the cost of living, crime and corruption were key issues in the campaign. The MMM has lost four members, among them its former leader Paul Bérenger.",
+   "text": "The Alliance du Changement, led by Ramgoolam and made up of the Labour Party, the Mauritian Militant Movement (MMM) and two smaller parties, won the election of November 2024 by a landslide. It took all but one of the 21 constituencies and ended the rule of Pravind Jugnauth. The opposition now has only six seats. The election followed a deal with the United Kingdom on the Chagos Archipelago dispute, and the cost of living, crime and corruption were key issues in the campaign. The MMM has lost four members, among them its former leader Paul Bérenger, who left the government in March 2026 and founded the FMP, now the largest opposition party.",
    "refs": [
     1,
     2,
     3,
-    4
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "Mauritius is an upper-middle-income economy (it briefly reached high-income status in 2020) built on tourism, financial services, textiles and sugar, with newer growth in technology and seafood. It has no oil or gas of its own and relies on imported fuel for most of its energy, so the international energy crisis hit it in March 2026, when the government restricted electricity use. The World Bank expects growth to slow to 2.5% in 2026 before it recovers.",
-   "refs": [
-    1,
+    4,
     5,
     6
    ]
   },
   {
-   "title": "Society",
-   "text": "Unrest broke out in October 2026 after police shot Élodie Thomas. On 13 October the prime minister announced an overnight curfew in Port Louis and nearby areas, from 8:30 p.m. to 6:00 a.m. A few seats of parliament go to \"best losers\", unsuccessful candidates picked to balance ethnic and religious groups; the UN Human Rights Committee has criticised this system.",
+   "title": "Economy",
+   "text": "Mauritius is an upper-middle-income economy (it briefly reached high-income status in 2020) built on tourism, financial services, textiles and sugar, with newer growth in technology and seafood. It has no oil or gas of its own and relies on imported fuel for most of its energy, so the international energy crisis hit it in March 2026, when the government restricted electricity use. The World Bank expects growth to slow to 2.5% in 2026 before it recovers. Inflation was 6.5% in November, says the statistics office, and the central bank raised its key rate to 5%.",
    "refs": [
     1,
-    5
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Society",
+   "text": "Protests over water shortages and living costs turned violent in October 2026 after police shot and wounded a woman, Élodie Thomas. On 13 October the prime minister announced an overnight curfew in Port Louis and nearby areas, which ended on 19 October. In November the police complaints commission found grounds to prosecute four officers, and the public prosecutor must now decide. A few seats of parliament go to \"best losers\", unsuccessful candidates picked to balance ethnic and religious groups; the UN Human Rights Committee has criticised this system.",
+   "refs": [
+    1,
+    7,
+    11,
+    12
    ]
   },
   {
@@ -58,22 +64,24 @@
    "text": "The next general election takes place by November 2029. Until then the government holds a very large majority, with 59 of 66 seats.",
    "refs": [
     2,
-    9,
-    10
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth returns after a weak 2026: the World Bank forecasts 2.5% for 2026, 4.6% for 2027 and 3.1% for 2028.",
    "refs": [
-    6
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "Public order is unsettled. It depends on how the authorities handle the police shooting of Élodie Thomas and whether the curfew and the anger behind the riots of October 2026 fade.",
+   "text": "Public order is unsettled. The curfew after the riots of October 2026 ended on 19 October. Much depends on whether police officers are charged over the shooting of Élodie Thomas, and on living costs and the water supply, which started the protests.",
    "refs": [
-    1
+    1,
+    11,
+    12
    ]
   }
  ],
@@ -82,8 +90,8 @@
    "date": "2029-11",
    "text": "Latest date for the general election",
    "refs": [
-    9,
-    10
+    15,
+    16
    ]
   }
  ],
@@ -97,11 +105,12 @@
   "seats": 66
  },
  "partiesNote": {
-  "text": "The government group of 59 seats holds the Alliance du Changement (55 seats) and two Rodrigues groups. The Alliance du Changement is made up of the Labour Party, the MMM, the New Democrats and Rezistans ek Alternativ. The opposition has six seats. Its largest group, the FMP, has four seats, and its leader, Chetan Baboolall, has been leader of the opposition since August 2026.",
+  "text": "The government group of 59 seats holds the Alliance du Changement (55 seats) and two Rodrigues groups. The Alliance du Changement is made up of the Labour Party, the MMM, the New Democrats and Rezistans ek Alternativ. The opposition has six seats. Its largest group is the FMP of Paul Bérenger, with four seats; its member Chetan Baboolall has been leader of the opposition since August 2026.",
   "refs": [
    2,
    3,
-   18
+   24,
+   25
   ]
  },
  "parties": [
@@ -118,8 +127,8 @@
    ],
    "refs": [
     2,
-    19,
-    20
+    26,
+    27
    ]
   },
   {
@@ -135,7 +144,7 @@
    "refs": [
     2,
     4,
-    21
+    28
    ]
   },
   {
@@ -144,10 +153,15 @@
    "role": "government",
    "position": "Ecological, big tent",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Limit a prime minister to two terms, or ten years, and the cabinet to 20 ministers",
+    "Set up an independent constitutional court of seven judges",
+    "Abolish provisional charges, and protect the universal pension"
+   ],
    "refs": [
     2,
-    22
+    29,
+    30
    ]
   },
   {
@@ -162,8 +176,8 @@
    ],
    "refs": [
     2,
-    23,
-    24
+    31,
+    32
    ]
   },
   {
@@ -177,7 +191,7 @@
    ],
    "refs": [
     2,
-    25
+    33
    ]
   },
   {
@@ -186,21 +200,32 @@
    "role": "government",
    "position": "Regional, conservative",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "Change the law on the Rodrigues Regional Assembly: more autonomy for its commissions, and recognition of villages",
+    "Extend Plaine-Corail airport and improve the supply of drinking water on Rodrigues"
+   ],
    "refs": [
     2,
-    26
+    34,
+    35,
+    36
    ]
   },
   {
-   "name": "FMP",
+   "name": "Fron Militan Progresis",
    "short": "FMP",
    "role": "opposition",
-   "position": null,
+   "position": "Split from the MMM in 2026",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Pass a law on budget discipline and set up an independent fiscal commission to supervise it",
+    "Discuss large reforms with business, trade unions and the opposition in a National Partnership Council before a bill goes to parliament",
+    "Defend the sovereignty of Mauritius over Chagos and Tromelin"
+   ],
    "refs": [
-    2
+    2,
+    6,
+    25
    ]
   },
   {
@@ -209,10 +234,13 @@
    "role": "opposition",
    "position": "Centre-left to left-wing",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Bring back the universal pension from the age of 60"
+   ],
    "refs": [
     2,
-    27
+    37,
+    38
    ]
   },
   {
@@ -221,19 +249,22 @@
    "role": "opposition",
    "position": "Conservative",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Bring back the old-age pension from the age of 60, without a means test"
+   ],
    "refs": [
     2,
-    28,
-    29
+    39,
+    40,
+    41
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Mauritius. A party on Rodrigues proposes a greater autonomous area or state, and an advocacy group on Agaléga proposes an autonomous region.",
   "refs": [
-   7,
-   8
+   13,
+   14
   ],
   "groups": []
  },
@@ -244,26 +275,26 @@
     "title": "Population",
     "text": "A woman in Mauritius has 1.2 children on average, far under the 2.1 that keeps a population stable. The UN expects the population to fall from 1.27 million in 2026 to 1.11 million in 2050 and 0.58 million in 2100. The median age rises from 38 to 49 by 2050, and people of 65 or more grow from 15% to 26% of the population while working-age people fall from 71% to 62%. This means fewer workers for each pensioner at a time when the state is already phasing in pension and social transfer reforms. The island also has one of the highest population densities in Africa.",
     "refs": [
-     5,
-     11,
-     12,
-     13
+     7,
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "Many jobs in Mauritius can be changed by AI: in 2022 about 37% of workers were in occupations that AI can change, and 9.9% in jobs where most tasks could be automated. This fits an economy of financial services (14% of GDP), ICT, tourism offices and manufacturing. The Mauritius AI Strategy lists agriculture, health, fintech, transport and manufacturing, but it lacked detailed plans; the state created the Mauritius Emerging Technologies Council, and the Finance Act of 2024 gave tax breaks to AI firms. With a shrinking workforce, AI that raises productivity could make up part of the gap, but only if skills keep up; the World Bank already names skills mismatches as a challenge.",
     "refs": [
-     13,
-     14,
-     15
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Mauritius went from a sugar economy in the 1960s to an upper-middle-income country, and briefly reached high-income status in 2020. Growth is now slowing, to an expected 2.5% in 2026, and public debt is around 89% of GDP. The World Bank names an ageing population, skills mismatches and declining competitiveness in sugar and textiles as the main challenges, and sees the way forward in financial and IT services, fisheries and the blue economy. Tourism, which the COVID-19 shock showed to be a weak point, remains a key pillar.",
     "refs": [
-     13
+     19
     ]
    },
    {
@@ -271,8 +302,8 @@
     "text": "Climate change brings higher temperatures, more heat waves, less annual rainfall, a longer dry season and a risk of flash floods. Rainfall has fallen over 1931 to 2020, which strains the water supply. The sea level rises, with coastal erosion that threatens infrastructure; cyclones have also become more intense. The island has no oil or gas and imports fuel for most of its energy, so the energy crisis of March 2026 forced the government to restrict electricity use. The government has committed to cut emissions by 40% by 2030, with more renewable energy.",
     "refs": [
      1,
-     16,
-     17
+     22,
+     23
     ]
    }
   ]
@@ -299,6 +330,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Ile Maurice: PTR-PMSD - L'équation redevient possible",
+   "url": "https://fr.allafrica.com/stories/202611030457.html",
+   "date": "2026-11-03",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
+   "title": "Ile Maurice: Paul Bérenger relance le combat sous le signe de l'étoile",
+   "url": "https://fr.allafrica.com/stories/202605110004.html",
+   "date": "2026-05-11",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
    "title": "Mauritius",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392424802",
    "date": "2026-12-19"
@@ -307,6 +350,30 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Consommation | Coût de la vie — L'inflation bondit à 6,5 % en novembre",
+   "url": "https://www.lemauricien.com/le-mauricien/consommation-cout-de-la-vie-linflation-bondit-a-65-en-novembre/725171/",
+   "date": "2026-12-09",
+   "publisher": "Le Mauricien"
+  },
+  {
+   "title": "Ile Maurice: La BoM renforce sa vigilance face à l'inflation",
+   "url": "https://fr.allafrica.com/stories/202611300553.html",
+   "date": "2026-11-30",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
+   "title": "Mauritius lifts curfew imposed amid wave of violent protests",
+   "url": "https://www.aljazeera.com/news/2026/10/19/mauritius-lifts-curfew-imposed-amid-wave-of-violent-protests",
+   "date": "2026-10-19",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Ile Maurice: Quatre policiers dans le viseur de l'IPCC",
+   "url": "https://fr.allafrica.com/stories/202611190576.html",
+   "date": "2026-11-19",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -370,6 +437,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Ile Maurice: Paul Bérenger - «On ne peut plus gouverner comme ça, sans dialogue, sans consultation nationale»",
+   "url": "https://fr.allafrica.com/stories/202608100146.html",
+   "date": "2026-08-10",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
    "title": "Labour Party (Mauritius)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388977816",
    "date": "2026-12-01"
@@ -390,6 +463,12 @@
    "title": "New Democrats (Mauritius)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389561054",
    "date": "2026-12-04"
+  },
+  {
+   "title": "Ile Maurice: Les Nouveaux Démocrates avancent 15 propositions, dont la limite du mandat du Premier ministre",
+   "url": "https://fr.allafrica.com/stories/202610300201.html",
+   "date": "2026-10-30",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
   },
   {
    "title": "Rezistans ek Alternativ",
@@ -413,9 +492,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Ile Maurice: Réformes à Rodrigues - 15 amendements sur la table, un comité de haut niveau annoncé",
+   "url": "https://fr.allafrica.com/stories/202604220663.html",
+   "date": "2026-04-22",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
+   "title": "Ile Maurice: L'Alliance Libération réunit ses partisans à Mourouk",
+   "url": "https://fr.allafrica.com/stories/202604300579.html",
+   "date": "2026-04-30",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
+  },
+  {
    "title": "Militant Socialist Movement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979770",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Ile Maurice: L'ex-PM promet le retour de la pension universelle à 60 ans et fustige le Budget 2026-2027",
+   "url": "https://fr.allafrica.com/stories/202606250689.html",
+   "date": "2026-06-25",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
   },
   {
    "title": "Politics of Mauritius",
@@ -426,6 +523,12 @@
    "title": "Parti Mauricien Social Démocrate",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979761",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Ile Maurice: Xavier-Luc Duval réclame un retour à la pension de vieillesse à 60 ans",
+   "url": "https://fr.allafrica.com/stories/202606240359.html",
+   "date": "2026-06-24",
+   "publisher": "L'Express (Mauritius, via allAfrica)"
   }
  ]
 }

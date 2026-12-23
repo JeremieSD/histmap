@@ -19,25 +19,29 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Serbian Progressive Party (SNS) governed from 2012 until 2026. Student-led anti-corruption protests began after the Novi Sad station canopy collapse in November 2024. President Aleksandar Vučić called an early election, resigned in September to lead the SNS list, and lost on 25 October. The Student List won 140 of 250 seats and 53.69% of the vote. Vučić conceded. Aleksandar Čupić of the Student List became speaker and acting president on 19 November. Prime Minister Đuro Macut stays in office as caretaker until a new government is sworn in. Freedom House says the SNS eroded political rights and press freedom, and the V-Dem Institute has called Serbia an electoral autocracy since 2014.",
+   "text": "The Serbian Progressive Party (SNS) governed from 2012 until 2026. Student-led anti-corruption protests began after the Novi Sad station canopy collapse in November 2024. President Aleksandar Vučić called an early election, resigned in September to lead the SNS list, and lost on 25 October. The Student List won 140 of 250 seats and 53.69% of the vote. Aleksandar Čupić of the Student List became speaker and acting president on 19 November. On 23 December the Student List named Dejan Šoškić, a former central bank governor, as its candidate for prime minister. Parliament must elect a government by 15 February 2027, and Prime Minister Đuro Macut is caretaker until then. Freedom House says the SNS eroded political rights and press freedom, and the V-Dem Institute has called Serbia an electoral autocracy since 2014.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Serbia is an upper-middle-income country with a large services sector. Foreign-owned factories drive industry, above all car assembly and car parts, and exports reached $37.3 billion in 2025. Imports are larger than exports. Belgrade produces about 42% of national income. The World Bank says unemployment fell to 7.2% in the second quarter of 2026, and the 2026 IRI poll lists corruption, polarisation and the cost of living as the main concerns. The new majority promises to reduce fixed-term jobs and medicine prices.",
+   "text": "Serbia is an upper-middle-income country with a large services sector. Foreign-owned factories drive industry, above all car assembly and car parts, and exports reached $37.3 billion in 2025. Imports are larger than exports. Belgrade produces about 42% of national income. The World Bank says unemployment fell to 7.2% in the second quarter of 2026, and the 2026 IRI poll lists corruption, polarisation and the cost of living as the main concerns. Inflation was 4.6% in November, says the statistical office, and the central bank keeps its key rate at 6%. The new majority promises to reduce fixed-term jobs and medicine prices.",
    "refs": [
     1,
     3,
-    6,
-    7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -54,7 +58,7 @@
    "text": "The Student List programme opposes sanctions on Russia, wants cooperation with Russia to continue and proposes bilateral agreements with individual EU states. Its leaders say a new government would stop arms exports to conflict zones. Serbian arms exports to Israel grew about 42-fold since 2023, according to BIRN. In September, Vučić opened a drone assembly plant of the Israeli firm Elbit Systems; the Student List programme does not say what will happen to it.",
    "refs": [
     2,
-    7
+    9
    ]
   }
  ],
@@ -78,7 +82,7 @@
    "likelihood": "open",
    "text": "Serbia's course towards Russia, the EU and Israel is undecided. The Student List says it will cooperate with Russia and make deals with single EU states, but its programme does not address the Elbit drone plant.",
    "refs": [
-    7
+    9
    ]
   }
  ],
@@ -95,8 +99,8 @@
    "date": "2030-10",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    12,
-    13
+    16,
+    17
    ]
   }
  ],
@@ -114,7 +118,7 @@
   "refs": [
    1,
    4,
-   13
+   17
   ]
  },
  "parties": [
@@ -132,8 +136,8 @@
    ],
    "refs": [
     1,
-    7,
-    13
+    9,
+    17
    ]
   },
   {
@@ -147,8 +151,8 @@
     "In its 2012 campaign: lower subsidies and fewer MPs, ministries and agencies"
    ],
    "refs": [
-    13,
-    21
+    17,
+    25
    ]
   },
   {
@@ -162,8 +166,8 @@
     "Oppose European integration and keep closer ties with Russia"
    ],
    "refs": [
-    13,
-    22
+    17,
+    26
    ]
   },
   {
@@ -177,8 +181,8 @@
     "Socially conservative views"
    ],
    "refs": [
-    13,
-    23
+    17,
+    27
    ]
   },
   {
@@ -192,8 +196,8 @@
     "Serbian membership of the EU and NATO"
    ],
    "refs": [
-    13,
-    24
+    17,
+    28
    ]
   },
   {
@@ -208,8 +212,8 @@
     "Change the immigration system"
    ],
    "refs": [
-    13,
-    25
+    17,
+    29
    ]
   },
   {
@@ -224,16 +228,16 @@
     "Keep ties with Russia and China, and oppose recognition of Kosovo"
    ],
    "refs": [
-    13,
-    26
+    17,
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Serbia. Crime in Serbia includes organised crime, corruption and mass shootings, among others, and the police combat it.",
   "refs": [
-   10,
-   11
+   14,
+   15
   ],
   "groups": []
  },
@@ -244,9 +248,9 @@
     "title": "Population",
     "text": "Serbia has 1.5 children per woman, and the UN expects the population to fall from 6.6 million now to 5.5 million in 2050 and 3.7 million in 2100. Emigration adds to this: for decades Serbia has lost about 12,000 people a year on net, and about 800,000 people born in Serbia live abroad. Russians who came after 2022, and South Asian workers, tipped the balance to a gain only in some years. The median age is 45, and by 2050 the share of people over 65 rises from 23% to 29%, while the working-age share falls from 62% to 58%. Youth unemployment was 22% in 2026, which the World Bank links to skills mismatches and few jobs.",
     "refs": [
-     9,
-     14,
-     15
+     11,
+     18,
+     19
     ]
    },
    {
@@ -254,9 +258,9 @@
     "text": "About 24% of people aged 15 to 64 used a generative AI tool in early 2026, up from 20% a year before. In 2019, about 25% of workers were in jobs that AI can change. The ICT sector is now Serbia's largest export category, and a large data centre in Kragujevac is planned to grow from 14 to 54 MW by 2030. An AI car insurance firm became Serbia's first start-up worth over a billion dollars in 2026. The state's AI strategy covered 2020 to 2025. Public AI projects include chatbots for state websites, tools to help vineyards and flood forecasting.",
     "refs": [
      1,
-     16,
-     17,
-     18
+     20,
+     21,
+     22
     ]
    },
    {
@@ -264,15 +268,15 @@
     "text": "The World Bank expects growth above 3% in 2026 after a weaker 2025, and 3 to 4% a year in the medium term, led by consumption. The risks are large state-owned firms and delayed reforms. Research spending is only 1% of GDP, below the European average of over 2%, and exports rely on foreign-owned car plants and metals. A shrinking working-age population will make skills and productivity matter more.",
     "refs": [
      1,
-     9
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Serbia has seen more heat waves, floods and droughts in recent years, and its warming trend is above the global one, above all in summer. Extreme weather cost 10.45 billion euros between 2020 and 2024, and droughts hit farming, fruit and wine. Floods are the main natural disaster and are expected to grow. Coal still gave 45% of energy in 2021, and renewables 16%. Only a small share of waste water is treated, and plans to cut air pollution would cost 2.6 billion euros. As an EU candidate, Serbia must also meet EU environmental standards.",
     "refs": [
-     19,
-     20
+     23,
+     24
     ]
    }
   ]
@@ -304,6 +308,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Srbsko: Študentská kandidátka nominovala za premiéra ekonóma Šoškiča",
+   "url": "https://www.tasr.sk/tasr-clanok/TASR:2026122300000094",
+   "date": "2026-12-23",
+   "publisher": "TASR"
+  },
+  {
+   "title": "Srbija čeka novu Vladu dok se imena kandidata za premijera nagađaju",
+   "url": "https://www.slobodnaevropa.org/a/izbor-vlade-srbija-studentski-pokret/33915741.html",
+   "date": "2026-12-08",
+   "publisher": "Radio Slobodna Evropa"
+  },
+  {
    "title": "Economy of Serbia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390965077",
    "date": "2026-12-11"
@@ -323,6 +339,18 @@
    "url": "https://www.worldbank.org/en/country/serbia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Međugodišnja inflacija u Srbiji u novembru 4,6 odsto, mesečna 0,4 odsto",
+   "url": "https://biznis.rs/vesti/srbija/medjugodisnja-inflacija-u-srbiji-u-novembru-46-odsto-mesecna-04-odsto/",
+   "date": "2026-12-11",
+   "publisher": "Biznis.rs"
+  },
+  {
+   "title": "NBS zadržala referentnu kamatnu stopu na šest odsto",
+   "url": "https://n1info.rs/biznis/nbs-zadrzala-referentnu-kamatnu-stopu-na-sest-odsto/",
+   "date": "2026-12-10",
+   "publisher": "N1"
   },
   {
    "title": "List of ongoing armed conflicts",

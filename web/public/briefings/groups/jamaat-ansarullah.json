@@ -1,0 +1,143 @@
+{
+ "id": "jamaat-ansarullah",
+ "name": "Tajikistan Jamaat Ansarullah",
+ "short": "TJA",
+ "on": [
+  [
+   "afghanistan",
+   "Tajikistan Jamaat Ansarullah"
+  ],
+  [
+   "tajikistan",
+   "Tajikistan Jamaat Ansarullah"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Tajik jihadists",
+ "summary": "Jamaat Ansarullah is a small group of mostly Tajik fighters in northern Afghanistan. It wants to overthrow the government of Tajikistan. The UN says that the Afghan Taliban use it to patrol parts of the border, and that it has taken part in attacks inside Tajikistan since 2025.",
+ "facts": [
+  [
+   "Founded",
+   "2006 or 2010, by former Tajik opposition fighters"
+  ],
+  [
+   "Leader",
+   "Asliddin Davlatov, says the UN; others name Mahdi Arsalon"
+  ],
+  [
+   "Strength",
+   "100 to 500, by recent estimates; under 100 in 2017 (research centre)"
+  ],
+  [
+   "Allies",
+   "Afghan Taliban, al-Qaeda, Islamic Movement of Uzbekistan"
+  ],
+  [
+   "Money",
+   "Al-Qaeda, and pay from the Taliban, according to the UN"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "Tajikistan had a civil war from 1992 to 1997. It ended with a peace agreement between the government and the opposition, which was led by Islamists. Some opposition fighters refused to accept it. With one of their commanders, Amriddin Tabarov, they formed Jamaat Ansarullah. Some date this to 2006, others to 2010. In 2010 the group became widely known when it said that it was behind the bombing of a police station in Tajikistan. Afghan government forces killed Tabarov in 2015. Since then a second generation has joined, the children and relatives of the first members. Most of the fighters are citizens of Tajikistan.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The group wants to overthrow President Emomali Rahmon and turn Tajikistan into an Islamic emirate, a state under religious law. In its messages Rahmon is an enemy of the believers. Its aims stop at the borders of Tajikistan. It does not ask for one state for all Muslims, as Islamic State does. In November 2023 the Afghan Taliban arranged talks between the group and the Tajik government. The group set conditions: Tajikistan had to become an Islamic state and send away the Russian soldiers who have a base there. The government refused, and the talks brought no result.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "In 2021 its men fought beside the Taliban in the north of Afghanistan. The Taliban then put them in charge of security in five districts on the Tajik border; by 2023 they had reportedly left these districts. Small armed teams have tried several times to cross into Tajikistan. The UN says that the group has helped to plan and carry out attacks in the mountain region of Gorno-Badakhshan since 2025. Its size is uncertain. A research centre counted fewer than 100 fighters in 2017, while later estimates range from 100 to 500. Little is known about its money. The UN reports that its leader has thanked al-Qaeda for funds, and that the Taliban pay some of its experienced fighters a monthly wage.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "Tajikistan has banned the group and accuses the Taliban of sheltering it. The Taliban deny that such groups are in Afghanistan, and in turn accuse Tajikistan of training their own opponents. According to the UN, the Taliban have given members of the group Afghan passports and the task of patrolling important parts of the border. The UN also reports that the Taliban used the group in the fight against the Khorasan branch of Islamic State. The group is close to al-Qaeda and to the Islamic Movement of Uzbekistan, a jihadist group out of which it partly came.",
+   "refs": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "The border has become more dangerous. In November 2025 two attacks from Afghanistan killed five Chinese citizens in Tajikistan. In December a clash killed three attackers and two Tajik border guards, and on 18 January 2026 Tajik troops killed four more men. Tajikistan spoke only of \"a terrorist organization\". An Afghan news outlet said that attackers who had been killed belonged to Jamaat Ansarullah. For the attacks of November, a UN member state reports, a Taliban court sentenced two members of another group, the Turkistan Islamic Party. The Taliban say that the attackers wanted to create distrust between the countries. It is not clear who leads Jamaat Ansarullah. The UN names Asliddin Davlatov. Other reports name Mahdi Arsalon, whose men guarded border districts for the Taliban in 2021.",
+   "refs": [
+    1,
+    2,
+    4,
+    8
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "islamic-state-khorasan",
+   "how": "Early ally; the Taliban later sent it against this group"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tajikistan Jamaat Ansarullah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377985816",
+   "date": "2026-10-02"
+  },
+  {
+   "title": "Exclusive: Taliban Puts Tajik Militants Partially In Charge Of Afghanistan's Northern Border",
+   "url": "https://www.rferl.org/a/taliban-tajik-militants-border/31380071.html",
+   "date": "2021-07-27",
+   "publisher": "Radio Free Europe/Radio Liberty"
+  },
+  {
+   "title": "PANNIER: Tajikistan, Taliban tone down the hostile rhetoric",
+   "url": "https://www.intellinews.com/pannier-tajikistan-taliban-tone-down-the-hostile-rhetoric-360753/",
+   "date": "2025-01-09",
+   "publisher": "bne IntelliNews"
+  },
+  {
+   "title": "Seventeenth report of the Analytical Support and Sanctions Monitoring Team (Taliban sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/928&l=en&t=pdf",
+   "date": "2026-12-03",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Sixteenth report of the Analytical Support and Sanctions Monitoring Team (Taliban sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2025/796&l=en&t=pdf",
+   "date": "2025-12-08",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Afghanistan–Tajikistan border skirmishes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379323724",
+   "date": "2026-10-09"
+  },
+  {
+   "title": "Thirty-fifth report of the Analytical Support and Sanctions Monitoring Team (Islamic State and al-Qaeda sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2025/71&l=en&t=pdf",
+   "date": "2025-02-06",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Tajikistan’s security service reports elimination of four militants on the Afghan border",
+   "url": "https://asiaplustj.info/en/news/tajikistan/security/20260119/tajikistans-security-service-reports-elimination-of-four-militants-on-the-afghan-border",
+   "date": "2026-01-19",
+   "publisher": "Asia-Plus"
+  }
+ ]
+}

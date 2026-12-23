@@ -1,0 +1,185 @@
+{
+ "id": "islamic-state-sahel",
+ "name": "Islamic State – Sahel Province",
+ "short": "ISSP",
+ "on": [
+  [
+   "benin",
+   "Islamic State – Sahel Province"
+  ],
+  [
+   "burkina-faso",
+   "Islamic State – Sahel Province"
+  ],
+  [
+   "mali",
+   "Islamic State – Sahel Province"
+  ],
+  [
+   "niger",
+   "Islamic State – Sahel Province"
+  ],
+  [
+   "nigeria",
+   "Islamic State – Sahel Province"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Jihadists, Islamic State branch in the Sahel",
+ "summary": "ISSP is the Islamic State’s branch in the Sahel, the dry belt south of the Sahara. It holds most of the Ménaka region in Mali and makes most of its attacks in Niger. It is at war with the armies there and with its al-Qaeda rival, JNIM, and is spreading into Nigeria.",
+ "facts": [
+  [
+   "Founded",
+   "May 2015, by fighters who left al-Mourabitoun"
+  ],
+  [
+   "Leader",
+   "Abu al-Bara al-Sahrawi, since 2021"
+  ],
+  [
+   "Strength",
+   "About 2,000 members (2026, UN); 2,000 to 3,000 in an estimate of 2025"
+  ],
+  [
+   "Part of",
+   "The Islamic State, as its Sahel Province"
+  ],
+  [
+   "Allies",
+   "Islamic State – West Africa Province; in Nigeria, reportedly, the Lakurawa"
+  ],
+  [
+   "Money",
+   "A tax on herds, trade and gold mines; stolen cattle; ransoms"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The group came out of al-Mourabitoun, a jihadist group that was formed in 2013. On 13 May 2015 one of its leaders, Adnan Abu Walid al-Sahrawi, swore loyalty to the Islamic State and took some of the fighters with him. The Islamic State recognised them in October 2016. From 2019 to 2022 they were formally part of its West Africa Province; in March 2022 they became a province of their own. The first members were mostly Sahrawis, from Western Sahara. Later many herders of the Fulani people on the border of Mali and Niger joined, because al-Sahrawi promised to protect them against raids and cattle theft by Tuareg groups. A French drone strike killed him in Mali in 2021.",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The group wants rule by a strict form of sharia, or Islamic law, as part of the Islamic State, and it competes with JNIM for land. In the areas that it holds, Islamic courts, often at weekly markets, order beheadings, mutilations and stonings. Its rules keep men and women apart at markets and ban drugs and cigarettes. For years it used mass violence, which drove many people from their homes. Since 2023 it has also tried to win them back: it has preached, returned some stolen animals, rebuilt houses and water points, and offered protection. It still kills people whom it sees as traitors or as helpers of the government.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "Its fighters attack army bases, convoys and villages. Three quarters of the attacks that it claimed in 2026 were in Niger. In 2021 it killed more than 600 people in western Niger, and in June 2022 at least 100 civilians at Seytenga in Burkina Faso. On 29 January 2026 about 40 fighters attacked the airport of Niamey, the capital of Niger; twenty attackers died. On 17 June the group killed at least 51 soldiers at one base in Niger and 34 at another. In its areas traders, herders and gold miners pay it for passage or protection. It has also stolen many cattle, and in late 2024 it decided to kidnap foreigners for ransom.",
+   "refs": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The group fights the armies of Mali, Niger and Burkina Faso, the Africa Corps, a Russian force that helps Mali, and Tuareg militias. It is on the UN sanctions list. Its main rival is JNIM, al-Qaeda’s branch. At first the two mostly left each other alone, but they have fought for land, roads and people since 2019. The conflict monitor ACLED has counted about 320 battles between them, with some 2,200 deaths. Its closest partner is ISWAP, the Islamic State’s branch around Lake Chad. The UN says that ISWAP had a key role in preparing the attack on Niamey airport. In north-western Nigeria the group relies on the Lakurawa, armed men who are reported to have sworn loyalty to it.",
+   "refs": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "The group is much smaller than JNIM but is gaining ground. In December 2026 it held most of the Ménaka region in north-eastern Mali, though not the town of Ménaka. From there it has spread through Niger into the Nigerian states of Sokoto, Kebbi and Zamfara. Since September 2026 it has fought JNIM harder than ever. It says that it killed more than 200 JNIM fighters that month and more than 400 in October. Nobody independent has confirmed this. JNIM called the first number too high but admitted that it had lost. On 29 November the group won again, in fighting around Timbuktu in Mali and Sebba in Burkina Faso. Abu al-Bara al-Sahrawi has led it since 2021.",
+   "refs": [
+    1,
+    4,
+    6,
+    7,
+    10
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "islamic-state",
+   "how": "The organisation that it belongs to"
+  },
+  {
+   "group": "jnim",
+   "how": "Main rival; the two have been at war since 2019"
+  },
+  {
+   "group": "islamic-state-west-africa",
+   "how": "Partner branch; formally one province from 2019 to 2022"
+  },
+  {
+   "group": "lakurawa",
+   "how": "Reportedly sworn to it; helps it in north-western Nigeria"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Islamic State – Sahel Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383781371",
+   "date": "2026-11-04"
+  },
+  {
+   "title": "Newly restructured, the Islamic State in the Sahel aims for regional expansion",
+   "url": "https://acleddata.com/report/newly-restructured-islamic-state-sahel-aims-regional-expansion",
+   "date": null,
+   "publisher": "ACLED"
+  },
+  {
+   "title": "IS Sahel: Consolidating territory and reviving economies",
+   "url": "https://riskbulletins.globalinitiative.net/wea-obs-011/01-is-sahel-consolidating-territory-reviving-economies.html",
+   "date": "2024-10",
+   "publisher": "Global Initiative Against Transnational Organized Crime"
+  },
+  {
+   "title": "Thirty-eighth report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "The business of war: Illicit markets and their intersection with conflict in the central Sahel",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/11/The-business-of-war-Illicit-markets-and-their-intersection-with-conflict-in-the-central-Sahel-GI-TOC-November-2026.pdf",
+   "date": "2026-11",
+   "publisher": "Global Initiative Against Transnational Organized Crime"
+  },
+  {
+   "title": "JNIM–ISSP war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383062481",
+   "date": "2026-10-31"
+  },
+  {
+   "title": "Al-Qaeda and IS rivalry sparks fierce fighting across Sahel",
+   "url": "https://www.africanews.com/2026/10/16/rival-jnim-and-islamic-state-jihadists-clash-in-intensifying-sahel-turf-war/",
+   "date": "2026-10-16",
+   "publisher": "Africanews / AFP"
+  },
+  {
+   "title": "Could this be the deadliest battle yet between ISSP and JNIM?",
+   "url": "https://acleddata.com/expert-comment/could-be-deadliest-battle-yet-between-issp-and-jnim",
+   "date": "2026",
+   "publisher": "ACLED"
+  },
+  {
+   "title": "Thirty-sixth report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2025/482)",
+   "url": "https://www.ecoi.net/en/file/local/2128943/n2519921.pdf",
+   "date": "2025-07-24",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Mali: Merchants targeted in an attack near Ménaka",
+   "url": "https://afreeque.com/en/news/jihadists-kill-3-to-6-civilians-near-menaka",
+   "date": "2026-12-15",
+   "publisher": "AFREEQUE, after RFI"
+  }
+ ]
+}

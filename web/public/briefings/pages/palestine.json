@@ -24,37 +24,42 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Abbas was elected in 2005 for four years and has stayed in office since 2009. The last parliamentary election, in 2006, was won by Hamas, and the Palestinian Legislative Council has not functioned since 2007, when Hamas took Gaza from Fatah. Abbas postponed the election planned for 28 November 2026 and set both parliamentary and presidential votes for 11 September 2027. In July 2026 Hamas announced the resignation of its civilian administration in Gaza under the Gaza peace plan. On 13 December Israeli Foreign Minister Yair Lapid ruled out Palestinian statehood for the coming years.",
+   "text": "Abbas was elected in 2005 for four years and has stayed in office since 2009. The last parliamentary election, in 2006, was won by Hamas, and the Palestinian Legislative Council has not functioned since 2007, when Hamas took Gaza from Fatah. Abbas postponed the election planned for 28 November 2026 and set both parliamentary and presidential votes for 11 September 2027. The PLO said that Israel did not let voting material into Gaza; Israel denied that it was the obstacle. In July 2026 Hamas announced the resignation of its civilian administration in Gaza under the Gaza peace plan. On 13 December Israeli Foreign Minister Yair Lapid ruled out Palestinian statehood for the coming years.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Security",
-   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation in central Gaza, west of the Yellow Line that divides the territory, which Hamas called a breach. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
+   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation in central Gaza, west of the Yellow Line that divides the territory, which Hamas called a breach. Israel’s new prime minister, Gadi Eisenkot, said in December that the army will stay in Gaza for a very long time. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
    "refs": [
-    1
+    1,
+    9
    ]
   },
   {
    "title": "Society",
-   "text": "In Gaza, storms in November and December flooded tens of thousands of tents, and authorities declared over 1,000 displacement sites disaster areas. At least four infants have died of cold since November. In October the World Food Programme said it would stop monthly aid to 500,000 people in Gaza for lack of money. A German aid body signed an agreement with the National Committee for the Administration of Gaza to support rebuilding.",
+   "text": "In Gaza, storms in November and December flooded tens of thousands of tents, and authorities declared over 1,000 displacement sites disaster areas. The UN says that nearly 1.4 million people live in tents and makeshift shelters. At least four infants have died of cold since November. In October the World Food Programme said it would stop monthly aid to 500,000 people in Gaza for lack of money. A German aid body signed an agreement with the National Committee for the Administration of Gaza to support rebuilding.",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy shrank by 22.9% in 2024 and grew by 4.3% in 2025. Inflation was 9.8% in 2025. The economy depends on foreign aid, on money sent home by workers abroad, and on Israeli controls over goods entering Gaza. About 100,000 Palestinians work for Israeli firms. Palestine has no oil or gas and buys most of its electricity from Israel.",
+   "text": "The economy shrank by 22.9% in 2024 and grew by 4.3% in 2025. Inflation was 9.8% in 2025. The economy depends on foreign aid, on money sent home by workers abroad, and on Israeli controls over goods entering Gaza. After October 2023 Israel withdrew the permits of 140,000 Palestinian workers; about 53,000 worked in Israel or its settlements in the second quarter of 2026, when 27.9% of the West Bank’s workers had no job. Palestine has no oil or gas and buys most of its electricity from Israel.",
    "refs": [
-    7,
-    8,
-    9
+    11,
+    12,
+    13,
+    14
    ]
   }
  ],
@@ -104,7 +109,7 @@
    1,
    3,
    6,
-   31
+   44
   ]
  },
  "parties": [
@@ -119,9 +124,9 @@
     "Hold new presidential and parliamentary elections (Abbas set them for 11 September 2027)"
    ],
    "refs": [
-    7,
-    32,
-    33
+    11,
+    45,
+    46
    ]
   },
   {
@@ -136,7 +141,7 @@
    "refs": [
     1,
     6,
-    18
+    24
    ]
   },
   {
@@ -149,7 +154,7 @@
     "A one-state solution; it does not recognise Israel"
    ],
    "refs": [
-    34
+    47
    ]
   },
   {
@@ -164,7 +169,7 @@
     "Peaceful struggle against the occupation"
    ],
    "refs": [
-    35
+    48
    ]
   },
   {
@@ -177,21 +182,22 @@
     "A \"people's democratic Palestine\" where Arabs and Jews live without discrimination"
    ],
    "refs": [
-    36
+    49
    ]
   }
  ],
  "armed": {
-  "text": "The Gaza war that began in 2023 has killed more than 74,000 Palestinians. A ceasefire began in October 2025, but on 18 November 2026 Israeli forces began a ground operation in central Gaza, which Hamas called a breach of it. Hamas announced in July 2026 that its civilian administration would resign, and US President Donald Trump said that a deal to disarm it had been reached. Israeli-backed militias oppose Hamas in Gaza. In the West Bank, Israeli raids on camps such as Jenin and Tulkarm go on, and local militias fight the Palestinian Authority, which calls them bandits. The Uppsala Conflict Data Program counted 14,505 deaths in 2025 and 1,157 in the first three quarters of 2026.",
+  "text": "The Gaza war that began in 2023 has killed more than 74,000 Palestinians. A ceasefire began in October 2025, but on 18 and 19 November 2026 Israeli forces carried out a ground operation in central Gaza, which Hamas called a breach of it. Hamas announced in July 2026 that its civilian administration would resign, and US President Donald Trump said that a deal to disarm it had been reached. Israeli-backed militias oppose Hamas in Gaza. In the West Bank, Israeli raids on camps such as Jenin and Tulkarm go on, and local militias fight the Palestinian Authority, which calls them bandits. The Uppsala Conflict Data Program counted 14,505 deaths in 2025 and 1,157 in the first three quarters of 2026.",
   "refs": [
    1,
    6,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
   ],
   "groups": [
    {
@@ -200,18 +206,21 @@
     "stance": "truce",
     "kind": "Sunni Islamist movement with an armed wing",
     "area": "Parts of the Gaza Strip; affiliated groups in the West Bank",
-    "strength": "20,000 to 40,000 fighters in the al-Qassam Brigades (estimate)",
+    "strength": "About 25,000 fighters (July 2026, Israeli assessment)",
     "aims": [
      "A state on the 1967 borders and a long-term truce with Israel (2017 charter); some scholars say it still seeks one state in all of Palestine",
      "Heavy weapons in Gaza to pass to a Palestinian administration after an Israeli withdrawal, under the draft agreement announced by Trump (Hamas leader Ghazi Hamad, 2026)"
     ],
-    "now": "Has governed Gaza since 2007 and attacked Israel on 7 October 2023. It said in July 2026 that its civilian administration would resign, and a disarmament deal was announced. In December 2026 the New York Times found that it had reasserted control where Israel does not hold ground.",
+    "now": "Has governed Gaza since 2007 and attacked Israel on 7 October 2023. In July 2026 it said that its civilian administration would resign, and agreed to a road map to disarm. In December the New York Times found that it had reasserted control, and Israel killed its armed wing's leader.",
     "refs": [
      1,
      6,
-     16,
-     17,
-     18
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
     ]
    },
    {
@@ -226,10 +235,10 @@
     ],
     "now": "It fights the Palestinian Authority in the West Bank; the largest clashes came in December 2024, when the Authority ran a large operation in Jenin. Israel established full military control over the Jenin, Nur Shams and Tulkarm camps. In Gaza it belongs to the Joint Operations Room of armed factions.",
     "refs": [
-     10,
-     11,
-     17,
-     19
+     15,
+     16,
+     23,
+     28
     ]
    },
    {
@@ -242,25 +251,30 @@
     "aims": [
      "Fight Hamas: its founder said in July 2025 that the group would keep fighting Hamas even if a ceasefire were reached"
     ],
-    "now": "Founded in 2023 as the Abu Shabab militia. Its leader Yasser Abu Shabab died on 4 December 2025 and Ghassan Duhine proclaimed himself the new leader. Israeli support became known in June 2025. Hamas calls it a tool of the Israeli occupation; critics call it a gang.",
+    "now": "Founded in 2023 as the Abu Shabab militia. Its leader Yasser Abu Shabab was shot dead in a dispute in December 2025, and Ghassan Duhine became leader. Reuters reports that Israel gives such militias money and equipment. Hamas calls it a tool of Israel; critics call it a gang.",
     "refs": [
-     13,
-     20,
-     21,
-     22
+     18,
+     29,
+     30,
+     31,
+     32,
+     33
     ]
    },
    {
     "name": "Counter-Terrorism Strike Force",
     "short": "CTSF",
     "stance": "other",
-    "kind": "Anti-Hamas militia, reportedly backed by Israel",
+    "kind": "Anti-Hamas militia, backed by Israel",
     "area": "Khan Yunis",
     "strength": "Estimates of 40 and of 100 fighters",
     "aims": [],
-    "now": "Led by Hosam al-Astal and based in Qizan an-Najjar. It appeared during the Gaza war, and is reportedly supported by Israel.",
+    "now": "Appeared in 2025 near Khan Yunis under Hosam al-Astal, a former officer of the Palestinian Authority. Reuters reports that Israel gives such militias money and equipment; al-Astal denied army support in 2025.",
     "refs": [
-     23
+     33,
+     34,
+     35,
+     36
     ]
    },
    {
@@ -275,8 +289,8 @@
     ],
     "now": "Fight Hamas and carry out attacks on civilians and on Israel. Their insurgency has run at a low level since 2001, with direct clashes with Islamic State-linked forces from 2015.",
     "refs": [
-     24,
-     25
+     37,
+     38
     ]
    }
   ]
@@ -288,28 +302,28 @@
     "title": "Population",
     "text": "The UN expects the population of 5.7 million to reach 8.5 million in 2050 and 11.5 million in 2100. Fertility is 3.1 children per woman, high for the region, and is expected to fall to 2.3 by 2050 and 1.8 by 2100. The median age is 20 now and rises to 28 in 2050, and the share of people aged 15 to 64 grows from 59% to 65%. That means a large cohort of young people who will look for work and housing in a territory of 6,020 square kilometres with no free movement, and schools and jobs will have to grow with them. The projection ignores the war: more than 74,000 Palestinians have been killed in Gaza since 2023. Of 15.2 million Palestinians in the world, 7.8 million live outside historic Palestine.",
     "refs": [
-     7,
-     12,
-     26,
-     27
+     11,
+     17,
+     39,
+     40
     ]
    },
    {
     "title": "AI and work",
     "text": "Basic services are weak, and this limits AI. The territory produces only 4% of its own electricity (2023) and buys most of the rest from the Israel Electric Corporation. The World Bank describes the West Bank economy as held back by Israeli rules on access and movement and Gaza's as nearly closed. Unemployment at the end of 2022 was 13.1% in the West Bank and 45.3% in Gaza. About 100,000 Palestinians work for Israeli firms, where the World Bank says wages are more than twice the West Bank average, and it warns that tighter limits on the movement of workers would hurt the Palestinian economy.",
     "refs": [
-     7,
-     8,
-     28,
-     29
+     11,
+     12,
+     41,
+     42
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Palestine contributes little to global emissions but is one of the countries most exposed to climate change, because it has few water and financial resources and no sovereignty. It has no oil or gas, and the only domestic source, the Gaza Marine gas field, is undeveloped. Electricity generation grew from 0.5% to 4% of consumption between 2000 and 2023, while consumption rose from 6 to 24 TWh. Solar is the main way out: Palestine is said to have the highest density of rooftop solar systems in the world, and over half of households use solar water heaters. The renewable plans depend on infrastructure and on an Oslo-era legal framework that limits investment.",
     "refs": [
-     7,
-     30
+     11,
+     43
     ]
    },
    {
@@ -318,9 +332,9 @@
     "refs": [
      1,
      6,
-     14,
-     16,
-     20
+     19,
+     22,
+     29
     ]
    }
   ]
@@ -357,6 +371,30 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Abbas issues a decree postponing Palestinian elections to September 2027",
+   "url": "https://www.alquds.com/en/posts/261530-abbas-issues-a-decree-postponing-palestinian-elections-to-september-2027",
+   "date": "2026-10-11",
+   "publisher": "Al-Quds"
+  },
+  {
+   "title": "Mahmoud Abbas postpones Palestinian legislative elections another year",
+   "url": "https://www.ksat.com/news/world/2026/10/10/mahmoud-abbas-postpones-palestinian-legislative-elections-another-year/",
+   "date": "2026-10-10",
+   "publisher": "AP (KSAT)"
+  },
+  {
+   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "url": "https://al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+   "date": "2026-12",
+   "publisher": "AFP (Al-Monitor)"
+  },
+  {
+   "title": "Humanitarian Situation Report, 17 December 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+   "date": "2026-12-18",
+   "publisher": "UN OCHA"
+  },
+  {
    "title": "Palestine",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392012922",
    "date": "2026-12-17"
@@ -370,6 +408,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "West Bank employment rebounds after Oct. 7 drop, but wages, protection remain weak, PCBS data shows",
+   "url": "https://jpost.com/israel-news/article-905292",
+   "date": "2026-08-12",
+   "publisher": "The Jerusalem Post"
   },
   {
    "title": "Israeli incursions in the West Bank during the Gaza war",
@@ -402,6 +446,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Israel army says completed central Gaza ground operation",
+   "url": "https://www.arabnews.com/middle-east/israel-army-says-completed-central-gaza-ground-operation-3012886",
+   "date": "2026-11-19",
+   "publisher": "AFP, in Arab News"
+  },
+  {
    "title": "Fatah–Hamas conflict",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387879211",
    "date": "2026-11-25"
@@ -416,6 +466,24 @@
    "url": "https://en.wikipedia.org/wiki/Hamas",
    "date": "2026-12-21",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Israeli security assessment: Hamas retains most of its military strength despite war",
+   "url": "https://www.middleeastmonitor.com/20260716-israeli-security-assessment-hamas-retains-most-of-its-military-strength-despite-war/",
+   "date": "2026-07-16",
+   "publisher": "Middle East Monitor"
+  },
+  {
+   "title": "Israel kills fifth Hamas commander, highlighting Gaza's 'ceasefire trap'",
+   "url": "https://www.yahoo.com/news/world/articles/israel-kills-fifth-hamas-chief-130538166.html",
+   "date": "2026-12-06",
+   "publisher": "Al Jazeera, on Yahoo News"
+  },
+  {
+   "title": "Hamas agrees to a roadmap to disarm, faces challenges in deal",
+   "url": "https://dailypioneer.com/news/slug-lite/hamas-agrees-to-a-roadmap-to-disarm-faces-challenges-in-deal?year=2026",
+   "date": "2026-08-01",
+   "publisher": "Associated Press, in The Pioneer"
   },
   {
    "title": "Palestinian Islamic Jihad",
@@ -440,9 +508,33 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "Israeli-backed Palestinian militia leader killed while trying to resolve family dispute",
+   "url": "https://www.naharnet.com/stories/en/316938-israeli-backed-palestinian-militia-leader-killed-while-trying-to-resolve-family-dispute",
+   "date": "2025-12-05",
+   "publisher": "Associated Press, on Naharnet"
+  },
+  {
+   "title": "Gaza's new gunmen: Inside the Palestinian militias working for Israel",
+   "url": "https://www.tbsnews.net/worldbiz/middle-east/gazas-new-gunmen-inside-palestinian-militias-working-israel-1636941",
+   "date": "2026-12-19",
+   "publisher": "Reuters, in The Business Standard"
+  },
+  {
    "title": "Counter-Terrorism Strike Force",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390714304",
    "date": "2026-12-10"
+  },
+  {
+   "title": "Head of Anti-Hamas Gaza Militia to TML: We Are Working for a New Gaza",
+   "url": "https://themedialine.org/top-stories/head-of-anti-hamas-gaza-militia-to-tml-we-are-working-for-a-new-gaza/",
+   "date": "2025-10-19",
+   "publisher": "The Media Line"
+  },
+  {
+   "title": "Armed militia members are serving as Israeli agents in Gaza: Investigation",
+   "url": "https://www.aljazeera.com/news/2026/2/6/armed-militia-members-are-serving-as-israeli-agents-in-gaza-investigation",
+   "date": "2026-02-06",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "Salafi jihadist insurgency in the Gaza Strip",

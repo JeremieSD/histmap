@@ -1,0 +1,157 @@
+{
+ "id": "counter-terrorism-strike-force",
+ "name": "Counter-Terrorism Strike Force",
+ "short": "CTSF",
+ "on": [
+  [
+   "israel",
+   "Counter-Terrorism Strike Force"
+  ],
+  [
+   "palestine",
+   "Counter-Terrorism Strike Force"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Small anti-Hamas militia in Gaza, reportedly backed by Israel",
+ "summary": "A small Palestinian militia near Khan Yunis, in the south of the Gaza Strip. It fights Hamas from an area that the Israeli army controls. Reuters reported in December 2026 that Israel pays and equips it and four similar groups. Its leader, Hosam al-Astal, denied in 2025 that the Israeli army supported it.",
+ "facts": [
+  [
+   "Founded",
+   "21 August 2025, near Khan Yunis"
+  ],
+  [
+   "Leader",
+   "Hosam al-Astal, a former officer of the Palestinian Authority"
+  ],
+  [
+   "Strength",
+   "Estimates of 40 and of 100 men; all five militias about 1,000 (2026, Reuters)"
+  ],
+  [
+   "Allies",
+   "Israel; it is in contact with the Popular Forces"
+  ],
+  [
+   "Money",
+   "Israel, according to Reuters; al-Astal denied army support in 2025"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "Hosam al-Astal, a Bedouin, worked in Israel and later served in the security forces of the Palestinian Authority, which governed Gaza before Hamas. Both the Authority and Hamas accused him of work for Israel in the 1990s; Hamas later jailed him and sentenced him to death. During the war in Gaza public order broke down. Al-Astal first joined the Popular Forces, another militia against Hamas, the Israeli site Ynet reported. On 21 August 2025 he founded his own group in Qizan an-Najjar, a village south of Khan Yunis that the war had emptied. The Israeli army reportedly handed it over to him, and he invited displaced people to live there. Most of the leaders come from his extended family and are close to Fatah, the rival party of Hamas.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The group says that it fights the \"repression and terrorism practiced by Hamas\". Al-Astal speaks of a \"new Gaza\" that belongs to its people. He said in October 2025 that the aim was not political power but survival and stability, yet the group often presents itself as a possible alternative to the rule of Hamas. It supports the US peace plan for Gaza. Al-Astal calls his village a \"humanitarian zone\". He said in September 2025 that some 30 families lived there; the group also has a police unit of women. In December 2026 he told Reuters that the families live in safety, without gunfire or air strikes. Residents told Reuters that few people move to the zones of the militias, apart from relatives of the fighters.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "The group sends fighters from its village into areas where Hamas rules. Its first battle with Hamas was on 3 October 2025, when it helped a clan against a raid, al-Astal says. In January 2026 he said that his group had killed Mahmoud al-Astal, a senior Hamas police officer and a relative of his. The interior ministry of Hamas blamed \"collaborators with the occupation\"; an Israeli military official said that the army knew of no operation there. Reuters reported in December 2026 that Israel gives the five militias hundreds of thousands of dollars a month, equipment and air support from drones. In 2025 al-Astal had called claims of Israeli army support \"completely false\". Legal scholars told Reuters that ill treatment and unlawful killings by the militias were probably war crimes.",
+   "refs": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "Al-Astal has called the relationship with Israel \"the only way to survive\" for his group. He said in November 2025 that it coordinated with Israel to bring in supplies. It is smaller than the Popular Forces but closer to Israel. The two are reportedly in contact, but independent of each other. Hamas, which it fights, treats such groups as collaborators with Israel. Many Palestinians see the militias as traitors, tribal leaders told Reuters; their commanders reject this. Al-Astal has also shown interest in work with the US and with the Palestinian Authority. The Authority says that it has no relationship with the militias. But four of the five commanders once served in its security forces, and they declare loyalty to its president, Mahmoud Abbas, Reuters found.",
+   "refs": [
+    1,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "Since the ceasefire of October 2025 the village of the group has been close to the new Israeli front line, al-Astal says. He said that month that his fighters would give up their weapons if Hamas did so and asked them to. In July 2026 Hamas accepted a roadmap for Gaza of the Board of Peace, a body led by the US. The plan says that the militias must give up their weapons too, and that their members may not join the new police. In December 2026 al-Astal told Reuters that the experience of the militias against Hamas makes them indispensable. Israel has not fully committed itself to the plan, and its new prime minister, Gadi Eisenkot, has not said what he wants for the militias.",
+   "refs": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "hamas",
+   "how": "Enemy in Gaza"
+  },
+  {
+   "group": "popular-forces",
+   "how": "In contact with it; its leader reportedly came from there"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Counter-Terrorism Strike Force",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390714304",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Armed militia members are serving as Israeli agents in Gaza: Investigation",
+   "url": "https://www.aljazeera.com/news/2026/2/6/armed-militia-members-are-serving-as-israeli-agents-in-gaza-investigation",
+   "date": "2026-02-06",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Head of Anti-Hamas Gaza Militia to TML: We Are Working for a New Gaza",
+   "url": "https://themedialine.org/top-stories/head-of-anti-hamas-gaza-militia-to-tml-we-are-working-for-a-new-gaza/",
+   "date": "2025-10-19",
+   "publisher": "The Media Line"
+  },
+  {
+   "title": "Gaza's new gunmen: Inside the Palestinian militias working for Israel",
+   "url": "https://www.tbsnews.net/worldbiz/middle-east/gazas-new-gunmen-inside-palestinian-militias-working-israel-1636941",
+   "date": "2026-12-19",
+   "publisher": "Reuters, in The Business Standard"
+  },
+  {
+   "title": "Israeli-backed group kills a senior Hamas police officer in Gaza, threatens more attacks",
+   "url": "https://www.arabnews.com/node/2629055/amp",
+   "date": "2026-01-12",
+   "publisher": "Reuters, in Arab News"
+  },
+  {
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "url": "https://aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
+   "date": "2026-12-19",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Gaza Roadmap",
+   "url": "https://boardofpeace.org/gaza-roadmap",
+   "date": "2026-07-30",
+   "publisher": "Board of Peace"
+  },
+  {
+   "title": "Hamas agrees to a roadmap to disarm, faces challenges in deal",
+   "url": "https://dailypioneer.com/news/slug-lite/hamas-agrees-to-a-roadmap-to-disarm-faces-challenges-in-deal?year=2026",
+   "date": "2026-08-01",
+   "publisher": "Associated Press, in The Pioneer"
+  },
+  {
+   "title": "Liberman to Board of Peace: Hamas must disarm in three months",
+   "url": "https://www.jns.org/news/israel-news/liberman-to-board-of-peace-hamas-must-disarm-in-3-months",
+   "date": "2026-12-21",
+   "publisher": "JNS"
+  }
+ ]
+}

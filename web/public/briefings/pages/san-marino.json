@@ -24,20 +24,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Two Captains Regent act as heads of state, and the Grand and General Council elects them every six months from opposing parties. Giovagnoli and Casali took office on 1 October 2026. There is no formal prime minister. The Secretary for Foreign and Political Affairs, Luca Beccari, is in many ways equal to one. A coalition of the Christian Democrats, Libera and the Socialist Party, the Party of Socialists and Democrats, and Reformist Alliance holds 44 of the 60 seats in the council. The opposition holds 16.",
+   "text": "Two Captains Regent act as heads of state, and the Grand and General Council elects them every six months from opposing parties. Giovagnoli and Casali took office on 1 October 2026. There is no formal prime minister. The Secretary for Foreign and Political Affairs, Luca Beccari, is in many ways equal to one. A coalition of the Christian Democrats, Libera and the Socialist Party, the Party of Socialists and Democrats, and Reformist Alliance holds 44 of the 60 seats in the council. The opposition holds 16. In July 2026 the council started a commission of inquiry into the attempted takeover of Banca di San Marino.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "San Marino is a developed economy that uses the euro by agreement with the EU, though it is not a member. Banking, tourism and manufacturing, such as ceramics, are the main sectors, and manufacturing and finance together make up more than half of output. It imports staple goods mainly from Italy. Inflation was 2.3% in 2025.",
+   "text": "San Marino is a developed economy that uses the euro by agreement with the EU, though it is not a member. Banking, tourism and manufacturing, such as ceramics, are the main sectors, and manufacturing and finance together make up more than half of output. It imports staple goods mainly from Italy. The economy grew by 1.5% in 2025, and the International Monetary Fund expects 1.3% in 2026. Inflation was 2.01% in April 2026, says the statistics office.",
    "refs": [
     1,
-    4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -46,8 +50,8 @@
    "refs": [
     1,
     2,
-    6,
-    7
+    10,
+    11
    ]
   }
  ],
@@ -56,7 +60,7 @@
    "likelihood": "possible",
    "text": "The association agreement with the EU starts to apply provisionally in 2027, according to the rating agency DBRS. San Marino must then adapt its rules to the single market.",
    "refs": [
-    7
+    11
    ]
   },
   {
@@ -71,7 +75,7 @@
    "text": "The next general election is due in June 2029, five years after the vote of 9 June 2024.",
    "refs": [
     3,
-    9
+    13
    ]
   }
  ],
@@ -88,7 +92,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    9
+    13
    ]
   }
  ],
@@ -105,8 +109,8 @@
   "text": "Libera San Marino and the Socialist Party ran on a shared list in 2024 and sit together with 10 seats. The Christian Democrats and the Reformist Alliance ran together as Democracy and Freedom. The Socialists and Democrats ran on a joint ticket with Libera and the Socialist Party.",
   "refs": [
    3,
-   14,
-   15
+   18,
+   19
   ]
  },
  "parties": [
@@ -123,8 +127,8 @@
    ],
    "refs": [
     3,
-    16,
-    17
+    20,
+    21
    ]
   },
   {
@@ -140,9 +144,9 @@
    ],
    "refs": [
     3,
-    15,
-    18,
-    19
+    19,
+    22,
+    23
    ]
   },
   {
@@ -157,8 +161,8 @@
    ],
    "refs": [
     3,
-    6,
-    20
+    10,
+    24
    ]
   },
   {
@@ -167,10 +171,15 @@
    "role": "government",
    "position": null,
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Move public money from running costs back to investment, growth and innovation",
+    "Modernise the mobile network with private investment, while the infrastructure stays in public ownership",
+    "Use the association agreement with the European Union to modernise the country"
+   ],
    "refs": [
     3,
-    14
+    18,
+    25
    ]
   },
   {
@@ -186,8 +195,8 @@
    ],
    "refs": [
     3,
-    21,
-    22
+    26,
+    27
    ]
   },
   {
@@ -203,8 +212,8 @@
    ],
    "refs": [
     3,
-    23,
-    24
+    28,
+    29
    ]
   },
   {
@@ -218,14 +227,14 @@
    ],
    "refs": [
     3,
-    25
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in San Marino.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -237,15 +246,15 @@
     "text": "San Marino has 1.2 children per woman, far below the 2.1 that keeps a population stable. Yet the UN expects the population to stay roughly steady: about 33,600 now and 33,700 in 2050, with a peak of 34,000 in 2043, then a fall to 31,200 by 2100. The median age is 49 and rises to 51. The share of people over 65 grows from 24% to 37% by 2050, while the working-age share drops from 65% to 52%. That leaves far fewer people of working age for each pensioner. In 2023 28,226 of 33,896 residents held Sammarinese citizenship, 4,881 were Italian citizens and 789 had other citizenships. Another 13,000 Sammarinese live abroad.",
     "refs": [
      1,
-     10
+     14
     ]
    },
    {
     "title": "AI and work",
     "text": "San Marino lives on finance, tourism and manufacturing. In high-income countries the ILO says that 34% of workers are in jobs that AI can change, and office work, such as in banks, is the most exposed; changed tasks are more likely than lost jobs. In technology, San Marino's telecom company offers data centre services and runs the .sm domain.",
     "refs": [
-     11,
-     12
+     15,
+     16
     ]
    },
    {
@@ -253,7 +262,7 @@
     "text": "San Marino lies inland in the hills of central Italy, with warm to hot summers, cool winters and no dry month. Snow is common and heavy almost every winter above 400 metres. The country has no mineral resources, and most of its land is farmed or covered by woods, so land and weather are what its farms and tourism depend on.",
     "refs": [
      1,
-     13
+     17
     ]
    }
   ]
@@ -275,6 +284,12 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Consiglio Grande e Generale – sessione luglio 2026, 20 luglio 2026",
+   "url": "https://www.consigliograndeegenerale.sm/on-line/documento17159707.html",
+   "date": "2026-07-20",
+   "publisher": "Consiglio Grande e Generale"
+  },
+  {
    "title": "Economy of San Marino",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392019921",
    "date": "2026-12-17"
@@ -283,6 +298,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Indice dei prezzi al consumo – Aprile 2026",
+   "url": "https://www.statistica.sm/pub2/dam/jcr:66b46ef7-9bbd-46ae-b23a-00f36120fb15/comunicato_prezzi_graf_Aprile2026.pdf",
+   "date": "2026-08-20",
+   "publisher": "Ufficio Nazionale di Statistica"
+  },
+  {
+   "title": "Bilancio in breve 2026",
+   "url": "https://finanze.sm/pub2/FinanzeSM/dam/jcr:d145d090-53e3-43d5-93d7-8d0d0a1cb6a0/BILANCIO%20IN%20BREVE%202026.pdf",
+   "date": "2026-07",
+   "publisher": "Segreteria di Stato per le Finanze e il Bilancio"
+  },
+  {
+   "title": "Fondo monetario, parere positivo. Ma nel 2026 la crescita rallenta",
+   "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/fondo-monetario-parere-positivo-ma-96aa65c7",
+   "date": "2026-06-06",
+   "publisher": "Il Resto del Carlino"
   },
   {
    "title": "Dalla ratifica dell'Accordo UE a un nuovo progetto di Paese",
@@ -363,6 +396,12 @@
    "title": "Party of Socialists and Democrats",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392522822",
    "date": "2026-12-20"
+  },
+  {
+   "title": "Investimenti e innovazione: torna al centro la politica del fare (comunicato stampa)",
+   "url": "https://giornalesm.com/wp-content/uploads/2025/08/2025_08_06_Comunicato-Stampa-Alleanza-Riformista.pdf",
+   "date": "2025-08-06",
+   "publisher": "Alleanza Riformista, by GiornaleSM"
   },
   {
    "title": "Future Republic",

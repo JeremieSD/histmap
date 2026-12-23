@@ -1,51 +1,86 @@
 [
- {
-  "title": "Renegociação de contratos de megaprojetos no programa do Governo moçambicano até 2029",
-  "publisher": "RTP (Lusa)",
-  "url": "https://www.rtp.pt/noticias/economia/renegociacao-de-contratos-de-megaprojetos-no-programa-do-governo-mocambicano-ate-2029_n1645673",
-  "date": "2025-04-04",
-  "text": "The five-year government programme 2025-2029 of President Daniel Chapo (FRELIMO) lists as an aim of its macroeconomic stability programme to renegotiate the concession and exploitation contracts for natural resources, i.e. the mineral megaprojects. It also lists fairer use of resource revenues (minerals and hydrocarbons) and better tax collection and less tax evasion. Chapo said the aim is to defend the national interest in these talks, and that talks with Kenmare were under way."
- },
- {
-  "title": "Governo moçambicano prevê crescimento anual de 4,6% e dívida nos 61% do PIB em 2029",
-  "publisher": "RTP (Lusa)",
-  "url": "https://www.rtp.pt/noticias/economia/governo-mocambicano-preve-crescimento-anual-de-46-e-divida-nos-61-do-pib-em-2029_n1643218",
-  "date": "2025-03-25",
-  "text": "The government programme 2025-2029 of the FRELIMO government sets targets for 2029: average economic growth of 4.6% a year (including LNG projects), public debt down from about 74-75% of GDP in 2024 to about 61%, state revenue up from 24.6% to 25.4% of GDP, state spending down from 35.40% to 32.88% of GDP, and the trade deficit down from 34.46% to 13.19%."
- },
- {
-  "title": "Renamo promete revitalização do setor industrial do Estado",
-  "publisher": "Observador (Lusa)",
-  "url": "https://observador.pt/2024/08/24/renamo-promete-revitalizacao-do-setor-industrial-do-estado/",
-  "date": "2024-08-24",
-  "text": "At the start of its 2024 election campaign in Quelimane, Renamo promised to revive the state industrial sector, to seek foreign investment that creates jobs, and to build polytechnic institutes so that young people who finish grade 12 learn a trade. Its candidate for governor of Zambezia, Manuel de Araujo, said education must be recovered."
- },
- {
-  "title": "PODEMOS defende reformas políticas profundas para acabar com conflitos pós-eleitorais",
-  "publisher": "AIM (Agência de Informação de Moçambique)",
-  "url": "https://aimnews.org/?p=55910",
-  "date": "2026-09-08",
-  "text": "PODEMOS leader Albino Forquilha said that decentralisation, state reform, citizen participation, electoral justice and constitutional and electoral reform must be discussed in depth in the Inclusive National Dialogue. He wants public administration separated from the parties: public posts, such as school head or police station commander, should go by competence and not by party membership."
- },
- {
-  "title": "Moçambique. Oposição parlamentar pede chumbo ao OE2026 sem plano para travar violência",
-  "publisher": "RTP (Lusa)",
-  "url": "https://www.rtp.pt/noticias/economia/mocambique-oposicao-parlamentar-pede-chumbo-ao-oe2026-sem-plano-para-travar-violencia_n1702426",
-  "date": "2025-12-04",
-  "text": "In the debate on the 2026 state budget, PODEMOS deputy Jafete Caetano (leader of the opposition) asked parliament to reject it because it has no concrete targets or clear strategy to end attacks in Cabo Delgado and Nampula and restore security, nothing against organised crime, and no audits of the tax authority to stop corruption. Renamo also asked for rejection, citing no plan against drug trafficking and kidnappings and weak investment in health and education."
- },
- {
-  "title": "Oposição moçambicana rejeita debate do pacote fiscal e abandona parlamento",
-  "publisher": "RTP (Lusa)",
-  "url": "https://www.rtp.pt/noticias/economia/oposicao-mocambicana-rejeita-debate-do-pacote-fiscal-e-abandona-parlamento_n1703789",
-  "date": "2025-12-12",
-  "text": "In December 2025 Renamo asked to postpone debate on the government fiscal package, saying parliament had no time to study it in one week and that \"it is time to think about taxing millionaire fortunes\" rather than charging taxes to ordinary citizens who live off importing goods. PODEMOS walked out, saying the package hurts growth and betrays the national inclusive dialogue."
- },
+  {
+    "title": "Renegociação de contratos de megaprojetos no programa do Governo moçambicano até 2029",
+    "publisher": "RTP (Lusa)",
+    "url": "https://www.rtp.pt/noticias/economia/renegociacao-de-contratos-de-megaprojetos-no-programa-do-governo-mocambicano-ate-2029_n1645673",
+    "date": "2025-04-04",
+    "text": "The five-year government programme 2025-2029 of President Daniel Chapo (FRELIMO) lists as an aim of its macroeconomic stability programme to renegotiate the concession and exploitation contracts for natural resources, i.e. the mineral megaprojects. It also lists fairer use of resource revenues (minerals and hydrocarbons) and better tax collection and less tax evasion. Chapo said the aim is to defend the national interest in these talks, and that talks with Kenmare were under way."
+  },
+  {
+    "title": "Governo moçambicano prevê crescimento anual de 4,6% e dívida nos 61% do PIB em 2029",
+    "publisher": "RTP (Lusa)",
+    "url": "https://www.rtp.pt/noticias/economia/governo-mocambicano-preve-crescimento-anual-de-46-e-divida-nos-61-do-pib-em-2029_n1643218",
+    "date": "2025-03-25",
+    "text": "The government programme 2025-2029 of the FRELIMO government sets targets for 2029: average economic growth of 4.6% a year (including LNG projects), public debt down from about 74-75% of GDP in 2024 to about 61%, state revenue up from 24.6% to 25.4% of GDP, state spending down from 35.40% to 32.88% of GDP, and the trade deficit down from 34.46% to 13.19%."
+  },
+  {
+    "title": "Renamo promete revitalização do setor industrial do Estado",
+    "publisher": "Observador (Lusa)",
+    "url": "https://observador.pt/2024/08/24/renamo-promete-revitalizacao-do-setor-industrial-do-estado/",
+    "date": "2024-08-24",
+    "text": "At the start of its 2024 election campaign in Quelimane, Renamo promised to revive the state industrial sector, to seek foreign investment that creates jobs, and to build polytechnic institutes so that young people who finish grade 12 learn a trade. Its candidate for governor of Zambezia, Manuel de Araujo, said education must be recovered."
+  },
+  {
+    "title": "PODEMOS defende reformas políticas profundas para acabar com conflitos pós-eleitorais",
+    "publisher": "AIM (Agência de Informação de Moçambique)",
+    "url": "https://aimnews.org/?p=55910",
+    "date": "2026-09-08",
+    "text": "PODEMOS leader Albino Forquilha said that decentralisation, state reform, citizen participation, electoral justice and constitutional and electoral reform must be discussed in depth in the Inclusive National Dialogue. He wants public administration separated from the parties: public posts, such as school head or police station commander, should go by competence and not by party membership."
+  },
+  {
+    "title": "Moçambique. Oposição parlamentar pede chumbo ao OE2026 sem plano para travar violência",
+    "publisher": "RTP (Lusa)",
+    "url": "https://www.rtp.pt/noticias/economia/mocambique-oposicao-parlamentar-pede-chumbo-ao-oe2026-sem-plano-para-travar-violencia_n1702426",
+    "date": "2025-12-04",
+    "text": "In the debate on the 2026 state budget, PODEMOS deputy Jafete Caetano (leader of the opposition) asked parliament to reject it because it has no concrete targets or clear strategy to end attacks in Cabo Delgado and Nampula and restore security, nothing against organised crime, and no audits of the tax authority to stop corruption. Renamo also asked for rejection, citing no plan against drug trafficking and kidnappings and weak investment in health and education."
+  },
+  {
+    "title": "Oposição moçambicana rejeita debate do pacote fiscal e abandona parlamento",
+    "publisher": "RTP (Lusa)",
+    "url": "https://www.rtp.pt/noticias/economia/oposicao-mocambicana-rejeita-debate-do-pacote-fiscal-e-abandona-parlamento_n1703789",
+    "date": "2025-12-12",
+    "text": "In December 2025 Renamo asked to postpone debate on the government fiscal package, saying parliament had no time to study it in one week and that \"it is time to think about taxing millionaire fortunes\" rather than charging taxes to ordinary citizens who live off importing goods. PODEMOS walked out, saying the package hurts growth and betrays the national inclusive dialogue."
+  },
   {
     "title": "Mozambique unveils national AI strategy",
     "publisher": "ITWeb Africa",
     "url": "https://itweb.africa/article/mozambique-unveils-national-ai-strategy/LPwQ5Mlb1DpvNgkj",
     "date": "2026-05-22",
     "text": "Mozambique presented a draft National Artificial Intelligence Strategy at an ITU workshop in Kenya in May 2026. The state institute for information and communication technology (INTIC) released it for public consultation from 4 May to 4 June 2026. INTIC invited private firms to build data centres in the country, saying that it has a legal framework to attract such investment."
+  },
+  {
+    "title": "Serviços, consumo e investimento impulsionam economia moçambicana no terceiro trimestre",
+    "publisher": "RTP",
+    "url": "https://www.rtp.pt/noticias/economia/servicos-consumo-e-investimento-impulsionam-economia-mocambicana-no-terceiro-trimestre_n1782846",
+    "date": "2026-12-02",
+    "text": "The economy of Mozambique was 0.9% larger in the third quarter of 2026 than a year before, says the statistics institute INE, after growth of 0.1% in the first quarter and 1.7% in the second. Services grew by 2.5%. Mining fell by 6.9%, manufacturing by 10.3% and exports by 4.3%."
+  },
+  {
+    "title": "Inflação mensal acelera em Moçambique, mas taxa homóloga mantém-se nos 6,32%",
+    "publisher": "Forbes África Lusófona",
+    "url": "https://forbesafricalusofona.com/?p=178681",
+    "date": "2026-11-09",
+    "text": "Year-on-year inflation in Mozambique was 6.32% in October 2026, unchanged from the month before, says the statistics institute INE."
+  },
+  {
+    "title": "Mozambique: 2027 State Budget approved in parliament",
+    "publisher": "Club of Mozambique",
+    "url": "https://clubofmozambique.com/news/mozambique-2027-state-budget-approved-in-parliament/",
+    "date": "2026-12-10",
+    "text": "In December 2026 the parliament of Mozambique gave final approval to the budget for 2027. Only Frelimo, which has an absolute majority, voted for it. Podemos, Renamo and the Mozambique Democratic Movement (MDM) voted against. The MDM said that the money for social protection does not keep pace with the cost of living, that the planned recruitment of 2,920 teachers is too small for the growth in primary school enrolment, and that the money for agriculture will not bring economic independence."
+  },
+  {
+    "title": "Insurgent Attacks Displace Nearly 55,000 in Northern Mozambique: UN",
+    "publisher": "The Defense Post",
+    "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+    "date": "2026-12-09",
+    "text": "Attacks by armed groups in the districts of Balama, Namuno and Montepuez in Cabo Delgado between November 28 and December 7, 2026 displaced at least 54,880 people, says the UN humanitarian office OCHA. At least 17 people were killed. Some families fled to the provinces of Niassa and Nampula. An earlier wave between November 15 and 25 killed at least 25 civilians."
+  },
+  {
+    "title": "Mozambique Elections: Simango promises to lower VAT and IRPS tax rates",
+    "publisher": "Club of Mozambique",
+    "url": "https://clubofmozambique.com/news/mozambique-elections-simango-promises-to-lower-vat-and-irps-tax-rates/",
+    "date": "2024-08-20",
+    "text": "Lutero Simango, the presidential candidate of the Democratic Movement of Mozambique (MDM) in 2024, promised to lower value added tax (VAT) and personal income tax. He wanted to end the \"10% commissions\" that companies must pay to get public contracts, to forbid party cells in public institutions with a law that takes party politics out of the state, and to bring informal businesses into the formal economy. He called the MDM a centre-right party."
   }
 ]

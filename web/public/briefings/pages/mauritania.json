@@ -2,7 +2,7 @@
  "id": "mauritania",
  "name": "Mauritania",
  "asOf": "2026-12-22",
- "summary": "Mauritania is ruled by President Mohamed Ould Ghazouani, whose Equity Party holds a large majority. The economy rests on iron ore, gold and fishing. Two MPs were jailed in 2026 for insulting the president, and migrant boat disasters killed many off the coast.",
+ "summary": "Mauritania is ruled by President Mohamed Ould Ghazouani, whose Equity Party holds a large majority. The economy rests on iron ore, gold and fishing. Two MPs were jailed in 2026 for insulting the president and later pardoned, and migrant boat disasters killed many off the coast.",
  "system": "Semi-presidential Islamic republic",
  "leaders": [
   {
@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Ghazouani won a second and final term in the presidential election of June 2024 with a large lead over the anti-slavery campaigner Biram Dah Abeid. Dah Abeid refused to accept the result. Protests followed, three people died in clashes in Kaédi and the authorities blocked mobile internet across the country. The Equity Party (El Insaf) holds 107 of 176 seats in the National Assembly. In May 2026 a court in Nouakchott sentenced two MPs, Marieme Cheikh Dieng and Ghamou Achour, to four years in prison for insulting the president and claiming that he discriminates by race.",
+   "text": "Ghazouani won a second and final term in the presidential election of June 2024 with a large lead over the anti-slavery campaigner Biram Dah Abeid. Dah Abeid refused to accept the result. Protests followed, three people died in clashes in Kaédi and the authorities blocked mobile internet across the country. The Equity Party (El Insaf) holds 107 of 176 seats in the National Assembly. In May 2026 a court in Nouakchott sentenced two MPs, Marieme Cheikh Dieng and Ghamou Achour, to four years in prison for insulting the president and claiming that he discriminates by race. The president later pardoned them, but they did not get back their civil rights and cannot sit in parliament. Supporters of the president now call for a third term, which the constitution does not allow, and the opposition protested against it in October.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Iron ore makes up almost half of exports, and the country also has gold, copper and rich fishing waters. A majority of people still depend on farming and herding. The World Bank expects growth of 4.6% in 2026, after 3.6% in 2025. Unemployment is above 10%, and income per person is low.",
+   "text": "Iron ore makes up almost half of exports, and the country also has gold, copper and rich fishing waters. A majority of people still depend on farming and herding. The World Bank expects growth of 4.6% in 2026, after 3.6% in 2025. Unemployment is above 10%, and income per person is low. Prices in November 2026 were 10.2% higher than a year before, says the statistics agency.",
    "refs": [
     1,
-    5,
-    6,
-    7
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -42,47 +47,52 @@
    "text": "Divisions between ethnic groups remain a political issue: between white Moors, black Moors and non-Moor groups, over language, land and other matters. Several parties speak for the Haratine, who are black Moors, or for the black minorities of the south along the Senegal River. Migrant boats have ended in disaster off Nouadhibou: in July, 143 people were found dead on a boat from Gambia, and in December between 100 and 224 migrants died when a boat from Senegal capsized.",
    "refs": [
     2,
-    8,
-    9,
-    10,
-    11
+    13,
+    14,
+    15,
+    16
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A parliamentary election is due by 2028. The Equity Party won 107 of 176 seats in 2023, far ahead of the next party with 11, so it starts as the favourite to stay the largest party.",
+   "text": "A parliamentary election is due by 2028. The Equity Party won 107 of 176 seats in 2023, far more than any other party, so it starts as the favourite to stay the largest party.",
    "refs": [
     3,
-    14,
-    15
+    19,
+    20
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Ghazouani cannot stand in the presidential election due by June 2029, because he is in his second and final term. His successor is not known.",
+   "text": "Ghazouani cannot stand in the presidential election due by June 2029, because he is in his second and final term. Some supporters call for a third term, and the opposition protests against it. His successor is not known.",
    "refs": [
     4,
-    16,
-    17
+    7,
+    8,
+    21,
+    22
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays near 4.5% a year, according to World Bank forecasts of 4.6% for 2026 and 4.5% to 4.8% in the medium term.",
    "refs": [
-    6,
-    7
+    10,
+    11
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether tension between the government and the opposition grows is undecided. It depends on whether the sentences against the two MPs stand and on how the authorities treat critics before the 2028 election. The 2024 presidential vote was followed by claims of fraud and deadly protests.",
+   "text": "Whether tension between the government and the opposition grows is undecided. It depends on the calls for a third term of the president and on how the authorities treat critics before the 2028 election. He pardoned two jailed MPs, but without their civil rights. The 2024 presidential vote was followed by claims of fraud and deadly protests.",
    "refs": [
     2,
     4,
-    17
+    5,
+    6,
+    7,
+    22
    ]
   }
  ],
@@ -91,14 +101,14 @@
    "date": "2028",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    14
+    19
    ]
   },
   {
    "date": "2029-06",
    "text": "Latest date for the presidential election",
    "refs": [
-    16
+    21
    ]
   }
  ],
@@ -115,8 +125,8 @@
   "text": "The Assembly has a government group of 129 seats, a group of 19 that backs the government without ministers, and an opposition of 28. The Democratic Alternation Pole is a coalition of Sawab and the Refoundation for a Global Action (RAG), a party that the state does not recognise as legal.",
   "refs": [
    3,
-   10,
-   15
+   15,
+   20
   ]
  },
  "parties": [
@@ -134,9 +144,9 @@
    ],
    "refs": [
     3,
-    21,
-    22,
-    23
+    26,
+    27,
+    28
    ]
   },
   {
@@ -148,7 +158,7 @@
    "aims": [],
    "refs": [
     3,
-    24
+    29
    ]
   },
   {
@@ -160,7 +170,7 @@
    "aims": [],
    "refs": [
     3,
-    25
+    30
    ]
   },
   {
@@ -169,10 +179,13 @@
    "role": "government",
    "position": null,
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Keep the recognition of the Sahrawi republic and neutrality in the conflict over Western Sahara (2021 congress)"
+   ],
    "refs": [
     3,
-    26
+    31,
+    32
    ]
   },
   {
@@ -184,7 +197,7 @@
    "aims": [],
    "refs": [
     3,
-    27
+    33
    ]
   },
   {
@@ -200,7 +213,7 @@
    ],
    "refs": [
     3,
-    9
+    14
    ]
   },
   {
@@ -215,7 +228,7 @@
    ],
    "refs": [
     3,
-    28
+    34
    ]
   },
   {
@@ -224,10 +237,16 @@
    "role": "opposition",
    "position": "Sunni Islamist",
    "seats": 11,
-   "aims": [],
+   "aims": [
+    "Keep the limit of two presidential terms in the constitution",
+    "Lower the cost of living, above all the price of fuel, and improve the supply of water and electricity",
+    "Free the prisoners that it regards as jailed for their opinions"
+   ],
    "refs": [
     3,
-    29
+    8,
+    35,
+    36
    ]
   },
   {
@@ -243,7 +262,7 @@
    ],
    "refs": [
     3,
-    30
+    37
    ]
   },
   {
@@ -252,11 +271,18 @@
    "role": "opposition",
    "position": "Anti-establishment, anti-slavery",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "Win the 2029 presidential election with a coalition around Biram Dah Abeid, and boycott the national dialogue",
+    "In Dah Abeid's 2024 programme: audit the resources and institutions of the state",
+    "Review fishing contracts with foreign companies and mining permits",
+    "Reject the amnesty law of 1993 and establish the truth about the abuses that it covers"
+   ],
    "refs": [
     3,
-    10,
-    31
+    15,
+    38,
+    39,
+    40
    ]
   },
   {
@@ -265,19 +291,23 @@
    "role": "opposition",
    "position": "Fulani interests",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "A change of power at the 2029 presidential election, in a coalition around Biram Dah Abeid",
+    "Boycott the national dialogue that the president called for"
+   ],
    "refs": [
     3,
-    11
+    16,
+    39
    ]
   }
  ],
  "armed": {
   "text": "Mauritania borders Mali, where the Sahel war is fought, but no armed group is known to be based on Mauritanian ground. The Uppsala Conflict Data Program shows 150 deaths in armed conflict in Mauritania in the first three quarters of 2026, after none in 2025; the 2026 figure is provisional and does not say who fought. Since 2023 more people have crossed the border from Mali, and about 309,000 refugees and asylum seekers lived in Mauritania by mid-2025, according to UNHCR.",
   "refs": [
-   7,
-   12,
-   13
+   11,
+   17,
+   18
   ],
   "groups": []
  },
@@ -288,32 +318,32 @@
     "title": "Population",
     "text": "The UN expects Mauritania to grow from 5.5 million people in 2026 to 9.4 million in 2050, and to 17.1 million in 2100, with no peak by then. A woman has 4.5 children on average, and the UN expects 3.1 in 2050. The median age is 18, and the working-age share rises from 55% to 62% by 2050, so many more young people will look for work. Only about 0.4% of the land can be farmed, and 61% of people already live in towns, so the extra people will mostly need jobs and housing in towns. The country also hosts about 309,000 refugees and asylum seekers, many of them from Mali (mid-2025).",
     "refs": [
-     7,
-     18
+     11,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, about half of the world figure. Mauritania adopted a national AI strategy for 2024 to 2029, run by the ministry for digital transformation. It names human skills, research, data rules, ethics and uses in health, education, agriculture, transport, energy and defence. The workforce is young and poorly schooled: a child born today reaches 38% of their possible productivity, with 4.2 years of schooling adjusted for learning. In an economy led by mining, the gain from AI will depend on whether the state builds these skills.",
     "refs": [
-     7,
-     19,
-     20
+     11,
+     24,
+     25
     ]
    },
    {
     "title": "Economy",
     "text": "Gas production has started, and the World Bank expects growth of 4.6% in 2026 and 4.5% to 4.8% in the medium term, driven by gas, gold and public investment. The World Bank urges the country to put mining income into farming, services and the digital economy. Mauritania reportedly imports 70% of its food. Rising food and fuel prices and weak farm growth are expected to push poverty up to 24.1% in 2026, and in 2025 growth per person was only 0.7%.",
     "refs": [
-     5,
-     7
+     9,
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Mauritania is a desert country with a very small farming area, so rural life depends on herding. The World Bank names El Niño-induced droughts and floods as a continuing threat to rural livelihoods and food security. The start of gas production is a new source of income and of risk: the World Bank lists weaker extractive output and price swings among the risks to growth.",
     "refs": [
-     7
+     11
     ]
    },
    {
@@ -347,6 +377,30 @@
    "date": "2026-02-18"
   },
   {
+   "title": "Mauritanie: grâce accordée à deux députées qui ont accusé le président de discrimination",
+   "url": "https://afrique.le360.ma/politique/mauritanie-grace-accordee-a-deux-deputees-qui-ont-accuse-le-president-de-discrimination_FJQU7NP5ONBZTKI2B4TBVCMCRY/",
+   "date": null,
+   "publisher": "Le360 Afrique"
+  },
+  {
+   "title": "Mauritanie. Feuille de route du dialogue national: les réticences de l'opposition",
+   "url": "https://afrique.le360.ma/politique/mauritanie-feuille-de-route-du-dialogue-national-les-reticences-de-lopposition_R6PPRGNCMREO7JDXYMWEU7S75Y/",
+   "date": null,
+   "publisher": "Le360 Afrique"
+  },
+  {
+   "title": "Mauritanie: L'opposition cherche une position commune face aux appels à un troisième mandat",
+   "url": "https://fr.allafrica.com/stories/202609160476.html",
+   "date": "2026-09-16",
+   "publisher": "RFI (via allAfrica)"
+  },
+  {
+   "title": "Mauritanie: Un parti d'opposition manifeste contre un éventuel troisième mandat de Mohamed Ould Ghazouani",
+   "url": "https://fr.allafrica.com/stories/202610220393.html",
+   "date": "2026-10-22",
+   "publisher": "RFI (via allAfrica)"
+  },
+  {
    "title": "Economy of Mauritania",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390436739",
    "date": "2026-12-09"
@@ -361,6 +415,12 @@
    "url": "https://www.worldbank.org/en/country/mauritania/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Mauritanie : l'inflation à 10,2 % sur un an en novembre, les combustibles en hausse de 11,7 %",
+   "url": "https://fr.madar.mr/actualites/mauritanie/mauritania-november-2026-consumer-prices-inflation-10-2-percent-year-on-year-20261212",
+   "date": "2026-12-12",
+   "publisher": "Madar"
   },
   {
    "title": "Politics of Mauritania",
@@ -460,6 +520,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "موريتانيا: حزب الإصلاح يؤكد اعترافه بالجمهورية الصحراوية",
+   "url": "https://www.echoroukonline.com/%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d8%a7-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d8%a5%d8%b5%d9%84%d8%a7%d8%ad-%d9%8a%d8%a4%d9%83%d8%af-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81%d9%87-%d8%a8%d8%a7/amp",
+   "date": "2021-02-22",
+   "publisher": "Echorouk Online"
+  },
+  {
    "title": "El Karama",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389018441",
    "date": "2026-12-01"
@@ -475,6 +541,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Tawassoul organise des sit-in simultanés contre un « troisième mandat »",
+   "url": "https://fr.madar.mr/actualites/mauritanie/mauritania-tawassoul-protests-held-three-noes-third-term-20261021",
+   "date": "2026-10-21",
+   "publisher": "Madar"
+  },
+  {
    "title": "Hope Mauritania",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389034845",
    "date": "2026-12-01"
@@ -483,6 +555,18 @@
    "title": "Refoundation for a Global Action",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389037873",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Mauritanie: l'opposition non concernée par le dialogue crée la Coalition pour l'Alternance Démocratique",
+   "url": "https://afrique.le360.ma/politique/mauritanie-lopposition-non-concernee-par-le-dialogue-cree-la-coalition-pour-lalternance-democratique_JLMDZK4USZCNDLJNQR7VNBHGNU/",
+   "date": null,
+   "publisher": "Le360 Afrique"
+  },
+  {
+   "title": "Mieux et autrement, gouverner la Mauritanie en 2024 (programme of Biram Dah Abeid)",
+   "url": "https://wathi.org/wp-content/uploads/2024/06/Programme-Birame-Dah-Abeid.pdf",
+   "date": "2024-06",
+   "publisher": "Biram Dah Abeid (copy at WATHI)"
   }
  ]
 }

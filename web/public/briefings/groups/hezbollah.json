@@ -1,0 +1,187 @@
+{
+ "id": "hezbollah",
+ "name": "Hezbollah",
+ "short": null,
+ "on": [
+  [
+   "israel",
+   "Hezbollah"
+  ],
+  [
+   "lebanon",
+   "Hezbollah"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Shia Islamist party and armed group in Lebanon",
+ "summary": "A Shia Muslim party in Lebanon with seats in parliament, social services and its own armed force, backed by Iran. It fought Israel in 2024 and again in 2026. The government banned its military activity in March 2026 and wants to disarm it. Since December its supporters have blocked roads in Beirut in protest.",
+ "facts": [
+  [
+   "Founded",
+   "1982, by Shia clerics, in cooperation with Iran"
+  ],
+  [
+   "Leader",
+   "Naim Qassem, secretary-general since 29 October 2024"
+  ],
+  [
+   "Strength",
+   "40,000 to 50,000 fighters (2026, analyses cited by the Council on Foreign Relations)"
+  ],
+  [
+   "Allies",
+   "Iran, Hamas; until 2024 the Assad government in Syria"
+  ],
+  [
+   "Money",
+   "Mainly Iran; also businesses, donors and Lebanese abroad"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "In 1982, during a civil war in Lebanon, Israel invaded the country, from which Palestinian fighters fired rockets at it. That year Shia clerics founded Hezbollah, the \"Party of God\", in close cooperation with Iran, where an Islamic revolution had won in 1979. Iran sent 1,500 instructors, who helped to bring several Shia groups together under its leadership. Hezbollah is believed to be behind the bombing of the barracks of US and French troops in Beirut in 1983, in which more than three hundred people died. It fought the Israeli army in the south of Lebanon until Israel withdrew in 2000. It has taken part in elections since 1992. Its many schools, hospitals and other social services have won it supporters, above all among Shia Muslims.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "In its first manifesto, of 1985, Hezbollah wanted to destroy Israel, to drive Western influence out of the region and to set up an Islamic government after the example of Iran. A new manifesto of 2009 speaks for a government of national unity and against politics divided by religion. Its view of the US and Israel hardly changed. In August 2025 the Lebanese government decided that only the state may have weapons. Hezbollah refuses. Its leader, Naim Qassem, says that the state can neither defend the country nor wants to, and that Hezbollah will not disarm as long as Israel attacks Lebanon and holds land there. In June 2026 Lebanon and Israel agreed on a framework that ties an Israeli withdrawal to its disarmament; Qassem calls this a surrender.",
+   "refs": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "Hezbollah has fired rockets, missiles and drones at Israel and fought Israeli soldiers in the south of Lebanon. It also fought for the government of Bashar al-Assad in the civil war in Syria. In 2021 its leader spoke of 100,000 fighters, which some analysts doubt; newer analyses speak of 40,000 to 50,000. In 2005 a bomb in Beirut killed the former Prime Minister Rafic Hariri and 21 others, and a tribunal later found a senior member of Hezbollah guilty of the murder. The US says that Iran gives Hezbollah most of its money, weapons and training. In March 2026 a Lebanese informant told Reuters of a budget of 50 million dollars a month, mostly from Iran. Other money comes from businesses, from donors and from Lebanese abroad.",
+   "refs": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "Iran is its main backer, and Israel its main enemy. On 8 October 2023, a day after Hamas had attacked Israel, Hezbollah began to fire at Israeli positions, out of \"solidarity\" as its leaders said. Palestinian Islamic Jihad and the Houthis in Yemen belong to the same camp around Iran. Syria was an ally until President Bashar al-Assad fell in 2024. Its new government wants Hezbollah disarmed, and in July 2026 it said that it had seized weapons meant for the group. Hezbollah denied this. By April 2026 at least 28 countries, most Western ones included, had listed the group or its armed wing as terrorist. Many other Lebanese parties want it to disarm; the Christian leader Samir Geagea says that it dragged Lebanon into a war for Iran's interests.",
+   "refs": [
+    1,
+    2,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "In 2024 Israel killed Hezbollah's long-time leader, Hassan Nasrallah. A new war began on 2 March 2026: Hezbollah fired at Israel after the US and Israel had attacked Iran, and the Israeli army invaded the south. Israeli strikes have killed more than 4,000 people, says the Lebanese health ministry. Hezbollah has killed 41 Israeli soldiers and three civilians, the Associated Press counted. The UN human rights office sees grounds to believe that Israel committed war crimes and crimes against humanity; attacks of Hezbollah could be war crimes too, it says. An Israeli ambassador rejected the report. Ceasefires came in April and June, but Israel still holds land in the south. In December supporters of Hezbollah blocked roads over a court case about its explosives, and about 200,000 rallied in Beirut.",
+   "refs": [
+    1,
+    2,
+    6,
+    12,
+    13
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "hamas",
+   "how": "Ally; Hezbollah opened fire on Israel after its 2023 attack"
+  },
+  {
+   "group": "palestinian-islamic-jihad",
+   "how": "Ally; belongs to the same camp around Iran"
+  },
+  {
+   "group": "houthis",
+   "how": "Ally; belongs to the same camp around Iran"
+  },
+  {
+   "group": "islamic-resistance-in-iraq",
+   "how": "Ally; offered help against Israel in 2024"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hezbollah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392732045",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "What Is Hezbollah?",
+   "url": "https://www.cfr.org/backgrounders/what-hezbollah",
+   "date": "2026-04-17",
+   "publisher": "Council on Foreign Relations"
+  },
+  {
+   "title": "Lebanon",
+   "url": "https://www.congress.gov/crs_external_products/IF/HTML/IF11617.html",
+   "date": "2026-07-20",
+   "publisher": "US Congressional Research Service"
+  },
+  {
+   "title": "Disarmament of Hezbollah",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392858891",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Unrest turns deadly after Hezbollah rally in Beirut",
+   "url": "https://thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally",
+   "date": "2026-12-20",
+   "publisher": "The National"
+  },
+  {
+   "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+   "url": "https://www.kptv.com/2026/12/01/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-lebanon/?outputType=amp",
+   "date": "2026-12-01",
+   "publisher": "Associated Press, on KPTV"
+  },
+  {
+   "title": "Hezbollah saw new war with Israel as inevitable and rearmed for months",
+   "url": "https://www.asiaone.com/world/hezbollah-saw-new-war-israel-inevitable-and-rearmed-months",
+   "date": "2026-03-07",
+   "publisher": "Reuters, on AsiaOne"
+  },
+  {
+   "title": "2026 Lebanon war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392565513",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Syria seizes advanced weapons it says were bound for Lebanon’s Hezbollah",
+   "url": "https://aljazeera.com/news/2026/7/16/syria-seizes-advanced-weapons-it-says-were-bound-for-lebanons-hezbollah",
+   "date": "2026-07-16",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Hezbollah–Israel conflict (2023–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391696680",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Iran Fueling Palestinian Jihad, Preventing Terrorists' Disarmament",
+   "url": "https://jcfa.org/iran-fueling-palestinian-jihad-preventing-terrorists-disarmament/",
+   "date": "2026-10-11",
+   "publisher": "Jerusalem Center for Security and Foreign Affairs"
+  },
+  {
+   "title": "Naim Qassem",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391049039",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "At least one person killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "date": "2026-12-20",
+   "publisher": "France 24"
+  }
+ ]
+}

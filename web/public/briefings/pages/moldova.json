@@ -24,20 +24,23 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Party of Action and Solidarity (PAS) won the election of 28 September 2025 with just over 50% of the vote and 55 of 101 seats, a smaller majority than in 2021. Two pro-Russian parties were banned from running two days before the vote because of alleged illegal financing linked to Russia. Reports described Russian interference in the campaign. Prime Minister Alexandru Munteanu resigned on 3 July 2026, and parliament elected Vasile Tofan on 22 July. President Maia Sandu was re-elected in 2024. In April 2026 she signed a law to leave the Commonwealth of Independent States.",
+   "text": "The Party of Action and Solidarity (PAS) won the election of 28 September 2025 with just over 50% of the vote and 55 of 101 seats, a smaller majority than in 2021. Two pro-Russian parties were banned from running two days before the vote because of alleged illegal financing linked to Russia. Reports described Russian interference in the campaign. Prime Minister Alexandru Munteanu resigned on 3 July 2026, and on 21 July parliament approved a government under Vasile Tofan with the votes of the PAS. President Maia Sandu was re-elected in 2024. In April 2026 she signed a law to leave the Commonwealth of Independent States.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Moldova is an upper-middle income economy but remains among the poorest in Europe. It depends on money sent home by workers abroad, on exports to the EU and the Commonwealth of Independent States, and on donor support. Russia's invasion of Ukraine raised inflation and energy prices, because Moldova long relied on Russian oil and gas. Growth was 2.4% in 2025 but slowed to 0.6% in the first half of 2026, according to the World Bank. Inflation rose to 7% in August 2026 because of higher energy prices. An ageing population and emigration weigh on growth.",
+   "text": "Moldova is an upper-middle income economy but remains among the poorest in Europe. It depends on money sent home by workers abroad, on exports to the EU and the Commonwealth of Independent States, and on donor support. Russia's invasion of Ukraine raised inflation and energy prices, because Moldova long relied on Russian oil and gas. Growth was 2.4% in 2025 but slowed to 0.6% in the first half of 2026, according to the World Bank. Inflation rose from 7% in August 2026 to 11.5% in November, says the statistics office, mainly because of gas, heating and electricity prices. An ageing population and emigration weigh on growth.",
    "refs": [
-    4,
     5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -49,12 +52,13 @@
   },
   {
    "title": "Foreign relations",
-   "text": "Moldova is a candidate for EU membership, and the main political debates concern the EU, Russia, Romania and Transnistria. In 2024 a narrow majority of voters, 50.4%, backed a change to the constitution to add the aim of EU membership. In April 2026 President Sandu signed a law withdrawing Moldova from the Commonwealth of Independent States, a group of former Soviet states. In Gagauzia, an autonomous region, voters chose Alexandr Stoianoglo as governor in November.",
+   "text": "Moldova is a candidate for EU membership, and the main political debates concern the EU, Russia, Romania and Transnistria. In 2024 a narrow majority of voters, 50.4%, backed a change to the constitution to add the aim of EU membership. The government wants to sign an accession agreement by the end of 2028. In April 2026 President Sandu signed a law withdrawing Moldova from the Commonwealth of Independent States, a group of former Soviet states. In Gagauzia, an autonomous region, voters chose Alexandr Stoianoglo as governor in November.",
    "refs": [
     1,
     3,
-    7,
-    8
+    4,
+    10,
+    11
    ]
   }
  ],
@@ -63,8 +67,8 @@
    "likelihood": "likely",
    "text": "The economy keeps growing, but slowly. The World Bank forecasts growth of 1.9% in 2026 and 2.9% in 2027, although growth was only 0.6% in the first half of 2026.",
    "refs": [
-    5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -72,7 +76,7 @@
    "text": "PAS governs alone until the next parliamentary election, which must be held by September 2029. It has 55 of 101 seats.",
    "refs": [
     2,
-    12
+    15
    ]
   },
   {
@@ -86,8 +90,8 @@
    "likelihood": "open",
    "text": "The speed of EU accession is undecided. It depends on reforms by the government and on the EU. The opposition bloc Alternative says membership is possible only after Transnistria is reintegrated, but the EU says it is not a condition.",
    "refs": [
-    8,
-    11
+    11,
+    14
    ]
   }
  ],
@@ -96,15 +100,15 @@
    "date": "2028-11",
    "text": "Latest date for the next presidential election",
    "refs": [
-    12
+    15
    ]
   },
   {
    "date": "2029-09",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    12,
-    13
+    15,
+    16
    ]
   }
  ],
@@ -121,7 +125,7 @@
   "text": "Two pro-Russian parties, the Heart of Moldova Party and the Greater Moldova Party, were banned from the 2025 election over alleged illegal financing linked to Russia. Alternative is a bloc: two of its member parties left it in April 2026.",
   "refs": [
    3,
-   11
+   14
   ]
  },
  "parties": [
@@ -139,7 +143,7 @@
    ],
    "refs": [
     2,
-    19
+    22
    ]
   },
   {
@@ -155,7 +159,7 @@
    ],
    "refs": [
     2,
-    20
+    23
    ]
   },
   {
@@ -169,7 +173,7 @@
    ],
    "refs": [
     2,
-    21
+    24
    ]
   },
   {
@@ -185,7 +189,7 @@
    ],
    "refs": [
     2,
-    11
+    14
    ]
   },
   {
@@ -201,7 +205,7 @@
    ],
    "refs": [
     2,
-    22
+    25
    ]
   },
   {
@@ -217,7 +221,7 @@
    ],
    "refs": [
     2,
-    23
+    26
    ]
   }
  ],
@@ -225,10 +229,10 @@
   "text": "No armed conflict is going on in Moldova. Transnistria, a breakaway region on the left side of the river Nistru, is a de facto state with its own government and its own army, the Army of Transnistria. Russia backs the region, and in May 2026 it eased citizenship rules for the people there. Among the Gagauz people of Gagauzia a separatist movement wants a Gagauz Republic.",
   "refs": [
    1,
-   7,
-   9,
    10,
-   11
+   12,
+   13,
+   14
   ],
   "groups": [
    {
@@ -244,8 +248,8 @@
     "now": "Serves the Government of Transnistria, a de facto state. Transnistria held a presidential election on 13 December 2026, won by Vitali Neagu with more than 76% of the vote. In May 2026 Russia eased citizenship rules for its citizens.",
     "refs": [
      1,
-     7,
-     10
+     10,
+     13
     ]
    }
   ]
@@ -257,33 +261,33 @@
     "title": "Population",
     "text": "Moldova's population has fallen by almost a third since 1990, as emigration is a mass phenomenon: in 2022, 43,000 more people left than came. Deaths have exceeded births since 2018. The fertility rate of 1.7 is below the 2.1 that keeps a population stable, and the UN expects it to stay there. The UN expects the population to fall from 3.0 million now to 2.35 million in 2050 and 1.49 million in 2100. The 2024 census counted 2.4 million people, but it left out Transnistria, so the UN figure is higher. People aged 65 or more rise from 17% to 22% by 2050, while the working-age share changes little, from 63% to 62%, so the loss of people matters more here than ageing.",
     "refs": [
-     4,
-     14,
-     15
+     5,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 19% of Moldovans aged 15 to 64 used a generative AI tool, up from 17% a year earlier and about the world average of 18.8%. Output in information and communication technology contracted in the first half of 2026. The World Bank sees labour and skills shortages and an ageing workforce as obstacles for the economy. With a workforce that is shrinking, AI could fill gaps more than it cuts jobs.",
     "refs": [
-     6,
-     16,
-     17
+     7,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "Moldova's growth model has relied on remittances. Shocks from the pandemic, the war in Ukraine and energy prices have shown its limits, and growth slowed to 0.6% in the first half of 2026, with inflation at 7% in August and poverty near 21%. The World Bank says that an ageing population limits who can work, especially women, and that EU candidacy gives the country a reform anchor to raise productivity and the quality of its institutions.",
     "refs": [
-     6
+     7
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Moldova imports almost all of its energy. For decades it relied on Russia: Gazprom owns half of the national gas company, Moldovagaz. A gas pipeline to Romania has broken Russia's monopoly, and imports of electricity from Romania began in 2022. The plan to 2030 aims to raise renewables to 30% of electricity. Long dry spells are normal in the climate, and heavy summer rains often cause erosion; the record temperature of 42.4 °C was measured in 2012.",
     "refs": [
-     4,
-     18
+     5,
+     21
     ]
    }
   ]
@@ -305,6 +309,12 @@
    "date": "2026-10-09"
   },
   {
+   "title": "Moldova approves new government led by Vasile Tofan",
+   "url": "https://www.thestar.com.my/news/world/2026/07/22/moldova-approves-new-government-led-by-vasile-tofan",
+   "date": "2026-07-22",
+   "publisher": "Reuters (in The Star)"
+  },
+  {
    "title": "Moldova",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392693808",
    "date": "2026-12-21"
@@ -319,6 +329,18 @@
    "url": "https://www.worldbank.org/en/country/moldova/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Moldova’s Annual Inflation Reaches 11.5% in November 2026",
+   "url": "https://logos-pres.md/en/news/annual-inflation-in-november-stood-at-11-5-per-cent-the-main-contributors-were-utility-charges-and-energy-prices/",
+   "date": "2026-12-22",
+   "publisher": "Logos Press"
+  },
+  {
+   "title": "Raport asupra inflației, noiembrie 2026",
+   "url": "https://www.bnm.md/files/RI_noiembrie_2026.pdf",
+   "date": "2026-11",
+   "publisher": "National Bank of Moldova"
   },
   {
    "title": "Politics of Moldova",

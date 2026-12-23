@@ -1,0 +1,183 @@
+{
+ "id": "islamic-state-west-africa",
+ "name": "Islamic State – West Africa Province",
+ "short": "ISWAP",
+ "on": [
+  [
+   "cameroon",
+   "Islamic State – West Africa Province"
+  ],
+  [
+   "chad",
+   "Islamic State – West Africa Province"
+  ],
+  [
+   "niger",
+   "Islamic State – West Africa Province"
+  ],
+  [
+   "nigeria",
+   "Islamic State – West Africa Province"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Jihadists, Islamic State branch around Lake Chad",
+ "summary": "ISWAP is the Islamic State’s branch around Lake Chad, where Nigeria, Niger, Chad and Cameroon meet. It split from Boko Haram in 2016. It rules and taxes parts of the countryside in north-eastern Nigeria, and fights the armies of the region as well as Boko Haram.",
+ "facts": [
+  [
+   "Founded",
+   "March 2015, as Boko Haram’s new name; a separate group since August 2016"
+  ],
+  [
+   "Leader",
+   "Not certain; Ba’a Shuwa, also called Abu Musa al-Mangawi (2026, UN report)"
+  ],
+  [
+   "Strength",
+   "8,000 to 12,000 fighters (2025, UN)"
+  ],
+  [
+   "Part of",
+   "The Islamic State"
+  ],
+  [
+   "Allies",
+   "Islamic State – Sahel Province"
+  ],
+  [
+   "Money",
+   "Taxes on farming, fishing, herds and trade; Islamic State funds"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "In 2009 the jihadist movement Boko Haram began a war against the Nigerian state. In March 2015 its leader, Abubakar Shekau, swore loyalty to the Islamic State, and the movement became the Islamic State’s West Africa Province. But Shekau went on using women and children as suicide bombers and killing crowds of civilians, against the orders of the Islamic State, which removed him in August 2016. The fighters who stayed loyal to it, led by Abu Musab al-Barnawi, kept the name ISWAP; Shekau’s men became Boko Haram again. ISWAP grew stronger than them, partly because it was less brutal to Muslim villagers. In May 2021 it stormed Shekau’s base in the Sambisa Forest in Nigeria, and he killed himself. Many of his fighters joined ISWAP.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "ISWAP wants an Islamic state in northern Nigeria and the nearby parts of Cameroon, Chad and Niger, as a province of the Islamic State. Where it is strong it acts like a government. It has governors, police and sharia (Islamic law) courts, which settle quarrels over cattle but also have the hands of thieves cut off and people killed for adultery. It digs wells, gives some health care and runs schools with jihadist books. In 2022 International Crisis Group researchers estimated that 800,000 to more than 3 million people lived under its rule. It is less brutal than Boko Haram to Muslims who obey, but it kills people who refuse to pay taxes or who help the government, and it persecutes Christians.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "ISWAP attacks army bases, where it also takes weapons, and uses roadside bombs and drones. The UN calls it the most active branch of the Islamic State, with more than 174 attacks from January to May 2026. It has also attacked aid workers and trained boys of 8 to 16 as soldiers. Money comes from taxes on farming, fishing, herds and trade, from zakat (a religious tax) and from the Islamic State. The New Humanitarian, a news organisation, put its income at more than $171 million a year in 2025. After American and Nigerian strikes in May 2026 its leaders decided to raise the taxes on animals and fishing by half and to recruit from the age of 15, defectors told the Institute for Security Studies.",
+   "refs": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "ISWAP fights the four states around Lake Chad: Nigeria, Cameroon, Chad and Niger. Three of them have a joint force against it and Boko Haram; Niger left that force in 2025. The United States shares intelligence with Nigeria. In 2026 it also sent troops, but withdrew most of them in July. ISWAP is on the UN sanctions list. Boko Haram, from which it split, is a bitter enemy. The two fight for islands, land and taxes around Lake Chad, and in November 2025 Boko Haram reportedly killed between 170 and 200 ISWAP fighters there. ISWAP works closely with the Islamic State’s Sahel Province. The UN says that it had a key role in preparing the attack on the airport of Niamey, the capital of Niger, in January 2026.",
+   "refs": [
+    1,
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "ISWAP has lost leaders but remains strong. In May 2026 American and Nigerian forces killed al-Mainuki, a commander with a high office in the Islamic State. In September Yaku Buduma, who led about 1,000 fighters, died in fighting inside the group. Even so, violence that involves ISWAP has risen by more than half in 2026, says the conflict monitor ACLED, mostly in battles with Nigeria’s army. In October the group overran an army base at Mairari in Nigeria and killed 15 soldiers and five militiamen. The truce that Nigeria is said to have made with Boko Haram does not cover ISWAP. It is not certain who leads the group. A UN report of early 2026 names Ba’a Shuwa; some states say that al-Barnawi is dead, others that he is alive.",
+   "refs": [
+    4,
+    5,
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "islamic-state",
+   "how": "The organisation that it belongs to"
+  },
+  {
+   "group": "boko-haram",
+   "how": "Split from it in 2016; the two are now enemies"
+  },
+  {
+   "group": "islamic-state-sahel",
+   "how": "Partner branch; formally one province from 2019 to 2022"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Islamic State – West Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375623216",
+   "date": "2026-09-18"
+  },
+  {
+   "title": "JAS vs. ISWAP: The War of the Boko Haram Splinters (Africa Briefing 196)",
+   "url": "https://www.un.org/peacebuilding/sites/www.un.org.peacebuilding/files/documents/icg_-_boko_haram_splitners_march_2024.pdf",
+   "date": "2024-03-28",
+   "publisher": "International Crisis Group"
+  },
+  {
+   "title": "UNOCA (Central Africa), December 2026 Monthly Forecast",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/unoca-central-africa-14.php",
+   "date": "2026-12",
+   "publisher": "Security Council Report"
+  },
+  {
+   "title": "Jihadists kill 15 troops, five militia members in Nigeria",
+   "url": "https://www.arabnews.com/world/jihadists-kill-15-troops-five-militia-members-in-nigeria-3006408",
+   "date": "2026-10-14",
+   "publisher": "Arab News / AFP"
+  },
+  {
+   "title": "Thirty-eighth report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Global Terrorism Threat Assessment 2026",
+   "url": "https://www.csis.org/analysis/global-terrorism-threat-assessment-2026.pdf",
+   "date": "2026-05",
+   "publisher": "Center for Strategic and International Studies"
+  },
+  {
+   "title": "Fragmented security allows terrorists’ cross-mobility across Lake Chad and Sahel",
+   "url": "https://issafrica.org/iss-today/fragmented-security-allows-terrorists-cross-mobility-across-lake-chad-and-sahel",
+   "date": "2026-07-27",
+   "publisher": "Institute for Security Studies"
+  },
+  {
+   "title": "Boko Haram–ISWAP conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386225801",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Are deadly internal clashes becoming the largest threat to ISWAP’s continuity in the Lake Chad region?",
+   "url": "https://acleddata.com/expert-comment/are-deadly-internal-clashes-becoming-largest-threat-iswaps-continuity-lake-chad",
+   "date": "2026-11-16",
+   "publisher": "ACLED"
+  },
+  {
+   "title": "Nigerian Government Reportedly Enters Secret Ceasefire Agreement With Boko Haram",
+   "url": "https://allafrica.com/stories/202609080472.html",
+   "date": "2026-09-08",
+   "publisher": "Premium Times / allAfrica"
+  },
+  {
+   "title": "Thirty-seventh report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2026/44)",
+   "url": "https://www.ecoi.net/en/file/local/2136535/n2600041.pdf",
+   "date": "2026-02",
+   "publisher": "United Nations Security Council"
+  }
+ ]
+}

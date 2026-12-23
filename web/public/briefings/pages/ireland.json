@@ -35,11 +35,16 @@
   },
   {
    "title": "Economy",
-   "text": "Foreign multinationals, mostly American, drive the economy and pay 80% of corporate taxes. Because so much of the income of these firms leaves the country, the government also uses a narrower measure of domestic activity. Growth was 8.1% in 2025, and the OECD expects a fall of 2% in 2026. The 2027 budget was presented on 6 October. On 14 October more than 300,000 public sector workers, including teachers and nurses, held a 24-hour strike over delays in a new pay deal, the largest in almost 20 years. Aer Lingus staff plan strikes on 23 and 26 December.",
+   "text": "Foreign multinationals, mostly American, drive the economy and pay 80% of corporate taxes. Because so much of the income of these firms leaves the country, the government also uses a narrower measure of domestic activity. Growth was 8.1% in 2025, and the OECD expects a fall of 2% in 2026; domestic demand grew by 0.5% in the third quarter. Prices were 4.2% higher in November than a year before. On 14 October more than 300,000 public sector workers, including teachers and nurses, held a 24-hour strike, the largest in almost 20 years. They then got a €5.2 billion pay deal, accepted on 18 December. Strikes at Aer Lingus on 23 and 26 December were suspended after a deal on job cuts.",
    "refs": [
     1,
     2,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -51,9 +56,10 @@
   },
   {
    "title": "Foreign relations",
-   "text": "Ireland held the Presidency of the Council of the EU from July to December 2026 and hosted the European Political Community summit in Dublin on 12 November. In September it put sanctions on products from Israeli settlements in the West Bank. President Donald Trump of the United States visited for two days in September, and protests took place. On 13 December Israel restored full diplomatic ties with Ireland. In November the justice minister approved 48 student visas for scholarship recipients from Gaza after a High Court order.",
+   "text": "Ireland held the Presidency of the Council of the EU from July to December 2026 and hosted the European Political Community summit in Dublin on 12 November. In September it put sanctions on products from Israeli settlements in the West Bank. President Donald Trump of the United States visited for two days in September, and protests took place. On 13 December Israel's new government said that it will reopen its embassy in Dublin, which was shut in 2024. In November the justice minister approved 48 student visas for scholarship recipients from Gaza after a High Court order.",
    "refs": [
-    2
+    2,
+    12
    ]
   }
  ],
@@ -63,7 +69,7 @@
    "text": "The next Dáil election must be held by January 2030. The government has 90 of 174 seats and three supporters, so it can last until then if those supporters stay.",
    "refs": [
     3,
-    9
+    15
    ]
   },
   {
@@ -89,20 +95,14 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether the dispute with public sector workers ends without more strikes is undecided. It depends on agreement of a new public sector pay deal.",
+   "text": "How long the state can count on the taxes of foreign firms is open. They pay 80% of corporate taxes, while a pay deal of €5.2 billion for public sector workers, accepted in December, raises its costs.",
    "refs": [
-    2
+    1,
+    10
    ]
   }
  ],
  "calendar": [
-  {
-   "date": "2026-12-23",
-   "text": "12-hour strike by Aer Lingus cabin crew and office staff; a one-day strike follows on 26 December",
-   "refs": [
-    2
-   ]
-  },
   {
    "date": "2026-12-31",
    "text": "End of Ireland's six-month Presidency of the Council of the EU",
@@ -122,15 +122,15 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    9,
-    10
+    15,
+    16
    ]
   },
   {
    "date": "2032-10",
    "text": "Next presidential election",
    "refs": [
-    10
+    16
    ]
   }
  ],
@@ -162,7 +162,7 @@
    ],
    "refs": [
     3,
-    19
+    25
    ]
   },
   {
@@ -177,7 +177,7 @@
    ],
    "refs": [
     3,
-    20
+    26
    ]
   },
   {
@@ -195,7 +195,7 @@
    "refs": [
     2,
     3,
-    21
+    27
    ]
   },
   {
@@ -212,7 +212,7 @@
    ],
    "refs": [
     3,
-    22
+    28
    ]
   },
   {
@@ -228,7 +228,7 @@
    ],
    "refs": [
     3,
-    23
+    29
    ]
   },
   {
@@ -245,7 +245,7 @@
    ],
    "refs": [
     3,
-    24
+    30
    ]
   },
   {
@@ -254,10 +254,16 @@
    "role": "opposition",
    "position": "Socialist, Trotskyist",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Tax net wealth above €3 million, and large corporations at 20%",
+    "Raise all social welfare payments to €350 a week",
+    "Cap the price of petrol and diesel at €1.75 a litre",
+    "Tax vacant homes at €1,000 a month"
+   ],
    "refs": [
     3,
-    25
+    31,
+    32
    ]
   },
   {
@@ -274,7 +280,7 @@
    ],
    "refs": [
     3,
-    26
+    33
    ]
   },
   {
@@ -290,7 +296,7 @@
    ],
    "refs": [
     3,
-    27
+    34
    ]
   }
  ],
@@ -298,8 +304,8 @@
   "text": "No armed conflict is going on in Ireland. In July 2026 the Gardaí, the Irish police, stopped a car in County Monaghan that held a bomb, which they suspected was for dissident republicans in Northern Ireland, and a woman was remanded and a man was charged in connection with it. Criminal gangs are active in drug trafficking and other crime.",
   "refs": [
    2,
-   7,
-   8
+   13,
+   14
   ],
   "groups": []
  },
@@ -310,7 +316,7 @@
     "title": "Population",
     "text": "Ireland had 3.75 children per woman in 1960 and has 1.6 now. That is below the 2.1 that keeps a population stable, but the UN still expects the population to grow from 5.4 million to a peak of about 6.0 million in 2053, then to fall to 5.3 million in 2100. With so few births, the growth depends on people moving in. The median age rises from 39 to 43 in 2050, and the share of people aged 65 or more from 17% to 26%, while the share aged 15 to 64 falls from 66% to 58%, so fewer workers will support each pensioner.",
     "refs": [
-     11
+     17
     ]
    },
    {
@@ -318,19 +324,19 @@
     "text": "Irish people are heavy users of generative AI: 48% of those aged 15 to 64 in early 2026, against a world figure of 18.8%. The International Labour Organization (ILO) counts 40% of workers in jobs that generative AI can change. The economy is tied to technology: foreign multinationals employ a quarter of the private workforce, and the national internet exchange runs from data centres in Dublin and Cork. The state's plan to 2030, Digital Ireland, names possible job displacement as a risk next to the gains, and a separate AI strategy for health care covers 2026 to 2030.",
     "refs": [
      1,
-     12,
-     13,
-     14,
-     15,
-     16
+     18,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Ireland depends on imported fossil fuels, which gave 82.7% of its energy in 2023; renewables gave 14.1% of primary energy and 40.1% of electricity in 2024. Agriculture, mainly cattle, was the largest source of greenhouse gases in 2019 with 35.3%. The Climate Action Plan 2024 aims to halve emissions by 2030 and reach net zero by 2050. Rising temperatures bring more heatwaves, rain and storms. A 2020 study expects up to 17% less summer rain by 2050 if emissions stay high, and sea temperatures hit a record in the marine heatwave of 2023.",
     "refs": [
-     17,
-     18
+     23,
+     24
     ]
    }
   ]
@@ -365,6 +371,42 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Quarterly National Accounts Quarter 3 2026: Key Findings",
+   "url": "https://www.cso.ie/en/releasesandpublications/ep/p-na/quarterlynationalaccountsquarter32026/keyfindings/",
+   "date": "2026-12-04",
+   "publisher": "Central Statistics Office"
+  },
+  {
+   "title": "Consumer Price Index November 2026",
+   "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",
+   "date": "2026-12-10",
+   "publisher": "Central Statistics Office"
+  },
+  {
+   "title": "Thursday’s public sector strikes called off as pay deal agreed in late-night talks",
+   "url": "https://irishtimes.com/ireland/2026/11/11/public-sector-strike-set-to-be-called-off-after-pay-deal-agreed-with-unions",
+   "date": "2026-11-11",
+   "publisher": "The Irish Times"
+  },
+  {
+   "title": "More than 400,000 public and civil servants to see pay increases and back money from January",
+   "url": "https://www.irishtimes.com/politics/2026/12/18/pay-increases-and-back-money-for-public-and-civil-servants-to-start-from-january/",
+   "date": "2026-12-18",
+   "publisher": "The Irish Times"
+  },
+  {
+   "title": "Christmas flight chaos averted as union suspends Aer Lingus strikes",
+   "url": "https://www.irishexaminer.com/news/arid-41951983.html",
+   "date": "2026-12-18",
+   "publisher": "Irish Examiner"
+  },
+  {
+   "title": "Israeli Government to re-open embassy in Dublin",
+   "url": "https://www.irishexaminer.com/news/politics/arid-41949892.html",
+   "date": "2026-12-13",
+   "publisher": "Irish Examiner"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -460,6 +502,12 @@
    "title": "People Before Profit–Solidarity",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391293764",
    "date": "2026-12-13"
+  },
+  {
+   "title": "Budget 2027: People Before Profit proposes 'millionaires' tax' and €1.75 fuel price cap",
+   "url": "https://www.irishexaminer.com/news/politics/arid-41918878.html",
+   "date": "2026-10-02",
+   "publisher": "Irish Examiner"
   },
   {
    "title": "Aontú",

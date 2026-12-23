@@ -1,0 +1,134 @@
+{
+ "id": "comandos-de-la-frontera",
+ "name": "Comandos de la Frontera",
+ "short": "CDF",
+ "on": [
+  [
+   "colombia",
+   "Comandos de la Frontera"
+  ],
+  [
+   "ecuador",
+   "Comandos de la Frontera"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Criminal group of FARC dissidents and former paramilitaries",
+ "summary": "A Colombian armed group that lives from cocaine and illegal gold. Former guerrillas and former paramilitaries formed it in 2017 in Putumayo, on the border with Ecuador, and it has spread into Ecuador and Peru. Its peace talks ended in August 2026, and its chief was sent to the United States a month later.",
+ "facts": [
+  [
+   "Founded",
+   "2017, in Putumayo in southern Colombia"
+  ],
+  [
+   "Leader",
+   "Luis Andrés Figueroa Marín, known as Popeye (2026, Colombian army intelligence)"
+  ],
+  [
+   "Strength",
+   "Around 1,000 fighters (2026, Colombian prosecutors)"
+  ],
+  [
+   "Allies",
+   "The FARC dissidents of Walter Mendoza; Los Lobos in Ecuador"
+  ],
+  [
+   "Money",
+   "Cocaine, marijuana, illegal gold, extortion"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "In 2016 the FARC, then Colombia's largest guerrilla army, made peace with the state. Some of its fighters refused. In 2017 dissidents from two FARC units in Putumayo joined forces with La Constru, a gang that former paramilitaries had started. They wanted to bring back the drug trade of the region, which the peace deal and the army had disturbed. The dissidents guarded the coca fields and the laboratories, and La Constru sold the drugs. People first called the group La Mafia. In 2020 it took the name Comandos de la Frontera, \"Border Commandos\", and presented itself as a guerrilla force. It then joined the Second Marquetalia, a larger group of FARC dissidents, but broke with it in November 2024.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The group says that it stands in the political centre and accepts neither Marxist nor fascist ideas. InSight Crime, which studies organised crime, says that its main aim is profit from drugs and extortion. Its stronghold is lower Putumayo, a coca-growing area next to Ecuador. There it controls who and what may pass, with roadblocks and curfews. It threatens people, kills community leaders, and sometimes pays for public works, such as a bridge. Gold is under control as well: people in Putumayo say that the armed groups fix the price and the places of sale, and take a tax. The group is also accused of recruiting children.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "Colombian prosecutors give the group around 1,000 fighters: former guerrillas, paramilitaries, soldiers and police, and common criminals. It uses drones, and in August 2025 it attacked a navy ship on the Putumayo river with one. An ambush in the Ecuadorian Amazon in May 2025, for which it is blamed, killed 11 soldiers. Most of its money has come from cocaine and marijuana, which it takes to Ecuador and Brazil. In Peru it pays farmers to clear forest and plant coca, the Crisis Group says. Gold has become more and more important: the group encourages people to open illegal mines in Colombia and puts drug money into mines in Ecuador.",
+   "refs": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The main rival is the Carolina Ramírez Front, another group of FARC dissidents. The two fought hardest in 2022 and 2023, and since then each has kept to its own areas. Its main ally is another band of dissidents, led by a man known as Walter Mendoza; the two held peace talks with the state together. In Ecuador it works with the gang Los Lobos and fights Los Choneros, the Crisis Group says, but others find the links between the three unclear. Brazilian gangs such as the PCC have found partners among Colombia's armed groups too. The armies of Colombia, Ecuador and Peru all fight it. Yet a church commission has reported that some army units helped it against its rival.",
+   "refs": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "In June 2026, during peace talks, about 100 members moved to a special zone in Putumayo to return to civilian life. The new president, Abelardo de la Espriella, ended the talks in August, and the last 50 or so left the zone on 9 December to go on one by one. The chief, Geovany Andrés Rojas, called Araña, had been in prison since February 2025. He was extradited to the United States on 25 September. Army intelligence says that a man known as Popeye now leads the group and wants to grow in Nariño, Caquetá and Amazonas. InSight Crime says that it still holds lower Putumayo, but that its units act more and more on their own. Since March 2026 US forces have helped Ecuador to attack it.",
+   "refs": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ]
+  }
+ ],
+ "links": [],
+ "sources": [
+  {
+   "title": "Comandos de la Frontera",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387555384",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "FARC dissidents",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392304485",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Border Command",
+   "url": "https://insightcrime.org/colombia-organized-crime-news/border-command/",
+   "date": "2026-10-01",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Crime Presence in the Amazon 2026",
+   "url": "https://amazonunderworld.org/crime-presence-in-the-amazon-2026/",
+   "date": "2026-10-28",
+   "publisher": "Amazon Underworld"
+  },
+  {
+   "title": "Así es como Comandos de Frontera, el grupo armado al mando de Araña, ha saqueado la Amazonía",
+   "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/comandos-de-frontera-de-arana-y-la-red-criminal-que-saquea-la-amazonia-narcotrafico-y-mineria-ilegal-paz-total-de-petro/",
+   "date": "2026-05-13",
+   "publisher": "El Espectador, on a report of the Crisis Group"
+  },
+  {
+   "title": "Exclusivo: así es el alarmante avance en el sur del país de Los Comandos de Frontera, del extraditado alias Araña",
+   "url": "https://www.semana.com/nacion/articulo/exclusivo-asi-es-el-alarmante-avance-en-el-sur-del-pais-de-los-comandos-de-frontera-del-extraditado-alias-arana/202632/",
+   "date": "2026-10-10",
+   "publisher": "Semana"
+  },
+  {
+   "title": "Se acerca el cierre de la ZUT en Putumayo: excombatientes de Comandos de Frontera salen voluntariamente del espacio",
+   "url": "https://www.eltiempo.com/politica/proceso-de-paz/se-acerca-el-cierre-de-la-zut-en-putumayo-excombatientes-de-comandos-de-frontera-salen-voluntariamente-del-espacio-3608162",
+   "date": "2026-12-09",
+   "publisher": "El Tiempo"
+  }
+ ]
+}

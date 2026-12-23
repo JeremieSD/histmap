@@ -19,18 +19,22 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Labour won a large majority in the 2024 election, with 411 seats. In 2026 Andy Burnham won a by-election in Makerfield in June, won the Labour leadership on 17 July and became prime minister on 20 July, replacing Keir Starmer. On 17 December he published \"Hope for Britain\", a plan for the decade to 2036. It includes replacing the House of Lords with an elected Senate of about 400 members by 2030. After an unusual intervention by Buckingham Palace, he promised to consult King Charles III. On 19 December he called for an end to anonymous briefings against the King, and Conservative leader Kemi Badenoch asked for an inquiry into the leaks.",
+   "text": "Labour won a large majority in the 2024 election, with 411 seats. In 2026 Andy Burnham won a by-election in Makerfield in June, won the Labour leadership on 17 July and became prime minister on 20 July, replacing Keir Starmer. On 17 December he published \"Hope for Britain\", a plan for the decade to 2036. It includes replacing the House of Lords by 2030 with a Senate that is elected indirectly, through the votes at the next general election. After an unusual intervention by Buckingham Palace, he promised to consult King Charles III. On 19 December he called for an end to anonymous briefings against the King, and Conservative leader Kemi Badenoch asked for an inquiry into the leaks.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth is weak: the economy did not grow in October, and inflation was 3.6% in November. On 17 December the Bank of England left its interest rate at 4% after a 5–4 vote. The retailer Poundland went into administration in November and was bought in a rescue deal that is expected to protect up to 10,500 jobs. Burnham's plan promises a £60 billion council housing fund, a cap of 60p per mile on long-distance rail fares, and moving failing English water companies into mutual, not-for-profit or public ownership.",
+   "text": "Growth is weak: the economy did not grow in October, although it grew by 0.6% in the three months to October, says the statistics office. Inflation was 3.6% in November. On 17 December the Bank of England left its interest rate at 4% after a 5–4 vote. The retailer Poundland went into administration in November and was bought in a rescue deal that is expected to protect up to 10,500 jobs. Burnham's plan promises £60 billion for council housing, £20 billion of it new, a cap of 60p per mile on long-distance rail fares, and moving failing English water companies into mutual, not-for-profit or public ownership.",
    "refs": [
-    1
+    1,
+    5,
+    6,
+    7
    ]
   },
   {
@@ -54,8 +58,8 @@
    "text": "The next general election takes place by 15 August 2029 at the latest. Labour won a 172-seat majority in 2024, but it has already changed leader once this term.",
    "refs": [
     2,
-    9,
-    10
+    13,
+    14
    ]
   },
   {
@@ -77,7 +81,7 @@
    "text": "How the economy develops is open. The OECD forecasts growth of 1.6% in 2026, 1.2% in 2027 and 1.3% in 2028, while inflation is still 3.6% and the central bank was split 5–4 on rates.",
    "refs": [
     1,
-    11
+    15
    ]
   }
  ],
@@ -94,8 +98,8 @@
    "text": "Latest date for the next general election",
    "refs": [
     2,
-    9,
-    12
+    13,
+    16
    ]
   }
  ],
@@ -111,7 +115,7 @@
  "partiesNote": {
   "text": "Sinn Féin's seven MPs do not take their seats at Westminster. The remaining seats are held by smaller parties from Northern Ireland, by four members of the Independent Alliance and by independents. The Speaker does not vote.",
   "refs": [
-   12
+   16
   ]
  },
  "parties": [
@@ -144,7 +148,7 @@
    ],
    "refs": [
     1,
-    26
+    30
    ]
   },
   {
@@ -159,10 +163,10 @@
     "Write a new constitution (a \"Magna Carta\") that protects rights and brings in proportional representation"
    ],
    "refs": [
-    12,
-    27,
-    28,
-    29
+    16,
+    31,
+    32,
+    33
    ]
   },
   {
@@ -177,8 +181,8 @@
     "Abolish indefinite leave to remain (said in September 2025)"
    ],
    "refs": [
-    12,
-    30
+    16,
+    34
    ]
   },
   {
@@ -193,7 +197,7 @@
     "A codified constitution"
    ],
    "refs": [
-    31
+    35
    ]
   },
   {
@@ -206,8 +210,8 @@
     "Immigration to fill job vacancies and to protect people fleeing persecution and war, but not \"open borders\""
    ],
    "refs": [
-    12,
-    32
+    16,
+    36
    ]
   },
   {
@@ -222,8 +226,8 @@
     "Proportional representation"
    ],
    "refs": [
-    12,
-    33
+    16,
+    37
    ]
   },
   {
@@ -238,7 +242,7 @@
     "Oppose any extension of abortion rights in Northern Ireland"
    ],
    "refs": [
-    34
+    38
    ]
   },
   {
@@ -252,8 +256,8 @@
     "Oppose new nuclear power plants and the Trident nuclear weapons"
    ],
    "refs": [
-    12,
-    35
+    16,
+    39
    ]
   }
  ],
@@ -261,11 +265,11 @@
   "text": "No armed conflict takes place on UK territory. Small dissident Irish republican groups still campaign against the police and army in Northern Ireland. The largest is the New IRA, which took that name in 2012 when smaller groups merged with the Real IRA. The Continuity IRA, which had about 50 members in 2012, also seeks a united Ireland. Movements for independence in Scotland and Wales and for Irish unity work through political parties. Terrorism is still a concern in the UK: the 2023 CONTEST report said that 75% of the Security Service's caseload was Islamist threats, and in 2026 Ilyas Akhtar was sentenced to 20 years in prison for plotting attacks meant to cause multiple deaths.",
   "refs": [
    1,
-   4,
-   5,
-   6,
-   7,
-   8
+   8,
+   9,
+   10,
+   11,
+   12
   ],
   "groups": []
  },
@@ -276,30 +280,30 @@
     "title": "Population",
     "text": "A woman in the UK has 1.5 children on average, and the UN expects the same in 2050. The population still grows from 69.9 million to 75.5 million in 2050 and peaks at 76.1 million around 2072, because net immigration has exceeded natural change since 1999. Since the UK left the EU, most arrivals come from outside the European Economic Area. By 2050 one person in four will be over 65, and the working-age share falls from 63% to 60%. The cost lands on public budgets: more spending on elderly care and the NHS, and pressure on pensions. More older people are also staying in work, which makes up part of the gap left by fewer young workers.",
     "refs": [
-     13,
-     14,
-     15,
-     16
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "The UK is a leader in AI. Some 42% of people aged 15 to 64 used a generative AI tool in early 2026, and the ILO counts 35% of workers in jobs that AI can change (2025). The country is the world's third-largest AI market, with most AI firms in London, the South East and the East of England, but it fell from 4th to 7th place in an AI ranking (GIRAI) in 2026. The government set out an AI Opportunities Action Plan in January 2025, committed 1 billion pounds to expand public AI computing at least twenty times by 2030, and runs a programme to train 10 million workers. A job-market downturn since mid-2024 is linked in part to firms adopting AI at work, so the question is whether new AI jobs offset changed or lost office work.",
     "refs": [
-     17,
-     18,
-     19,
-     20,
-     21
+     21,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The UK has more than halved its emissions since 1990, phased out coal power in 2024 and had 50.4% of its electricity from renewables in the same year. It has a legal target of net zero by 2050, and wants a decarbonised power system by 2035, but some parties now oppose net zero. The main danger is flooding and heat: sea level at the Thames mouth is expected to rise by 53 to 115 cm by 2100, and by 2050 about a third of England's coast is predicted to be affected, with almost 200,000 homes needing to be abandoned. A temperature above 40 C, first recorded in 2022 at 40.3 C, is expected by the end of the century every 15 years in a modest emissions scenario and every 3 to 4 years in a high one.",
     "refs": [
-     22,
-     23,
-     24
+     26,
+     27,
+     28
     ]
    },
    {
@@ -307,8 +311,8 @@
     "text": "The constitutional questions are still open. Parties for independence or Irish unity hold seats in Scotland, Wales and Northern Ireland, though the SNP fell from 48 to nine seats in the 2024 election (eight now). Prime Minister Andy Burnham's plan of December 2026 would replace the House of Lords with an elected Senate by 2030. Security risks have moved online: the government says Russia's FSB was almost certainly behind a June 2026 attack on the energy sector and that Iranian state actors were highly likely behind another in July, and in December the UK Atomic Energy Authority suspended operations after a breach.",
     "refs": [
      1,
-     7,
-     25
+     11,
+     29
     ]
    }
   ]
@@ -328,6 +332,30 @@
    "title": "Labour Party (UK)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392836426",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UK's Burnham announces plan to replace House of Lords with elected Senate",
+   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+   "date": "2026-12-17",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "GDP monthly estimate, UK: October 2026",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026/pdf",
+   "date": "2026-12-11",
+   "publisher": "Office for National Statistics"
+  },
+  {
+   "title": "Bank Rate maintained at 4% – December 2026 Monetary Policy Summary and Minutes",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+   "date": "2026-12-17",
+   "publisher": "Bank of England"
+  },
+  {
+   "title": "Andy Burnham's 'Plan for Britain' promises revolution in council housing",
+   "url": "https://www.irishnews.com/news/uk/andy-burnhams-plan-for-britain-promises-revolution-in-council-housing-L56E5M2OX5NDDMPSTVNYN5KHT4/",
+   "date": "2026-12-17",
+   "publisher": "The Irish News / Press Association"
   },
   {
    "title": "List of ongoing armed conflicts",

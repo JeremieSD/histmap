@@ -19,21 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Tisza won 141 of 199 seats on 12 April 2026, and Orbán conceded defeat. Magyar became prime minister on 9 May. With its two-thirds majority Tisza has changed the Fundamental Law: a limit of two four-year terms for prime ministers, and in July an amendment that ended the term of President Tamás Sulyok, who had Fidesz's backing. Parliament elected András Baka, a former Supreme Court president, on 11 August. Fidesz and its supporters protested against the removal. Parliament also abolished the Sovereignty Protection Office. Two Orbán-era ministers, Miklós Seszták and Balázs Hankó, were taken into custody in September, and György Matolcsy in October.",
+   "text": "Tisza won 141 of 199 seats on 12 April 2026, and Orbán conceded defeat. Magyar became prime minister on 9 May. With its two-thirds majority Tisza has changed the Fundamental Law: a limit of two four-year terms for prime ministers, and in July an amendment that ended the term of President Tamás Sulyok, who had Fidesz's backing. Parliament elected András Baka, a former Supreme Court president, on 11 August; he stays until a new constitution is adopted, for five years at most. Fidesz and its supporters protested against the removal. Parliament also abolished the Sovereignty Protection Office. Two Orbán-era ministers, Miklós Seszták and Balázs Hankó, were taken into custody in September, and György Matolcsy in October.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth was 0.7% in both 2024 and 2025, and the OECD expects 1.7% in 2026. Consumer prices rose 4.4% in 2025. The main change is the end of the dispute with the EU: in October the EU Council closed its conditionality procedure and released €4.2 billion, after Parliament passed anti-corruption laws. In November Parliament approved a 1% wealth tax, and the 2027 budget bill was submitted on 30 October.",
+   "text": "Growth was 0.7% in both 2024 and 2025, and the OECD expects 1.7% in 2026. In the third quarter of 2026 output was 1.5% higher than a year before, although a drought cut farm output by 28.3%. Inflation fell from 4.4% in 2025 to 2.2% in November. The main change is the end of the dispute with the EU: in October the EU Council closed its conditionality procedure and released €4.2 billion, after Parliament passed anti-corruption laws. In November Parliament approved a 1% wealth tax, and in December the 2027 budget, which doubles the family allowance and plans a deficit of 4.9% of output.",
    "refs": [
     1,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -48,7 +53,7 @@
    "text": "Magyar's government is pro-EU, and Magyar has voiced support for adopting the euro. Tisza does not support arming Ukraine or sending troops there. In June the government lifted a ban on 12 Ukrainian newspapers, and in September it expelled ten Russian diplomats for \"unacceptable activities\". In June Fidesz and Our Homeland Movement supporters protested against the EU migration pact, and the government limited residence permits for guest workers.",
    "refs": [
     1,
-    7
+    12
    ]
   }
  ],
@@ -57,7 +62,7 @@
    "likelihood": "likely",
    "text": "The economy picks up: the OECD forecasts growth of 1.7% in 2026, 2.1% in 2027 and 2.4% in 2028.",
    "refs": [
-    6
+    7
    ]
   },
   {
@@ -96,14 +101,14 @@
    "refs": [
     2,
     3,
-    10
+    15
    ]
   },
   {
    "date": "2031-08",
    "text": "Next presidential election",
    "refs": [
-    10
+    15
    ]
   }
  ],
@@ -121,7 +126,7 @@
   "refs": [
    2,
    3,
-   18
+   23
   ]
  },
  "parties": [
@@ -140,7 +145,7 @@
    "refs": [
     1,
     3,
-    7
+    12
    ]
   },
   {
@@ -158,7 +163,7 @@
    "refs": [
     1,
     3,
-    19
+    24
    ]
   },
   {
@@ -173,7 +178,7 @@
    ],
    "refs": [
     2,
-    20
+    25
    ]
   },
   {
@@ -190,15 +195,15 @@
    ],
    "refs": [
     2,
-    21
+    26
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Hungary. Registered crime fell from about 447,000 cases a year in 2010 to 154,000 in 2021.",
   "refs": [
-   8,
-   9
+   13,
+   14
   ],
   "groups": []
  },
@@ -209,18 +214,18 @@
     "title": "Population",
     "text": "Hungary has had fewer than two children per woman since about 1980, and the rate is 1.5 now. The UN expects only 1.6 in 2050. It projects a fall from 9.6 million people now to 8.7 million in 2050 and 7.5 million in 2100. People aged 65 or more grow from 21% to 27% of the population by 2050, while the working-age share drops from 64% to 59%. Fewer workers will have to support more pensioners.",
     "refs": [
-     11
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "Hungarians are fast users: 32% of people aged 15 to 64 used a generative AI tool in early 2026, up from 28% the year before and well above the world figure of 18.8%. The International Labour Organization (ILO) counts 32% of workers in occupations that generative AI can change, and 6.5% in jobs where most tasks could be automated. Hungary is a large maker of electronics and motor vehicles, so factory and office tasks are where the change will show first. The state has an AI strategy for 2025 to 2030, which builds on one from 2020. It is also building a 20-petaflop supercomputer, Levente, which is delayed. Schools teach the basics of AI in grades five and eleven. With a shrinking workforce, automation can ease shortages as well as threaten jobs.",
     "refs": [
-     11,
-     12,
-     13,
-     14,
-     15
+     16,
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
@@ -228,10 +233,10 @@
     "text": "Growth was only 0.7% in 2024 and 2025, and the OECD expects 1.7% in 2026. In October 2026 the EU released €4.2 billion after Parliament passed anti-corruption laws, which ended a long dispute with Brussels. Prime Minister Péter Magyar has said he wants to recover €20 billion of EU funds that the Commission withheld, to restart the economy. A smaller working-age population will make growth depend more on investment and productivity than on more workers.",
     "refs": [
      1,
-     6,
      7,
-     11,
-     16
+     12,
+     16,
+     21
     ]
    },
    {
@@ -239,7 +244,7 @@
     "text": "In July 2026 the Paks nuclear power plant had to cut its output because the water of the Danube was extremely low, and the government introduced emergency restrictions to deal with the resulting shortage of electricity. Paks is the only nuclear plant in the country and has a capacity of about 2,000 MW. Solar power grew from about 110 MW in 2015 to 1,920 MW in 2020. A plant that depends on river water is exposed to drought, so heat and low rivers can threaten the supply of electricity.",
     "refs": [
      1,
-     17
+     22
     ]
    }
   ]
@@ -266,6 +271,12 @@
    "date": "2026-12-06"
   },
   {
+   "title": "Orbán rendszerének páriája volt, most köztársasági elnök lett",
+   "url": "https://444.hu/2026/08/11/orban-rendszerenek-pariaja-volt-most-koztarsasagi-elnok-lett",
+   "date": "2026-08-11",
+   "publisher": "444"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
@@ -274,6 +285,30 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Felfelé módosította a KSH a GDP-becslését, a korábbiaknál jobban teljesített idén a magyar gazdaság",
+   "url": "https://telex.hu/gazdasag/2026/12/01/gdp-becsles-harmadik-negyedev-ksh-gazdasag",
+   "date": "2026-12-01",
+   "publisher": "Telex"
+  },
+  {
+   "title": "Az idei legmagasabb inflációs adatot hozta a november",
+   "url": "https://telex.hu/gazdasag/2026/12/08/inflacio-2026-november",
+   "date": "2026-12-08",
+   "publisher": "Telex"
+  },
+  {
+   "title": "Elfogadták a 2027-es költségvetést",
+   "url": "https://444.hu/2026/12/14/elfogadtak-a-2027-es-koltsegvetest",
+   "date": "2026-12-14",
+   "publisher": "444"
+  },
+  {
+   "title": "EU ends anti-corruption funding curbs on Hungary, freeing €4.2bn",
+   "url": "https://www.euronews.com/2026/10/13/eu-ends-anti-corruption-funding-curbs-on-hungary-freeing-42bn",
+   "date": "2026-10-13",
+   "publisher": "Euronews"
   },
   {
    "title": "Tisza Party",

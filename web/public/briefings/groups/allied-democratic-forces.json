@@ -1,0 +1,136 @@
+{
+ "id": "allied-democratic-forces",
+ "name": "Allied Democratic Forces",
+ "short": "ADF",
+ "on": [
+  [
+   "dr-congo",
+   "Allied Democratic Forces"
+  ],
+  [
+   "uganda",
+   "Allied Democratic Forces"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Jihadists of Ugandan origin, Islamic State branch",
+ "summary": "The Allied Democratic Forces (ADF) began in Uganda as rebels against the government. Today they live in forest camps in the east of the Democratic Republic of the Congo and belong to the Islamic State. They attack mostly civilians, and in 2026 they moved into new provinces.",
+ "facts": [
+  [
+   "Founded",
+   "In the mid-1990s, by Ugandan rebel groups"
+  ],
+  [
+   "Leader",
+   "Musa Baluku, since 2015"
+  ],
+  [
+   "Strength",
+   "1,500 to 2,000 members, about 600 of them adult male fighters (UN, 2026)"
+  ],
+  [
+   "Part of",
+   "Islamic State, since 2019"
+  ],
+  [
+   "Money",
+   "Ransoms, forced \"taxes\" on farmers, help from the Islamic State"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The ADF was formed in the mid-1990s, when several Ugandan rebel groups joined together. Some were nationalists. Others were militants of Tablighi Jamaat, an Islamic movement. Their first leader, Jamil Mukulu, was a Christian who had converted to Islam. In 1991 he led an attack on the offices of Uganda's national Muslim council, and he and hundreds of his followers went to prison. The ADF fought the Ugandan government from the Rwenzori Mountains in the west of the country, with support from Sudan, which had a dispute with Uganda. Since the late 1990s it has operated from the forests of eastern Congo. Mukulu was arrested in Tanzania in 2015. His deputy, Musa Baluku, took over and swore loyalty to the Islamic State in 2019.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "In its first years the ADF wanted to overthrow the Ugandan government. Some of its members also wanted an Islamic state, and others more power for the Konjo, a people of the region. Since 2019 it has had the aim of the Islamic State: one Islamic state, or caliphate, for the whole world. Baluku says that the ADF no longer exists and that his men are now the Islamic State's Central Africa Province, but the government, the UN and local people still use the old name. The group lives in hidden camps, which have their own security service, prison, clinics and schools. Women and girls who had been held there told Amnesty International that they were forced to become Muslims and were given to fighters as \"wives\".",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "The camps can hold up to 1,000 people: fighters, their families and captives. Small groups leave them, attack villages, farms and mines, and disappear into the forest. The group sometimes fights soldiers, but its main targets in recent years have been civilians. In 2025 it killed more civilians than any other non-state armed group but one. The UN reported more than 80 attacks and over 400 deaths between January and May 2026. It has also attacked in Uganda, where it killed 42 people at a school in Mpondwe in 2023. The ADF takes hostages for ransom and makes farmers pay \"taxes\", above all in Ituri province. UN experts say that it also gets money, technical help and guidance from the Islamic State.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The ADF is the Islamic State's branch in Congo, and the Islamic State has claimed attacks by its fighters. Not all members accepted this. A small part stayed loyal to Mukulu and broke away; Baluku's men and the Ugandan army destroyed it in January 2023. Its main enemies are the armies of Congo and Uganda, which have fought it together since November 2021 in Operation Shujaa. The UN Security Council has sanctions on the ADF, and Uganda and the United States list it as a terrorist organisation. Another war in eastern Congo, against the M23 rebels, has helped it: the Congolese army moved soldiers to that front, and the ADF used the gaps, according to Amnesty International.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "The joint operation drove the ADF from its old strongholds around the city of Beni in North Kivu, but the group moved north. In 2026 it spread from North Kivu and Ituri into the provinces of Tshopo and Haut-Uélé, where it made its first attack in May. It also came back to the Beni area: attacks there killed at least 61 civilians between 30 May and 15 July, according to Human Rights Watch. On 5 November it attacked the village of Cantine, where the World Health Organization reported 66 civilians killed. The violence also slows the fight against an epidemic of the Ebola virus, which had killed more than 6,000 people in the region by the end of November. Musa Baluku still commands the group.",
+   "refs": [
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "islamic-state",
+   "how": "The ADF is its branch in Congo since 2019"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Allied Democratic Forces",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392747980",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "“I’d never seen so many bodies”: War crimes by the Allied Democratic Forces in the eastern Democratic Republic of Congo",
+   "url": "https://www.amnesty.org/en/wp-content/uploads/2026/05/AFR6208602026ENGLISH.pdf",
+   "date": "2026-05",
+   "publisher": "Amnesty International"
+  },
+  {
+   "title": "Allied Democratic Forces insurgency",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392777303",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Islamic State – Central Africa Province",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389612479",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
+   "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
+   "date": "2026-12-02",
+   "publisher": "Human Rights Watch"
+  },
+  {
+   "title": "Twenty-third report of the Secretary-General on the threat posed by ISIL (Da’esh)",
+   "url": "https://www.ecoi.net/en/file/local/2143668/n2618511.pdf",
+   "date": "2026-07-31",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "Thirty-eighth report of the Monitoring Team on ISIL and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "UN Security Council"
+  }
+ ]
+}

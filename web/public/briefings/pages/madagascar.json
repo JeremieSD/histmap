@@ -2,7 +2,7 @@
  "id": "madagascar",
  "name": "Madagascar",
  "asOf": "2026-12-22",
- "summary": "Madagascar is run by Colonel Michael Randrianirina, who took power in October 2025 after protests and a military takeover, and who has set a presidential election for September 2027. A cyclone, fuel shortages and a prosecution of the old leaders mark 2026.",
+ "summary": "Madagascar is run by Colonel Michael Randrianirina, who took power in October 2025 after protests and a military takeover. A constitutional referendum is planned for 2027, and the presidential election may come later. A cyclone, fuel shortages and a prosecution of the old leaders mark 2026.",
  "system": "Military-led transitional government",
  "leaders": [
   {
@@ -19,10 +19,13 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Protests over power and water cuts began in September 2025. Soldiers of the CAPSAT unit, led by Randrianirina, joined them, and President Andry Rajoelina fled the country. The National Assembly impeached him, and Randrianirina suspended the constitution, the Senate and other bodies, and was sworn in on 17 October 2025 as head of the Council of the Presidency for the Re-Foundation of the Republic. In March 2026 he dismissed the prime minister and named the anti-corruption chief Mamitiana Rajaonarison. In May the High Constitutional Court rejected a petition to remove him. On 4 December an anti-corruption court issued Interpol warrants for Rajoelina and the former prime minister Christian Ntsay.",
+   "text": "Protests over power and water cuts began in September 2025. Soldiers of the CAPSAT unit, led by Randrianirina, joined them, and President Andry Rajoelina fled the country. The National Assembly impeached him, and Randrianirina suspended the constitution, the Senate and other bodies, and was sworn in on 17 October 2025 as head of the Council of the Presidency for the Re-Foundation of the Republic. In March 2026 he dismissed the prime minister and named the anti-corruption chief Mamitiana Rajaonarison. In November the Assembly, where a new platform that supports him (VFM) is now the main force, replaced its Speaker with Marco Tsaradia. A constitutional referendum is now to come before the presidential election set for September 2027, which may be delayed. On 4 December an anti-corruption court issued Interpol warrants for Rajoelina and the former prime minister Christian Ntsay.",
    "refs": [
     1,
-    2
+    2,
+    3,
+    4,
+    5
    ]
   },
   {
@@ -34,58 +37,59 @@
   },
   {
    "title": "Economy",
-   "text": "Madagascar is one of the poorest countries: poverty estimates for 2025 range from 66.5% of people (World Bank) to about 80% (a $2.15-a-day line). Two cyclones hit in early 2026, and Gezani destroyed about 75% of the city of Toamasina and killed at least 59 people. In April fuel shortages linked to the 2026 Iran war led to a 15-day energy emergency. In January the government lifted a 16-year ban on new mining permits, except for gold.",
+   "text": "Madagascar is one of the poorest countries: poverty estimates for 2025 range from 66.5% of people (World Bank) to about 80% (a $2.15-a-day line). Two cyclones hit in early 2026, and Gezani destroyed about 75% of the city of Toamasina and killed at least 59 people. In April fuel shortages linked to the 2026 Iran war led to a 15-day energy emergency. In January the government lifted a 16-year ban on new mining permits, except for gold. Inflation rose from 6.8% in March to 8.6% in September, says the central bank.",
    "refs": [
     1,
-    3,
-    4
+    6,
+    7,
+    8
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A presidential election takes place in September 2027, a date that the junta's own council set. Until then the transitional government under Randrianirina governs the country.",
+   "text": "A referendum on a new constitution takes place in 2027, before any presidential election. Until then the transitional government under Randrianirina governs the country.",
    "refs": [
     2,
-    6
+    3
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Randrianirina keeps this timetable, and whether he stands, is undecided. He promised a referendum on a new order in 2025, and the constitution has been suspended since then.",
+   "text": "When the presidential election takes place, and whether Randrianirina stands, is undecided. His council had set September 2027, but the referendum must come first and the national consultation for it is late. The constitution has been suspended since 2025.",
    "refs": [
-    2
+    2,
+    3
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy recovers slowly: the World Bank forecasts growth of 3.8% in 2026 and 4.5% in 2027, after 3% in 2025.",
    "refs": [
-    7
+    10
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2027-09",
-   "text": "Presidential election, as set by the Council of the Presidency",
+   "date": "2027",
+   "text": "Referendum on a new constitution, planned before the presidential election",
    "refs": [
-    2,
-    6
+    3
    ]
   },
   {
    "date": "2029-07",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    6
+    11
    ]
   }
  ],
  "next": {
-  "date": "2027-09",
-  "what": "Presidential election",
+  "date": "2027",
+  "what": "Referendum on a new constitution",
   "by": false
  },
  "chamber": {
@@ -93,11 +97,14 @@
   "seats": 163
  },
  "partiesNote": {
-  "text": "The Assembly dates from the election of May 2024, and the Senate is suspended. Where the Assembly's groups stand towards the junta is unclear. The bloc of the former president, Andry Rajoelina, holds 84 of the 163 seats, and 50 members are independents.",
+  "text": "The Assembly dates from the election of May 2024, and the Senate is suspended. The bloc of the former president, Andry Rajoelina (IRMAR), won 84 of the 163 seats, and 50 members were independents. The bloc broke up after his fall. Many of its members and of the independents are now in VFM, which had 87 deputies in August 2026 and says that it now has more than 100. TIM has members in the government, but the two are in open dispute.",
   "refs": [
-   3,
-   15,
-   16
+   4,
+   6,
+   19,
+   20,
+   21,
+   22
   ]
  },
  "parties": [
@@ -108,41 +115,48 @@
    "position": "Military-led",
    "seats": null,
    "aims": [
-    "Hold a presidential election in September 2027",
-    "A referendum on a new democratic order, which Randrianirina promised in 2025"
+    "Hold a constitutional referendum in 2027, before a presidential election",
+    "Base the draft of the new constitution on the results of a national consultation"
    ],
    "refs": [
-    2
-   ]
-  },
-  {
-   "name": "Together with President Andry Rajoelina",
-   "short": "IRMAR",
-   "role": "opposition",
-   "position": "Centre-left, Young Malagasies Determined",
-   "seats": 84,
-   "aims": [],
-   "refs": [
-    15,
-    16,
-    17
+    2,
+    3
    ]
   },
   {
    "name": "Tiako i Madagasikara",
    "short": "TIM",
-   "role": "opposition",
+   "role": "government",
    "position": "Liberal conservative, populist",
    "seats": 22,
    "aims": [
+    "Hold the presidential election before 14 October 2027, with a candidate of its own",
     "Open Madagascar more to the countries of Southern Africa and build development through regional cooperation",
     "Create wealth through work, production and innovation"
    ],
    "refs": [
-    15,
-    16,
-    18,
-    19
+    19,
+    20,
+    21,
+    23,
+    24
+   ]
+  },
+  {
+   "name": "Vondrona ho an'ny Fihavaozan'i Madagasikara",
+   "short": "VFM",
+   "role": "support",
+   "position": "Pro-government platform of deputies",
+   "seats": 87,
+   "aims": [
+    "Prevent the dissolution of the National Assembly",
+    "Take part in the political dialogue of the head of state",
+    "Support Randrianirina if he stands for president"
+   ],
+   "refs": [
+    4,
+    22,
+    25
    ]
   },
   {
@@ -151,10 +165,13 @@
    "role": "opposition",
    "position": null,
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Turn subsistence farming into organised farming for the market, with fertiliser and free training for farmers"
+   ],
    "refs": [
-    15,
-    16
+    19,
+    20,
+    26
    ]
   }
  ],
@@ -163,8 +180,8 @@
   "refs": [
    1,
    2,
-   3,
-   5
+   6,
+   9
   ],
   "groups": []
  },
@@ -175,21 +192,21 @@
     "title": "Population",
     "text": "The UN expects Madagascar to grow from 33.5 million people in 2026 to 53.2 million in 2050, and to 85.3 million in 2100. A woman has 3.8 children on average, falling to 2.8 in 2050. The median age is 19, and the working-age share rises from 58% to 63% by 2050. The last census, in 2018, counted 25.7 million, and the UN figure projects growth since then. The population grows by 2.4% a year, faster than the economy's growth of about 3%, so income per person grows slowly and schools and jobs must grow faster than they do now. 17 million rural people live more than 2 km from an all-season road, which makes it harder for new workers to reach markets.",
     "refs": [
-     3,
-     4,
-     8,
-     9
+     6,
+     7,
+     12,
+     13
     ]
    },
    {
     "title": "AI and work",
     "text": "AI will change few jobs in Madagascar soon: in 2022 about 4% of workers were in occupations that it can change, and 0.7% in jobs where most tasks could be automated. In early 2026, 11% of people aged 15 to 64 used a generative AI tool. Most people do subsistence farming, human capital is among the lowest in the world, and roads, power and digital networks are weak, so the first effects will be at the margin: advice for farmers, health and schools where a connection exists. The customs service is the first public body to use AI: with IMF help it uses image analysis and risk scoring, and it reported customs revenue 68% higher in January 2025 than a year before.",
     "refs": [
-     4,
-     10,
-     11,
-     12,
-     13
+     7,
+     14,
+     15,
+     16,
+     17
     ]
    },
    {
@@ -197,15 +214,15 @@
     "text": "Growth has averaged about 3% a year since the 2010s, which is not enough to create jobs or cut poverty while the population grows by 2.4%. Poverty was estimated at 66.5% in 2025. The World Bank points to low-productivity subsistence farming, weak infrastructure and recurring disasters as the causes, and asks for reform of governance and for better farm productivity. In 2026 the country is also in a political transition after the military takeover. How the next government handles energy, roads and cyclone damage will set the pace.",
     "refs": [
      1,
-     4
+     7
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Madagascar has the highest risk of cyclones in Africa, three to four a year, and the violent ones have doubled in the 25 years before 2018. Cyclones Gezani and Fytia hit in February 2026, and $60 million was mobilised for the response. The dry season is getting longer, and 80% of people live from farming. The 2021–2022 famine in the south followed the worst drought in four decades; an attribution study found that climate change may have raised the odds of the low rain only slightly, and that poverty, poor infrastructure and dependence on rain were the main factors. In 2018 two thirds of rural people and half of town people lacked safe drinking water. On energy, 760,000 households and companies gained access through grid and off-grid projects.",
     "refs": [
-     4,
-     14
+     7,
+     18
     ]
    }
   ]
@@ -222,6 +239,24 @@
    "date": "2026-11-21"
   },
   {
+   "title": "Madagascar: Calendrier Electoral - Tout pour le référendum en 2027",
+   "url": "https://fr.allafrica.com/stories/202611180409.html",
+   "date": "2026-11-18",
+   "publisher": "L'Express de Madagascar (via allAfrica)"
+  },
+  {
+   "title": "Madagascar: Assemblée Nationale - L'échiquier politique se redessine",
+   "url": "https://fr.allafrica.com/stories/202611250421.html",
+   "date": "2026-11-25",
+   "publisher": "L'Express de Madagascar (via allAfrica)"
+  },
+  {
+   "title": "Madagascar: Parlement - Marco Tsaradia, plébiscité président de l'Assemblée nationale",
+   "url": "https://fr.allafrica.com/stories/202611260454.html",
+   "date": "2026-11-26",
+   "publisher": "Midi Madagasikara (via allAfrica)"
+  },
+  {
    "title": "Madagascar",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391513102",
    "date": "2026-12-14"
@@ -233,18 +268,24 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Madagascar: Conjoncture - L'inflation érode le pouvoir d'achat",
+   "url": "https://fr.allafrica.com/stories/202611060441.html",
+   "date": "2026-11-06",
+   "publisher": "L'Express de Madagascar (via allAfrica)"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
+   "title": "World Bank: World Development Indicators and Global Economic Prospects",
+   "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
   },
   {
-   "title": "World Bank: World Development Indicators and Global Economic Prospects",
-   "url": "https://data.worldbank.org/",
+   "title": "List of next general elections",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
   },
   {
@@ -295,9 +336,16 @@
    "date": "2026-10-01"
   },
   {
-   "title": "Young Malagasies Determined",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390063299",
-   "date": "2026-12-07"
+   "title": "Madagascar: Gouvernement - Les ministres TIM en posture délicate",
+   "url": "https://fr.allafrica.com/stories/202612070607.html",
+   "date": "2026-12-07",
+   "publisher": "Midi Madagasikara (via allAfrica)"
+  },
+  {
+   "title": "Vovonan'ny Fihavaozan'i Madagasikara : « Nous ne défendons pas nos sièges »",
+   "url": "https://newsmada.com/?p=191386",
+   "date": "2026-08-13",
+   "publisher": "Newsmada"
   },
   {
    "title": "Tiako i Madagasikara",
@@ -309,6 +357,18 @@
    "url": "https://fr.allafrica.com/stories/202607060542.html",
    "date": "2026-07-06",
    "publisher": "L'Express de Madagascar (via allAfrica)"
+  },
+  {
+   "title": "Madagascar: Assemblée nationale - Des députés font front face au dialogue politique",
+   "url": "https://fr.allafrica.com/stories/202608120074.html",
+   "date": "2026-08-12",
+   "publisher": "L'Express de Madagascar (via allAfrica)"
+  },
+  {
+   "title": "Madagascar: Parti FIVOI - L'offensive de charme auprès du monde rural s'intensifie",
+   "url": "https://fr.allafrica.com/stories/202612100345.html",
+   "date": "2026-12-10",
+   "publisher": "Midi Madagasikara (via allAfrica)"
   }
  ]
 }

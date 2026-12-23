@@ -1,0 +1,157 @@
+{
+ "id": "russian-volunteer-corps",
+ "name": "Russian Volunteer Corps",
+ "short": "RVC",
+ "on": [
+  [
+   "russia",
+   "Russian Volunteer Corps"
+  ],
+  [
+   "ukraine",
+   "Russian Volunteer Corps"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Russian anti-Putin unit in Ukraine's army",
+ "summary": "A unit of Russian citizens who fight for Ukraine against Russia. It serves under Ukraine's military intelligence and became known in 2023 for raids into Russian border regions. In 2026 it fights mostly at the front inside Ukraine. Its commander is often described as far-right or neo-Nazi; the corps calls itself right-wing conservative.",
+ "facts": [
+  [
+   "Founded",
+   "August 2022, in Ukraine"
+  ],
+  [
+   "Leader",
+   "Denis Kapustin"
+  ],
+  [
+   "Strength",
+   "Several hundred fighters (2026, says its chief of staff)"
+  ],
+  [
+   "Part of",
+   "Ukraine's military intelligence (HUR)"
+  ],
+  [
+   "Allies",
+   "Freedom of Russia Legion, in border raids"
+  ],
+  [
+   "Money",
+   "Salaries from Ukraine's defence ministry (reported, not verified)"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The corps was formed in Ukraine in August 2022, in the first year of Russia's full invasion. Its founder and commander is Denis Kapustin, a Russian who had moved to Ukraine. Ukraine's military intelligence, known as HUR, stood behind it. Some of its first members were Russians who had fought for Ukraine since 2014, and most of its leaders are right-wing Russian emigrants. At first the unit was not a part of the army; Kapustin says that it had to ask Ukraine's president for permission to fight. It became known on 2 March 2023, when its fighters entered two villages in Russia's Bryansk region and called on Russians to rise up. Russia spoke of a terrorist attack that killed two civilians. Ukrainian officials at first denied any part in it.",
+   "refs": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The corps says that it wants to defend Ukraine and to overthrow the government of Vladimir Putin. It calls itself a political as well as a military organisation. Its manifesto of May 2023 asks for a \"Russian nation-state\". Members speak of a smaller state for ethnic Russians that lives in peace with its neighbours, and of self-determination for Russia's other peoples. Its views are disputed. Outside descriptions go from far-right and white nationalist to neo-Nazi, and a researcher has called Kapustin a key figure among Europe's right-wing extremists. Kapustin has said that he would not take a Black, gay or transgender person into the corps. The corps rejects extremist labels and calls itself right-wing conservative. Kapustin says that former supporters of the opposition leader Alexei Navalny also serve in it.",
+   "refs": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "Short raids into Russia made the corps known. On 22 May 2023 it entered the Belgorod region together with the Freedom of Russia Legion, another unit of Russians who fight for Ukraine. Kapustin said that his fighters left after 24 hours. The two units raided the region again in June 2023. In March 2024 they entered the Kursk and Belgorod regions and claimed control of two villages. Such operations are now less than 15% of its work, its chief of staff said in 2026; it mostly serves at the front in Ukraine. Its exact size is secret, but it speaks of hundreds of people, up to a fifth of them former prisoners of war. Reports that Ukraine's defence ministry pays its fighters regular salaries were not verified.",
+   "refs": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The corps serves under HUR, which directs it through one of its special units. When it raided Russia, Ukraine's military denied taking part and said that these were Russian citizens acting against Putin. Russia blamed Ukrainian saboteurs. The Freedom of Russia Legion took part in the same raids, but the two are separate. The corps says that it has \"a different ideological base\". Ilya Ponomarev, a former Russian member of parliament, said that both signed an agreement of armed anti-Putin groups in August 2022; the corps denied that it signed. Russia lists the corps as a terrorist organisation, and a court there sentenced Kapustin to life in prison in absentia. German authorities have warned that the corps helps Russian propaganda, which presents the invasion as a fight against Nazis.",
+   "refs": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "In December 2025 the corps announced that a drone had killed Kapustin. On 1 January 2026 HUR said that he was alive: the false news was part of an operation against people whom Russia had paid to kill him. In mid-2026 the corps fought at the front in the Zaporizhzhia region, in Ukraine's south-east. In September 2026 two Ukrainian services clashed over it. The security service, the SBU, had detained its deputy commander, Stepan Kaplunov, and accused him of preparing a murder for Russia's secret service, the FSB. Men of the SBU and HUR then shot at each other in Kyiv. Kaplunov denied the claim and said that he had confessed under pressure. He was released without charge. Kapustin still leads the corps.",
+   "refs": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "freedom-of-russia-legion",
+   "how": "Partner in raids into Russia, but with other political views"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Russian Volunteer Corps",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392714250",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Denis Kapustin (militant)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392714227",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Explainer: What's behind the standoff between Ukraine's two intelligence agencies?",
+   "url": "https://kyivindependent.com/explainer-whats-behind-the-standoff-between-two-ukrainian-intelligence-agencies/",
+   "date": "2026-09-04",
+   "publisher": "The Kyiv Independent"
+  },
+  {
+   "title": "«Русский добровольческий корпус» сообщил, что его командир Денис Капустин погиб",
+   "url": "https://meduza.io/feature/2025/12/27/russkiy-dobrovolcheskiy-korpus-soobschil-chto-ego-komandir-denis-kapustin-pogib",
+   "date": "2025-12-27",
+   "publisher": "Meduza"
+  },
+  {
+   "title": "Представитель РДК в разговоре с LRT: «Русские должны бороться с режимом с оружием в руках»",
+   "url": "https://www.lrt.lt/ru/novosti/17/2855432/predstavitel-rdk-v-razgovore-s-lrt-russkie-dolzhny-borot-sia-s-rezhimom-s-oruzhiem-v-rukakh",
+   "date": "2026-03-04",
+   "publisher": "LRT"
+  },
+  {
+   "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391551042",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "«За меня в россии дают $1,5 млн». Начальник штаба русского добровольческого корпуса, который воюет за Украину, о 17 покушениях и брате в армии рф",
+   "url": "https://hromadske.ua/ru/amp/voyna/266551-za-menya-v-rossii-dayut-15-mln-nachalnik-shtaba-russkogo-dobrovolcheskogo-korpusa-kotoryy-voyuet-za-ukrainu-o-17-pokusheniyah-i-brate-v-armii-rf",
+   "date": "2026-07-01",
+   "publisher": "hromadske"
+  },
+  {
+   "title": "Alleged Confession Video Raises More Questions About Ukrainian Security Agencies' Shoot-Out",
+   "url": "https://www.globalsecurity.org/intell/library/news/2026/intell-260904-rferl01.htm",
+   "date": "2026-09-04",
+   "publisher": "Radio Free Europe/Radio Liberty (copy at GlobalSecurity.org)"
+  },
+  {
+   "title": "Российское общество сейчас живет в ожидании катастрофы: большое интервью с командиром РДК Денисом Капустиным",
+   "url": "https://24tv.ua/ru/intervju-komandirom-rdk-denisom-kapustinym-24-kanal_n3104519",
+   "date": "2026-07-13",
+   "publisher": "24 Канал"
+  }
+ ]
+}

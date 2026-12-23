@@ -2,7 +2,7 @@
  "id": "somalia",
  "name": "Somalia",
  "asOf": "2026-12-22",
- "summary": "Somalia is in a constitutional crisis: the four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026 with no election planned. The federal government is also in conflict with regional states, and al-Shabaab holds much of the rural south.",
+ "summary": "Somalia is in a constitutional crisis: the four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026, and the opposition rejects the elections that his government plans for April and May 2027. Regional forces fight the federal government, and al-Shabaab holds much of the rural south.",
  "system": "Federal parliamentary republic",
  "leaders": [
   {
@@ -19,29 +19,35 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The constitutional term of President Hassan Sheikh Mohamud formally ended on 15 May 2026, with no plan for the next election. Talks between the federal government and the opposition Somali Future Council, mediated by the United Kingdom and the United States, collapsed that day over the electoral process. Puntland's government said federal mandates have ended and that the institutions are in a transitional phase. Reports differ on who holds the presidency: Aden Madobe is named acting president since 15 May, while Hassan Sheikh Mohamud is still called president, with his status disputed. In March the Federal Parliament voted for a new constitution that allows direct election of MPs.",
+   "text": "The four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026. He stays in office because parliament had lengthened the terms by a year in a new constitution, in a vote that the opposition boycotted. On 5 November the Supreme Court ruled that the longer terms do not apply to him or to this parliament; the government rejected the ruling and replaced the chief justice. The electoral commission has set a parliamentary election for 15 April 2027, with a direct vote of the citizens instead of a choice by clan elders, and the election of the president for 15 May. The opposition Somali Future Council, which includes two former presidents and the leaders of Puntland and Jubaland, rejects this plan. It boycotted talks in November and wants foreign mediation.",
    "refs": [
     1,
-    2
+    2,
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Security",
-   "text": "The Somali Civil War continues. The Al-Shabaab group controls much of the rural south. In April the defence ministry said security forces killed 27 al-Shabaab fighters in Jubaland. Pirates hijacked several ships off Puntland from April to October. In the south-west, the army took Baidoa on 30 March after the regional president Abdiaziz Laftagareen cut ties with the federal government two weeks earlier, and at least 40 fighters died there in clashes on 6 December. In August Puntland forces seized a federal military camp near Galkayo.",
+   "text": "The Somali Civil War continues. The Al-Shabaab group controls much of the rural south. In April the defence ministry said security forces killed 27 al-Shabaab fighters in Jubaland. Pirates hijacked several ships off Puntland from April to October. In the south-west, the army took Baidoa on 30 March, and the regional president Abdiaziz Laftagareen, who had cut ties with the federal government, had to leave. His fighters attacked on 6 December and took most of the city within days; dozens of people died, and the federal troops retreated to the airport base. In August Puntland forces seized a federal military camp near Galkayo.",
    "refs": [
     2,
-    3
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Most people herd animals or farm, and money sent home by Somalis abroad is a main source of income. Growth was 3.1% in 2025, and the World Bank now expects 2.5% in 2026. Inflation rose to 6.7% in July 2026 on higher food and fuel prices. Unemployment is about 19%. Hunger is severe: close to 6 million people, one third of the population, face serious food shortages. In January the United States suspended all aid to the federal government after allegations of theft of food aid.",
+   "text": "Most people herd animals or farm, and money sent home by Somalis abroad is a main source of income. Growth was 3.1% in 2025, and the World Bank now expects 2.5% in 2026. Inflation was 6.5% in October 2026, says the statistics office, after more than 8% in June. Unemployment is about 19%. Hunger is severe: 5.3 million people faced severe food shortages at the end of 2026, but the risk of famine around Baidoa has passed. In January the United States suspended all aid to the federal government after allegations of theft of food aid.",
    "refs": [
     1,
     2,
-    4,
-    5,
-    6
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -49,16 +55,19 @@
    "text": "Relations with the United Arab Emirates have broken down: Somalia cancelled all bilateral agreements in January and expelled the Emirati ambassador in November, accusing the UAE of backing armed forces outside federal control. In February it signed a military cooperation agreement with Saudi Arabia. In January Israel recognised Somaliland, which declared itself a country and has been effectively independent since the early 1990s, and its foreign minister visited the territory.",
    "refs": [
     2,
-    3
+    6
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "open",
-   "text": "How the crisis over the mandate ends is undecided. It depends on whether the government and the opposition Somali Future Council agree on an electoral process, which they could not do in May 2026.",
+   "text": "How the crisis over the mandate ends is undecided. In November the Supreme Court ruled that the longer terms do not apply to the president, and the government rejected this. The opposition rejects the elections set for April and May 2027. It depends on an agreement about the vote.",
    "refs": [
-    2
+    2,
+    3,
+    4,
+    5
    ]
   },
   {
@@ -72,13 +81,32 @@
    "likelihood": "likely",
    "text": "Growth stays low: the World Bank expects 2.5% in 2026 and a slow recovery after that, while aid cuts, drought and the Middle East conflict add risk.",
    "refs": [
-    5,
-    6
+    9,
+    10
    ]
   }
  ],
- "calendar": [],
- "next": null,
+ "calendar": [
+  {
+   "date": "2027-04-15",
+   "text": "Parliamentary election set by the electoral commission; the opposition rejects the plan",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "text": "Election of the president, also disputed",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "next": {
+  "date": "2027-04-15",
+  "what": "Parliamentary election (disputed)",
+  "by": false
+ },
  "chamber": {
   "name": "House of the People",
   "seats": 275
@@ -87,8 +115,8 @@
   "text": "Somalia has had no direct multi-party election since 1969: the parliament is chosen indirectly and then elects the president. The mandate of the federal institutions is disputed. Al-Shabaab, which is not a party, controls much of the rural south.",
   "refs": [
    2,
-   3,
-   27
+   6,
+   36
   ]
  },
  "parties": [
@@ -101,7 +129,7 @@
    "aims": [],
    "refs": [
     2,
-    28
+    37
    ]
   },
   {
@@ -114,7 +142,7 @@
     "Opposed the electoral changes of President Hassan Sheikh Mohamud in 2023, among them a longer term limit from four to five years"
    ],
    "refs": [
-    29
+    38
    ]
   },
   {
@@ -125,24 +153,25 @@
    "seats": null,
    "aims": [],
    "refs": [
-    30
+    39
    ]
   }
  ],
  "armed": {
-  "text": "Somalia's state collapsed in 1991, and the federal government set up in 2012 was the first permanent central government since the civil war began. About 3,900 people died in the fighting in 2025 and about 3,000 in the first three quarters of 2026. Al-Shabaab, an al-Qaeda branch, fights the federal government and holds much of the rural south and centre. The United States backs government forces with drone strikes, intelligence and training. A second conflict has grown since 2024: Puntland, Jubaland and South West State ended their recognition of the federal government, and clashes followed in Jubaland and the south-west. Somaliland has been effectively independent since the early 1990s. Pirates also hijacked ships off Puntland in 2026.",
+  "text": "Somalia's state collapsed in 1991, and a permanent federal government has existed only since 2012. About 3,900 people died in the fighting in 2025 and about 3,000 in the first three quarters of 2026. Al-Shabaab, an al-Qaeda branch, fights the federal government and holds much of the rural south and centre. The United States backs government forces with drone strikes and training. A second conflict has grown since 2024: Puntland, Jubaland and South West State ended their recognition of the federal government, and clashes followed in Jubaland and the south-west, where fighters of the former regional president took most of Baidoa in December 2026. Somaliland has been effectively independent since the early 1990s. Pirates hijacked ships off Puntland in 2026.",
   "refs": [
    1,
    2,
-   3,
+   6,
    7,
-   8,
-   9,
-   10,
-   11,
-   12,
    13,
-   14
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
   ],
   "groups": [
    {
@@ -151,18 +180,21 @@
     "stance": "fights",
     "kind": "Jihadists, al-Qaeda branch",
     "area": "Large parts of southern and central Somalia, mostly rural; it also fights Islamic State fighters in the north",
-    "strength": "7,000 to 12,000 fighters (2023 UN estimate)",
+    "strength": "7,000 to 12,000 fighters (2023, UN); up to 18,000 (2026, US Congress researchers)",
     "aims": [
      "Overthrow of the central government, the exit of foreign forces and an Islamic state under its own reading of sharia"
     ],
-    "now": "An al-Qaeda affiliate since 2012, it controls a patchwork of mostly rural areas that some observers call a quasi-state. It fights the government and African Union troops. On 14 April 2026, a defence ministry operation killed 27 of its fighters in Jubaland.",
+    "now": "An al-Qaeda affiliate since 2012, it holds a patchwork of mostly rural areas and takes taxes there. It fights the government and African Union troops. Government advances in early 2026 slowed in May, and the group has gained ground since then, helped by the political crisis.",
     "refs": [
      2,
-     11,
-     12,
-     15,
-     16,
-     17
+     17,
+     18,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
@@ -175,9 +207,9 @@
     "aims": [],
     "now": "Fights al-Shabaab; it began in 2015 when pro-Islamic State fighters left al-Shabaab. Its fighters come mainly from one subclan, the Majeerteen. The United States has carried out military operations against it in Puntland.",
     "refs": [
-     11,
      17,
-     18
+     23,
+     27
     ]
    },
    {
@@ -192,9 +224,9 @@
     ],
     "now": "In conflict with the federal government since December 2024, in a dispute that followed the re-election of President Ahmed Madobe for a third term. Jubaland forces captured districts in the south and kept Ras Kamboni; about 600 federal soldiers went into Kenya.",
     "refs": [
-     8,
-     19,
-     20
+     14,
+     28,
+     29
     ]
    },
    {
@@ -209,9 +241,9 @@
     "refs": [
      1,
      2,
-     3,
-     14,
-     21
+     6,
+     20,
+     30
     ]
    },
    {
@@ -225,8 +257,8 @@
     "now": "Hijacked an oil tanker and a cargo vessel off Puntland in April 2026, another oil tanker in August, and a fishing boat in October. An EU naval operation, Atalanta, has fought piracy since 2008.",
     "refs": [
      2,
-     13,
-     22
+     19,
+     31
     ]
    }
   ]
@@ -238,40 +270,40 @@
     "title": "Population",
     "text": "A woman in Somalia has 5.8 children on average, one of the highest rates in the world, and the median age is 16. The UN expects the rate to fall only slowly, to 3.6 in 2050 and 2.2 in 2100. The population then grows from about 20 million now to 37 million in 2050 and 67 million in 2100. The World Bank counts that nearly 500,000 young people enter the labour force each year, but only about 80,000 jobs are created. This gap, and not the total number, is the main fact for the next decades.",
     "refs": [
-     6,
-     23
+     10,
+     32
     ]
    },
    {
     "title": "AI and work",
     "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% in the world. A company, Dalkom Somalia, is building a data centre in Mogadishu. The World Bank sees the gain for poorer countries in help for farmers, medical diagnosis and teaching, but warns that without reliable electricity, internet and skills AI widens gaps. With a fragile state and weak power supply, these basics come first.",
     "refs": [
-     24,
-     25,
-     26
+     33,
+     34,
+     35
     ]
    },
    {
     "title": "Economy",
     "text": "Growth slowed to 3.1% in 2025 as foreign aid fell and drought hit farms, and the World Bank sees 2.5% in 2026. The country depends on imports and aid and has a narrow base of exports. Debt relief and membership of the East African Community since 2024 give it more room, and the World Bank points to fast urban growth, mobile connections and investment in ports, fisheries and farming as openings. Weak institutions and an unfinished federal system limit investment and jobs.",
     "refs": [
-     6
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Somalia is the second most climate-vulnerable country in the world. It has had three major droughts since 2010, recurring floods and locust swarms. Temperatures rose 1 to 1.5°C since 1991, and droughts and floods are likely to become more intense. Because the population grows, the water available for each person could fall by half by 2080, although the estimates are very uncertain. Rising seas threaten coastal communities in the south, including Mogadishu. These pressures come on top of conflict and are expected to strain water and farmland, which could add to instability.",
     "refs": [
-     16
+     22
     ]
    },
    {
     "title": "Power and security",
     "text": "The question that will shape Somalia is whether the federal state can agree with its regions. A constitutional crisis since 2024 has split the federal government from Puntland, Jubaland and South West State, and the terms of the president and parliament have been extended without an election. Al-Shabaab holds large rural areas and the African Union mission has money problems. Whether Somalia holds a direct vote, as a new constitution foresees, and whether the regions accept the result, will decide if the state can face the armed groups.",
     "refs": [
-     8,
-     9,
-     12
+     14,
+     15,
+     18
     ]
    }
   ]
@@ -288,9 +320,33 @@
    "date": "2026-12-18"
   },
   {
+   "title": "Somalia says it will hold elections in 2027",
+   "url": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027",
+   "date": "2026-10-15",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Somalia's constitutional overhaul tests its fragile federal bargain",
+   "url": "https://www.aljazeera.com/news/2026/11/19/somalias-constitutional-overhaul-tests-its-fragile-federal-bargain",
+   "date": "2026-11-19",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Somalia: Opposition Boycotts Hassan Sheikh's Talks Over Lack of International Mediation",
+   "url": "https://www.garoweonline.com/en/news/somalia/somalia-opposition-boycotts-hassan-sheikh-s-talks-over-lack-of-international-mediation",
+   "date": "2026-11-14",
+   "publisher": "Garowe Online"
+  },
+  {
    "title": "Politics of Somalia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388360700",
    "date": "2026-11-27"
+  },
+  {
+   "title": "Fighters loyal to former state president take control of the Somali city of Baidoa",
+   "url": "https://www.wral.com/news/ap/e8202-fighters-loyal-to-former-state-president-take-control-of-the-somali-city-of-baidoa/",
+   "date": "2026-12-13",
+   "publisher": "Associated Press (WRAL)"
   },
   {
    "title": "Economy of Somalia",
@@ -307,6 +363,18 @@
    "url": "https://www.worldbank.org/en/country/somalia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Consumer Price Index (CPI), October 2026",
+   "url": "https://nbs.gov.so/category/consumer-price-index/",
+   "date": "2026-11",
+   "publisher": "Somali National Bureau of Statistics"
+  },
+  {
+   "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
+   "url": "https://news.un.org/en/story/2026/11/1168874",
+   "date": "2026-11-25",
+   "publisher": "UN News"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -363,6 +431,24 @@
    "url": "https://www.cfr.org/backgrounders/al-shabaab",
    "date": "2022-12-06",
    "publisher": "Council on Foreign Relations"
+  },
+  {
+   "title": "Somalia (In Focus IF10155)",
+   "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10155/IF10155.18.pdf",
+   "date": "2026-07-21",
+   "publisher": "US Congressional Research Service"
+  },
+  {
+   "title": "Somalia: November 2026 Monthly Forecast",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-11/somalia-44.php",
+   "date": "2026-11",
+   "publisher": "Security Council Report"
+  },
+  {
+   "title": "Report of the Panel of Experts on Somalia (S/2026/846)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/846&l=en&t=pdf",
+   "date": "2026-10-23",
+   "publisher": "UN Security Council"
   },
   {
    "title": "Islamic State – Somalia Province",

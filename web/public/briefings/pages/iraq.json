@@ -33,18 +33,22 @@
   },
   {
    "title": "Economy",
-   "text": "The World Bank forecasts that the economy will shrink by 8.9% in 2026 and grow by 12.2% in 2027. Unemployment was 15.5% in 2025. The state depends on oil. The central bank devalued the dinar in October, and Iraq began to import gasoline through Syria during the Strait of Hormuz crisis. In November a drone attack halted the Khor Mor gas field in the Kurdistan Region.",
+   "text": "The World Bank forecasts that the economy will shrink by 8.9% in 2026 and grow by 12.2% in 2027. The state depends on oil. The Strait of Hormuz crisis cut exports to 200,000 barrels a day in May; by the autumn they were back at about 3.6 million, says the oil minister. Iraq devalued the dinar by about 15% on 7 October to protect its budget, and annual inflation rose from 3.8% in September to 6.2% in October. Unemployment was 15.5% in 2025. During the crisis Iraq also began to import gasoline through Syria. In November a drone attack halted the Khor Mor gas field in the Kurdistan Region.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Security",
    "text": "The last US soldiers left on 30 September. Iraq gave Iran-backed armed groups until 30 June 2027 to disarm. In November, Zaidi acted against Kata’ib Hezbollah in Jurf al-Sakhar after an oil-smuggling probe. In December he dissolved three of its brigades, and security forces took control of the town on 18 December, but the militia rejects demands to give up its weapons. On 21 December a suspected drone strike killed one of its commanders. Saudi and US air strikes hit PMF bases in July after drone attacks on Saudi oil sites from Iraq. Islamic State still attacks police sites.",
    "refs": [
-    1
+    1,
+    9
    ]
   },
   {
@@ -52,7 +56,7 @@
    "text": "Baghdad has taken more control of the Kurdistan Region. In November it ordered the federal Oil Ministry to manage oilfields under Kurdish security control and placed the region’s border crossings under federal authority. On 1 December the two governments settled three of four old disputes. Muqtada al-Sadr, who boycotted the 2025 election, held a rally on 4 December in support of the anti-corruption campaign. The government banned the messaging app Telegram in November and will ban the navigation app Waze from 2027.",
    "refs": [
     1,
-    6
+    10
    ]
   }
  ],
@@ -84,8 +88,8 @@
    "text": "It is not clear whether Zaidi can hold his coalition together. He has made a deal with Kata'ib Hezbollah to stay in Jurf al-Sakhar under oversight, then dissolved its brigades, and the ruling alliance's parties have their own armed allies.",
    "refs": [
     1,
-    23,
-    24
+    37,
+    38
    ]
   }
  ],
@@ -101,7 +105,7 @@
    "date": "2029-12",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    25
+    39
    ]
   }
  ],
@@ -119,7 +123,7 @@
   "refs": [
    2,
    3,
-   34
+   48
   ]
  },
  "parties": [
@@ -129,10 +133,15 @@
    "role": "government",
    "position": "Nationalist, reformist",
    "seats": 46,
-   "aims": [],
+   "aims": [
+    "Give out 500,000 plots of land for housing with easy loans, and build new towns (2025 programme)",
+    "Extend the railways to link the provinces with Baghdad, and create ports and free zones like Grand Faw",
+    "Change the civil service law"
+   ],
    "refs": [
     2,
-    34
+    48,
+    49
    ]
   },
   {
@@ -141,11 +150,16 @@
    "role": "government",
    "position": "Shia Islamist",
    "seats": 29,
-   "aims": [],
+   "aims": [
+    "Weapons only in the hands of the state, and one army with members from all parts of society",
+    "Keep Iraq out of regional blocs, with partnerships that respect its sovereignty"
+   ],
    "refs": [
     2,
-    34,
-    35
+    48,
+    50,
+    51,
+    52
    ]
   },
   {
@@ -154,10 +168,15 @@
    "role": "government",
    "position": "Shia Islamist",
    "seats": 27,
-   "aims": [],
+   "aims": [
+    "Settle the question of weapons outside the state in line with the view of the highest Shia clergy",
+    "Keep the armed factions that fought Islamic State as a legitimate force (2025 campaign)"
+   ],
    "refs": [
     2,
-    36
+    53,
+    54,
+    55
    ]
   },
   {
@@ -166,10 +185,15 @@
    "role": "government",
    "position": "Liberal, Sunni interests",
    "seats": 27,
-   "aims": [],
+   "aims": [
+    "A political agreement beside the constitution that binds all forces to a fixed timetable (2025)",
+    "Weapons only in the hands of the state, and no armed wings of parties",
+    "No interference by Iran, Turkey or other states, and no part for Iraq in the pressure on Iran"
+   ],
    "refs": [
     2,
-    37
+    56,
+    57
    ]
   },
   {
@@ -186,9 +210,9 @@
    "refs": [
     2,
     3,
-    38,
-    39,
-    40
+    58,
+    59,
+    60
    ]
   },
   {
@@ -197,10 +221,15 @@
    "role": "government",
    "position": "Shia Islamist",
    "seats": 18,
-   "aims": [],
+   "aims": [
+    "Pass the law on the Popular Mobilization Forces (PMF), which the United States rejects (2025)",
+    "No disarmament of the factions by force; first an end of outside threats and a rebuilt army with air defence"
+   ],
    "refs": [
     2,
-    23
+    37,
+    61,
+    62
    ]
   },
   {
@@ -216,8 +245,8 @@
    "refs": [
     1,
     3,
-    41,
-    42
+    63,
+    64
    ]
   },
   {
@@ -229,7 +258,7 @@
    "aims": [],
    "refs": [
     2,
-    43
+    65
    ]
   },
   {
@@ -238,10 +267,16 @@
    "role": "support",
    "position": "Centrist, Shia",
    "seats": 18,
-   "aims": [],
+   "aims": [
+    "A national charter for political stability",
+    "Hand weapons outside the state to the security forces, with guarantees from both sides, and give the Popular Mobilization Forces a stronger place in the state",
+    "Move from public jobs to private work with a pension, and make budgets by programmes and results"
+   ],
    "refs": [
     2,
-    24
+    38,
+    66,
+    67
    ]
   },
   {
@@ -264,7 +299,7 @@
    "aims": [],
    "refs": [
     2,
-    44
+    68
    ]
   },
   {
@@ -278,7 +313,7 @@
    ],
    "refs": [
     2,
-    45
+    69
    ]
   },
   {
@@ -287,9 +322,14 @@
    "role": "opposition",
    "position": null,
    "seats": 8,
-   "aims": [],
+   "aims": [
+    "Return of all displaced people to their towns without conditions",
+    "Find out what happened to missing people, and free innocent prisoners",
+    "Balance between the communities in the state, and rebuilding of the Sunni provinces"
+   ],
    "refs": [
-    2
+    2,
+    70
    ]
   }
  ],
@@ -297,11 +337,11 @@
   "text": "Many armed groups outside the army operate in Iraq. Islamic State has run a low-level insurgency since 2017, mostly in rural northern areas. Iran-backed militias, many of them inside the state-funded Popular Mobilization Forces, took part in the Iran war that began on 28 February 2026, with strikes mainly on US facilities in the Kurdistan Region and Baghdad. The last US soldiers left on 30 September 2026, and Iraq gave Iran-backed armed groups until 30 June 2027 to disarm. The prime minister dissolved three brigades of the militia Kata'ib Hezbollah on 15 December. The Uppsala Conflict Data Program counted 134 deaths in armed conflict in 2025 and 90 in the first three quarters of 2026.",
   "refs": [
    1,
-   7,
-   8,
-   9,
-   10,
-   11
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -317,9 +357,9 @@
     "now": "Formally part of the army, but in practice it answers to Iran's Supreme Leader. Saudi and US air strikes on its bases killed at least 20 on 29 July 2026, after drone attacks on Saudi energy sites from Iraq. On 15 December the prime minister dissolved one of its commands.",
     "refs": [
      1,
-     8,
-     10,
-     12
+     12,
+     14,
+     16
     ]
    },
    {
@@ -336,8 +376,8 @@
     "now": "In November 2026 it refused an investigative team access to Jurf al-Sakhar. The prime minister dissolved three of its brigades on 15 December, and security forces took the town on 18 December. It rejects demands to disarm. A suspected drone strike killed its commander on 21 December.",
     "refs": [
      1,
-     10,
-     13
+     14,
+     17
     ]
    },
    {
@@ -346,12 +386,15 @@
     "stance": "other",
     "kind": "Network of Iran-backed Shia militias",
     "area": "Iraq; attacks US forces and Israel from there",
-    "strength": null,
+    "strength": "About 50,000 fighters in all Iran-backed factions (2026)",
     "aims": [],
-    "now": "The name that factions use when they attack US forces or their allies. It has fired rockets and drones at US bases since October 2023. In April 2025 it said it was ready to disarm to avoid an escalating conflict with the Trump administration.",
+    "now": "The name that factions use when they attack US forces or their allies. It claimed at least 823 attacks in the war of 2026 and announced a halt on 8 April. By October five militias had agreed to give up their weapons, while Kata'ib Hezbollah and Harakat al-Nujaba refused.",
     "refs": [
-     8,
-     14
+     12,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -360,33 +403,40 @@
     "stance": "fights",
     "kind": "Jihadists",
     "area": "Rural areas of northern Iraq",
-    "strength": "About 2,500 fighters in Iraq and Syria together",
+    "strength": "Low hundreds in Iraq; up to 3,000 with Syria (2026, UN)",
     "aims": [
      "A worldwide caliphate under strict Salafi-jihadist rule, which it declared in 2014"
     ],
-    "now": "Fights the army and police in hit-and-run attacks. On 6 October 2026 an attack on a federal police site near Hawija killed a policeman.",
+    "now": "Fights the army and police in hit-and-run attacks. UN experts say it was at its weakest in Iraq in 2026. On 5 October an attack on a federal police site near Hawija killed a policeman, the first such attack after US forces left Iraq.",
     "refs": [
      1,
-     7,
-     9,
-     15,
-     16
+     11,
+     13,
+     22,
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
     "name": "Kurdistan Workers' Party",
     "short": "PKK",
     "stance": "other",
-    "kind": "Kurdish guerrillas based in Iraq",
-    "area": "Qandil Mountains in the Kurdistan Region; fights Turkey, also in Syria",
-    "strength": "About 5,000 (estimate)",
+    "kind": "Kurdish guerrillas from Turkey, based in Iraq",
+    "area": "Mountains of the Kurdistan Region, such as Qandil; also in Syria",
+    "strength": "About 3,800 armed members (2026, Turkish reports)",
     "aims": [
      "Autonomy and more political and cultural rights for Kurds within Turkey"
     ],
-    "now": "Has its headquarters in the Qandil Mountains in the Kurdistan Region. Turkey, the United States, the EU, Australia and Japan list it as a terrorist organisation, while some analysts say it no longer systematically targets civilians. It fought the Islamic State beside the Kurdish government from 2014 to 2017.",
+    "now": "Called a ceasefire with Turkey in March 2025 and said in May 2025 that it would disband. It left 18 sites in northern Iraq in October and November 2026, but a senior leader says it keeps its weapons until its founder Abdullah Öcalan is free.",
     "refs": [
-     17,
-     18
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
     ]
    },
    {
@@ -399,8 +449,8 @@
     "aims": [],
     "now": "Formed from Sunni tribesmen and former insurgents to fight the Islamic State, and counted as fighting on the government side against it.",
     "refs": [
-     9,
-     19
+     13,
+     33
     ]
    },
    {
@@ -415,8 +465,8 @@
     ],
     "now": "Formed in late 2014 to defend Assyrians against the Islamic State and still active. The Assyrian movement that lists it as its militant organisation proposes an autonomous Nineveh Plain.",
     "refs": [
-     20,
-     21
+     34,
+     35
     ]
    },
    {
@@ -431,7 +481,7 @@
     ],
     "now": "An armed group of Kurds from Iran that is based in the Kurdistan Region of Iraq.",
     "refs": [
-     22
+     36
     ]
    }
   ]
@@ -444,34 +494,34 @@
     "text": "Iraq is one of the youngest countries in the region: the median age is 21 and nearly 29% of people are aged 15 to 29. A woman has 3.1 children on average now, and the UN expects 2.4 in 2050 and 1.9 in 2100. The population still grows from about 48 million to 71.9 million in 2050 and 100.7 million in 2100. The share of people of working age rises from 61% to 65% by 2050, and people over 65 stay few (7%). That means a large cohort entering a labour market with 13.5% unemployment (the World Bank's modelled figure for 2025 is 15.5%) and only 38% of people in the labour force, where many look for public-sector jobs.",
     "refs": [
      5,
-     26,
-     27
+     40,
+     41
     ]
    },
    {
     "title": "AI and work",
     "text": "AI is little used so far: 13% of people aged 15 to 64 used a generative AI tool in early 2026, up from 10% a year before, against 18.8% in the world (a Microsoft estimate). The ILO counts 23% of workers in jobs that AI can change (2021), and 1% in jobs where most tasks could be automated. The main brake is infrastructure: water and electricity shortages already slowed Iraq's non-oil growth in 2025. Many young Iraqis look for public-sector jobs, which are largely office work, the kind that generative AI changes most worldwide.",
     "refs": [
-     27,
-     28,
-     29,
-     30
+     41,
+     42,
+     43,
+     44
     ]
    },
    {
     "title": "Economy",
     "text": "Oil made up 53% of GDP, 88% of government revenue and 91% of exports in 2025. Iraq has the third-largest proved oil reserves in the world, and its production to 2030 is set to be the third-largest addition to world supply. The World Bank warns that this model leaves Iraq open to the global shift away from oil. In 2025 GDP fell 2.4% in the first nine months because of OPEC+ output limits, and the blockade of the Strait of Hormuz, where most of Iraq's oil goes out, cut export capacity in 2026. The state expects renewables to reach 5% of power capacity by 2030.",
     "refs": [
-     27,
-     31,
-     32
+     41,
+     45,
+     46
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Iraq is a very dry country, and the UN ranks it fifth among the countries most vulnerable to climate change. The Tigris and Euphrates give 98% of its surface water, and their flow has fallen by 30 to 40% in 40 years. Models expect 9% less rain and 2 C more heat by 2050, and a fall in river flow of 25 to 50%. By 2022, 39% of the land was affected by desertification. Salt in the water is already a problem in the south, near Basra, and dust storms are growing. The two rivers are shared with neighbouring countries, so the water question also depends on them.",
     "refs": [
-     33
+     47
     ]
    },
    {
@@ -479,7 +529,7 @@
     "text": "The balance between Baghdad, the Kurdistan Region and the armed groups is the open question. In November 2026 the prime minister ordered the federal Oil Ministry to manage the oilfields that remain under Kurdish security control and placed the region's border crossings under federal authority. On 1 December the two governments settled three of four old disputes. The deadline of 30 June 2027 for Iran-backed groups to disarm, and the fight over Jurf al-Sakhar, will show whether the state can bring them under its control. Basra has also proposed to become an autonomous region or independent.",
     "refs": [
      1,
-     21
+     35
     ]
    }
   ]
@@ -509,6 +559,30 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Iraq’s dinar devaluation tests efforts to protect consumers from rising prices",
+   "url": "https://www.thenationalnews.com/news/mena/2026/10/18/iraqs-dinar-devaluation-tests-efforts-to-protect-consumers-from-rising-prices/",
+   "date": "2026-10-18",
+   "publisher": "The National"
+  },
+  {
+   "title": "Annual inflation in Iraq rises to 6%+",
+   "url": "https://shafaq.com/en/Economy/Annual-inflation-in-Iraq-rises-to-6",
+   "date": "2026-11-18",
+   "publisher": "Shafaq News"
+  },
+  {
+   "title": "Iraq's oil revenues hit $8.8bn as it prepares to ask for higher Opec quota",
+   "url": "https://thenationalnews.com/business/energy/2026/11/26/iraqs-oil-revenues-hit-88bn-as-it-prepares-to-ask-for-higher-opec-quota",
+   "date": "2026-11-26",
+   "publisher": "The National"
+  },
+  {
+   "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "date": "2026-12-18",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "2025 Iraqi parliamentary election",
@@ -558,6 +632,24 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Spotlight on Iran and the Shiite Axis (March 30 – April 15, 2026)",
+   "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Gaza/2023-Conflict/ITIC/further-reports-2026/E_062_26-Iran-30mar-15apr.pdf",
+   "date": "2026-04-16",
+   "publisher": "Meir Amit Intelligence and Terrorism Information Center"
+  },
+  {
+   "title": "US flag trampling, militia disarmament dispute mark Iraq’s post-US withdrawal era",
+   "url": "https://www.longwarjournal.org/archives/2026/10/us-flag-trampling-militia-disarmament-dispute-mark-iraqs-post-us-withdrawal-era.php",
+   "date": "2026-10-06",
+   "publisher": "FDD's Long War Journal"
+  },
+  {
+   "title": "Are the Iran-backed Iraq Factions Facing a Financial Crisis?",
+   "url": "https://english.aawsat.com/arab-world/5330712-are-iran-backed-iraq-factions-facing-financial-crisis",
+   "date": "2026-10-18",
+   "publisher": "Asharq Al-Awsat"
+  },
+  {
    "title": "Spillover of the Syrian civil war",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390308190",
    "date": "2026-12-08"
@@ -569,6 +661,24 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "Twenty-third report of the Secretary-General on the threat posed by ISIL (Da’esh)",
+   "url": "https://www.ecoi.net/en/file/local/2143668/n2618511.pdf",
+   "date": "2026-07-31",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "Thirty-eighth report of the Monitoring Team on ISIL and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "Islamic State claims responsibility for attack that killed policeman near Iraq's Kirkuk",
+   "url": "https://www.jpost.com/middle-east/article-910719",
+   "date": "2026-10-05",
+   "publisher": "Reuters, in The Jerusalem Post"
+  },
+  {
    "title": "Kurdistan Workers' Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391597019",
    "date": "2026-12-15"
@@ -577,6 +687,30 @@
    "title": "Islamist insurgency in the Kurdistan Region",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391851244",
    "date": "2026-12-16"
+  },
+  {
+   "title": "Turkey, Kurds walk path of reconciliation, but distrust persists",
+   "url": "https://csmonitor.com/World/Middle-East/2026/1218/turkey-kurds-pkk-ocalan-reconciliation",
+   "date": "2026-12-18",
+   "publisher": "The Christian Science Monitor"
+  },
+  {
+   "title": "PKK evacuates additional positions in northern Iraq: Security officials",
+   "url": "https://www.hurriyetdailynews.com/pkk-evacuates-additional-positions-in-northern-iraq-security-officials-229750",
+   "date": "2026-11-23",
+   "publisher": "Hürriyet Daily News"
+  },
+  {
+   "title": "Turkey Nears Certifying the PKK Dissolved as PJAK Expands Along the Iranian Frontier",
+   "url": "https://thenationalcontext.com/turkey-nears-certifying-the-pkk-dissolved-as-pjak-expands-along-the-iranian-frontier/",
+   "date": "2026-08-17",
+   "publisher": "The National Context"
+  },
+  {
+   "title": "Senior PKK figure says group won’t lay down arms or return to Turkey unless Öcalan is freed",
+   "url": "https://www.turkishminute.com/2026/09/18/senior-pkk-figure-says-group-wont-lay-down-arms-or-return-to-turkey-unless-ocalan-is-freed/",
+   "date": "2026-09-18",
+   "publisher": "Turkish Minute"
   },
   {
    "title": "Tribal Mobilization",
@@ -661,9 +795,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "ائتلاف الإعمار والتنمية.. تحالف عراقي يقوده السوداني",
+   "url": "https://www.aljazeera.net/encyclopedia/2025/11/16/%d8%a7%d9%84%d8%a5%d8%b9%d9%85%d8%a7%d8%b1-%d9%88%d8%a7%d9%84%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86%d9%8a-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a",
+   "date": "2025-11-16",
+   "publisher": "Al Jazeera (Arabic)"
+  },
+  {
    "title": "State of Law Coalition",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389005692",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Iraq’s al-Maliki calls for limiting arms to state control to ensure stability",
+   "url": "https://shafaq.com/en/Iraq/Iraq-s-al-Maliki-calls-for-limiting-arms-to-state-control-to-ensure-stability",
+   "date": "2026-02-11",
+   "publisher": "Shafaq News"
+  },
+  {
+   "title": "المالكي: على الحكومة المرتقبة بناء شراكات إقليمية ودولية والنأي عن المحاور",
+   "url": "https://shafaq.com/ar/سیاسة/المالكي-على-الحكومة-المرتقبة-بنا-شراكات-قليمية-ودولية-والن-ي-عن-المحاور",
+   "date": "2026-03-05",
+   "publisher": "Shafaq News (Arabic)"
   },
   {
    "title": "Al-Sadiqoun Bloc",
@@ -671,9 +823,27 @@
    "date": "2026-12-09"
   },
   {
+   "title": "العصائب ترجئ مشاركتها في حكومة الزيدي بانتظار تسوية ملف السلاح",
+   "url": "https://shafaq.com/ar/سیاسة/العصا-ب-ترج-مشاركتها-في-حكومة-الزيدي-بانتظار-تسوية-ملف-السلاح",
+   "date": "2026-05-13",
+   "publisher": "Shafaq News (Arabic)"
+  },
+  {
+   "title": "الانتخابات العراقية 2025: خريطة التحالفات بين الشيعة والسنة والأكراد",
+   "url": "https://www.noonpost.com/339970/",
+   "date": "2025-11-03",
+   "publisher": "Noon Post"
+  },
+  {
    "title": "Progress Party (Iraq)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389032442",
    "date": "2026-12-01"
+  },
+  {
+   "title": "الحلبوسي: بعض أجنحة الحشد لا تخضع للسوداني والعراق بحاجة لوثيقة سياسية وطنية",
+   "url": "https://shafaq.com/ar/سیاسة/الحلبوسي-بعض-ا-جنحة-الحشد-لا-تخضع-للسوداني-والعراق-بحاجة-لوثيقة-سياسية-وطنية",
+   "date": "2025-02-22",
+   "publisher": "Shafaq News (Arabic)"
   },
   {
    "title": "Kurdistan Democratic Party",
@@ -693,6 +863,18 @@
    "publisher": "Rudaw"
   },
   {
+   "title": "تهديد العامري بدخول البرلمان بزي «الحشد» يعيد خلط الأوراق بين بغداد وواشنطن",
+   "url": "https://aawsat.com/node/5176432",
+   "date": "2025-08-18",
+   "publisher": "Asharq Al-Awsat"
+  },
+  {
+   "title": "Badr Warns Disarming Iraqi Armed Groups Could Trigger Civil War",
+   "url": "https://www.kurdistan24.net/en/story/932410/badr-warns-disarming-iraqi-armed-groups-could-trigger-civil-war",
+   "date": "2026-08-14",
+   "publisher": "Kurdistan24"
+  },
+  {
    "title": "Patriotic Union of Kurdistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388966040",
    "date": "2026-12-01"
@@ -709,6 +891,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "الحكيم يدعو إلى إبرام \"ميثاق وطني\" وتنفيذ اتفاقات تسليم السلاح بضمانات متبادلة",
+   "url": "https://shafaq.com/ar/سیاسة/الحكيم-يطرح-ميثاقا-وطنيا-لحماية-الاستقرار-والدستور-وتجنيب-المواطنين-ثمن-الخصومات-السياسية",
+   "date": "2026-12-12",
+   "publisher": "Shafaq News (Arabic)"
+  },
+  {
+   "title": "الحكيم يدعو لمغادرة \"دولة التوظيف\" ويحذر من تحميل المواطن بداية الإصلاح الاقتصادي",
+   "url": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%AD%D9%83%D9%8A%D9%85-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%8A%D8%AD%D9%88-%D9%84-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D9%89-%D9%85%D8%B5%D8%AF%D8%B1-%D9%82%D9%88%D8%A9-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9",
+   "date": "2026-12-18",
+   "publisher": "Shafaq News (Arabic)"
+  },
+  {
    "title": "Tasmim Alliance",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389035968",
    "date": "2026-12-01"
@@ -717,6 +911,12 @@
    "title": "Ishraqat Kanoon",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389035965",
    "date": "2026-12-01"
+  },
+  {
+   "title": "الخنجر: أبناء المحافظات السُنية العراقية لا يطالبون بمعاملة خاصة بل يطالبون بدولة عادلة",
+   "url": "https://shafaq.com/ar/سیاسة/الخنجر-بنا-المحافظات-الس-نية-يطالبون-بدولة-عراقية-عادلة",
+   "date": "2025-11-18",
+   "publisher": "Shafaq News (Arabic)"
   }
  ]
 }

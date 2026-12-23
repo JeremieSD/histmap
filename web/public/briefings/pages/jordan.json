@@ -19,28 +19,32 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Power is centralised in the king, who appoints the government. The elected lower house has little meaningful influence on big decisions. Political scientist Sean Yom calls the system a \"liberalized autocracy\" that tolerates some dissent but represses the loudest critics. In early 2025 Jordan banned the Muslim Brotherhood. Its political wing, the Islamic Action Front, the largest opposition party, was not banned and renamed itself the Umma Party in 2026. In January 2026 the United States named the Jordanian branch of the Brotherhood a terrorist group.",
+   "text": "Power is centralised in the king, who appoints the government. The elected lower house has little meaningful influence on big decisions. Political scientist Sean Yom calls the system a \"liberalized autocracy\" that tolerates some dissent but represses the loudest critics. In early 2025 Jordan banned the Muslim Brotherhood. Its political wing, the Islamic Action Front, the largest opposition party, was not banned and renamed itself the Umma Party in April 2026. In January 2026 the United States named the Jordanian branch of the Brotherhood a terrorist group.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Security",
-   "text": "Iran fired missiles at Jordan after the Israeli-US strikes on Iran on 28 February, and Jordan intercepted more attacks in April and June. A strike on Muwaffaq Salti Air Base in September damaged US jets. On 23 October gunmen killed nine people in a church in Karak, and Jordan hit militant sites in southern Syria. Syria says civilians died and closed a border crossing. Nine convicted terrorists were hanged on 20 December, including the three church attackers.",
+   "text": "Iran fired missiles at Jordan after the Israeli-US strikes on Iran on 28 February, and Jordan intercepted more attacks in April and June. A strike on Muwaffaq Salti Air Base in September damaged US jets. On 23 October gunmen killed nine people in a church in Karak, and Jordan hit militant sites in southern Syria. Syria said that civilians died and closed a border crossing; the two states then set up a joint security committee. Nine convicted terrorists were hanged on 20 December, including the three church attackers.",
    "refs": [
-    1
+    1,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Unemployment was 16.5% in 2025 by the World Bank's estimate. Jordan is poor in resources and short of water, and it depends on imports for its energy. Its income comes from phosphates, potash, tourism, remittances and foreign aid. In July the US announced a trade agreement with Jordan and also set a 10% tariff on it. The World Bank expects growth of about 2.7% in 2026.",
+   "text": "Unemployment was 16% in the third quarter of 2026, and 21.1% among Jordanian citizens, says the statistics office. Prices were 3.6% higher in November than a year before, mostly because of transport. Jordan is poor in resources and short of water, and it depends on imports for its energy. Its income comes from phosphates, potash, tourism, remittances and foreign aid. In July the US announced a trade agreement with Jordan and also set a 10% tariff on it. The World Bank expects growth of about 2.7% in 2026.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -49,7 +53,7 @@
    "likelihood": "likely",
    "text": "Modest growth continues: the World Bank forecasts 2.7% in 2026, 2.9% in 2027 and 3% in 2028, with unemployment still high.",
    "refs": [
-    6
+    8
    ]
   },
   {
@@ -57,8 +61,8 @@
    "text": "A new House of Representatives is due to be elected by September 2028 under rules that give party lists 41 of 138 seats, with that share meant to grow in later elections.",
    "refs": [
     3,
-    11,
-    12
+    18,
+    19
    ]
   },
   {
@@ -81,8 +85,8 @@
    "date": "2028-09",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    11,
-    13
+    18,
+    20
    ]
   }
  ],
@@ -102,7 +106,7 @@
    2,
    3,
    4,
-   12
+   19
   ]
  },
  "parties": [
@@ -119,8 +123,8 @@
     "Palestinian statehood"
    ],
    "refs": [
-    12,
-    22
+    19,
+    29
    ]
   },
   {
@@ -134,8 +138,8 @@
     "Environmental policy; it opposed a tax change that cuts tax on petrol cars and raises it on electric cars"
    ],
    "refs": [
-    12,
-    23
+    19,
+    30
    ]
   },
   {
@@ -147,7 +151,7 @@
    "aims": [],
    "refs": [
     3,
-    12
+    19
    ]
   },
   {
@@ -158,7 +162,7 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    12
+    19
    ]
   },
   {
@@ -172,8 +176,8 @@
     "Jobs, not social programmes, to fight unemployment"
    ],
    "refs": [
-    12,
-    24
+    19,
+    31
    ]
   },
   {
@@ -189,7 +193,7 @@
    "refs": [
     3,
     4,
-    12
+    19
    ]
   }
  ],
@@ -197,9 +201,9 @@
   "text": "No armed group holds ground in Jordan, and the Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. Iran-backed militias from Iraq have attacked US forces in Jordan since 2023. On 23 October 2026 gunmen killed nine people in a church in Karak. Jordan blamed groups operating in southern Syria and said it struck militant hideouts there, killing 20 Islamic State militants. Syria says that eight people died, among them three children. The three attackers were sentenced to death in November and hanged on 20 December.",
   "refs": [
    1,
-   7,
-   8,
-   9
+   11,
+   12,
+   13
   ],
   "groups": [
    {
@@ -210,10 +214,12 @@
     "area": "Based in Iraq; fires drones and rockets at US bases in Jordan, Syria and Iraq",
     "strength": null,
     "aims": [],
-    "now": "A drone attack by the network killed three US soldiers in Jordan on 28 January 2024. In the Iran war, which began on 28 February 2026, it stands with Iran against Jordan, the United States and Israel. In April 2025 it said it was ready to disarm.",
+    "now": "A drone attack by the network killed three US soldiers in Jordan on 28 January 2024. In the war of 2026 it claimed at least 823 attacks, most of them on US sites, and announced a halt on 8 April. Several of its militias refuse to give up their weapons.",
     "refs": [
-     7,
-     8
+     11,
+     12,
+     14,
+     15
     ]
    },
    {
@@ -226,10 +232,11 @@
     "aims": [
      "A worldwide caliphate (declared in 2014)"
     ],
-    "now": "Jordan said that its strikes in southern Syria on 26 October 2026 killed 20 Islamic State militants, after the church attack in Karak that Jordan blamed on organisations operating there.",
+    "now": "Jordan said that its air strikes in southern Syria on 26 October 2026 killed more than 20 Islamic State militants. They followed the church attack in Karak, which Jordan blamed on organisations operating there.",
     "refs": [
      1,
-     10
+     16,
+     17
     ]
    }
   ]
@@ -241,36 +248,36 @@
     "title": "Population",
     "text": "Jordan's population has grown from just under five million to more than eleven million in two decades, and the UN expects 16.4 million in 2050 and 21.3 million in 2100. Fertility is 2.5 children per woman now and the UN expects 2.0 in 2050 and 1.7 in 2100, so growth slows and the country ages: the median age rises from 25 to 32 by 2050, and people over 65 grow from 5% to 12%. Fertility differs inside the country: in 2023 it was 2.9 to 3.1 in northern governorates such as Irbid and Zarqa, and 1.9 to 2.4 elsewhere. The number of residents includes many people who are not citizens, about 30% in 2016, among them refugees (about 475,000 registered), so schools, housing, water and jobs must serve more people than the citizen count shows.",
     "refs": [
-     14,
-     15,
-     16
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "Jordanians already use AI more than most people: 30% of those aged 15 to 64 used a generative AI tool in early 2026, against a world average of 18.8% (a Microsoft estimate). The ILO counts 22% of workers in jobs that it can change, and 2.4% in jobs where most tasks could be automated. Jordan has a large technology sector: in 2014 ICT gave more than 84,000 jobs and 12% of GDP, and the World Bank backs finance for start-ups and more digital jobs. The weight of this change falls on a labour market with 21.4% unemployment in late 2025 and only 14.4% of women in the labour force, so the question is whether digital work reaches young people and women.",
     "refs": [
-     16,
-     17,
-     18,
-     19
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
     "title": "Economy",
     "text": "The state's main plan is a ten-year Political, Public Sector and Economic Modernization Agenda from 2021, with an Economic Modernization Vision that aims at faster growth and more jobs for Jordanians. Growth was only 2.8% in 2025. Unemployment was 21.4% in the third quarter of 2025 by Jordan's own survey, higher than the World Bank's modelled 16.5% for the whole year. The World Bank says the war in the region could weaken trade, tourism and remittances, and raise energy prices, and that it makes reforms harder to keep going. Hosting Syrian refugees with access to schools, health care and work permits is part of its development approach.",
     "refs": [
-     6,
-     16
+     8,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Jordan is among the most water-scarce countries in the world, and most of its land is desert. Studies show rising temperatures, fewer rainy days at many stations, and more evaporation; in the Zarqa and Yarmouk river basins warming is expected to cut river runoff and to make competition between farms, homes, industry and tourism for water harder. Energy is the second weakness: 96% of Jordan's energy is imported, and in 2021 oil gave 51% of the supply and gas 38%. Attacks on the Arab Gas Pipeline between 2011 and 2014 forced power plants onto costly diesel. Renewables were 10% of final energy use in 2020. About 84% of its Paris climate pledge depends on foreign aid.",
     "refs": [
-     16,
-     20,
-     21
+     23,
+     27,
+     28
     ]
    },
    {
@@ -278,8 +285,8 @@
     "text": "US forces operate in Jordan, and in the Iran war of 2026 Iranian missiles and drones crossed its airspace, so Jordan's armed forces and US forces intercepted them. The border with Syria is the other open question: after Jordan's strikes in October 2026 Syria closed the Nasib crossing, and the two states set up a joint investigation. The World Bank names disruption of trade and tourism as a main way in which the regional conflict could hurt Jordan, so the course of the war matters for the economy as well as for safety.",
     "refs": [
      1,
-     7,
-     16
+     11,
+     23
     ]
    }
   ]
@@ -306,6 +313,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "الأردن: «العمل الإسلامي» يخلع اسمه التاريخي ويتحوّل إلى «حزب الأمة»",
+   "url": "https://aawsat.com/node/5264261",
+   "date": "2026-04-19",
+   "publisher": "Asharq Al-Awsat"
+  },
+  {
+   "title": "Jordan hangs nine including three convicted of church attack",
+   "url": "https://thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack",
+   "date": "2026-12-20",
+   "publisher": "The National"
+  },
+  {
    "title": "Economy of Jordan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391100150",
    "date": "2026-12-12"
@@ -314,6 +333,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "البطالة في الأردن تنخفض إلى 16% خلال الربع الثالث من 2026",
+   "url": "https://www.annahar.com/economy/374131/البطالة-في-الأردن-تنخفض-إلى-16-خلال-الربع-الثالث-من-2026",
+   "date": "2026-12-10",
+   "publisher": "Annahar"
+  },
+  {
+   "title": "Jordan's Inflation Rate Stands At Modest 2.44% In 1st 11 Months 2026: DoS",
+   "url": "https://menafn.com/1112105004/Jordans-Inflation-Rate-Stands-At-Modest-244-In-1St-11-Months-2026-Dos",
+   "date": "2026-12-12",
+   "publisher": "Petra (Jordan News Agency)"
   },
   {
    "title": "2026 Iranian strikes on Jordan",
@@ -331,10 +362,28 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Spotlight on Iran and the Shiite Axis (March 30 – April 15, 2026)",
+   "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Gaza/2023-Conflict/ITIC/further-reports-2026/E_062_26-Iran-30mar-15apr.pdf",
+   "date": "2026-04-16",
+   "publisher": "Meir Amit Intelligence and Terrorism Information Center"
+  },
+  {
+   "title": "US flag trampling, militia disarmament dispute mark Iraq’s post-US withdrawal era",
+   "url": "https://www.longwarjournal.org/archives/2026/10/us-flag-trampling-militia-disarmament-dispute-mark-iraqs-post-us-withdrawal-era.php",
+   "date": "2026-10-06",
+   "publisher": "FDD's Long War Journal"
+  },
+  {
    "title": "Islamic State",
    "url": "https://en.wikipedia.org/wiki/Islamic_State",
    "date": "2026-12-18",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Jordan says it killed more than 20 Islamic State militants in airstrikes on Syria",
+   "url": "https://www.timeslive.co.za/news/world/2026-10-27-jordan-says-it-killed-more-than-20-islamic-state-militants-in-airstrikes-on-syria/",
+   "date": "2026-10-27",
+   "publisher": "Reuters, in TimesLIVE"
   },
   {
    "title": "List of next general elections",

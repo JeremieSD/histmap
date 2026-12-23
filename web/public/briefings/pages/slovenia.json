@@ -19,23 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The election of 22 March 2026 was very close. Robert Golob's liberal Freedom Movement came first with 29 seats, one more than Janez Janša's Slovenian Democratic Party (SDS), but Golob's coalition lost its majority and he could not form a government. Janša, who had been prime minister three times before, was confirmed by parliament on 22 May, and his cabinet on 4 June. His government is made up of the SDS, the alliance Together in Action and the Democrats, with 44 of 90 seats. It relies on votes from Resni.ca and the two minority deputies. Zoran Stevanović of Resni.ca became speaker in April.",
+   "text": "The election of 22 March 2026 was very close. Robert Golob's liberal Freedom Movement came first with 29 seats, one more than Janez Janša's Slovenian Democratic Party (SDS), but Golob's coalition lost its majority and he could not form a government. Janša, who had been prime minister three times before, was confirmed by parliament on 22 May, and his cabinet on 4 June. His government is made up of the SDS, the alliance Together in Action and the Democrats, with 44 of 90 seats. It relies on votes from Resni.ca and the two minority deputies. Zoran Stevanović of Resni.ca became speaker in April. On 6 December voters rejected the coalition's law on tax and other economic measures in a referendum that trade unions had asked for, with 58.7% against.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Slovenia is a high-income euro-area economy in which services employ nearly two-thirds of workers. Growth was 1.5% in 2025, and the OECD expects a rise to 3.9% in 2026. Unemployment is low, at 3.2% in 2025. Wealth differs between regions: the area around Ljubljana and the west is richer than the east. The new government's partners put cuts in taxes on labour and a simpler tax system at the centre of their plans.",
+   "text": "Slovenia is a high-income euro-area economy in which services employ nearly two-thirds of workers. Growth was 1.5% in 2025, and the OECD and the Bank of Slovenia expect 3.9% in 2026. The bank expects inflation of 3.3% in 2026, and the state budget for 2027 has a deficit of 2.9% of output. Unemployment is low, at 3.2% in 2025. Wealth differs between regions: the area around Ljubljana and the west is richer than the east. The new government's partners put cuts in taxes on labour and a simpler tax system at the centre of their plans.",
    "refs": [
-    5,
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -51,17 +54,17 @@
    "likelihood": "likely",
    "text": "A presidential election is held by October 2027. President Nataša Pirc Musar, who won in 2022, finishes her five-year term then.",
    "refs": [
-    5,
-    12,
-    13,
-    14
+    6,
+    15,
+    16,
+    17
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays solid. The OECD forecasts 3.9% for 2026, 2.3% for 2027 and 2.5% for 2028.",
    "refs": [
-    9
+    10
    ]
   },
   {
@@ -78,8 +81,8 @@
    "date": "2027-10",
    "text": "Latest date for the presidential election",
    "refs": [
-    12,
-    13
+    15,
+    16
    ]
   },
   {
@@ -122,7 +125,7 @@
    ],
    "refs": [
     2,
-    21
+    24
    ]
   },
   {
@@ -139,7 +142,7 @@
    ],
    "refs": [
     2,
-    7
+    8
    ]
   },
   {
@@ -156,9 +159,9 @@
    ],
    "refs": [
     2,
-    22,
-    23,
-    24
+    25,
+    26,
+    27
    ]
   },
   {
@@ -175,7 +178,7 @@
    ],
    "refs": [
     2,
-    25
+    28
    ]
   },
   {
@@ -190,7 +193,7 @@
    ],
    "refs": [
     2,
-    26
+    29
    ]
   },
   {
@@ -199,10 +202,16 @@
    "role": "opposition",
    "position": "Centre-left, social democratic",
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Build up the stock of public rental homes and let the state limit rent rises by municipality",
+    "A progressive yearly property tax, with other rules for the home where the owner lives",
+    "Cut the number of people without a personal doctor sharply within two years",
+    "No defence spending of 5% of output and no return of compulsory military service"
+   ],
    "refs": [
     2,
-    27
+    30,
+    31
    ]
   },
   {
@@ -211,18 +220,24 @@
    "role": "opposition",
    "position": "Democratic socialist, eco-socialist",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "Take Slovenia and the other European states out of NATO and build a separate European security system",
+    "Build at least 20,000 public rental homes and tax empty homes",
+    "Move the tax burden step by step from work to wealth and capital",
+    "A minimum wage that follows the real cost of living"
+   ],
    "refs": [
     2,
-    28
+    32,
+    33
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Slovenia, which has a history of relatively low crime.",
   "refs": [
-   10,
-   11
+   13,
+   14
   ],
   "groups": []
  },
@@ -233,25 +248,25 @@
     "title": "Population",
     "text": "Slovenia has 1.6 children per woman, and the UN expects the population to fall slowly from 2.11 million now to 1.98 million in 2050 and 1.63 million in 2100. The country is among those in Europe with the most pronounced ageing, because of a low birth rate and longer lives. The median age is 45 now and 48 in 2050. The share of people over 65 grows from 23% to 32%, while the working-age share drops from 63% to 55%. Since almost all people over 64 are retired, each worker will carry more of the cost of pensions.",
     "refs": [
-     15,
-     16
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "About 29% of people aged 15 to 64 used a generative AI tool in early 2026, up from 25% a year before. The ILO says that in high-income countries 34% of workers are in jobs that AI can change, with office work the most exposed, and that tasks change more often than jobs vanish. Slovenia's national AI programme dates from 2021 and ran to 2025. The state already uses AI to sort incoming mail in the Ljubljana administration, in an analytics platform for policy, and in a chatbot on government portals.",
     "refs": [
-     17,
-     18,
-     19
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Slovenia's electricity comes from hydropower, thermal plants and the Krško nuclear plant, which it shares with Croatia and which gave 36% of its electricity in 2021. In 2018 domestic production covered 84.6% of use, a share that fell every year, so Slovenia depended more on imports. The state targets an 18% cut in greenhouse gases by 2030 from the 2015 level, and ten more hydropower plants of 338 MW in total are planned by 2030. There is interest in more solar and wind power, but the long procedures for choosing sites slow it down. Slovenia mixes alpine, continental and sub-Mediterranean climates, and its rain varies from over 3,500 mm a year in parts of the west to 800 mm in Prekmurje.",
     "refs": [
-     5,
-     20
+     6,
+     23
     ]
    }
   ]
@@ -278,6 +293,12 @@
    "date": "2026-12-08"
   },
   {
+   "title": "Volivci zavrnili interventni zakon (zbirno)",
+   "url": "https://tax-fin-lex.si/Home/Novica/38148",
+   "date": "2026-12-06",
+   "publisher": "STA, by Tax-Fin-Lex"
+  },
+  {
    "title": "Slovenia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392495077",
    "date": "2026-12-20"
@@ -301,6 +322,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Državni zbor sprejel državna proračuna za prihodnji dve leti",
+   "url": "https://www.gov.si/novice/2026-11-20-drzavni-zbor-sprejel-drzavna-proracuna-za-prihodnji-dve-leti/",
+   "date": "2026-11-20",
+   "publisher": "Government of Slovenia (gov.si)"
+  },
+  {
+   "title": "Tudi Banka Slovenije napoved gospodarske rasti zvišala na 3,9 odstotka",
+   "url": "https://www.rtvslo.si/gospodarstvo/tudi-banka-slovenije-napoved-gospodarske-rasti-zvisala-na-3-9-odstotka/803924",
+   "date": "2026-12",
+   "publisher": "RTV Slovenija"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -396,9 +429,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Socialni demokrati (SD)",
+   "url": "https://siol.net/novice/slovenija/socialni-demokrati-sd-684978",
+   "date": "2026",
+   "publisher": "siol.net"
+  },
+  {
    "title": "The Left (Slovenia)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392417523",
    "date": "2026-12-19"
+  },
+  {
+   "title": "Tudi Levica in Vesna obljubljata razbremenitev dela. Mesec: Gospodarstvo niso samo lastniki podjetij",
+   "url": "https://n1info.si/volitve-2026/levica-in-vesna-za-umik-slovenije-in-evrope-iz-nata-mesec-gospodarstvo-niso-samo-lastniki-podjetij/",
+   "date": "2026",
+   "publisher": "N1"
   }
  ]
 }

@@ -1,0 +1,152 @@
+{
+ "id": "eln",
+ "name": "National Liberation Army",
+ "short": "ELN",
+ "on": [
+  [
+   "colombia",
+   "National Liberation Army"
+  ],
+  [
+   "venezuela",
+   "National Liberation Army"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Marxist and Catholic guerrillas from Colombia",
+ "summary": "Colombia's largest rebel group, founded in 1964 by young admirers of the Cuban revolution and joined by radical priests. It controls areas and earns money on both sides of the border with Venezuela. Peace talks are over, and in 2026 the forces of both countries bombed its camps.",
+ "facts": [
+  [
+   "Founded",
+   "1964, in Colombia"
+  ],
+  [
+   "Leader",
+   "Eliécer Erlinto Chamorro, known as Antonio García"
+  ],
+  [
+   "Strength",
+   "About 6,300 members, counting unarmed helpers (2025, official Colombian figures)"
+  ],
+  [
+   "Money",
+   "Extortion, ransoms, cocaine, illegal mining, smuggling"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The ELN was founded in 1964 by Fabio Vásquez Castaño and other young Colombians who had trained in Cuba. They wanted a revolution like the Cuban one. Many of the first members were students and activists from the cities, and radical Catholic priests joined them because they wanted to fight poverty and inequality. The best known, the university teacher Camilo Torres, died in his first battle and became a model for the group. In January 1965 the ELN captured the small town of Simacota and announced that it existed. An army offensive in 1973 destroyed much of it. Under a Spanish priest, Manuel Pérez, it grew again, with money from kidnappings and from oil companies that it forced to pay.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The ELN joins Marxism with liberation theology, a Catholic movement against inequality. It rejects capitalism, wants an economy of cooperatives, and fights against foreign companies that take oil and minerals out of Colombia. Its thinkers proposed a Christian and communist state. In January 2026 it offered to work with the next government against poverty, for nature and for an end to the drug trade in the countryside. InSight Crime, a group that studies organised crime, says that its units have moved away from politics as they earned more from drugs and mines. Where it is strong it acts like an authority and collects \"war taxes\". People who do not pay may be taken captive. Colombia, the US and the EU list the ELN as a terrorist organisation.",
+   "refs": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "The ELN has eight war fronts, which decide much for themselves, and a central command of five people. Official Colombian figures of 2025 give it about 6,300 members, counting unarmed helpers, and a fifth of them are in Venezuela. It attacks soldiers, police and oil installations, lays landmines and kidnaps people. País Libre, a foundation for kidnap victims, counted over 3,000 people that it abducted from 2000 to 2007. A car bomb at a police academy in Bogotá in 2019 killed 21 people, the attacker among them. Its money comes from extortion, ransoms, smuggling, illegal mines and cocaine. Its leader says that it only taxes cocaine traders and runs no routes or laboratories. InSight Crime says that some of its units produce and traffic cocaine themselves.",
+   "refs": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The ELN is at war with the 33rd Front, made up of former FARC rebels who refused the peace deal of 2016. In January 2025 it attacked them in Catatumbo, a coca-growing region on the border. About 80 people were killed and thousands fled. Another main enemy is the Clan del Golfo, a large drug-trafficking army. With the Second Marquetalia, another FARC splinter group, the ELN made an alliance in south-western Colombia, but in November 2026 the two were fighting over mines in Venezuela. It has clashed with the gang Tren de Aragua over border crossings as well. For about two decades Venezuela's leaders tolerated the ELN, and many officials worked with it. That changed after US forces captured President Nicolás Maduro in January 2026.",
+   "refs": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "The government of Gustavo Petro stopped its peace talks with the ELN in January 2025, after the attack in Catatumbo. His successor, Abelardo de la Espriella, chose force. In August 2026 the army bombed an ELN camp in Catatumbo, and by September all peace talks with armed groups were closed. On 30 October Venezuela's forces made their first big attack on the ELN: drones hit a camp in the state of Apure and killed at least 19 people. On 4 November the ELN kidnapped a Colombian army officer in the town of Saravena. In December it was fighting the 33rd Front in Catatumbo again. The government sent more troops there and offered a reward for the capture of one of the main ELN chiefs, known as Pablito.",
+   "refs": [
+    2,
+    3,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "tren-de-aragua",
+   "how": "Has clashed with it over crossings on the Colombia–Venezuela border"
+  }
+ ],
+ "sources": [
+  {
+   "title": "National Liberation Army (Colombia)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384895619",
+   "date": "2026-11-10"
+  },
+  {
+   "title": "National Liberation Army (ELN)",
+   "url": "https://insightcrime.org/colombia-organized-crime-news/eln-profile/",
+   "date": "2026-11-18",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Venezuela's Airstrike on the ELN Tests 2 Decades of Chavista Tolerance",
+   "url": "https://insightcrime.org/news/venezuelas-airstrike-the-eln-tests-decades-chavista-tolerance/",
+   "date": "2026-11-05",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "Colombian conflict",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392812791",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Catatumbo campaign",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386457514",
+   "date": "2026-11-18"
+  },
+  {
+   "title": "Tren de Aragua",
+   "url": "https://insightcrime.org/venezuela-organized-crime-news/tren-de-aragua/",
+   "date": "2026-07-23",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "De la Espriella government shuts down peace talks",
+   "url": "https://justiceforcolombia.org/de-la-espriella-government-shuts-down-peace-talks/",
+   "date": "2026-09-08",
+   "publisher": "Justice for Colombia"
+  },
+  {
+   "title": "ELN Kidnapping Forces Venezuela and Colombia's First-Ever Joint Security Operation",
+   "url": "https://www.latintimes.com/venezuela-deploys-troops-apure-after-eln-kidnaps-female-colombian-army-officer-601292",
+   "date": "2026-11-13",
+   "publisher": "Latin Times"
+  },
+  {
+   "title": "De la Espriella ordenó aumentar pie de fuerza en el Catatumbo tras explosiones de drones",
+   "url": "https://www.eluniversal.com.co/colombia/2026/12/20/de-la-espriella-ordeno-aumentar-pie-de-fuerza-en-el-catatumbo-tras-explosiones-de-drones/",
+   "date": "2026-12-20",
+   "publisher": "El Universal (Colombia)"
+  },
+  {
+   "title": "Gobierno de Abelardo De La Espriella anuncia millonaria recompensa por alias Pablito, uno de los principales cabecillas del Eln",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/gobierno-de-abelardo-de-la-espriella-anuncia-millonaria-recompensa-por-alias-pablito-uno-de-los-principales-cabecillas-del-eln-hasta-4-000-millones-3611146",
+   "date": "2026-12-22",
+   "publisher": "El Tiempo"
+  }
+ ]
+}

@@ -77,6 +77,7 @@ export function groupView({ group, groups, pages, world, links }, today = isoDay
       h('h2', { id: 'countries' }, 'In each country'),
       group.on.map(([id, name], i) => {
         const own = pages[i].armed.groups.find((g) => g.name === name);
+        if (!own) throw new Error(`${name} is not on the page of ${id}: correct scripts/briefings/groups/list.mjs`);
         return h('div', { class: 'party' },
           h('h3', {}, h('a', { href: links.country(id, groupAnchor(name)) }, nameOf.get(id)), own.stance !== 'other' && h('span', { class: 'short' }, ` ${STANCES[own.stance]}`)),
           h('dl', { class: 'group' },

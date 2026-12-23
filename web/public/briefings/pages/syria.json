@@ -19,36 +19,40 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Assad regime fell on 8 December 2024. Ahmed al-Sharaa, who led the rebel group Hayat Tahrir al-Sham, became transitional president in January 2025. A Constitutional Declaration of March 2025 set a five-year transition and ended the post of prime minister. The People's Assembly has 210 members: 140 chosen by committees that the government appointed, and 70 appointed by the president. No member is elected by direct vote. No law on political parties exists yet, and major parties have not emerged. The Druze-led Administrative Council of Jabal Bashan controls most of Suwayda governorate, and the government holds part of the north.",
+   "text": "The Assad regime fell on 8 December 2024. Ahmed al-Sharaa, who led the rebel group Hayat Tahrir al-Sham, became transitional president in January 2025. A Constitutional Declaration of March 2025 set a five-year transition and ended the post of prime minister. The People's Assembly has 210 members: 140 chosen by committees that the government appointed, and 70 appointed by the president. No member is elected by direct vote. The Assembly met for the first time on 12 July 2026, and in November it passed a law that lets courts review every decision of the administration. No law on political parties exists yet, and major parties have not emerged. The Druze-led Administrative Council of Jabal Bashan controls most of Suwayda governorate, and the government holds part of the north.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is recovering. The World Bank estimates growth of 2% to 4% in 2025 and expects it to strengthen modestly in 2026, though another projection puts growth in 2026 at nearly 10%. The gain is credited to the easing of sanctions, better security and the return of skilled workers. Regional partners invest in energy and infrastructure. In October Syria and the World Bank agreed to set up a fund for recovery and reconstruction. Prices are a problem: the state news agency reports rises of 12% to 20% for food and oil during the 2026 Iran war, and fuel price rises in September caused the largest protests since the fall of Assad.",
+   "text": "The economy is recovering. The World Bank estimates growth of 2% to 4% in 2025 and expects it to strengthen modestly in 2026, though another projection puts growth in 2026 at nearly 10%. The gain is credited to the easing of sanctions, better security and the return of skilled workers. Regional partners invest in energy and infrastructure. In October Syria and the World Bank agreed to set up a fund for recovery and reconstruction. Prices are a problem: in October they were 38% higher than a year before, by a count of the Syrian Center for Policy Research, and the minimum wage pays for about half of what a family needs. Fuel price rises in September caused the largest protests since the fall of Assad.",
    "refs": [
     1,
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
    "title": "Security",
-   "text": "Attacks continue. Islamic State fighters carried out a suicide attack on a security headquarters in Al-Hasakah in November, and bombs and arms depot explosions killed people in several places. In August the leader of the Syrian Democratic Forces, Mazloum Abdi, announced the group's dissolution, and Syrian Kurds declared their integration into state institutions complete. Clashes between government forces and the Druze armed group of Hikmat al-Hijri in Suwayda continued in August. Christian leaders denounced kidnappings of Christians in November.",
+   "text": "Attacks continue. Islamic State fighters carried out a suicide attack on a security headquarters in Al-Hasakah in November, and bombs and arms depot explosions killed people in several places. In August the leader of the Syrian Democratic Forces, Mazloum Abdi, announced the group's dissolution, and Syrian Kurds declared their integration into state institutions complete. Clashes between government forces and the Druze armed group of Hikmat al-Hijri in Suwayda continued in August; in late October there was no major fighting, but the government still did not control the province. Christian leaders denounced kidnappings of Christians in November.",
    "refs": [
     3,
-    4
+    6,
+    10
    ]
   },
   {
    "title": "Foreign relations",
    "text": "Ties with the West and the Gulf improved. The United States removed Syria from its list of state sponsors of terrorism in August. The European Union decided in November to revive a cooperation agreement. Saudi Arabia and Syria signed a defence pact, and Syria sent soldiers to Saudi Arabia against the Houthis. Israel keeps striking targets in Syria, including an air base in August. In December an Israeli shell killed four UN peacekeepers in southern Syria.",
    "refs": [
-    4
+    6
    ]
   }
  ],
@@ -58,16 +62,16 @@
    "text": "The transition continues under al-Sharaa. The Constitutional Declaration sets five years from December 2024, and a presidential election is planned before December 2029.",
    "refs": [
     1,
-    20
+    27
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth continues in the short term, as sanctions ease and reconstruction money arrives. High prices for food and fuel remain a risk for public anger, as the protests of September showed.",
    "refs": [
-    4,
-    5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
@@ -76,15 +80,16 @@
    "refs": [
     1,
     3,
-    20
+    27
    ]
   },
   {
    "likelihood": "open",
-   "text": "The status of Suwayda is undecided. A Druze-led council holds most of the governorate and clashes with government forces continue. It depends on talks or on force.",
+   "text": "The status of Suwayda is undecided. A Druze-led council holds most of the governorate. After clashes in the summer there was no major fighting in late October, but also no agreement. It depends on talks or on force.",
    "refs": [
     3,
-    4
+    6,
+    10
    ]
   }
  ],
@@ -93,8 +98,8 @@
    "date": "2029-12",
    "text": "Latest date for the next presidential election, at the end of the five-year transition",
    "refs": [
-    20,
-    21
+    27,
+    28
    ]
   }
  ],
@@ -113,7 +118,7 @@
    1,
    2,
    3,
-   30
+   37
   ]
  },
  "parties": [
@@ -131,8 +136,8 @@
    ],
    "refs": [
     2,
-    30,
-    31
+    37,
+    38
    ]
   },
   {
@@ -147,19 +152,19 @@
    ],
    "refs": [
     2,
-    32
+    39
    ]
   }
  ],
  "armed": {
   "text": "Many sources date the end of the civil war to the fall of Bashar al-Assad on 8 December 2024, but violence goes on: one tally counts 14,431 dead in factional fighting since then. The government of Ahmed al-Sharaa faces Assad loyalists on the coast, Druze fighters in the south, and Islamic State attacks. The Syrian Observatory for Human Rights and others report more than 2,388 civilians, mainly Alawites, killed in extrajudicial executions in western Syria by gunmen, government-aligned fighters and Assad loyalists. Israel occupies the south-western buffer zone and has struck Syria. The Kurdish-led Syrian Democratic Forces announced their dissolution in August 2026. The Uppsala Conflict Data Program counted 3,444 deaths in 2025 and 120 in 2026 so far.",
   "refs": [
-   4,
-   7,
-   8,
-   9,
-   10,
-   11
+   6,
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -174,10 +179,10 @@
     ],
     "now": "Announced on 23 August 2025 as a joint force of local factions under the Druze spiritual leader Hikmat al-Hijri. The Administrative Council of Jabal Bashan, led by al-Hijri, holds most of Suwayda Governorate. Intermittent clashes with government forces broke out in late August 2026.",
     "refs": [
-     4,
-     12,
-     13,
-     14
+     6,
+     16,
+     17,
+     18
     ]
    },
    {
@@ -190,8 +195,8 @@
     "aims": [],
     "now": "An insurgency against the transitional government that also targets Israeli forces. Its leader Munthir Wannus led it until 8 July 2025. Assadist insurgents attacked government forces on the coast in March 2025, and the government announced the end of its operation on 10 March 2025, but attacks continued.",
     "refs": [
-     11,
-     15
+     15,
+     19
     ]
    },
    {
@@ -204,8 +209,8 @@
     "aims": [],
     "now": "Formed on 6 March 2025 by the former army officer Ghiath Dalla and other officers and loyalists of the Assad regime, after the violence on the coast.",
     "refs": [
-     11,
-     16
+     15,
+     20
     ]
    },
    {
@@ -220,7 +225,7 @@
     ],
     "now": "Founded on 1 February 2025. Described as anti-Shia, anti-Alawite, anti-Druze and anti-Christian.",
     "refs": [
-     17
+     21
     ]
    },
    {
@@ -229,15 +234,18 @@
     "stance": "fights",
     "kind": "Jihadist group",
     "area": "Syria, including Al-Hasakah",
-    "strength": null,
+    "strength": "Up to 3,000 fighters (2026, UN)",
     "aims": [
      "A worldwide caliphate (declared in 2014)"
     ],
-    "now": "Carried out a suicide attack on a security headquarters in Al-Hasakah in November 2026, in which two security personnel were killed.",
+    "now": "Declared war on the government of al-Sharaa in February 2026. It carried out a suicide attack on a security headquarters in Al-Hasakah in November, in which two security personnel were killed. In December special forces arrested five members and a senior commander in raids in the north.",
     "refs": [
-     4,
-     18,
-     19
+     6,
+     22,
+     23,
+     24,
+     25,
+     26
     ]
    }
   ]
@@ -249,19 +257,19 @@
     "title": "Population",
     "text": "The UN expects 26.5 million people in 2026, 37.8 million in 2050 and a peak of 44 million around 2086. Fertility is 2.6 children per woman and falls to 2.1 by 2050, and the median age rises from 24 to 32. The count is uncertain. Before the war about 22 million people lived in Syria, and the war left roughly six million refugees abroad and seven million displaced inside the country. Over 600,000 people died in the war. How many refugees return, and whether there is housing and work for them, matters more for the next ten years than the birth rate.",
     "refs": [
-     22,
-     23,
-     24
+     29,
+     30,
+     31
     ]
    },
    {
     "title": "AI and work",
     "text": "Only 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The basis is weak: conflict cut electricity generation by nearly 40%, and most homes depend on private diesel generators that are costly and run for few hours. The World Bank sees recovery driven by returning refugees, higher public wages and more oil and gas output, not by technology. In such a country the first gains would come from the uses that the World Bank names for developing countries, such as teaching and medical diagnosis, and only once power is reliable.",
     "refs": [
-     6,
-     25,
-     26,
-     27
+     8,
+     32,
+     33,
+     34
     ]
    },
    {
@@ -269,26 +277,26 @@
     "text": "The World Bank counts $108 billion in direct damage and $216 billion in reconstruction costs, nearly ten times the projected GDP of 2024. Recovery has begun: growth in 2025 was estimated at 2 to 4%, inflation fell from 72.1% in 2024 to 11.5% in 2025, and in February 2026 the government regained oil and gas areas, raising its share of national oil output from about 20% to 88%. Estimates of growth in 2026 differ, from nearly 10% in one report to a modest strengthening in the World Bank's overview. In May 2025 Saudi Arabia and Qatar cleared Syria's arrears to the World Bank, which reopened its funding. The war in the wider region could reverse the gains by hurting trade, tourism and electricity.",
     "refs": [
      1,
-     6
+     8
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Syria is dry, and drought, water shortage and soil damage hit farming most. The drought of 2006 to 2011 pushed about 1.5 million rural people into cities; a 2017 study found no solid evidence that climate change caused that drought or that it drove the conflict. Heat waves have grown more frequent since the 2010s, by 6.3% a year, and are expected to become more frequent and severe. Syria adds only 0.1% of world emissions. Its energy relies on oil and gas, and electricity demand is expected to rise by 2030, while solar is still held back by cost.",
     "refs": [
-     27,
-     28,
-     29
+     34,
+     35,
+     36
     ]
    },
    {
     "title": "Power and security",
     "text": "The Syria of 2050 depends on whether one state controls its territory. The Constitutional Declaration set a five-year transition, but a Druze council holds most of Suwayda, Assadist and jihadist insurgents operate in the west, and Israel occupies the buffer zone in the south-west. Autonomist movements exist for Druze, Assyrians and Alawites, and the Kurdish-led forces announced their end in August 2026.",
     "refs": [
-     4,
-     7,
-     8,
-     14
+     6,
+     11,
+     12,
+     18
     ]
    }
   ]
@@ -310,6 +318,18 @@
    "date": "2026-12-03"
   },
   {
+   "title": "People's Assembly approves law abolishing provisions blocking right to litigation",
+   "url": "https://sana.sy/en/syria/2357523/",
+   "date": "2026-11-09",
+   "publisher": "Syrian Arab News Agency (SANA)"
+  },
+  {
+   "title": "Syria's new parliament holds first session since ouster of ex-President Assad",
+   "url": "https://pbs.org/newshour/world/syrias-new-parliament-holds-first-session-since-ouster-of-ex-president-assad",
+   "date": "2026-07-12",
+   "publisher": "AP (PBS News)"
+  },
+  {
    "title": "2026 in Syria",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392626597",
    "date": "2026-12-21"
@@ -324,6 +344,18 @@
    "url": "https://www.worldbank.org/en/country/syria/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Explainer: How Syria's economic reopening has yet to ease the cost of living",
+   "url": "https://www.thestar.com.my/news/world/2026/12/01/explainer-how-syria039s-economic-reopening-has-yet-to-ease-the-cost-of-living",
+   "date": "2026-12-01",
+   "publisher": "Xinhua (The Star)"
+  },
+  {
+   "title": "Suwayda remains in stasis as US signals differences with Israel on Syria",
+   "url": "https://www.aljazeera.com/news/2026/10/26/suwayda-remains-in-deadlock-as-us-signals-differences-with-israel-on-syria",
+   "date": "2026-10-26",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "Factional violence in Syria (2024–present)",
@@ -390,6 +422,24 @@
    "url": "https://en.wikipedia.org/wiki/Islamic_State",
    "date": "2026-12-18",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Thirty-eighth report of the Monitoring Team on ISIL and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "Syria makes ‘big ISIS catch’ as group steps up attacks against post Assad-state",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/13/syria-makes-big-isis-catch-as-group-steps-up-attacks-against-post-assad-state/",
+   "date": "2026-12-13",
+   "publisher": "The National"
+  },
+  {
+   "title": "Syrian forces carry out wide-ranging assault on ISIS across north",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/14/syria-isis-aleppo/",
+   "date": "2026-12-14",
+   "publisher": "The National"
   },
   {
    "title": "Next Syrian presidential election",

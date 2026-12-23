@@ -24,13 +24,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The National Council for the Safeguard of the Homeland (CNSP) overthrew President Mohamed Bazoum in July 2023, and Abdourahamane Tiani now leads the government. The constitution is dissolved and no parliament works. The authorities suspended parties after the coup and dissolved them in March 2025. In 2026 the junta suspended nine French media outlets in May, saying they threatened public order, and in August it put down a coup attempt in Niamey that included attacks on the presidential palace and the state broadcaster. In September Tiani replaced the army chief of staff.",
+   "text": "The National Council for the Safeguard of the Homeland (CNSP) overthrew President Mohamed Bazoum in July 2023, and Abdourahamane Tiani now leads the government. The constitution is dissolved, no parliament works, and Human Rights Watch says there is no roadmap to elections. Bazoum is still detained. The authorities suspended parties after the coup and dissolved them in March 2025. In 2026 the junta suspended nine French media outlets in May, saying they threatened public order, and in August it put down a coup attempt in Niamey that included attacks on the presidential palace and the state broadcaster. In September Tiani replaced the army chief of staff.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -42,12 +43,15 @@
   },
   {
    "title": "Economy",
-   "text": "Niger is a low-income country that lives from subsistence farming, livestock and exports of uranium and other raw materials. In March 2026 the junta cancelled gold mining concessions held by three companies and refused to extend the licence of a British energy firm, citing breaches of contract. In September a US government agency approved a loan facility of up to 414 million US dollars for the Dasa uranium project of the Canadian company Global Atomic. The World Bank estimates growth at 7% in 2026.",
+   "text": "Niger is a low-income country that lives from subsistence farming, livestock and exports of uranium and other raw materials. In March 2026 the junta cancelled gold mining concessions held by three companies and refused to extend the licence of a British energy firm, citing breaches of contract. In September a US government agency approved a loan facility of up to 414 million US dollars for the Dasa uranium project of the Canadian company Global Atomic. The IMF and the World Bank expect growth of 7% in 2026, carried by farming and mining. Prices rose 4.1% in the year to November, and food 7.7%, says the statistics office. The budget for 2027 is 15% larger than that of 2026 and counts on oil exports.",
    "refs": [
     2,
-    6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -81,8 +85,8 @@
    "text": "The economy keeps growing fast, with World Bank forecasts of 7% in 2026, 6.4% in 2027 and 6.1% in 2028. Uranium remains a main export, and a US agency approved a loan facility for a uranium project in September.",
    "refs": [
     2,
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -100,9 +104,9 @@
   "text": "There is no working parliament. After the coup of July 2023 the authorities suspended political parties, and on 26 March 2025 several former parties, among them MODEN/FA-Lumana, the Rally for Democracy and Progress and the Democratic Movement for the Emergence of Niger, were dissolved. The PNDS of the deposed president Bazoum is described as banned. The junta is the only ruling body.",
   "refs": [
    5,
-   28,
-   29,
-   30
+   38,
+   39,
+   40
   ]
  },
  "parties": [
@@ -126,9 +130,9 @@
  "armed": {
   "text": "Niger faces two jihadist insurgencies: in the south-west along the border with Mali and Burkina Faso (Tillabéri), and in the south-east around Lake Chad (Diffa). The Uppsala Conflict Data Program counted 1,111 deaths in 2025 and 850 in the first three quarters of 2026 (provisional). The army, under the transition government of General Tiani since the coup of July 2023, fights beside Mali and Burkina Faso in the Alliance of Sahel States and with Russian help. More than one million people were displaced by August 2026. Armed groups also raid in the south and west of Dosso Region.",
   "refs": [
-   8,
    9,
-   10
+   13,
+   14
   ],
   "groups": [
    {
@@ -137,17 +141,18 @@
     "stance": "fights",
     "kind": "Jihadists, al-Qaeda branch in the Sahel",
     "area": "The west (Tillabéri) and parts of the south; also Mali, Burkina Faso, Benin and Togo",
-    "strength": "About 10,000 fighters in all countries (2026 estimate)",
+    "strength": "7,000 to 8,000 members in all countries (2026, UN); another estimate says 10,000",
     "aims": [
      "Replace the state's authority with rule under a strict reading of Islamic law, which it enforces and taxes already where it controls ground"
     ],
     "now": "Took an army post at Makalondi on 4 February 2026 and killed at least 36 soldiers, killed 67 people, some of them civilians, in an ambush at Garbougna on 14 May, and attacked the Niamey airport on 18 June.",
     "refs": [
      2,
-     9,
-     11,
-     12,
-     13
+     13,
+     15,
+     16,
+     17,
+     18
     ]
    },
    {
@@ -155,18 +160,20 @@
     "short": "ISSP",
     "stance": "fights",
     "kind": "Jihadists, Islamic State branch",
-    "area": "The south-west, near the borders with Mali and Burkina Faso",
-    "strength": "2,000 to 3,000 fighters in all countries (2025)",
+    "area": "The south-west, near Mali and Burkina Faso; also Tahoua, Dosso and Maradi, up to the border of Nigeria",
+    "strength": "About 2,000 members in all countries (2026, UN)",
     "aims": [
      "Rule under strict Sharia governance, in competition with JNIM for land"
     ],
     "now": "Attacked the Niamey airport on 29 January 2026; 20 attackers died. It is at war with JNIM.",
     "refs": [
      2,
-     9,
-     14,
-     15,
-     16
+     13,
+     18,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -181,10 +188,10 @@
     ],
     "now": "Has taken control of parts of southern Niger. It is a rival of Boko Haram, which is also active in the south-east.",
     "refs": [
-     9,
-     17,
-     18,
-     19
+     13,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -192,16 +199,34 @@
     "short": null,
     "stance": "fights",
     "kind": "Jihadist armed group",
-    "area": "The west; also Sokoto State in Nigeria and Mali",
-    "strength": "About 3,000 fighters",
+    "area": "The west; also Sokoto and Kebbi states in Nigeria, and Mali",
+    "strength": "More than 1,000 fighters (2025 estimate); another estimate says 3,000",
     "aims": [
      "An Islamic state in north-western Nigeria, with its own version of sharia"
     ],
-    "now": "Began as a self-defence group against bandits in Nigeria, became more radical and opposed to state agencies, and was described as a terrorist group in 2024.",
+    "now": "Began as a self-defence group against bandits in Nigeria, became more radical and was named a terrorist group there in 2024. UN experts say that it reportedly pledged allegiance to the Islamic State in the Sahel.",
     "refs": [
-     9,
-     20,
-     21
+     13,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "name": "Boko Haram",
+    "short": null,
+    "stance": "fights",
+    "kind": "Jihadists",
+    "area": "The Diffa region in the south-east; based in north-east Nigeria, also in Chad and Cameroon",
+    "strength": "About 1,500 fighters in all (2025)",
+    "aims": [
+     "An Islamic state in Nigeria, free from Western education and influence"
+    ],
+    "now": "Active around Lake Chad and in the Diffa region, where its leader was reportedly killed on an island in August 2025. It kidnaps more people for ransom than before, and it fights the Islamic State's West Africa Province.",
+    "refs": [
+     30,
+     31
     ]
    }
   ]
@@ -214,24 +239,24 @@
     "text": "A woman in Niger has 5.6 children on average, down from 7.2 in 2015, and the median age is 16. The UN expects the rate to fall to 3.2 in 2050, and the population to grow from 28.8 million in 2026 to 52.5 million in 2050 and 90.8 million in 2100. That means a very large number of children to school and, later, young adults who need work: the working-age share rises only from 52% to 61% by 2050. Only about one in five people lives in a town. The growth also deepens competition for land and water between farming and herding peoples.",
     "refs": [
      1,
-     22,
-     23
+     32,
+     33
     ]
    },
    {
     "title": "AI and work",
     "text": "AI is far from most Nigeriens: 10% of people aged 15 to 64 used a generative AI tool in early 2026, up from 9% a year earlier, and most work is farming and herding. One AI project is social: Path for Cohesion, a free, voice-first AI phone service that answers questions on land and shared natural-resource disputes, and works on basic handsets. The World Bank notes that nearly a third of rural schools in Sub-Saharan Africa have no reliable electricity.",
     "refs": [
-     24,
-     25,
-     26
+     34,
+     35,
+     36
     ]
    },
    {
     "title": "Economy",
     "text": "Growth of 7% is estimated for 2026 (3.1% per person), carried by oil, and the World Bank expects more than 6% a year in the medium term. Poverty is estimated to fall to 47.7%. The economy is moving from the first oil-export boom toward uranium and gold, but the World Bank lists climate shocks, security pressure and tight liquidity as the risks. Algeria and Niger agreed in 2026 to restart work on the Trans-Saharan gas pipeline from Nigeria, and the border with Benin remains closed.",
     "refs": [
-     8
+     9
     ]
    },
    {
@@ -239,18 +264,18 @@
     "text": "Niger is hot and dry, and the climate is getting hotter and drier in the desert areas, with more fires. Farming depends on rainfall: good rains and fertiliser supported the 2026 outlook, and post-flood reconstruction is one reason for spending in 2026. Since 1980 a low-cost method of regrowing trees on farmland has restored some 30,000 square kilometres, which shows that land can recover.",
     "refs": [
      1,
-     8,
-     27
+     9,
+     37
     ]
    },
    {
     "title": "Power and security",
     "text": "The military has governed since the coup of July 2023, and the region has seen a series of coups since 2019. Jihadist groups hold ground in the south-west and south-east, and JNIM's influence is spreading south toward the coast. Niger has joined the Alliance of Sahel States with Mali and Burkina Faso, and in 2025 Hausa replaced French as the official language. Armed groups in Dosso Region sabotage pipelines and carry out kidnappings and extortion, so security bears directly on the oil income that drives growth.",
     "refs": [
-     8,
      9,
-     12,
-     15
+     13,
+     16,
+     20
     ]
    }
   ]
@@ -282,6 +307,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Niger: 3 Years of Military Rule Deepens Human Rights Crisis",
+   "url": "https://www.hrw.org/news/2026/07/23/niger-3-years-of-military-rule-deepens-human-rights-crisis",
+   "date": "2026-07-23",
+   "publisher": "Human Rights Watch"
+  },
+  {
    "title": "Economy of Niger",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392787719",
    "date": "2026-12-22"
@@ -296,6 +327,24 @@
    "url": "https://www.worldbank.org/en/country/niger/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Le conseil d'administration du FMI achève la neuvième revue de l'accord en faveur du Niger",
+   "url": "https://www.imf.org/fr/news/articles/2026/07/29/pr26270-niger-imf-completes-9th-review-under-ecf-arrangement",
+   "date": "2026-07-29",
+   "publisher": "International Monetary Fund"
+  },
+  {
+   "title": "Indice harmonisé des prix à la consommation (IHPC), novembre 2026",
+   "url": "https://www.stat-niger.org/wp-content/uploads/indices/indice_harmonise_prix_consommation/IHPCB2023_Novembre_2026_VF.pdf",
+   "date": "2026-12-10",
+   "publisher": "Institut National de la Statistique du Niger"
+  },
+  {
+   "title": "Niger : Le budget 2027 en hausse de 15%, atteignant un niveau record de 3 429 milliards FCFA",
+   "url": "https://www.sikafinance.com/marches/niger-le-budget-2027-en-hausse-de-15-atteignant-un-niveau-record-de-3-429-milliards-fcfa_66087",
+   "date": "2026-12",
+   "publisher": "Sika Finance"
   },
   {
    "title": "Islamist insurgency in Niger",
@@ -324,6 +373,12 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "Thirty-eighth report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2026/651)",
+   "url": "https://www.ecoi.net/en/file/local/2143431/n2617100.pdf",
+   "date": "2026-08-10",
+   "publisher": "United Nations Security Council"
+  },
+  {
    "title": "Islamic State – Sahel Province",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1383781371",
    "date": "2026-11-04"
@@ -338,6 +393,12 @@
    "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province",
    "date": "2026-11-04",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Al-Qaeda and IS rivalry sparks fierce fighting across Sahel",
+   "url": "https://www.africanews.com/2026/10/16/rival-jnim-and-islamic-state-jihadists-clash-in-intensifying-sahel-turf-war/",
+   "date": "2026-10-16",
+   "publisher": "Africanews / AFP"
   },
   {
    "title": "Islamic State – West Africa Province",
@@ -365,6 +426,30 @@
    "url": "https://en.wikipedia.org/wiki/Lakurawa",
    "date": "2026-10-13",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Lakurawa is rapidly expanding its territory and revenue in North West Nigeria",
+   "url": "https://riskbulletins.globalinitiative.net/wea-obs-013/03-lakurawa-rapidly-expanding-territory-and-revenue-in-nigeria.html",
+   "date": "2025-12",
+   "publisher": "Global Initiative Against Transnational Organized Crime"
+  },
+  {
+   "title": "Thirty-sixth report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2025/482)",
+   "url": "https://www.ecoi.net/en/file/local/2128943/n2519921.pdf",
+   "date": "2025-07-24",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Thirty-seventh report of the Analytical Support and Sanctions Monitoring Team on ISIL (Da’esh) and Al-Qaida (S/2026/44)",
+   "url": "https://www.ecoi.net/en/file/local/2136535/n2600041.pdf",
+   "date": "2026-02",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Terrorist Groups: Boko Haram",
+   "url": "https://archive.dni.gov/nctc/terrorist_groups/boko_haram.html",
+   "date": null,
+   "publisher": "US National Counterterrorism Center"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

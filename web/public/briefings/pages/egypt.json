@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Sisi has led Egypt since 2014 and was re-elected in December 2023 with about 90% of the vote against no serious rival. Freedom House rates the country \"Not Free\", and scholars and human rights groups call the system authoritarian. In the parliamentary election of November 2025, the pro-government Nation's Future Party won 231 of 596 seats. The vote in 50 constituencies was annulled for violations and held again. On 17 October 2026 Sisi announced that he will step down in 2030. In 2026 authorities held about 60 people over a Discord server that opposed Sisi, held six journalists of the outlet Matsaddash, and a court ordered the closing of Mada Masr.",
+   "text": "Sisi has led Egypt since 2014 and was re-elected in December 2023 with about 90% of the vote against no serious rival. Freedom House rates the country \"Not Free\", and scholars and human rights groups call the system authoritarian. In the parliamentary election of November 2025, the pro-government Nation's Future Party won 231 of 596 seats. The vote in 50 constituencies was annulled for violations and held again. On 17 October 2026 Sisi said that he will leave office when his term ends in 2030 and that the constitution will not be changed. In 2026 authorities held about 60 people over a Discord server that opposed Sisi, held six journalists of the outlet Matsaddash, and a court ordered the closing of Mada Masr.",
    "refs": [
     1,
     2,
@@ -28,18 +28,21 @@
     5,
     6,
     7,
-    8
+    8,
+    9
    ]
   },
   {
    "title": "Economy",
-   "text": "Egypt is recovering from the crisis of 2023–2024, helped by a currency float in 2024, an IMF programme of $8 billion and aid from partners. Money sent home by Egyptians abroad, $41.5 billion in 2025, is a main source of foreign currency. Prices are the pressure point: the World Bank says inflation averaged 13.3% in the year to June 2026, and in March the war with Iran pushed the government to raise fuel prices by 30% and to cap the price of bread. On 24 July the United States put a 12.5% tariff on Egypt, while China lifted its tariffs on Egyptian goods until 2028.",
+   "text": "Egypt is recovering from the crisis of 2023–2024, helped by a currency float in 2024, an IMF programme of $8 billion and aid from partners. Money sent home by Egyptians abroad, $41.5 billion in 2025, is a main source of foreign currency. Prices are the pressure point: inflation was 14.3% in November, says the statistics office, after an average of 13.3% in the year to June. In March the war with Iran pushed the government to raise fuel prices by 30% and to cap the price of bread, and fuel prices rose again on 10 December. On 24 July the United States put a 12.5% tariff on Egypt, while China lifted its tariffs on Egyptian goods until 2028.",
    "refs": [
     1,
     2,
-    9,
     10,
-    11
+    11,
+    12,
+    13,
+    14
    ]
   },
   {
@@ -68,9 +71,9 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays solid. The World Bank forecasts 4.6% for 2026, 4% for 2027 and 4.6% for 2028.",
+   "text": "Growth stays solid. The World Bank forecasts 4.6% for the fiscal year that ended in June 2026, 4% for the next one and 4.6% for the year to June 2028.",
    "refs": [
-    10
+    11
    ]
   },
   {
@@ -144,8 +147,8 @@
    ],
    "refs": [
     5,
-    26,
-    27
+    29,
+    30
    ]
   },
   {
@@ -162,8 +165,8 @@
    ],
    "refs": [
     5,
-    28,
-    29
+    31,
+    32
    ]
   },
   {
@@ -178,8 +181,8 @@
    ],
    "refs": [
     5,
-    30,
-    31
+    33,
+    34
    ]
   },
   {
@@ -195,7 +198,7 @@
    ],
    "refs": [
     5,
-    32
+    35
    ]
   },
   {
@@ -210,7 +213,7 @@
    ],
    "refs": [
     5,
-    33
+    36
    ]
   },
   {
@@ -219,10 +222,16 @@
    "role": "opposition",
    "position": "Social democratic, social liberal",
    "seats": 12,
-   "aims": [],
+   "aims": [
+    "Create a commission against discrimination, by a bill that it presents again",
+    "Pass laws on the marriage of minors and on free access to information",
+    "Amend the old rent law",
+    "Pass the local administration law, because the country has had no local councils since 2011"
+   ],
    "refs": [
     6,
-    34
+    37,
+    38
    ]
   },
   {
@@ -231,10 +240,15 @@
    "role": "opposition",
    "position": "Liberal, nationalist",
    "seats": 11,
-   "aims": [],
+   "aims": [
+    "Help factories in trouble by law, with incentives and easier access to industrial land",
+    "Tie public borrowing to development programmes with a clear economic return",
+    "Pass a new law on farm cooperatives and start universal health insurance faster"
+   ],
    "refs": [
     6,
-    35
+    39,
+    40
    ]
   },
   {
@@ -243,10 +257,14 @@
    "role": "opposition",
    "position": null,
    "seats": 11,
-   "aims": [],
+   "aims": [
+    "Count state guarantees as public debt, not only direct loans",
+    "Set ceilings for public debt and state guarantees that the government can pass only with the approval of parliament"
+   ],
    "refs": [
     5,
-    36
+    41,
+    42
    ]
   }
  ],
@@ -254,11 +272,11 @@
   "text": "Egypt has faced a low-level Islamist insurgency since 2013, when pro-Muslim Brotherhood militants began attacking police and soldiers after the 3 July 2013 coup that deposed President Morsi. The Islamic State branch in Sinai, active from 2014 to 2023, is now considered defunct. The Hasm Movement is an Islamist militant group in Egypt that security forces link to the Muslim Brotherhood. Counts of deaths in the insurgency give 53 for 2025 and 18 for 2026. Egypt has also been a combatant in the Sudanese civil war since 2025, on the side of the Sudanese army. On the border with Sudan the army fights illegal gold mining, and two officers died in a crackdown on 5 November 2026.",
   "refs": [
    2,
-   12,
-   13,
-   14,
    15,
-   16
+   16,
+   17,
+   18,
+   19
   ],
   "groups": []
  },
@@ -269,29 +287,29 @@
     "title": "Population",
     "text": "Egypt is the most populous country in the Middle East, with about 120 million people, and 95% of them live along the Nile, its delta and the Suez Canal. A woman has 2.7 children on average, and the UN expects 2.2 in 2050 and 1.8 in 2100. The population still grows to 161.6 million in 2050 and 201.9 million in 2100. The median age rises from 25 to 31 by 2050, and the working-age share from 63% to 66%. So each year more young people look for work, in a country where jobs already lag and poor people crowd into the same narrow strip of land.",
     "refs": [
-     11,
-     17,
-     18
+     12,
+     20,
+     21
     ]
    },
    {
     "title": "AI and work",
     "text": "Egypt has a national plan for AI. The National AI Strategy for 2025 to 2030 aims at 30,000 AI experts and a national foundation model, and the state has issued guidelines for responsible and generative AI. It also hopes to build chips: since 2024 a policy gives tax breaks and land to semiconductor firms, and Egypt set up a 300 million dollar fund with China's Tsinghua Unigroup for chips and AI. Information and communication technology was one driver of growth in 2025/26. Use of generative AI is still modest: 15% of people aged 15 to 64 in early 2026, up from 13% a year earlier. The ILO counts 23% of workers in jobs that AI can change, and only 1.5% in jobs where most tasks could be automated, so changed tasks are more likely than lost jobs.",
     "refs": [
-     9,
-     11,
-     19,
-     20,
-     21,
-     22
+     10,
+     12,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
     "title": "Economy",
     "text": "Growth is solid, at an estimated 5.1% in the year to June 2026 (4.4% in calendar 2025), and public debt fell to 82.5% of GDP in 2025. Inflation averaged 13.3% in the year to June 2026, down from 20.9% a year earlier, but food and utility prices are rising again. Jobs also lag: the World Bank puts the employment rate at 44.7% of the working-age population, and the poverty rate was 33.5% in 2021/22, with poverty up by about five points between 2022 and 2024 as prices rose. The Suez Canal had recovered only in part, with revenue still below its level before the regional conflict. The World Bank says that the state needs to reduce its footprint and let private firms create jobs, and that growth depends on reforms and on calm in the region.",
     "refs": [
-     10,
-     11
+     11,
+     12
     ]
    },
    {
@@ -299,9 +317,9 @@
     "text": "The Nile Delta is the weak spot. A third of the delta and large parts of Alexandria lie below the mean sea level, and a rise of one metre would flood 12 to 15% of the farmland and displace an estimated 6.7 million people. Farming provides 28% of jobs, and heat, water stress and salt are expected to cut crop yields by 10% by 2050. Egypt imports half of the 20.5 million tonnes of wheat that it uses each year. Warming of 0.38 degrees per decade from 2000 to 2020 was higher than the world average and raises the need for cooling power. Fossil fuels made 88% of electricity in 2023, and wind and solar 5%. Egypt has strong sunshine and announced in 2006 a nuclear plant at El Dabaa.",
     "refs": [
      1,
-     23,
-     24,
-     25
+     26,
+     27,
+     28
     ]
    }
   ]
@@ -348,6 +366,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Egypt's Sisi pledges to leave office when term ends in 2030",
+   "url": "https://www.geo.tv/latest/687025-egypts-sisi-pledges-to-leave-office-when-term-ends-in-2030",
+   "date": "2026-10-17",
+   "publisher": "Geo News"
+  },
+  {
    "title": "Economy of Egypt",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392796183",
    "date": "2026-12-22"
@@ -362,6 +386,18 @@
    "url": "https://www.worldbank.org/en/country/egypt/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Inflation roars back to 14.3% in November, before fuel hikes even hit",
+   "url": "https://enterpriseam.com/egypt/2026/12/13/inflation-roars-back-to-14-3-in-november-before-fuel-hikes-even-hit/",
+   "date": "2026-12-13",
+   "publisher": "EnterpriseAM Egypt"
+  },
+  {
+   "title": "لماذا ثبت البنك المركزي أسعار الفائدة؟",
+   "url": "https://www.masrawy.com/news/news-banking/details/2026/12/17/3095598",
+   "date": "2026-12-17",
+   "publisher": "Masrawy"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -483,14 +519,32 @@
    "date": "2026-12-01"
   },
   {
+   "title": "رئيس برلمانية المصري الديمقراطي: مكافحة التمييز وزواج القاصرات والإيجار القديم على رأس أولوياتنا",
+   "url": "https://www.elwatannews.com/news/details/8277535",
+   "date": "2026-05-03",
+   "publisher": "Al-Watan"
+  },
+  {
    "title": "Reform and Development Party (Egypt)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389012876",
    "date": "2026-12-01"
   },
   {
+   "title": "سامح السادات: تعميق التصنيع وإدارة الدين ودعم التنافسية تتصدر أجندة الإصلاح والتنمية بالبرلمان",
+   "url": "https://almalnews.com/2137124/سامح-السادات-تعميق-التصنيع-وإدارة-الدين-ودعم/",
+   "date": "2026-09-22",
+   "publisher": "Al-Mal"
+  },
+  {
    "title": "Justice Party (Egypt)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389011527",
    "date": "2026-12-01"
+  },
+  {
+   "title": "حزب العدل يطرح تعديلات تشريعية لإخضاع الضمانات الحكومية لرقابة البرلمان وتعزيز استدامة الدين العام",
+   "url": "https://www.soutalomma.com/Article/1232451/حزب-العدل-يطرح-تعديلات-تشريعية-لإخضاع-الضمانات-الحكومية-لرقابة-البرلمان",
+   "date": "2026-05-12",
+   "publisher": "Sout Al-Omma"
   }
  ]
 }

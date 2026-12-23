@@ -2,7 +2,7 @@
  "id": "south-africa",
  "name": "South Africa",
  "asOf": "2026-12-22",
- "summary": "South Africa is run by a coalition of the ANC, the DA and smaller parties under President Cyril Ramaphosa. Growth is weak, a third of workers have no job, violent crime is high, and the president still faces an inquiry over the 2020 Phala Phala robbery.",
+ "summary": "South Africa is run by a coalition of the ANC, the DA and smaller parties under President Cyril Ramaphosa. Growth is weak, a third of workers have no job and violent crime is high. The ANC lost many votes in local elections in November 2026, which strains the coalition.",
  "system": "Parliamentary republic with an executive president",
  "leaders": [
   {
@@ -19,21 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The African National Congress (ANC) lost its majority in the election of May 2024 for the first time since apartheid ended and formed a Government of National Unity with the Democratic Alliance (DA) and several smaller parties. In April 2026 the DA chose Geordin Hill-Lewis as its leader. In May the Constitutional Court ruled that parliament's 2022 block on impeachment proceedings against Ramaphosa over the 2020 Phala Phala robbery was unconstitutional. In July the High Court gave Ramaphosa an interim order that halts the inquiry until a court reviews the report of an independent panel. Municipal elections took place on 4 November.",
+   "text": "The African National Congress (ANC) lost its majority in the election of May 2024 for the first time since apartheid ended and formed a Government of National Unity with the Democratic Alliance (DA) and several smaller parties. In the municipal elections of 4 November 2026 the ANC fell to 30.76% of the votes and kept a majority in 53 municipalities, after 122 in 2021; the DA won 24.67%. The two then quarrelled over coalitions in the cities, and DA leader Geordin Hill-Lewis spoke of an early national election. In May the Constitutional Court reopened the way to impeach Ramaphosa over the 2020 Phala Phala robbery, but on 25 November the High Court declared the panel report behind it unlawful. The inquiry stops unless an appeal succeeds.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "South Africa has the largest and most diverse economy in Africa, but it grows slowly: it grew 1.1% in 2025, the OECD expects 1.2% in 2026, and output shrank by 0.2% in the second quarter of 2026 as fuel prices rose. Official unemployment was 33.6% in that quarter, and about 38% of people live below the lower poverty line. Higher fuel prices linked to the 2026 Iran war led the government to cut the fuel levy for a month in April. Low rainfall led to water rationing in the Western Cape from 1 December.",
+   "text": "South Africa has the largest and most diverse economy in Africa, but it grows slowly: it grew 1.1% in 2025, the OECD expects 1.2% in 2026, and output rose by only 0.4% in the third quarter of 2026, after a small fall in the second. Official unemployment was 33.7% in the third quarter, and about 38% of people live below the lower poverty line. Higher fuel prices linked to the 2026 Iran war led the government to cut the fuel levy for a month in April, and pushed inflation to 5.4% in November, the highest since February 2024. Low rainfall led to water rationing in the Western Cape from 1 December.",
    "refs": [
     1,
-    5,
-    6
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -57,21 +63,22 @@
    "text": "The next general election is due by 12 September 2029. Ramaphosa cannot stand for president again because of the two-term limit, so the ANC will need a new presidential candidate.",
    "refs": [
     4,
-    10
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays low: the OECD forecasts 1.2% in 2026, 1.4% in 2027 and 1.7% in 2028, and the economy shrank in the second quarter of 2026. That is too little to cut unemployment of about a third.",
    "refs": [
-    6
+    9
    ]
   },
   {
    "likelihood": "open",
-   "text": "The Phala Phala inquiry is undecided. It depends on the court review of the independent panel's report, which has halted the parliamentary inquiry for now, and on how that affects Ramaphosa and the coalition.",
+   "text": "Whether the Phala Phala case comes back is undecided. On 25 November the High Court set aside the report of the panel, which stopped the inquiry in parliament. Only an appeal can bring it back.",
    "refs": [
-    1
+    1,
+    6
    ]
   }
  ],
@@ -81,7 +88,7 @@
    "text": "Latest date for the general election",
    "refs": [
     4,
-    10
+    16
    ]
   }
  ],
@@ -97,10 +104,10 @@
  "partiesNote": {
   "text": "Seats are those won in the May 2024 election. Several opposition parties, among them the MK party and the EFF, work together in the Progressive Caucus, which holds about 100 seats. The ACDP and ActionSA turned down an offer to join the Government of National Unity.",
   "refs": [
-   21,
-   22,
-   23,
-   24
+   27,
+   28,
+   29,
+   30
   ]
  },
  "parties": [
@@ -116,9 +123,9 @@
     "Implement National Health Insurance within five years"
    ],
    "refs": [
-    21,
-    25,
-    26
+    27,
+    31,
+    32
    ]
   },
   {
@@ -133,8 +140,8 @@
     "A universal old age pension without means tests"
    ],
    "refs": [
-    21,
-    27
+    27,
+    33
    ]
   },
   {
@@ -149,8 +156,8 @@
     "Strong law and order, with harsher penalties for violence against women and children"
    ],
    "refs": [
-    21,
-    28
+    27,
+    34
    ]
   },
   {
@@ -165,8 +172,8 @@
     "A state-owned bank for people who cannot afford private bank rates"
    ],
    "refs": [
-    21,
-    29
+    27,
+    35
    ]
   },
   {
@@ -181,8 +188,8 @@
     "Support a federal system of government"
    ],
    "refs": [
-    21,
-    30
+    27,
+    36
    ]
   },
   {
@@ -195,8 +202,8 @@
     "An anti-separatist, pro-diversity platform"
    ],
    "refs": [
-    21,
-    31
+    27,
+    37
    ]
   },
   {
@@ -211,8 +218,8 @@
     "National health insurance and free textbooks at all levels of education"
    ],
    "refs": [
-    21,
-    32
+    27,
+    38
    ]
   },
   {
@@ -229,9 +236,9 @@
    ],
    "refs": [
     3,
-    21,
-    22,
-    33
+    27,
+    28,
+    39
    ]
   },
   {
@@ -247,9 +254,9 @@
     "Scrap the provinces and strengthen local government"
    ],
    "refs": [
-    21,
-    22,
-    34
+    27,
+    28,
+    40
    ]
   },
   {
@@ -263,8 +270,8 @@
     "Fight corruption and build a \"non-racial\" country"
    ],
    "refs": [
-    21,
-    23
+    27,
+    29
    ]
   },
   {
@@ -278,8 +285,8 @@
     "Oppose abortion and support the death penalty for certain crimes"
    ],
    "refs": [
-    21,
-    24
+    27,
+    30
    ]
   }
  ],
@@ -287,10 +294,10 @@
   "text": "South Africa has no armed conflict on its territory. Crime is high: the country is known for one of the highest murder rates in the world, and in Cape Town crime is driven mostly by gangs in a small number of suburbs. In 2026 the president announced military support for the police against gang violence in the Western Cape and illegal mining in Gauteng. Several separatist movements, among them for a Cape republic, an Afrikaner homeland and Zululand, work through political parties and advocacy groups.",
   "refs": [
    1,
-   5,
-   7,
    8,
-   9
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -301,38 +308,38 @@
     "title": "Population",
     "text": "South Africa has passed the stage of fast growth. A woman has 2.2 children on average, close to the level that keeps the population stable, and the UN expects 1.9 in 2050 and 1.7 in 2100. The UN puts the population at 65 million now (the 2022 census counted 62 million) and expects 79 million in 2050 and 94 million in 2100. The median age of 29 rises to 32 in 2050, and the share of people over 65 grows from 7% to 11%. Immigrants number 2.4 to 3.1 million by 2026 estimates, and migration is a political issue: anti-immigrant marches took place in 2026.",
     "refs": [
-     5,
-     11,
-     12
+     8,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "South Africa uses AI more than the world average: 23% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% in the world. The state published a National AI Policy Framework in October 2024, and has an AI Institute with two universities. A draft AI policy of April 2026 was withdrawn after it was found to contain fake references made by AI. For work, the question is who benefits in a dual economy with 33.6% unemployment: the World Bank sees the main gain for developing countries in help for tasks, not in replacing workers, and the ILO says that office work is the most exposed kind. How far AI helps will depend on whether it creates work for the 8.5 million people who are unemployed, and not only for the modern sector.",
     "refs": [
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "South Africa is the second-largest economy in Africa, with mining, farming, industry, finance and tourism, but it is a dual economy and has grown much slower than similar countries over the past decade. Growth was 1.1% in 2025, and unemployment rose to 33.6% in the second quarter of 2026, or 44% when discouraged job seekers are counted. The government's reform programme, Operation Vulindlela, has reduced power cuts, and the World Bank expects growth to strengthen gradually with more reliable electricity. The share of people below the lower poverty line fell from 46.7% in 2015 to 37.9% in 2023, but close to 60% still live below the higher, upper-middle-income line.",
     "refs": [
-     18
+     24
     ]
    },
    {
     "title": "Climate and energy",
     "text": "South Africa is the world's 14th largest emitter of greenhouse gases, because its power relies heavily on coal; in 2015 it produced 9.5 tonnes per person, above the world average. At the same time, it is exposed to the effects: temperatures are projected to rise by 2 to 3°C by the middle of the century, rain patterns to change and droughts to become more likely. Some projections say that surface water in parts of the Western Cape could fall by 60% by 2070, and water rationing began there in December 2026. Maize, which makes up 36% of the value of field crops, has already suffered losses from climate change. The country has strong sun and wind, and solar holds the most potential; fewer power cuts since the reforms of Operation Vulindlela help industry and homes.",
     "refs": [
-     5,
-     18,
-     19,
-     20
+     8,
+     24,
+     25,
+     26
     ]
    }
   ]
@@ -359,6 +366,24 @@
    "date": "2026-12-02"
   },
   {
+   "title": "ANC tops the polls in shifting political landscape",
+   "url": "https://www.enca.com/news-top-stories/anc-tops-polls-shifting-political-landscape",
+   "date": "2026-11-08",
+   "publisher": "eNCA"
+  },
+  {
+   "title": "Ramaphosa's Phala Phala impeachment battle: What the latest court ruling means",
+   "url": "https://www.ewn.co.za/2026/11/30/explainer-ramaphosas-phala-phala-impeachment-battle-what-the-latest-court-ruling-means",
+   "date": "2026-11-30",
+   "publisher": "EWN"
+  },
+  {
+   "title": "ANC-DA tensions put South Africa's GNU and economic reforms at risk, analyst warns",
+   "url": "https://www.ewn.co.za/anc-da-tensions-put-south-africas-gnu-and-economic-reforms-at-risk-analyst-warns/",
+   "date": "2026-12",
+   "publisher": "EWN"
+  },
+  {
    "title": "South Africa",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391547163",
    "date": "2026-12-14"
@@ -367,6 +392,24 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Economy grows by 0.4% in third quarter",
+   "url": "https://www.sanews.gov.za/node/86024",
+   "date": "2026-12-01",
+   "publisher": "SAnews (government news agency)"
+  },
+  {
+   "title": "Unemployment marginally increases in third quarter",
+   "url": "https://www.sanews.gov.za/south-africa/unemployment-marginally-increases-third-quarter",
+   "date": "2026-11-10",
+   "publisher": "SAnews (government news agency)"
+  },
+  {
+   "title": "Inflation edges higher still, even as meat and cereal prices drop",
+   "url": "https://www.ewn.co.za/2026/12/15/inflation-edges-higher-still-even-as-meat-and-cereal-prices-drop",
+   "date": "2026-12-15",
+   "publisher": "EWN"
   },
   {
    "title": "List of ongoing armed conflicts",

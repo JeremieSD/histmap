@@ -24,22 +24,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "SWAPO, the former independence movement, has governed since 1990 and is still dominant. In the election of November 2024 its candidate Netumbo Nandi-Ndaitwah won the presidency, but SWAPO fell to 51 of 104 seats, its weakest result since independence. The opposition parties criticised the extension of voting in some areas to 30 November because of poor planning, boycotted the declaration of results and said they would go to court. The Independent Patriots for Change (IPC) of Panduleni Itula is now the official opposition with 20 seats.",
+   "text": "SWAPO, the former independence movement, has governed since 1990 and is still dominant. In the election of November 2024 its candidate Netumbo Nandi-Ndaitwah won the presidency, but SWAPO fell to 51 of 104 seats, its weakest result since independence. The opposition parties criticised the extension of voting in some areas to 30 November because of poor planning, boycotted the declaration of results and said they would go to court. The Independent Patriots for Change (IPC) of Panduleni Itula is now the official opposition with 20 seats. SWAPO recovered in the regional elections of 2025, with 105 constituencies, up from 88, against one for the IPC. In December 2026 the president split three ministries into six to speed up the work of the government.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Mining is the largest sector, followed by public administration and manufacturing, and the economy is closely tied to South Africa. Unemployment is 36.9% of the working-age population, and it is higher among young people and women. Poverty remains significant, and income inequality is among the highest in the world. Growth fell to 1.7% in 2025, and the World Bank expects it to recover to 1.9% in 2026.",
+   "text": "Mining is the largest sector, followed by public administration and manufacturing, and the economy is closely tied to South Africa. Unemployment is 36.9% of the working-age population, and it is higher among young people and women. Poverty remains significant, and income inequality is among the highest in the world. Growth fell to 1.7% in 2025. For 2026 the World Bank expects 1.9%, and the central bank said in December that it expects 2.6%. Inflation rose to 6.5% in November.",
    "refs": [
     1,
-    6,
-    7
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -47,9 +51,9 @@
    "text": "SWAPO seems to be losing support among young voters, who are unhappy with low employment: its vote share fell from 87% in 2014 to 56% in 2019. Land reform is a central theme of several opposition parties. In May 2026 a minibus and a truck crashed on the B1 highway near Otjiwarongo and 11 people died.",
    "refs": [
     3,
-    8,
-    9,
-    10
+    12,
+    13,
+    14
    ]
   },
   {
@@ -58,28 +62,30 @@
    "refs": [
     1,
     4,
-    8
+    12
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth improves slowly: the World Bank forecasts 1.9% in 2026 and 3.4% in both 2027 and 2028, but high unemployment remains a pressure on the government.",
+   "text": "Growth stays modest. The World Bank forecasts 1.9% in 2026 and 3.4% in 2027, while the central bank expects 2.6% in 2026 and 2% in 2027. High unemployment remains a pressure on the government.",
    "refs": [
     1,
-    6,
-    7
+    8,
+    9,
+    10
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The next general election is due by about 2029 to 2030. SWAPO enters it with a bare majority, and the 2019 and 2024 results show the vote falling.",
+   "text": "The next general election is due by about 2029 to 2030. SWAPO enters it with a bare majority. Its share fell in the general elections of 2019 and 2024, but rose again in the regional elections of 2025.",
    "refs": [
     2,
     3,
     4,
-    13
+    6,
+    17
    ]
   },
   {
@@ -97,7 +103,7 @@
    "text": "Latest date for the next general election; the Assembly's five-year term points to 2029",
    "refs": [
     2,
-    13
+    17
    ]
   }
  ],
@@ -149,7 +155,7 @@
    "refs": [
     2,
     5,
-    19
+    23
    ]
   },
   {
@@ -163,7 +169,7 @@
     "Youth empowerment and social reform"
    ],
    "refs": [
-    9
+    13
    ]
   },
   {
@@ -172,9 +178,16 @@
    "role": "opposition",
    "position": "Conservative, economically liberal",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "In its 2024 manifesto: a factory or processing industry in each of the 121 constituencies, built by private business with tax incentives",
+    "Make at least 80% of state purchases from local manufacturers",
+    "Spend 10% of the budget on agriculture",
+    "Limit the cabinet to 15 ministers, and give each Namibian a plot of land"
+   ],
    "refs": [
-    20
+    24,
+    25,
+    26
    ]
   },
   {
@@ -188,7 +201,7 @@
     "Agrarian reform and a federal system"
    ],
    "refs": [
-    10
+    14
    ]
   },
   {
@@ -197,9 +210,13 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "An anti-corruption commission that parliament appoints, not the president, with a fixed term of 10 years (2024 manifesto)",
+    "Oblige state-owned and multinational companies to sponsor a national sport and cultural activities"
+   ],
    "refs": [
-    21
+    27,
+    28
    ]
   },
   {
@@ -213,7 +230,7 @@
     "An end to foreign exploitation of the country's natural resources"
    ],
    "refs": [
-    22
+    29
    ]
   },
   {
@@ -227,7 +244,7 @@
     "An end to Namibian trade and diplomatic ties with Israel, as it called for in 2009"
    ],
    "refs": [
-    23
+    30
    ]
   },
   {
@@ -236,9 +253,15 @@
    "role": "opposition",
    "position": "Socially conservative, Christian democratic",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Get at least 80% of the net profits of mining for the state (2024 campaign)",
+    "Reduce the government workforce by half over time",
+    "Dissolve the electoral commission, which it calls not impartial",
+    "Bring Bible lessons back to schools"
+   ],
    "refs": [
-    24
+    31,
+    32
    ]
   },
   {
@@ -247,17 +270,22 @@
    "role": "opposition",
    "position": "Herero minority politics",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "A German apology and a long-term reparation agreement for the genocide of 1904 to 1908, with descendants of the victims in the talks (2024 manifesto)",
+    "End foreign ownership of land and cap the price of farmland at its productive value",
+    "Set up a commission for the return of ancestral land"
+   ],
    "refs": [
-    25
+    33,
+    34
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Namibia. Several groups ask for self-rule: a movement in the Caprivi Strip proposes a state called Zambesia (or the Caprivi Strip, or Barotseland) and has a militant group named the Caprivi Liberation Army, and the Baster people of Rehoboth, the Juǀʼhoansi of Tsumkwe and the Khwe of Bwabwata National Park ask for autonomy.",
   "refs": [
-   11,
-   12
+   15,
+   16
   ],
   "groups": []
  },
@@ -269,33 +297,33 @@
     "text": "The UN expects Namibia to grow from 3.15 million people in 2026 to 4.5 million in 2050 and 5.9 million in 2100. A woman has 3.1 children on average, falling to 2.4 in 2050. The 2023 census found a population about 15% above earlier projections, which makes the planning of schools, housing and jobs harder. The median age is 22. The share of working-age people rises from 60% to 66% by 2050, and with unemployment at 36.9% this means more young people looking for work in an economy that is not creating enough of it. Namibia has the second-lowest population density of any state, about 3 people per km2.",
     "refs": [
      1,
-     7,
-     14
+     9,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 15% of people aged 15 to 64 used a generative AI tool, up from 13% a year before and not far under the world figure of 18.8%. Namibia's first AI strategy, developed with 215 local experts and help from UNESCO and the UNDP, was close to the Cabinet in September 2026, when the government also opened a National AI Institute for research on water, energy, food and health. The minister for information technology has warned that workers who do not adapt risk being replaced. A Namibian academic sees data entry, bookkeeping and other clerical work as most exposed, and young and low-skilled workers as the ones hit hardest. They are also the ones who have the most trouble finding work now.",
     "refs": [
-     7,
-     15,
-     16,
-     17
+     9,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Namibia was moved from upper-middle to lower-middle income in 2025 because of slow growth and fast population growth. It is one of the most unequal countries in the world, with a Gini index of 59.1, and the economy depends on mining. Diamonds are losing ground to lab-grown stones, and gold output fell as the two largest mines went underground. Growth was 1.7% in 2025 and the World Bank expects 1.9% in 2026. Public debt is 67.5% of GDP and the deficit 6.5%. The sixth National Development Plan, launched in July 2025, aims at jobs and public services, and a National Energy Compact of December 2025 backs green industry, including green hydrogen.",
     "refs": [
-     7
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Namibia is the driest country in Sub-Saharan Africa. Temperatures have risen by 1.2 °C over the past century, and droughts and floods have become about 18% more frequent over four decades. Summer temperatures may rise by 1 to 3.5 °C by 2046–2065. People depend mostly on rain for water, especially in rural areas, and the coast faces salt water in its fresh water supply as the sea rises. An El Niño drought could weigh on the harvest of 2027. The state is working on grid expansion and energy storage with World Bank money, and on green hydrogen.",
     "refs": [
-     7,
-     18
+     9,
+     22
     ]
    }
   ]
@@ -327,6 +355,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Namibia in Numbers: 2025 Regional Council and Local Authority Elections",
+   "url": "https://www.namibian.com.na/namibia-in-numbers-2025-regional-council-and-local-authority-elections/",
+   "date": "2025-12-06",
+   "publisher": "The Namibian"
+  },
+  {
+   "title": "Cabinet restructuring: ministries split, ministers reshuffled to accelerate delivery",
+   "url": "https://neweralive.na/cabinet-restructuring-ministries-split-ministers-reshuffled-to-accelerate-delivery/",
+   "date": "2026-12-03",
+   "publisher": "New Era"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
@@ -336,6 +376,18 @@
    "url": "https://www.worldbank.org/en/country/namibia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "BoN leaves repo rate at 7% amid rising inflation",
+   "url": "https://observer24.com.na/bon-leaves-repo-rate-at-7-amid-rising-inflation/",
+   "date": "2026-12-11",
+   "publisher": "Windhoek Observer"
+  },
+  {
+   "title": "Namibia's central bank maintains repo rate at 7 pct",
+   "url": "https://english.news.cn/20261209/c4be0c780ae545e2bd60556f8ca46372/c.html",
+   "date": "2026-12-09",
+   "publisher": "Xinhua"
   },
   {
    "title": "2026 in Namibia",
@@ -406,9 +458,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "PDM manifesto promises manufacturing factories, green schemes",
+   "url": "https://www.namibian.com.na/pdm-manifesto-promises-manufacturing-factories-green-schemes/",
+   "date": "2024-08-26",
+   "publisher": "The Namibian"
+  },
+  {
+   "title": "#NAMIBIAVOTES2024: PDM launches manifesto",
+   "url": "https://nbcnews.na/node/107095",
+   "date": null,
+   "publisher": "NBC (Namibian Broadcasting Corporation)"
+  },
+  {
    "title": "All People's Party (Namibia)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389003446",
    "date": "2026-12-01"
+  },
+  {
+   "title": "APP president pledges to eliminate corruption with independent commission",
+   "url": "https://www.namibian.com.na/app-president-pledges-to-eliminate-corruption-with-independent-commission/",
+   "date": "2024-10-07",
+   "publisher": "The Namibian"
   },
   {
    "title": "Namibian Economic Freedom Fighters",
@@ -426,9 +496,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Mudge threatens to dissolve ECN, ACC: lays out RP's vision for Namibia",
+   "url": "https://neweralive.na/mudge-threatens-to-dissolve-ecn-acc-lays-out-rps-vision-for-namibia/",
+   "date": "2024-10-23",
+   "publisher": "New Era"
+  },
+  {
    "title": "National Unity Democratic Organisation",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391173963",
    "date": "2026-12-12"
+  },
+  {
+   "title": "Kauandenge: Nudo will never be hijacked, as manifesto promises rural development, land reform",
+   "url": "https://neweralive.na/kauandenge-nudo-will-never-be-hijacked-as-manifesto-promises-rural-development-land-reform/",
+   "date": "2024-10-15",
+   "publisher": "New Era"
   }
  ]
 }

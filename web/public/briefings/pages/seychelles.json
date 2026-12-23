@@ -19,28 +19,31 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Patrick Herminie of United Seychelles won the presidential election of 2025 in a second round, with 53% of the vote against the incumbent, Wavel Ramkalawan of the Linyon Demokratik Seselwa (LDS), who had 47%. Ramkalawan had won in 2020, the first time the opposition took the presidency. United Seychelles, which ruled from 1977 to 2020, now holds 19 of 34 seats in the National Assembly, and the LDS holds 15. The speaker, Azarel Ernesta, comes from United Seychelles.",
+   "text": "Patrick Herminie of United Seychelles won the presidential election of 2025 in a second round, with 53% of the vote against the incumbent, Wavel Ramkalawan of the Linyon Demokratik Seselwa (LDS), who had 47%. Ramkalawan had won in 2020, the first time the opposition took the presidency. United Seychelles, which ruled from 1977 to 2020, now holds 19 of 34 seats in the National Assembly, and the LDS holds 15. The speaker, Azarel Ernesta, comes from United Seychelles. On 11 December 2026 the Assembly approved the budget for 2027.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism is the main driver of the economy and employs about 30% of workers, while fishing and processing of fish are the main exports. Growth was 5.8% in 2025, a record year for visitors, but it slowed in the first half of 2026, when visitor arrivals fell 11% after flights through Middle Eastern hubs were disrupted by conflict. The World Bank expects only 1.1% for the year. Income per person is high for the region, at about 19,400 US dollars. The state is present in many parts of the economy through public enterprises.",
+   "text": "Tourism is the main driver of the economy and employs about 30% of workers, while fishing and processing of fish are the main exports. Growth was 5.8% in 2025, a record year for visitors, but it slowed in the first half of 2026, when visitor arrivals fell 11% after flights through Middle Eastern hubs were disrupted by conflict. Arrivals recovered from August, but the government expects about 6% fewer visitors than in 2025 and growth of only 1.0% for the year. Public debt is 51% of output. Income per person is high for the region, at about 19,400 US dollars. The state is present in many parts of the economy through public enterprises.",
    "refs": [
     1,
-    6
+    7,
+    8,
+    9
    ]
   },
   {
    "title": "Foreign relations",
    "text": "On 6 November 2026 the United States cut off MEXC, a money exchanger registered in Seychelles, because of transactions involving Iran, North Korea and Russia.",
    "refs": [
-    7
+    10
    ]
   }
  ],
@@ -50,14 +53,14 @@
    "text": "The next general election is due in autumn 2030, not before 30 September. Until then the government has a working majority of 19 of 34 seats.",
    "refs": [
     2,
-    9
+    12
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth falls to about 1.1% in 2026, hit by fewer visitors, and recovers to 4.5% in 2027, according to the World Bank.",
    "refs": [
-    6
+    7
    ]
   }
  ],
@@ -66,7 +69,7 @@
    "date": "2030-10",
    "text": "Latest date for the presidential and parliamentary elections",
    "refs": [
-    9
+    12
    ]
   }
  ],
@@ -96,7 +99,7 @@
    "refs": [
     2,
     4,
-    17
+    20
    ]
   },
   {
@@ -112,15 +115,15 @@
    "refs": [
     2,
     5,
-    18,
-    19
+    21,
+    22
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the islands of Seychelles.",
   "refs": [
-   8
+   11
   ],
   "groups": []
  },
@@ -131,9 +134,9 @@
     "title": "Population",
     "text": "Fertility fell from close to 4 children per woman in 1980 to about 2 now, after family planning, free school and health care, and more women at work. The UN expects 1.8 in 2050. It puts the population at 135,000 now (the national count is 123,000, so the UN number is higher), peaking at about 143,000 in 2042 and falling to 116,000 in 2100. The median age rises from 35 to 42 by 2050, and the share of people over 65 doubles from 9% to 19%. Fewer workers will have to support more old people, and a country that already has labour and skills shortages will depend on training and higher productivity.",
     "refs": [
-     10,
-     11,
-     12
+     13,
+     14,
+     15
     ]
    },
    {
@@ -141,16 +144,16 @@
     "text": "Seychelles lives from services, and a large share of its work is open to AI: 26% of workers (2020) are in occupations that generative AI can change, and 3% in jobs where most tasks could be automated. That is close to the world average of 25%. Office work is the most exposed kind, and the ILO expects changed tasks more often than lost jobs. Tourism, which employs about 30% of workers, is the largest source of work. The World Bank says that slow digital adoption in firms and government holds back productivity, and it names the digital transformation of business and government as one of three priorities for growth.",
     "refs": [
      1,
-     12,
-     13,
-     14
+     15,
+     16,
+     17
     ]
    },
    {
     "title": "Economy",
     "text": "Seychelles has Africa's highest income per person, but depends on tourism and fishing, and its small size and distance leave it open to shocks. The World Bank says that population ageing, skills shortages, labour and business rules, and slow digital adoption limit growth. It estimates that a full reform package could raise GDP by 13% by 2040 and wages by nearly 8%. The first half of 2026 showed the risk: flights through Middle Eastern hubs were disrupted by conflict, and visitor arrivals fell 11%.",
     "refs": [
-     12
+     15
     ]
    },
    {
@@ -158,9 +161,9 @@
     "text": "Seychelles is a small island state. Climate change was already visible in rainfall, air temperature and sea temperature by the early 2000s, and rising seas, heavy rain and warmer oceans threaten coasts, reefs and fisheries in small islands like these. Most reefs were damaged by coral bleaching in 1998. The World Bank estimates that, without action, climate and environmental pressures could cut GDP by more than 6% by 2050 and strain public finances. Power comes mainly from diesel generators on imported fuel, with a small wind farm; the energy policy aims for 15% renewable power by 2030.",
     "refs": [
      1,
-     12,
      15,
-     16
+     18,
+     19
     ]
    }
   ]
@@ -192,9 +195,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "National Assembly approves 2027 Appropriation Bill",
+   "url": "https://nation.sc/articles/33577/national-assembly-approves-2027-appropriation-bill",
+   "date": "2026-12-12",
+   "publisher": "Nation (Seychelles)"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Budget Address 2027",
+   "url": "https://www.finance.gov.sc/wp-content/uploads/2026/11/Budget-Address-2027-English-Version.pdf",
+   "date": "2026-11-13",
+   "publisher": "Ministry of Finance, Seychelles"
+  },
+  {
+   "title": "The Seychelles: tourism on the rebound following the Gulf crisis",
+   "url": "https://www.air-journal.fr/en/2026-12-14-the-seychelles-tourism-on-the-rebound-following-the-gulf-crisis-air-seychelles-is-expecting-two-airbus-a321xlrs-2-5280414.html",
+   "date": "2026-12-14",
+   "publisher": "Air Journal"
   },
   {
    "title": "2026 in Seychelles",

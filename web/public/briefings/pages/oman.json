@@ -30,19 +30,22 @@
   },
   {
    "title": "Security",
-   "text": "Oman held indirect talks between Iran and the United States in Muscat on 6 February. After the Israeli-US strikes on Iran, Iran hit the port of Duqm on 1 March and an oil tanker near Khasab. A drone strike killed two people in Sohar on 13 March. On 30 October a tanker burned off Musandam after an attack, and Oman's navy rescued 25 crew. On 11 November Iranian forces attacked ship navigation systems on Didamar Island.",
+   "text": "Oman held indirect talks between Iran and the United States in Muscat on 6 February. After the Israeli-US strikes on Iran, Iran hit the port of Duqm on 1 March and an oil tanker near Khasab. A drone strike killed two people in Sohar on 13 March. In September a projectile hit a Saudi tanker off Musandam and killed two of its crew. On 30 October another tanker burned there after an attack, and Oman's navy rescued 25 crew. On 11 November Iranian forces attacked ship navigation systems on Didamar Island.",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Oil provides about half of output, 64% of exports and 45% of state income, though Oman is more diversified than some neighbours and works to its 2040 Vision to diversify further. The World Bank forecasts growth of 2.4% in 2026. Unemployment was 3.3% in 2025. In July the United States set a 12.5% tariff on Omani goods.",
+   "text": "Oil provides about half of output, 64% of exports and 45% of state income, though Oman is more diversified than some neighbours and works to its 2040 Vision to diversify further. The World Bank forecasts growth of 2.4% in 2026, but the IMF expects 4.5%, thanks to more oil and gas; output grew by 3.8% in the first half. The budget had a small surplus after nine months. Prices were 2.5% higher in November than a year before. Unemployment was 3.3% in 2025. In July the United States set a 12.5% tariff on Omani goods.",
    "refs": [
     1,
     2,
-    6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -52,14 +55,15 @@
    "text": "An election to the advisory Consultative Assembly takes place by October 2027. Parties are banned, so all candidates will run as independents.",
    "refs": [
     4,
-    11
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth is modest: the World Bank forecasts 2.4% in 2026, 3% in 2027 and 3.4% in 2028.",
+   "text": "The economy keeps growing. The World Bank forecasts 2.4% in 2026, 3% in 2027 and 3.4% in 2028, and the International Monetary Fund expects 4.5% in 2026.",
    "refs": [
-    7
+    8,
+    9
    ]
   },
   {
@@ -76,7 +80,7 @@
    "text": "Latest date for the next Consultative Assembly election",
    "refs": [
     4,
-    11
+    14
    ]
   }
  ],
@@ -95,7 +99,7 @@
    3,
    4,
    5,
-   18
+   21
   ]
  },
  "parties": [],
@@ -103,9 +107,9 @@
   "text": "No armed group fights the state in Oman. Since 1 March 2026, in the Iran war, Iranian drones and missiles have hit ports and industrial zones in Duqm, Salalah, Sohar and elsewhere, and Omani waters in the Strait of Hormuz. Counts of the dead differ: one account gives 14 civilians killed and 35 injured, while the Uppsala Conflict Data Program counted two deaths in the first three quarters of 2026. Oman, which hosted indirect US-Iran talks in February, takes part in defence only. Crime is low.",
   "refs": [
    2,
-   8,
-   9,
-   10
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -116,8 +120,8 @@
     "title": "Population",
     "text": "Oman has 5.7 million people now, and the UN expects 7.8 million in 2050 and 12.1 million in 2100, with no peak in sight. Fertility is 2.4 children per woman and is expected to fall to 1.9 by 2050, so growth rests on the young age structure and on migration. The median age is 30 and only 3% are 65 or older, a share that is expected to reach 7% in 2050 and 16% in 2100, so pensions are not a pressure soon. The pressure is jobs: many young Omanis will look for work in a state that already employs most working Omanis, and migrants, 43.7% of residents at the 2014 census and mostly men from India, Bangladesh and Pakistan, fill much of the private sector.",
     "refs": [
-     12,
-     13
+     15,
+     16
     ]
    },
    {
@@ -125,9 +129,9 @@
     "text": "Oman already uses generative AI more than the world average: 27% of people aged 15 to 64 used a tool in early 2026, up from 23% a year before, against 18.8% worldwide. The ILO reports that office work is the most exposed kind of work, and in high-income countries 34% of workers are in jobs that AI can change. Most employed Omanis work in the public sector, so clerical posts in government offices are where the first changes are likely. The state has put education first since 1970 to build a national workforce, and these skills decide who gains from AI.",
     "refs": [
      1,
-     13,
-     14,
-     15
+     16,
+     17,
+     18
     ]
    },
    {
@@ -135,8 +139,8 @@
     "text": "Oman Vision 2040, announced in 2020 under Sultan Qaboos and carried on by Sultan Haitham, aims to diversify the economy, society and culture in the years 2021 to 2040. Oil still gives about half of output and 64% of exports, and 45% of state income. The state has long tried to diversify through privatisation and \"Omanisation\" (more jobs for Omanis). Whether the plan works depends on whether firms outside the oil and public sectors create jobs for the growing number of young Omanis.",
     "refs": [
      1,
-     6,
-     16
+     7,
+     19
     ]
    },
    {
@@ -144,7 +148,7 @@
     "text": "Oman has one of the hottest climates in the world, with peaks of about 54 degrees in the hot season from May to September. Muscat gets about 100 mm of rain a year and some coastal places none, while the Dhofar region gets monsoon rains. Energy use almost doubled between 2010 and 2020, and the UN sustainability index rates the emissions per person from energy and fossil exports as very high. On the supply side, a 588 MW solar plant opened in 2024, the largest in the country.",
     "refs": [
      1,
-     17
+     20
     ]
    }
   ]
@@ -176,6 +180,12 @@
    "date": "2026-08-17"
   },
   {
+   "title": "RNO vessel evacuates 16 crew members following strike on Saudi oil tanker off Musandam",
+   "url": "https://timesofoman.com/article/176601-rno-vessel-evacuates-16-crew-members-following-strike-on-saudi-oil-tanker-off-musandam",
+   "date": "2026-09-07",
+   "publisher": "Times of Oman"
+  },
+  {
    "title": "Economy of Oman",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386936948",
    "date": "2026-11-21"
@@ -184,6 +194,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Oman’s inflation cools to 2.5% as food prices climb",
+   "url": "https://www.arabnews.pk/business/omans-inflation-cools-to-25-as-food-prices-climb-3010567",
+   "date": "2026-12-20",
+   "publisher": "Arab News"
+  },
+  {
+   "title": "Oman's public revenues rise 16% to OMR9.82bn",
+   "url": "https://timesofoman.com/article/179040-omans-public-revenues-rise-16-to-omr982bn",
+   "date": "2026-11-11",
+   "publisher": "Times of Oman"
   },
   {
    "title": "2026 Iranian strikes on Oman",

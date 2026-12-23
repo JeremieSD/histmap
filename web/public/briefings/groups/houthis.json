@@ -1,0 +1,173 @@
+{
+ "id": "houthis",
+ "name": "Houthis",
+ "short": null,
+ "on": [
+  [
+   "saudi-arabia",
+   "Houthis"
+  ],
+  [
+   "yemen",
+   "Houthis"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Zaydi Shia Islamist movement, backed by Iran",
+ "summary": "A Zaydi Shia movement from northern Yemen that has held the capital, Sanaa, since 2014. Backed by Iran, it fights Yemen's recognised government and Saudi Arabia, and has fired at Israel and at ships in the Red Sea. In autumn 2026 it took the coast beside the Bab al-Mandab Strait.",
+ "facts": [
+  [
+   "Founded",
+   "1990s, in Saada, northern Yemen"
+  ],
+  [
+   "Leader",
+   "Abdul-Malik al-Houthi, since 2004"
+  ],
+  [
+   "Strength",
+   "350,000 fighters (2024, UN Panel of Experts)"
+  ],
+  [
+   "Part of",
+   "Axis of Resistance, an informal network led by Iran"
+  ],
+  [
+   "Allies",
+   "Iran, Hezbollah, armed groups in Iraq"
+  ],
+  [
+   "Money",
+   "Taxes, customs, oil sales, support from Iran"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The movement grew out of a religious youth group founded in 1992 in Saada, in the north of Yemen. It wanted to revive the Zaydi faith, a branch of Shia Islam that about a third of Yemenis follow. Under Hussein al-Houthi it turned against President Ali Abdullah Saleh, whom it called corrupt and backed by Saudi Arabia and the United States. The army killed Hussein in 2004, and a revolt began, led since then mostly by a brother, Abdul-Malik. It won followers by promising to fight poverty and the exclusion of Zaydis. In 2014, after mass protests against higher fuel prices, the Houthis took the capital, Sanaa, helped by their old enemy, ex-president Saleh. A coalition led by Saudi Arabia went to war against them the next year.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The Houthis say that they fight corruption, poverty and the neglect of Zaydis. They aim to govern all of Yemen and to oppose the United States, Israel and Saudi Arabia; their slogan is also directed against the Jewish people. One of their leaders said in 2018 that he supports a democratic republic, while others describe them as opponents of a republic. A British government estimate of 2025 says that 70 to 80 percent of Yemenis live under their rule. Human Rights Watch accuses them of recruiting children and of taking hostages for money. The UN reported in October 2026 that they held 73 of its Yemeni staff. In a survey of 2024 by the Sana'a Center, 8% of the people in their areas saw them positively and 20% negatively.",
+   "refs": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "The Houthis have a large ground force, and missiles and drones that can reach Israel. A UN panel reported estimates of 350,000 fighters in 2024. Recruiters offer pay and food, and also use pressure. From late 2023 the group attacked ships in the Red Sea, in support of the Palestinians in Gaza, as it said. The United States and Britain answered with air strikes; by the Pentagon's count, the US campaign of 2025 killed 153 civilians. That year the Houthis and Washington agreed on a ceasefire. Much of their money comes from the land that they rule: taxes, customs and zakat, a religious tax. The US Treasury estimates that illegal oil sales bring more than $2 billion a year. UN investigators say that Iran gives weapons, training and money.",
+   "refs": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "Iran is the main supporter of the Houthis, and Hezbollah in Lebanon has trained them. How much Iran commands them is disputed. Yemen's government side says that an Iranian officer led their offensive of September 2026; Iran denies any part in it and calls the Houthis independent actors. A UN report of 2024 called their links with al-Shabaab in Somalia \"transactional or opportunistic, and not ideological\". They used to fight al-Qaeda in Yemen, but have had a ceasefire with it since 2022. Their main enemies are Yemen's internationally recognised government and the coalition led by Saudi Arabia. The United States helps the coalition with intelligence but has not joined the fighting. The US, Saudi Arabia, the United Arab Emirates and several other countries list the Houthis as a terrorist organisation.",
+   "refs": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "In March 2026 the Houthis fired missiles at Israel to support Iran in its war with Israel and the United States. In July a truce that had calmed Yemen since 2022 fell apart. Sanaa's airport was bombed; the Houthis blamed Saudi Arabia, though Yemen's government claimed the strike, and declared a blockade of Saudi ships. On 3 September they began an offensive. They took the port of Mocha and the coast beside the Bab al-Mandab Strait, a main route of world trade. Since October they have surrounded Taiz, where the UN now warns of famine. They fire missiles at Saudi Arabia, and Saudi-led aircraft bomb them. They have sent a ceasefire proposal through Oman. They want a direct deal with Saudi Arabia, which insists that Yemen's government takes part.",
+   "refs": [
+    2,
+    4,
+    5,
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "hezbollah",
+   "how": "Ally in Lebanon that has trained it"
+  },
+  {
+   "group": "islamic-resistance-in-iraq",
+   "how": "Ally in the network led by Iran"
+  },
+  {
+   "group": "al-shabaab",
+   "how": "Smuggling and arms links, reported by the UN"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Houthis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392870255",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+   "date": "2026-12-22",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Beyond Ukraine: What the US Army Can Learn from the War in Yemen",
+   "url": "https://mwi.westpoint.edu/beyond-ukraine-what-the-us-army-can-learn-from-the-war-in-yemen/",
+   "date": "2026-12-07",
+   "publisher": "Modern War Institute at West Point"
+  },
+  {
+   "title": "Yemen, December 2026 Monthly Forecast",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php",
+   "date": "2026-12",
+   "publisher": "Security Council Report"
+  },
+  {
+   "title": "Houthi blockade of Saudi Arabia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382326193",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "The Economics of Houthi Warfare",
+   "url": "https://orfme.org/expert-speak/the-economics-of-houthi-warfare/",
+   "date": "2026-11-24",
+   "publisher": "Observer Research Foundation Middle East"
+  },
+  {
+   "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+   "date": "2026-12-22",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "2026 Yemen offensives",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392967823",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Houthis in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390995841",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Why are Yemen's warring sides still fighting as they discuss peace?",
+   "url": "https://www.tbsnews.net/explainer/why-are-yemens-warring-sides-still-fighting-they-discuss-peace-1619446",
+   "date": "2026-12-01",
+   "publisher": "The Business Standard"
+  },
+  {
+   "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+   "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb",
+   "date": "2026-12-16",
+   "publisher": "Al Jazeera"
+  }
+ ]
+}

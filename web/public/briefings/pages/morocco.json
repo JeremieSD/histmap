@@ -19,22 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Authenticity and Modernity Party won the most seats, 97 of 395, in the election of 23 September 2026. The National Rally of Independents, which governed from 2021, came second and moved to the opposition. The king named the party's leader, Fatima Ezzahra El Mansouri, prime minister on 29 September. The new coalition has 210 seats. The Economist Democracy Index calls Morocco a hybrid regime, and V-Dem calls it a closed autocracy. Journalist Ali Lmrabet was arrested in July over defamation claims and released two days later.",
+   "text": "The Authenticity and Modernity Party won the most seats, 97 of 395, in the election of 23 September 2026. The National Rally of Independents, which governed from 2021, came second and moved to the opposition. The king named the party's leader, Fatima Ezzahra El Mansouri, prime minister on 29 September. The new coalition has 210 seats, and on 22 October the lower house approved its programme by 204 votes to 127. The Economist Democracy Index calls Morocco a hybrid regime, and V-Dem calls it a closed autocracy. Journalist Ali Lmrabet was arrested in July over defamation claims and released two days later.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs more than a quarter of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment was 9% in 2025.",
+   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs more than a quarter of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment, which the statistics office now counts by a stricter rule, was 10.5% in the third quarter, and prices were 2.9% higher in November than a year before.",
    "refs": [
     2,
-    6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -50,8 +53,8 @@
    "likelihood": "likely",
    "text": "Growth stays solid. The World Bank forecasts 4.2% in 2026, 4% in 2027 and 4.3% in 2028, though rainfall can move the figures.",
    "refs": [
-    6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -75,7 +78,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     4,
-    13
+    16
    ]
   }
  ],
@@ -93,7 +96,7 @@
   "refs": [
    4,
    5,
-   21
+   24
   ]
  },
  "parties": [
@@ -110,7 +113,7 @@
    ],
    "refs": [
     4,
-    22
+    25
    ]
   },
   {
@@ -125,7 +128,7 @@
    ],
    "refs": [
     4,
-    23
+    26
    ]
   },
   {
@@ -141,7 +144,7 @@
    ],
    "refs": [
     4,
-    24
+    27
    ]
   },
   {
@@ -156,7 +159,7 @@
    ],
    "refs": [
     4,
-    25
+    28
    ]
   },
   {
@@ -172,7 +175,7 @@
    "refs": [
     4,
     5,
-    26
+    29
    ]
   },
   {
@@ -187,7 +190,7 @@
    ],
    "refs": [
     4,
-    21
+    24
    ]
   },
   {
@@ -202,7 +205,7 @@
    ],
    "refs": [
     4,
-    27
+    30
    ]
   },
   {
@@ -217,7 +220,7 @@
    ],
    "refs": [
     4,
-    28
+    31
    ]
   },
   {
@@ -233,18 +236,18 @@
    ],
    "refs": [
     4,
-    29
+    32
    ]
   }
  ],
  "armed": {
   "text": "The one separate armed conflict is in Western Sahara, where Morocco holds 75 to 80% of the land and the Polisario Front runs the self-declared Sahrawi Arab Democratic Republic. A 1991 ceasefire broke down in November 2020 after Morocco entered a UN-monitored buffer strip at Guerguerat. Morocco has used drones against Polisario areas since. The fighting is limited: 54 deaths were counted in 2025 and 13 in 2026 so far. Morocco offers to negotiate autonomy and will not put independence on a ballot. In the north, a party founded in 2023, the Riffian National Party, campaigns for a Republic of the Rif.",
   "refs": [
-   8,
-   9,
-   10,
    11,
-   12
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -260,9 +263,9 @@
     ],
     "now": "Declared the 1991 ceasefire void in November 2020 and has attacked Morocco since, and says it keeps the right to resume armed struggle. Moroccan drone strikes in its areas had killed at least 120 people by 2024. Its campaigns are otherwise mostly unarmed.",
     "refs": [
-     9,
-     10,
-     12
+     12,
+     13,
+     15
     ]
    }
   ]
@@ -274,34 +277,34 @@
     "title": "Population",
     "text": "Moroccan women have 2.2 children on average now, and the UN expects 1.9 by 2050 and 1.7 by 2100. So the population grows from 38.8 million to a peak of 43.7 million around 2058, and then falls to 37.9 million in 2100. The median age rises from 30 to 37 by 2050 and 48 by 2100, and people aged 65 or more go from 9% to 16% in 2050 and 30% in 2100. The change comes while the economy has not created jobs fast enough for a growing working-age population: only 42% of people take part in the labour force, and 19% of women. Fewer young entrants later will ease the pressure for jobs, but the pensions and health costs of an older country will rise.",
     "refs": [
-     14,
-     15
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "About 12% of people aged 15 to 64 used a generative AI tool in early 2026, well below the world level of 18.8%. The state backs research more than it regulates: the Al-Khwarizmi Program funds 45 projects at 15 universities on health, farming and education, a national roadmap for an AI ecosystem exists, and a 386 MW data centre and AI hub is planned at Tetouan for AI training and startups. Parties in parliament have proposed a national agency for AI. Agriculture still employs almost 30% of workers in one of the most water-stressed countries in the world, so the first gains may come through advice to farmers.",
     "refs": [
-     15,
-     16,
-     17,
-     18
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Morocco is a growing exporter of cars and aircraft parts and a tourism destination, and growth was 4.9% in 2025, helped by public investment for the 2030 World Cup. The World Bank sees the main weakness in jobs: a small number of large firms dominate markets, there are few fast-growing mid-sized firms, and the coastal cities pull ahead of the rural interior. About 280,000 jobs were created between the first and second quarters of 2026. Public debt is about 67% of GDP and the deficit 3.5%. The 2021 New Development Model and a social protection reform, which aims at universal cover within five years, are the state's main long-term plans.",
     "refs": [
-     6,
-     15
+     7,
+     18
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Morocco warmed by 1.7 degrees between 1971 and 2017, and a heat wave in spring 2023 broke seasonal averages by 5 to 13 degrees and caused water shortages in dams. Farming and fishing are a main source of work, and 60% of people live on the coast, where sea level rise and erosion of up to a metre a year on the north coast threaten tourism and industry. The state aims to cut emissions by 18.3% by 2030 (45.5% with outside support) and to raise renewables from 45.3% of capacity in 2024 to 52% in 2030. Coal still gave about 60% of power in 2024 and renewables 27%.",
     "refs": [
-     19,
-     20
+     22,
+     23
     ]
    },
    {
@@ -309,8 +312,8 @@
     "text": "The Western Sahara conflict will stay open: the territory is disputed, the ceasefire is dead, and Morocco has used drones. Spain rejected Morocco's claims to Ceuta and Melilla in 2026, after about 50,000 people moved toward Ceuta in a mass crossing.",
     "refs": [
      2,
-     9,
-     10
+     12,
+     13
     ]
    }
   ]
@@ -342,6 +345,12 @@
    "date": "2026-11-15"
   },
   {
+   "title": "Le gouvernement El Mansouri obtient la confiance de la Chambre des représentants",
+   "url": "https://lematin.ma/nation/le-gouvernement-el-mansouri-a-la-confiance-de-la-chambre-des-representants/371814",
+   "date": "2026-10-22",
+   "publisher": "Le Matin"
+  },
+  {
    "title": "Economy of Morocco",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391847128",
    "date": "2026-12-16"
@@ -350,6 +359,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Situation du marché du travail au Maroc au troisième trimestre 2026",
+   "url": "https://www.hcp.ma/Situation-du-marche-du-travail-au-Maroc-au-troisieme-trimestre-2026-selon-l-enquete-sur-la-main-d-oeuvre-EMO2026_a4364.html",
+   "date": "2026-11-03",
+   "publisher": "Haut-Commissariat au Plan"
+  },
+  {
+   "title": "L'Indice des prix à la consommation (IPC) du mois de novembre 2026",
+   "url": "https://www.hcp.ma/L-Indice-des-prix-a-la-consommation-IPC-du-mois-de-Novembre-2026_a4386.html",
+   "date": "2026-12-21",
+   "publisher": "Haut-Commissariat au Plan"
   },
   {
    "title": "List of ongoing armed conflicts",

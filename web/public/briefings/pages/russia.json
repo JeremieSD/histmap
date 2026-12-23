@@ -24,21 +24,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Putin won a fifth term in March 2024 with 87.28% of the vote. His main opponent Alexei Navalny had died in prison and the only explicitly anti-war candidate was barred. Most international observers did not expect a free or fair vote. In the Duma election of 18 to 20 September 2026 United Russia kept its supermajority. The Supreme Court annulled the registration of the opposition party Yabloko in August, so it could not run. The independent newspaper Novaya Gazeta announced its closure on 30 October, citing pressure by the authorities. In August a court in Pskov gave Lev Shlosberg 11 years in prison for criticising the war.",
+   "text": "Putin won a fifth term in March 2024 with 87.28% of the vote. His main opponent Alexei Navalny had died in prison and the only explicitly anti-war candidate was barred. Most international observers did not expect a free or fair vote. In the Duma election of 18 to 20 September 2026 United Russia won 349 of 450 seats, a record. Almost no real opposition could run: the Supreme Court had annulled the registration of the anti-war party Yabloko in August. Russia did not invite observers of the OSCE. The independent newspaper Novaya Gazeta announced its closure on 30 October, citing pressure by the authorities. In August a court in Pskov gave Lev Shlosberg 11 years in prison for criticising the war.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Russia has turned into a war economy. High military spending, rising wages and low unemployment have kept it stable despite Western sanctions, but growth fell to 1% in 2025 and inflation was 8.7%. Sanctions have made Russia dependent on China, its largest trading partner. Pressure from outside grew in 2026. On 24 July the United States put a 12.5% tariff on Russia, and in September a US law allowed tariffs of up to 100% on buyers of Russian oil.",
+   "text": "Russia has turned into a war economy. High military spending, rising wages and low unemployment have kept it stable despite Western sanctions, but growth fell to 1% in 2025. In the third quarter of 2026 output was also 1% higher than a year before, says the statistics office Rosstat. The central bank puts inflation at 7.8% in December and keeps its key interest rate at 14%. Sanctions have made Russia dependent on China, its largest trading partner. Pressure from outside grew in 2026. On 24 July the United States put a 12.5% tariff on Russia, and in September a US law allowed tariffs of up to 100% on buyers of Russian oil.",
    "refs": [
     1,
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -51,9 +54,11 @@
   },
   {
    "title": "Foreign relations",
-   "text": "President Trump has taken a central role. On 23 October the White House announced a ceasefire agreed by Putin and Zelenskyy, and on 11 December it announced short ceasefires for the New Year and Orthodox Christmas and an exchange of 3,404 prisoners. On 19 November Putin agreed to a framework on strategic stability and nuclear risk with Trump and Xi Jinping in Shenzhen. Relations with Europe are tense: the EU and the UK imposed sanctions over cyberattacks, on 12 August Putin said Russia will seize European vessels if European states seize ships that carry Russian cargo, and Estonia closed its border for six months on 30 November.",
+   "text": "President Trump has taken a central role. On 23 October the White House announced a local ceasefire in the occupied Ukrainian city of Oleshky. In December Russia and Ukraine agreed to an exchange of 3,404 prisoners and to three short ceasefires, for Christmas, the New Year and Orthodox Christmas. On 19 November Putin agreed to a framework on strategic stability and nuclear risk with Trump and Xi Jinping in Shenzhen. Relations with Europe are tense: the EU and the UK imposed sanctions over cyberattacks, on 12 August Putin said Russia will seize European vessels if European states seize ships that carry Russian cargo, and Estonia closed its border for six months on 30 November.",
    "refs": [
-    1
+    1,
+    10,
+    11
    ]
   }
  ],
@@ -62,7 +67,7 @@
    "likelihood": "likely",
    "text": "Growth stays close to zero. The OECD forecasts 0.5% in 2026 and 2027 and 0.6% in 2028.",
    "refs": [
-    20
+    28
    ]
   },
   {
@@ -70,37 +75,49 @@
    "text": "United Russia keeps control of the State Duma, with 350 of 450 seats. The next presidential election is due in March 2030, and the next Duma election in September 2031.",
    "refs": [
     2,
-    21
+    29
    ]
   },
   {
    "likelihood": "open",
-   "text": "The end of the war is undecided. Only temporary ceasefires have been announced, such as one for 31 December to 2 January and one for 6 to 8 January, and no lasting settlement exists. It depends on talks led by the United States.",
+   "text": "The end of the war is undecided. Only temporary ceasefires have been agreed, for 24 to 26 December, 31 December to 2 January and 6 to 8 January, and no lasting settlement exists. It depends on talks led by the United States.",
    "refs": [
-    1
+    1,
+    10,
+    11
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2026-12-24",
+   "text": "Announced temporary ceasefire with Ukraine for Christmas, until 26 December",
+   "refs": [
+    1,
+    10
+   ]
+  },
+  {
    "date": "2026-12-31",
    "text": "Announced temporary ceasefire with Ukraine for the New Year, until 2 January",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
    "date": "2027-01-06",
    "text": "Announced temporary ceasefire with Ukraine for Orthodox Christmas, until 8 January",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
    "date": "2030-03",
    "text": "Latest date for the next presidential election",
    "refs": [
-    21
+    29
    ]
   },
   {
@@ -108,7 +125,7 @@
    "text": "Latest date for the next State Duma election",
    "refs": [
     2,
-    21
+    29
    ]
   }
  ],
@@ -122,13 +139,14 @@
   "seats": 450
  },
  "partiesNote": {
-  "text": "Most international observers did not expect the 2024 presidential election to be free or fair, and opposition figures say the same of the Duma elections. The parties in the Duma other than United Russia are known as the “systemic opposition”: they are allowed to sit and are generally sympathetic to Putin. The LDPR often votes for government proposals. The Supreme Court annulled the registration of Yabloko, an anti-war party, in 2026.",
+  "text": "Most international observers did not expect the 2024 presidential election to be free or fair, and opposition figures say the same of the Duma elections. The parties in the Duma other than United Russia are known as the “systemic opposition”: they are allowed to sit and are generally sympathetic to Putin. The LDPR often votes for government proposals. The Supreme Court annulled the registration of Yabloko, an anti-war party, in 2026. The election gave United Russia 349 seats; its group in the Duma now has 350.",
   "refs": [
    2,
    3,
-   21,
-   33,
-   34
+   5,
+   29,
+   41,
+   42
   ]
  },
  "parties": [
@@ -144,7 +162,7 @@
    ],
    "refs": [
     2,
-    35
+    43
    ]
   },
   {
@@ -161,7 +179,7 @@
    ],
    "refs": [
     2,
-    33
+    41
    ]
   },
   {
@@ -177,7 +195,7 @@
    ],
    "refs": [
     2,
-    36
+    44
    ]
   },
   {
@@ -193,7 +211,7 @@
    ],
    "refs": [
     2,
-    37
+    45
    ]
   },
   {
@@ -210,22 +228,22 @@
    ],
    "refs": [
     2,
-    34
+    42
    ]
   }
  ],
  "armed": {
   "text": "Russia is fighting a full-scale war against Ukraine, begun in 2022. Russia holds Crimea, annexed in 2014, and large parts of Ukraine's east and south. Drone and missile strikes hit Russian territory, and Ukraine's intelligence services have said that they carried out some attacks. The Uppsala Conflict Data Program counts 4,420 deaths in armed conflict on Russian soil in 2025 and 446 in 2026 so far. Russians who fight on Ukraine's side have raided border regions; an anarchist group has sabotaged railways. In the North Caucasus a conflict that began in 1991 killed nine people in 2025 and three in 2026 so far. Many movements of Russia's peoples call for independence or autonomy, and a few have armed units.",
   "refs": [
-   7,
-   8,
-   9,
-   10,
-   11,
    12,
    13,
    14,
-   15
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
   ],
   "groups": [
    {
@@ -233,19 +251,21 @@
     "short": null,
     "stance": "fights",
     "kind": "Russian anti-Putin unit in Ukraine's army",
-    "area": "Raids from Ukraine into the Russian border region of Belgorod",
+    "area": "Raids from Ukraine into the Russian border regions of Bryansk and Belgorod",
     "strength": null,
     "aims": [
      "Overthrow the government of Vladimir Putin",
      "A Russian nation-state (its 2023 manifesto); members say they want a smaller ethnic Russian state and self-determination for Russia's ethnic minorities"
     ],
-    "now": "A Russian unit in the International Legion of Ukraine's military intelligence, formed in August 2022. It has made border raids since May 2023, including in Belgorod region, which Russia called a terrorist act. Its commander Denis Kapustin has been called far-right or neo-Nazi; the group says it is right-wing conservative.",
+    "now": "A unit of Russian citizens under Ukraine's military intelligence, formed in August 2022. It made its first raid into Russia in March 2023, in the Bryansk region, which Russia called a terrorist act. Its commander Denis Kapustin has been called far-right or neo-Nazi; the group says it is right-wing conservative.",
     "refs": [
-     8,
-     10,
-     16,
-     17,
-     18
+     13,
+     15,
+     21,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -259,12 +279,13 @@
      "Repel the Russian invasion of Ukraine and depose the government of Vladimir Putin",
      "A demilitarised zone along the Russian border"
     ],
-    "now": "Formed in March 2022 from defectors from the Russian army. It joined the Russian Volunteer Corps in the Belgorod raid of May 2023; observers said a goal of such raids was to pull Russian forces to the border. Russian state media and analysts doubt that it is a combat unit.",
+    "now": "Formed in March 2022 from defectors from the Russian army. It joined the Russian Volunteer Corps in the Belgorod raid of May 2023; observers said a goal of such raids was to pull Russian forces to the border. Ukraine's military intelligence calls it one of its special units.",
     "refs": [
-     8,
-     10,
-     16,
-     18
+     13,
+     15,
+     21,
+     23,
+     26
     ]
    },
    {
@@ -279,8 +300,8 @@
     ],
     "now": "Sabotages railways inside Russia and attacks army enlistment offices and telecom sites. The news outlet The Insider calls it the most active subversive force in Russia since the war began. Its leadership is spread out.",
     "refs": [
-     12,
-     19
+     17,
+     27
     ]
    },
    {
@@ -295,8 +316,8 @@
     ],
     "now": "Part of the Civic Council of Siberian separatists. It has joined the Russian Volunteer Corps and the Freedom of Russia Legion in border raids since May 2023.",
     "refs": [
-     13,
-     18
+     18,
+     23
     ]
    }
   ]
@@ -308,38 +329,38 @@
     "title": "Population",
     "text": "Russia's own count gives 1.4 children per woman in 2025, the UN 1.5, and either is far below the 2.1 that keeps a population stable. Deaths have been higher than births in most years since 1992. The UN expects the population to fall from 143 million now to 136 million in 2050 and 126 million in 2100; Russia's own count was 146 million at the start of 2025. The fall is slow because immigration offsets part of it: about 7 million temporary workers, mostly from Central Asia, live in the country. The median age is about 41, and by 2050 almost a quarter of people will be over 65. Each worker will have to support more retirees. Death rates are high, especially among men, who live about 68 years.",
     "refs": [
-     22,
-     23,
-     24
+     30,
+     31,
+     32
     ]
    },
    {
     "title": "AI and work",
     "text": "Russia uses little AI: 10% of people aged 15 to 64 used a generative AI tool in early 2026, about half of the world figure. On 26 November 2026 Putin said that AI should enter all sectors, and that Russia needs its own models, free of foreign technology. He proposed to revise the national AI strategy through 2036. The phone company Megafon says that it has opened Russia's largest data centre, in Samara. Sanctions and the war limit access to foreign technology. With a shrinking workforce, whether AI fills gaps or replaces jobs depends on how fast the technology reaches firms.",
     "refs": [
-     24,
-     25,
-     26,
-     27
+     32,
+     33,
+     34,
+     35
     ]
    },
    {
     "title": "Economy",
     "text": "Russia has large reserves of oil, gas, coal, gold and nickel, and was a net creditor with low state debt as of 2022. But the World Bank expects growth to ease to 0.8% in 2026, below the 2% average of 2010 to 2019, because of high interest rates, sanctions and capacity limits; the OECD expects 0.5%. The World Bank has stopped all programmes in Russia since March 2022. A smaller working-age group will weigh on growth in the long run.",
     "refs": [
-     20,
      28,
-     29
+     36,
+     37
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Russia is the fourth-largest emitter of greenhouse gases, and fossil fuels dominate its energy mix, while its large renewable resources play little role. At the same time it is warming fast: its western regions warm by 0.4 to 0.5 °C every decade, and the north faces thawing permafrost, more wildfires and floods. Thaws harm reindeer herding of the Nenets and other peoples of the Far North. Grain yields are expected to fall by 17% by 2050 in one estimate, which would hit a country that is one of the largest grain producers.",
     "refs": [
-     28,
-     30,
-     31,
-     32
+     36,
+     38,
+     39,
+     40
     ]
    }
   ]
@@ -366,6 +387,12 @@
    "date": "2026-11-23"
   },
   {
+   "title": "Final results of Russia’s tightly managed vote give a record high parliament seats to Kremlin party",
+   "url": "https://cp24.com/news/world/2026/09/25/full-results-from-russias-parliamentary-election-confirm-kremlins-dominance",
+   "date": "2026-09-25",
+   "publisher": "Associated Press (in CP24)"
+  },
+  {
    "title": "Russia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392821789",
    "date": "2026-12-22"
@@ -374,6 +401,30 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Bank of Russia keeps the key rate at 14.00% p.a.",
+   "url": "https://www.cbr.ru/eng/press/pr/?file=18122026_133000key_e.htm",
+   "date": "2026-12-18",
+   "publisher": "Bank of Russia"
+  },
+  {
+   "title": "Росстат подтвердил оценку роста ВВП РФ в III квартале на уровне 1,0%",
+   "url": "https://www.interfax.ru/business/1135080",
+   "date": "2026-12-11",
+   "publisher": "Interfax"
+  },
+  {
+   "title": "Ukraine and Russia agree ceasefires over Christmas period",
+   "url": "https://www.rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire/",
+   "date": "2026-12-14",
+   "publisher": "RTÉ"
+  },
+  {
+   "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+   "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "date": "2026-12-12",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -437,6 +488,24 @@
    "url": "https://en.wikipedia.org/wiki/Freedom_of_Russia_Legion",
    "date": "2026-12-21",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "«Русский добровольческий корпус» сообщил, что его командир Денис Капустин погиб",
+   "url": "https://meduza.io/feature/2025/12/27/russkiy-dobrovolcheskiy-korpus-soobschil-chto-ego-komandir-denis-kapustin-pogib",
+   "date": "2025-12-27",
+   "publisher": "Meduza"
+  },
+  {
+   "title": "Explainer: What's behind the standoff between Ukraine's two intelligence agencies?",
+   "url": "https://kyivindependent.com/explainer-whats-behind-the-standoff-between-two-ukrainian-intelligence-agencies/",
+   "date": "2026-09-04",
+   "publisher": "The Kyiv Independent"
+  },
+  {
+   "title": "Freedom of Russia Legion reveals operation details in Kharkiv Region",
+   "url": "https://www.ukrinform.net/rubric-ato/4086600-freedom-of-russia-legion-reveals-operation-details-in-kharkiv-region.html",
+   "date": "2026-02-01",
+   "publisher": "Ukrinform"
   },
   {
    "title": "Rail war in Russia (2022–present)",

@@ -2,7 +2,7 @@
  "id": "montenegro",
  "name": "Montenegro",
  "asOf": "2026-12-22",
- "summary": "Montenegro is a candidate for EU membership, run by a broad coalition led by Prime Minister Milojko Spajić's Europe Now! movement. The coalition stretches from pro-Serbian parties to Albanian and Bosniak minority parties. A parliamentary election is due by 30 June 2027.",
+ "summary": "Montenegro is a candidate for EU membership, run by a broad coalition led by Prime Minister Milojko Spajić's Europe Now! movement. The coalition stretches from pro-Serbian parties to Albanian and Bosniak minority parties. A parliamentary election is due by 11 July 2027.",
  "system": "Parliamentary republic",
  "leaders": [
   {
@@ -24,47 +24,52 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Milojko Spajić has led the government since 31 October 2023, after the election of June 2023 left his Europe Now! movement as the largest party with 24 of 81 seats. The cabinet has 46 seats from its own parties and four more votes from smaller groups. Its parties include Europe Now!, the pro-Serbian New Serb Democracy, and Bosniak and Albanian parties. The Democratic Party of Socialists, which ruled for decades until 2020, is the largest opposition party. Every government since 2006 has been a coalition of at least three parties.",
+   "text": "Milojko Spajić has led the government since 31 October 2023, after the election of June 2023 left his Europe Now! movement as the largest party with 24 of 81 seats. The cabinet has 46 seats from its own parties and four more votes from smaller groups. Its parties include Europe Now!, the pro-Serbian New Serb Democracy, and Bosniak and Albanian parties. The Democratic Party of Socialists, which ruled for decades until 2020, is the largest opposition party. Every government since 2006 has been a coalition of at least three parties. The president sets the date of the next election: 11 July 2027 at the latest, and perhaps 13 June, the day of the local elections.",
    "refs": [
     1,
     2,
     3,
-    4
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "The economy is mostly services, and tourism is growing. Montenegro uses the euro without being in the eurozone. Growth was 3.3% in 2025, and unemployment was 13.6%. Public debt is high compared with other countries in the region. Roads are not yet at motorway standard, and building new motorways is a national priority.",
-   "refs": [
-    1,
+    4,
     5,
     6
    ]
   },
   {
-   "title": "Foreign relations",
-   "text": "Montenegro has been a candidate for EU membership since 2010. On 26 January 2026 truck drivers blocked border crossings across the country in protest at the EU's new Entry/Exit System for border checks. In June 2026 the state banned 87 Serbian nationals from entering when they arrived on a chartered flight to Tivat, citing security concerns before a summit between EU and Balkan leaders.",
+   "title": "Economy",
+   "text": "The economy is mostly services, and tourism is growing. Montenegro uses the euro without being in the eurozone. Growth was 3.3% in 2025, and unemployment was 13.6%. Inflation was 5.9% in October 2026, says the statistics office Monstat, the highest level in three years. Public debt is high compared with other countries in the region. Roads are not yet at motorway standard, and building new motorways is a national priority.",
    "refs": [
+    1,
     7,
-    8
+    8,
+    9
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Montenegro has been a candidate for EU membership since 2010. By December 2026 it had provisionally closed 27 of the 33 chapters of the talks, and the government wants to join in 2028. On 26 January 2026 truck drivers blocked border crossings across the country in protest at the EU's new Entry/Exit System for border checks. In June 2026 the state banned 87 Serbian nationals from entering when they arrived on a chartered flight to Tivat, citing security concerns before a summit between EU and Balkan leaders.",
+   "refs": [
+    6,
+    10,
+    11,
+    12
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A parliamentary election takes place by 30 June 2027, as the four-year term of the 81-seat parliament ends. A presidential election follows around April 2028.",
+   "text": "A parliamentary election takes place by 11 July 2027, as the four-year term of the 81-seat parliament ends. A presidential election follows around April 2028.",
    "refs": [
     2,
-    3,
-    10
+    5,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy keeps growing at a moderate rate. The World Bank forecasts 2.9% in 2026 and 3.1% in 2027 and 2028.",
    "refs": [
-    6
+    8
    ]
   },
   {
@@ -72,30 +77,36 @@
    "text": "Who leads the next government is undecided. It depends on the 2027 vote and on coalition talks. Every government since 2006 has needed at least three parties, and in 2023 the largest party won only 24 of 81 seats.",
    "refs": [
     1,
-    11
+    15
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2027-06-30",
+   "date": "2027-06-13",
+   "text": "Local elections in the whole country; the parliamentary election may be held on the same day",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "date": "2027-07-11",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    2,
-    3,
-    10
+    5
    ]
   },
   {
    "date": "2028-04",
    "text": "Latest date for the presidential election",
    "refs": [
-    10
+    14
    ]
   }
  ],
  "next": {
-  "date": "2027-06-30",
+  "date": "2027-07-11",
   "what": "Parliamentary election",
   "by": true
  },
@@ -107,7 +118,7 @@
   "text": "Seats are those that each party holds now, not the results of the 2023 election: For the Future of Montenegro is a coalition whose members sit on both sides. New Serb Democracy is in government with 9 seats, and the Democratic People's Party is in opposition with 3. Four more votes for the government come from smaller groups and independents.",
   "refs": [
    2,
-   16
+   20
   ]
  },
  "parties": [
@@ -124,7 +135,7 @@
    ],
    "refs": [
     2,
-    17
+    21
    ]
   },
   {
@@ -141,7 +152,7 @@
    ],
    "refs": [
     2,
-    18
+    22
    ]
   },
   {
@@ -150,10 +161,18 @@
    "role": "government",
    "position": "Conservative liberal, centrist",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "Check the integrity of officials (vetting) in the police, the security agency, the armed forces and the courts",
+    "Review state flats and cheap housing loans that officials got unfairly, and check illegally acquired property",
+    "Fight organised crime and corruption",
+    "Join the EU in 2028"
+   ],
    "refs": [
     2,
-    19
+    6,
+    23,
+    24,
+    25
    ]
   },
   {
@@ -170,8 +189,8 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    26,
+    27
    ]
   },
   {
@@ -185,7 +204,7 @@
    ],
    "refs": [
     2,
-    22
+    28
    ]
   },
   {
@@ -194,10 +213,16 @@
    "role": "government",
    "position": "Conservative, Albanian minority",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "Stronger political representation and protection of the rights of Albanians",
+    "Equal development of all areas where Albanians live, and more power for local government",
+    "Preserve the identity, language and culture of Albanians in Montenegro"
+   ],
    "refs": [
     2,
-    23
+    29,
+    30,
+    31
    ]
   },
   {
@@ -222,10 +247,16 @@
    "role": "opposition",
    "position": "Green liberal, social liberal",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Raise all pensions by 120 euros, with a minimum of 600 euros, and adjust them four times a year",
+    "A monthly allowance of 70% of the average wage for people who care for disabled family members",
+    "Higher pay for firefighters"
+   ],
    "refs": [
     2,
-    24
+    32,
+    33,
+    34
    ]
   },
   {
@@ -241,7 +272,7 @@
    ],
    "refs": [
     2,
-    25
+    35
    ]
   },
   {
@@ -250,17 +281,23 @@
    "role": "opposition",
    "position": "Centre-left",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Spend less on official travel, consultants and contract workers, and more on social benefits",
+    "Free school transport and snacks for poor children",
+    "No changes to the identity questions in the constitution or to the citizenship law on the way to the EU"
+   ],
    "refs": [
     2,
-    26
+    36,
+    37,
+    38
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the territory of Montenegro.",
   "refs": [
-   9
+   13
   ],
   "groups": []
  },
@@ -272,22 +309,22 @@
     "text": "Montenegro had 3.53 children per woman in 1960; now the rate is 1.8, below the 2.1 that keeps a population stable, and the UN expects 1.7 in 2050. The UN projects a fall from 626,000 people now to 533,000 in 2050 and 326,000 in 2100, and the census of 2023 counted 623,633. People aged 65 or more rise from 19% to 27% of the population by 2050, and the working-age share falls from 64% to 59%. The country has no ethnic majority: Montenegrins are 41.1% of the population and Serbs 32.9%. A smaller and older population means fewer workers and taxpayers.",
     "refs": [
      1,
-     12
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "There is no national AI figure for Montenegro. The World Bank counts 4.5% of jobs in low- and middle-income countries, a group that includes Montenegro, as at risk of automation by generative AI, and 16.2% as jobs where AI can raise productivity. The economy is built on tourism and other services, so exposure will depend on how much of that work is routine office work. The same report warns that without reliable infrastructure, data and skills, AI can widen the gaps between countries.",
     "refs": [
-     13,
-     14
+     17,
+     18
     ]
    },
    {
     "title": "Economy",
     "text": "The World Bank describes Montenegro as small, open and service-based, with the euro and no monetary policy of its own, so public finances are the only tool against shocks. Large debt repayments fall due in 2027. The Europe Now reform of 2022 and 2024 raised net wages and pensions and cut labour taxes, which also reduced revenue from social contributions. Growth is expected to average about 3% in 2026 to 2028. All 33 negotiating chapters for EU membership are open, 18 are provisionally closed, and membership is targeted for 2028 if reforms continue.",
     "refs": [
-     14
+     18
     ]
    },
    {
@@ -295,8 +332,8 @@
     "text": "Montenegro's CO2 emissions from coal grew 13% between 1990 and 2019, while those of most other European countries fell. The World Bank's country strategy stresses a green transition with renewable energy, energy efficiency, forestry and water management, and studies how workers can cope with extreme weather. A plan of 2023 would add an LNG terminal at the Port of Bar for gas imports.",
     "refs": [
      1,
-     14,
-     15
+     18,
+     19
     ]
    }
   ]
@@ -323,6 +360,18 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Vesković: Odluka o datumu održavanja parlamentarnih izbora u nadležnosti je predsjednika Crne Gore",
+   "url": "https://rtcg.me/vijesti/drustvo/840781/veskovic-odluka-o-datumu-odrzavanja-parlamentarnih-izbora-u-nadleznosti-je-predsjednika-crne-gore.html",
+   "date": "2026-05",
+   "publisher": "RTCG (Radio and Television of Montenegro)"
+  },
+  {
+   "title": "Bečić: Single-day elections prevent electoral tourism",
+   "url": "https://www.gov.me/en/article/becic-single-day-elections-prevent-electoral-tourism",
+   "date": "2025-07",
+   "publisher": "Government of Montenegro"
+  },
+  {
    "title": "Economy of Montenegro",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386761398",
    "date": "2026-11-20"
@@ -333,6 +382,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "INFLACIJA U CRNOJ GORI UBRZALA: Najviši nivo za poslednje tri godine",
+   "url": "https://www.novosti.rs/ekonomija/vesti/1670429/inflacija-crnoj-gori-ubrzala-najvisi-nivo-poslednje-tri-godine",
+   "date": "2026-11",
+   "publisher": "Novosti"
+  },
+  {
    "title": "2026 in Montenegro",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1382191466",
    "date": "2026-10-27"
@@ -341,6 +396,12 @@
    "title": "Politics of Montenegro",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1371599643",
    "date": "2026-08-27"
+  },
+  {
+   "title": "Spajić posle zatvaranja još dva poglavlja: Crna Gora nikad nije bila bliža članstvu EU",
+   "url": "https://n1info.rs/region/milojko-spajic-crna-gora-evropska-unija-2-poglavlja/",
+   "date": "2026-12",
+   "publisher": "N1"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -400,6 +461,18 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Appointment of new Chief of the General Staff will launch long-awaited vetting process",
+   "url": "https://www.gov.me/en/article/becic-appointment-of-new-chief-of-the-general-staff-will-launch-long-awaited-vetting-process-in-the-defence-sector",
+   "date": "2025-06",
+   "publisher": "Government of Montenegro"
+  },
+  {
+   "title": "Krapović: Demokrate podržava oko 10 odsto građana, i djeci su jasne namjere istraživanja Spektrum analitike",
+   "url": "https://www.portalanalitika.me/clanak/krapovic-demokrate-podrzava-oko-10-odsto-gradana-i-djeci-su-jasne-namjere-istrazivanja-spektrum-analitike",
+   "date": "2026-10-21",
+   "publisher": "Portal Analitika"
+  },
+  {
    "title": "Bosniak Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392405922",
    "date": "2026-12-19"
@@ -421,9 +494,33 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Đeljošaj: Cilj ujedinjenog Albanskog foruma okupljanje našeg naroda oko zajedničke ideje",
+   "url": "https://kodex.me/djeljosaj-cilj-ujedinjenog-albanskog-foruma-okupljanje-naseg-naroda-oko-zajednicke-ideje/",
+   "date": "2026-10-31",
+   "publisher": "Kodex"
+  },
+  {
+   "title": "Potpisan Sporazum o ujedinjenju albanskih stranaka u Albanski forum",
+   "url": "https://www.antenam.net/clanak/potpisan-sporazum-o-ujedinjenju-albanskih-stranaka-u-albanski-forum",
+   "date": "2026-05-30",
+   "publisher": "Antena M"
+  },
+  {
    "title": "United Reform Action",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390530664",
    "date": "2026-12-09"
+  },
+  {
+   "title": "URA predložila povećanja svih penzija za 120 eura; Mikić: Usklađivati ih četiri puta godišnje",
+   "url": "https://rtnk.me/politika/ura-predlozila-povecanja-svih-penzija-za-120-eura-mikic-uskladjivati-ih-cetiri-puta-godisnje/",
+   "date": "2026-10-21",
+   "publisher": "Radio-Televizija Nikšić"
+  },
+  {
+   "title": "Mikić: Podržavamo borbu vatrogasaca i roditelja njegovatelja – URA već ponudila zakonska rješenja",
+   "url": "https://www.dan.co.me/vijesti/drustvo/mikic-podrzavamo-borbu-vatrogasaca-i-roditelja-njegovatelja-ura-vec-ponudila-zakonska-rjesenja/",
+   "date": "2026-12-20",
+   "publisher": "Dan"
   },
   {
    "title": "Democratic People's Party (Montenegro)",
@@ -434,6 +531,18 @@
    "title": "Social Democrats of Montenegro",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392267012",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Amandmani SD-a na budžet: Manje za putovanja, konsultante i ugovorce a više za socijalno ranjive kategorije",
+   "url": "https://rtnk.me/politika/amandmani-sd-a-na-budzet-manje-za-putovanja-konsultante-i-ugovorce-a-vise-za-socijalno-ranjive-kategorije/",
+   "date": "2025-12-23",
+   "publisher": "Radio-Televizija Nikšić"
+  },
+  {
+   "title": "Šehović: Vlast smo izveli na čistinu, njihov odnos prema opozicionoj ponudi pokazaće stvarnu posvećenost EU integracijama",
+   "url": "https://www.portalanalitika.me/clanak/sehovic-vlast-smo-izveli-na-cistinu-njihov-odnos-prema-opozicionoj-ponudi-ce-pokazati-stvarnu-posvecenost-eu-integracijama",
+   "date": "2025-02-26",
+   "publisher": "Portal Analitika"
   }
  ]
 }

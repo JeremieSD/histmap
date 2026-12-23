@@ -19,21 +19,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Robert Abela called a snap election for 30 May 2026, citing geopolitical instability, and the Labour Party won a fourth consecutive term, a first for any Maltese party. Labour won 52% of first preferences and 42 of the 79 seats; the Nationalist Party under Alex Borg won 45% and 37 seats. The gap between the two parties shrank to 21,721 votes from 39,474 in 2022. The seat totals include extra seats given by corrective mechanisms for proportionality and for gender balance. On 2 September businessman Yorgen Fenech was acquitted on charges linked to the 2017 murder of the journalist Daphne Caruana Galizia. Transparency International ranked Malta 65th in a report of February 2025, a fall from its earlier record of clean governance.",
+   "text": "Robert Abela called a snap election for 30 May 2026, citing geopolitical instability, and the Labour Party won a fourth consecutive term, a first for any Maltese party. Labour won 52% of first preferences and 42 of the 79 seats; the Nationalist Party under Alex Borg won 45% and 37 seats. The gap between the two parties shrank to 21,721 votes from 39,474 in 2022. The seat totals include extra seats given by corrective mechanisms for proportionality and for gender balance. In December parliament passed the budget for 2027 by 39 votes to 33. On 2 September businessman Yorgen Fenech was acquitted on charges linked to the 2017 murder of the journalist Daphne Caruana Galizia. Transparency International ranked Malta 65th in a report of February 2025, a fall from its earlier record of clean governance.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Malta's economy is built on services, including tourism, gaming, finance, aircraft and ship registration, and on foreign trade and electronics manufacturing. Growth was 5.3% in 2024 and 4.7% in 2025. Consumer prices rose by 2.4% in 2025, and unemployment was only 2.9%. Malta produces about 20% of its own food and has no domestic energy source.",
+   "text": "Malta's economy is built on services, including tourism, gaming, finance, aircraft and ship registration, and on foreign trade and electronics manufacturing. Growth was 5.3% in 2024 and 4.7% in 2025. Unemployment was only 2.9% in 2025. Inflation was 2.3% in October 2026, says the statistics office, well below the rate of the euro area. Malta produces about 20% of its own food and has no domestic energy source.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9
    ]
   },
   {
@@ -47,11 +50,11 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Parliament elects a president in March 2029, when the term of Myriam Spiteri Debono ends. The Labour government has a majority in the vote.",
+   "text": "Parliament elects a president in March 2029, when the term of Myriam Spiteri Debono ends.",
    "refs": [
     3,
-    8,
-    9
+    11,
+    12
    ]
   },
   {
@@ -59,7 +62,7 @@
    "text": "The next general election takes place by June 2031, unless the prime minister calls it earlier, as Abela did in 2026.",
    "refs": [
     4,
-    8
+    11
    ]
   },
   {
@@ -75,15 +78,15 @@
    "date": "2029-03",
    "text": "Election of the president by Parliament; the term of the present president ends in 2029",
    "refs": [
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "date": "2031-06",
    "text": "Latest date for the next general election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -101,8 +104,8 @@
   "refs": [
    3,
    4,
-   18,
-   19
+   21,
+   22
   ]
  },
  "parties": [
@@ -120,8 +123,8 @@
    "refs": [
     3,
     4,
-    20,
-    21
+    23,
+    24
    ]
   },
   {
@@ -137,7 +140,7 @@
    "refs": [
     3,
     4,
-    22
+    25
    ]
   }
  ],
@@ -145,7 +148,7 @@
   "text": "There is no armed conflict on the territory of Malta. The nearest event happened at sea: on 3 March 2026 the Russian tanker Arctic Metagaz was attacked by a suspected Ukrainian naval drone off the coast of Malta, and all 30 crew were rescued.",
   "refs": [
    2,
-   7
+   10
   ],
   "groups": []
  },
@@ -156,26 +159,26 @@
     "title": "Population",
     "text": "A woman in Malta has 1.1 children on average, down from 3.63 in 1960. The UN expects the population to peak at 557,000 in 2033, then fall to 536,000 in 2050 and 360,000 in 2100. The median age is expected to jump from 41 to 53 by 2050, and people aged 65 or more from 21% to 30%. Immigration has changed the labour market: in 2021 foreigners were 20% of residents, and in September 2021 they were 27.9% of the workforce. Malta was long a country of emigration, and 30% of its people left between 1948 and 1967; now whether foreign workers keep coming decides how fast the labour force shrinks.",
     "refs": [
-     10,
-     11,
-     12
-    ]
-   },
-   {
-    "title": "AI and work",
-    "text": "Malta's AI Strategy 2030 aims to make the country a leader in AI and supports six pilot projects in health, education and traffic. AI already helps in hospitals, where the RapidAI imaging system supports stroke and aneurysm diagnosis at Mater Dei and Gozo General Hospital, and an intelligent transport system tries to reduce traffic jams. The education ministry is drafting rules for the use of generative AI in public administration. In high-income countries about a third of jobs can be changed by generative AI, and office work is the most exposed. Malta earns much of its income from gaming, finance and other services, which are largely office work, so this is where the change in tasks is likely to show first.",
-    "refs": [
      13,
      14,
      15
     ]
    },
    {
+    "title": "AI and work",
+    "text": "Malta's AI Strategy 2030 aims to make the country a leader in AI and supports six pilot projects in health, education and traffic. AI already helps in hospitals, where the RapidAI imaging system supports stroke and aneurysm diagnosis at Mater Dei and Gozo General Hospital, and an intelligent transport system tries to reduce traffic jams. The education ministry is drafting rules for the use of generative AI in public administration. In high-income countries about a third of jobs can be changed by generative AI, and office work is the most exposed. Malta earns much of its income from gaming, finance and other services, which are largely office work, so this is where the change in tasks is likely to show first.",
+    "refs": [
+     16,
+     17,
+     18
+    ]
+   },
+   {
     "title": "Climate and energy",
     "text": "Malta has no fossil fuels of its own and no gas network, so it relies almost entirely on imported fuel and, since 2015, on electricity through a cable to Sicily. Renewables made up 17.2% of its energy in 2024, up from 4.9% in 2017, and most solar panels are on the roofs of homes. Climate change may bring more heatwaves, and the drinking water supply and the transport infrastructure are expected to be significantly affected. A Climate Action Act has created a watchdog, the Climate Action Authority, with the power to impose penalties for breaches of the law.",
     "refs": [
-     16,
-     17
+     19,
+     20
     ]
    }
   ]
@@ -202,6 +205,18 @@
    "date": "2026-12-17"
   },
   {
+   "title": "Parliament rises for Christmas recess after approving Budget 2027",
+   "url": "https://www.maltatoday.com.mt/news/national/146335/parliament_rises_for_christmas_recess_after_approving_2027_budget",
+   "date": "2026-12",
+   "publisher": "MaltaToday"
+  },
+  {
+   "title": "Labour wins with 21,721-vote advantage, PN secures Gozo majority but loses on seats",
+   "url": "https://www.maltatoday.com.mt/news/election-2026/142238/live__malta_has_decided_vote_counting_to_start_at_9am",
+   "date": "2026-06",
+   "publisher": "MaltaToday"
+  },
+  {
    "title": "Economy of Malta",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390003096",
    "date": "2026-12-07"
@@ -210,6 +225,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Malta's low inflation masks rising costs in housing, food and restaurants",
+   "url": "https://newsbook.com.mt/en/maltas-low-inflation-masks-rising-costs-in-housing-food-and-restaurants/",
+   "date": "2026-11-18",
+   "publisher": "Newsbook"
   },
   {
    "title": "List of ongoing armed conflicts",

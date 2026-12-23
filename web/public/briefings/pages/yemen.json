@@ -24,27 +24,31 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Two rival governments rule. The Houthis, an armed Shia Islamist group, took Sanaa and the west in 2014 and govern through a Supreme Political Council, which no other state recognises. The internationally recognised government sits in Aden, the temporary capital, under the eight-member Presidential Leadership Council led by Rashad al-Alimi since 2022. Shaya al-Zindani became its prime minister on 15 January 2026. No election has taken place since 2012, and the last parliamentary vote was in 2003. In November the House of Representatives voted for a law that labels the Houthis a terrorist organisation and bans their financing.",
+   "text": "Two rival governments rule. The Houthis, an armed Shia Islamist group, took Sanaa and the west in 2014 and govern through a Supreme Political Council, which no other state recognises. The internationally recognised government sits in Aden, the temporary capital, under the eight-member Presidential Leadership Council led by Rashad al-Alimi since 2022. Shaya al-Zindani became its prime minister on 15 January 2026. No election has taken place since 2012, and the last parliamentary vote was in 2003. In November the House of Representatives voted unanimously for a law that labels the Houthis a terrorist organisation and bans their financing. After the losses of ground in 2026 there are proposals to make the council smaller or to replace it with a president.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Security",
-   "text": "Fighting resumed in July 2026. The Houthis began an offensive on 3 September and took Mokha and Dhubab on the west coast. In early October Saudi Arabia and the coalition struck Sanaa, and al-Alimi announced a full offensive on 4 October. On 5 October government forces said they had retaken Dhubab and Mokha, but on 15 November they pulled back from positions near the Bab-el-Mandeb Strait after the Houthis cut a supply route, and by 24 November they said Houthi forces were within 60 km of Aden. The Houthis hit Aden, a camp in Shabwa where 73 recruits died, and Saudi targets. Houthi health authorities report many civilian deaths from Saudi strikes; local authorities dispute some of these claims. Taiz is under a renewed siege.",
+   "text": "Fighting resumed in July 2026. The Houthis began an offensive on 3 September and took Mokha and Dhubab on the west coast. In early October the Saudi-led coalition struck Sanaa, and al-Alimi announced a full offensive on 4 October. In the autumn government forces said they had retaken Dhubab and Mokha, but on 15 November they withdrew from Dhubab, beside the Bab al-Mandab Strait, and by 24 November they said Houthi forces were within 60 km of Aden. The Houthis hit Aden, a camp in Shabwa where 73 recruits died, and Saudi targets. Houthi health authorities report many civilian deaths from Saudi strikes; local authorities dispute some of these claims. Taiz is under siege again; in late December both sides fought there without a gain of ground.",
    "refs": [
-    2
+    2,
+    7
    ]
   },
   {
    "title": "Society",
-   "text": "The war has caused a hunger crisis. The FAO and the World Food Programme put Yemen among five countries at highest risk of worse hunger through May 2027. They say 1.8 million people in government-held areas face emergency levels of food insecurity, and more than 300,000 have been displaced since July. Unemployment was 17.3% in 2025. The UN Security Council extended sanctions on Yemen for a year in November.",
+   "text": "The war has caused a hunger crisis: 18.3 million people did not have enough food in October, says the World Food Programme. The FAO and the World Food Programme put Yemen among five countries at highest risk of worse hunger through May 2027. They say 1.8 million people in government-held areas face emergency levels of food insecurity, and more than 300,000 have been displaced since July. Unemployment was 17.3% in 2025. The UN Security Council extended sanctions on Yemen for a year in November.",
    "refs": [
     2,
-    5
+    8,
+    9
    ]
   }
  ],
@@ -58,7 +62,7 @@
   },
   {
    "likelihood": "open",
-   "text": "Who holds the south and west coast is undecided. The government said it retook Mokha and Dhubab in October but pulled back near Bab-el-Mandeb in November, and the Houthis threaten Aden. The outcome depends on Saudi air support and on supply routes.",
+   "text": "Who holds the south and west coast is undecided. The government said it retook Mokha and Dhubab in the autumn but withdrew from Dhubab, beside the Bab al-Mandab Strait, in November, and the Houthis threaten Aden. The outcome depends on Saudi air support and on supply routes.",
    "refs": [
     2
    ]
@@ -69,7 +73,7 @@
    "refs": [
     3,
     4,
-    24
+    30
    ]
   }
  ],
@@ -84,8 +88,8 @@
   "refs": [
    1,
    4,
-   31,
-   32
+   37,
+   38
   ]
  },
  "parties": [
@@ -100,7 +104,7 @@
    ],
    "refs": [
     4,
-    31
+    37
    ]
   },
   {
@@ -117,9 +121,9 @@
    ],
    "refs": [
     4,
-    32,
-    33,
-    34
+    38,
+    39,
+    40
    ]
   },
   {
@@ -134,20 +138,20 @@
    ],
    "refs": [
     4,
-    35
+    41
    ]
   }
  ],
  "armed": {
-  "text": "Yemen has been in civil war since the Houthis took the capital, Sanaa, in 2014. The Houthis hold most of the former north and, after their offensive of September 2026, most of the west coast; the internationally recognised government, backed by Saudi Arabia, holds most of the south. A ceasefire of 2022 collapsed in 2026: the Houthis fired missiles at Israel from 28 March, blockaded Saudi Arabia from 13 July and began an offensive on 3 September. The Uppsala Conflict Data Program counted 1,717 deaths in 2025 and 4,882 in the first three quarters of 2026. In the south, the Southern Transitional Council, which wants a separate southern state, held ground until January 2026.",
+  "text": "Yemen has been in civil war since the Houthis took the capital, Sanaa, in 2014. The Houthis hold most of the former north and, after their offensive of September 2026, most of the west coast; the internationally recognised government, backed by Saudi Arabia, holds most of the south. A ceasefire of 2022 collapsed in 2026: the Houthis fired missiles at Israel from 28 March, blockaded Saudi Arabia from 20 July and began an offensive on 3 September. The Uppsala Conflict Data Program counted 1,717 deaths in 2025 and 4,882 in the first three quarters of 2026. In the south, the Southern Transitional Council, which wants a separate southern state, held ground until January 2026.",
   "refs": [
-   6,
-   7,
-   8,
-   9,
    10,
    11,
-   12
+   12,
+   13,
+   14,
+   15,
+   16
   ],
   "groups": [
    {
@@ -156,20 +160,22 @@
     "stance": "fights",
     "kind": "Zaydi Shia Islamist movement, backed by Iran",
     "area": "Sanaa, most of the former north and the west coast, including the Red Sea shore by the Bab al-Mandab Strait",
-    "strength": "About 350,000 members (2024)",
+    "strength": "About 350,000 fighters (2024, UN estimate)",
     "aims": [
      "To govern all of Yemen, and to support movements against the United States, Israel and Saudi Arabia",
      "Says its attacks on Israel will go on \"until the aggression on all resistance fronts stops\""
     ],
-    "now": "Took Mokha, Dhubab and Hays on the west coast in the offensive that began on 3 September 2026, and cut off Taiz again. Government forces said they retook Mokha and Dhubab on 5 October, but reports now put the coast beside the Bab al-Mandab Strait in Houthi hands.",
+    "now": "Took Mokha, Dhubab and Hays on the west coast in the offensive that began on 3 September 2026, and besieges Taiz again. Government forces retook Dhubab but withdrew from it on 15 November, so the coast beside the Bab al-Mandab Strait is again in Houthi hands.",
     "refs": [
      2,
-     6,
-     7,
      10,
-     13,
+     11,
      14,
-     15
+     17,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -184,9 +190,9 @@
     ],
     "now": "Led by Sa'ad bin Atef al-Awlaki since 2024. It fights the government and its allies as an insurgency, and the location of its headquarters has been unknown since 2016.",
     "refs": [
-     16,
-     17,
-     18
+     22,
+     23,
+     24
     ]
    },
    {
@@ -199,7 +205,7 @@
     "aims": [],
     "now": "The largest part of the Yemeni Joint Forces. It has a reputation as Yemen's best-equipped ground force, with extensive UAE money and arms.",
     "refs": [
-     19
+     25
     ]
    },
    {
@@ -212,8 +218,8 @@
     "aims": [],
     "now": "Led by Tareq Saleh, a nephew of the former president Ali Abdullah Saleh. Fights the Houthis on the side of the government.",
     "refs": [
-     20,
-     21
+     26,
+     27
     ]
    },
    {
@@ -228,8 +234,8 @@
     ],
     "now": "Fights on the side of the government and Saudi Arabia in the offensives of 2026, under the commander Muhammad al-Malishi.",
     "refs": [
-     7,
-     22
+     11,
+     28
     ]
    },
    {
@@ -242,8 +248,8 @@
     "aims": [],
     "now": "Has shrunk from about 500 fighters in 2018 to about 100 in 2025. It was a party to the al-Qaeda insurgency conflict until 2022.",
     "refs": [
-     16,
-     23
+     22,
+     29
     ]
    }
   ]
@@ -256,9 +262,9 @@
     "text": "The UN expects the population to grow from 43 million now to 71 million in 2050. A woman has 4.3 children on average, and the UN expects 2.8 in 2050. The median age, 18 now, rises to 24, and the share of people of working age grows from 57% to 64%. So many more young people will look for work in a country where income per person has fallen by 58% since 2015. Yemen has had no census since 2004, so all of these numbers are estimates: another one gives about 60 million for 2050. During the war many Yemenis have gone to Djibouti and Somalia.",
     "refs": [
      1,
-     25,
-     26,
-     27
+     31,
+     32,
+     33
     ]
    },
    {
@@ -267,9 +273,9 @@
     "refs": [
      1,
      2,
-     27,
-     28,
-     29
+     33,
+     34,
+     35
     ]
    },
    {
@@ -277,14 +283,14 @@
     "text": "The war has split the economy into two zones with competing institutions. Around 17 million people face food insecurity and 18 million lack safe water, the World Bank says. Before the war oil was about 25% of GDP and 63% of government revenue, and GDP then fell by over 50% because of the Saudi-led blockade and the Houthi embargo on oil exports. Recovery depends on peace, on Red Sea shipping and on aid, which has been reduced.",
     "refs": [
      1,
-     27
+     33
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Yemen adds about 0.09% of the world's emissions but is very exposed to their effects. It is one of the most water-scarce countries in the world and uses groundwater faster than rain refills it. Satellite images show levels falling across the country. Temperatures have risen by 1.8 °C in 50 years, and researchers say water per person could fall by 40%. This could affect sorghum, millet, wheat and maize, and it drives people from their homes. A 2025 vision document for the country's next climate pledge puts adaptation first and looks to 2035. Emissions fell as the economy shrank.",
     "refs": [
-     30
+     36
     ]
    }
   ]
@@ -311,9 +317,33 @@
    "date": "2026-11-29"
   },
   {
+   "title": "Yemeni parliament approves law designating Houthis as ‘terrorists’",
+   "url": "https://www.aljazeera.com/news/2026/11/17/yemeni-parliament-approves-law-designating-houthis-as-terrorists",
+   "date": "2026-11-17",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
+   "url": "https://aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council",
+   "date": "2026-12-01",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "اليمن.. تصعيد عسكري بتعز ومأرب (Yemen: military escalation in Taiz and Marib)",
+   "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D8%AA%D8%B9%D8%B2-%D9%88%D9%85%D8%A3%D8%B1%D8%A8-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AF%D9%8A%D9%86-%D9%81%D8%B8%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A/4166626",
+   "date": "2026-12-22",
+   "publisher": "Anadolu Agency"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Yemen's hunger crisis deepens quickly as conflict escalates",
+   "url": "https://www.wfp.org/stories/yemens-hunger-crisis-deepens-quickly-conflict-escalates",
+   "date": "2026-10-02",
+   "publisher": "World Food Programme"
   },
   {
    "title": "List of rebel groups that control territory",
@@ -365,6 +395,18 @@
    "url": "https://en.wikipedia.org/wiki/Houthis",
    "date": "2026-12-22",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Yemen, December 2026 Monthly Forecast",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php",
+   "date": "2026-12",
+   "publisher": "Security Council Report"
+  },
+  {
+   "title": "Beyond Ukraine: What the US Army Can Learn from the War in Yemen",
+   "url": "https://mwi.westpoint.edu/beyond-ukraine-what-the-us-army-can-learn-from-the-war-in-yemen/",
+   "date": "2026-12-07",
+   "publisher": "Modern War Institute at West Point"
   },
   {
    "title": "Al-Qaeda insurgency in Yemen",

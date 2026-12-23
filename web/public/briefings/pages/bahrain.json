@@ -27,24 +27,31 @@
     4,
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Oil is still central: petroleum gives 60% of export income and 70% of government revenue. Aluminium is the second export, and the state has pushed finance, banking and tourism under its Vision 2030 plan. The country imports much of its food. The war damaged key assets: Iranian strikes hit the Aluminium Bahrain smelter in March, a Bapco Energies storage tank in April and Amazon Web Services servers in April. The World Bank expects growth to fall to 1.3% in 2026 after 3.5% in 2025. On 24 July the United States imposed a 12.5% tariff on Bahrain.",
+   "text": "Oil is still central: petroleum gives 60% of export income and 70% of government revenue. Aluminium is the second export, and the state has pushed finance, banking and tourism under its Vision 2030 plan. The country imports much of its food. The war damaged key assets: Iranian strikes hit the Aluminium Bahrain smelter in March, a Bapco Energies storage tank in April and Amazon Web Services servers in April. Forecasts for 2026 differ: in October the International Monetary Fund expected the economy to shrink by 11.3%, while the World Bank expects growth of 1.3%, after 3.5% in 2025. On 8 December deputies passed a budget for two years that keeps subsidies and needs new loans. On 24 July the United States imposed a 12.5% tariff on Bahrain.",
    "refs": [
     1,
     2,
-    8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
    "title": "Security",
-   "text": "On 28 February Iran fired ballistic missiles at the headquarters of the US Fifth Fleet in Bahrain, after Israeli–US strikes on Iran, and its drones hit homes and hotels in Manama, a desalination plant and fuel tanks. On 5 March the defence force said it had destroyed 74 missiles and 117 drones within hours. A night curfew at sea began on 29 March. In November a court sentenced 64 Shia men to life in prison and five to 15 years for running a militant group linked to Iran's Quds Force.",
+   "text": "On 28 February Iran fired ballistic missiles at the headquarters of the US Fifth Fleet in Bahrain, after Israeli–US strikes on Iran, and its drones hit homes and hotels in Manama, a desalination plant and fuel tanks. On 5 March the defence force said it had destroyed 74 missiles and 117 drones within hours. A night curfew at sea began on 29 March. After a lull of about two months Iran attacked again in November, and on 21 November a strike hit an industrial site. In November a court also sentenced 64 Shia men to life in prison and five to 15 years for running a militant group linked to Iran's Quds Force.",
    "refs": [
-    2
+    2,
+    14,
+    15,
+    16
    ]
   },
   {
@@ -68,16 +75,19 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows in 2026 and then recovers. The World Bank forecasts 1.3% for 2026, 2.8% for 2027 and 3.1% for 2028.",
+   "text": "The economy does much worse in 2026 than in 2025, when it grew by 3.5%, and then recovers. For 2026 the International Monetary Fund expects a fall of 11.3% and the World Bank growth of 1.3%. The World Bank forecasts 2.8% for 2027 and 3.1% for 2028.",
    "refs": [
-    9
+    10,
+    11
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Iranian attacks return depends on how the war with Iran goes. The last attack reported came in June, when the war was still described as ongoing.",
+   "text": "Whether Iranian attacks return depends on how the war with Iran goes. After a lull of about two months Iran attacked again in November, and a strike hit an industrial site on 21 November.",
    "refs": [
-    2
+    2,
+    14,
+    15
    ]
   }
  ],
@@ -106,21 +116,23 @@
   "refs": [
    5,
    6,
-   18,
-   19,
-   20,
-   21
+   25,
+   26,
+   27,
+   28
   ]
  },
  "parties": [],
  "armed": {
-  "text": "No armed group controls ground in Bahrain. The government has faced a Shia insurgency since February 2011, in which militant groups from the opposition seek to topple it with Iran's support. The Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. On 16 November 2026 Bahrain sentenced 64 Shias to life in prison for running a militant group connected to Iran's Quds Force. Iranian missiles and drones have hit Bahrain since 28 February 2026, in a war between states. A ceasefire is reported since 8 April, yet Iranian drone attacks on Bahrain continued in June, and Bahrain and Kuwait struck Iran in July.",
+  "text": "No armed group controls ground in Bahrain. The government has faced a Shia insurgency since February 2011, in which militant groups from the opposition seek to topple it with Iran's support. The Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. On 16 November Bahrain sentenced 64 Shias to life in prison for running a militant group connected to Iran's Quds Force. Iranian missiles and drones have hit Bahrain since 28 February 2026, in a war between states. A ceasefire is reported since 8 April, yet Iranian drone attacks on Bahrain continued in June, Bahrain and Kuwait struck Iran in July, and Iran attacked Bahrain again in November.",
   "refs": [
    2,
-   10,
-   11,
-   12,
-   13
+   14,
+   15,
+   17,
+   18,
+   19,
+   20
   ],
   "groups": []
  },
@@ -131,7 +143,7 @@
     "title": "Population",
     "text": "A woman in Bahrain has 1.8 children on average, and the UN expects 1.7 in 2050 and 1.6 in 2100. That is below the 2.1 that keeps a population stable, yet the UN still expects growth, from 1.68 million now to 2.14 million in 2050 and 3.09 million in 2100. With such low fertility, the growth must come from migration, so newcomers will make up more of the population. The population is young for now (median age 33, only 4% aged 65 or more), but the share of people over 65 doubles to 8% by 2050 and reaches 15% in 2100, while the working-age share falls from 78% to 74% and then 68%.",
     "refs": [
-     14
+     21
     ]
    },
    {
@@ -140,8 +152,8 @@
     "refs": [
      1,
      2,
-     15,
-     16
+     22,
+     23
     ]
    },
    {
@@ -150,7 +162,7 @@
     "refs": [
      1,
      2,
-     17
+     24
     ]
    },
    {
@@ -199,6 +211,12 @@
    "date": "2026-04-30"
   },
   {
+   "title": "Bahrain – April 2026: Royal order extends legislature term, delaying parliamentary elections",
+   "url": "https://www.idea.int/democracytracker/report/bahrain/april-2026",
+   "date": "2026-04",
+   "publisher": "International IDEA"
+  },
+  {
    "title": "Economy of Bahrain",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1383772686",
    "date": "2026-11-04"
@@ -207,6 +225,42 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Middle East and Central Asia's economy to shrink in 2026 amid war, IMF says",
+   "url": "https://www.aljazeera.com/economy/2026/10/13/middle-east-and-central-asias-economy-to-shrink-in-2026-amid-war-imf-says",
+   "date": "2026-10-13",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "New State Budget Approved",
+   "url": "https://www.newsofbahrain.com/en/article/new-state-budget-approved",
+   "date": "2026-12-09",
+   "publisher": "News of Bahrain (The Daily Tribune)"
+  },
+  {
+   "title": "New state budget protects subsidies despite BD2.15bn deficit",
+   "url": "https://www.newsofbahrain.com/en/article/new-state-budget-protects-subsidies-despite-bd215bn-deficit",
+   "date": "2026-12-05",
+   "publisher": "News of Bahrain (The Daily Tribune)"
+  },
+  {
+   "title": "Bahrain Says Iran Strikes Industrial Facility as Air Defences Intercept Attacks",
+   "url": "https://www.usnews.com/news/world/articles/2026-11-21/bahrain-warns-residents-of-potential-threat-as-iran-conflict-persists",
+   "date": "2026-11-21",
+   "publisher": "Reuters, by US News & World Report"
+  },
+  {
+   "title": "Iran launches a third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet",
+   "url": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain",
+   "date": "2026-11-17",
+   "publisher": "NPR"
+  },
+  {
+   "title": "Scores of Bahraini Shi'ite clerics get life in prison for plotting with Iran",
+   "url": "https://www.timeslive.co.za/news/world/2026-11-16-scores-of-bahraini-shiite-clerics-get-life-in-prison-for-plotting-with-iran/",
+   "date": "2026-11-16",
+   "publisher": "Reuters, by TimesLIVE"
   },
   {
    "title": "Shia insurgency in Bahrain",

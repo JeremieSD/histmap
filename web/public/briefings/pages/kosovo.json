@@ -2,7 +2,7 @@
  "id": "kosovo",
  "name": "Kosovo",
  "asOf": "2026-12-22",
- "summary": "Kosovo has a government under Prime Minister Albin Kurti, which won a snap election in June 2026 after a long deadlock over electing a president. Parliament chose a new president, Justina Shiroka Pula, in October, but the opposition disputes the government's legitimacy.",
+ "summary": "Kosovo has a government under Prime Minister Albin Kurti, which won a snap election in June 2026 after a long deadlock over electing a president. Parliament chose a new president, Justina Shiroka Pula, in October, just in time to prevent another election.",
  "system": "Parliamentary republic",
  "leaders": [
   {
@@ -19,29 +19,34 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "A fight over the election of a president caused a constitutional crisis in 2026. The Assembly failed to elect a president in March and again in April. President Vjosa Osmani's term ended on 4 April, and the Speaker, Albulena Haxhiu, became acting president. New elections on 7 June gave Vetëvendosje 53 of 120 seats. On 13 September the Assembly was declared constituted without the PDK's deputy speaker, and Kurti's fourth cabinet was approved. The PDK and AAK challenged the government's legitimacy at the Constitutional Court. On 6 October the Assembly elected Justina Shiroka Pula president. Corruption is a major problem.",
+   "text": "A fight over the election of a president caused a constitutional crisis in 2026. The Assembly failed to elect a president in March and again in April. President Vjosa Osmani's term ended on 4 April, and the Speaker, Albulena Haxhiu, became acting president. New elections on 7 June gave Vetëvendosje 53 of 120 seats. On 13 September the Assembly was declared constituted without the PDK's deputy speaker, and Kurti's fourth cabinet was approved. The PDK and AAK challenged the government's legitimacy, but the Constitutional Court ruled that its election was lawful and that the PDK must get a deputy speaker. Early on 7 October, after a deal with the opposition, the Assembly elected Justina Shiroka Pula president with 81 votes. Corruption is a major problem.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Kosovo is an upper-middle income economy and has grown every year since 1999 except 2020: the World Bank puts growth at 3.6% in 2025 and at 4% in the second quarter of 2026. Output per person was about $7,900 and consumer prices rose 3.9% in 2025. The economy depends on money sent home by the diaspora, foreign investment and trade, and it uses the euro. Kosovo is trying to replace its old lignite power plants with wind and solar power.",
+   "text": "Kosovo is an upper-middle income economy and has grown every year since 1999 except 2020: the World Bank puts growth at 3.6% in 2025 and at 4% in the second quarter of 2026. Output per person was about $7,900 in 2025. Consumer prices rose 3.9% in 2025 and were 7.8% higher in September 2026 than a year before. The economy depends on money sent home by the diaspora, foreign investment and trade, and it uses the euro. Kosovo is trying to replace its old lignite power plants with wind and solar power.",
    "refs": [
     1,
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Security",
-   "text": "In April 2026 a court in Pristina sentenced three ethnic Serbs to between 30 years and life in prison for the Banjska attack of 2023. In September the Kosovo Specialist Chambers sentenced former president Hashim Thaçi to 25 years in prison for war crimes. On 5 October protesters clashed with police in Pristina after Parliament did not advance a law that would limit the powers of the Specialist Chambers; 12 people were injured.",
+   "text": "In April 2026 a court in Pristina sentenced three ethnic Serbs to between 30 years and life in prison for the Banjska attack of 2023. In September the Kosovo Specialist Chambers sentenced former president Hashim Thaçi to 25 years in prison for war crimes. On 5 October protesters clashed with police in Pristina after Parliament did not advance a law that would limit the powers of the Specialist Chambers; 12 people were injured. The Assembly then passed the law, but the new president sent it back for reconsideration.",
    "refs": [
-    2
+    2,
+    6,
+    11
    ]
   },
   {
@@ -49,8 +54,8 @@
    "text": "In March 2026 Kosovo approved sending troops to the Gaza Strip as part of an international peacekeeping force. Vetëvendosje seeks to join NATO's Partnership for Peace and, in time, NATO itself. The Serb List, the main Serb party, has kept close links with the previous government of Serbia.",
    "refs": [
     2,
-    8,
-    9
+    12,
+    13
    ]
   }
  ],
@@ -60,30 +65,32 @@
    "text": "The next parliamentary election is due by July 2030, and the next presidential election in October 2031. No early vote is planned.",
    "refs": [
     3,
-    12
+    16
    ]
   },
   {
    "likelihood": "possible",
    "text": "The economy keeps growing. It has grown every year since 1999 except 2020, and the World Bank expects 3.6% in 2026 and about 3.8% a year over the medium term.",
    "refs": [
-    5,
-    6,
-    7
+    7,
+    8,
+    9
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Kurti's government stays secure is undecided. The PDK and AAK have challenged its legitimacy at the Constitutional Court, and it depends on what the Court decides.",
+   "text": "Whether Kurti's government stays secure is undecided. The Constitutional Court ruled in September that its election was lawful, but parliament must also elect a deputy speaker from the PDK, and larger decisions need votes from the opposition.",
    "refs": [
-    2
+    2,
+    5,
+    6
    ]
   },
   {
    "likelihood": "open",
    "text": "Whether the way of electing the president changes is undecided. A March 2026 proposal to elect the president by popular vote did not come to a vote. It needs a two-thirds majority, including two-thirds of the reserved minority seats.",
    "refs": [
-    13
+    17
    ]
   }
  ],
@@ -99,7 +106,7 @@
    "date": "2031-10",
    "text": "Next presidential election, by the Assembly",
    "refs": [
-    12
+    16
    ]
   }
  ],
@@ -134,7 +141,7 @@
    ],
    "refs": [
     3,
-    8
+    12
    ]
   },
   {
@@ -151,8 +158,8 @@
    ],
    "refs": [
     3,
-    20,
-    21
+    24,
+    25
    ]
   },
   {
@@ -169,9 +176,9 @@
    ],
    "refs": [
     3,
-    22,
-    23,
-    24
+    26,
+    27,
+    28
    ]
   },
   {
@@ -180,10 +187,16 @@
    "role": "opposition",
    "position": "Serb minority party, populist",
    "seats": 9,
-   "aims": [],
+   "aims": [
+    "Keep the Serbian-run schools and hospitals in Kosovo, and settle their status only in the talks between Belgrade and Pristina",
+    "Stop the use of the laws on foreigners and on vehicles against the Serb community",
+    "Prevent a union of Kosovo with Albania"
+   ],
    "refs": [
     3,
-    9
+    13,
+    29,
+    30
    ]
   },
   {
@@ -197,7 +210,7 @@
    ],
    "refs": [
     3,
-    25
+    31
    ]
   }
  ],
@@ -205,8 +218,8 @@
   "text": "No armed conflict is going on in Kosovo. An ethnic conflict between Kosovar Albanians and Kosovan Serbs is described as ongoing, and in April 2026 a court in Pristina sentenced three ethnic Serbs to between 30 years and life in prison for their role in the Banjska attack of 2023.",
   "refs": [
    2,
-   10,
-   11
+   14,
+   15
   ],
   "groups": []
  },
@@ -217,25 +230,25 @@
     "title": "Population",
     "text": "Kosovo had 6.4 children per woman in 1960; now the figure is 1.5, below the 2.1 that keeps a population stable. The median age is 33, but the UN expects it to reach 44 in 2050, and the share aged 65 or more doubles from 11% to 22%. The UN projects 1.67 million people around 2040 and 1.09 million in 2100; the 2024 census counted 1.59 million, and other estimates differ widely. Emigration shapes the count: about a third of people born in Kosovo live abroad, and young, educated workers keep leaving, which leaves fewer workers at home for the schools and pensions of the future.",
     "refs": [
-     7,
-     14,
-     15,
-     16
+     9,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "The International Labour Organization (ILO) counts 30% of Kosovo's workers (2024) in occupations that generative AI can change, and 4.2% in jobs where most tasks could be automated. The employment rate is only 38.6%, over 70% of women are outside the labour market, and 31.4% of young people are neither in school nor in work, so the first question is how to create jobs. The World Bank sees a chance in information technology and business services, which are growing as exports, helped by widespread broadband.",
     "refs": [
-     7,
-     17
+     9,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Kosovo's economy averaged growth of more than 4% a year in the decade before the pandemic, but mainly through consumption paid for by remittances and credit, and it relies heavily on imports. Income per person is only about 15% of the EU average, and at the present rate closing the gap would take decades. The World Bank, which puts growth at 3.6% in 2025 and expects the same for 2026, says the model must shift toward exports, productivity and higher-paid jobs for the young. Kosovo is a potential candidate for EU membership, and its use of the euro and ties to its diaspora are assets.",
     "refs": [
-     7
+     9
     ]
    },
    {
@@ -243,8 +256,8 @@
     "text": "Coal fired 92% of Kosovo's electricity in 2023. The energy strategy aims at renewables for 35% of electricity consumption by 2031, with 1,600 MW of capacity; 279 MW were installed in 2021. Summers are growing hotter and winters milder, which raises the demand for cooling and affects farming and water. A UNICEF study found that air pollution and environmental decline endanger the health, schooling and safety of children. Kosovo has not signed the Paris Agreement.",
     "refs": [
      1,
-     18,
-     19
+     22,
+     23
     ]
    }
   ]
@@ -271,6 +284,18 @@
    "date": "2026-09-17"
   },
   {
+   "title": "Kosovo Assembly faces 6 October deadline to elect president",
+   "url": "https://europeanwesternbalkans.com/2026/09/24/kosovo-assembly-faces-6-october-deadline-to-elect-president/",
+   "date": "2026-09-24",
+   "publisher": "European Western Balkans"
+  },
+  {
+   "title": "Kosovo Elects President After Opposition Agrees To Last-Minute Deal",
+   "url": "https://www.rferl.org/a/kosovo-elects-president-opposition-deal-war-crimes/33871583.html",
+   "date": "2026-10-07",
+   "publisher": "Radio Free Europe/Radio Liberty"
+  },
+  {
    "title": "Economy of Kosovo",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390752460",
    "date": "2026-12-10"
@@ -285,6 +310,18 @@
    "url": "https://www.worldbank.org/en/country/kosovo/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Consumer prices in Kosovo continue to rise, inflation 7,8% in September",
+   "url": "https://www.balkanweb.com/en/Consumer-prices-in-Kosovo-continue-to-rise--inflation-78-in-September/",
+   "date": "2026-10",
+   "publisher": "Balkanweb"
+  },
+  {
+   "title": "Kosovo president returns law on Special Chamber — Balkan Insight",
+   "url": "https://ua.news/en/world/prezidentka-kosova-povernula-zakon-pro-spetsialnu-palatu-balkan-insight",
+   "date": "2026-10-23",
+   "publisher": "UA.NEWS (Balkan Insight)"
   },
   {
    "title": "Vetëvendosje",
@@ -373,6 +410,18 @@
    "url": "https://telegrafi.com/premtimet-e-abdixhikut-pas-rizgjedhjes-ne-krye-te-ldk-se/",
    "date": "2023-11-19",
    "publisher": "Telegrafi"
+  },
+  {
+   "title": "Predstavnici Srba na Kosovu traže da se o pitanjima obrazovanja i zdravstva raspravlja u Briselu",
+   "url": "https://www.slobodnaevropa.org/a/kosovo-srpska-lista-zdravstvo-obrazovanje-zakon-strancima/33676051.html",
+   "date": "2026-02-12",
+   "publisher": "Radio Slobodna Evropa"
+  },
+  {
+   "title": "Elek: Kurti sees Srpska lista as biggest threat, it is bulwark of survival of Serbs",
+   "url": "https://www.tanjug.rs/english/politics/131996/elek-kurti-sees-srpska-lista-as-biggest-threat-it-is-bulwark-of-survival-of-serbs/amp",
+   "date": "2025-01-03",
+   "publisher": "Tanjug"
   },
   {
    "title": "Alliance for the Future of Kosovo",

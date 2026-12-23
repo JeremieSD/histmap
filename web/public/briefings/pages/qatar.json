@@ -36,18 +36,22 @@
   },
   {
    "title": "Economy",
-   "text": "Gas and oil provide over 70% of state revenue, and Qatar is a leading exporter of liquefied natural gas (LNG). QatarEnergy stopped LNG production on 2 March after a drone attack, and in July it suspended plans to restore the Ras Laffan plant after an attack on an LNG tanker near Hormuz. The emir said in October that revenue fell 42% in the first half of 2026. The World Bank forecasts a fall of 5.7% in 2026.",
+   "text": "Gas and oil provide over 70% of state revenue, and Qatar is a leading exporter of liquefied natural gas (LNG). QatarEnergy stopped LNG production on 2 March after a drone attack, and in July an attack on an LNG tanker near Hormuz delayed the restart. In mid-December satellite images showed activity at 11 of the 12 usable units at Ras Laffan; two damaged units will stay closed until 2029. The emir said in October that revenue fell 42% in the first half of 2026. The state had a deficit of 22.8 billion riyals in the third quarter and plans one of 19.7 billion ($5.4 billion) for 2027. The World Bank expects the economy to shrink by 5.7% in 2026.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Qatar has strengthened its defence ties: it signed the Badr defence agreement with Indonesia, Pakistan and Turkey in October and a mutual defence agreement with Turkey in November. In August Israel halted all weapons exports to Qatar, citing its hosting of Hamas leaders for years. The United States approved a $4.5 billion aircraft sale. Qatar also pledged to pay for rebuilding in southern Lebanon.",
+   "text": "Qatar has strengthened its defence ties: it signed the Badr defence agreement with Indonesia, Pakistan and Turkey in October and a mutual defence agreement with Turkey on 13 November. In August Israel halted all weapons exports to Qatar, citing its hosting of Hamas leaders for years. The United States approved a $4.5 billion aircraft sale. Qatar also pledged to pay for rebuilding in southern Lebanon.",
    "refs": [
-    5
+    5,
+    11
    ]
   }
  ],
@@ -61,9 +65,10 @@
   },
   {
    "likelihood": "open",
-   "text": "It is not known how fast gas exports come back. The Ras Laffan plant was damaged by attacks in March, and restoration was suspended in July after another attack on shipping in the Strait of Hormuz.",
+   "text": "It is not known how fast gas exports come back. In mid-December 11 of the 12 usable units at Ras Laffan showed activity, but two damaged units stay closed until 2029, and attacks on ships in the Strait of Hormuz go on.",
    "refs": [
-    5
+    5,
+    10
    ]
   },
   {
@@ -92,9 +97,9 @@
  "armed": {
   "text": "No armed group fights the state in Qatar. Since 28 February 2026, in the Iran war, Iran has fired missiles at places in Qatar, including a gas facility at Ras Laffan, which cut the country's liquefied natural gas export capacity by nearly 17% for three to five years. The Uppsala Conflict Data Program counted no deaths in 2026 on Qatari soil up to the end of September. Crime is very low.",
   "refs": [
-   8,
-   9,
-   10
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -106,18 +111,18 @@
     "text": "Qatar has about 3.2 million people by the UN count, and the UN expects 4.2 million in 2050 and 7.3 million in 2100. The census of 2020 found 2.8 million, and the number swings with the season, because the country depends on migrant labour. Fertility is 1.7 children per woman and stays near 1.6, so growth can only come from migration. Foreign workers are about 88% of residents, and only around 340,000 people (12%) were citizens in 2020. The median age is 33 and just 2% are 65 or older, so ageing is far away; women are only a quarter of residents, because most migrants are men.",
     "refs": [
      1,
-     11,
-     12
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "Qatar is one of the world's heavy users of generative AI: 42% of people aged 15 to 64 used a tool in early 2026, up from 36% a year before, against 18.8% worldwide. Its AI strategy has six pillars, among them education, ethics and data, and ties AI to Qatar National Vision 2030, construction, energy and public administration. A government platform put the AI market at about USD 59 million in 2026, nearly double that of 2022. In high-income countries office work is the most exposed kind of work. Since foreign workers are about 88% of residents, how AI changes work here depends mostly on employers who hire from abroad.",
     "refs": [
-     12,
-     13,
-     14,
-     15
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -127,8 +132,8 @@
      1,
      5,
      6,
-     8,
-     16
+     12,
+     20
     ]
    },
    {
@@ -136,7 +141,7 @@
     "text": "Qatar's gas feeds both its industry and its power: its factories at Umm Said all run on gas. National Vision 2030 names environmental development as one of four goals and promises alternatives to oil-based energy. For 2030 the state has set the aim of getting 20% of its energy from solar power, and it has strong sunshine for this, about 2,140 kWh per square metre a year.",
     "refs": [
      1,
-     17
+     21
     ]
    }
   ]
@@ -176,6 +181,30 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "State Budget Posts QAR 22.8 Billion Deficit in Q3 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/12/state-budget-posts-qar-228-billion-deficit-in-q3-2026",
+   "date": "2026-11-12",
+   "publisher": "Qatar News Agency"
+  },
+  {
+   "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
+   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue",
+   "date": "2026-12-10",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Satellite data suggest Qatar LNG restart as tanker is hit in Hormuz",
+   "url": "https://euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
+   "date": "2026-12-16",
+   "publisher": "Euronews"
+  },
+  {
+   "title": "Turkiye and Qatar sign mutual defence agreement",
+   "url": "https://aljazeera.com/news/2026/11/13/turkiye-and-qatar-sign-mutual-defence-agreement",
+   "date": "2026-11-13",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "2026 Iranian strikes on Qatar",

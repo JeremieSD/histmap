@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Pedro Sánchez led a left-wing coalition of the Socialists (PSOE) and Sumar from 2023, with the support of Catalan and Basque parties. In October 2026 parliament, with the votes of the People's Party (PP), Vox and Junts, defeated his housing plan, and he called a snap election. On 29 November the PP and Vox together won a majority in the Congress of Deputies. Sánchez resigned as PSOE leader and said he would leave politics. A caretaker committee led by Francina Armengol runs the party until a congress chooses a successor. PP leader Alberto Núñez Feijóo is expected to become prime minister once the PP and Vox agree a coalition.",
+   "text": "Pedro Sánchez led a left-wing coalition of the Socialists (PSOE) and Sumar from 2023, with the support of Catalan and Basque parties. In October 2026 parliament, with the votes of the People's Party (PP), Vox and Junts, defeated his housing plan, and he called a snap election. On 29 November the PP and Vox together won a majority in the Congress of Deputies. Sánchez resigned as PSOE leader and said he would leave politics. A caretaker committee led by Francina Armengol runs the party until a congress chooses a successor. PP leader Alberto Núñez Feijóo is expected to become prime minister. On 21 December the PP and Vox agreed that the PP presides over both houses of parliament, and they still negotiate a coalition programme.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Spain's economy has grown faster than most large advanced economies, and unemployment fell to 9.93% in January 2026, its lowest since 2008. The cost of living and housing are the main strains. In February the government announced a fund, \"Spain Grows\", meant to raise 120 billion euros to ease the housing crisis, and in September the eviction of an 87-year-old tenant in Madrid set off housing protests. On 11 November Spain had its first general strike since 2012. The government also approved a 5-billion-euro relief package against the economic effects of the Iran war.",
+   "text": "Spain's economy has grown faster than most large advanced economies. Unemployment fell to 9.93% in January 2026, its lowest since 2008, but was 10.18% in the third quarter. Inflation was 4.0% in November, says the statistics office. The cost of living and housing are the main strains. In February the government announced a fund, \"Spain Grows\", meant to raise 120 billion euros to ease the housing crisis, and in September the eviction of an 87-year-old tenant in Madrid set off housing protests. On 11 November Spain had its first general strike since 2012. The government also approved a 5-billion-euro relief package against the economic effects of the Iran war.",
    "refs": [
     1,
     3,
-    5
+    7,
+    8,
+    9
    ]
   },
   {
@@ -66,14 +70,14 @@
    "text": "The PSOE chooses a new leader at a party congress, after Sánchez resigned the day after the election. The date is not yet set.",
    "refs": [
     4,
-    10
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth is likely to slow gradually. The OECD forecasts 2.6% for 2026, 1.9% for 2027 and 1.8% for 2028.",
    "refs": [
-    11
+    15
    ]
   },
   {
@@ -81,8 +85,8 @@
    "text": "What a PP–Vox government does is not yet known. Vox wants to abolish the autonomous communities, while the PP supports them, so the coalition agreement shows how far the PP follows Vox. A police raid on Vox's headquarters over alleged misuse of EU funds adds uncertainty.",
    "refs": [
     4,
-    12,
-    13
+    16,
+    17
    ]
   }
  ],
@@ -93,7 +97,7 @@
    "refs": [
     2,
     4,
-    14
+    18
    ]
   }
  ],
@@ -127,7 +131,7 @@
    ],
    "refs": [
     2,
-    10
+    14
    ]
   },
   {
@@ -145,8 +149,8 @@
    "refs": [
     2,
     4,
-    12,
-    25
+    16,
+    29
    ]
   },
   {
@@ -163,7 +167,7 @@
    ],
    "refs": [
     2,
-    13
+    17
    ]
   },
   {
@@ -178,7 +182,7 @@
    ],
    "refs": [
     2,
-    26
+    30
    ]
   },
   {
@@ -187,10 +191,16 @@
    "role": "opposition",
    "position": "Left-wing alliance",
    "seats": 10,
-   "aims": [],
+   "aims": [
+    "Spend 1% of output a year to build 1.5 million public homes in 12 years, and limit rents",
+    "Cut the working week to 32 hours without loss of pay, with 37.5 hours as the first step",
+    "A minimum effective corporate tax of 20% and a new tax on large fortunes",
+    "A universal child benefit of 200 euros a month for each child"
+   ],
    "refs": [
     2,
-    27
+    31,
+    32
    ]
   },
   {
@@ -205,7 +215,7 @@
    ],
    "refs": [
     2,
-    28
+    33
    ]
   },
   {
@@ -220,17 +230,17 @@
    ],
    "refs": [
     2,
-    29
+    34
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Spain. Several regions have nationalist or independence movements, among them Catalonia, the Basque Country, Galicia and the Canary Islands, and they work through parties, unions and civil groups. Overall crime is low for Europe, except for robberies, where Spain had the second-highest police-recorded rate of 35 European states in 2022.",
   "refs": [
-   6,
-   7,
-   8,
-   9
+   10,
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -241,28 +251,28 @@
     "title": "Population",
     "text": "Spain's fertility rate was 1.11 children per woman in 2025, among the lowest in the world, while the UN uses 1.2 for 2026. Spain passed 49 million people in 2025, mostly because immigration lifted the number from 40 million in 2000. About 21% of residents were born abroad in October 2026, and the largest groups come from Latin America, Morocco and Romania. The UN projection, made in 2024, starts lower at 47.9 million and expects the population to fall to 44.9 million by 2050 and 33.1 million by 2100. The share of people over 65 rises from 22% to 36% by 2050, while the working-age share falls from 66% to 52%. Unless migration continues, fewer workers will pay for the pensions and care of many more old people.",
     "refs": [
-     15,
-     16,
-     17
-    ]
-   },
-   {
-    "title": "AI and work",
-    "text": "Spain is a heavy user of AI by world standards: 44% of people aged 15 to 64 used a generative AI tool in early 2026, up from 40% a year earlier. About 29% of workers are in jobs that AI can change, and 7.5% in jobs where most tasks could be automated. The ILO expects tasks to change more often than jobs to disappear, and office work is the most exposed. Spain's national AI strategy was updated in May 2024 to add computing power and generative AI. The state also uses AI in the Social Security administration, to summarise citizens' appeals. A Madrid service phones people over 75 who live alone to find those who feel lonely.",
-    "refs": [
-     18,
      19,
      20,
      21
     ]
    },
    {
-    "title": "Climate and energy",
-    "text": "Spain already has a hot, dry climate, and heat waves are far more frequent: there were 24 in the decade 2010 to 2020, against 10 to 12 a decade between 1980 and 2000. The weather agency expects at least 41 days of extreme heat a year in 2050, against 21 in 1971 to 2000. Droughts are more common, and some forecasts say that a semi-arid climate will be the most common one in Spain by 2050, which would hurt water supplies and farming. In a survey, 80% of Spanish firms said that weather events affected their operations. On energy, renewables gave 64% of electricity in 2024, mainly wind and solar, and coal plants are to close by 2030. The 2021 climate law aims for climate neutrality by 2050.",
+    "title": "AI and work",
+    "text": "Spain is a heavy user of AI by world standards: 44% of people aged 15 to 64 used a generative AI tool in early 2026, up from 40% a year earlier. About 29% of workers are in jobs that AI can change, and 7.5% in jobs where most tasks could be automated. The ILO expects tasks to change more often than jobs to disappear, and office work is the most exposed. Spain's national AI strategy was updated in May 2024 to add computing power and generative AI. The state also uses AI in the Social Security administration, to summarise citizens' appeals. A Madrid service phones people over 75 who live alone to find those who feel lonely.",
     "refs": [
      22,
      23,
-     24
+     24,
+     25
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Spain already has a hot, dry climate, and heat waves are far more frequent: there were 24 in the decade 2010 to 2020, against 10 to 12 a decade between 1980 and 2000. The weather agency expects at least 41 days of extreme heat a year in 2050, against 21 in 1971 to 2000. Droughts are more common, and some forecasts say that a semi-arid climate will be the most common one in Spain by 2050, which would hurt water supplies and farming. In a survey, 80% of Spanish firms said that weather events affected their operations. On energy, renewables gave 64% of electricity in 2024, mainly wind and solar, and coal plants are to close by 2030. The 2021 climate law aims for climate neutrality by 2050.",
+    "refs": [
+     26,
+     27,
+     28
     ]
    }
   ]
@@ -289,9 +299,33 @@
    "date": "2026-12-19"
   },
   {
+   "title": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox",
+   "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.amp.html",
+   "date": "2026-12-21",
+   "publisher": "elDiario.es"
+  },
+  {
+   "title": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
+   "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+   "date": "2026-12-22",
+   "publisher": "elDiario.es"
+  },
+  {
    "title": "Spain",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392836065",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Encuesta de Población Activa (EPA). Tercer trimestre 2026",
+   "url": "https://ine.es/dyngs/Prensa/EPA3T26.htm",
+   "date": "2026-10-27",
+   "publisher": "Instituto Nacional de Estadística (INE)"
+  },
+  {
+   "title": "Consumer Price Index, November 2026",
+   "url": "https://www.ine.es/dyngs/Prensa/en/IPC1126.pdf",
+   "date": "2026-12-15",
+   "publisher": "Instituto Nacional de Estadística (INE)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -404,6 +438,12 @@
    "title": "Broad Front (Spain)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392220045",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Programa electoral de Frente Amplio para el 29N",
+   "url": "https://www.democrata.es/elecciones-generales-espana/programa-electoral-frente-amplio-29n/",
+   "date": "2026-11-16",
+   "publisher": "Demócrata"
   },
   {
    "title": "EH Bildu",

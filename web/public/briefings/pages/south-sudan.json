@@ -14,11 +14,13 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Salva Kiir has ruled since independence in 2011. Elections were due in 2015 and have been postponed six times. The latest postponement came on 14 November 2026, when the National Elections Commission moved the votes from 22 December 2026 to 11 February 2027. On 21 September Kiir signed a law that dissolved the transitional government before the vote. He also changed many senior posts in 2026, among them the interior minister in January, the Speaker in April, the army chief in May and the central bank governor in July. The post of first vice-president is vacant.",
+   "text": "Salva Kiir has ruled since independence in 2011. Elections were due in 2015 and have been postponed six times. The latest postponement came on 14 November 2026, when the National Elections Commission moved the votes from 22 December 2026 to 11 February 2027. It says that 4.6 million voters are registered, but UN investigators say that the conditions for peaceful and credible elections are missing. On 21 September Kiir signed a law that dissolved the transitional government before the vote. He also changed many senior posts in 2026, among them the army chief in May and the central bank governor in July. The post of first vice-president is vacant.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
@@ -30,13 +32,15 @@
   },
   {
    "title": "Economy",
-   "text": "South Sudan is one of the poorest countries in the world, and oil gives more than 90% of state revenue. The economy shrank by 7.4% in 2024 and 7.7% in 2025, after the pipeline through Sudan shut down and oil output fell. Prices rose very fast: the World Bank says that food inflation, which it uses as its measure, averaged 234% in the fiscal year 2025. The World Bank forecasts a rebound of 20.3% in 2026 from this low base, if oil output stays steady. In March the government announced rotating power cuts in Juba because of the international energy crisis. Most cities lack electricity and running water.",
+   "text": "South Sudan is one of the poorest countries in the world, and oil gives most of the state's revenue, almost 80% in the draft budget for 2026/27. The economy shrank by 7.4% in 2024 and 7.7% in 2025, after the pipeline through Sudan shut down and oil output fell. Prices rose very fast: the World Bank says that food inflation, which it uses as its measure, averaged 234% in the fiscal year 2025. The World Bank forecasts a rebound of 20.3% in 2026 from this low base, if oil output stays steady. In March the government announced rotating power cuts in Juba because of the international energy crisis. On 21 December UN agencies warned that famine is projected in three areas of Jonglei State by the end of March 2027, because of the fighting and a drought.",
    "refs": [
     1,
     2,
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -60,8 +64,8 @@
    "likelihood": "likely",
    "text": "The World Bank forecasts that output grows by 20.3% in 2026 after two years of contraction, then by only 2.4% in 2027. The rebound depends on oil flowing through Sudan, which is at war, so the result is uncertain.",
    "refs": [
-    4,
-    5
+    6,
+    7
    ]
   }
  ],
@@ -87,10 +91,10 @@
  "partiesNote": {
   "text": "Seats are those of the 550-member legislature set up under the 2018 peace deal. It was not elected: the last election was in 2010. Independents hold 30 seats and former detainees 10. Kiir's SPLM and the SPLM-IO of Riek Machar split in 2013 and fought a civil war. The SPLM-IO is both a party and an armed group. A new group, the Hope and Salvation Front/Army, began in January 2026.",
   "refs": [
-   10,
-   13,
-   20,
-   21
+   14,
+   17,
+   24,
+   25
   ]
  },
  "parties": [
@@ -105,9 +109,9 @@
     "Lead the government alone after the February 2027 elections, with other parties in opposition"
    ],
    "refs": [
-    20,
-    21,
-    22
+    24,
+    25,
+    26
    ]
   },
   {
@@ -121,7 +125,7 @@
     "Carrying out the reforms agreed in the peace process, which it says the government obstructs"
    ],
    "refs": [
-    10
+    14
    ]
   },
   {
@@ -135,8 +139,8 @@
     "Fight corruption in the state, according to its 2018 founding statement"
    ],
    "refs": [
-    20,
-    23
+    24,
+    27
    ]
   },
   {
@@ -147,7 +151,7 @@
    "seats": 4,
    "aims": [],
    "refs": [
-    24
+    28
    ]
   },
   {
@@ -160,7 +164,7 @@
     "Challenge the government of Salva Kiir"
    ],
    "refs": [
-    13
+    17
    ]
   }
  ],
@@ -168,13 +172,13 @@
   "text": "The civil war of 2013 to 2020 ended with a power-sharing deal, but in late December 2025 fighting began again in Jonglei State between the army and the SPLA-IO, the militia of the opposition party led by Riek Machar. The army launched Operation Enduring Peace in January 2026. Machar is in prison and on trial for treason. A new insurgent group, the Hope and Salvation Front/Army, began in January 2026. Communities also fight over cattle and grazing land, and in the disputed Abyei area. The Uppsala Conflict Data Program counts 607 deaths in 2025 and 126 in the first nine months of 2026, but single attacks killed more, among them at least 169 people in Abiemnom County in March.",
   "refs": [
    2,
-   7,
-   8,
-   9,
-   10,
    11,
    12,
-   13
+   13,
+   14,
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -190,9 +194,9 @@
     "now": "Launched an offensive in late December 2025 to take government strongholds in Jonglei, after the continued imprisonment and treason trial of its leader Riek Machar. The government says the country will not return to civil war. It retook the town of Akobo from government forces in April 2026.",
     "refs": [
      2,
-     8,
-     10,
-     14
+     12,
+     14,
+     18
     ]
    },
    {
@@ -207,8 +211,8 @@
     ],
     "now": "Fights beside the SPLA-IO against the army in Jonglei in 2026. It started around 1991 to defend Nuer cattle from neighbours and to fight in the Sudanese civil war.",
     "refs": [
-     8,
-     15
+     12,
+     19
     ]
    },
    {
@@ -223,7 +227,7 @@
     ],
     "now": "Founded on 26 January 2026 by Malang Kerubino to challenge the government of President Kiir. It holds no seats in the legislature.",
     "refs": [
-     13
+     17
     ]
    },
    {
@@ -236,7 +240,7 @@
     "aims": [],
     "now": "Fights Ngok Dinka militias over control of the border of Abyei since 2022, and since September 2023 again after a ceasefire of May 2023. A unit of the army, the 3rd Division, joined the Twic side in November 2023. Ngok Dinka have suffered several massacres.",
     "refs": [
-     9
+     13
     ]
    }
   ]
@@ -249,7 +253,7 @@
     "text": "South Sudan is young: the median age is 19, and a woman has 3.6 children on average. The UN expects the rate to fall to 2.6 in 2050 and 1.9 in 2100, and the population to grow from about 12 million to 18 million in 2050 and 24 million in 2100. The country has been hit by war for all but 10 years since 1956; more than 2 million people died and more than 4 million have been displaced or have fled abroad. Whether the population in 2050 lives at home depends on peace: the economy is mostly rural and based on subsistence, and war has already displaced millions.",
     "refs": [
      1,
-     16
+     20
     ]
    },
    {
@@ -257,9 +261,9 @@
     "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% worldwide. Most people work in subsistence farming and herding, and power and internet are weak, so AI has little direct effect on work now. The World Bank sees the gain for poorer countries in advice for farmers, medical diagnosis and teaching, but says AI can widen gaps where electricity, internet and skills are missing. For South Sudan, with salary arrears of 8 to 13 months and most cities without power, these basics come first.",
     "refs": [
      1,
-     6,
-     17,
-     18
+     8,
+     21,
+     22
     ]
    },
    {
@@ -267,23 +271,23 @@
     "text": "Oil is the base of the state: it gave more than 90% of state revenue, and the economy shrank when the pipeline through Sudan shut down in 2025. Production has since recovered to 157,000 barrels a day, protected by a security agreement for Sudan's export infrastructure. The World Bank says that the deficit is much larger than reported because of off-budget spending, that food inflation reached 234% in FY25 and that extreme poverty rose from 84% to 87% of people. A World Bank roadmap outlines how to restore budget discipline, but the outlook depends on peace, investment and a steady oil flow through Sudan, which is at war.",
     "refs": [
      1,
-     6
+     8
     ]
    },
    {
     "title": "Climate and energy",
     "text": "South Sudan is among the five countries most vulnerable to climate change. Temperatures rose by more than 0.4°C each decade over the past 30 years and are projected to rise by another 1 to 1.5°C by 2060. In the north-east, rain has fallen by 15 to 20%, while other regions get more frequent and severe floods. Droughts kill cattle, and the loss of cattle together with old rivalries raises the chance of cattle raids, revenge, displacement and new armed factions. This ties climate to security, in a country where cattle are the main measure of wealth.",
     "refs": [
-     12,
-     19
+     16,
+     23
     ]
    },
    {
     "title": "Power and security",
     "text": "The transition period of the 2018 peace agreement was extended to February 2027. The World Bank notes that the unification of armed forces and a permanent constitution are not yet done and that political events have slowed the process. The Jonglei fighting raises fears of a return to civil war, and of the country being drawn into the war in Sudan. Whether the vote planned for 2027 takes place and whether the provisions of the agreement are carried out will decide if the transition leads to a settled system.",
     "refs": [
-     6,
-     8
+     8,
+     12
     ]
    }
   ]
@@ -305,6 +309,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "South Sudan delays election to February 2027",
+   "url": "https://www.timeslive.co.za/news/africa/2026-11-16-south-sudan-delays-election-to-february-2027/",
+   "date": "2026-11-16",
+   "publisher": "Reuters (TimesLIVE)"
+  },
+  {
+   "title": "South Sudan elections offer hope of ending years of violence: officials",
+   "url": "https://www.thestar.com.my/news/world/2026/12/11/south-sudan-elections-offer-hope-of-ending-years-of-violence-officials",
+   "date": "2026-12-11",
+   "publisher": "Xinhua (The Star)"
+  },
+  {
    "title": "Economy of South Sudan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391626641",
    "date": "2026-12-15"
@@ -319,6 +335,18 @@
    "url": "https://www.worldbank.org/en/country/southsudan/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Finance minister tables SSP 11.34 trillion budget before parliament",
+   "url": "https://www.radiotamazuj.org/en/news/article/finance-minister-tables-11-34-trillion-pound-budget-before-parliament",
+   "date": "2026-09-08",
+   "publisher": "Radio Tamazuj"
+  },
+  {
+   "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+   "url": "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+   "date": "2026-12-21",
+   "publisher": "UNICEF, FAO and WFP"
   },
   {
    "title": "Ethnic violence in South Sudan",

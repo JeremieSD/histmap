@@ -1,0 +1,140 @@
+{
+ "id": "freedom-of-russia-legion",
+ "name": "Freedom of Russia Legion",
+ "short": "FRL",
+ "on": [
+  [
+   "russia",
+   "Freedom of Russia Legion"
+  ],
+  [
+   "ukraine",
+   "Freedom of Russia Legion"
+  ]
+ ],
+ "asOf": "2026-12-23",
+ "kind": "Russian anti-Putin unit in Ukraine",
+ "summary": "A unit of Russian citizens, among them former Russian soldiers, who fight for Ukraine and want to remove Vladimir Putin by force. It serves under Ukraine's military intelligence. It became known in 2023 for raids into Russia. In 2026 it fights at the front in Ukraine and claims sabotage inside Russia.",
+ "facts": [
+  [
+   "Founded",
+   "March 2022, in Ukraine"
+  ],
+  [
+   "Leader",
+   "Not public; Maximilian Andronnikov, known as Caesar, speaks for it"
+  ],
+  [
+   "Strength",
+   "Two battalions (February 2023, its own claim)"
+  ],
+  [
+   "Part of",
+   "Ukraine's military intelligence (HUR)"
+  ],
+  [
+   "Allies",
+   "Russian Volunteer Corps, in border raids"
+  ]
+ ],
+ "parts": [
+  {
+   "title": "How it began",
+   "text": "The Legion was formed in March 2022, in the first weeks of Russia's full invasion of Ukraine. Ukrainian media say that its core was a company of Russian soldiers who changed sides. Their commander said that they crossed over on 27 February 2022, with the help of Ukraine's security service. Other Russians joined, some of whom had moved to Ukraine before. On 5 April 2022 three masked men presented the unit to the press in Kyiv. They said that all its members were Russian citizens and that some were former prisoners of war. One of them said that Putin's government had tricked them into the war. In June 2022 a well-known recruit joined: Igor Volobuyev, a former vice-chairman of the Russian bank Gazprombank.",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": "What it wants",
+   "text": "The Legion says that it wants to push the Russian invasion back and then to remove Vladimir Putin's government. Its manifesto criticises corruption and the loss of civil freedoms, and calls on Russian soldiers to change sides. The Legion believes that only armed struggle can bring change. In March 2026 Maximilian Andronnikov, its best-known voice, spoke of an armed uprising inside Russia that must have the support of the people. Its political colour is disputed. Andronnikov was once a member of the Russian Imperial Movement, an ultranationalist group, but calls himself a conservative without far-right views and says that the Legion holds \"moderate centrist views\". A writer for Forbes called it \"far-right\". Its flag is white, blue and white, without the red of Russia's official flag.",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "title": "How it fights and gets money",
+   "text": "In December 2022 the Legion said that it mostly did artillery and propaganda work, under Ukrainian command. Raids into Russia made it known. On 22 May 2023 it entered the Belgorod region together with the Russian Volunteer Corps, another unit of Russians who fight for Ukraine. The two raided the region again in June 2023. In March 2024 they entered the Kursk and Belgorod regions and claimed control of two villages. The Legion said that it wanted to draw Russian troops away from the front and to encourage revolt. It also claims a secret network inside Russia. In September 2026 it said that this network had destroyed more than 10,000 tons of oil in railway tank cars, which could not be confirmed. Little is known in public about its money.",
+   "refs": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Friends and enemies",
+   "text": "The Legion serves under HUR, Ukraine's military intelligence. When it raided Russia, Ukraine's military denied taking part and said that these were Russian citizens acting against Putin. Russia blamed Ukrainian saboteurs. The Russian Volunteer Corps took part in the same raids, but the two are separate. The corps, which is often described as far-right, says that it has \"a different ideological base\". Ilya Ponomarev, a former Russian member of parliament, said that both signed an agreement of armed anti-Putin groups in August 2022; the corps denied that it signed. Russia lists the Legion as a terrorist organisation and punishes contact with it. Dozens of people have faced criminal cases, and in April 2026 a lawyer from Yekaterinburg was sentenced to 25 years in prison.",
+   "refs": [
+    1,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Where it stands now",
+   "text": "For a long time it was not clear how much of the Legion was real. Russian state media, and also independent Russian analysts, doubted that it was a true combat unit. Some prisoners who had joined it in public were later sent back to Russia in exchanges. Ukraine now speaks openly about it: in February 2026 HUR called it a special unit and told how it had destroyed a Russian ammunition depot. In October 2026 the Legion said that it had begun to shoot down Russian attack drones. Its size today is not public; in February 2023 it spoke of two battalions. It has not named its leaders. Andronnikov has called himself deputy commander, but a Ukrainian military news site called him commander in October 2026.",
+   "refs": [
+    1,
+    6,
+    8
+   ]
+  }
+ ],
+ "links": [
+  {
+   "group": "russian-volunteer-corps",
+   "how": "Partner in raids into Russia, but with other political views"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Freedom of Russia Legion",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392714225",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Легіон «Свобода Росії», який воює за Україну, пояснив, кого беруть у підрозділ, а кому відмовляють",
+   "url": "https://glavcom.ua/country/society/lehion-svoboda-rosiji-jakij-vojuje-za-ukrajinu-pojasniv-koho-berut-u-pidrozdil-a-komu-vidmovljajut-1121788.html",
+   "date": "2026-05-26",
+   "publisher": "Главком"
+  },
+  {
+   "title": "Freedom of Russia Legion Deputy Commander: \"Ten Thousand Armed Russians Are Enough to Overthrow Putin\"",
+   "url": "https://balticsentinel.eu/8433977/freedom-of-russia-legion-deputy-commander-ten-thousand-armed-russians-are-enough-to-overthrow-putin",
+   "date": "2026-03-15",
+   "publisher": "The Baltic Sentinel"
+  },
+  {
+   "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391551042",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Freedom of Russia Legion Claims Over 10,000 Tons of Russian Oil Destroyed in “Barrel” Operation",
+   "url": "https://www.defensemagazine.com/article/freedom-of-russia-legion-claims-over-10000-tons-of-russian-oil-destroyed-in-barrel-operation",
+   "date": "2026-09-25",
+   "publisher": "Defense Magazine"
+  },
+  {
+   "title": "Fighters of the Freedom of Russia Legion Started Shooting Down Shaheds with Interceptor Drones",
+   "url": "https://militarnyi.com/en/news/freedom-of-russia-legion-shooting-down-shaheds-interceptor-drones/",
+   "date": "2026-10-27",
+   "publisher": "Militarnyi"
+  },
+  {
+   "title": "Murmansk resident arrested on charges of involvement with the Freedom of Russia Legion",
+   "url": "https://www.arctictoday.com/murmansk-resident-arrested-on-charges-of-involvement-with-the-freedom-of-russia-legion/",
+   "date": "2026-07-06",
+   "publisher": "ArcticToday (The Independent Barents Observer)"
+  },
+  {
+   "title": "Freedom of Russia Legion reveals operation details in Kharkiv Region",
+   "url": "https://www.ukrinform.net/rubric-ato/4086600-freedom-of-russia-legion-reveals-operation-details-in-kharkiv-region.html",
+   "date": "2026-02-01",
+   "publisher": "Ukrinform"
+  }
+ ]
+}
