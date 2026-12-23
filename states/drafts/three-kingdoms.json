@@ -1,0 +1,116 @@
+{
+  "asOf": "2026-12-23",
+  "when": "220–280",
+  "summary": "Three states, Wei, Shu and Wu, that divided China after the fall of the Han dynasty. They lasted only sixty years, in a time of war, plague and famine. But their heroes are still known from novels, operas, films and video games.",
+  "facts": [
+    [
+      "Main cities",
+      "Luoyang (Wei), Chengdu (Shu), Jianye (Wu)"
+    ],
+    [
+      "Government",
+      "Three monarchies, each with its own emperor"
+    ]
+  ],
+  "parts": {
+    "began": "From 184 warlords fought each other while the Han dynasty lost control. In 220 Cao Pi, the son of the warlord Cao Cao, founded the state of Wei in the north. Liu Bei answered in 221: he called himself Emperor of Han, and his state is known as Shu. In 222 Sun Quan declared Wu, on the lower Yangtze, independent.",
+    "height": "For some forty years the three states kept a balance. Zhuge Liang, the chancellor of Shu, attacked Wei several times until he died in 234. He is also said to have invented the \"wooden ox\", perhaps an early wheelbarrow. In Wei the engineer Ma Jun built chain pumps for gardens and a chariot with gears that always showed the south.",
+    "ended": "Wei conquered Shu in 263. But in Wei the Sima family had the real power, and in 266 Sima Yan took the throne and founded the Jin dynasty. He conquered Wu in 280. The census of that year counted 16 million people, against 56 million in the Han era. The count was perhaps not accurate, but there had been plagues, famines and civil war.",
+    "left": "A historian of the same century, Chen Shou, wrote the Records of the Three Kingdoms. The novel Romance of the Three Kingdoms, written in the time of the Ming dynasty, made its heroes known across East Asia."
+  },
+  "before": [
+    "Han dynasty"
+  ],
+  "after": [
+    "Jin dynasty (266–420)"
+  ],
+  "map": 247,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Three Kingdoms of Cao Wei, Shu Han, and Eastern Wu dominated China from 220 to 280 AD following the end of the Han dynasty."
+      },
+      {
+        "ref": 1,
+        "quote": "due to multiple plagues, widespread famines, and civil war"
+      },
+      {
+        "ref": 1,
+        "quote": "It has been retold and dramatised in folklore, opera, and novels, as well as film, television, and video games."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "from 184 to 220 AD, was marked by chaotic infighting among warlords across China as Han authority collapsed"
+      },
+      {
+        "ref": 1,
+        "quote": "the periodisation begins with the establishment of Cao Wei in 220 AD"
+      },
+      {
+        "ref": 1,
+        "quote": "At the beginning of 220, Cao Cao died and was succeeded by his son Cao Pi. […] On 15 May 221, Liu Bei responded by proclaiming himself as the Emperor of Han."
+      },
+      {
+        "ref": 1,
+        "quote": "46 years of Cao dominion in the north"
+      },
+      {
+        "ref": 1,
+        "quote": "Afterwards in 222, Sun Quan renounced his suzerainty to Wei and declared the independence of Wu."
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "The period from 220 to 263 AD was marked by a comparatively stable arrangement between Cao Wei, Shu Han, and Eastern Wu."
+      },
+      {
+        "ref": 1,
+        "quote": "Due to the death of Zhuge Liang in 234, the Shu army was forced once again to withdraw"
+      },
+      {
+        "ref": 1,
+        "quote": "Shu chancellor Zhuge Liang invented the wooden ox, suggested to be an early form of the wheelbarrow"
+      },
+      {
+        "ref": 1,
+        "quote": "square-pallet chain pumps for irrigation of gardens in Luoyang, and the ingenious design of the south-pointing chariot, a non-magnetic directional compass operated by differential gears"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the conquest of Shu by Wei in 263 AD, followed by the usurpation of Cao Wei by Jin in 266 AD and ultimately the conquest of Wu by Jin in 280 AD"
+      },
+      {
+        "ref": 1,
+        "quote": "Sima Yan seized the throne in 266 after forcing Cao Huan's abdication, effectively overthrowing the Wei dynasty and establishing the successor Jin dynasty."
+      },
+      {
+        "ref": 1,
+        "quote": "16,163,863 individuals, significantly fewer than the 10,677,960 households and 56,486,856 individuals reported during the Han era. While the census may not have been particularly accurate"
+      },
+      {
+        "ref": 1,
+        "quote": "one of the most dangerous periods in Chinese history due to multiple plagues, widespread famines, and civil war"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The standard history of the period is the Records of the Three Kingdoms, compiled by the Western Jin historian Chen Shou in the third century AD."
+      },
+      {
+        "ref": 1,
+        "quote": "Romance of the Three Kingdoms, a historical novel written during the Ming dynasty by Luo Guanzhong"
+      },
+      {
+        "ref": 1,
+        "quote": "play a significant role in East Asian popular culture"
+      }
+    ]
+  }
+}

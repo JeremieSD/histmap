@@ -1,0 +1,57 @@
+{
+  "asOf": "2026-12-23",
+  "when": "331 BCE–17 CE",
+  "summary": "A kingdom in the middle of what is now Turkey, where a piece of old Persia lived on for three centuries after Alexander the Great. Its kings had Persian names and Greek schooling, and Persian fire temples stood in the country.",
+  "facts": [
+    ["Capital", "Mazaca (today Kayseri)"],
+    ["Languages", "Greek (official), Old Persian (of the royal family), Cappadocian, Aramaic"],
+    ["Religion", "Greek, Anatolian and Persian gods, Zoroastrianism, Judaism"],
+    ["Government", "Monarchy"],
+    ["Founder", "Ariarathes I"]
+  ],
+  "parts": {
+    "began": "Cappadocia was a province of the Persian Empire. Its last governor, Ariarathes, was related to the Persian royal house. When Alexander the Great brought that empire down, the Persian nobles in this part of Anatolia did not accept him, and Ariarathes made himself king. His reign is counted from 331 BCE.",
+    "height": "For a time the kings had to obey the Seleucids; under Ariarathes III (255–220 BCE) the kingdom became fully independent. Nobles and priests held great estates with forts, and the priests stood next to the king in power. The kings slowly took up Greek ways: Greek coins, Greek titles, and new cities with their own names.",
+    "ended": "Mithridates VI of Pontus put an end to the old royal family around 96 BCE and tried to take the country. Rome helped the Cappadocians to choose another king, and from then on it decided more and more. When the last king, Archelaus, died in Rome in 17 CE, the emperor Tiberius made the kingdom a province.",
+    "left": "The region kept its name as a Roman province. Its capital is the Turkish city of Kayseri today. Jewish communities, known there from the 2nd century BCE, remained important under Rome, and rabbis adapted some of their law to the country."
+  },
+  "before": ["Achaemenid Empire", "Seleucid Empire"],
+  "after": ["Roman Empire"],
+  "map": -109,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was a Hellenistic-era Iranian kingdom centered in the historical region of Cappadocia in Asia Minor (present-day central Turkey)" },
+      { "ref": 1, "quote": "he considered Cappadocia \"almost a living part of Persia\"" },
+      { "ref": 1, "quote": "would receive a Greek education" },
+      { "ref": 1, "quote": "until Archelaus, all the kingdom's rulers bore Iranian names" },
+      { "ref": 1, "quote": "possessed many \"holy places of the Persian Gods\", as well as fire temples" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "It developed from the former Achaemenid satrapy of Cappadocia, and it was founded by its last satrap, Ariarathes" },
+      { "ref": 1, "quote": "By blood, he was related to the ruling Achaemenid house" },
+      { "ref": 1, "quote": "the Iranian aristocracy to the east of the Halys River, in Cappadocia and Pontus, declared independence, \"in defiance of the Macedonians\"" },
+      { "ref": 1, "quote": "Ariarathes I managed to assume power in Cappadocia, becoming the first king" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "After a period of Seleucid overlordship, the Cappadocian Kingdom gained its independence during the reign of Ariarathes III ( 255-220 BC)" },
+      { "ref": 1, "quote": "Control over the lands of the kingdom was maintained through royal estates and fortifications protected and maintained by nobility" },
+      { "ref": 1, "quote": "they were the highest in power after the king himself" },
+      { "ref": 1, "quote": "they shifted to using Greek-style coins and inscriptions" },
+      { "ref": 1, "quote": "the Cappadocian kings named newly founded cities after themselves" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "The Ariarathid dynasty was abolished by the early course of the 1st century BC by the ruler of the Kingdom of Pontus, the infamous Mithridates VI (Eupator), this in an attempt to fully subdue the Cappadocian Kingdom" },
+      { "ref": 1, "quote": "the House of Ariarathes (331–96 BC)" },
+      { "ref": 1, "quote": "the Romans supported the Cappadocians to choose a new king" },
+      { "ref": 1, "quote": "the Romans started to interfere more directly in Cappadocian affairs" },
+      { "ref": 1, "quote": "Tiberius summoned him to Rome, he died there of natural causes" },
+      { "ref": 1, "quote": "In 17 AD, following the death of Archelaus, during the reign of Roman emperor Tiberius (14–37 AD), the kingdom was incorporated as a Roman province" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "capital: Mazaca; (modern-day Kayseri, Turkey)" },
+      { "ref": 1, "quote": "The first known Jewish settlement within Cappadocia dates back to the 2nd Century BC" },
+      { "ref": 1, "quote": "were considered a notable center of the Jewish Diaspora" },
+      { "ref": 1, "quote": "the Rabbis of the era made special adjustments to Jewish law for Cappadocia" }
+    ]
+  }
+}

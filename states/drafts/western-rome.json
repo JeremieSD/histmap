@@ -1,0 +1,140 @@
+{
+  "asOf": "2026-12-23",
+  "when": "395–476",
+  "summary": "The western half of the Roman Empire after its last division in 395, with its own emperor and court in Italy. It lost one province after another to Germanic peoples, and its collapse in 476 is sometimes taken as the start of the Middle Ages.",
+  "facts": [
+    [
+      "Capital",
+      "Milan (Mediolanum), Ravenna, at times Rome"
+    ],
+    [
+      "Languages",
+      "Latin"
+    ],
+    [
+      "Religion",
+      "Christianity"
+    ],
+    [
+      "Government",
+      "Rule by an emperor"
+    ]
+  ],
+  "parts": {
+    "began": "Since the emperor Diocletian it was thought that one man could not govern the whole Roman Empire. When Theodosius I died in 395, his two young sons shared it: Arcadius in Constantinople, Honorius in the West. To the Romans it was still one empire with two courts; the name \"Western Roman Empire\" is modern.",
+    "height": "In 395 the West covered about 2 million square kilometres, with Britain, Gaul, Spain, Italy and rich provinces in Africa. It did not keep them long. In 407 a rebel took the troops out of Britain, and in 439 the Vandals captured Carthage. Many Germanic peoples received land in return for service in war.",
+    "ended": "Attila and his Huns invaded Italy in 452. Majorian, the last emperor who tried to win back the West with his own army, was deposed by the general Ricimer in 461. In 476 Odoacer, the leader of the Germanic troops in Italy, deposed Romulus Augustulus and ruled as king. In 480 the eastern emperor abolished the western court.",
+    "left": "The Germanic kings who took its provinces kept most Roman laws and traditions. The Catholic Church is a very visible heir. The title of Roman emperor came back in 800 with Charlemagne, and the Holy Roman Empire used it until 1806."
+  },
+  "before": [
+    "Roman Empire"
+  ],
+  "after": [
+    "Kingdom of Odoacer",
+    "Visigothic Kingdom",
+    "Vandal Kingdom",
+    "Frankish Empire",
+    "Kingdom of the Burgundians"
+  ],
+  "map": 397,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "sometimes used to mark the transition from Antiquity to the Middle Ages"
+      },
+      {
+        "ref": 1,
+        "quote": "Particularly from AD 395 to 476, there were separate, coequal courts"
+      },
+      {
+        "ref": 1,
+        "quote": "many of them representing former Western Roman allies that had been granted lands"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "the view that it was impossible for a single emperor to govern the entire Empire was institutionalized by emperor Diocletian"
+      },
+      {
+        "ref": 1,
+        "quote": "On the death of Theodosius in 395, the empire was divided between his two infant sons, with Honorius as his successor in the West governing briefly from Mediolanum then from Ravenna, and Arcadius as his successor in the East governing from Constantinople."
+      },
+      {
+        "ref": 1,
+        "quote": "were coined in modern times"
+      },
+      {
+        "ref": 1,
+        "quote": "viewed it as a single polity governed by two imperial courts"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year1: 395"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_area1: 2000000"
+      },
+      {
+        "ref": 1,
+        "quote": "The usurper Constantine III had stripped Roman Britain of its defenses when he crossed over to Gaul in 407"
+      },
+      {
+        "ref": 1,
+        "quote": "conquering the wealthy African provinces, culminating in the fall of Carthage on 19October 439"
+      },
+      {
+        "ref": 1,
+        "quote": "many of them representing former Western Roman allies that had been granted lands in return for military assistance"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Attila regrouped and invaded Italy in 452."
+      },
+      {
+        "ref": 1,
+        "quote": "Majorian was the last Western emperor to attempt to recover the Western Empire with his own military forces."
+      },
+      {
+        "ref": 1,
+        "quote": "Ricimer deposed and arrested him in 461"
+      },
+      {
+        "ref": 1,
+        "quote": "On 4 September 476, Odoacer, leader of the Germanic foederati in Italy, captured Ravenna, killed Orestes and deposed Romulus."
+      },
+      {
+        "ref": 1,
+        "quote": "Odoacer forced Romulus Augustulus to abdicate and became the first King of Italy."
+      },
+      {
+        "ref": 1,
+        "quote": "In 480, Western emperor Julius Nepos was assassinated and Eastern emperor Zeno dissolved the Western court"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the new Germanic rulers who conquered its constituent provinces maintained most Roman laws and traditions"
+      },
+      {
+        "ref": 1,
+        "quote": "A very visible legacy of the Western Roman Empire is the Catholic Church."
+      },
+      {
+        "ref": 1,
+        "quote": "The papal coronation of the Frankish king Charlemagne as Roman Emperor in 800 marked a new imperial line that would evolve into the Holy Roman Empire."
+      },
+      {
+        "ref": 1,
+        "quote": "until the dissolution of the Holy Roman Empire in 1806"
+      }
+    ]
+  }
+}

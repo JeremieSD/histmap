@@ -1,0 +1,128 @@
+{
+  "asOf": "2026-12-23",
+  "when": "824–1841",
+  "summary": "A small kingdom on both sides of the western Pyrenees, around the Basque city of Pamplona. It lay between stronger neighbours, and in the end Spain and France divided it. Its Spanish part kept its own parliament until the 19th century.",
+  "facts": [
+    [
+      "Capital",
+      "Pamplona"
+    ],
+    [
+      "Languages",
+      "Basque, Navarro-Aragonese, Gascon, Castilian, French, Latin"
+    ],
+    [
+      "Religion",
+      "Catholicism; Jewish and Muslim minorities until 1515"
+    ],
+    [
+      "Government",
+      "Monarchy with a parliament, the Cortes"
+    ],
+    [
+      "Founder",
+      "Íñigo Arista, by tradition"
+    ]
+  ],
+  "parts": {
+    "began": "Around 800 Pamplona, a town in a mostly Basque-speaking area, lay between two great powers: the Franks and the Muslim rulers of Córdoba. In 778 Basque fighters had attacked a Frankish army at the pass of Roncevaux. Tradition says that Íñigo Arista was chosen as ruler in 824, against the Franks and at first under Córdoba. This became the Kingdom of Pamplona, later called Navarre.",
+    "height": "The kingdom was largest under Sancho III, who died in 1035. At its greatest it covered about what are now Navarre, the Basque Country, La Rioja and a small part of France. Later its parliament was unusual in Spain. Clergy, nobles and free towns sat in it, and every decision needed a majority in each of the three groups.",
+    "ended": "Ferdinand II of Aragon conquered the land south of the Pyrenees in 1512. It was joined to Castile but remained a kingdom with its own courts. The small north kept its own kings. In 1589 one of them inherited the French throne as Henry IV, and in 1620 the north became part of France. In 1841 the south became a Spanish province.",
+    "left": "In 1841 Navarre received its own rights in tax and administration in exchange for its self-rule. The kings of France called themselves “King of France and Navarre” until 1830. The old Cortes was the forerunner of the Parliament of Navarre."
+  },
+  "before": [
+    "Emirate of Córdoba",
+    "Frankish Empire",
+    "Duchy of Gascony"
+  ],
+  "after": [
+    "Crown of Castile",
+    "Kingdom of France",
+    "Spain"
+  ],
+  "map": 1018,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "occupied lands on both sides of the western Pyrenees"
+      },
+      {
+        "ref": 1,
+        "quote": "The institutions of Navarre which maintained their autonomy until the 19th century included the Cortes"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "the conflict in the buffer region between the Carolingian Empire and the Umayyad Emirate of Córdoba"
+      },
+      {
+        "ref": 1,
+        "quote": "was located in a predominantly Basque-speaking area"
+      },
+      {
+        "ref": 1,
+        "quote": "on 15 August 778, the rearguard of the Frankish army, led by Roland was attacked by the Basque tribes in a confrontation that came to be known as the Battle of Roncevaux Pass"
+      },
+      {
+        "ref": 1,
+        "quote": "In an event traditionally dated to 824, Íñigo Arista was elected or declared ruler of the area around Pamplona in opposition to Frankish expansion into the region, originally as vassal to the Córdoba emirate"
+      },
+      {
+        "ref": 1,
+        "quote": "originally the Kingdom of Pamplona"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "By the time of the death of Sancho III in 1035, the kingdom had reached its greatest historical extent"
+      },
+      {
+        "ref": 1,
+        "quote": "covered, at its greatest extent, approximately the modern-day Spanish autonomous communities of Navarre, Basque Country and La Rioja and the French territory of Lower Navarre"
+      },
+      {
+        "ref": 1,
+        "quote": "The Cortes henceforth consisted of the churchmen, the nobles and the representatives of twenty-seven (later thirty-eight) \"good towns\""
+      },
+      {
+        "ref": 1,
+        "quote": "better secured in Navarre than in other parliaments of Spain by the constitutional rule which required the consent of a majority of each order to every act of the Cortes"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the eventual conquest of the southern part of the kingdom by Ferdinand II of Aragon in 1512"
+      },
+      {
+        "ref": 1,
+        "quote": "It was annexed by the Courts of Castile to the Crown of Castile in 1515 as a separate kingdom with its own Courts and judiciary until 1841"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1589 when King Henry III of Navarre inherited the French throne as Henry IV of France, and in 1620 it was merged into the Kingdom of France"
+      },
+      {
+        "ref": 1,
+        "quote": "Navarre was not a kingdom any more, but another Spanish province"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "In exchange for giving up self-government, the Navarrese were compensated with the Compromise Act (Ley Paccionada) in 1841, a set of tax, administrative and other prerogatives"
+      },
+      {
+        "ref": 1,
+        "quote": "The monarchs of this unified state took the title \"King of France and Navarre\" until its fall in the French Revolution, and again during the Bourbon Restoration from 1814 until 1830"
+      },
+      {
+        "ref": 1,
+        "quote": "the Cortes (The Three States, precursor to the Parliament of Navarre)"
+      }
+    ]
+  }
+}

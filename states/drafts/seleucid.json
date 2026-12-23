@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-23",
+  "when": "312–63 BCE",
+  "summary": "A Greek kingdom that grew out of the Asian part of Alexander's empire. From Babylon and later from Antioch in Syria its kings tried to hold everything between Anatolia and Central Asia, and lost it piece by piece.",
+  "facts": [
+    ["Capital", "Babylon, Seleucia on the Tigris, Antioch"],
+    ["Languages", "Greek (official), Aramaic, Akkadian"],
+    ["Religion", "Greek, Babylonian and Zoroastrian religion, Judaism"],
+    ["Government", "Monarchy"],
+    ["Founder", "Seleucus I Nicator"]
+  ],
+  "parts": {
+    "began": "Seleucus had been one of Alexander's officers. In the wars after Alexander's death he received Babylonia, was driven out, and fought his way back from 312 BCE. He then took Iran and the lands beyond. In the far east he gave land near the Indus to the Indian king Chandragupta and got 500 war elephants.",
+    "height": "The empire was largest in 281 BCE, when Seleucus had also won western Anatolia. Settlers from Greece formed the upper class in the cities, while local customs were mostly left alone. The east began to break away about 245 BCE. Antiochus III (from 223 BCE) won much back and took lands in the south-west from Egypt.",
+    "ended": "Rome defeated Antiochus III in 190 BCE and made him leave most of Anatolia and pay a huge sum. The Jews freed themselves, and the Parthians took Iran and Babylonia. Rival princes fought over what was left, by 100 BCE little more than Antioch and some towns. In 63 BCE the Roman general Pompey ended the kingdom.",
+    "left": "Antioch, which Seleucus named after his father, went on as a city of Roman Syria. Parthia, a province that had broken away, became the next great power of Iran. The revolt of the Maccabees against Antiochus IV led to a Jewish state."
+  },
+  "before": ["Empire of Alexander the Great"],
+  "after": ["Parthian Empire", "Roman Republic", "Greco-Bactrian Kingdom", "Hasmonean and Herodian Judea", "Maurya Empire"],
+  "map": -199,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was a Greek state in West Asia during the Hellenistic period" },
+      { "ref": 1, "quote": "consisting of nearly all of the Asian portions of the Empire" },
+      { "ref": 1, "quote": "capital: Babylon (312–305 BC); Seleucia (305–240 BC); Antioch (240–63 BC)" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "Seleucus, who had been \"Commander-in-Chief of the Companion cavalry\" … received Babylonia. Antigonus eventually forced Seleucus out of Babylon around 315 BC" },
+      { "ref": 1, "quote": "At the battle of Gaza in 312 BC, Ptolemy I Soter and Seleucus defeated Demetrius" },
+      { "ref": 1, "quote": "Seleucus I began expanding his dominions to include the Near Eastern territories that include modern Iraq, Iran, Afghanistan, Syria and Lebanon" },
+      { "ref": 1, "quote": "led to a political alliance and the cession of territories conquered by Alexander along the Indus River" },
+      { "ref": 1, "quote": "In a return gesture, Chandragupta sent 500 war elephants" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Seleucus's empire reached its greatest extent following his defeat of his erstwhile ally, Lysimachus, at Corupedion in 281 BC, after which Seleucus expanded his control to encompass western Anatolia" },
+      { "ref": 1, "quote": "the wide variety of local traditions had been generally tolerated, while an urban Greek elite had formed the dominant political class and was reinforced by steady migration from Greece" },
+      { "ref": 1, "quote": "asserted independence in around 245 BC" },
+      { "ref": 1, "quote": "A revival would begin when Seleucus II's younger son, Antiochus III the Great, took the throne in 223 BC" },
+      { "ref": 1, "quote": "The Battle of Panium (200 BC) definitively transferred these holdings from the Ptolemies to the Seleucids" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Magnesia (190 BC), Antiochus's forces suffered resounding defeats, and he was compelled to make peace and sign the Treaty of Apamea (188 BC), the main clause of which saw the Seleucids agree to pay a large indemnity, to retreat from Anatolia" },
+      { "ref": 1, "quote": "By 143 BC, the Jews in the form of the Maccabees had fully established their independence" },
+      { "ref": 1, "quote": "Mithridates I of Parthia conquered much of the remaining eastern lands of the Seleucid Empire in the mid-second century BC" },
+      { "ref": 1, "quote": "By 100 BC, the once-formidable Seleucid Empire encompassed little more than Antioch and some Syrian cities" },
+      { "ref": 1, "quote": "ultimate overthrow by the Roman general Pompey in 63 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "he founded a new capital at Antioch on the Orontes, a city he named after his father" },
+      { "ref": 1, "quote": "s3: Roman SyriaProvince of Syria" },
+      { "ref": 1, "quote": "to form the Arsacid dynasty, from which the Parthian Empire originated" },
+      { "ref": 1, "quote": "provoked a full scale armed rebellion in Judea—the Maccabean Revolt" }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "asOf": "2026-12-23",
+  "when": "481–843",
+  "summary": "The largest kingdom in western Europe after the fall of Rome, made by the Franks, a Germanic people from the Rhine and the Meuse. Under Charlemagne it became an empire. France and Germany both grew out of its parts.",
+  "facts": [
+    [
+      "Capital",
+      "Paris (from 508); Aachen was the main residence of Charlemagne"
+    ],
+    [
+      "Religion",
+      "Catholic Christianity"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Clovis I"
+    ]
+  ],
+  "parts": {
+    "began": "Clovis, a king of one group of Franks from 481, had the other Frankish kings killed, some of them his relatives, and united their lands. In 486 he took Soissons and Paris in northern Gaul, and in 507 he drove the Visigoths out of most of the south. He made Paris his capital and became a Catholic, like most people in Gaul.",
+    "height": "Frankish kings divided the land among their sons, who often fought each other. In 751 a new family, the Carolingians, took the throne. The realm was largest under Charlemagne, king from 768 to 814. He fought the Saxons for some thirty years and took the kingdom of the Lombards in Italy. In 800 the pope crowned him emperor in Rome.",
+    "ended": "Charlemagne's son Louis died in 840, and Louis's three sons went to war over the empire. In 843, in the Treaty of Verdun, they divided it into a western, a middle and an eastern kingdom. In 884 one ruler, Charles the Fat, brought the parts together for the last time. The nobles deposed him in 887.",
+    "left": "The western kingdom became France. The eastern one became Germany, the core of the Holy Roman Empire. French and German nationalists later both claimed Charlemagne for themselves; today many people see him and his realm as symbols of a common Europe."
+  },
+  "before": [
+    "Western Roman Empire",
+    "Kingdom of Soissons"
+  ],
+  "after": [
+    "West Francia",
+    "East Francia",
+    "Middle Francia"
+  ],
+  "map": 814,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "was the largest post-Roman kingdom in Western Europe. It was established by the Franks, one of the Germanic peoples."
+      },
+      {
+        "ref": 1,
+        "quote": "the core Frankish lands inside the Western Roman Empire were located close to the Rhine and Meuse rivers in the north"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Clovis I unified the Frankish kingdoms in 481 by executing the other Salian or Ripuarian Frankish kings, his relatives"
+      },
+      {
+        "ref": 1,
+        "quote": "In 486, he seized the cities of Senlis, Beauvais, Soissons, and Paris."
+      },
+      {
+        "ref": 1,
+        "quote": "Clovis defeated the Visigoths at the Battle of Vouillé in 507 and conquered all their territory north of the Pyrenees save Septimania"
+      },
+      {
+        "ref": 1,
+        "quote": "In 508 Clovis made Paris his capital, and on Christmas Day 508 he converted to Catholicism"
+      },
+      {
+        "ref": 1,
+        "quote": "hardly enjoyed the trust of predominantly Catholic populations"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "following the Frankish custom of equitable partition of the kingdom among the sovereign's sons"
+      },
+      {
+        "ref": 1,
+        "quote": "Whilst these kingdoms coordinated, they also regularly came into conflict with one another."
+      },
+      {
+        "ref": 2,
+        "quote": "It was ruled by the Carolingian dynasty, which had ruled as kings of the Franks since 751 and as kings of the Lombards in Italy from 774."
+      },
+      {
+        "ref": 1,
+        "quote": "secured the greatest expansion of the Frankish state by the early 9th century"
+      },
+      {
+        "ref": 1,
+        "quote": "[Charlemagne (768–814)]"
+      },
+      {
+        "ref": 1,
+        "quote": "From 772 to 804, Charles fought the Saxons to incorporate their realm into the Frankish kingdom."
+      },
+      {
+        "ref": 1,
+        "quote": "On Christmas Day 800, Pope Leo III crowned Charles as \"Emperor of the Romans\" in Rome"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "When Louis died in 840, the Carolingians adhered to the custom of partible inheritance, and after a brief civil war between the Louis' three sons, they made an agreement in 843, the Treaty of Verdun, which divided the empire into three parts."
+      },
+      {
+        "ref": 2,
+        "quote": "In 884 Charles the Fat reunited all the Carolingian kingdoms for the last time, but he was deposed by the Frankish nobility in 887"
+      },
+      {
+        "ref": 1,
+        "quote": "s1: Middle Francia"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "West Francia came under control of the Capetian dynasty, becoming the Kingdom of France, while East Francia and Lotharingia came under the control of the Saxon Ottonian dynasty, becoming the Kingdom of Germany (which would conquer Burgundy and Italy to then form the medieval Holy Roman Empire). Competing French and German nationalisms in later centuries would claim succession from Charlemagne and the original kingdom, but nowadays both have become seen by many as pan-European symbols."
+      }
+    ]
+  }
+}

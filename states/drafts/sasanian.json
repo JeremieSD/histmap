@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-23",
+  "when": "224–651",
+  "summary": "The last Iranian empire before Islam, and for four centuries the great rival of Rome and of the Byzantine Empire. Its state religion was Zoroastrianism, the main religion of Iran before Islam. Its art and court ceremony had an influence as far as Europe and China.",
+  "facts": [
+    ["Capital", "Istakhr, Ctesiphon"],
+    ["Languages", "Middle Persian, Aramaic"],
+    ["Religion", "Zoroastrianism (official); also Christianity, Manichaeism, Judaism, Buddhism"],
+    ["Government", "Monarchy under a \"King of Kings\", with a strong central administration"],
+    ["Founder", "Ardashir I"]
+  ],
+  "parts": {
+    "began": "Ardashir was the ruler of a small part of southern Iran under the Parthians, who were weak from wars at home and abroad. In 224 he defeated the last Parthian king, Artabanus IV. He and his son Shapur I meant to restore the old Persian Empire, and soon attacked the Romans.",
+    "height": "In the 6th century the empire covered about 3.5 million square kilometres: Iran, Iraq, the Caucasus and parts of Arabia and Central Asia. King Khosrow I took 440,000 pieces of gold from the Byzantine emperor for peace, then broke the peace and plundered Antioch. Between the 3rd and the 6th century, Jewish scholars in the empire composed the Babylonian Talmud.",
+    "ended": "From 602 Khosrow II conquered large Byzantine provinces, but the war used up his army and money. The Byzantines struck back, and in 628 his own son had him killed. Muslim Arab armies then took Ctesiphon in 637 and won the land within a few years; many cities resisted. The reign of the last king ended in 651.",
+    "left": "Islam slowly replaced Zoroastrianism, but Persian art, music and learning passed into the Muslim world. By tradition, a group of Zoroastrians fled to Gujarat in India; more than 70,000 live in India today. Zoroastrians still count the years from the accession of the last king."
+  },
+  "before": ["Parthian Empire", "Kushan Empire", "Kingdom of Armenia"],
+  "after": ["Rashidun Caliphate", "Umayyad Caliphate"],
+  "map": 546,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "The Sasanian Empire was the last native Iranian government before the Arab invasion" },
+      { "ref": 1, "quote": "the revitalization of Zoroastrianism as a legitimizing and unifying ideal" },
+      { "ref": 1, "quote": "influencing regions as distant as Western Europe, East Africa, China and India" },
+      { "ref": 1, "quote": "had an influence on the ceremonial traditions of the courts of medieval and modern Europe" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "Founded by Ardashir I, whose rise coincided with the decline of Arsacid influence in the face of both internal and external strife" },
+      { "ref": 1, "quote": "highly determined to restore the legacy of the Achaemenid Empire" },
+      { "ref": 1, "quote": "after defeating Artabanus IV of Parthia at the Battle of Hormozdgan in 224, it began competing far more zealously with the neighboring Roman Empire" },
+      { "ref": 1, "quote": "Ardashir I's son Shapur I continued the expansion of the empire" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "stat_year1: 550 stat_area1: 3500000" },
+      { "ref": 1, "quote": "controlled all of modern-day Iran and Iraq and parts of the Arabian Peninsula, in particular Eastern Arabia and South Arabia, the Caucasus, the Levant, parts of Central Asia" },
+      { "ref": 1, "quote": "paid Khosrow I 440,000 pieces of gold as a part of the \"eternal peace\" treaty of 532. In 540, Khosrow broke the treaty and invaded Syria, sacking Antioch" },
+      { "ref": 1, "quote": "The Babylonian Talmud was composed between the third and sixth centuries in Sasanian Persia and major Jewish academies of learning were established in Sura and Pumbedita" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "the campaign of Khosrow II had actually exhausted the Persian army and treasuries" },
+      { "ref": 1, "quote": "In early 628, he was overthrown and murdered by his son Kavadh II" },
+      { "ref": 1, "quote": "In 637, a Muslim army … and then advanced on Ctesiphon, which fell after a prolonged siege" },
+      { "ref": 1, "quote": "was completed in a period of just five years, and most of its territory was absorbed into the Islamic caliphate; however, many Iranian cities resisted and fought against the invaders several times" },
+      { "ref": 1, "quote": "leader2: Yazdegerd III year_leader2: 632–651" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "led to Islam slowly replacing Zoroastrianism as the primary religion of Iran" },
+      { "ref": 1, "quote": "enabled the gradual absorption of Sasanian art, architecture, music, literature, and philosophy into nascent Islamic culture" },
+      { "ref": 1, "quote": "one group of those refugees landed in what is now Gujarat, India" },
+      { "ref": 1, "quote": "Today there are over 70,000 Zoroastrians in India" },
+      { "ref": 1, "quote": "That calendar still marks the number of years since the accession of Yazdegerd III" }
+    ]
+  }
+}

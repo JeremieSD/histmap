@@ -1,0 +1,143 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1416–1847",
+  "summary": "A duchy on both sides of today’s border between France and Italy. Its dukes lived between stronger neighbours, changed sides more than once, and in 1713 won the crown of a kingdom.",
+  "facts": [
+    [
+      "Capital",
+      "Chambéry, Turin from 1562"
+    ],
+    [
+      "Languages",
+      "Franco-Provençal, Piedmontese; Latin, French and Italian as official languages"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism"
+    ],
+    [
+      "Government",
+      "Hereditary duchy within the Holy Roman Empire"
+    ],
+    [
+      "Founder",
+      "Amadeus VIII"
+    ]
+  ],
+  "parts": {
+    "began": "The House of Savoy first ruled a county. In 1416 Sigismund, ruler of the Holy Roman Empire, raised it to a duchy for Count Amadeus VIII. Amadeus won land from his neighbours Montferrat and Saluzzo and supported the arts in Piedmont. In 1434 he withdrew to live as a hermit, and five years later he was made antipope, a rival of the pope.",
+    "height": "France occupied the duchy from 1536 to 1559. Duke Emmanuel Philibert got it back, moved the capital to Turin in 1562 and protected the city with a large fortress. In 1655 the duchy’s troops massacred many Protestant Waldensians, which caused anger across Protestant Europe. Later dukes fought for and against France, and in 1713 Victor Amadeus II received the Kingdom of Sicily.",
+    "ended": "In 1720 the duke had to exchange Sicily for Sardinia. From then on, all his lands together were usually called “Sardinia”, after the kingdom. Revolutionary France annexed Savoy itself in 1792; it was given back in two parts in 1814 and 1815. In 1847 the duchy was merged with the family’s other lands into one Kingdom of Sardinia.",
+    "left": "Savoy itself went to France by a treaty of 1860 and gave its name to the departments of Savoie and Haute-Savoie. The Aosta Valley and Piedmont are in Italy. In Turin, remains of the dukes’ fortress can still be seen."
+  },
+  "before": [
+    "County of Savoy",
+    "Duchy of Montferrat",
+    "Holy Roman Empire"
+  ],
+  "after": [
+    "Kingdom of Sardinia",
+    "French First Republic"
+  ],
+  "map": 1700,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "today: Italy; France; Switzerland"
+      },
+      {
+        "ref": 1,
+        "quote": "Savoy remained a French ally during the first phase of the War of the Spanish Succession, but changed sides later"
+      },
+      {
+        "ref": 1,
+        "quote": "At the end of the war in 1713, Victor Amadeus II received the Kingdom of Sicily"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The duchy was created in 1416 when Sigismund, Holy Roman Emperor (1433–1437) awarded the title of \"Duke\" to Count Amadeus VIII"
+      },
+      {
+        "ref": 1,
+        "quote": "the country expanded its territory by defeating the Duchy of Montferrat and Marquisate of Saluzzo"
+      },
+      {
+        "ref": 1,
+        "quote": "encouraging the cultivation of the arts in the Italian Piedmont"
+      },
+      {
+        "ref": 1,
+        "quote": "The first was in 1434, when he chose to withdraw to the Château de Ripaille, where, living the life of a hermit"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1439, he received an appointment as antipope"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "date_event1: 1536–59"
+      },
+      {
+        "ref": 1,
+        "quote": "The Peace of Cateau-Cambrésis, signed in 1559, restored full autonomy to the duchy"
+      },
+      {
+        "ref": 1,
+        "quote": "moved the capital from Chambéry to Turin in 1562, which he protected with a complex system of fortifications known as the Cittadella"
+      },
+      {
+        "ref": 1,
+        "quote": "At the end of the war in 1713, Victor Amadeus II received the Kingdom of Sicily"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1655, Savoyard troops massacred large numbers of the Protestant population of the Waldensian valleys"
+      },
+      {
+        "ref": 1,
+        "quote": "spread quickly throughout Protestant Europe, sparking outrage"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Victor Amadeus II reluctantly exchanged Sicily for Sardinia in 1720"
+      },
+      {
+        "ref": 1,
+        "quote": "The collection was usually referred to as \"Sardinia\", meaning the kingdom"
+      },
+      {
+        "ref": 1,
+        "quote": "Savoy was invaded by the French Revolutionary Army in 1792 and annexed to France"
+      },
+      {
+        "ref": 1,
+        "quote": "Part of Savoy was restored to Victor Emmanuel I in 1814 by the Congress of Vienna in 1814, with the remainder being returned in 1815"
+      },
+      {
+        "ref": 1,
+        "quote": "Under the 1847 Perfect Fusion, the duchy was merged with the other parts of the Savoyard state into the unitary Kingdom of Sardinia"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Savoy itself would be given to France under the terms of the Treaty of Turin (1860)"
+      },
+      {
+        "ref": 1,
+        "quote": "the current French departments of Savoie, Haute-Savoie, and the Alpes-Maritimes, Aosta Valley and most of Piedmont in Italy"
+      },
+      {
+        "ref": 1,
+        "quote": "remnants of the Cittadella can still be seen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "asOf": "2026-12-23",
+  "when": "911–609 BCE",
+  "summary": "The last and largest form of ancient Assyria, and often called the first world empire. From the north of what is now Iraq its kings ruled lands from Babylon to Egypt, moved whole populations, and then lost everything within twenty years.",
+  "facts": [
+    ["Capital", "Assur, Nimrud, Dur-Sharrukin, Nineveh, Harran"],
+    ["Languages", "Akkadian, Aramaic"],
+    ["Religion", "Ancient Mesopotamian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "An earlier Assyrian empire had lost much of its land in the 11th century BCE. From 911 BCE a line of kings set out to win it back, almost from nothing. Under Ashurnasirpal II (883–859 BCE) Assyria was the strongest power of the Near East again, and thousands of workers built him a new capital at Nimrud.",
+    "height": "Tiglath-Pileser III more than doubled the empire, and it was largest after the conquest of Egypt in 671 BCE. Royal messages travelled at a speed that the Middle East did not see again until the 19th century. The kings deported many conquered people to the heartland and to poor provinces, to break local loyalties and to spread farming skills.",
+    "ended": "In 626 BCE Babylon took back its independence under its own king. Then the Medes invaded too. Assur fell in 614 BCE and Nineveh in 612 BCE, and in 609 BCE the last stronghold, Harran, was lost. Why so strong a state fell so fast is still debated.",
+    "left": "Because so many people were moved, Aramaic was the common language of the Near East until the 14th century CE. Stories in the Bible seem to use Assyrian myths and history. Its army is remembered as very cruel, though historians say others were no better. Whether its attack on Elam was genocide is disputed."
+  },
+  "before": ["Assyria", "Babylonia", "Aram-Damascus", "Israel and Judah"],
+  "after": ["Neo-Babylonian Empire", "Median Kingdom", "Late Egypt"],
+  "map": -614,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "becoming the largest empire in history up to that point" },
+      { "ref": 1, "quote": "many researchers consider the Neo-Assyrian Empire to be the first world empire in history" },
+      { "ref": 1, "quote": "Medo-Babylonian conquest of the Assyrian Empire date_event6: 626–609 BCE" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "since significant portions of the preceding Middle Assyrian Empire (1365–1050 BCE) had been lost during the late 11th century BCE" },
+      { "ref": 1, "quote": "Beginning with the accession of Adad-nirari II in 911 BCE" },
+      { "ref": 1, "quote": "the imperial reconquest had to begin nearly from scratch" },
+      { "ref": 1, "quote": "Under Ashurnasirpal II (883–859 BCE), Assyria once more became the dominant power of the Near East" },
+      { "ref": 1, "quote": "Ashurnasirpal made Nimrud the capital of the empire and employed thousands of workers to construct fortifications, palaces and temples in the city" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Tiglath-Pileser III (745–727 BCE), who reasserted Assyrian royal power and more than doubled the size of the empire" },
+      { "ref": 1, "quote": "the empire reached its largest extent through the conquest of Egypt" },
+      { "ref": 1, "quote": "event5: Conquest of Egypt date_event5: 671 BCE" },
+      { "ref": 1, "quote": "The communication speed of official messages in the empire was not surpassed in the Middle East until the 19th century" },
+      { "ref": 1, "quote": "some portions of the populations from conquered lands were resettled in the Assyrian heartland and in underdeveloped provinces. This policy served to both disintegrate local identities and to introduce Assyrian-developed agricultural techniques to all parts of the empire" },
+      { "ref": 1, "quote": "regularly carry out mass deportations of people from conquered regions" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Nabopolassar was formally invested as king of Babylon in November 626 BCE, restoring Babylonia as an independent kingdom" },
+      { "ref": 1, "quote": "destroyed by a Babylonian uprising and an invasion by the Medes" },
+      { "ref": 1, "quote": "event7: Fall of Assur date_event7: 614 BCE event8: Fall of Nineveh date_event8: 612 BCE event_end: Fall of Harran year_end: 609 BCE" },
+      { "ref": 1, "quote": "scholars continue to grapple with what factors caused the empire's quick and violent downfall" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "claimed that Ashurbanipal committed the most flagrant act of genocide against Elam" },
+      { "ref": 1, "quote": "facilitating the rise of Aramaic as the regional lingua franca, a position the language retained until the 14th century" },
+      { "ref": 1, "quote": "numerous Biblical stories appear to draw on earlier Assyrian mythology and history" },
+      { "ref": 1, "quote": "Although the empire is prominently remembered today for the supposed excessive brutality of its army, the Assyrians were not excessively brutal when compared to other civilizations throughout history" }
+    ]
+  }
+}

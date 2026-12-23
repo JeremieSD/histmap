@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1025–1795",
+  "summary": "The old kingdom of the Poles in Central Europe. It fell apart into duchies and was put together again, and from 1569 it formed one state with Lithuania. In the end its nobles elected the kings, and three neighbours divided its land.",
+  "facts": [["Capital", "Gniezno, Kraków (from 1038), Warsaw (from 1596)"], ["Languages", "Polish, Latin"], ["Religion", "Catholicism"], ["Government", "Monarchy, in the end with kings elected by the nobles"], ["Founder", "Bolesław I the Brave"]],
+  "parts": {
+    "began": "The Polans, a Slavic people, formed a state in the early 10th century, and Christianity came in 966. In 1025 their duke Bolesław the Brave was crowned the first king, at Gniezno and with the approval of the pope. It did not last: in 1031 revolts and an invasion from Kiev drove out his son, and Poland was a duchy again.",
+    "height": "From 1138 the land was split among the sons of one duke, for about two hundred years. By 1320 it was one kingdom again. Casimir III the Great, who died in 1370, built up its towns, offices and army and took Red Ruthenia in the east. After him an unusual idea took hold: the kingdom belonged to its political community, not to the king.",
+    "ended": "In 1386 the queen of Poland married the grand duke of Lithuania, and in 1569 the two countries became one Commonwealth, in which Poland was called the Crown. Prussia, the Habsburgs and Russia then divided it, and the kingdom was gone in 1795. Two years later the three agreed that it was abolished forever.",
+    "left": "Napoleon created a small Duchy of Warsaw, and after him there was a Kingdom of Poland that depended on Russia. When Poland became independent again, it was a republic, and nobody seriously tried to bring back the kings."
+  },
+  "before": ["Duchy of Poland"],
+  "after": ["Poland–Lithuania", "Russian Empire", "Prussia", "Habsburg Monarchy"],
+  "map": 1363,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "from 1025 until 1795 (since 1 July 1569 part of Polish-Lithuanian Commonwealth)" }, { "ref": 1, "quote": "in which every nobleman had the right to participate" }],
+    "began": [{ "ref": 1, "quote": "The West Slavic tribe of Polans … gave rise to a state in the early 10th century" }, { "ref": 1, "quote": "Following the Christianization of Poland in 966" }, { "ref": 1, "quote": "In 1025, Bolesław I the Brave of the Piast dynasty was crowned the first King of Poland at Gniezno Cathedral, elevating Poland from a duchy to a kingdom with the approval of Pope John XIX" }, { "ref": 1, "quote": "in 1031, he was forced to renounce the title and flee the country when a series of peasant uprisings broke out … Yaroslav I the Wise, the Grand Prince of Kiev, invaded the country from the east" }, { "ref": 1, "quote": "was effectively reduced to a duchy" }],
+    "height": [{ "ref": 1, "quote": "Upon his death in 1138, the country was divided between his sons" }, { "ref": 1, "quote": "a period of feudal fragmentation that lasted for over 200 years" }, { "ref": 1, "quote": "Following a vacancy that lasted until 1320, the Kingdom of Poland was fully restored" }, { "ref": 1, "quote": "Casimir III the Great, who expanded into Red Ruthenia" }, { "ref": 1, "quote": "substantial developments in the kingdom's urban infrastructure, civic administration, and military strength. After his death on 5 November 1370" }, { "ref": 1, "quote": "ceased to be the patrimonial property of a monarch or dynasty, and became a common good of the political community of the Polish kingdom" }],
+    "ended": [{ "ref": 1, "quote": "Queen Jadwiga married Grand Duke Jogaila, who was crowned as King Władysław II Jagiełło on 4 March 1386" }, { "ref": 1, "quote": "a custom emerged of referring to the Polish part of the joint state as \"the Crown\"" }, { "ref": 1, "quote": "Under the partition agreements between Prussia, the Habsburgs, and Russia, the Kingdom of Poland ceased to exist. According to the 1797 convention, it was decided that the Kingdom of Poland was \"from now on and forever abolished\"" }],
+    "left": [{ "ref": 1, "quote": "in practice only the Duchy of Warsaw was created. At the Congress of Vienna, the Kingdom of Poland was established, tied to Russia through the person of its ruler and largely dependent on it" }, { "ref": 1, "quote": "no further real attempts were made to restore the monarchy in Poland" }]
+  }
+}

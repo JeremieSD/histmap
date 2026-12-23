@@ -1,0 +1,150 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1804–1815",
+  "summary": "The empire of Napoleon Bonaparte, who for about ten years dominated much of mainland Europe. His armies carried French law and the end of noble privileges into many countries, until defeats from Russia to Waterloo brought him down.",
+  "facts": [
+    [
+      "Capital",
+      "Paris"
+    ],
+    [
+      "Languages",
+      "French"
+    ],
+    [
+      "Government",
+      "Absolute monarchy under an emperor"
+    ],
+    [
+      "Founder",
+      "Napoleon Bonaparte"
+    ]
+  ],
+  "parts": {
+    "began": "In November 1799 troops led by Napoleon Bonaparte overthrew the government of the French Republic. A vote of the people followed in 1802, with more than 3.6 million for him and 8,272 against, and he became Consul for life. On 18 May 1804 the Senate gave him the title of emperor. Until 1808 the state still called itself the French Republic.",
+    "height": "Between 1805 and 1807 Napoleon defeated Austria, Russia and Prussia. He put his relatives on the thrones of Naples, Holland, Westphalia and later Spain. In 1812 the empire itself had 130 departments (districts) and over 44 million people. In the lands under French influence, the Napoleonic Code made people more equal before the law and allowed divorce.",
+    "ended": "Russia broke Napoleon’s blockade of British trade, and he invaded it in 1812. He lost nearly his whole army there. A coalition beat him at Leipzig in 1813, took Paris in March 1814 and forced him to abdicate. In 1815 he returned for about a hundred days, lost the Battle of Waterloo and was exiled to the island of Saint Helena.",
+    "left": "The Congress of Vienna redrew the borders of Europe, and until 1853 no major war between the great powers followed. In Spanish and Portuguese America, the wars set off movements for independence. In France, his nephew Napoleon III ruled a second empire from 1852 to 1870."
+  },
+  "before": [
+    "French First Republic",
+    "Kingdom of Holland"
+  ],
+  "after": [
+    "Kingdom of France",
+    "United Kingdom of the Netherlands",
+    "Luxembourg"
+  ],
+  "map": null,
+  "today": [
+    "France",
+    "Belgium",
+    "Netherlands",
+    "Luxembourg",
+    "Germany",
+    "Switzerland",
+    "Italy",
+    "Slovenia",
+    "Croatia"
+  ],
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "who established French hegemony over much of continental Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "seigneurial dues and seigneurial justice were abolished, as were aristocratic privileges in all places except Poland"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "On 9 November 1799 (18 Brumaire VIII under the French Republican Calendar) and the following day, troops led by Napoleon Bonaparte seized control"
+      },
+      {
+        "ref": 1,
+        "quote": "A general plebiscite followed thereafter resulting in 3,653,600 votes aye and 8,272 votes nay. On 2 August 1802 (14 Thermidor, An X), Napoleon Bonaparte was proclaimed Consul for life"
+      },
+      {
+        "ref": 1,
+        "quote": "On 18 May 1804, Napoleon was given the title of \"Emperor of the French\" by the Senate"
+      },
+      {
+        "ref": 1,
+        "quote": "the state continued to be formally called the \"French Republic\" until October 1808"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "French armies scored a string of decisive victories against Austrian and Russian forces, most notably at the Battle of Austerlitz in 1805"
+      },
+      {
+        "ref": 1,
+        "quote": "at the Battle of Jena–Auerstedt in 1806 and the Battle of Friedland in 1807"
+      },
+      {
+        "ref": 1,
+        "quote": "To create satellite states, Napoleon installed his relatives as rulers of many European states"
+      },
+      {
+        "ref": 1,
+        "quote": "King of Westphalia"
+      },
+      {
+        "ref": 2,
+        "quote": "declare his brother, Joseph I as the King of Spain in 1808"
+      },
+      {
+        "ref": 1,
+        "quote": "At its height in 1812, the French Empire had 130 departments, a population over 44 million people"
+      },
+      {
+        "ref": 1,
+        "quote": "increased legal equality, established jury systems and legalised divorce"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 2,
+        "quote": "Russia, unwilling to bear the economic consequences of reduced trade, violated the Continental System, prompting Napoleon to launch an invasion in June 1812"
+      },
+      {
+        "ref": 1,
+        "quote": "led to the near complete loss of his army"
+      },
+      {
+        "ref": 2,
+        "quote": "The Sixth Coalition defeated Napoleon at Leipzig in October 1813"
+      },
+      {
+        "ref": 2,
+        "quote": "Coalition troops captured Paris in March 1814, forced Napoleon to abdicate in April"
+      },
+      {
+        "ref": 2,
+        "quote": "reassumed control of France for around one hundred days"
+      },
+      {
+        "ref": 2,
+        "quote": "defeated him at Waterloo in June 1815 and exiled him to the British island of Saint Helena"
+      }
+    ],
+    "left": [
+      {
+        "ref": 2,
+        "quote": "the Congress of Vienna redrew Europe's borders and brought a relative peace to the continent, with no major great power conflicts until the Crimean War in 1853"
+      },
+      {
+        "ref": 2,
+        "quote": "Independence movements emerged in Spanish America and Portuguese America in Latin America, as a direct consequence of the wars"
+      },
+      {
+        "ref": 1,
+        "quote": "Second Empire (1852–1870) ruled by his nephew Napoleon III"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 200 BCE–300 CE",
+  "summary": "Nomads of the steppe north of China, probably a union of several peoples and languages. They took the place of the Xiongnu on the Mongolian Plateau and raided China almost every year. Later their clans ruled northern China themselves, and slowly became Chinese.",
+  "facts": [["Capital", "Mount Danhan, in today's Hebei"], ["Languages", "Xianbei"], ["Religion", "Shamanism, Tengrism, Buddhism"], ["Government", "Union of tribes"]],
+  "parts": {
+    "began": "At the end of the 3rd century BCE the Xiongnu defeated the nomadic Donghu, who split into two groups. One of them was the Xianbei. Later they were drawn into the wars between the Xiongnu and the Han dynasty of China. When the Han defeated the northern Xiongnu in 91 CE, the Xianbei moved into the Mongolian Plateau and took in many Xiongnu.",
+    "height": "In the middle of the 2nd century CE a chief called Tanshihuai joined the tribes under one court at Mount Danhan. From 156 his men raided the northern border of China, and by 168 they came every year. In 177 the Han sent a force of 30,000 against them; it was beaten, and only one man in ten came back.",
+    "ended": "The union broke up after Tanshihuai died in 181. The tribes lost several wars in the following century, moved south, settled near the Chinese and accepted Chinese emperors. When China fell into civil war in the 4th century, Xianbei clans founded kingdoms of their own in the north. One of them, the Tuoba, founded the Northern Wei dynasty in 386.",
+    "left": "Under Northern Wei the Xianbei became Chinese step by step: in 495 the emperor ordered his court to speak only Chinese, and a year later to take Chinese family names. By the time of the Tang dynasty they had merged with the other Chinese. From Tuoba came Tabgatch, a name for China among Turkic peoples."
+  },
+  "before": ["Xiongnu"],
+  "after": ["Rouran Khaganate", "Sixteen Kingdoms", "Northern Wei"],
+  "map": 165,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "were likely not of a single ethnicity, but rather a multilingual, multi-ethnic confederation" }, { "ref": 1, "quote": "culminating in the Xianbei replacing the Xiongnu on the Mongolian Plateau" }, { "ref": 1, "quote": "the Xianbei were making raids on Han settlements nearly every year" }],
+    "began": [{ "ref": 1, "quote": "They originated from the Donghu people who splintered into the Wuhuan and Xianbei when they were defeated by the Xiongnu at the end of the 3rd century BC." }, { "ref": 1, "quote": "In 91, the Northern Xiongnu were defeated by the Han dynasty and the Xianbei began occupying the Mongolian Plateau, absorbing 100,000 Xiongnu tribes" }],
+    "height": [{ "ref": 1, "quote": "Around the mid-2nd century, a chieftain, Tanshihuai, unified the Xianbei tribes and established an imperial court at Mount Danhan" }, { "ref": 1, "quote": "with his first recorded raid being in 156" }, { "ref": 1, "quote": "By 168, there were annual raids on the Han frontier." }, { "ref": 1, "quote": "led a force of 30,000 against the Xianbei" }],
+    "ended": [{ "ref": 1, "quote": "the Xianbei splintered following his death in 181 AD. After suffering several defeats by the end of the Three Kingdoms period, the Xianbei migrated southwards and settled close to Han society and submitted to the Chinese dynasties" }, { "ref": 1, "quote": "At the turn of the 4th century, the Western Jin dynasty fought a series of bloody civil wars" }, { "ref": 1, "quote": "the Xianbei founded several of the Sixteen Kingdoms in northern China" }, { "ref": 1, "quote": "In 386, Tuoba Gui restored the kingdom of Dai, but soon changed his dynasty's name to Wei" }],
+    "left": [{ "ref": 1, "quote": "Emperor Xiaowen decreed that the court should only speak Chinese in 495" }, { "ref": 1, "quote": "In 496, the court issued a decree ordering non-Han lineages to change their surnames into Han names, including the royal family." }, { "ref": 1, "quote": "merging with the general Chinese population by the Tang dynasty" }, { "ref": 1, "quote": "the Tang dynasty and China are referred to as Tabγač (Tuoba)" }]
+  }
+}

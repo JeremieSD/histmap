@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-23",
+  "when": "493–553",
+  "summary": "The kingdom of the Ostrogoths, a Germanic people, in Italy after the end of the Western Roman Empire. King Theodoric kept the Roman government at work and called himself king of the Goths and Romans. A long war with the Byzantine Empire destroyed it.",
+  "facts": [
+    [
+      "Capital",
+      "Ravenna, then Pavia"
+    ],
+    [
+      "Languages",
+      "Gothic and spoken Latin"
+    ],
+    [
+      "Religion",
+      "Arian and Chalcedonian Christianity"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Theodoric the Great"
+    ]
+  ],
+  "parts": {
+    "began": "After the empire of the Huns fell, the Ostrogoths lived in and near the Balkans, as allies or enemies of the eastern emperor. The emperor Zeno sent their leader Theodoric against Odoacer, who ruled Italy. Theodoric invaded in 489. In 493 the two men agreed to share Italy, and at the banquet that followed Theodoric himself killed Odoacer. A massacre of Odoacer's men followed.",
+    "height": "Under Theodoric, who died in 526, the kingdom reached from southern France to western Serbia. Roman offices, laws and customs mostly went on as before. In name he governed Italy for the emperor, but in dealings with other kings he acted on his own. In his last years he feared a plot of senators with Constantinople and had his high official Boethius executed.",
+    "ended": "Theodoric's heir was a child, and the boy's mother, Amalasuntha, ruled for him. When she was killed in 535, the emperor Justinian had his pretext to invade. His army took Ravenna in 540. The Goths won back most of the country under Totila, but the general Narses defeated them, and in 553 the kingdom came to its end.",
+    "left": "The war left Italy in ruins and with far fewer people. The Byzantines were too weak to hold what they had won: in 568 the Lombards invaded and took large parts of the country."
+  },
+  "before": [
+    "Kingdom of Odoacer"
+  ],
+  "after": [
+    "Byzantine Empire",
+    "Avar Khaganate",
+    "Kingdom of the Lombards"
+  ],
+  "map": 523,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "Theodoric called himself \"King of the Goths and Romans\""
+      },
+      {
+        "ref": 1,
+        "quote": "Most of the social institutions of the late Western Roman Empire were preserved during his rule."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "After the collapse of the Hunnic empire in 454, large numbers of Ostrogoths were settled by Emperor Marcian in the Roman province of Pannonia as foederati."
+      },
+      {
+        "ref": 1,
+        "quote": "because the payment of annual sums had ceased, they ravaged Illyricum"
+      },
+      {
+        "ref": 1,
+        "quote": "large parts of the Balkans were devastated by it"
+      },
+      {
+        "ref": 1,
+        "quote": "An agreement was reached between Zeno and Theodoric, stipulating that Theodoric, if victorious, was to rule in Italy as the emperor's representative."
+      },
+      {
+        "ref": 1,
+        "quote": "crossed the Julian Alps into Italy in late August 489"
+      },
+      {
+        "ref": 1,
+        "quote": "An agreement was reached on 25 February 493, whereby the two should divide Italy between them."
+      },
+      {
+        "ref": 1,
+        "quote": "It was at this banquet, on March 15, that Theodoric, after making a toast, killed Odoacer with his own hands."
+      },
+      {
+        "ref": 1,
+        "quote": "A general massacre of Odoacer's soldiers and supporters followed"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "After the death of Theodoric on 30 August 526"
+      },
+      {
+        "ref": 1,
+        "quote": "Under Theodoric, the Ostrogothic kingdom reached its zenith, stretching from Southern France in the west to Western Serbia in the southeast. Most of the social institutions of the late Western Roman Empire were preserved during his rule."
+      },
+      {
+        "ref": 1,
+        "quote": "Theodoric was ostensibly a patricius and subject of the emperor in Constantinople, acting as his viceroy for Italy"
+      },
+      {
+        "ref": 1,
+        "quote": "It is in his foreign policy rather than domestic affairs that Theodoric appeared and acted as an independent ruler."
+      },
+      {
+        "ref": 1,
+        "quote": "The suspicions of Theodoric were confirmed by the interception of compromising letters between leading senators and Constantinople, which led to the imprisonment and execution of Boethius in 524."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Theodoric was succeeded by his infant grandson Athalaric, supervised by his mother, Amalasuntha, as regent"
+      },
+      {
+        "ref": 1,
+        "quote": "in early May 535, she was executed. This crime served as a perfect pretext for Justinian"
+      },
+      {
+        "ref": 1,
+        "quote": "The first phase lasted from 535 to 540 and ended with the fall of Ravenna"
+      },
+      {
+        "ref": 1,
+        "quote": "The Ostrogoths rallied around a new leader, Totila, and largely managed to reverse the conquest, but were eventually defeated."
+      },
+      {
+        "ref": 1,
+        "quote": "put down only after a long struggle by Narses in the Battle of Taginae and later in the Battle of Mons Lactarius"
+      },
+      {
+        "ref": 1,
+        "quote": "year_end: 553"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "By the end of the conflict Italy was devastated and considerably depopulated. As a consequence, the victorious Byzantines found themselves unable to resist the invasion of the Lombards in 568, which resulted in the loss of large parts of the Italian Peninsula."
+      }
+    ]
+  }
+}

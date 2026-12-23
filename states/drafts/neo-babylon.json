@@ -1,0 +1,57 @@
+{
+  "asOf": "2026-12-23",
+  "when": "626–539 BCE",
+  "summary": "The short second empire of Babylon, and the last one under kings from Mesopotamia itself. In less than a century it helped to destroy Assyria, took over much of its empire, and carried much of the elite of Jerusalem into captivity.",
+  "facts": [
+    ["Capital", "Babylon"],
+    ["Languages", "Akkadian, Aramaic"],
+    ["Religion", "Babylonian religion"],
+    ["Government", "Monarchy"],
+    ["Founder", "Nabopolassar"]
+  ],
+  "parts": {
+    "began": "Babylon had been under direct Assyrian rule for more than a century, and several revolts had failed. In 626 BCE Nabopolassar seized the city and was crowned king. With the Medes of Iran he took Nineveh, the Assyrian capital, in 612 BCE; three years later the last Assyrian king was beaten.",
+    "height": "The empire was greatest under Nebuchadnezzar II, king from 605 to 562 BCE. Economy and population grew, and large building works changed Babylon. He made the small kingdoms of the west obey him. In 587 BCE his army destroyed Jerusalem and its temple, and many of the city's leading people were taken to Babylon as prisoners.",
+    "ended": "After Nebuchadnezzar two kings were murdered within a few years. The last king, Nabonidus, preferred the moon god to Marduk, the god of Babylon, and spent ten years in Arabia. Cyrus of Persia presented himself as the champion of Marduk, invaded in 539 BCE, and won. Babylon rebelled later, but was never independent again.",
+    "left": "Cyrus allowed the exiles, among them the Jews, to go home. Babylonian names and gods stayed in use until the 1st century BCE. Because the Bible tells of Nebuchadnezzar and the captivity, Babylon became a Christian symbol of worldliness and evil."
+  },
+  "before": ["Neo-Assyrian Empire", "Babylonia", "Israel and Judah"],
+  "after": ["Achaemenid Empire"],
+  "map": -599,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was the last polity ruled by monarchs native to ancient Mesopotamia" },
+      { "ref": 1, "quote": "less than a century after the founding of the Chaldean dynasty" },
+      { "ref": 1, "quote": "scattered its populace, with many of its elite citizens taken as prisoners to Babylon" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "In November 626 BC, Nabopolassar was crowned King of Babylon, restoring Babylonia as an independent kingdom after more than a century of direct Assyrian rule" },
+      { "ref": 1, "quote": "including several unsuccessful Babylonian revolts" },
+      { "ref": 1, "quote": "the combined Medo-Babylonian army marched on the Assyrian capital of Nineveh" },
+      { "ref": 1, "quote": "event1: Fall of Nineveh date_event1: 612 BC" },
+      { "ref": 1, "quote": "the final king of Assyria, was defeated at Harran in 609 BC" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "year_leader2: 605–562 BC" },
+      { "ref": 1, "quote": "Babylonian sources describe Nebuchadnezzar's reign as a golden age that transformed Babylonia into the greatest empire of its time" },
+      { "ref": 1, "quote": "Neo-Babylonian rule produced unprecedented economic and population growth across Babylonia" },
+      { "ref": 1, "quote": "its kings initiated major building projects, chiefly in Babylon" },
+      { "ref": 1, "quote": "incorporating the newly independent kingdoms and city-states which had been vassals of the defeated Neo-Assyrian Empire" },
+      { "ref": 1, "quote": "the Babylonian siege of Jerusalem in 587 BC which resulted in the destruction of Solomon's Temple and the subsequent Babylonian captivity" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "reigned for only two years before being assassinated in a coup" },
+      { "ref": 1, "quote": "he was assassinated after just nine months" },
+      { "ref": 1, "quote": "who favoured the moon god Sîn over Babylon's patron deity Marduk" },
+      { "ref": 1, "quote": "unaccountably settling for ten years in the conquered city of Tayma in northern Arabia" },
+      { "ref": 1, "quote": "who invaded Babylonia in 539 BC by portraying himself as a champion of Marduk divinely restoring order to Mesopotamia" },
+      { "ref": 1, "quote": "Although Babylon revolted several times during the rule of later empires, it never successfully restored its independence" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "one of his first acts was to allow these exiles to return to their homelands" },
+      { "ref": 1, "quote": "references to people with Babylonian names and to the Babylonian religion known from as late as the Parthian Empire in the 1st century BC" },
+      { "ref": 1, "quote": "In Christianity, Babylon symbolizes worldliness and evil" },
+      { "ref": 1, "quote": "retains a notable position in modern cultural memory due to the portrayal of Babylon and its greatest king Nebuchadnezzar II in the Bible" }
+    ]
+  }
+}

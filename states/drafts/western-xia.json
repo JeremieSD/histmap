@@ -1,0 +1,158 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1038–1227",
+  "summary": "The empire of the Tanguts, on the Silk Road between China and Central Asia. For almost two centuries it held its place beside the Song, Liao and Jin dynasties. The Mongols destroyed it so completely that its history was obscure until the 20th century.",
+  "facts": [
+    [
+      "Capital",
+      "Xingqing (modern Yinchuan)"
+    ],
+    [
+      "Languages",
+      "Tangut, Chinese"
+    ],
+    [
+      "Religion",
+      "Buddhism, Taoism, Confucianism, Chinese folk religion"
+    ],
+    [
+      "Founder",
+      "Yuanhao (Emperor Jingzong)"
+    ]
+  ],
+  "parts": {
+    "began": "The Tanguts had submitted to Tang China in the 7th century, and their leaders later governed a border region of China. In 984 one of them rebelled against the Song dynasty, and a Tangut state took shape. Yuanhao conquered a Uyghur kingdom, a Tibetan confederation and another small state to the west by 1036, and in 1038 he became emperor.",
+    "height": "At its peak the empire covered about 1 million square kilometres. It held the Hexi Corridor, a part of the Silk Road, the most important trade route between northern China and Central Asia. The Tanguts had their own script and literature and built Buddhist temples. Their army even carried its artillery on camels. A Song invasion with five armies in 1081 failed.",
+    "ended": "Genghis Khan's Mongols began to raid the land in 1205, and in 1210 the emperor accepted their rule. Later the Tanguts refused troops for a Mongol war in the west. Genghis came back in 1225 with a large army and took the cities. In 1227 the last emperor surrendered and was executed. Destruction was nearly total; one scholar argues that it was attempted genocide.",
+    "left": "The Tangut language and script are extinct, and only fragments of the literature remain. Groups of survivors settled in Sichuan, Tibet, Henan and Hebei. The city of Khara-Khoto is an archaeological site today."
+  },
+  "before": [
+    "Song dynasty",
+    "Gansu Uyghur Kingdom",
+    "Guiyi Circuit"
+  ],
+  "after": [
+    "Mongol Empire"
+  ],
+  "map": 1220,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "was a Tangut-led imperial dynasty of China that existed from 1038 to 1227 AD"
+      },
+      {
+        "ref": 1,
+        "quote": "Most of its written records and architecture were destroyed, and the origins and history of the empire remained obscure until Chinese and Western research in the 20th-century."
+      },
+      {
+        "ref": 1,
+        "quote": "Their extensive stance among the other empires of the Liao, Song, and Jin"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "In 628-629 another group under the leadership of Xifeng Bulai surrendered to the Tang. After the Tuyuhun were defeated in 635, the Tanguts under Tuoba Chici also surrendered."
+      },
+      {
+        "ref": 1,
+        "quote": "In 873, the senior Tangut leader at Xiazhou, Tuoba Sigong, occupied Youzhou and declared himself prefect."
+      },
+      {
+        "ref": 1,
+        "quote": "event_pre: Rebellion by Li Jiqian against the Song dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "date_pre: 984"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1032, Yuanhao annexed the Tibetan confederation of Xiliangfu, and soon after his father died, leaving him ruler of the Tangut state."
+      },
+      {
+        "ref": 1,
+        "quote": "By 1036, he had annexed both the Ganzhou Uyghur Kingdom and the Guiyi Circuit to his west."
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Dynasty established by Emperor Jingzong"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "At its peak, the dynasty ruled over 1,000,000 km2 of modern-day north-central China."
+      },
+      {
+        "ref": 1,
+        "quote": "The Western Xia occupied the area around the Hexi Corridor, a stretch of the Silk Road, the most important trade route between northern China and Central Asia."
+      },
+      {
+        "ref": 1,
+        "quote": "artillery (cannons carried on the back of camels)"
+      },
+      {
+        "ref": 1,
+        "quote": "the construction of a Buddhist temple named Chengtian Temple"
+      },
+      {
+        "ref": 1,
+        "quote": "only fragments of Tangut literature remain"
+      },
+      {
+        "ref": 1,
+        "quote": "In the summer of 1081, the five Song armies invaded Western Xia."
+      },
+      {
+        "ref": 1,
+        "quote": "By the end of 1081, only Chong E remained in active command."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "The resulting attack in 1205"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1210, Xiangzong agreed to submit to Mongol rule"
+      },
+      {
+        "ref": 1,
+        "quote": "the Mongols called on Western Xia to provide them troops for campaigns further west, but they refused to comply"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1225, Genghis attacked with a force of approximately 180,000."
+      },
+      {
+        "ref": 1,
+        "quote": "In September 1227, Emperor Mo surrendered to the Mongols and was promptly executed."
+      },
+      {
+        "ref": 1,
+        "quote": "The destruction of Western Xia during the second campaign was nearly total. … the first ever recorded example of attempted genocide"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Today the Tangut language and its unique script are extinct; only fragments of Tangut literature remain."
+      },
+      {
+        "ref": 1,
+        "quote": "some members of the Western Xia royal clan emigrated to western Sichuan, northern Tibet"
+      },
+      {
+        "ref": 1,
+        "quote": "other Western Xia populations settled in what are now the modern provinces of Henan and Hebei"
+      },
+      {
+        "ref": 1,
+        "quote": "another major Xia city and archaeological site is Khara-Khoto"
+      }
+    ]
+  }
+}

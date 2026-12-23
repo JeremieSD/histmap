@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1600–1260 BCE",
+  "summary": "A kingdom of the Hurrians in northern Syria and the south-east of what is now Turkey. In the 15th and 14th centuries BCE it was a rival of Egypt and the Hittites, yet it is little known, because none of its own chronicles have been found.",
+  "facts": [
+    ["Capital", "Washukanni"],
+    ["Languages", "Hurrian, Akkadian, Amorite"],
+    ["Religion", "Hurrian and Mesopotamian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "The Hurrians had lived along the northern rim of Mesopotamia for centuries and slowly moved south before the 17th century BCE. By the first half of the 16th century they had a powerful kingdom. How it was formed is not known. Several of its kings had Indo-Aryan names, from the branch of languages that is spoken today in northern India.",
+    "height": "In the 15th century BCE it ruled from the Taurus Mountains to the lands east of the Tigris; Aleppo and even Assyria obeyed it. It fought Egypt over Syria, then made an alliance against the Hittites. In the early 14th century, at the peak of its power, a king sent his daughter to marry Pharaoh Amenhotep III.",
+    "ended": "Princes fought over the throne, and the neighbours used it. The Hittite king Suppiluliuma I took the Syrian lands and sacked the capital in the middle of the 14th century BCE. A small state remained in the Khabur valley, first under the Hittites. Assyria took it, and by about 1260 BCE it was a province.",
+    "left": "Assyrian governors of the land called themselves kings of Hanigalbat, the Assyrian name for Mitanni, and that name was still in use in the 1st millennium BCE. A special kind of pottery, Nuzi ware, found across Syria and the Levant, shows how far its influence reached."
+  },
+  "before": ["Yamhad", "Hittite Empire"],
+  "after": ["Assyria", "Hittite Empire"],
+  "map": -1399,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was a Hurrian-speaking kingdom in northern Syria and southeast Anatolia (modern-day Turkey)" },
+      { "ref": 1, "quote": "Since no histories, royal annals or chronicles have yet been found in its excavated sites, knowledge about Mitanni is sparse compared to the other powers in the area" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "The Hurrians were in the region as of the late 3rd millennium BC" },
+      { "ref": 1, "quote": "The group which became Mitanni gradually moved south into Mesopotamia before the 17th century BC. It was already a powerful kingdom at the end of the 17th century or in the first half of the 16th century BC" },
+      { "ref": 1, "quote": "The first known use of Indo-Aryan names for Mitanni rulers begins with Shuttarna I" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "At its maximum extent Mitanni ranged as far west as Kizzuwatna by the Taurus Mountains, Tunip in the south, Arrapḫa in the east, and north to Lake Van" },
+      { "ref": 1, "quote": "expanded the kingdom west to Aleppo" },
+      { "ref": 1, "quote": "Assyria in the east had become largely a Mitannian vassal state by the mid-15th century BC" },
+      { "ref": 1, "quote": "Mitanni and Egypt struck an alliance to protect their mutual interests from the threat of Hittite domination" },
+      { "ref": 1, "quote": "in the early 14th century BC, the relationship was very amicable, and he sent his daughter Gilu-Hepa to Egypt for marriage with Pharaoh Amenhotep III. Mitanni was now at its peak of power" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Mitanni was ravaged by a war of succession" },
+      { "ref": 1, "quote": "The Hittite king Suppiluliuma I invaded the Mitanni vassal states in northern Syria and replaced them with loyal subjects" },
+      { "ref": 1, "quote": "Suppiluliuma then crossed the Euphrates and sacking Washukanni … This campaign was fought in 1345 BC" },
+      { "ref": 1, "quote": "The kingdom had by now been reduced to the Khabur Valley" },
+      { "ref": 1, "quote": "in the 13th century BC, Shalmaneser I annexed the kingdom" },
+      { "ref": 1, "quote": "reduced to the status of a province of the Middle Assyrian Empire between and 1260 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "who took the title of King of Hanigalbat" },
+      { "ref": 1, "quote": "The name Hanigalbat was still in use as late as the later portion of the 1st millennium BC" },
+      { "ref": 1, "quote": "the spread through Syria and the Levant of a distinct pottery type, Nuzi ware" }
+    ]
+  }
+}

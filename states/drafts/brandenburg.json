@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1157–1806",
+  "summary": "A principality around Berlin, mocked for its poor sandy soil as the sandbox of the Holy Roman Empire. Its ruler was one of the princes who elected the emperor, and from 1415 he came from the Hohenzollern family, who made it the core of Prussia.",
+  "facts": [["Capital", "Brandenburg an der Havel, Berlin (from 1417)"], ["Languages", "Low German, Lüneburg Wendish"], ["Religion", "Catholic until the 1530s, then Lutheran"], ["Government", "Monarchy under a margrave, a prince-elector of the empire from 1356"], ["Founder", "Albert the Bear"]],
+  "parts": {
+    "began": "The land belonged to Slavic peoples whom the Germans called Wends. German kings set up a border district, the Northern March, in the 10th century, but a Slavic rising in 983 swept it away. In 1157 Albert the Bear took Brandenburg from the Slavic prince Jaxa, drove him out and became the first margrave, the lord of the march.",
+    "height": "In the Thirty Years' War (1618–1648) half of its people or more were killed or driven away. Then it rose fast. It had a standing army from 1653, and Frederick William, the Great Elector, let in Protestant refugees from all over Europe, above all Huguenots. By then its rulers also held the Duchy of Prussia, far to the east, inherited in 1618.",
+    "ended": "In 1701 the elector of Brandenburg became King in Prussia, and from then on his old land was in practice a part of the Prussian kingdom. In law it was still a state of the Holy Roman Empire until that empire was dissolved in 1806. In 1815 it became a Prussian province.",
+    "left": "Prussia, which grew from it, later led the unification of Germany. The name lives on in the German state of Brandenburg, set up again after the reunification of 1990 with Potsdam as its capital. In 2007 it celebrated 850 years since Albert's victory. The eastern part of the old land is in Poland."
+  },
+  "before": ["Northern March", "Lutici"],
+  "after": ["Prussia"],
+  "map": 1715,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "the agriculturally meager principality was denigrated as \"the sandbox of the Holy Roman Empire\"" }, { "ref": 1, "quote": "The House of Hohenzollern came to the throne of Brandenburg in 1415." }, { "ref": 1, "quote": "as the core of the Prussian kingdom" }],
+    "began": [{ "ref": 1, "quote": "founded in the territory of the Slavic Wends" }, { "ref": 1, "quote": "to establish the Northern March under Margrave Gero in 936" }, { "ref": 1, "quote": "the march and the bishoprics were overthrown by a Slavic rebellion in 983" }, { "ref": 1, "quote": "With bloody victories on 11 June 1157, Albert the Bear was able to reconquer Brandenburg, exile Jaxa, and found a new lordship." }],
+    "height": [{ "ref": 2, "quote": "Upwards of half the population was killed or dislocated." }, { "ref": 2, "quote": "based on the introduction of a standing army in 1653" }, { "ref": 2, "quote": "Frederick William, known as \"The Great Elector\", opened Brandenburg-Prussia to large-scale immigration (\"Peuplierung\") of mostly Protestant refugees from all across Europe" }, { "ref": 1, "quote": "grew rapidly in importance after inheriting the Duchy of Prussia in 1618" }],
+    "ended": [{ "ref": 2, "quote": "In 1701, Frederick III, Elector of Brandenburg, succeeded in elevating his status to King in Prussia." }, { "ref": 2, "quote": "after 1701, Brandenburg was de facto treated as part of the Prussian kingdom" }, { "ref": 1, "quote": "The Margraviate of Brandenburg ended with the dissolution of the Holy Roman Empire in 1806. It was replaced after the Napoleonic Wars with the Prussian Province of Brandenburg in 1815." }],
+    "left": [{ "ref": 1, "quote": "The Hohenzollern Kingdom of Prussia was the primary driving force behind the unification of Germany." }, { "ref": 1, "quote": "This division of Brandenburg continued until the German reunification in 1990. The GDR districts were dissolved and replaced with the state of Brandenburg with its capital in Potsdam. The 850th anniversary of the foundation of the March of Brandenburg was celebrated officially on 11 June 2007" }, { "ref": 1, "quote": "today: Germany; Poland" }]
+  }
+}

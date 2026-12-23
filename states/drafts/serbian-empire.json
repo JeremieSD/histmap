@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1217–1371",
+  "summary": "An Orthodox kingdom in the Balkans that was, from 1346, an empire reaching from the Danube to the Gulf of Corinth in Greece. For a short time it was one of the most powerful states in Europe. It fell apart under the next ruler.",
+  "facts": [["Capital", "Skopje, Prizren and Serres (in the empire)"], ["Languages", "Serbian, Greek, Albanian, Bulgarian"], ["Religion", "Eastern Orthodoxy"], ["Founder", "Stefan the First-Crowned (kingdom), Stefan Dušan (empire)"]],
+  "parts": {
+    "began": "The Nemanjić family had joined the Serbian lands together, and in 1217 one of them was crowned the first king. Two years later the Serbian Church received its own archbishop. King Stefan Dušan took the throne from his father, attacked the Byzantine Empire from 1333, and in 1346 had himself crowned emperor of the Serbs and Greeks.",
+    "height": "Dušan doubled the size of the country without one battle in the open field; he besieged cities. He held half of the Balkans, with today's Kosovo, North Macedonia, Albania and half of Greece. His book of laws, Dušan's Code, drew on Byzantine law. Kosovo was the richest and most crowded region of the empire.",
+    "ended": "Dušan died suddenly in 1355. Under his son Uroš, called the Weak, the great lords went their own way. In 1371 the Ottomans killed many of them in the Battle of Maritsa, and Uroš died in the same year without a child. Smaller Serbian states carried on, and the Ottomans annexed Serbia in 1459.",
+    "left": "Dušan raised the head of the Serbian Church to the rank of patriarch. During the centuries of Ottoman rule, the memory of the lost empire became an important part of Serbian national identity."
+  },
+  "before": ["Grand Principality of Serbia", "Byzantine Empire"],
+  "after": ["Moravian Serbia", "Lordship of Prilep", "Ottoman Empire"],
+  "map": 1363,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "During Dušan's rule, Serbia was one of the most powerful European states" }, { "ref": 1, "quote": "stretched from the Danube in the north to the Gulf of Corinth in the south" }],
+    "began": [{ "ref": 2, "quote": "existed from 1217 to 1346 and was ruled by the Nemanjić dynasty. The Grand Principality of Serbia was elevated with the regal coronation of Stefan the First-Crowned as king, after the reunification of Serbian lands" }, { "ref": 2, "quote": "In 1219, the Serbian Orthodox Church was reorganized as an autocephalous archbishopric" }, { "ref": 1, "quote": "besieged his father and forced him to surrender the throne" }, { "ref": 1, "quote": "In 1333, Dušan launched a large attack on the Byzantine Empire" }, { "ref": 1, "quote": "On 16 April 1346, in Skopje (former Bulgarian capital), he had himself crowned \"Emperor of the Serbs and Greeks\"" }],
+    "height": [{ "ref": 1, "quote": "Tsar Dušan doubled the size of Serbian state" }, { "ref": 1, "quote": "He did not fight a single field battle, instead winning his empire by besieging cities" }, { "ref": 1, "quote": "had expanded his state to cover half of the Balkans" }, { "ref": 1, "quote": "Kosovo, Zeta, modern North Macedonia, modern Albania, and half of modern Greece" }, { "ref": 1, "quote": "The Code was based on Roman-Byzantine law" }, { "ref": 1, "quote": "the region of Kosovo was the most prosperous and densely populated area" }],
+    "ended": [{ "ref": 1, "quote": "suddenly died of an unknown illness in December 1355" }, { "ref": 1, "quote": "fragmented into a conglomeration of principalities" }, { "ref": 1, "quote": "Stefan Uroš V died childless on 4 December 1371, after much of the Serbian nobility had been killed by the Ottoman Turks during the Battle of Maritsa" }, { "ref": 1, "quote": "In 1459, Serbia was annexed" }],
+    "left": [{ "ref": 1, "quote": "Dušan also promoted the Serbian Archbishopric to the Serbian Patriarchate" }, { "ref": 1, "quote": "During the following centuries of Ottoman rule, the legacy of former statehood, embodied in the Serbian Empire, became an integral part of Serbian national identity" }]
+  }
+}

@@ -1,0 +1,21 @@
+[
+ {
+  "where": "armed text",
+  "claim": "No armed conflict is going on in Kazakhstan.",
+  "ref": "l1",
+  "quote": "has no conflict on the territory of this country"
+ },
+ {
+  "where": "armed text",
+  "claim": "The Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and one in the first three quarters of 2026.",
+  "ref": "l6",
+  "quote": "2025: 0; 2026, first three quarters, provisional: 1"
+ },
+ {
+  "where": "armed text",
+  "claim": "No armed group is known to act there.",
+  "ref": "l2",
+  "quote": null,
+  "why": "absence: the conflict list (L1) has no conflict here and the separatist list (L2) names only ethnic groups and proposed states, no militant organisation"
+ }
+]

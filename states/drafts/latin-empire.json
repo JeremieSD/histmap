@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1204–1261",
+  "summary": "A Catholic empire that crusaders set up in Constantinople after they had plundered the city in 1204. It was meant to replace the Byzantine Empire. It was at war with Greeks and Bulgarians nearly all the time, and the Byzantines won their capital back.",
+  "facts": [["Capital", "Constantinople"], ["Languages", "Latin and French at court, Greek among the people"], ["Religion", "Catholic (official); most people were Greek Orthodox"], ["Government", "Emperor over crusader lords who held their own lands"], ["Founder", "Baldwin I, count of Flanders"]],
+  "parts": {
+    "began": "The Fourth Crusade had set out to take Jerusalem. On the way the crusaders put a deposed Byzantine emperor back on his throne, for money and soldiers that they then did not get. In April 1204 they captured and plundered Constantinople. They made one of their own leaders emperor and shared out the Byzantine lands; Venice claimed three eighths.",
+    "height": "The empire was largest under its second ruler, Henry, around 1209. It held Constantinople, much of Thrace and the Asian shore opposite. Crusader lords ruled Thessalonica, Athens and the south of Greece as its vassals. But Greek nobles had founded states of their own in Nicaea, Epirus and Trebizond, and wanted everything back.",
+    "ended": "In 1205 the Bulgarians had already captured the first emperor, who died in their prison. In 1224 Epirus took Thessalonica, and in 1225 Nicaea took most of the Asian lands. The last emperor, Baldwin II, travelled through western Europe for help and found little. In July 1261, while the garrison was away on a raid, 800 soldiers from Nicaea slipped into the city.",
+    "left": "The Byzantine Empire returned to its capital. Western rulers stayed in parts of Greece, some until the 18th century. The heirs of Baldwin II kept the empty title of emperor for more than a century."
+  },
+  "before": ["Byzantine Empire"],
+  "after": ["Byzantine Empire", "Empire of Nicaea", "Principality of Achaea", "Duchy of Athens"],
+  "map": 1220,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was intended to replace the Byzantine Empire as the Western-recognized Roman Empire in the east, with a Catholic emperor" }, { "ref": 1, "quote": "it went into a steady decline due to constant war with Bulgaria to the north and the various Byzantine claimants" }],
+    "began": [{ "ref": 1, "quote": "had originally been called to retake the Muslim-controlled city of Jerusalem" }, { "ref": 1, "quote": "while Isaac and Alexios briefly ruled, the crusaders did not receive the payment they had hoped for. In April 1204, they captured and plundered the city's enormous wealth" }, { "ref": 1, "quote": "The crusaders selected their own emperor from among their own ranks, Baldwin IX of Flanders, and divided the territory" }, { "ref": 1, "quote": "three eighths of the empire—including Crete and other islands—went to the Republic of Venice" }],
+    "height": [{ "ref": 1, "quote": "stat_year2: 1209 est." }, { "ref": 1, "quote": "stat_area2: 206000" }, { "ref": 1, "quote": "Henry of Flanders, to reclaim most of the lost territories in Thrace" }, { "ref": 1, "quote": "the capture of most of Bithynia by 1205" }, { "ref": 1, "quote": "areas of Greece, divided into vassal fiefs" }, { "ref": 1, "quote": "such as the Despotate of Epirus, the Empire of Nicaea, and the Empire of Trebizond, each bent on reconquest from the Latins" }],
+    "ended": [{ "ref": 1, "quote": "Emperor Baldwin was captured. He was imprisoned in the Bulgarian capital Tarnovo until his death later in 1205" }, { "ref": 1, "quote": "the final fall of Thessalonica to Epirus in 1224" }, { "ref": 1, "quote": "was forced to cede all his Asian possessions to Nicaea, except for Nicomedia" }, { "ref": 1, "quote": "forced him to travel often to Western Europe seeking aid, but largely without success" }, { "ref": 1, "quote": "the entire Latin garrison, as well as the Venetian fleet, were absent conducting a raid" }, { "ref": 1, "quote": "found an unguarded entrance to the city, and entered it with only 800 troops" }],
+    "left": [{ "ref": 1, "quote": "restored the Byzantine Empire under Michael VIII Palaiologos in 1261" }, { "ref": 1, "quote": "The remaining Latin states ruled territories of present-day Greece, some of them until the 18th century" }, { "ref": 1, "quote": "In 1373, James of Baux inherited the last imperial title" }]
+  }
+}

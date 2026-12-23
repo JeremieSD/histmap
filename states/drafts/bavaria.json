@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "555–1918",
+  "summary": "A state in the south-east of the German lands that lasted under many forms: a duchy from the 6th century, an electorate from 1623, a kingdom from 1806. One family, the Wittelsbachs, ruled it from 1180 until the monarchy fell in 1918.",
+  "facts": [["Capital", "Regensburg, Munich (from 1505)"], ["Languages", "Bavarian, Latin"], ["Religion", "Roman Catholicism; also Lutheranism"], ["Government", "Monarchy under dukes, then electors, then kings"]],
+  "parts": {
+    "began": "Bavarian tribes settled this land at the edge of the kingdom of the Franks. Their first duke known by name, Garibald, ruled from 555, a vassal of the Franks but largely free. The dukes lived in Regensburg, once a Roman camp. In 788 Charlemagne deposed the last of them; a new duchy grew up when his empire declined a century later.",
+    "height": "The early dukes ruled across the Brenner Pass into the north of today's Italy, and the later duchy included Austria until 1156. The Wittelsbachs gave the Holy Roman Empire an emperor in 1328, but they also divided the land among brothers again and again, until 1503. In the German Empire of 1871 Bavaria was second only to Prussia in size, power and wealth.",
+    "ended": "Napoleon made the elector a king in 1806. The kingdom gave up Tyrol to Austria after 1814 and became a state inside the German Empire in 1871. In 1918 the German Revolution ended the rule of the Wittelsbachs, and Bavaria became a republic.",
+    "left": "The Free State of Bavaria in Germany is its direct successor, and most of its borders were drawn after 1814. Munich is among the cities that a Bavarian duke, Henry the Lion, founded in the 12th century. Austria began as a part that split off from the duchy."
+  },
+  "before": ["Frankish Empire", "East Francia"],
+  "after": ["Weimar Republic", "Austria"],
+  "map": 1870,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "From 1180 to 1918, the Wittelsbachs were the rulers of Bavaria, as dukes, later as electors and kings." }, { "ref": 1, "quote": "The Bavarian dukes were raised to prince-electors during the Thirty Years' War in 1623, and to kings by Napoleon in 1806." }],
+    "began": [{ "ref": 1, "quote": "It was settled by Bavarian tribes and ruled by dukes (duces) under Frankish overlordship. A new duchy was created from this area during the decline of the Carolingian Empire in the late ninth century." }, { "ref": 1, "quote": "The first documented duke was Garibald I, a scion of the Frankish Agilolfings, who ruled from 555 onward as a largely independent Merovingian vassal." }, { "ref": 1, "quote": "then Regensburg, the former Roman Castra Regina" }, { "ref": 1, "quote": "The conquest of the Lombard Kingdom by Charlemagne entailed the fall of Tassilo, who was deposed in 788." }],
+    "height": [{ "ref": 1, "quote": "southward across the Brenner Pass to the Upper Adige in present-day South Tyrol" }, { "ref": 1, "quote": "event4: Austria split off" }, { "ref": 1, "quote": "date_event4: 1156" }, { "ref": 1, "quote": "who became the first Wittelsbach emperor in 1328" }, { "ref": 1, "quote": "Four Duchies existed after the division of 1392" }, { "ref": 1, "quote": "Duke Albrecht IV of Bavaria-Munich united Bavaria in 1503" }, { "ref": 2, "quote": "second in size, power, and wealth only to the leading state, the Kingdom of Prussia" }],
+    "ended": [{ "ref": 1, "quote": "and to kings by Napoleon in 1806" }, { "ref": 2, "quote": "after 1814 with the Treaty of Paris, in which the Kingdom of Bavaria ceded Tyrol and Vorarlberg to the Austrian Empire" }, { "ref": 2, "quote": "With the unification of Germany into the German Empire in 1871, the kingdom became a federated state of the new empire" }, { "ref": 2, "quote": "In 1918, Bavaria became a republic after the German Revolution" }],
+    "left": [{ "ref": 2, "quote": "the kingdom was thus succeeded by the current Free State of Bavaria" }, { "ref": 2, "quote": "Most of the border of modern Germany's Free State of Bavaria was established after 1814" }, { "ref": 1, "quote": "Henry the Lion founded numerous cities, including Munich in 1158." }, { "ref": 1, "quote": "event4: Austria split off" }]
+  }
+}

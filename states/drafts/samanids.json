@@ -1,0 +1,127 @@
+{
+  "asOf": "2026-12-23",
+  "when": "819–999",
+  "summary": "An empire in Central Asia and northeastern Iran with a famous court at Bukhara. Its rulers were Sunni Muslims who wrote and governed in Persian, and they helped that language to a new life. Much of their income came from the sale of slaves.",
+  "facts": [
+    [
+      "Capital",
+      "Samarkand; from 892 Bukhara"
+    ],
+    [
+      "Languages",
+      "Persian, Arabic (theology, bureaucracy), Sogdian"
+    ],
+    [
+      "Religion",
+      "Sunni Islam; Shia and Zoroastrian minorities"
+    ],
+    [
+      "Government",
+      "Hereditary monarchy under an emir"
+    ]
+  ],
+  "parts": {
+    "began": "The family descended from Saman Khuda, a Zoroastrian who became a Muslim. In 819 four brothers of the family helped the governor of Khorasan against a rebel, and as a reward they received lands to govern under the Abbasid caliph. In 892 one of their descendants, Ismail Samani, united these lands and made Bukhara the capital. In practice he was independent.",
+    "height": "Ismail defeated the Saffarids in 900 and gained Khorasan. In the time of his family people said that Bukhara rivalled Baghdad, and the court drew poets and scholars such as Rudaki, Ferdowsi and Avicenna. The slave trade paid for much of this: in one year Ismail’s men took more than ten thousand captives in the lands of the Turks.",
+    "ended": "The Samanids gave Turkic slave soldiers high posts, and by 945 these men controlled the government. One of their commanders, Alp Tigin, took Ghazna in 962, and his successors there became independent. In 999 the Karakhanids from the steppe entered Bukhara and met little resistance. They and the Ghaznavids shared the empire, with the river Oxus as the border.",
+    "left": "Persian became a language of government and literature again in this period, and historians give the Samanids more credit for it than the Buyids or the Saffarids. A mixed Turkic and Persian culture later grew out of it. A last Samanid prince tried to win the land back and was killed in 1005."
+  },
+  "before": [
+    "Abbasid Caliphate",
+    "Saffarid dynasty"
+  ],
+  "after": [
+    "Karakhanids",
+    "Ghaznavid Empire",
+    "Buyid dynasty"
+  ],
+  "map": 900,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "a Persianate Sunni Muslim empire"
+      },
+      {
+        "ref": 1,
+        "quote": "at its greatest extent included northeastern Iran and Central Asia"
+      },
+      {
+        "ref": 1,
+        "quote": "The Samanid slave trade was the main trade income of the Samanid Empire"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Originally a Zoroastrian, Saman Khuda converted to Islam"
+      },
+      {
+        "ref": 1,
+        "quote": "rewarded the four sons of Asad ibn Saman for their aid against the rebel"
+      },
+      {
+        "ref": 1,
+        "quote": "who were made governors of territories under Abbasid suzerainty in 819"
+      },
+      {
+        "ref": 1,
+        "quote": "In 892, Ismail Samani, son of Ahmad, united the Samanids under his rule. It was also under him that the Samanids became effectively independent of the Abbasids"
+      },
+      {
+        "ref": 1,
+        "quote": "Ismail moved the capital of the Samanid dynasty from Samarkand to Bukhara"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "In the spring of 900, Amr clashed with Ismail near Balkh, but was defeated"
+      },
+      {
+        "ref": 1,
+        "quote": "attracted scholars such as Rudaki, Ferdowsi, and Avicenna. Under Samanid rule Bukhara was said to rival Baghdad in its glory"
+      },
+      {
+        "ref": 1,
+        "quote": "In 893, Ismail Samani invaded the territories of the Karluk Turks"
+      },
+      {
+        "ref": 1,
+        "quote": "The same year, he conducted a campaign to gather slaves, taking ten to fifteen thousand captives. The Samanid slave trade was the main trade income"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "By 945, the Turkic military slave faction (who were formerly recruited by the Samanid rulers in positions of governance) were fully in charge of the government"
+      },
+      {
+        "ref": 1,
+        "quote": "In 962, one of the ghulams, Alp Tigin, commander of the army in Khorasan, seized Ghazna"
+      },
+      {
+        "ref": 1,
+        "quote": "returned and took possession of Bukhara, meeting little resistance. The Samanid domains were split up between the Ghaznavids, who gained Khorasan, and the Karakhanids, who received Transoxiana; the Oxus River thus became the boundary"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the rise of new Persian as an administrative and literary language"
+      },
+      {
+        "ref": 1,
+        "quote": "the Samanids did more to revive Persian language and culture than did the Buyids or the Saffarids"
+      },
+      {
+        "ref": 1,
+        "quote": "This later contributed to the formation of the Turco-Persian culture"
+      },
+      {
+        "ref": 1,
+        "quote": "killed Isma'il in 1005. His death marked the defeat of the last attempt to restore the Samanid state"
+      }
+    ]
+  }
+}

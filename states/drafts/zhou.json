@@ -1,0 +1,117 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1046–256 BCE",
+  "summary": "The longest dynasty in the history of China: 790 years. In the second half its kings had little power, while their former vassals fought each other. In that restless time Confucianism and Taoism began.",
+  "facts": [
+    [
+      "Capital",
+      "Fengjing and Haojing (near Xi'an), later Luoyang"
+    ],
+    [
+      "Languages",
+      "Old Chinese"
+    ],
+    [
+      "Religion",
+      "Chinese folk religion, worship of ancestors and of Heaven"
+    ],
+    [
+      "Government",
+      "Monarchy with regional lords"
+    ],
+    [
+      "Founder",
+      "King Wu"
+    ]
+  ],
+  "parts": {
+    "began": "The Zhou came from the valley of the Wei River and were vassals of the Shang kings. Around 1046 BCE King Wu crossed the Yellow River with 45,000 men and 300 chariots and beat the last Shang king at Muye. To justify their rule, the Zhou taught the Mandate of Heaven: that Heaven itself gives a king the right to rule.",
+    "height": "The early kings held the Wei valley and the North China Plain with their armies. Relatives of the king ruled the regions as lords, a system that worked as long as the family ties were close. Bronze vessels of the Zhou are often considered the best of China. After a lost war in 977 BCE the power of the kings slowly declined.",
+    "ended": "In 771 BCE a rebel lord and his nomad allies sacked the capital and killed the king. The court moved east to Luoyang and never got its power back. The lords ruled as they liked and later called themselves kings. One of these states, Qin, ended the Zhou dynasty in 256 BCE and united China in 221 BCE.",
+    "left": "Confucianism, Taoism and Legalism, three great schools of Chinese thought, date from the later Zhou period, when rival lords gave travelling scholars a home. In the same time Chinese writing developed from the signs on bones and bronze to the seal script."
+  },
+  "before": [
+    "Shang dynasty"
+  ],
+  "after": [
+    "Chinese Warring States",
+    "Qin"
+  ],
+  "map": -999,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "existed for 790 years from until 256 BC, the longest span of any dynasty in Chinese history"
+      },
+      {
+        "ref": 1,
+        "quote": "The later Zhou period is also famous for the advent of three major Chinese philosophies: Confucianism, Taoism and Legalism."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Zhou, an area in the Wei River valley"
+      },
+      {
+        "ref": 1,
+        "quote": "As a vassal of the Shang kings Wu Yi and Wen Ding"
+      },
+      {
+        "ref": 1,
+        "quote": "Around 1046 BC, Wen's son Wu and his ally Jiang Ziya led an army of 45,000 men and 300 chariots across the Yellow River and defeated Di Xin at the Battle of Muye"
+      },
+      {
+        "ref": 1,
+        "quote": "he countered Zhou's crisis of legitimacy by expounding the doctrine of the Mandate of Heaven"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "had military control over territories centered on the Wei River valley and North China Plain"
+      },
+      {
+        "ref": 1,
+        "quote": "this decentralized system became strained as the familial relationships between the Zhou kings and the regional dynasties thinned over the generations"
+      },
+      {
+        "ref": 1,
+        "quote": "The Zhou period is often considered to be the zenith for the craft of Chinese bronzeware."
+      },
+      {
+        "ref": 2,
+        "quote": "until the disastrous Zhou–Chu War in 977 BC; thereafter, the Zhou court gradually declined in power"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 2,
+        "quote": "ended in 771 BC when Quanrong mercenaries hired by the rebel Marquis of Shen sacked the Zhou capital Fenghao"
+      },
+      {
+        "ref": 2,
+        "quote": "relocate east to Luoyi. This marked the beginning of the Eastern Zhou period, wherein central authority had been irreversibly eroded"
+      },
+      {
+        "ref": 1,
+        "quote": "rulers did not even entertain the pretense of vassalage of the Zhou court, instead proclaiming themselves fully independent kingdoms"
+      },
+      {
+        "ref": 1,
+        "quote": "until the Zhou were formally extinguished by the state of Qin in 256 BC. The Qin ultimately founded the imperial Qin dynasty in 221 BC after conquering all of China."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "flourished as rival lords patronized itinerant scholars"
+      },
+      {
+        "ref": 1,
+        "quote": "the predominant form of written Chinese became seal script, which evolved from the earlier oracle bone and bronze scripts"
+      }
+    ]
+  }
+}

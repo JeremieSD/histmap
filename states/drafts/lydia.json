@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 800–546 BCE",
+  "summary": "A kingdom in the west of what is now Turkey, famous for its gold and for coins that are among the oldest in the world. Its last king was Croesus, whose name still stands for great wealth.",
+  "facts": [
+    ["Capital", "Sardis"],
+    ["Languages", "Lydian"],
+    ["Religion", "Lydian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "Its beginnings are not clear. By about 800 BCE the Lydians were united to some degree around Sardis, but stories of earlier kings are myths. King Gyges came to power about 680 BCE, at a time when nomads from the north, the Cimmerians, were destroying neighbouring Phrygia. His family made Lydia the new power of the region.",
+    "height": "King Alyattes (635–585 BCE) made an empire that held all of western Anatolia. His war against the Medes ended in 585 BCE because the sun went dark during a battle, and both sides took it as a sign. Lydia struck coins of electrum, a mix of gold and silver; Croesus later issued gold coins of a fixed purity.",
+    "ended": "Croesus ruled the Greek cities on the mainland coast and paid for the great temple of Artemis at Ephesus. When Cyrus of Persia rose in the east, Croesus attacked him. Cyrus followed him home and took Sardis, by tradition in 546 BCE, though the date is not certain. Lydia became a Persian province.",
+    "left": "Coins are its best-known legacy. Large burial mounds of the Lydians still stand at Bin Tepe. The Romans used the name again for a province with Sardis as its capital."
+  },
+  "before": ["Hittite Empire", "Phrygia"],
+  "after": ["Achaemenid Empire"],
+  "map": -599,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "They are known in part for the world's first coinage, and rapid expansion based on their immense wealth in gold" },
+      { "ref": 1, "quote": "Lydian coins, made of electrum, are among the oldest in existence" },
+      { "ref": 1, "quote": "who became associated with great wealth" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "At approximately around 800 BC, the Lydian people appear to have established their presence and achieved some degree of political cohesion" },
+      { "ref": 1, "quote": "these sources are steeped in mythology and lack historical credibility" },
+      { "ref": 1, "quote": "Gyges's rise to power happened in the context of a period of turmoil following the invasion of the Cimmerians, a nomadic people from the Pontic steppe who had invaded Western Asia, who around 675 BC destroyed the previous major power in Anatolia, the kingdom of Phrygia" },
+      { "ref": 1, "quote": "The Mermnad Empire (680–546 BC)" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Alyattes, who would transform Lydia into a powerful empire" },
+      { "ref": 1, "quote": "year_leader4: 635–585 BC" },
+      { "ref": 1, "quote": "At its greatest extent, during the 7th century BC, it covered all of western Anatolia" },
+      { "ref": 1, "quote": "until a solar eclipse occurred in 585 BC during a battle … which both sides interpreted as an omen to end the war" },
+      { "ref": 1, "quote": "the first true gold coins with a standardised purity for general circulation" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "he subjugated all of mainland Ionia, Aeolis, and Doris" },
+      { "ref": 1, "quote": "Croesus paid for the construction of the temple of Artemis at Ephesus" },
+      { "ref": 1, "quote": "Croesus responded by attacking Pteria" },
+      { "ref": 1, "quote": "Cyrus won and captured the capital city of Sardis by 546 BC. Lydia became a province (satrapy) of the Persian Empire" },
+      { "ref": 1, "quote": "there are currently no ways of dating the end of the Lydian kingdom" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "The ancient burial mounds at Bin Tepe are among the largest on Earth" },
+      { "ref": 1, "quote": "Lydia was revived as the name of a separate Roman province, much smaller than the former satrapy, with its capital at Sardis" }
+    ]
+  }
+}

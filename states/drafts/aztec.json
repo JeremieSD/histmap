@@ -1,0 +1,168 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1428–1521",
+  "summary": "An alliance of three cities in the Valley of Mexico that made most of central Mexico pay tribute in less than a century. The Spanish destroyed it in 1521 with a great army of its native enemies.",
+  "facts": [
+    [
+      "Capital",
+      "Tenochtitlan"
+    ],
+    [
+      "Languages",
+      "Nahuatl and many others"
+    ],
+    [
+      "Religion",
+      "Aztec religion, with the war god Huitzilopochtli as god of the empire"
+    ],
+    [
+      "Government",
+      "Alliance that ruled through local kings"
+    ]
+  ],
+  "parts": {
+    "began": "The Mexica, now often called Aztecs, came from the north around 1250, when others already had the good land. In 1325 they founded Tenochtitlan on an island in a lake. For a century they fought for stronger neighbours. In 1428 they and their allies defeated the city of Azcapotzalco, which had taken tribute from them. Tenochtitlan, Texcoco and Tlacopan divided its land.",
+    "height": "In the early 16th century about 6 million people lived under the alliance, between the Gulf of Mexico and the Pacific, and Tenochtitlan gave the orders. A conquered king could stay if he paid tribute twice a year and sent soldiers. Cotton cloth and cocoa beans were money. Warriors tried to capture enemies rather than kill them, and sacrificed people to the war god.",
+    "ended": "Hernán Cortés landed in 1519 with about 630 men. He found allies in Tlaxcala, the great enemy of the Aztecs, came to Tenochtitlan as a guest and made the emperor, Moctezuma II, his prisoner. While Cortés was away, one of his officers massacred Aztec nobles. Cortés came back with up to 100,000 warriors, and in August 1521 the empire fell.",
+    "left": "The Spanish put New Spain in its place and in 1525 executed the last emperor, Cuauhtémoc. The capital was also called Mexico-Tenochtitlan, and the first half of that name is now the name of a country. Books in pictures tell the Aztecs' own history."
+  },
+  "before": [
+    "Azcapotzalco",
+    "Tenochtitlan",
+    "Texcoco",
+    "Tlacopan",
+    "Chalco"
+  ],
+  "after": [
+    "New Spain"
+  ],
+  "map": 1519,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "was an alliance of three Nahua city-states"
+      },
+      {
+        "ref": 1,
+        "quote": "The alliance controlled most of central Mexico at its height"
+      },
+      {
+        "ref": 1,
+        "quote": "the combined forces of the Spanish conquistadores and their native allies"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "They entered the Basin of Mexico around the year 1250, and, by then, most of the good agricultural land had already been claimed"
+      },
+      {
+        "ref": 1,
+        "quote": "founded their new city Tenochtitlan on this island in the year ōme calli (or \"Two House\", 1325 AD)"
+      },
+      {
+        "ref": 1,
+        "quote": "allied with the city of Azcapotzalco and paid tribute to its ruler"
+      },
+      {
+        "ref": 1,
+        "quote": "went to war against Azcapotzalco, emerging victorious in 1428"
+      },
+      {
+        "ref": 1,
+        "quote": "The Tepanec lands were carved up among the three cities"
+      },
+      {
+        "ref": 1,
+        "quote": "eastern portion of the lake basin"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year2: Early 16th century … stat_pop2: 6 million"
+      },
+      {
+        "ref": 1,
+        "quote": "extended its power to the shores of the Gulf of Mexico and the Pacific Ocean"
+      },
+      {
+        "ref": 1,
+        "quote": "the lands of the alliance were effectively ruled from Tenochtitlan"
+      },
+      {
+        "ref": 1,
+        "quote": "so long as they agreed to pay semi-annual tribute to the alliance, as well as supply military forces"
+      },
+      {
+        "ref": 1,
+        "quote": "cotton cloth quantity and traditionally also cocoa beans"
+      },
+      {
+        "ref": 1,
+        "quote": "marked by a focus on capturing enemies rather than killing them"
+      },
+      {
+        "ref": 1,
+        "quote": "a ritual of human sacrifice honoring Huitzilopochtli"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "landed in Yucatán in 1519 with approximately 630 men"
+      },
+      {
+        "ref": 1,
+        "quote": "secured an alliance with the people of Tlaxcala"
+      },
+      {
+        "ref": 1,
+        "quote": "their arch-enemy Tlaxcala"
+      },
+      {
+        "ref": 1,
+        "quote": "they were greeted as guests"
+      },
+      {
+        "ref": 1,
+        "quote": "as a prisoner of Cortés for several months"
+      },
+      {
+        "ref": 1,
+        "quote": "his second-in-command Pedro de Alvarado massacred a group of Aztec nobility"
+      },
+      {
+        "ref": 1,
+        "quote": "with a combined army of up to 100,000 warriors"
+      },
+      {
+        "ref": 1,
+        "quote": "year_end: 1521 … date_end: 13 August"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "s1: New Spain"
+      },
+      {
+        "ref": 1,
+        "quote": "before finally executing him in 1525"
+      },
+      {
+        "ref": 1,
+        "quote": "capital: Mexico-Tenochtitlan (de facto)"
+      },
+      {
+        "ref": 1,
+        "quote": "today: Mexico"
+      },
+      {
+        "ref": 1,
+        "quote": "Pictographic codices in which the Aztecs recorded their history"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1154–1214",
+  "summary": "The lands of one family, the Plantagenets: England, the west of France, and parts of Ireland and Wales. For sixty years a king of England held a large part of France, lived mostly there, and competed with the French king.",
+  "facts": [
+    [
+      "Capital",
+      "None; the court was usually at Angers and Chinon"
+    ],
+    [
+      "Languages",
+      "Old French, Medieval Latin, Middle English, Old Occitan, Middle Welsh, Middle Irish"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism"
+    ],
+    [
+      "Government",
+      "Feudal monarchy"
+    ],
+    [
+      "Founder",
+      "Henry II of England"
+    ]
+  ],
+  "parts": {
+    "began": "Henry of Anjou built it by inheritance and marriage. From his father he had Normandy and Anjou; the word \"Angevin\" comes from Anjou. In 1152 he married Eleanor of Aquitaine and gained her duchy in the southwest of France. In 1154 he became King Henry II of England through the claim of his mother, Matilda.",
+    "height": "Henry II took control of Brittany in 1166, and an invasion of Ireland began in 1169. He moved so quickly between his lands that the French king said he seemed to fly rather than to travel by horse or ship. Yet for his lands in France, Henry owed homage to that same king.",
+    "ended": "Henry's son John lost most of it to Philip II of France. Normandy surrendered in 1204, and the castles of Chinon and Loches fell by 1205. In 1214 John tried to win the land back, but some of his allies deserted him. After the French victory at Bouvines he kept, of his lands in France, only Guyenne and Gascony in the southwest.",
+    "left": "The quarrel over these lands continued and led to the Hundred Years' War (1337–1453). In that war the kings of England took much of France again and then lost it for good. The English claim to rule Ireland also began in this time: Henry made his son John the first Lord of Ireland in 1177."
+  },
+  "before": [
+    "Duchy of Normandy",
+    "Kingdom of England",
+    "Kingdom of France",
+    "Duchy of Aquitaine",
+    "Gaelic Ireland"
+  ],
+  "after": [
+    "Kingdom of England",
+    "Kingdom of France",
+    "Lordship of Ireland"
+  ],
+  "map": 1200,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "was the collection of territories held by the House of Plantagenet during the 12th and 13th centuries, when they ruled over an area covering roughly all of present-day England, western France, and parts of Ireland and Wales"
+      },
+      {
+        "ref": 1,
+        "quote": "the Plantagenets held court primarily on the continent at Angers in Anjou and at Chinon in Touraine"
+      },
+      {
+        "ref": 1,
+        "quote": "bringing in a period of rivalry between the dynasties"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "who succeeded his father Geoffrey as duke of Normandy and count of Anjou (from the latter of which the term Angevin is derived). Henry married Eleanor of Aquitaine in 1152, acquiring the Duchy of Aquitaine, and inherited his mother Empress Matilda's claim to the English throne, succeeding his rival Stephen in 1154"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "By 1166, it became apparent that Conan was unable to independently maintain order in Brittany, and in response Henry seized control"
+      },
+      {
+        "ref": 1,
+        "quote": "date_event1: 1169–1177"
+      },
+      {
+        "ref": 1,
+        "quote": "\"The king of England is now in Ireland, now in England, now in Normandy, he seems rather to fly than to go by horse or ship.\""
+      },
+      {
+        "ref": 1,
+        "quote": "to whom they also owed feudal homage for their French possessions"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Henry's son King John was defeated in the Anglo-French War (1213–1214) by Philip II of France following the Battle of Bouvines. John lost control of most of his continental possessions, apart from Guyenne and Gascony in southern Aquitaine"
+      },
+      {
+        "ref": 1,
+        "quote": "in June 1204 Normandy capitulated with the surrender of Arques, Rouen, and Verneuil. Tours, Chinon, and Loches had fallen by 1205"
+      },
+      {
+        "ref": 1,
+        "quote": "the desertion of his Poitevin allies forced a retreat back to La Rochelle"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "This defeat set the scene for further conflicts between England and France, leading up to the Hundred Years' War (1337–1453), in which the Plantagenets re-established dominion over much of western, central, and northern France before losing their possessions again, this time permanently"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1177 Henry made his son John the first Lord of Ireland"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1955–1975",
+  "summary": "The anti-communist state in the south of divided Vietnam, with its capital at Saigon. In 1968 half a million American soldiers were there to defend it against the Viet Cong and North Vietnam, but it fell in 1975.",
+  "facts": [
+    [
+      "Capital",
+      "Saigon"
+    ],
+    [
+      "Languages",
+      "Vietnamese"
+    ],
+    [
+      "Government",
+      "Authoritarian presidential republic; military juntas 1963–1967; then a semi-presidential republic"
+    ],
+    [
+      "Founder",
+      "Ngô Đình Diệm"
+    ]
+  ],
+  "parts": {
+    "began": "In 1949 the French and Vietnamese nationalists set up the State of Vietnam under the former emperor Bảo Đại, as a rival to the communists of Ho Chi Minh. The Geneva conference of 1954 left it only the south. In 1955 its prime minister, Ngô Đình Diệm, removed Bảo Đại in a referendum full of fraud and proclaimed a republic.",
+    "height": "Diệm ruled as an autocrat, turned the Buddhists against him, and was killed in 1963 in an army coup that the United States had quietly approved. Generals followed him, and in 1967 a constitution that promised democratic freedoms. All this time the war against the Viet Cong grew. In February 1968 over a million South Vietnamese and 500,000 American soldiers were in the field.",
+    "ended": "A truce was signed in Paris in January 1973, but the fighting went on almost at once, and the oil price shock of that year hurt the economy. In 1975 the North Vietnamese army and the Viet Cong invaded in force. Saigon fell on 30 April, while the United States evacuated its staff and many South Vietnamese whom the winners might persecute.",
+    "left": "In July 1976 south and north were merged into the Vietnam of today, and Saigon was renamed Ho Chi Minh City. When the embassy in Washington closed, it gave 527 reels of South Vietnamese film to the Library of Congress, which still has them."
+  },
+  "before": [
+    "French Indochina",
+    "State of Vietnam"
+  ],
+  "after": [
+    "Vietnam"
+  ],
+  "map": 1956,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "500,000 U.S. soldiers"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "In 1949, during the First Indochina War, Vietnamese nationalists and the French established the State of Vietnam (SVN), led by former emperor Bảo Đại, as an anticommunist alternative to the communist DRV"
+      },
+      {
+        "ref": 1,
+        "quote": "After the 1954 Geneva Conference, the DRV took control of North Vietnam, while the SVN administered South Vietnam"
+      },
+      {
+        "ref": 1,
+        "quote": "A 1955 referendum on the state's future form of government was widely marred by electoral fraud and resulted in the deposal of Bảo Đại by Prime Minister Ngô Đình Diệm, who proclaimed himself president of the new republic on 26 October 1955"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "His authoritarian tendencies provoked resentment"
+      },
+      {
+        "ref": 1,
+        "quote": "led to the Buddhist crisis, provoking protests and civil resistance"
+      },
+      {
+        "ref": 1,
+        "quote": "Diệm was killed in a CIA-backed military coup led by general Dương Văn Minh in 1963, and a series of short-lived military governments followed which ended in 1967 with General Nguyễn Cao Kỳ ratifying a constitution which formally granted liberal democratic freedoms"
+      },
+      {
+        "ref": 1,
+        "quote": "the Tet Offensive of February 1968, when there were over a million South Vietnamese soldiers, 500,000 U.S. soldiers"
+      },
+      {
+        "ref": 1,
+        "quote": "Diệm was overthrown in a coup on 1 November 1963 with the tacit approval of the US"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Despite a truce agreement under the Paris Peace Accords, concluded in January 1973 after five years of on-and-off negotiations, fighting continued almost immediately afterwards"
+      },
+      {
+        "ref": 1,
+        "quote": "The oil price shock of October 1973 caused significant damage to the South Vietnamese economy"
+      },
+      {
+        "ref": 1,
+        "quote": "launched a major combined-arms conventional invasion in 1975. Communist forces overran Saigon on 30 April 1975"
+      },
+      {
+        "ref": 1,
+        "quote": "the United States undertook a massive evacuation of US government personnel as well as high-ranking members of the ARVN and other South Vietnamese who were seen as potential targets for persecution by the Communists"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "merged to form the Socialist Republic of Vietnam; Saigon was renamed Ho Chi Minh City"
+      },
+      {
+        "ref": 1,
+        "quote": "donated 527 reels of South Vietnamese-produced film to the Library of Congress during the embassy's closure following the Fall of Saigon, which are in the Library to this day"
+      }
+    ]
+  }
+}

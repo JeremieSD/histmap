@@ -1,0 +1,155 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1464–1591",
+  "summary": "The empire that took over from Mali on the middle Niger River and grew larger and richer than it. It ruled the trading cities of Gao, Timbuktu and Djenné. A Moroccan army with guns brought it down in a single battle.",
+  "facts": [
+    [
+      "Capital",
+      "Gao"
+    ],
+    [
+      "Main cities",
+      "Timbuktu, Djenné"
+    ],
+    [
+      "Religion",
+      "Islam and the older religion of the Songhai"
+    ],
+    [
+      "Government",
+      "Monarchy under an emperor"
+    ]
+  ],
+  "parts": {
+    "began": "The Songhai, a people of the Niger River, had a small kingdom at Gao by the 10th century. Mali took it around 1300, but lost its hold on the city when its own rulers quarrelled. From 1464 King Sonni Ali conquered the land around. He took Timbuktu in 1468, and Djenné only after a siege of seven years.",
+    "height": "The empire was at its best under Askia the Great, a general who seized the throne in 1493. He kept a standing army, had canals dug, set standard weights and measures in the markets and brought Muslim scholars to Timbuktu. Caravans carried gold, salt from the mines of Taghaza, and slaves across the Sahara.",
+    "ended": "Coups and civil wars weakened the empire after Askia was deposed in 1528. In 1591 an army of the sultan of Morocco, who wanted the gold and salt trade, came over the Sahara with thousands of guns. At Tondibi gunfire started a cattle stampede that broke the larger Songhai army. Gao, Timbuktu and Djenné were sacked.",
+    "left": "Morocco could not hold so large a land, and it broke into dozens of small kingdoms. The Songhai nobles went south into what is now Niger and ruled there. France removed the last of these rulers, the Askia of Dendi, in 1901."
+  },
+  "before": [
+    "Mali Empire",
+    "Gao Empire"
+  ],
+  "after": [
+    "Pashalik of Timbuktu",
+    "Saadi Sultanate",
+    "Dendi Kingdom"
+  ],
+  "map": 1530,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "the Songhai surpassed the Malian Empire in area, wealth, and power"
+      },
+      {
+        "ref": 1,
+        "quote": "Sonni Ali established Gao as the empire's capital"
+      },
+      {
+        "ref": 1,
+        "quote": "The Songhai Empire collapsed after the defeat at the Battle of Tondibi in 1591"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "By the 10th century, the Songhai chiefs had established Gao as a small kingdom"
+      },
+      {
+        "ref": 1,
+        "quote": "Around 1300, Gao had become prosperous enough to attract the Mali Empire's attention. Mali conquered the city"
+      },
+      {
+        "ref": 1,
+        "quote": "Conflict in the Malian homeland made it impossible to maintain control of Gao"
+      },
+      {
+        "ref": 1,
+        "quote": "Sonni Ali reigned from 1464 to 1492"
+      },
+      {
+        "ref": 1,
+        "quote": "He annexed Timbuktu in 1468"
+      },
+      {
+        "ref": 1,
+        "quote": "After a seven-year siege, he was able to starve them into surrender"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "was overthrown by Muhammad Ture, one of his father's generals"
+      },
+      {
+        "ref": 1,
+        "quote": "Askiya dynasty begins"
+      },
+      {
+        "ref": 1,
+        "quote": "date_event2: 1493"
+      },
+      {
+        "ref": 1,
+        "quote": "the Songhai military possessed a full-time corps of warriors"
+      },
+      {
+        "ref": 1,
+        "quote": "demanded the building of canals to enhance agriculture, eventually increasing trade, and introduced a system of weights and measures"
+      },
+      {
+        "ref": 1,
+        "quote": "recruited Muslim scholars from Egypt and Morocco to teach at the Sankore Mosque in Timbuktu"
+      },
+      {
+        "ref": 1,
+        "quote": "trans-Saharan trade flourished, and the salt mines of Taghaza were brought within the empire's boundaries"
+      },
+      {
+        "ref": 1,
+        "quote": "the trans-Saharan trade in salt, gold and slaves"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In 1528, Askia's children revolted against him"
+      },
+      {
+        "ref": 1,
+        "quote": "political chaos and several civil wars within the empire ensured the empire's continued decline"
+      },
+      {
+        "ref": 1,
+        "quote": "The Moroccan invasion of Songhai was mainly to seize and revive the trans-Saharan trade in salt, gold and slaves"
+      },
+      {
+        "ref": 1,
+        "quote": "the invading Moroccan army included thousands of arquebusiers"
+      },
+      {
+        "ref": 1,
+        "quote": "at the 1591 Battle of Tondibi, Songhai forces, despite vastly superior numbers, were routed by a cattle stampede triggered by the Saadi's gunpowder weapons. Judar proceeded to sack Gao, Timbuktu and Djenné"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Governing so vast an empire proved too much for the Saadi dynasty. They soon relinquished control of the region, letting it splinter into dozens of smaller kingdoms"
+      },
+      {
+        "ref": 1,
+        "quote": "the nobles moved south to an area known today as Songhai in current Niger"
+      },
+      {
+        "ref": 1,
+        "quote": "event_post: French depose last Askia of the Dendi"
+      },
+      {
+        "ref": 1,
+        "quote": "date_post: 1901"
+      }
+    ]
+  }
+}

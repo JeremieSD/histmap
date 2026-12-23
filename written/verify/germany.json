@@ -1,0 +1,82 @@
+[
+ {
+  "where": "armed text",
+  "claim": "No armed conflict takes place in Germany.",
+  "ref": "l1",
+  "quote": "has no conflict on the territory of this country"
+ },
+ {
+  "where": "armed text",
+  "claim": "Authorities see threats from internationally connected jihadist networks, far-right groups and far-left militants",
+  "ref": "l3",
+  "quote": "Contemporary threats include internationally connected jihadist networks, far‑right groups, and far‑left militants"
+ },
+ {
+  "where": "armed text",
+  "claim": "and regularly disrupt planned attacks.",
+  "ref": "l3",
+  "quote": "with authorities regularly disrupting planned attacks and monitoring radicalisation within the country"
+ },
+ {
+  "where": "armed text",
+  "claim": "On 5 August a court in Hamburg convicted seven members and one supporter of an extremist group, Last Defense Wave, of attempted murder, arson and membership of a terrorist organisation",
+  "ref": 2,
+  "quote": "5 August – The Hanseatic Higher Regional Court in Hamburg convicts seven members and one supporter of the \"Last Defense Wave\" extremist group and sentences them to prison for attempted murder, arson, aggravated assault, and being members of a terrorist organisation"
+ },
+ {
+  "where": "armed text",
+  "claim": "the group had attacked asylum seeker shelters.",
+  "ref": 2,
+  "quote": "for planning and carrying out arson and bomb attacks on asylum seeker shelters"
+ },
+ {
+  "where": "armed text",
+  "claim": "Two parties, Freie Sachsen and the Bavaria Party, want separate states of Saxony and Bavaria; neither has a known armed group.",
+  "ref": "l2",
+  "quote": "Saxony | Upper Saxons | Saxony | Freie Sachsen Bavaria | Bavarians | Bavaria | Bayernpartei"
+ },
+ {
+  "where": "armed text",
+  "claim": "Two parties, Freie Sachsen and the Bavaria Party, want separate states of Saxony and Bavaria; neither has a known armed group.",
+  "ref": "l2",
+  "quote": null,
+  "why": "The list has the column 'Other groups' and it is empty for Saxony and Bavaria (the rows have only a party)."
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "Berlin and the region around it",
+  "ref": "p1",
+  "quote": "In March 2024 the group claimed an arson attack on a pylon that supplies the Tesla factory near Berlin."
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "Protest against fossil fuel energy and the power demand of AI data centres, which it says speed up climate change and mass surveillance",
+  "ref": "p1",
+  "quote": "framed the act as a protest against fossil fuel energy and the power demand of AI data centres, which it said speed up climate change and mass surveillance"
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "Claimed an arson attack in January 2026 on power cables in southwest Berlin that cut power to nearly 50,000 homes and businesses for days.",
+  "ref": "p1",
+  "quote": "An arson attack on 3 or 4 January 2026 on high-voltage cables near the Lichterfelde heat and power station in southwest Berlin cut power to nearly 50,000 homes and businesses for several days. The left-wing Vulkangruppe (Volcano Group) claimed it"
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "Police called its claim credible",
+  "ref": "p1",
+  "quote": "claimed it in a statement that police called credible"
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "Berlin's mayor called the attack terrorism.",
+  "ref": "p1",
+  "quote": "Berlin's mayor called it terrorism."
+ },
+ {
+  "where": "Vulkangruppe",
+  "claim": "stance other",
+  "ref": "p1",
+  "quote": null,
+  "why": "Stance 'other': the sources call it a left-wing group that attacks power, rail and communications infrastructure; no source says it fights the state in a campaign or is in a truce."
+ }
+]

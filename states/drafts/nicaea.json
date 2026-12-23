@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1204–1261",
+  "summary": "The largest of three Greek states that carried on the Byzantine Empire after crusaders took Constantinople in 1204. It was an empire in exile in northwestern Anatolia, in today's Turkey. In 1261 it won the old capital back.",
+  "facts": [["Capital", "Nicaea (İznik) in name, Nymphaion (Kemalpaşa) in practice"], ["Languages", "Greek"], ["Religion", "Greek Orthodoxy"], ["Founder", "Theodore I Laskaris"]],
+  "parts": {
+    "began": "When crusaders stormed Constantinople in 1204, the nobleman Theodore Laskaris fled to the city of Nicaea. Other Greek nobles set up states in Epirus and Trebizond. The crusaders' own Latin Empire was weakened by a defeat against the Bulgarians, and Theodore took much of northwestern Anatolia. He assumed the old imperial titles and had a new patriarch crown him.",
+    "height": "Under John III Vatatzes, from 1222 to 1254, Nicaea spread across the Aegean Sea into Europe. It took most of Thrace and Macedonia and the great city of Thessalonica, until it surrounded the Latin Empire. In the east the Mongols broke the power of its Turkish neighbours, the Seljuks, and spared Nicaea.",
+    "ended": "In 1259 the general Michael Palaiologos, guardian of a child emperor, made himself emperor beside him. In July 1261, while most of the Latin army was away, a small force of his men got into Constantinople; by one account, guards opened a gate. The Byzantine Empire was restored there under Michael. He had the boy, the lawful emperor, blinded and locked up.",
+    "left": "The restored Byzantine Empire was its continuation. It spent the wealth of Nicaea on Constantinople and on wars in Europe, and moved soldiers away from the eastern border. By about 1300 Turks had conquered nearly all the land that had been Nicaea's; the city itself, now İznik, fell in 1331."
+  },
+  "before": ["Byzantine Empire", "Empire of Thessalonica"],
+  "after": ["Byzantine Empire"],
+  "map": 1241,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was the largest of the three Greek rump states founded by the aristocracy of the Byzantine Empire that fled when Constantinople was occupied" }, { "ref": 1, "quote": "in the Byzantine holdings of northwestern Anatolia, and lasted from 1204 to 1261, when it recaptured Constantinople" }],
+    "began": [{ "ref": 1, "quote": "realizing the situation in Constantinople was hopeless, fled to the city of Nicaea in Bithynia" }, { "ref": 1, "quote": "Greek successor states of the Byzantine Empire sprang up in Epirus, Trebizond, and Nicaea" }, { "ref": 1, "quote": "Theodore was able to capture much of northwestern Anatolia after the Bulgarian defeat of Latin Emperor Baldwin I in the Battle of Adrianople" }, { "ref": 1, "quote": "The new patriarch crowned Theodore emperor" }],
+    "height": [{ "ref": 1, "quote": "year_leader2: 1222–1254" }, { "ref": 1, "quote": "John III expanded his territory across the Aegean Sea" }, { "ref": 1, "quote": "recovered most of Thrace and Macedonia, and proceeded to incorporate Thessalonica into his realm. By 1248, John had defeated the Bulgarians and surrounded the Latin Empire" }, { "ref": 1, "quote": "they ended up eliminating the Seljuk threat to Nicaea" }],
+    "ended": [{ "ref": 1, "quote": "since he was still a child he was put under the regency of the general Michael Palaiologos. Michael proclaimed himself co-emperor (as Michael VIII) in 1259" }, { "ref": 1, "quote": "In July 1261, as most of the Latin army was fighting elsewhere, Alexios was able to convince the guards to open the gates of the city" }, { "ref": 1, "quote": "restoring the Byzantine Empire" }, { "ref": 1, "quote": "was later blinded on Michael's orders … he was exiled and imprisoned in a fortress in Bithynia" }],
+    "left": [{ "ref": 1, "quote": "were stripped of their wealth, which was used to rebuild Constantinople and to fund numerous wars in Europe" }, { "ref": 1, "quote": "Soldiers were transferred from Asia Minor to Europe, leaving the old frontier relatively undefended" }, { "ref": 1, "quote": "By c. 1300, nearly the whole of the former Empire of Nicaea had been conquered by the Turks" }, { "ref": 1, "quote": "the fall of Bursa in 1326, Nicaea in 1331" }]
+  }
+}

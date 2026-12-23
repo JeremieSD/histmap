@@ -1,0 +1,465 @@
+[
+ {
+  "where": "armed text",
+  "claim": "India has several separate armed conflicts.",
+  "ref": "l1",
+  "quote": "Insurgency in Northeast India [...] Insurgency in Jammu and Kashmir; ** Naxalite–Maoist insurgency | Asia | India; Myanmar; Bhutan"
+ },
+ {
+  "where": "armed text",
+  "claim": "In the north-east, insurgency has declined rapidly since the mid-2010s",
+  "ref": "l3",
+  "quote": "Since the mid-2010s, insurgency in the region has seen a rapid decline"
+ },
+ {
+  "where": "armed text",
+  "claim": "but separatist groups remain",
+  "ref": "l3",
+  "quote": "status: Ongoing as a low-level insurgency"
+ },
+ {
+  "where": "armed text",
+  "claim": "since May 2023 ethnic violence between Meitei and Kuki-Zo people in Manipur",
+  "ref": "l5",
+  "quote": "On 3 May 2023, ethnic violence erupted in India's north-eastern state of Manipur between the Meitei people, a majority that lives in the Imphal Valley, and the Kuki-Zo tribal community from the surrounding hills."
+ },
+ {
+  "where": "armed text",
+  "claim": "has killed 306 people by government count (as of 3 September 2026)",
+  "ref": "l5",
+  "quote": "According to government figures, as of 3 September 2026, 306 people have been killed in the violence"
+ },
+ {
+  "where": "armed text",
+  "claim": "In Jammu and Kashmir, Pakistan-based militant groups are engaged in the insurgency",
+  "ref": "l19",
+  "quote": "is a Pakistan-based Islamist militant organization that has been engaged in the Kashmir insurgency since 1989"
+ },
+ {
+  "where": "armed text",
+  "claim": "In Jammu and Kashmir, Pakistan-based militant groups are engaged in the insurgency",
+  "ref": "l22",
+  "quote": "Kashmir * Proposed: independence or autonomy for Jammu and Kashmir from India or unification with Pakistan [...] ** Militant organizations: Lashkar-e-Taiba, Hizbul Mujahideen, Jaish-e-Mohammed, Jammu Kashmir Liberation Front"
+ },
+ {
+  "where": "armed text",
+  "claim": "Lashkar-e-Taiba, Jaish-e-Mohammed and Hizbul Mujahideen are linked to Pakistan's intelligence service, the ISI",
+  "ref": "l9",
+  "quote": "It has been supported by Pakistan’s intelligence agency, the Inter-Services Intelligence (ISI), and is often viewed as a proxy militant organisation used by Pakistan against India"
+ },
+ {
+  "where": "armed text",
+  "claim": "Lashkar-e-Taiba, Jaish-e-Mohammed and Hizbul Mujahideen are linked to Pakistan's intelligence service, the ISI",
+  "ref": "l10",
+  "quote": "JeM was allegedly created with the support of Pakistan's Inter-Services Intelligence (ISI)"
+ },
+ {
+  "where": "armed text",
+  "claim": "Lashkar-e-Taiba, Jaish-e-Mohammed and Hizbul Mujahideen are linked to Pakistan's intelligence service, the ISI",
+  "ref": "l19",
+  "quote": "It was supported, since its inception, by Pakistan's Inter-Services Intelligence"
+ },
+ {
+  "where": "armed text",
+  "claim": "India declared victory over the Maoist (Naxalite) insurgency on 30 March 2026",
+  "ref": "p2",
+  "quote": "On 30 March 2026, India declared victory in the insurgency."
+ },
+ {
+  "where": "armed text",
+  "claim": "after almost 60 years",
+  "ref": "p2",
+  "quote": "It started after the 1967 Naxalbari uprising."
+ },
+ {
+  "where": "armed text",
+  "claim": "after almost 60 years",
+  "ref": "p2",
+  "quote": null,
+  "why": "A sum: the insurgency started after 1967 (quote above) and victory was declared in 2026, so 59 years."
+ },
+ {
+  "where": "armed text",
+  "claim": "two of its commanders are still at large and say that they will fight on",
+  "ref": "p2",
+  "quote": "other than two commanders at large. These senior commanders pledged to continue the armed struggle."
+ },
+ {
+  "where": "armed text",
+  "claim": "The Uppsala Conflict Data Program counted 609 deaths in 2025 and 77 in the first nine months of 2026.",
+  "ref": "l29",
+  "quote": "Uppsala Conflict Data Program [...] 2025: 609; 2026, first three quarters, provisional: 77."
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Jammu and Kashmir and attacks elsewhere in India; based in Muridke, Pakistan",
+  "ref": "l9",
+  "quote": "headquarters: Muridke, Punjab, Pakistan"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Jammu and Kashmir and attacks elsewhere in India; based in Muridke, Pakistan",
+  "ref": "l9",
+  "quote": "been responsible for terrorist attacks on civilians in India [...] in the insurgency in Indian-administered Jammu and Kashmir"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Merge the whole of Kashmir with Pakistan",
+  "ref": "l9",
+  "quote": "The organisation's primary stated objective is to merge the whole of Kashmir with Pakistan."
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "The UN lists it as a terrorist group.",
+  "ref": "l9",
+  "quote": "It has been designated as a terrorist group by the United Nations and numerous other countries"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "It is blamed for the 2008 Mumbai attacks, the 2025 Pahalgam attack and the 2026 Kulgam attack",
+  "ref": "l9",
+  "quote": "2008 Mumbai attacks, 2025 Pahalgam attack and the 2026 Kulgam attack"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "is often described as a proxy that Pakistan's intelligence service uses against India",
+  "ref": "l9",
+  "quote": "is often viewed as a proxy militant organisation used by Pakistan against India"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Indian security forces killed two of its commanders in 2026.",
+  "ref": "2",
+  "quote": "Hashim Moosa, a top Lashkar-e-Taiba commander and the mastermind of the 2025 Pahalgam attack is killed in an encounter with security forces in Budgam, Jammu and Kashmir."
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Indian security forces killed two of its commanders in 2026.",
+  "ref": "2",
+  "quote": "Mohammed Lateef Bhat, a local Lashkar-e-Taiba commander wanted for the 2026 Kulgam attack is killed in an encounter with security forces near a mosque in Kulgam."
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "Jammu and Kashmir",
+  "ref": "l21",
+  "quote": "actively engaged in the insurgency in Jammu and Kashmir"
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "Freedom of Jammu and Kashmir from India, as the group presents itself",
+  "ref": "p1",
+  "quote": "portrays itself as an indigenous Kashmiri resistance movement fighting for the freedom of Jammu and Kashmir from India"
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "Formed after the 2019 abrogation of the special status of Jammu and Kashmir.",
+  "ref": "l21",
+  "quote": "Formed using cadres of militant groups Lashkar-e-Taiba and Hizbul Mujahideen in the aftermath of the 2019 abrogation of the special status of Jammu and Kashmir"
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "It is blamed for attacks on civilians, including Kashmiri Hindus and tourists, and on security forces.",
+  "ref": "l21",
+  "quote": "The group is responsible for attacks on and killings of civilians, including those from religious minority communities such as Kashmiri Hindus, government employees, labourers and business owners, local politicians, and tourists, as well as for several attacks on Indian armed and police forces."
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "India and the United States list it as a terrorist organisation.",
+  "ref": "l21",
+  "quote": "designated as a terrorist organization by India and the United States"
+ },
+ {
+  "where": "The Resistance Front",
+  "claim": "It calls the US listing politically motivated.",
+  "ref": "p1",
+  "quote": "In July 2025 it rejected its designation as a terrorist group by the United States, calling it politically motivated."
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "Kashmir and attacks elsewhere in India; based in Bahawalpur, Pakistan",
+  "ref": "l10",
+  "quote": "headquarters: Bahawalpur, Pakistan"
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "Kashmir and attacks elsewhere in India; based in Bahawalpur, Pakistan",
+  "ref": "l10",
+  "quote": "which is using it to carry out terrorist attacks in Kashmir and rest of India"
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "Separate Jammu and Kashmir from India and join it to Pakistan",
+  "ref": "l10",
+  "quote": "The group's primary motive is to separate Jammu and Kashmir from India and integrate it into Pakistan."
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "Has attacked civilian, economic and military targets in India since 2000.",
+  "ref": "l10",
+  "quote": "Since its inception in 2000, the group has carried out several terrorist attacks on civilian, economic, and military targets in India."
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "Pakistan banned it in 2002",
+  "ref": "l10",
+  "quote": "JeM was banned in Pakistan in 2002 as a formality"
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "but it has reportedly kept operating",
+  "ref": "l10",
+  "quote": "However, the organization was never seriously disrupted or dismantled."
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "it is allegedly backed by Pakistan's intelligence service",
+  "ref": "l10",
+  "quote": "JeM was allegedly created with the support of Pakistan's Inter-Services Intelligence (ISI), which is using it to carry out terrorist attacks"
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "Jammu and Kashmir; headquartered in Muzaffarabad, in Pakistan-administered Kashmir",
+  "ref": "l19",
+  "quote": "It is headquartered in Muzaffarabad, the capital of Pakistani-administered Azad Kashmir"
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "Jammu and Kashmir; headquartered in Muzaffarabad, in Pakistan-administered Kashmir",
+  "ref": "l22",
+  "quote": "Kashmir * Proposed: independence or autonomy for Jammu and Kashmir from India [...] ** Militant organizations: Lashkar-e-Taiba, Hizbul Mujahideen"
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "Separate Kashmir from India and merge it with Pakistan",
+  "ref": "l19",
+  "quote": "It aims to separate Kashmir from India and merge it with Pakistan."
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "Fighting in the Kashmir insurgency since 1989",
+  "ref": "l19",
+  "quote": "has been engaged in the Kashmir insurgency since 1989"
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "claiming armed attacks there",
+  "ref": "l19",
+  "quote": "The organisation has claimed responsibility for multiple armed attacks in Kashmir."
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "India, the United States, the EU and Canada list it as a terrorist organisation.",
+  "ref": "l19",
+  "quote": "It is designated as a terrorist organization by the United States, European Union, India, and Canada."
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "Manipur",
+  "ref": "l20",
+  "quote": "is a Meitei insurgent group that operates in the state of Manipur in India"
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "About 2,400 (2023)",
+  "ref": "l20",
+  "quote": "size: 900 (2008); 2,400(2023)"
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "Secession of Manipur from India",
+  "ref": "l20",
+  "quote": "It is a secessionist organisation and banned by the Government of India."
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "Banned by the Indian government.",
+  "ref": "l20",
+  "quote": "banned by the Government of India"
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "It is one of the Meitei groups in a state where ethnic violence has continued since May 2023",
+  "ref": "l5",
+  "quote": "date: 3 May 2023 – present"
+ },
+ {
+  "where": "Kanglei Yawol Kanna Lup",
+  "claim": "three people died in Manipur on 19 October 2026",
+  "ref": "2",
+  "quote": "19 October – Manipur conflict (2023–present): Three people are killed and four others are injured during clashes in Manipur."
+ },
+ {
+  "where": "Kuki National Army",
+  "claim": "Manipur hills; also Sagaing Region in Myanmar",
+  "ref": "l17",
+  "quote": "active in pockets of Northeast India and in Upper Myanmar. It is the principal armed wing of the Kuki National Organisation (KNO), the umbrella body that brings together a number of Kuki-Zo militant outfits in Manipur and the Sagaing Region of Myanmar"
+ },
+ {
+  "where": "Kuki National Army",
+  "claim": "Manipur hills; also Sagaing Region in Myanmar",
+  "ref": "l17",
+  "quote": "confine cadres to designated camps in the Manipur hills"
+ },
+ {
+  "where": "Kuki National Army",
+  "claim": "A Kuki homeland called Zale'n-gam in Manipur and parts of Myanmar",
+  "ref": "l17",
+  "quote": "Its stated objective is the creation of a Kuki homeland called Zale'n-gam, encompassing Kuki-inhabited tracts in Manipur and parts of Myanmar's Sagaing Region and Chin State."
+ },
+ {
+  "where": "Kuki National Army",
+  "claim": "Has been a party to the Suspension of Operations agreement with India and Manipur since 22 August 2008",
+  "ref": "l17",
+  "quote": "The KNA has been a signatory to the tripartite Suspension of Operations (SoO) agreement with the Government of India and the Government of Manipur since 22 August 2008."
+ },
+ {
+  "where": "Kuki National Army",
+  "claim": "which confines its fighters to camps in the Manipur hills.",
+  "ref": "l17",
+  "quote": "Its terms confine cadres to designated camps in the Manipur hills"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Nagaland and the north-east of India; also north-west Myanmar",
+  "ref": "l8",
+  "quote": "operating mainly in northeastern part of India, with minor activities in northwest Myanmar"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Nagaland and the north-east of India; also north-west Myanmar",
+  "ref": "l8",
+  "quote": "headquarters: Camp Hebron, Peren District, Nagaland"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "About 5,000 in the NSCN-IM faction; fewer than 500 in NSCN-K",
+  "ref": "l8",
+  "quote": "size: ~5,000 (NSCN-IM) ; <500 (NSCN-K)"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Reportedly a sovereign Naga state, Nagalim, for all areas where Nagas live in India and Myanmar",
+  "ref": "l8",
+  "quote": "The main aim of the organisation is reportedly to establish the country of Nagalim, a sovereign Naga state, which would consist of all the areas inhabited by Naga tribes in Northeast India and northwest Myanmar."
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Signed a peace accord with the Indian government.",
+  "ref": "l6",
+  "quote": "NSCN signed a peace accord with the Government of India"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Only the K-YA faction is still actively fighting.",
+  "ref": "l3",
+  "quote": "The Insurgency in Nagaland effectively ended in 2015 after the Naga Peace Accord, with only one faction left fighting"
+ },
+ {
+  "where": "National Socialist Council of Nagaland",
+  "claim": "Only the K-YA faction is still actively fighting.",
+  "ref": "l3",
+  "quote": "NSCN (Only K-YA faction is actively fighting)"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "Assam; its fighters are based mostly in Myanmar",
+  "ref": "l15",
+  "quote": "operates in the Indian state of Assam"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "Assam; its fighters are based mostly in Myanmar",
+  "ref": "l3",
+  "quote": "ULFA (operating mostly in Myanmar)"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "More than 1,000 (2020)",
+  "ref": "l15",
+  "quote": "size: 1200 (2007); 1000+ (2020)"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "An independent, sovereign Assam for the indigenous Assamese people",
+  "ref": "l15",
+  "quote": "It seeks to establish an independent sovereign nation state of Assam for the indigenous Assamese people"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "A pro-truce faction has surrendered; the ULFA-I faction is still active.",
+  "ref": "l15",
+  "quote": "status: Active (ULFA-I);; Surrendered (ULFA pro-truce faction)"
+ },
+ {
+  "where": "United Liberation Front of Asom",
+  "claim": "India banned it and has designated it a terrorist organisation since 1990.",
+  "ref": "l15",
+  "quote": "The Government of India banned the organisation and designated it as a terrorist organisation in 1990"
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "Punjab; also North America and Europe",
+  "ref": "l11",
+  "quote": "aims to create an independent Sikh state, Khalistan in the Punjab region [...] Besides India, it operates in North America and Europe."
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "An independent Sikh state, Khalistan, in the Punjab region",
+  "ref": "l11",
+  "quote": "aims to create an independent Sikh state, Khalistan in the Punjab region"
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "Founded in 1978",
+  "ref": "l11",
+  "quote": "BKI was created in 1978 after clashes with the Nirankari sect of Sikhs."
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "it took part in the Punjab insurgency of the 1980s",
+  "ref": "l11",
+  "quote": "It was active throughout the 1980s in the Punjab insurgency"
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "The Indian Army suppressed the wider Khalistan movement.",
+  "ref": "l4",
+  "quote": "The Khalistan movement in Indian Punjab was active in the 1980s and 1990s, but was suppressed by the Indian Army."
+ },
+ {
+  "where": "Babbar Khalsa",
+  "claim": "Several governments list it as a terrorist entity.",
+  "ref": "l11",
+  "quote": "is deemed to be a terrorist entity by various governments"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "Up to 5,000 members (2024, US State Department)",
+  "ref": "p14",
+  "quote": "country report on terrorism 2024: lashkar-e-tayyiba (let) 2026-05-01 lashkar-e-taiba was estimated to have up to 5,000 members in 2024."
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "India says that it killed two of its commanders in 2026.",
+  "ref": "2",
+  "quote": "and returns safely to india later that evening following a flag meeting between officials from both sides. 18 november - mohammed lateef bhat, a local lashkar-e-taiba commander wanted for the 2026 kulgam attack is killed in"
+ },
+ {
+  "where": "Lashkar-e-Taiba",
+  "claim": "India says that it killed two of its commanders in 2026.",
+  "ref": "p15",
+  "quote": "pakistan army presents ssg commando before media who india claimed to have killed 2026-10 the indian army named a man it killed as the lashkar-e-taiba commander mohammad asif, alias hashim moosa. the pakistani army then showed"
+ },
+ {
+  "where": "Jaish-e-Mohammed",
+  "claim": "About 500 members (2024, US State Department)",
+  "ref": "p16",
+  "quote": "country report on terrorism 2024: jaish-e-mohammed (jem) 2026-05-01 jaish-e-mohammed was estimated to have about 500 members at the end of 2024."
+ },
+ {
+  "where": "Hizbul Mujahideen",
+  "claim": "Up to 1,500 members (2024, US State Department)",
+  "ref": "p17",
+  "quote": "country report on terrorism 2024: hizbul mujahideen (hm) 2026-05-01 hizbul mujahideen was estimated to have up to 1,500 members in 2024."
+ }
+]

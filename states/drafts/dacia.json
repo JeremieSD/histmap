@@ -1,0 +1,122 @@
+{
+  "asOf": "2026-12-23",
+  "when": "82 BCE–106 CE",
+  "summary": "A kingdom in and around the Carpathian Mountains, on land that is roughly today's Romania. Its people, the Dacians, raided the Roman Empire across the Danube, until the emperor Trajan conquered them for their gold and for his own glory.",
+  "facts": [
+    [
+      "Capital",
+      "Sarmizegetusa"
+    ],
+    [
+      "Languages",
+      "Dacian"
+    ],
+    [
+      "Religion",
+      "Thracian religion, Zamolxism"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ]
+  ],
+  "parts": {
+    "began": "The Dacians and the Getae lived between the Danube, the Black Sea and the river Tisza. Burebista, king from 82 BCE, united them and conquered land from the middle Danube to the Black Sea coast. When he died in 44 BCE, his kingdom broke into several states, which fought each other for a long time.",
+    "height": "In the later 1st century CE the kings Duras and Decebalus united the country again. In 85 CE the Dacians crossed the Danube and plundered the Roman province of Moesia. The emperor Domitian sent troops, but in the end he had to make peace, and Dacia stayed independent. Mines in Transylvania gave its king gold, and his treasure was famous.",
+    "ended": "Trajan wanted the treasure, the gold mines and the end of a treaty that Rome found humiliating. In his first war, in 101–102 CE, he besieged the capital and took part of the country. Decebalus recovered and attacked the Roman garrisons in 105. By 106 the Romans had conquered most of Dacia. They destroyed the capital, scattered the population and made a province.",
+    "left": "Rome gave up its province of Dacia again in about 275, and Dacians who had stayed outside the empire lived on in the region for some time. Scenes of the war can be seen on Trajan's Column in Rome."
+  },
+  "before": [
+    "Getae",
+    "Thracians"
+  ],
+  "after": [
+    "Roman Empire",
+    "Free Dacians"
+  ],
+  "map": -62,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "It thus roughly corresponds to present-day Romania"
+      },
+      {
+        "ref": 1,
+        "quote": "frequently making incursions into Roman territory"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "stretching to the Danube in the south, the Black Sea in the east, and the Tisza in the west"
+      },
+      {
+        "ref": 1,
+        "quote": "A Dacian kingdom that united the Dacians and the Getae was formed under the rule of Burebista in 82 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "Dacia extended from the Middle Danube to the Black Sea littoral"
+      },
+      {
+        "ref": 1,
+        "quote": "After Burebista's death in 44 BC, Dacia plunged into internal strife, resembling a civil war, as his unified kingdom split into several rival states. The constant power struggle weakened Dacia"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Stability was only restored when Duras and later Decebalus managed to reunite the kingdom."
+      },
+      {
+        "ref": 1,
+        "quote": "In AD 85, the Dacians had swarmed over the Danube and pillaged Moesia."
+      },
+      {
+        "ref": 1,
+        "quote": "were obligated to make peace following the defeat of Domitian by the Marcomanni, leaving the Dacians effectively independent"
+      },
+      {
+        "ref": 1,
+        "quote": "the capture of the famous Treasure of Decebalus, and control over the Dacian gold mines of Transylvania"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "To increase the glory of his reign, restore the finances of Rome, and end a treaty perceived as humiliating, Trajan resolved on the conquest of Dacia, the capture of the famous Treasure of Decebalus, and control over the Dacian gold mines of Transylvania. The result of his first campaign (101–102) was the siege of the Dacian capital Sarmizegethusa and the occupation of part of the country."
+      },
+      {
+        "ref": 1,
+        "quote": "Decebalus rebuilt his power over the following years and attacked Roman garrisons again in AD 105."
+      },
+      {
+        "ref": 1,
+        "quote": "after the conquest of Dacia, the population was dispersed, and the capital city, Sarmizegetusa Regia, was destroyed by the Romans"
+      },
+      {
+        "ref": 1,
+        "quote": "which ended with the annexation of most of Dacia and its reorganisation as a Roman Province"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Roman Dacia was left in AD 275 by the Romans"
+      },
+      {
+        "ref": 1,
+        "quote": "A group of \"Free Dacians\" may have remained outside the Roman Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "There were still Dacians in AD 336"
+      },
+      {
+        "ref": 1,
+        "quote": "Fiery battle scene between the Roman and Dacian armies, Trajan's Column, Rome"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "Samarkand and Bukhara were rich cities of trade long before the Uzbeks, nomads from the north, conquered them around 1500. Russia took the region in the 19th century. The Soviet Union drew the republic in 1924; it wanted cotton, and its irrigation projects dried up most of the Aral Sea. After independence the last communist leader ruled until 2016.",
+ "points": [
+  {
+   "when": "8th century",
+   "title": "Islam comes to the cities of the Silk Road",
+   "text": "Samarkand and Bukhara had become rich from the silk trade between China and the West. In the 8th century Arab armies completed the conquest of the region and brought Islam, which is still the main religion. The land between the rivers Amu Darya and Syr Darya soon became an important centre of the Islamic world.",
+   "refs": [1, 2],
+   "map": 800,
+   "proof": [
+    { "ref": 1, "quote": "As a result of this trade on what became known as the Silk Road, Bukhara and Samarkand eventually became extremely wealthy cities" },
+    { "ref": 2, "quote": "The conquest of Central Asia by Muslim Arabs, which was completed in the eighth century AD, brought to the region a new religion that continues to be dominant." },
+    { "ref": 1, "quote": "In the eighth century, Transoxiana, the territory between the Amu Darya and Syr Darya rivers, was conquered by the Arabs under Qutayba ibn Muslim, soon becoming a focal point during the Islamic Golden Age." }
+   ]
+  },
+  {
+   "when": "1219–1225",
+   "title": "The Mongols destroy the cities",
+   "text": "The armies of Genghis Khan conquered the region and massacred people in Bukhara, Samarkand, Urgench and other cities. Some places were destroyed completely. The population changed greatly, and Turkic peoples came to dominate the region. After the death of Genghis Khan most of it belonged to the family of his son Chagatai.",
+   "refs": [1, 2],
+   "map": 1279,
+   "proof": [
+    { "ref": 2, "quote": "The Mongol conquest of Central Asia, which took place from 1219 to 1225, led to a wholesale change in the population of Mawarannahr." },
+    { "ref": 1, "quote": "The invasions of Bukhara, Samarkand, Urgench and other cities resulted in massacres and unprecedented destruction, which saw parts of Khwarezmia being completely razed." },
+    { "ref": 2, "quote": "decimated by the Mongol invasion in the 13th century, after which the region became dominated by Turkic peoples" },
+    { "ref": 1, "quote": "Control of most of Transoxiana stayed in the hands of the direct descendants of Chagatai Khan, the second son of Genghis Khan." }
+   ]
+  },
+  {
+   "when": "late 14th century",
+   "title": "Timur makes Samarkand the capital of an empire",
+   "text": "Timur, also known as Tamerlane, took power in the region and conquered lands from the Black Sea to Delhi. His wars came with genocidal massacres in the cities that he took. He brought artists and scholars to his capital, Samarkand, and he and his heirs had great religious buildings and palaces built there.",
+   "refs": [1],
+   "map": 1400,
+   "proof": [
+    { "ref": 1, "quote": "Under Tamerlane, the region was a part of the Timurid Empire which extended from the Black Sea to the Arabian Sea, and as far as Delhi in India." },
+    { "ref": 1, "quote": "Timur was also known for his extreme brutality, and his conquests were accompanied by genocidal massacres in the cities he occupied." },
+    { "ref": 1, "quote": "gathering numerous artisans and scholars from the vast lands he had conquered into his capital, Samarkand" },
+    { "ref": 1, "quote": "During his reign and the reigns of his immediate descendants, a wide range of religious and palatial construction masterpieces were undertaken in Samarkand and other population centres." }
+   ]
+  },
+  {
+   "when": "1501–1510",
+   "title": "The Uzbeks conquer the region",
+   "text": "Timur's heirs fought among themselves. Uzbek nomads from the north of the Aral Sea used this and conquered the land in a few years. The name Uzbekistan first appears in texts of the 16th century. A trade in slaves became important in Bukhara. Later the region was divided between three states, Bukhara, Khiva and Kokand.",
+   "refs": [1, 2],
+   "map": 1519,
+   "proof": [
+    { "ref": 1, "quote": "The chronic internal fighting of the Timurids attracted the attention of the Uzbek nomadic tribes living to the north of the Aral Sea. In 1501, the Uzbek forces began a wholesale invasion of Transoxiana. The slave trade in the Emirate of Bukhara became prominent and was established at this time." },
+    { "ref": 2, "quote": "By 1510 the Uzbeks had completed their conquest of Central Asia, including the territory of the present-day Uzbekistan." },
+    { "ref": 1, "quote": "The name Uzbekistan first appears in 16th century literature." },
+    { "ref": 1, "quote": "present-day Uzbekistan was divided between the Emirate of Bukhara and the khanates of Khiva and Kokand" }
+   ]
+  },
+  {
+   "when": "1868–1876",
+   "title": "Russia takes the three states",
+   "text": "Bukhara became a Russian protectorate in 1868 and Khiva in 1873; both kept some control of their own affairs. Kokand was annexed in 1876. Tashkent became the political centre of Russian rule in Central Asia, and Russians came to live in the larger towns. In 1912 about 210,000 of them lived in the area of today's Uzbekistan.",
+   "refs": [1, 2],
+   "map": 1878,
+   "proof": [
+    { "ref": 2, "quote": "In 1868 the Khanate of Bukhara signed a treaty with Russia making Bukhara a Russian protectorate. In 1868 the Khanate of Kokand was confined to the Ferghana Valley and in 1876 it was annexed. The Khanate of Khiva became a Russian protectorate in 1873." },
+    { "ref": 2, "quote": "After 1900 the khanates continued to enjoy a certain degree of autonomy in their internal affairs." },
+    { "ref": 2, "quote": "Tashkent became the political center of Russian Turkestan" },
+    { "ref": 2, "quote": "in the larger population centers where the Russians settled" },
+    { "ref": 1, "quote": "There were 210,306 Russians living in Uzbekistan in 1912." }
+   ]
+  },
+  {
+   "when": "1924–1929",
+   "title": "The Soviet Union draws an Uzbek republic",
+   "text": "The Soviets divided Central Asia between national republics, and on 27 October 1924 they created the Uzbek one. Tajikistan was part of it until 1929. Tajiks, Kazakhs and Karakalpaks are still large minorities. Karakalpakstan is an autonomous region with a right to leave the country; a plan to end this status led to protests there in July 2022.",
+   "refs": [1, 2],
+   "map": 1926,
+   "proof": [
+    { "ref": 1, "quote": "On 27 October 1924, the Uzbek Soviet Socialist Republic was created." },
+    { "ref": 2, "quote": "In 1924, national delimitation created the Uzbek Soviet Socialist Republic as an independent republic within the Soviet Union." },
+    { "ref": 2, "quote": "which included present-day Tajikistan and Uzbekistan" },
+    { "ref": 2, "quote": "In 1929 the Tajik and Uzbek Soviet socialist republics were separated." },
+    { "ref": 2, "quote": "there are significant Tajik, Karakalpak, and Kazakh minorities" },
+    { "ref": 2, "quote": "On 1 July 2022 protests broke out in the autonomous region of Karakalpakstan over proposed amendments to the Constitution of Uzbekistan which would have ended Karakalpakstan's status as an autonomous region of Uzbekistan and right to secede from Uzbekistan via referendum." }
+   ]
+  },
+  {
+   "when": "1960–2007",
+   "title": "Cotton for Moscow, and a sea runs dry",
+   "text": "Moscow wanted cotton from Uzbekistan, and other crops had to give way. Soviet irrigation projects diverted the rivers that fed the Aral Sea, once the fourth-largest lake in the world. It began to shrink around 1960, and by 2007 only 10% was left; the fishing industry was ruined. Many Uzbeks resented the cotton policy, and a purge by Moscow in the 1980s made nationalism stronger.",
+   "refs": [2, 3],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "Economic policy emphasized the supply of cotton to the rest of the Soviet Union, to the exclusion of diversified agriculture." },
+    { "ref": 3, "quote": "Formerly the fourth-largest lake in the world with an area of 68,000 km2, the Aral Sea began shrinking in the 1960s after the rivers that fed it were diverted by Soviet irrigation projects. By 2007, it had declined to 10% of its original size" },
+    { "ref": 3, "quote": "which began shrinking in the 1950s" },
+    { "ref": 3, "quote": "The region's once-prosperous fishing industry has been devastated, bringing unemployment and economic hardship." },
+    { "ref": 2, "quote": "In the mid-1980s, Moscow attempted to regain control by again purging the entire Uzbek party leadership. However, this move increased Uzbek nationalism, which had long resented Soviet policies such as the imposition of cotton monoculture and the suppression of Islamic traditions." }
+   ]
+  },
+  {
+   "when": "1991–2016",
+   "title": "Independence under the old party chief",
+   "text": "Uzbekistan declared independence on 31 August 1991, after the failed coup in Moscow. Islam Karimov, party chief since 1989, became its authoritarian president. In May 2005 troops shot into a crowd of protesters in Andijan. The government counted 187 dead and blamed Islamists; others speak of several hundred or more. Karimov died in 2016, and his prime minister, Shavkat Mirziyoyev, followed him.",
+   "refs": [1, 4],
+   "map": 1994,
+   "proof": [
+    { "ref": 1, "quote": "On 31 August 1991, Uzbekistan declared independence following the failed coup attempt in Moscow." },
+    { "ref": 1, "quote": "Islam Karimov, who had been first secretary of the Communist Party of Uzbekistan since 1989" },
+    { "ref": 1, "quote": "After the collapse of the Soviet Union in 1991, he was elected president of independent Uzbekistan. An authoritarian ruler, Karimov died in September 2016. He was replaced by his long-time Prime Minister, Shavkat Mirziyoyev" },
+    { "ref": 4, "quote": "troops from the Uzbek National Security Service (SNB) fired into a crowd of protesters. Estimates of those killed on 13 May range from 187, the official count of the government, to several hundred. A defector from the SNB alleged that 1,500 were killed." },
+    { "ref": 4, "quote": "The Uzbek government said the Islamic Movement of Uzbekistan organised the unrest" }
+   ]
+  }
+ ]
+}

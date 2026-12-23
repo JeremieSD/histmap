@@ -1,0 +1,139 @@
+{
+  "asOf": "2026-12-23",
+  "when": "189 BCE–428 CE",
+  "summary": "A kingdom in the Armenian Highlands, caught between two great powers: Rome in the west and the rulers of Persia in the east. For a few years it was an empire that reached into Syria. Later it became the first state to make Christianity its official religion.",
+  "facts": [
+    [
+      "Capital",
+      "Artaxata, Tigranocerta, Vagharshapat, Dvin"
+    ],
+    [
+      "Languages",
+      "Armenian; Greek, Aramaic and Iranian languages at court"
+    ],
+    [
+      "Religion",
+      "Zoroastrianism, then Christianity"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Artaxias I"
+    ]
+  ],
+  "parts": {
+    "began": "Armenia had been a province of the Persian Empire, then a small kingdom that fell to the Seleucids, the heirs of Alexander the Great in the Near East. In 190 BCE Rome defeated the Seleucids, and the Seleucid commander in Armenia, Artaxias I, founded a state of his own. He united the highlands and built a new capital, Artaxata, where trade routes met.",
+    "height": "Its peak came under Tigranes the Great, from 83 to 69 BCE. One side in a civil war called him into Syria, and he ruled from the Caucasus to Lebanon until Rome defeated him. After that the kings depended on greater powers. From 63 CE a Parthian prince sat on the throne as a client of Rome: Emperor Nero himself crowned the first one.",
+    "ended": "In 387 the Eastern Roman Empire and the Sasanian Empire of Persia split the country between them. The western part became a Roman province. The eastern part stayed a kingdom inside Persia until 428, when the local nobles overthrew their king. The Sasanians then sent a governor, and there was no Armenian king again until the 9th century.",
+    "left": "The Armenian Church goes back to this kingdom. Its king Tiridates III accepted Christianity after the preaching of Gregory the Illuminator, traditionally in 301. Armenian also became a written language in this time. In 885 Armenia became independent again under another family, the Bagratuni."
+  },
+  "before": [
+    "Seleucid Empire",
+    "Achaemenid Empire",
+    "Urartu"
+  ],
+  "after": [
+    "Sasanian Empire",
+    "Byzantine Empire"
+  ],
+  "map": -62,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Kingdom of Armenia often served as a client state or vassal at the frontier of the two large empires"
+      },
+      {
+        "ref": 1,
+        "quote": "raising Armenia into an empire for a brief period"
+      },
+      {
+        "ref": 1,
+        "quote": "making the Armenian kingdom the first state in history to officially embrace Christianity"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Orontid dynasty ruled as satraps of the Achaemenid Empire for three centuries"
+      },
+      {
+        "ref": 1,
+        "quote": "Orontes IV, was overthrown in 201/200 BC and the kingdom was taken over by a commander of the Seleucid Empire, Artaxias (Artashes) I"
+      },
+      {
+        "ref": 1,
+        "quote": "defeated by the Romans in the Battle of Magnesia in 190 BC. A Hellenistic Armenian state was thus founded in the same year by Artaxias I"
+      },
+      {
+        "ref": 1,
+        "quote": "united the Armenian Highlands at the expense of neighboring tribes and founded the new royal capital of Artaxata"
+      },
+      {
+        "ref": 1,
+        "quote": "at the juncture of trade routes"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "under Tigranes the Great, reached its peak, from 83 to 69 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "at the invitation of one of the factions in the interminable civil wars, he entered Syria"
+      },
+      {
+        "ref": 1,
+        "quote": "over parts of the Caucasus and the area that is now south-eastern Turkey, Iran, Syria and Lebanon"
+      },
+      {
+        "ref": 1,
+        "quote": "until it was itself conquered by Rome in 69 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "the Treaty of Rhandeia in 63, according to which members of the Parthian Arsacid dynasty would rule Armenia as client kings of Rome"
+      },
+      {
+        "ref": 1,
+        "quote": "Tiridates I of Armenia was crowned king of Armenia by Nero"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In 387, the Kingdom of Armenia was split between the Eastern Roman Empire and the Sassanid Empire. Western Armenia first became a province of the Roman Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "Eastern Armenia remained a kingdom within Persia until, in 428, the local nobility overthrew the king, and the Sassanids installed a marzban (governor) in his place"
+      },
+      {
+        "ref": 1,
+        "quote": "ending independent Armenian statehood until the emergence of Bagratid Armenia in the 9th century"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "After Gregory the Illuminator's spreading of Christianity in Armenia, Tiridates accepted Christianity and made it his kingdom's official religion. The date of Armenia's conversion to Christianity is traditionally held to be 301"
+      },
+      {
+        "ref": 1,
+        "quote": "Christianity (Armenian Church; after )"
+      },
+      {
+        "ref": 1,
+        "quote": "native language: Armenian (written after )"
+      },
+      {
+        "ref": 1,
+        "quote": "In 885, after years of Roman, Persian, and Arab rule, Armenia regained its independence under the Bagratuni dynasty"
+      }
+    ]
+  }
+}

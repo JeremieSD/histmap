@@ -1,0 +1,159 @@
+{
+  "asOf": "2026-12-23",
+  "when": "202 BCE–220 CE",
+  "summary": "The dynasty that ruled China for about four centuries and gave its name to the Han people, the majority in China today. It pushed far into Central Asia, helped to open the Silk Road, and made Confucianism the teaching of the state.",
+  "facts": [
+    [
+      "Capital",
+      "Chang'an (Xi'an), Luoyang"
+    ],
+    [
+      "Languages",
+      "Old Chinese"
+    ],
+    [
+      "Religion",
+      "Chinese folk religion, Taoism, Buddhism"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Liu Bang (Emperor Gaozu)"
+    ]
+  ],
+  "parts": {
+    "began": "The Qin dynasty fell after only about fifteen years, and a war for its lands followed. Liu Bang, king of Han, won it in 202 BCE and became emperor. At first the court governed only the western third of the land directly; the rest belonged to kings who were half independent. In time, almost all of these were members of his own family.",
+    "height": "Emperor Wu, who ruled from 141 to 87 BCE, attacked the Xiongnu, nomads who raided the north. His armies won the way to Central Asia, which helped the Silk Road to develop, and conquered parts of what is now Vietnam and Korea. To pay for this, the state took over the salt and iron industries. In 2 CE the empire had nearly 58 million people.",
+    "ended": "From 9 to 23 CE the regent Wang Mang held the throne, until rebels brought the Han back. After 92 CE eunuchs, castrated servants of the palace, and the families of the empresses fought for power at the court. The Yellow Turbans, a religious movement, rebelled in 184, and generals divided the empire. In 220 the last emperor had to give up his throne.",
+    "left": "Most Chinese still call themselves \"Han people\" and their writing \"Han characters\". From Emperor Wu onward the court supported Confucianism in schools and politics. The coins introduced in 119 BCE remained the standard for centuries."
+  },
+  "before": [
+    "Qin",
+    "Dian Kingdom",
+    "Xiongnu"
+  ],
+  "after": [
+    "Three Kingdoms of China",
+    "Xianbei"
+  ],
+  "map": 100,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The majority ethnic group of modern China refer to themselves as the \"Han people\""
+      },
+      {
+        "ref": 1,
+        "quote": "helping to establish the Silk Road trade route"
+      },
+      {
+        "ref": 1,
+        "quote": "the Chinese court officially sponsored Confucianism in education and court politics"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "preceded by the short-lived Qin dynasty (221–206 BC) and the interregnum known as the Chu–Han Contention (206–202 BC)"
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Battle of Gaixia; Liu Bang proclaimed emperor"
+      },
+      {
+        "ref": 1,
+        "quote": "Xiang Yu appointed Liu Bang as King of Han"
+      },
+      {
+        "ref": 1,
+        "quote": "existed in the western third of the empire, while the eastern two-thirds were divided into ten semi-autonomous kingdoms"
+      },
+      {
+        "ref": 1,
+        "quote": "By 196, the Han court had replaced all of these kings with royal Liu family members, with the lone exception of Changsha."
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "year_leader2: 141–87 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "though the Xiongnu continued to raid Han China's northern borders"
+      },
+      {
+        "ref": 1,
+        "quote": "Han forces cleaved the Hexi Corridor and Inner Asian territory of the Tarim Basin away from the Xiongnu, helping to establish the Silk Road trade route."
+      },
+      {
+        "ref": 1,
+        "quote": "into what are now modern Guangdong, Guangxi, and northern Vietnam"
+      },
+      {
+        "ref": 1,
+        "quote": "followed by parts of the Korean Peninsula"
+      },
+      {
+        "ref": 1,
+        "quote": "the Han government nationalized private salt and iron industries in 117 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop2: 57,671,400"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "briefly interrupted by the Xin dynasty (9–23 AD) established by the usurping regent Wang Mang"
+      },
+      {
+        "ref": 1,
+        "quote": "Wang's regime met its ultimate downfall with the massive floods"
+      },
+      {
+        "ref": 1,
+        "quote": "an insurgent mob forced their way into the Weiyang Palace and killed Wang Mang"
+      },
+      {
+        "ref": 1,
+        "quote": "After 92 AD, palace eunuchs increasingly involved themselves in the dynasty's court politics, engaging in violent power struggles between various consort clans of the empresses"
+      },
+      {
+        "ref": 1,
+        "quote": "large Taoist religious societies which instigated the Yellow Turban Rebellion"
+      },
+      {
+        "ref": 1,
+        "quote": "Five Pecks of Rice Rebellion in 184 AD"
+      },
+      {
+        "ref": 1,
+        "quote": "allowing members of the aristocracy and military governors to become warlords and divide the empire"
+      },
+      {
+        "ref": 1,
+        "quote": "Cao Pi (187–226 AD) had Emperor Xian relinquish the throne to him"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "while spoken Chinese and written Chinese are referred to respectively as the \"Han language\" and \"Han characters\""
+      },
+      {
+        "ref": 1,
+        "quote": "the Chinese court officially sponsored Confucianism in education and court politics"
+      },
+      {
+        "ref": 1,
+        "quote": "The coinage minted by the central government in 119 BC remained the standard in China until the Tang dynasty (618–907 AD)."
+      }
+    ]
+  }
+}

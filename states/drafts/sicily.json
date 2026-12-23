@@ -1,0 +1,136 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1130–1816",
+  "summary": "A kingdom made by Norman knights, who joined Sicily with the south of the Italian mainland. In 1282 a revolt split it in two. The island remained a kingdom, for most of the time under the kings of Aragon and Spain.",
+  "facts": [
+    [
+      "Capital",
+      "Palermo"
+    ],
+    [
+      "Languages",
+      "Latin, Sicilian, Italian"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism; Muslim minority until 1224, Jewish minority until 1493"
+    ],
+    [
+      "Government",
+      "Feudal monarchy"
+    ],
+    [
+      "Founder",
+      "Roger II"
+    ]
+  ],
+  "parts": {
+    "began": "Normans from northern France, descendants of Vikings, came to southern Italy as hired soldiers and then conquered it for themselves. By 1091 they had taken all of Sicily from its Muslim rulers. In 1130 Roger II called an assembly in Palermo and was proclaimed king. An antipope, a rival of the pope, supported him; the pope himself accepted the new king only in 1139.",
+    "height": "Until 1282 the kingdom held both the island and the southern mainland. Frederick II became its king as a child in 1197, and later also Holy Roman Emperor. He founded the University of Naples in 1224 and built the castle Castel del Monte. In 1231 he issued a collection of laws. It stayed the basis of Sicilian law until 1819.",
+    "ended": "Charles of Anjou conquered the kingdom in 1266 with the pope’s support. In 1282 the Sicilians rose against French officials and taxes, in the revolt called the Sicilian Vespers. Charles kept the mainland, later known as the Kingdom of Naples. The island came to Aragon, Spain, Savoy, Austria and a Bourbon family in turn, until King Ferdinand joined it with Naples in 1816.",
+    "left": "Sicilians rebelled against the union with Naples in 1820 and 1848, without success, and in 1861 the island became part of Italy. The University of Naples now carries the name of Frederick II. Malta left the kingdom’s direct rule in 1530: the Knights Hospitaller received it for two falcons a year."
+  },
+  "before": [
+    "County of Sicily",
+    "County of Apulia and Calabria",
+    "Duchy of Naples",
+    "Principality of Capua"
+  ],
+  "after": [
+    "Kingdom of Naples",
+    "Kingdom of the Two Sicilies"
+  ],
+  "map": 1241,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "a state that existed in Sicily and the southern Italian Peninsula as well as, for a time, in North Africa, from its founding by Roger II of Sicily in 1130 until 1816"
+      },
+      {
+        "ref": 1,
+        "quote": "was then added permanently to the Crown of Aragon as a result of the Compromise of Caspe of 1412"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "mainland southern Lombard and Byzantine powers were hiring Norman mercenaries, who were descendants of Vikings in northern France. It was the Normans under Roger I who conquered Sicily, taking it away from the Sicilian Muslims"
+      },
+      {
+        "ref": 1,
+        "quote": "led to Sicily being completely under Norman control by 1091"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1130, Roger II convened the Curiae Generales in the Royal Palace in Palermo to proclaim the first King of Sicily"
+      },
+      {
+        "ref": 1,
+        "quote": "with the agreement of Antipope Anacletus II"
+      },
+      {
+        "ref": 1,
+        "quote": "On 25 March 1139, Innocent was forced to acknowledge the kingship and possessions of Roger"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "dividing the old Kingdom of Sicily in two"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1197, the accession of Frederick, a child who would also become Holy Roman Emperor Frederick II in 1220"
+      },
+      {
+        "ref": 1,
+        "quote": "the promulgation of the Constitutions of Melfi (1231, also known as Liber Augustalis), a collection of laws for his realm that was remarkable for its time"
+      },
+      {
+        "ref": 1,
+        "quote": "With relatively small modifications, the Liber Augustalis remained the basis of Sicilian law until 1819. During this period, he also built the Castel del Monte, and in 1224, he founded the University of Naples"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "With Papal and Guelph support Charles descended into Italy and defeated Manfred at the Battle of Benevento in 1266"
+      },
+      {
+        "ref": 1,
+        "quote": "Opposition to French officialdom and taxation"
+      },
+      {
+        "ref": 1,
+        "quote": "a revolt in 1282 known as the Sicilian Vespers threw off Angevin rule in the island of Sicily. The Angevins managed to maintain control in the mainland part of the kingdom, which became a separate entity also styled Kingdom of Sicily, although it is informally and retrospectively referred to as the Kingdom of Naples"
+      },
+      {
+        "ref": 1,
+        "quote": "the island was taken over by the House of Savoy. In 1720, Savoy gave it to Austria in exchange for Sardinia. Later, the island was ruled by a branch of the Bourbons"
+      },
+      {
+        "ref": 1,
+        "quote": "creating the brand-new Kingdom of the Two Sicilies with Naples as its capital in 1816"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "were defeated by the Neapolitan and Austrian forces in 1820. In 1848–49, another Sicilian revolution of independence occurred, which was put down"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1861 became part of the new unified Kingdom of Italy"
+      },
+      {
+        "ref": 1,
+        "quote": "now called University of Naples Federico II"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1530 … gave the islands of Malta and Gozo to the Knights Hospitaller in perpetual fiefdom, in exchange for an annual fee of two Maltese falcons"
+      }
+    ]
+  }
+}

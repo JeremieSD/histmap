@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1136–1478",
+  "summary": "A trading city in northwestern Russia that ruled a huge northern land, from the Gulf of Finland to the Ural Mountains. An assembly of the city, led by its great families, chose and dismissed the princes. Moscow ended this freedom.",
+  "facts": [["Capital", "Novgorod"], ["Languages", "Russian (Novgorod dialect), Church Slavonic"], ["Religion", "Russian Orthodoxy"], ["Government", "Republic with an assembly, the veche, and an invited prince"]],
+  "parts": {
+    "began": "Novgorod was a great market of Kievan Rus', at the northern end of the rivers that led to the Caspian Sea and to the Greeks. In 1136 its people drove out their prince. From then on the veche, the assembly of the city, hired princes and sent them away again, and from 1156 it also chose its own bishop.",
+    "height": "Novgorod was the easternmost trading post of the Hanseatic League, a union of merchant towns, and merchants from Germany and Gotland had houses there. Food often came from outside: in 1231 German ships with grain ended a famine. The Mongols never conquered the city, but taxed it. For a long time it was the centre of Russian art.",
+    "ended": "Moscow grew strong and took the lands on the Northern Dvina in 1397. In Novgorod some wanted help from Lithuania and others wanted Moscow. Ivan III of Moscow defeated the city in 1471 and left its institutions in place. In 1478 he sent his army again, abolished the assembly and ruled Novgorod himself.",
+    "left": "For some decades the city kept its own money and some of its old political customs. With its land, Moscow took a great step towards a united Russia, and Ivan III later called himself sovereign of all Russia. The painters of the Novgorod school left many fine icons."
+  },
+  "before": ["Kievan Rus'"],
+  "after": ["Grand Principality of Moscow", "Pskov Republic"],
+  "map": 1363,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "extended from the Gulf of Finland in the west to the Ural Mountains in the east" }, { "ref": 1, "quote": "Novgorodian nobles known as boyars dominated the veche" }],
+    "began": [{ "ref": 1, "quote": "Novgorod was a trade hub at the northern end of both the Volga trade route and the route from the Varangians to the Greeks along the Dnieper River system" }, { "ref": 1, "quote": "utilized the Baltic–Volga–Caspian trade route" }, { "ref": 1, "quote": "formally gained its independence in 1136 after the Novgorodians deposed their prince and the Novgorodian veche (popular assembly) began to elect and dismiss princes at its discretion" }, { "ref": 1, "quote": "By 1156, Novgorod had won the right to choose its own bishop" }],
+    "height": [{ "ref": 1, "quote": "The republic prospered as the easternmost trading post of the Hanseatic League" }, { "ref": 1, "quote": "Later, German merchantmen also established trading houses in Novgorod" }, { "ref": 1, "quote": "The merchants of Gotland retained the Gothic Court trading house" }, { "ref": 1, "quote": "until German merchants sailing from overseas were able to import sufficient amounts of grain and flour to relieve the Republic's hunger" }, { "ref": 1, "quote": "it was not conquered by the Mongols. In 1259, Mongol tax-collectors and census-takers arrived in the city" }, { "ref": 1, "quote": "for much of its history, the city was the center of Russian art and culture" }],
+    "ended": [{ "ref": 1, "quote": "In 1397 … Moscow annexed the Dvina Lands along the course of the Northern Dvina" }, { "ref": 1, "quote": "The split between the pro-independence and pro-Muscovite factions contributed to the downfall of the republic" }, { "ref": 1, "quote": "with the pro-Lithuanian faction being dominant" }, { "ref": 1, "quote": "Following the Battle of Shelon in 1471, the city became subordinate to Moscow. Nevertheless, it retained some degree of autonomy, with its republican institutions remaining intact" }, { "ref": 1, "quote": "when Ivan III dismantled the veche and imposed his direct rule over Novgorod" }],
+    "left": [{ "ref": 1, "quote": "In the decades after annexation, the city maintained its own distinct currency and local political life continued the traditions of the republic in many ways" }, { "ref": 1, "quote": "marked a major step in the unification of Russia around Moscow; Ivan III later adopted the title of sovereign of all Russia" }, { "ref": 1, "quote": "The Novgorod school of icon painting produced many fine works" }]
+  }
+}

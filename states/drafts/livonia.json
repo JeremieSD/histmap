@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1207–1561",
+  "summary": "A patchwork of small states in today's Estonia and Latvia, created by a crusade. Bishops, German knights and trading towns shared the land and fought over it for centuries, above the Estonian, Livonian and Latvian peoples whom the crusaders had conquered.",
+  "facts": [["Capital", "Riga in practice, Walk (from 1435)"], ["Languages", "Latin, Low German, Livonian, Estonian, Latvian"], ["Religion", "Roman Catholicism"], ["Government", "Union of bishops, an order of knights and towns"]],
+  "parts": {
+    "began": "In 1193 a pope called for a crusade against the pagans of northern Europe. German crusaders founded the fortress of Riga in 1201 and conquered the peoples east of the Baltic Sea; Denmark took the north of Estonia. The land was put directly under the pope, whose envoy divided it in 1228 between the bishops and an order of knights.",
+    "height": "In the middle of the 14th century the Livonian Order, a branch of the Teutonic Order, ruled about 67,000 square kilometres and the Church about 41,000. An Estonian revolt of 1343 was put down, and in 1346 Denmark sold its part. After much fighting among themselves, the order, bishops, vassals and towns signed a confederation in 1435.",
+    "ended": "The confederation fell apart in the Livonian War, which began in 1558. One bishop sold his lands to the king of Denmark. In 1561 Swedish troops took the north and the Livonian Order was dissolved. The south became two duchies under Poland and Lithuania.",
+    "left": "The Latin name of the land, Terra Mariana, is still a poetic name for Estonia and also for Latgale, a region of Latvia. Estonia has given out a state decoration with this name since 1995. Riga, founded by the crusaders, is the capital of Latvia."
+  },
+  "before": ["Estonians", "Livs", "Latgalians", "Curonians"],
+  "after": ["Poland–Lithuania", "Sweden", "Denmark"],
+  "map": 1492,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "It was formed in the aftermath of the Livonian Crusade, and its territories were composed of present-day Estonia and Latvia" }, { "ref": 1, "quote": "Throughout the existence of medieval Livonia there was a constant struggle over supremacy, between the lands ruled by the Church, the Order, the secular German nobility, and the citizens of the Hanseatic towns of Riga and Reval" }, { "ref": 1, "quote": "after the German knights had conquered and subdued the territories of several indigenous tribes: Finnic-speaking Estonians and Livs, and Baltic-speaking Latgalians" }],
+    "began": [{ "ref": 1, "quote": "In 1193 Pope Celestine III called for a crusade against the pagans in Northern Europe" }, { "ref": 1, "quote": "The stronghold of Riga (capital of modern Latvia) was established in 1201" }, { "ref": 1, "quote": "gave Valdemar II of Denmark free rein to annex as much land as he could conquer in Estonia" }, { "ref": 1, "quote": "Pope Innocent III proclaimed it as directly subject to the Holy See" }, { "ref": 1, "quote": "was created by Papal Legate William of Modena in 1228 as a compromise between the church and the Livonian Brothers of the Sword" }],
+    "height": [{ "ref": 1, "quote": "controlled about 67,000 square kilometers of the Old Livonia and the Church about 41000 km2" }, { "ref": 1, "quote": "the semi-autonomous branch of Teutonic knights called Livonian Order" }, { "ref": 1, "quote": "After the Estonians of Harju started a rebellion in 1343" }, { "ref": 1, "quote": "In 1346, the Estonian territories (Harria and Vironia) were sold by the king of Denmark" }, { "ref": 1, "quote": "The Livonian confederation agreement (eiine fruntliche eyntracht) was signed in Walk on 4 December 1435" }],
+    "ended": [{ "ref": 1, "quote": "ceased to exist during the Livonian War of 1558–1582" }, { "ref": 1, "quote": "sold his lands to King Frederick II of Denmark" }, { "ref": 1, "quote": "In 1561, a Swedish army landed in Reval and gained control over the northern part of Old Livonia. The Livonian Order was dissolved by the Treaty of Vilnius in 1561" }, { "ref": 1, "quote": "the rest of the territory was split between two Polish-Lithuanian vassal states" }],
+    "left": [{ "ref": 1, "quote": "has been used as a poetic name or sobriquet for Estonia. In 1995 the Order of the Cross of Terra Mariana, a state decoration, was instituted" }, { "ref": 1, "quote": "is also used as a poetic name for Latgale region" }, { "ref": 1, "quote": "Riga (capital of modern Latvia)" }]
+  }
+}

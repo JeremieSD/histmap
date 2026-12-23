@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 2025–609 BCE",
+  "summary": "A trading town in the north of what is now Iraq, which became a kingdom and at last the largest empire that the world had seen until then. Its story runs over fourteen centuries, and a people of today carries its name.",
+  "facts": [
+    ["Capital", "Assur, later Nimrud, Dur-Sharrukin, Nineveh"],
+    ["Languages", "Akkadian, Sumerian, Aramaic"],
+    ["Religion", "Ancient Mesopotamian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "The city of Assur belonged to kingdoms of the south until the last of them, that of Ur, began to break up. About 2025 BCE it became independent. It had fewer than 10,000 people, no army that we know of, and a wide trade: 22,000 clay tablets of its merchants were found at Kültepe in Turkey.",
+    "height": "In the 14th century BCE Assur broke free from its overlord, the kingdom of Mitanni, and its kings began to conquer. In the 13th century they took the rest of Mitanni and, for a few years, ruled over Babylonia. After a long decline a second rise began in 911 BCE. In 671 BCE even Egypt was conquered.",
+    "ended": "After King Ashurbanipal died in 631 BCE, the empire fell quickly. Babylon rebelled in 626 BCE and the Medes attacked from Iran. Assur was sacked in 614 BCE, Nineveh fell in 612 BCE, and the last king lost in 609 BCE. The great cities were left almost empty, and Babylonians and Medes took the land.",
+    "left": "The people stayed, and many became Christians from the 1st century CE. Assyrians remained a large part of the population there until massacres in the 14th century. After more killings, among them a genocide under the Ottomans in the early 20th century, most now live abroad. Later empires copied Assyria's ways of war and government."
+  },
+  "before": ["Sumer", "Mitanni"],
+  "after": ["Neo-Babylonian Empire", "Median Kingdom"],
+  "map": -1219,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "the Assyrians ruled the largest empire then yet assembled in world history" },
+      { "ref": 1, "quote": "existed from the 21st to the 7th century BC" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "In 2025 BC, due to the collapse of the Third Dynasty of Ur, Assur became an independent city-state under Puzur-Ashur I" },
+      { "ref": 1, "quote": "Assur was dominated by states and polities from southern Mesopotamia" },
+      { "ref": 1, "quote": "Assur was home to less than 10,000 people and likely held very limited military power; no military institutions at all are known from this time" },
+      { "ref": 1, "quote": "most notably 22,000 tablets uncovered at Kültepe, near present-day Kayseri in Turkey" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Another Hittite invasion by Šuppiluliuma I in the 14th century BC effectively crippled the Mitanni kingdom. Following that invasion, Assyria broke free of its suzerain" },
+      { "ref": 1, "quote": "These kings campaigned in all directions and incorporated a significant amount of territory into the growing Assyrian Empire" },
+      { "ref": 1, "quote": "Under Shalmaneser I, the last remnants of the Mitanni kingdom were formally annexed into Assyria" },
+      { "ref": 1, "quote": "his temporary conquest of Babylonia, which became an Assyrian vassal 1225–1216 BC" },
+      { "ref": 1, "quote": "conventionally marks the beginning of the Neo-Assyrian Empire (911–609 BC)" },
+      { "ref": 1, "quote": "The 671 BC conquest of Egypt under Esarhaddon (681–669 BC) brought Assyria to its greatest ever extent" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "After the death of Ashurbanipal (669–631 BC), the Neo-Assyrian Empire swiftly collapsed" },
+      { "ref": 1, "quote": "The revolt of Babylon under Nabopolassar in 626 BC, in combination with an invasion by the Medes under Cyaxares in 615/614 BC, led to the Medo-Babylonian conquest of the Assyrian Empire. Assur was sacked in 614 BC and Nineveh fell in 612 BC" },
+      { "ref": 1, "quote": "year_leader15: 612–609 BC leader15: Ashur-uballit II (last)" },
+      { "ref": 1, "quote": "the former Assyrian capital cities Assur, Nimrud and Nineveh were nearly completely abandoned" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Starting from the 1st century AD onward, many of the Assyrians became Christianized" },
+      { "ref": 1, "quote": "most notably the Sayfo (Assyrian genocide), which resulted in the deaths of as many as 250,000 Assyrians" },
+      { "ref": 1, "quote": "have resulted in most of the Assyrian people living in diaspora" },
+      { "ref": 1, "quote": "Assyrians continued to form a significant portion of northern Mesopotamia's population until religiously motivated suppression and massacres under the Ilkhanate and Timurid Empire in the 14th century" },
+      { "ref": 1, "quote": "The developments in warfare and governance introduced by ancient Assyria continued to be employed by subsequent empires and states for centuries" }
+    ]
+  }
+}

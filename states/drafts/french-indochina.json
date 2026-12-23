@@ -1,0 +1,133 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1887–1954",
+  "summary": "The French colonies and protectorates in what is now Vietnam, Laos and Cambodia, run as one union under a governor-general. Japan broke French control in 1945, and a lost war against the Viet Minh ended it nine years later.",
+  "facts": [
+    [
+      "Capital",
+      "Saigon, Hanoi (1902–1945), Saigon"
+    ],
+    [
+      "Languages",
+      "French (official), Vietnamese, Khmer, Lao, Chinese"
+    ],
+    [
+      "Religion",
+      "Buddhism, Confucianism, folk religions, Taoism, Christianity"
+    ],
+    [
+      "Government",
+      "Union of French dependencies under a governor-general"
+    ]
+  ],
+  "parts": {
+    "began": "From 1858 France conquered the south of Vietnam, often in the name of its Catholic missionaries, and in 1863 Cambodia became a protectorate. A war with China in 1884–85 gave France the north of Vietnam. In 1887 France joined these lands in one union. Laos was added after the French had provoked a crisis with Siam in 1893.",
+    "height": "In 1900 more than 15 million people lived here. The French exploited the resources and collected the taxes; even the Vietnamese emperor received a salary from them. Health care and schools improved a little, mostly for the French and a very small local elite. Secret societies and Vietnamese soldiers rose in revolt several times, without success.",
+    "ended": "Japan occupied Indochina in the Second World War, and a famine near its end killed hundreds of thousands. In March 1945 Japan overthrew the French administration. After its surrender Ho Chi Minh declared Vietnam independent. France returned and fought his Viet Minh until its defeat at Điện Biên Phủ. Laos and Cambodia became independent in 1953, and in 1954 the Geneva conference ended French rule.",
+    "left": "Vietnam came out of it divided into a communist north and an anti-communist south, and the Vietnam War followed. Many French buildings still stand, above all in Hanoi, Ho Chi Minh City, Đà Lạt, Huế and Phnom Penh."
+  },
+  "before": [
+    "Nguyễn dynasty",
+    "Cambodia after Angkor",
+    "Siam"
+  ],
+  "after": [
+    "North Vietnam",
+    "South Vietnam",
+    "Laos",
+    "Cambodia"
+  ],
+  "map": 1914,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "a group of French-dependent territories in Southeast Asia from 1887 to 1954"
+      },
+      {
+        "ref": 1,
+        "quote": "title_leader: Governor-General"
+      },
+      {
+        "ref": 1,
+        "quote": "It comprised Cambodia, Laos (from 1899), Guangzhouwan of China (1898–1945), and the Vietnamese regions of Tonkin, Annam and Cochinchina"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "often French intervention was undertaken in order to protect the work of the Paris Foreign Missions Society in the country"
+      },
+      {
+        "ref": 1,
+        "quote": "ended in 1858 with French military intervention"
+      },
+      {
+        "ref": 1,
+        "quote": "The Second French Empire colonized Cochinchina in 1862 and established a protectorate in Cambodia in 1863"
+      },
+      {
+        "ref": 1,
+        "quote": "France obtained control over northern Vietnam following its victory over China in the Sino-French War (1884–85). French Indochina was formed on 17 October 1887"
+      },
+      {
+        "ref": 1,
+        "quote": "Laos was added after the Franco-Siamese crisis of 1893"
+      },
+      {
+        "ref": 1,
+        "quote": "to provoke a crisis"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_pop1: 15,164,500"
+      },
+      {
+        "ref": 1,
+        "quote": "the French directly took over the right to collect all taxes in the protectorate of Annam and to allocate salaries to the Emperor of the Nguyễn dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "The French exploited the resources in the region during their rule, while also contributing to limited and uneven improvements of the health and education system in the region, designed to benefit the French and, to an extent, a tiny group of native elites"
+      },
+      {
+        "ref": 1,
+        "quote": "a number of secret societies launch rebellions in Cochinchina"
+      },
+      {
+        "ref": 1,
+        "quote": "there was an uprising by Vietnamese soldiers in the French colonial army's Yên Bái garrison"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "was under Japanese occupation until 9 March 1945, when the Japanese army overthrew the colonial regime"
+      },
+      {
+        "ref": 1,
+        "quote": "on 2 September 1945, Ho Chi Minh declared independence for the Democratic Republic of Vietnam"
+      },
+      {
+        "ref": 1,
+        "quote": "French efforts to retake Indochina were unsuccessful, culminating in defeat at the Battle of Điện Biên Phủ. On 22 October and 9 November 1953, Laos and Cambodia gained independence, as did Vietnam with the Geneva Accords of 21 July 1954, ending French Indochina"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "leading to the division of Vietnam into two de facto countries"
+      },
+      {
+        "ref": 1,
+        "quote": "the ensuing Vietnam War between communists and anti-communists"
+      },
+      {
+        "ref": 1,
+        "quote": "The heaviest concentration of French-era buildings are in Hanoi, Đà Lạt, Haiphong, Ho Chi Minh City, Huế, and various places in Cambodia and Laos such as Luang Prabang, Vientiane, Phnom Penh"
+      }
+    ]
+  }
+}

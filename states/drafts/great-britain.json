@@ -1,0 +1,138 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1707–1922",
+  "summary": "Two states, one after the other: Great Britain, the union of England and Scotland from 1707, and from 1801 the United Kingdom with all of Ireland. It was the home country of the British Empire, the largest empire in history.",
+  "facts": [
+    [
+      "Capital",
+      "London"
+    ],
+    [
+      "Languages",
+      "English (official)"
+    ],
+    [
+      "Religion",
+      "Church of England in England, Church of Scotland in Scotland"
+    ],
+    [
+      "Government",
+      "Constitutional monarchy with a parliament at Westminster"
+    ]
+  ],
+  "parts": {
+    "began": "England and Scotland had shared a king since 1603 but had separate parliaments. Queen Anne left no clear Protestant heir, and Scotland might have gone back to the Catholic Stuarts. In 1707 the two became one kingdom with one parliament; Scotland kept its own law, schools and church. Ireland was added in 1801, for the government feared that an independent Ireland would help revolutionary France.",
+    "height": "In the 19th century coal, iron, railways, trade and the strongest navy made Britain the leading world power. A law of 1833 abolished slavery in the empire. Wars extended its power in Asia and Africa. In 1913 the empire had 412 million people. In Ireland, a famine in the middle of the century, made worse by government inaction, led to a collapse of the population.",
+    "ended": "Britain was among the winners of the First World War, but the cost in lives and money was massive. The Irish wish for self-government led to a war of independence. In 1922 most of Ireland left the union as the Irish Free State. Six counties in the north-east stayed, and in 1927 the state took its present name, with “Northern Ireland” in it.",
+    "left": "The United Kingdom of today is the same state, without most of Ireland. After 1947 most of the empire became independent. Many former colonies joined the Commonwealth of Nations, and fourteen small territories overseas are still British."
+  },
+  "before": [
+    "Kingdom of England",
+    "Kingdom of Scotland",
+    "Kingdom of Ireland"
+  ],
+  "after": [
+    "United Kingdom",
+    "Ireland"
+  ],
+  "map": 1920,
+  "proof": {
+    "summary": [
+      {
+        "ref": 2,
+        "quote": "was a sovereign state in Western Europe from 1707 to the end of 1800"
+      },
+      {
+        "ref": 1,
+        "quote": "was established by the Acts of Union in 1801 that united the Kingdom of Great Britain and the Kingdom of Ireland into one unitary and sovereign state"
+      },
+      {
+        "ref": 3,
+        "quote": "it was the largest empire in history"
+      }
+    ],
+    "began": [
+      {
+        "ref": 2,
+        "quote": "The formerly separate kingdoms had been in personal union since the Union of the Crowns in 1603"
+      },
+      {
+        "ref": 2,
+        "quote": "did not produce a clear Protestant heir and endangered the line of succession, with the laws of succession differing in the two kingdoms and threatening a return to the throne of Scotland of the Roman Catholic House of Stuart"
+      },
+      {
+        "ref": 2,
+        "quote": "The unitary state was governed by a single parliament at the Palace of Westminster, but the distinct legal systems—English law and Scots law—remained in use, as did distinct educational systems and religious institutions"
+      },
+      {
+        "ref": 1,
+        "quote": "The Kingdom of Great Britain's fear of an independent Ireland siding against them with Revolutionary France resulted in the decision to unite the two countries"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "textile mills joined by iron and steel, coal mining, railroads and shipbuilding"
+      },
+      {
+        "ref": 1,
+        "quote": "developed its dominant Royal Navy enabling the British Empire to become the foremost world power for the next century"
+      },
+      {
+        "ref": 1,
+        "quote": "abolished slavery in the Empire with the Slavery Abolition Act 1833"
+      },
+      {
+        "ref": 1,
+        "quote": "engage in extensive wars in Africa and Asia, such as the Opium Wars, to extend its empire and influence"
+      },
+      {
+        "ref": 3,
+        "quote": "By 1913 the British Empire held sway over 412 million people"
+      },
+      {
+        "ref": 1,
+        "quote": "The Great Irish Famine, exacerbated by government inaction in the mid-19th century, led to demographic collapse in much of Ireland"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "The war ended in an Allied victory in 1918 but inflicted a massive cost to British manpower, materiel and treasure"
+      },
+      {
+        "ref": 1,
+        "quote": "Growing desire for Irish self-governance led to the Irish War of Independence, which resulted in British recognition of the Irish Free State in 1922"
+      },
+      {
+        "ref": 1,
+        "quote": "Six northeastern counties in Ireland … opted-out of joining the Free State and remained part of the Union"
+      },
+      {
+        "ref": 1,
+        "quote": "the British state was renamed the United Kingdom of Great Britain and Northern Ireland on 12 April 1927"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The modern-day United Kingdom is the same state, a direct continuation of what remained after the Irish Free State's secession"
+      },
+      {
+        "ref": 3,
+        "quote": "achieved independence in 1947 as part of a larger decolonisation movement, in which Britain granted independence to most territories of the empire"
+      },
+      {
+        "ref": 3,
+        "quote": "fourteen overseas territories that are remnants of the empire remain under British sovereignty"
+      },
+      {
+        "ref": 3,
+        "quote": "many former British colonies, along with most of the dominions, joined the Commonwealth of Nations"
+      }
+    ]
+  },
+  "without": [
+    "Cyprus"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "The popes once ruled a large part of Italy. The new Italian state took their land, with Rome itself in 1870, and the popes refused to accept this until 1929. The treaty of that year gave them a small state of their own, around the church over what is believed to be the tomb of Saint Peter.",
+ "points": [
+  {
+   "when": "326",
+   "title": "A church over the tomb of Peter",
+   "text": "The Vatican lay across the river from ancient Rome and had a circus and a cemetery. Many Christians were killed there after the great fire of the year 64, and by tradition Saint Peter was one of them. In 326 a basilica was built over what was believed to be his tomb, and more people came to live around it.",
+   "refs": [1],
+   "map": 373,
+   "proof": [
+    { "ref": 1, "quote": "a marshy area on the west bank of the Tiber across from the city of Rome" },
+    { "ref": 1, "quote": "The circus became the site of martyrdom for many Christians after the Great Fire of Rome in AD64. Tradition states that it was in this circus that Saint Peter was crucified upside-down." },
+    { "ref": 1, "quote": "Opposite the circus was a cemetery" },
+    { "ref": 1, "quote": "The Constantinian basilica was built in 326 over what was believed to be the tomb of Saint Peter, buried in that cemetery. From then on, the land mass became more populated in connection with activity at the basilica." }
+   ]
+  },
+  {
+   "when": "756",
+   "title": "The popes get a state",
+   "text": "The popes had long owned land in Italy. In the 8th century they turned away from the Byzantine emperors, who did not protect Rome. Pepin the Short, king of the Franks, gave Pope Stephen II lands that a people called the Lombards had held. From 756 the popes ruled a state, which lasted until 1870 and covered a large part of the Italian Peninsula.",
+   "refs": [1, 2],
+   "map": 793,
+   "proof": [
+    { "ref": 2, "quote": "under the direct sovereign rule of the pope from 756 to 1870" },
+    { "ref": 2, "quote": "The state was legally established in the 8th century when Pepin the Short, king of the Franks, gave Pope Stephen II, as a temporal sovereign, lands formerly held by Arian Christian Lombards, adding them to lands and other real estate formerly acquired and held by the bishops of Rome as landlords from the time of Constantine onward." },
+    { "ref": 2, "quote": "the popes began to turn away from the Byzantine emperors as their foremost temporal guardians for reasons such as increased imperial taxes, disagreement with respect to iconoclasm, and failure of the emperors (or their exarchs in Italy) to protect Rome" },
+    { "ref": 1, "quote": "They ruled the Papal States, which covered a large portion of the Italian Peninsula" }
+   ]
+  },
+  {
+   "when": "1377",
+   "title": "The popes make the Vatican their home",
+   "text": "From 1309 to 1377 the popes lived in Avignon in France. Before that, their home in Rome had been the Lateran Palace. When they came back, they chose to live at the Vatican. In 1583 they moved to another palace in Rome, the Quirinal, but since 1870 every pope has lived in the Vatican.",
+   "refs": [1],
+   "map": 1400,
+   "proof": [
+    { "ref": 1, "quote": "The Lateran Palace, on the opposite side of Rome, was their habitual residence for about a thousand years. From 1309 to 1377, they lived in Avignon in France. On their return to Rome, they chose to live at the Vatican. They moved to the Quirinal Palace in 1583" },
+    { "ref": 1, "quote": "Since 1870, after the capture of Rome, popes have lived in the Vatican." }
+   ]
+  },
+  {
+   "when": "1860–1871",
+   "title": "Italy takes the pope's land, then Rome",
+   "text": "By 1860 the Kingdom of Sardinia, which was uniting Italy, had conquered much of the pope's land. In 1870 Italian troops took Rome too, against little resistance. The king moved into the pope's palace, the Quirinal. A law left the pope some rights, for example to receive ambassadors. But the popes did not accept the king's rule in Rome and did not leave the Vatican.",
+   "refs": [1, 2],
+   "map": 1871,
+   "proof": [
+    { "ref": 2, "quote": "By 1860, much of the Papal States' territory had been conquered by the Kingdom of Sardinia and was incorporated into the Kingdom of Italy in 1861, except Lazio" },
+    { "ref": 1, "quote": "In 1870 the pope's holdings were left in an uncertain situation when Rome was annexed by Italian forces, bringing to completion the Italian unification, after a nominal resistance by the papal forces." },
+    { "ref": 1, "quote": "In 1871 the Quirinal Palace was confiscated by the king of Italy and became the royal palace." },
+    { "ref": 1, "quote": "certain papal prerogatives were recognized by the Law of Guarantees, including the right to send and receive ambassadors. The popes did not recognize the Italian king's right to rule in Rome, and they refused to leave the Vatican compound until the dispute was resolved in 1929. Pope Pius IX (1846–1878), the last ruler of the Papal States, was referred to as a \"prisoner in the Vatican\"." }
+   ]
+  },
+  {
+   "when": "1929",
+   "title": "A treaty creates Vatican City",
+   "text": "On 11 February 1929 the Holy See, the government of the pope, signed the Lateran Treaty with Italy, whose head of government was Benito Mussolini. It made Vatican City an independent state and confirmed the special position of the Catholic religion in Italy. This ended the dispute that had begun when Italy took the land of the popes.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "This situation was resolved on 11 February 1929, when the Lateran Treaty between the Holy See and the Kingdom of Italy was signed by Prime Minister and Head of Government Benito Mussolini on behalf of King Victor Emmanuel III and by Cardinal Secretary of State Pietro Gasparri for Pope Pius XI." },
+    { "ref": 1, "quote": "established the independent state of Vatican City and reaffirmed the special status of Catholic Christianity in Italy" },
+    { "ref": 1, "quote": "The Holy See, which governed the Vatican City" }
+   ]
+  },
+  {
+   "when": "1943–1944",
+   "title": "A neutral state in an occupied city",
+   "text": "The Vatican stayed neutral in the Second World War. German troops occupied Rome after Italy's armistice in September 1943, and Allied forces drove them out in 1944. Both sides respected the neutral territory. Pope Pius XII tried to prevent the bombing of Rome, but an American raid in July 1943 killed about 1,500 people in the city.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "pursued a policy of neutrality during World War II under the leadership of Pope Pius XII. German troops occupied Rome after the September 1943 Armistice of Cassibile, with Allied forces pushing them out in 1944. Both sides respected the Vatican City's status as neutral territory." },
+    { "ref": 1, "quote": "One of the main diplomatic priorities of Pius XII was to prevent the bombing of Rome." },
+    { "ref": 1, "quote": "500 United States Army Air Forces aircraft bombed Rome on 19 July 1943, targeting Rome's railway hub in particular. Approximately 1,500 people were killed" }
+   ]
+  },
+  {
+   "when": "1984",
+   "title": "A new agreement with Italy",
+   "text": "The Holy See and Italy changed parts of their treaty of 1929. One of these parts was the position of the Catholic faith as the state religion of Italy, which went back to a law of the Kingdom of Sardinia from 1848. The armed forces of the pope had already become smaller: in 1970 Paul VI dissolved all of them except the Swiss Guard.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "In 1984, a new concordat between the Holy See and Italy modified provisions of the earlier treaty, including the position of Catholic Christianity as the Italian state religion, a position given to it by a statute of the Kingdom of Sardinia of 1848." },
+    { "ref": 1, "quote": "In 1970, the Pontifical Military Corps, except for the Swiss Guard, was disbanded by Paul VI." }
+   ]
+  }
+ ]
+}

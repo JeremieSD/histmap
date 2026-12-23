@@ -1,0 +1,134 @@
+{
+  "asOf": "2026-12-23",
+  "when": "27 BCE–476 CE",
+  "summary": "One state around the whole Mediterranean Sea, with much of Europe, western Asia and North Africa, under an emperor. Its western half collapsed in 476. The eastern half, now called the Byzantine Empire, went on until 1453.",
+  "facts": [
+    [
+      "Capital",
+      "Rome, later Constantinople"
+    ],
+    [
+      "Languages",
+      "Latin and Greek"
+    ],
+    [
+      "Religion",
+      "Many gods and the cult of the emperor, later Christianity"
+    ],
+    [
+      "Government",
+      "Rule by one emperor, later often by several"
+    ],
+    [
+      "Founder",
+      "Augustus"
+    ]
+  ],
+  "parts": {
+    "began": "The Roman Republic had conquered most of these lands, but civil wars tore it apart. Octavian defeated his last rivals, Mark Antony and Cleopatra, in 31 BCE and took Egypt. In 27 BCE the Senate gave him command of the armies and a new title, Augustus. The republic still stood in name, but all real power was his.",
+    "height": "The first two centuries are called the Pax Romana, the Roman Peace, a time of order and wealth such as Rome had never known. Revolts were put down without mercy: after the Jewish revolt of 132–135 CE, most Jews were driven out of Jerusalem. The empire was largest under Trajan, around 117 CE. In 212 all freeborn inhabitants became Roman citizens.",
+    "ended": "In the 3rd century civil wars, plague and invasions almost broke the empire. Diocletian divided it among several rulers. Constantine, the first Christian emperor, moved the seat of power to Constantinople in 330. After 395 no one ruled both halves. The West fell apart under Germanic invasions, and in 476 the warlord Odoacer deposed its last emperor.",
+    "left": "Its influence on languages, law, religion, architecture and government is lasting. Many rulers claimed to be its heirs, from Charlemagne to the Ottoman sultan who took Constantinople in 1453. In western Europe \"Roman\" came to mean the Catholic Church."
+  },
+  "before": [
+    "Roman Republic",
+    "Ptolemaic Egypt"
+  ],
+  "after": [
+    "Western Roman Empire",
+    "Byzantine Empire"
+  ],
+  "map": 200,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Roman Empire was a state that dominated the Mediterranean Sea and much of Europe, Western Asia, and North Africa during the classical period."
+      },
+      {
+        "ref": 1,
+        "quote": "The Western Roman Empire collapsed in 476 AD, whereas the Eastern Roman Empire (also known as the Byzantine Empire) persisted until the fall of Constantinople in 1453."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Roman Republic had previously conquered most of these territories"
+      },
+      {
+        "ref": 1,
+        "quote": "destabilised by civil wars and political conflicts, which culminated in the victory of Octavian over Mark Antony and Cleopatra at the Battle of Actium in 31 BC, and the conquest of the Ptolemaic Kingdom in Egypt. In 27 BC, the Roman Senate granted Octavian overarching military power (imperium) and the new title of Augustus"
+      },
+      {
+        "ref": 1,
+        "quote": "Although the republic stood in name, Augustus had all meaningful authority."
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "The 200 years that began with Augustus's rule are traditionally regarded as the Pax Romana (\"Roman Peace\"). The cohesion of the empire was furthered by a degree of social stability and economic prosperity that Rome had never before experienced. Uprisings in the provinces were infrequent and put down \"mercilessly and swiftly\"."
+      },
+      {
+        "ref": 1,
+        "quote": "the Bar Kokhba Revolt (132–135 AD). After crushing the uprising, Roman forces expelled most Jews from Jerusalem"
+      },
+      {
+        "ref": 1,
+        "quote": "Rome reached its greatest territorial extent under Trajan"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_year2: AD 117"
+      },
+      {
+        "ref": 1,
+        "quote": "In 212, during the reign of Caracalla, Roman citizenship was granted to all freeborn inhabitants of the empire."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In the 3rd century, the Empire underwent a 50-year crisis that threatened its existence due to civil war, plagues and barbarian invasions."
+      },
+      {
+        "ref": 1,
+        "quote": "Diocletian divided the empire into four regions, each ruled by a separate tetrarch."
+      },
+      {
+        "ref": 1,
+        "quote": "the first Christian emperor, moved the imperial seat from Rome to Byzantium in 330, and renamed it Constantinople"
+      },
+      {
+        "ref": 1,
+        "quote": "Theodosius I, the last emperor to rule over both East and West, died in 395"
+      },
+      {
+        "ref": 1,
+        "quote": "involving large invasions by Germanic peoples and the Huns, led to the decline of the Western Roman Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "in 476, when Romulus Augustulus was forced to abdicate to the Germanic warlord Odoacer"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "its institutions and culture had a lasting influence on the development of language, religion, art, architecture, literature, philosophy, law, and forms of government"
+      },
+      {
+        "ref": 1,
+        "quote": "Several states claimed to be the Roman Empire's successor. The Holy Roman Empire was established in 800 when Pope Leo III crowned Charlemagne as Roman emperor."
+      },
+      {
+        "ref": 1,
+        "quote": "When the Ottomans took Constantinople in 1453, Mehmed II established his capital there and claimed to sit on the throne of the Roman Empire."
+      },
+      {
+        "ref": 1,
+        "quote": "In the medieval West, \"Roman\" came to mean the church and the Catholic Pope."
+      }
+    ]
+  }
+}

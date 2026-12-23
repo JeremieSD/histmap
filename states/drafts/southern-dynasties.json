@@ -1,0 +1,108 @@
+{
+  "asOf": "2026-12-23",
+  "when": "420–589",
+  "summary": "Four short dynasties, Liu Song, Southern Qi, Liang and Chen, that ruled southern China one after the other while rivals ruled the north. It was a time of civil war, but also of art, science and Buddhism, and many Han Chinese moved south of the Yangtze.",
+  "facts": [
+    [
+      "Capital",
+      "Jiankang (now Nanjing), on the lower Yangtze"
+    ],
+    [
+      "Government",
+      "Emperors; great families held most political power until the mid-6th century"
+    ],
+    [
+      "Religion",
+      "Buddhism and Daoism"
+    ],
+    [
+      "Founder",
+      "Liu Yu (Emperor Wu of Liu Song)"
+    ]
+  ],
+  "parts": {
+    "began": "In the early 5th century the north of China was split among many kingdoms, and the Eastern Jin dynasty held the south. Liu Yu, one of the great generals of the age, won prestige with two campaigns in the north. Then he removed two Jin emperors, one after the other, and in 420 he founded the Liu Song dynasty.",
+    "height": "The reign of Emperor Wen of Liu Song, from the 420s to 453, was known for stable rule and honest officials. Later Emperor Wu of Liang, on the throne from 502 to 549, was a patron of the arts and of Buddhism. Trade across the Indian Ocean grew from the mid-5th century, and the court came to live more from it.",
+    "ended": "In the middle of the 6th century Hou Jing, a general from the north, rebelled and took the capital, Jiankang. The Liang dynasty broke up into independent regimes. The last dynasty, Chen, began in 557 and lost a decisive battle to the Northern Zhou. In 588 the new Sui dynasty of the north sent an army against it, and by 589 China was united again.",
+    "left": "Large numbers of Han Chinese now lived south of the Yangtze, and the indigenous peoples there had taken over more of Chinese culture. Two essential Daoist texts were written in this period, and Buddhism became popular in both north and south."
+  },
+  "before": [
+    "Jin dynasty (266–420)"
+  ],
+  "after": [
+    "Sui dynasty"
+  ],
+  "map": 443,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Jin were succeeded by a series of short-lived dynasties: Liu Song (420–479), Southern Qi (479–502), Liang (502–557) and Chen (557–589)."
+      },
+      {
+        "ref": 1,
+        "quote": "The period featured civil war and political chaos. However, it was also a time of flourishing arts and culture, advancement in technology, and the spread of Mahayana Buddhism and Taoism. The period saw large-scale migration of Han Chinese people to lands south of the Yangtze."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Very few of the Sixteen Kingdoms came close to unifying the north"
+      },
+      {
+        "ref": 1,
+        "quote": "In order to gain prestige and take the throne, Liu Yu led two northern expeditions against the Southern Yan and Later Qin"
+      },
+      {
+        "ref": 1,
+        "quote": "He deposed Emperor An and his replacement, Emperor Gong, ending the Eastern Jin and establishing the Liu Song dynasty in 420."
+      },
+      {
+        "ref": 2,
+        "quote": "its founder Emperor Wu was considered one of the greatest generals during the Northern and Southern dynasties period"
+      }
+    ],
+    "height": [
+      {
+        "ref": 2,
+        "quote": "the reign of its third emperor, Emperor Wen, is known for its political stability and capable administration, not only of its emperor but its strong and honest officials. This is known as the Reign of Yuanjia (425–453 AD)"
+      },
+      {
+        "ref": 1,
+        "quote": "Emperor Wu of Liang (502–549) was the most notable ruler of this age, being a patron of the arts and of Buddhism."
+      },
+      {
+        "ref": 1,
+        "quote": "the rise of the Indian Ocean trade in the mid 5th century, which led to the court revenues shifting to trade"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "due to the Hou Jing rebellion, the Qiao and Wu clans were greatly weakened, and many independent regimes emerged."
+      },
+      {
+        "ref": 1,
+        "quote": "they sent troops to the territories south of the Huai River, where they decisively defeated the Chen dynasty forces."
+      },
+      {
+        "ref": 1,
+        "quote": "In 588, Emperor Wen of Sui sent his son Yang Guang (who would become Emperor Yang of Sui) to finally vanquish the Chen dynasty."
+      },
+      {
+        "ref": 1,
+        "quote": "It came to an end with the unification of China proper by Emperor Wen of the Sui dynasty in 589 AD."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The period saw large-scale migration of Han Chinese people to lands south of the Yangtze."
+      },
+      {
+        "ref": 1,
+        "quote": "the process of sinicization accelerated among the non-Han ethnicities in the north and the indigenous peoples in the south. This process was also accompanied by the increasing popularity of Buddhism in both northern and southern China. Daoism gained influence as well, with two essential Daoist canons written during this period."
+      }
+    ]
+  }
+}

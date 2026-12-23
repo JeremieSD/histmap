@@ -1,0 +1,110 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "Korea was one kingdom for centuries and then a colony of Japan. In 1945 Soviet and American troops divided it. The northern state attacked the South in 1950, and that war ended without a peace treaty. The family of its first leader, Kim Il Sung, has ruled ever since, through the end of Soviet aid, a famine and nuclear tests.",
+ "points": [
+  {
+   "when": "676–1897",
+   "title": "Korea becomes one kingdom",
+   "text": "By legend, the first Korean kingdom was founded in 2333 BCE. Later three kingdoms shared the peninsula and Manchuria, until one of them, Silla, united them in 676. After a new division the Goryeo dynasty united Korea again in 936 and took in refugees from Balhae, another state of that time. The Joseon dynasty followed from 1392 to 1897. Korea was still one country then.",
+   "refs": [3],
+   "map": 1648,
+   "proof": [
+    { "ref": 3, "quote": "According to the mythic account recounted in the Samguk yusa (1281), the Gojoseon kingdom was founded in northern Korea and southern Manchuria in 2333 BC." },
+    { "ref": 3, "quote": "Goguryeo, Baekje, and Silla grew to control the peninsula and Manchuria as the Three Kingdoms of Korea (57 BC–668 AD), until unification by Silla in 676." },
+    { "ref": 3, "quote": "In the late 9th century, Silla was divided into the Later Three Kingdoms (892–936), which ended with the unification by Wang Kŏn's Goryeo dynasty. Meanwhile, Balhae fell after invasions by the Khitan-led Liao dynasty; fleeing refugees including the last crown prince emigrated to Goryeo" },
+    { "ref": 3, "quote": "In 1392, General Yi Seong-gye established the Joseon dynasty (1392–1897)" }
+   ]
+  },
+  {
+   "when": "1905–1945",
+   "title": "Japan rules Korea as a colony",
+   "text": "Japan forced Korea to become its protectorate in 1905 and annexed it in 1910. It then suppressed the Korean language, culture and history. After mass protests in March 1919, Koreans formed resistance groups in exile. In the 1930s Japan built mines, dams and factories in the north. Guerrillas fought Japan from the mountains and Manchuria; a well-known leader was the communist Kim Il Sung.",
+   "refs": [1],
+   "map": 1911,
+   "proof": [
+    { "ref": 1, "quote": "Japan compelled Korea to become its protectorate in 1905 and formally annexed it in 1910. What followed was a period of forced assimilation, in which Korean language, culture, and history were suppressed. This led to the March First Movement protests in 1919 and the subsequent foundation of resistance groups in exile, primarily in China." },
+    { "ref": 1, "quote": "In the 1930s, Japan developed mines, hydro-electric dams, steel mills, and manufacturing plants in northern Korea and neighboring Manchuria." },
+    { "ref": 1, "quote": "A Korean guerrilla movement emerged in the mountainous interior and in Manchuria, harassing the Japanese imperial authorities. One of the most prominent guerrilla leaders was the Communist Kim Il Sung." }
+   ]
+  },
+  {
+   "when": "1945–1948",
+   "title": "Two occupation zones become two states",
+   "text": "When Japan surrendered in 1945, Soviet troops occupied Korea north of the 38th parallel and American troops the south. The two powers could not agree on how to unite the country. In 1948 two states were founded: the Republic of Korea in the south, and the Democratic People's Republic of Korea in the north, led by Kim Il Sung. Each claimed all of Korea.",
+   "refs": [1, 2],
+   "map": 1948,
+   "proof": [
+    { "ref": 1, "quote": "After the Japanese surrender at the end of World War II in 1945, the Korean Peninsula was divided into two occupation zones along the 38th parallel, with the northern half of the peninsula occupied by the Soviet Union and the southern half by the United States." },
+    { "ref": 2, "quote": "The Soviet Union and the United States failed to agree on a way to unify the country, and in 1948, they established two separate governments — the Soviet-aligned Democratic People's Republic of Korea and the American-aligned Republic of Korea — each claiming to be the legitimate government of all of Korea." },
+    { "ref": 1, "quote": "The Democratic People's Republic of Korea was established in the North on 9 September 1948." },
+    { "ref": 1, "quote": "while Kim Il Sung became premier" }
+   ]
+  },
+  {
+   "when": "1950–1953",
+   "title": "The Korean War",
+   "text": "North Korea invaded the South on 25 June 1950 and took most of it. United Nations troops, led by the United States, drove it back far into the north; then China helped it. An armistice in July 1953 left the border almost unchanged. About 3 million people died, and the North lay in ruins. It blames the United States and the South.",
+   "refs": [1],
+   "map": 1953,
+   "proof": [
+    { "ref": 1, "quote": "The military of North Korea invaded the South on 25 June 1950, and swiftly overran most of the country." },
+    { "ref": 1, "quote": "The UNC, led by the United States, intervened to defend the South, and rapidly advanced into North Korea. As they neared the border with China, Chinese forces intervened on behalf of North Korea" },
+    { "ref": 1, "quote": "Fighting ended on 27 July 1953, with an armistice that approximately restored the original boundaries between North and South Korea, but no peace treaty was signed. Approximately 3 million people died in the Korean War" },
+    { "ref": 1, "quote": "almost every substantial building in North Korea was destroyed" },
+    { "ref": 1, "quote": "It claims that the Korean War was caused by the United States and South Korea." }
+   ]
+  },
+  {
+   "when": "1956–1976",
+   "title": "Kim Il Sung gets rid of his rivals",
+   "text": "In 1956 Kim removed rival groups in the party, and the Soviet Union and China failed to depose him. He called his course Juche, self-reliance, but stayed close to both powers. The state ran the economy; as late as 1976 the North produced as much for each person as the South. A cult grew around Kim, and his son and grandson followed him as rulers.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "During the 1956 August faction incident, Kim Il Sung purged the rival Soviet and Yan'an factions and successfully resisted efforts by the Soviet Union and China to depose him." },
+    { "ref": 1, "quote": "North Korean GDP per capita was equal to that of its southern neighbor as late as 1976" },
+    { "ref": 1, "quote": "North Korea remained closely aligned with both countries throughout the Cold War" },
+    { "ref": 2, "quote": "North Korea built an industrialized command economy" },
+    { "ref": 2, "quote": "He developed a pervasive personality cult and steered the country on an independent course in accordance with the principle of Juche (self-reliance)." },
+    { "ref": 2, "quote": "Kim Il Sung's son, Kim Jong Il, succeeded him. Kim Jong Il was in turn succeeded by his own son, Kim Jong Un" }
+   ]
+  },
+  {
+   "when": "1991–1996",
+   "title": "Soviet aid ends and famine follows",
+   "text": "The economy had been in decline since 1987. When the Soviet Union broke up in 1991, its aid stopped, and the economy almost collapsed. Floods in the middle of the 1990s damaged the crops. A famine killed an estimated 240,000 to 420,000 people, and many others fled to China and South Korea. In 1996 the government accepted food aid from the United Nations.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "it started its long decline in 1987 and almost completely collapsed after the dissolution of the Soviet Union in 1991, when all Soviet aid was suddenly halted" },
+    { "ref": 1, "quote": "Flooding in the mid-1990s exacerbated the economic crisis, severely damaging crops and infrastructure and leading to widespread famine that the government proved incapable of curtailing, resulting in the deaths of between 240,000 and 420,000 people and leading to the flight of many North Koreans into China, South Korea and neighboring countries." },
+    { "ref": 1, "quote": "In 1996, the government accepted UN food aid." }
+   ]
+  },
+  {
+   "when": "1994–2018",
+   "title": "North Korea builds nuclear weapons",
+   "text": "In 1994 North Korea promised to stop its work on nuclear weapons. In 2006 it announced its first test. Kim Jong Un, leader since 2011, went on with the work, and a missile may now be able to reach the United States. After great tension in 2017, the leaders of both Korean states and the United States met from 2018, but the talks failed.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "North Korea promised to halt its development of nuclear weapons under the Agreed Framework, signed in 1994." },
+    { "ref": 1, "quote": "In 2006, North Korea announced it had conducted its first nuclear weapons test." },
+    { "ref": 1, "quote": "On 17 December 2011, Kim Jong Il died from a heart attack. His youngest son Kim Jong Un was announced as his successor. North Korea continued to develop its nuclear arsenal, possibly including a hydrogen bomb and a missile capable of reaching the United States." },
+    { "ref": 1, "quote": "Throughout 2017, following Donald Trump's ascension to the US presidency, relations between the United States and North Korea worsened" },
+    { "ref": 1, "quote": "The tensions substantially decreased in 2018, and a détente developed. A series of summits took place between North Korea, South Korea and the United States, though the talks ultimately broke down." }
+   ]
+  },
+  {
+   "when": "2023–2024",
+   "title": "The goal of one Korea is given up",
+   "text": "In 1972 the two Korean states had agreed on principles for a peaceful reunification, although the talks then failed. On 30 December 2023 Kim Jong Un said that unification with the South was no longer possible. In 2024 he sent troops to Russia to support it in the Russo-Ukrainian war.",
+   "refs": [1],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "the 1972 July 4 South–North Joint Statement that established principles of working toward peaceful reunification. The talks ultimately failed" },
+    { "ref": 1, "quote": "On 30 December 2023, Kim Jong Un announced that unification with South Korea was no longer possible. In 2024, North Korea deployed a contingent of troops to Russia in support of the Russo-Ukrainian war." }
+   ]
+  }
+ ]
+}

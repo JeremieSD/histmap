@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1263–1547",
+  "summary": "The principality, also called Muscovy, that grew from one small town into the Russian state. Its princes first collected tribute for the Mongol khan, and that made them rich. Later they threw off his rule and took over nearly all the other Russian lands.",
+  "facts": [["Capital", "Moscow"], ["Languages", "Russian, Church Slavonic"], ["Religion", "Russian Orthodoxy"], ["Founder", "Daniel, youngest son of Alexander Nevsky"]],
+  "parts": {
+    "began": "Moscow was a fortress in the land of Vladimir, sacked by the Mongols in 1238. Daniel, the youngest son of Prince Alexander Nevsky, received it with the land around it; a book of the 16th century gives the year 1263. His family took nearby towns and fought Tver for the title of grand prince, which only the khan of the Golden Horde could give.",
+    "height": "From about 1325 Prince Ivan I collected the khan's tribute from the other princes, and the head of the Russian Church moved to Moscow. In 1380 the Muscovites beat a Mongol army at Kulikovo. Ivan III took Novgorod in 1478 and Tver in 1485 and tripled the size of the state. By tradition, Mongol rule ended with his victory of 1480.",
+    "ended": "It did not fall; it changed its name. Vasily III took the last free Russian lands, Pskov in 1510 and Ryazan in 1521. His son Ivan IV followed him as a small child. In 1547 Ivan was crowned not only grand prince but tsar of all Russia, and the state became the Tsardom of Russia.",
+    "left": "The central state that Ivan III built was the foundation of the later Russia of the tsars. The Russian Church, which declared itself independent in 1448, kept its centre in Moscow."
+  },
+  "before": ["Vladimir-Suzdal", "Novgorod Republic", "Tver", "Ryazan"],
+  "after": ["Tsardom of Russia"],
+  "map": 1507,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "also known by the exonym Muscovy" }, { "ref": 1, "quote": "was able to collect tribute for the khan from other Russian princes, which increased Moscow's wealth" }, { "ref": 1, "quote": "absorbed nearly all of the Russian states" }],
+    "began": [{ "ref": 1, "quote": "it was converted into a fortified gorod (stronghold)" }, { "ref": 1, "quote": "During the Mongol invasions of 1237–1238, Moscow was sacked" }, { "ref": 1, "quote": "the youngest son of Alexander Nevsky, received the city and surrounding area as an appanage" }, { "ref": 1, "quote": "The 16th-century Book of Royal Degrees says that Daniel was given Moscow on his father's death in 1263" }, { "ref": 1, "quote": "Kolomna and Serpukhov were incorporated into the Moscow principality" }, { "ref": 1, "quote": "was later made grand prince in 1318 by the khan of the Golden Horde, who held suzerainty over the princes" }],
+    "height": [{ "ref": 1, "quote": "At the beginning of Ivan's reign, the Russian metropolitan, Peter, moved his residence to Moscow in 1325" }, { "ref": 1, "quote": "the Russian troops defeated them in the 1380 Battle of Kulikovo" }, { "ref": 1, "quote": "Ivan's army marched against the city in 1478 and the city surrendered" }, { "ref": 1, "quote": "when Ivan launched a new campaign against Tver in 1485, its prince fled to Lithuania" }, { "ref": 1, "quote": "the Moscow state tripled in size under his rule" }, { "ref": 1, "quote": "His defeat of the Tatars in 1480 also traditionally marks the end of Tatar suzerainty" }],
+    "ended": [{ "ref": 1, "quote": "He annexed Pskov and Ryazan in 1510 and 1521, respectively" }, { "ref": 1, "quote": "She gave birth to Ivan in 1530, but Vasily's untimely death in 1533 led to Elena becoming regent" }, { "ref": 1, "quote": "was crowned as not only the grand prince, but also the tsar of all Russia" }],
+    "left": [{ "ref": 1, "quote": "was transformed into a centralized Russian state in the late 15th century, laying the groundwork for Tsarist Russia" }, { "ref": 1, "quote": "his reign saw the Russian Church declare autocephaly in 1448" }, { "ref": 1, "quote": "establishing it as the spiritual center of Russian Orthodoxy" }]
+  }
+}

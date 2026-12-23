@@ -1,0 +1,167 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1789–1925",
+  "summary": "The dynasty that reunited Iran by force and ruled it from Tehran in the age of European empires. It lost the Caucasus to Russia, and Russia and Britain later divided Iran into zones of influence. In its last twenty years the country fought for a parliament.",
+  "facts": [
+    [
+      "Capital",
+      "Tehran"
+    ],
+    [
+      "Languages",
+      "Persian (official), Azerbaijani"
+    ],
+    [
+      "Religion",
+      "Shia Islam (official)"
+    ],
+    [
+      "Government",
+      "Absolute monarchy; constitutional monarchy in 1906–1907 and from 1909"
+    ],
+    [
+      "Founder",
+      "Agha Mohammad Khan Qajar"
+    ]
+  ],
+  "parts": {
+    "began": "The Qajars were a Turkic tribe in northern Iran. When Karim Khan Zand died in 1779, their chief, Agha Mohammad Khan, set out to win the whole country. He was known for cruelty: in Kerman, a city that had resisted him, he had some 20,000 men blinded. By 1794 all his rivals were gone, and in 1796 he was crowned shah.",
+    "height": "At first the state also held much of the Caucasus. Russia took that land in two wars, and from 1828 the river Aras was the border. The most successful shah was Naser al-Din, who ruled from 1848 to 1896. Iran’s first modern university was built in his time, in 1851. But the state was poor and gave foreigners access to its oil and tobacco.",
+    "ended": "The Constitutional Revolution, from 1905, gave Iran an elected parliament, but a new shah tried to abolish it with Russian help. In the First World War Ottoman, Russian and British troops occupied parts of the country; the Ottomans massacred thousands of Assyrians and Armenians. In 1921 the officer Reza Khan seized power. In 1925 parliament deposed the last Qajar shah, and Reza took the throne.",
+    "left": "The lands that the Qajars lost to Russia are now Armenia, Azerbaijan, eastern Georgia and the Russian region of Dagestan. From their time Iran also has its parliament, the Majles, and the idea that a constitution should limit the ruler."
+  },
+  "before": [
+    "Zand dynasty",
+    "Afsharid Iran",
+    "Kingdom of Kartli-Kakheti"
+  ],
+  "after": [
+    "Pahlavi Iran",
+    "Russian Empire"
+  ],
+  "map": 1799,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "Agha Mohammad defeated all competitors from the preceding Zand and Afsharid dynasties, unifying Iran"
+      },
+      {
+        "ref": 1,
+        "quote": "the Qajar dynasty lost much of its conquered territory to the Russian Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "carving out Russian and British influence zones and a neutral zone"
+      },
+      {
+        "ref": 1,
+        "quote": "the Persian Constitutional Revolution created an elected parliament or Majles"
+      },
+      {
+        "ref": 1,
+        "quote": "capital: Tehran"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "a Turkic tribe based in northern Iran"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1779, following the death of Karim Khan of the Zand dynasty, Agha Mohammad Khan Qajar, the leader of the Qajars, set out to reunify Iran. Agha Mohammad Khan was known as one of the cruelest kings, even by the standards of 18th-century Iran"
+      },
+      {
+        "ref": 1,
+        "quote": "blinded some 20,000 men in the city of Kerman because the local populace had chosen to defend the city against his siege"
+      },
+      {
+        "ref": 1,
+        "quote": "By 1794, Agha Mohammad Khan had eliminated all his rivals"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1796, he was formally crowned as shah"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "He reestablished Iranian control over the territories in the entire Caucasus"
+      },
+      {
+        "ref": 1,
+        "quote": "through the 1826–1828 war"
+      },
+      {
+        "ref": 1,
+        "quote": "the signing of the Treaty of Turkmenchay in 1828, acknowledging Russian sovereignty over the entire South Caucasus and Dagestan"
+      },
+      {
+        "ref": 1,
+        "quote": "were set at the Aras River"
+      },
+      {
+        "ref": 1,
+        "quote": "When Mohammad Shah died in 1848 the succession passed to his son Naser al-Din, who proved to be the ablest and most successful of the Qajar sovereigns"
+      },
+      {
+        "ref": 1,
+        "quote": "was assassinated by Mirza Reza Kermani in 1896"
+      },
+      {
+        "ref": 1,
+        "quote": "the building of Dar al-Fonun in 1851, the first modern university in Iran and the Middle East"
+      },
+      {
+        "ref": 1,
+        "quote": "The dire economic conditions of the Qajar government forced it to give preferential treatment to foreign powers and allow them to access profitable industries, such as the Iranian oil and tobacco industries"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the Ottoman troops massacred many thousands of Iran's Assyrian and Armenian population"
+      },
+      {
+        "ref": 1,
+        "quote": "date_event6: 1905–1911"
+      },
+      {
+        "ref": 1,
+        "quote": "created an elected parliament or Majles"
+      },
+      {
+        "ref": 1,
+        "quote": "with the aid of Russia, attempted to rescind the constitution and abolish parliamentary government"
+      },
+      {
+        "ref": 1,
+        "quote": "the occupation of Iran during World War I by Russian, British, and Ottoman troops"
+      },
+      {
+        "ref": 1,
+        "quote": "In February 1921, Reza Khan, commander of the Persian Cossack Brigade, staged a coup d'état, becoming the effective ruler of Iran"
+      },
+      {
+        "ref": 1,
+        "quote": "Reza Khan induced the Majles to depose Ahmad Shah in October 1925"
+      },
+      {
+        "ref": 1,
+        "quote": "Reza Khan was subsequently proclaimed monarch as Reza Shah Pahlavi"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "comprising modern-day eastern Georgia, Russia (Dagestan), Azerbaijan, and Armenia"
+      },
+      {
+        "ref": 1,
+        "quote": "the Persian Constitutional Revolution created an elected parliament or Majles, and sought the establishment of a constitutional monarchy"
+      }
+    ]
+  }
+}

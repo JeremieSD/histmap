@@ -1,0 +1,159 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1230–1716",
+  "summary": "The state that grew out of the union of Castile and León. It conquered Granada, the last Muslim state in Spain, and from 1492 an empire in the Americas. With Aragon it formed the Spain of today, and its language is now called Spanish.",
+  "facts": [
+    [
+      "Capital",
+      "No fixed seat until Madrid in 1561; Valladolid from 1601 to 1606"
+    ],
+    [
+      "Languages",
+      "Spanish (Castilian), Leonese, Galician, Basque, Andalusian Arabic, Judaeo-Spanish"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism; Jews expelled in 1492, Muslims made to convert from 1502"
+    ],
+    [
+      "Government",
+      "Monarchy with a parliament, the Cortes"
+    ],
+    [
+      "Founder",
+      "Ferdinand III"
+    ]
+  ],
+  "parts": {
+    "began": "Castile began as a county of the Kingdom of León and became a kingdom in the 11th century. Twice the two were united and separated again. In 1230 Ferdinand III, who already ruled Castile, also received the throne of León, and this time the union lasted. Soon the two parliaments met together, and later the whole country received common laws.",
+    "height": "From the 13th century the Mesta, a powerful association of livestock owners, was the centre of the wool trade. In 1492 Castile took Granada, sent Columbus across the Atlantic and expelled the Jews who would not convert. The conquest of the Aztec and Inca empires followed. In the 16th century the riches of the Americas came through Castile, one of the richest parts of Europe.",
+    "ended": "From 1479 Castile and Aragon had the same rulers but remained separate states. Castile paid most of the costs of the Habsburg empire, and in 1575 its economy began to shrink. The last Habsburg king died in 1700. After a war for the throne, Philip V, a Bourbon, made one country of Castile and Aragon. His decrees of 1716 count as the end.",
+    "left": "Spain is its successor, and Madrid is where Philip II placed the government of his empire. In 1492 the scholar Antonio de Nebrija published a grammar of Castilian, the language now known as Spanish. Two old universities, Salamanca and Valladolid, date from the 13th century."
+  },
+  "before": [
+    "Kingdom of Castile",
+    "Kingdom of León",
+    "Emirate of Granada"
+  ],
+  "after": [
+    "Spain",
+    "Spanish Empire"
+  ],
+  "map": 1492,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "formed in 1230 as a result of the third and definitive union of the crowns"
+      },
+      {
+        "ref": 1,
+        "quote": "p3: Emirate of Granada"
+      },
+      {
+        "ref": 1,
+        "quote": "claimed the newly found lands in the Americas for the Crown of Castile and began the New World conquests"
+      },
+      {
+        "ref": 1,
+        "quote": "official_languages: Spanish"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Kingdom of Castile appeared initially as a county of the Kingdom of León"
+      },
+      {
+        "ref": 1,
+        "quote": "In the 11th century, it became a kingdom in its own right. … The two kingdoms had been united twice previously"
+      },
+      {
+        "ref": 1,
+        "quote": "Ferdinand III received the Kingdom of Castile from his mother, Queen Berengaria of Castile granddaughter of Sancho III in 1217, and the Kingdom of León from his father Alfonso IX of León son of Ferdinand II in 1230"
+      },
+      {
+        "ref": 1,
+        "quote": "Almost immediately after the union of the two kingdoms under Ferdinand III, the parliaments of Castile and León were united"
+      },
+      {
+        "ref": 1,
+        "quote": "a unified legal code for the entire new kingdom was created"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "In the 13th century, emerging groups of local grazers coalesced into the powerful Mesta, the headpin for wool trade over the following three centuries"
+      },
+      {
+        "ref": 1,
+        "quote": "Conquest of Granada … date_event2: 2 January 1492"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1492, the Christopher Columbus maritime expedition"
+      },
+      {
+        "ref": 1,
+        "quote": "the conquest of the Aztec Empire, the conquest of the Inca Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "The riches from the Americas came through Castile which was one of the more dynamic, rich, and advanced territories in Europe in the 16th century"
+      },
+      {
+        "ref": 1,
+        "quote": "Finally in 1492, the monarchs decided that those who would not convert would be expelled"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "It continued to exist as a separate entity after the personal union in 1479 of the crowns of Castile and Aragon"
+      },
+      {
+        "ref": 1,
+        "quote": "the financial burden of the empire had fallen mainly on Castile"
+      },
+      {
+        "ref": 1,
+        "quote": "Castile entered a phase of recession in 1575"
+      },
+      {
+        "ref": 1,
+        "quote": "The death of Charles II in 1700 without descendants provoked the War of the Spanish Succession"
+      },
+      {
+        "ref": 1,
+        "quote": "Philip of Bourbon won the War of the Spanish Succession"
+      },
+      {
+        "ref": 1,
+        "quote": "This unified the Crown of Aragon and the Crown of Castile into the kingdom of Spain"
+      },
+      {
+        "ref": 1,
+        "quote": "the promulgation of the Nueva Planta decrees by Philip V in 1716"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "today: Spain"
+      },
+      {
+        "ref": 1,
+        "quote": "he made Castile the core of the Spanish Empire, centralising all administration in Madrid"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1492, under the Catholic Monarchs, the first edition of the Grammar of the Castilian Language by Antonio de Nebrija was published"
+      },
+      {
+        "ref": 1,
+        "quote": "in the 13th century, many universities were founded where instruction was in Castilian, such as the Leonese University of Salamanca, the Castilian Estudio General of Palencia and the University of Valladolid"
+      }
+    ]
+  }
+}

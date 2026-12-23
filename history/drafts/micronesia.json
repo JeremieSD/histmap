@@ -1,0 +1,96 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "These islands had different pasts and came together under foreign rule: Spain, Germany, Japan and then the United States. In 1979 four districts of an American trust territory chose to form one state. The United States still defends it and gives it money, and in one of its parts, Chuuk, some people want to leave the federation.",
+ "points": [
+  {
+   "when": "c. 500–1500",
+   "title": "Pohnpei and Yap have their own powers",
+   "text": "On Pohnpei the Saudeleur dynasty ruled about 25,000 people from Nan Madol, a centre on small artificial islands. By tradition a foreigner, Isokelekel, overthrew it and created the system of chiefs that still exists. The island of Yap had its own network: smaller islands between Yap and Chuuk paid tribute to one of its chiefs and got goods and help in return.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "consisting of a series of small artificial islands linked by a network of canals" },
+    { "ref": 1, "quote": "the ceremonial and political seat of the Saudeleur dynasty that united Pohnpei's estimated 25,000 people from about AD 500 until 1500 when the centralized system collapsed" },
+    { "ref": 2, "quote": "The Saudeleur Dynasty ended with the invasion of Isokelekel, another semi-mythical foreigner, who replaced the Saudeleur rule with the more decentralized nahnmwarki system in existence today." },
+    { "ref": 2, "quote": "developed and maintained a maritime trade and political network with smaller atolls and island groups between Yap and Chuuk" },
+    { "ref": 2, "quote": "the Empire demanded tribute known as Pitigil Tamol to be given to the paramount chief of Gagil in Gatchaper" },
+    { "ref": 2, "quote": "In return, Gagil would reciprocate with mutual support from the main island in case of natural emergencies as well as goods." }
+   ]
+  },
+  {
+   "when": "1885–1887",
+   "title": "The pope decides for Spain against Germany",
+   "text": "Spain had claimed the islands, known as the Carolines, since the 16th century, but Germany began to spread its influence there in the 1870s. Pope Leo XIII was asked to decide. In 1885 he confirmed the authority of Spain and gave Germany free access. Two years later Spain founded a town on Pohnpei, today's Kolonia.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "reached the Carolines in the 16th century, with the Spanish establishing sovereignty" },
+    { "ref": 1, "quote": "In the 1870s, Germany began extending its sphere of influence in the Caroline Islands, leading to the Carolines Question of 1885 in which Pope Leo XIII was asked to determine if Germany or Spain had authority over the islands. The result was a confirmation of Spanish authority over the islands, but Germany would have free access to the islands." },
+    { "ref": 1, "quote": "In 1887, they founded the town of Santiago de la Ascensión in what today is Kolonia on the island of Pohnpei." }
+   ]
+  },
+  {
+   "when": "1899",
+   "title": "Spain sells the islands to Germany",
+   "text": "Spain lost a war with the United States and then sold the Carolines to Germany. The Germans tried to change the old order of the chiefs and forced people to do building work. In 1910 the people of the municipality of Sokehs rebelled. On Yap they banned fighting between villages, and since then the ranks of the villages in its caste system have not changed.",
+   "refs": [1, 2],
+   "map": 1900,
+   "proof": [
+    { "ref": 1, "quote": "Following defeat in the Spanish–American War, the Spanish sold the archipelago to Germany in 1899 under the German–Spanish Treaty of 1899." },
+    { "ref": 2, "quote": "German efforts to reorganize the traditional social hierarchy and recruit forced labor for construction resulted in a rebellion by inhabitants of Sokehs Municipality in 1910." },
+    { "ref": 2, "quote": "the German administration pacified the island and enforced strict prohibition against violent conflicts. This policy resulted in a permanent freeze of all social caste rankings." }
+   ]
+  },
+  {
+   "when": "1914–1944",
+   "title": "Japanese settlers and a naval base",
+   "text": "Japan took the islands in the First World War and then governed them under a mandate of the League of Nations. In all of Micronesia the Japanese population grew to over 100,000, while the local people were about 40,000. Truk Lagoon, in today's Chuuk, became a large naval base. American attacks in February 1944 destroyed many ships and aircraft there.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "During World War I, it was captured by Japan. Following the war, the League of Nations awarded a mandate for Japan to administer the islands as part of the South Seas Mandate." },
+    { "ref": 2, "quote": "It was occupied by Japanese troops in September, 1914" },
+    { "ref": 2, "quote": "the Japanese population grew to over 100,000 throughout Micronesia, while the indigenous population was about 40,000" },
+    { "ref": 1, "quote": "Truk Lagoon served as a significant base for the Imperial Japanese Navy during World War II. In February 1944, the U.S. Navy launched Operation Hailstone" },
+    { "ref": 2, "quote": "in which many Japanese support vessels and aircraft were destroyed" },
+    { "ref": 1, "quote": "the islands of Micronesia were placed under the administration of the United States" }
+   ]
+  },
+  {
+   "when": "1947",
+   "title": "The United States governs for the United Nations",
+   "text": "The United Nations put the islands that Japan had governed into the Trust Territory of the Pacific Islands, with the United States as its administrator. The task was to develop the economy and to help the people to stand on their own. It was the only trust territory whose future the Security Council had to decide.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "which approved the terms of trusteeship for the Pacific Islands formerly under Japanese mandate" },
+    { "ref": 2, "quote": "The United Nations created the Trust Territory of the Pacific Islands (TTPI) in 1947." },
+    { "ref": 2, "quote": "The United States accepted the role of Trustee of this, the only United Nations Trusteeship to be designated as a \"Security Trusteeship\", whose ultimate disposition was to be determined by the UN Security Council. As Trustee the US was to \"promote the economic advancement and self-sufficiency of the inhabitants.\"" }
+   ]
+  },
+  {
+   "when": "1979–1990",
+   "title": "Four districts become one state",
+   "text": "In May 1979 four districts of the trust territory, among them Pohnpei, Chuuk and Yap, adopted the constitution of the Federated States of Micronesia. Palau, the Marshall Islands and the Northern Mariana Islands stayed out. In 1986 the Compact of Free Association came into force: the United States gives money and is responsible for defence. The United Nations ended the trusteeship in 1990.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "On May 10, 1979, four of the Trust Territory districts ratified a new constitution to become the Federated States of Micronesia. Palau, the Marshall Islands, and the Northern Mariana Islands chose not to participate." },
+    { "ref": 2, "quote": "Pohnpei (then including Kusaie), Truk, Yap, Palau, the Marshall Islands and the Northern Mariana Islands, together constituted the TTPI." },
+    { "ref": 2, "quote": "The FSM signed a Compact of Free Association with the U.S., which entered into force on November 3, 1986, marking Micronesia's emergence from trusteeship to independence. Under the Compact, the U.S. has full authority and responsibility for the defense of the FSM." },
+    { "ref": 2, "quote": "The Compact provides U.S. grant funds and federal program assistance to the FSM." },
+    { "ref": 1, "quote": "Independence was formally concluded under international law in 1990, when the United Nations officially ended the Trusteeship status" }
+   ]
+  },
+  {
+   "when": "2012",
+   "title": "Chuuk considers independence",
+   "text": "In the 2010s the wish of some people in Chuuk to leave the federation became a major political question. A movement in the Faichuk Islands had asked for separation before. In 2012 a commission was set up to study more self-rule or independence. A referendum was planned for 2015, but it was postponed several times.",
+   "refs": [2],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "Chuukese separatism emerged as a major political issue in Micronesia in the 2010s, following on from earlier separatism in the Faichuk Islands. The Chuuk Political Status Commission was created in 2012 to investigate options for greater autonomy or independence. An independence referendum was initially scheduled to be held in 2015, but was subsequently postponed on several occasions." }
+   ]
+  }
+ ]
+}

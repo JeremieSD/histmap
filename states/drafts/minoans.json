@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 3100–1100 BCE",
+  "summary": "A Bronze Age culture on the island of Crete, often regarded as the first civilization of Europe. It is known for vast palaces, colourful wall paintings and two scripts that nobody can fully read. It is not known whether it was ever one state.",
+  "facts": [
+    [
+      "Main cities",
+      "Knossos, Phaistos, Malia"
+    ],
+    [
+      "Languages",
+      "Unknown; written in Cretan hieroglyphs and Linear A"
+    ],
+    [
+      "Religion",
+      "Worship on mountain peaks and in sacred caves"
+    ]
+  ],
+  "parts": {
+    "began": "Farmers lived on Crete from about 7000 BCE. From about 3100 BCE their villages slowly grew into towns, and ships from the island sailed as far as Egypt and Syria. From about 1925 BCE the first palaces were built at Knossos, Phaistos and Malia, in places where people had met for ceremonies since the Stone Age.",
+    "height": "Most palaces were rebuilt after 1750 BCE, and the best-known works of art are from the centuries that followed. They were probably centres of religion and business rather than homes of kings. Crete sold farm products and fine crafts for metals, which it lacked. Even one of the largest volcanic eruptions in recorded history, on Thera in about 1600 BCE, did not stop Knossos.",
+    "ended": "Around 1470 BCE buildings all over the island were destroyed, probably on purpose. Conquerors from the Greek mainland or a revolt at home may have done it; scholars do not agree. Of the palaces only Knossos stayed in use, and its officials now wrote Greek, the language of the Mycenaeans. By about 1100 BCE people had left the coast for small villages on higher ground.",
+    "left": "The Minoans were almost forgotten until archaeologists dug up their buildings in the early twentieth century. The ruins of Knossos and Phaistos now attract many tourists. Their script Linear A was changed into Linear B, which was used to write Greek."
+  },
+  "before": [],
+  "after": [
+    "Mycenaean Greece"
+  ],
+  "map": -1599,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "it is often regarded as the first civilization in Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "colorful frescoes"
+      },
+      {
+        "ref": 1,
+        "quote": "Because neither script has been fully deciphered, the identity of the Minoan language is unknown."
+      },
+      {
+        "ref": 1,
+        "quote": "it is unclear whether there was ever a unified Minoan state"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "pre-ceramic Neolithic farming-community remains which date to about 7000BC"
+      },
+      {
+        "ref": 1,
+        "quote": "developed from the local Neolithic culture around 3100BC"
+      },
+      {
+        "ref": 1,
+        "quote": "Minoan ships began sailing beyond the Aegean to Egypt and Syria"
+      },
+      {
+        "ref": 1,
+        "quote": "During MM IB (c. 1925-1875 BC), the first palaces were built at these sites, in areas which had been used for communal ceremonies since the Neolithic."
+      },
+      {
+        "ref": 1,
+        "quote": "at sites such as Knossos, Phaistos, and Malia"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "MM III (c. 1750–1700 BC) marks the beginning of the Neopalatial period. Most of the palaces were rebuilt"
+      },
+      {
+        "ref": 1,
+        "quote": "Many of the most recognizable Minoan artifacts date from this time"
+      },
+      {
+        "ref": 1,
+        "quote": "they served a variety of religious and economic purposes rather than being royal residences"
+      },
+      {
+        "ref": 1,
+        "quote": "exporting agricultural products and luxury crafts in exchange for raw metals which were difficult to obtain on Crete"
+      },
+      {
+        "ref": 1,
+        "quote": "the eruption of the Thera volcano, which occurred around 1600 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "One of the largest volcanic explosions in recorded history"
+      },
+      {
+        "ref": 1,
+        "quote": "other Minoan sites such as Knossos continued to prosper"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Late Minoan IB (c. 1625-1470 BC) ended with severe destructions throughout the island, marking the end of Neopalatial society. These destructions are thought to have been deliberate"
+      },
+      {
+        "ref": 1,
+        "quote": "While some researchers attributed them to Mycenaean conquerors, others have argued that they were the result of internal upheavals."
+      },
+      {
+        "ref": 1,
+        "quote": "Among the palaces, only Knossos remained in use"
+      },
+      {
+        "ref": 1,
+        "quote": "The language of administration shifted to Mycenaean Greek"
+      },
+      {
+        "ref": 1,
+        "quote": "coastal settlements were abandoned in favor of defensible locations on higher ground. These small villages"
+      },
+      {
+        "ref": 1,
+        "quote": "forming a hybrid culture which lasted until around 1100BC"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Largely forgotten after the Late Bronze Age collapse, the Minoan civilization was rediscovered in the early twentieth century through archaeological excavation."
+      },
+      {
+        "ref": 1,
+        "quote": "the ruins of the Minoan palaces at Knossos and Phaistos have become popular tourist attractions"
+      },
+      {
+        "ref": 1,
+        "quote": "a modified version of Linear A known as Linear B was used to write Mycenaean Greek"
+      }
+    ]
+  }
+}

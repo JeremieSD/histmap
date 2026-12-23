@@ -1,0 +1,47 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 624–550 BCE",
+  "summary": "The Medes were an Iranian people of what is now western Iran, who helped to destroy Assyria and then became a great power for about two generations. They left no writings, so scholars argue about how large their kingdom was, and even whether it was one.",
+  "facts": [
+    ["Capital", "Ecbatana (today Hamadan)"],
+    ["Languages", "Median"],
+    ["Government", "Monarchy; before it, many separate chiefs"]
+  ],
+  "parts": {
+    "began": "For two centuries the Medes were many small groups under their own chiefs, often attacked by Assyria, which took their horses. The Greek writer Herodotus says that they chose Deioces, a just judge, as their first king. Scholars think that one kingdom came later, under Cyaxares, in the late 7th century BCE.",
+    "height": "Between 616 and 609 BCE Cyaxares and the king of Babylon destroyed the Assyrian Empire. The Medes then stood beside Babylonia, Lydia and Egypt as one of the four great powers of the region. Their rule may have reached from north-eastern Iran to the river Kızılırmak in Anatolia, but its true extent is not known.",
+    "ended": "In 553 BCE Cyrus, king of the Persians, rose against his Median overlord Astyages. Three years later Astyages was handed over to him by his own nobles. The Persians, close relatives of the Medes, took over the kingdom, and it grew into the Achaemenid Empire.",
+    "left": "The Medes kept a high place in the Persian Empire as governors and generals, and Persian kings took over their court ceremony and spent the summer in Ecbatana. Greeks often called the Persians \"Medes\"."
+  },
+  "before": ["Neo-Assyrian Empire"],
+  "after": ["Achaemenid Empire"],
+  "map": null,
+  "today": ["Iran", "Iraq", "Turkey"],
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "were an Iron Age Iranian people who spoke the Median language and who inhabited an area known as Media between western and northern Iran" },
+      { "ref": 1, "quote": "the Medes left no written records to reconstruct their history" },
+      { "ref": 1, "quote": "with some specialists even suggesting that there never was a powerful Median kingdom" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "From the 9th century BCE onwards the Medes were well established in Western Iran and frequently clashed with the Assyrians" },
+      { "ref": 1, "quote": "capturing \"5,000 horses, people, oxen, sheep and goats.\"" },
+      { "ref": 1, "quote": "He had been known to the Median people as \"a just and incorruptible man\"" },
+      { "ref": 1, "quote": "disregarding the account of Herodotus, puts the formation of a unified Median state during the reign of Cyaxares or later" },
+      { "ref": 1, "quote": "Cyaxares (624–585 BC)" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "in alliance with the Babylonian king Nabopolassar, attacked and destroyed the strife-riven Neo-Assyrian Empire between 616 and 609 BCE. After the fall of Assyria, a unified Median state became one of the four major powers of the ancient Near East together with Babylonia, Lydia, and Egypt" },
+      { "ref": 1, "quote": "stretching roughly from northeastern Iran to the Kızılırmak River in Anatolia" },
+      { "ref": 1, "quote": "their precise geographic extent remains unknown" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "In 553 BCE, Cyrus the Great, the King of Persia, a Median vassal, revolted against the Median king. In 550 BCE, Cyrus finally won a decisive victory resulting in Astyages' capture by his own dissatisfied nobles, who promptly turned him over" },
+      { "ref": 1, "quote": "the Medes were subjected to their close kin, the Persians" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "their court ceremony was adopted by the new sovereigns, who in the summer months resided in Ecbatana; and many noble Medes were employed as officials, satraps and generals" },
+      { "ref": 1, "quote": "the Greek frequently called the Persians, Medes" }
+    ]
+  }
+}

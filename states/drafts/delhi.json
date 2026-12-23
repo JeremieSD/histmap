@@ -1,0 +1,128 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1206–1526",
+  "summary": "A Muslim empire that ruled much of India from Delhi for more than three centuries. Its first sultan was a former slave soldier. It was one of the few powers that beat off the Mongols, and it tied India to the wider Islamic world.",
+  "facts": [
+    [
+      "Capital",
+      "Lahore, Delhi, Daulatabad, Agra"
+    ],
+    [
+      "Languages",
+      "Persian, Hindustani"
+    ],
+    [
+      "Religion",
+      "Sunni Islam; most people were Hindus"
+    ],
+    [
+      "Government",
+      "Absolute monarchy"
+    ],
+    [
+      "Founder",
+      "Qutb ud-Din Aibak"
+    ]
+  ],
+  "parts": {
+    "began": "Muhammad of Ghor, a Muslim conqueror, beat a league of Rajput kings in 1192 and opened northern India to his armies. After he was murdered in 1206, his Mamluks, soldiers of Turkic origin who were his slaves, divided his empire among themselves. One of them, Qutb ud-Din Aibak, became the first sultan of Delhi.",
+    "height": "In the early 14th century its armies pushed deep into the south; in 1311 they plundered Madurai. Under Muhammad bin Tughluq the sultans held most of the subcontinent. They used Hindu officials and accepted Hindu vassals. But their wars cost many lives: cities were sacked, temples were destroyed, and at Chittor 30,000 people were killed on the order of one sultan.",
+    "ended": "From 1327 revolts tore the empire apart, and famine and poverty spread. The Bengal and Bahmani sultanates and Vijayanagara became independent. In 1398 Timur, a conqueror from Central Asia, raided Delhi; estimates of the people killed range from 100,000 to 200,000. In 1526 Babur defeated the last sultan at Panipat, and the Mughal Empire took its place.",
+    "left": "The Hindustani language and Indo-Islamic architecture developed in this time. Soldiers, scholars, artists and mystics who fled from the Mongols settled in India and established Islamic culture there."
+  },
+  "before": [
+    "Ghurid dynasty",
+    "Rajput kingdoms"
+  ],
+  "after": [
+    "Mughal Empire",
+    "Vijayanagara Empire",
+    "Bengal Sultanate",
+    "Bahmani Sultanate"
+  ],
+  "map": 1314,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "stretched over large parts of the Indian subcontinent for more than three centuries"
+      },
+      {
+        "ref": 1,
+        "quote": "It was also one of the few powers to repel attacks by the Mongols"
+      },
+      {
+        "ref": 1,
+        "quote": "drew the Indian subcontinent more closely into international and multicultural Islamic social and economic networks"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "the Ghurid conqueror Muhammad Ghori, who routed the Rajput confederacy, led by Ajmer ruler Prithviraj Chauhan, in 1192"
+      },
+      {
+        "ref": 1,
+        "quote": "Muhammad of Ghor was assassinated in 1206"
+      },
+      {
+        "ref": 1,
+        "quote": "divided the empire among themselves. One of Ghor's slaves (or Mamluks), the Turkic Qutb ud-Din Aibak, assumed power, becoming the first Sultan of Delhi"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Malik Kafur's 1311 campaign reached the Pandya kingdom"
+      },
+      {
+        "ref": 1,
+        "quote": "before sacking the Pandyan capital at Madurai to seize accumulated treasury"
+      },
+      {
+        "ref": 1,
+        "quote": "occupying most of the Indian subcontinent during the reign of Muhammad bin Tughluq"
+      },
+      {
+        "ref": 1,
+        "quote": "The sultans generally accepted Hindu officials and vassals"
+      },
+      {
+        "ref": 1,
+        "quote": "the army of the Delhi Sultanate also often destroyed cities in its military expeditions"
+      },
+      {
+        "ref": 1,
+        "quote": "Alauddin Khalji ordered the killing of 30,000 people at Chittor."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Revolts against Muhammad bin Tughlaq began in 1327, continued over his reign, and over time the geographical reach of the Sultanate shrank. […] Famines, widespread poverty, and rebellion grew across the kingdom."
+      },
+      {
+        "ref": 1,
+        "quote": "coinciding with the re-emergence of rival Hindu powers such as Vijayanagara Empire and Kingdom of Mewar, and new Muslim sultanates such as the Bengal and Bahmani sultanates asserting independence. In 1526, Timurid ruler Babur invaded northern India and conquered the sultanate, leading to its succession by the Mughal Empire."
+      },
+      {
+        "ref": 1,
+        "quote": "Estimates for the massacre by Timur in Delhi range from 100,000 to 200,000 people."
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Battle of Panipat"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the development of the Hindustani language and Indo-Islamic architecture"
+      },
+      {
+        "ref": 1,
+        "quote": "Mongolian raids on West and Central Asia set the scene for centuries of migration of fleeing soldiers, intelligentsia, mystics, traders, artists, and artisans from those regions into the subcontinent, thereby establishing Islamic culture there."
+      }
+    ]
+  }
+}

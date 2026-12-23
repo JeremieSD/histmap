@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 925–1102",
+  "summary": "A Christian kingdom on the eastern shore of the Adriatic that covered most of today's Croatia and of Bosnia and Herzegovina. It was independent for nearly two centuries. Then its crown passed to the kings of Hungary, a bond that lasted until 1918.",
+  "facts": [["Capital", "Nin, Biograd, Solin and Knin at different times"], ["Languages", "Old Croatian, Old Church Slavonic, Latin"], ["Religion", "Christian, Roman Catholic after 1054"], ["Founder", "Tomislav, by tradition the first king"]],
+  "parts": {
+    "began": "Slavs came to the region in the early 7th century, and a duchy of the Croats took shape, at times under Frankish or Byzantine supremacy. Between 923 and 928 Tomislav joined the Croats of the coast and of inland Pannonia, who had had separate dukes. He became king around 925, but nobody knows whether he was ever crowned.",
+    "height": "The kingdom was largest under Peter Krešimir IV, who ruled from 1058 to 1074. Byzantine control of the coast fell away, and Croatia gained most of the port cities of Dalmatia, which Venice wanted too. Earlier, Bishop Gregory of Nin had wanted church services in Croatian, against the wishes of the pope.",
+    "ended": "In 1091 King Stephen II died without an heir, and civil war followed. The kings of Hungary claimed the throne and marched in. The last Croatian king, Petar, fell in battle in 1097, and Coloman of Hungary was crowned at Biograd in 1102. Whether the nobles chose him or were forced is still debated.",
+    "left": "Croatia kept much self-rule under Hungarian kings, with a governor called the ban, and stayed tied to Hungary until 1918. Since the 19th century people have argued whether this was a union or an annexation. Croatia's parliament named 2025 the year of the kingdom's 1100th anniversary."
+  },
+  "before": ["Duchy of Croatia", "Duchy of Lower Pannonia"],
+  "after": ["Kingdom of Hungary"],
+  "map": 970,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "comprising most of what is today Croatia … as well as most of the modern-day Bosnia and Herzegovina" }, { "ref": 1, "quote": "the Kingdom existed as a sovereign state for nearly two centuries" }, { "ref": 1, "quote": "Croatia entered a personal union with Hungary in 1102, which remained the basis of the Hungarian-Croatian relationship until 1918" }],
+    "began": [{ "ref": 1, "quote": "The Slavs arrived in southeastern Europe in the early 7th century and established several states, including the Duchy of Croatia" }, { "ref": 1, "quote": "went through periods of vassalage to the Carolingian Empire and the Byzantine Empire" }, { "ref": 1, "quote": "Sometime between 923 and 928, Tomislav succeeded in uniting the Croats of Pannonia and Dalmatia, each of which had been ruled separately by dukes" }, { "ref": 1, "quote": "it is not known when or by whom he was crowned, or, indeed, if he was crowned at all" }],
+    "height": [{ "ref": 1, "quote": "During the reign of Krešimir IV (1058–1074), the medieval Croatian kingdom reached its territorial peak" }, { "ref": 1, "quote": "In the second half of the 11th century Croatia managed to secure most coastal cities of Dalmatia with the collapse of Byzantine control over them" }, { "ref": 1, "quote": "competition with Venice for control over the eastern Adriatic coast" }, { "ref": 1, "quote": "The goal of promoting the Croatian language in the religious service was initially introduced by the 10th century bishop Gregory of Nin, which resulted in a conflict with the Pope" }],
+    "ended": [{ "ref": 1, "quote": "He died at the beginning of 1091, without leaving an heir" }, { "ref": 1, "quote": "civil war broke out shortly afterward" }, { "ref": 1, "quote": "in 1097 defeated King Petar's troops in the Battle of Gvozd Mountain, where the latter was killed" }, { "ref": 1, "quote": "Coloman was crowned in Biograd in 1102" }, { "ref": 1, "quote": "either by the choice of the Croatian nobility or by Hungarian force" }],
+    "left": [{ "ref": 1, "quote": "with Croatia retaining a large degree of internal autonomy overall" }, { "ref": 1, "quote": "A single ban governed all Croatian provinces until 1225" }, { "ref": 1, "quote": "preferred to see it as a form of annexation" }, { "ref": 1, "quote": "In March 2024, Sabor proclaimed 2025 as \"The year of marking the 1100th anniversary of the Kingdom of Croatia\"" }]
+  }
+}

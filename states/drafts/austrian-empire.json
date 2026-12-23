@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1804–1867",
+  "summary": "The lands of the Habsburg family in central and eastern Europe, joined under one emperor in Vienna. Germans, Hungarians, Czechs, Poles, Italians and many others lived in it. After the wars with Napoleon it was a great power that worked to keep revolution down.",
+  "facts": [["Capital", "Vienna"], ["Languages", "German, Hungarian, Czech, Polish, Italian, Romanian, Croatian and many more"], ["Religion", "Roman Catholic (official), with Protestant, Orthodox and Jewish minorities"], ["Government", "Absolute monarchy, constitutional from 1861"], ["Founder", "Francis II (as Austrian emperor, Francis I)"]],
+  "parts": {
+    "began": "The Habsburgs already ruled Austria, Bohemia, Hungary and other lands, each with its own laws and customs. When Napoleon declared a French Empire in 1804, Francis II answered by proclaiming an Austrian one. It was less a new state than a new name for the old lands. Two years later he gave up his other throne, that of the Holy Roman Empire.",
+    "height": "After Napoleon's defeat, the minister Metternich shaped the peace at the Congress of Vienna in 1815, and Austria became the leading member of the German Confederation. The next three decades were stable but closely watched: schools, newspapers and speech were censored. The empire had 37.5 million people by 1843, and Vienna had 400,000.",
+    "ended": "The revolutions of 1848 forced Metternich out and ended serfdom, but the empire survived. It lost Lombardy after a defeat in 1859, and in 1866 Prussia defeated its army. Hungary had been pressing for self-rule. In 1867 a compromise turned the empire into Austria-Hungary, a union of two states on an equal footing.",
+    "left": "Its lands lived on as Austria-Hungary, which used the old imperial coat of arms on its flags until 1915. The end of serfdom in 1848 was one of its lasting reforms. People who wanted a united Italy or Germany had seen it as an obstacle."
+  },
+  "before": ["Habsburg Monarchy", "Holy Roman Empire"],
+  "after": ["Austria-Hungary", "Italy"],
+  "map": 1865,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was a multinational European great power from 1804 to 1867, created by proclamation out of the realms of the Habsburgs" }, { "ref": 1, "quote": "At home, he pursued a similar policy to suppress revolutionary and liberal ideals" }, { "ref": 1, "quote": "common_languages: German, Hungarian, Czech, Slovak, Polish" }],
+    "began": [{ "ref": 1, "quote": "The empire was proclaimed by Francis II in 1804 in response to Napoleon's declaration of the First French Empire" }, { "ref": 1, "quote": "functioned as a collection of distinct regions, each with its own laws, elites, and traditions" }, { "ref": 1, "quote": "The empire was less a new creation and more a formal rebranding of the Habsburg Monarchy" }, { "ref": 1, "quote": "abdicated the throne of the Holy Roman Empire in 1806" }],
+    "height": [{ "ref": 1, "quote": "Metternich was the chief architect of the Congress of Vienna in 1815" }, { "ref": 1, "quote": "Austria was the leading member of the German Confederation" }, { "ref": 1, "quote": "which used strict censorship of education, press and speech" }, { "ref": 1, "quote": "Historians generally consider the Metternich era as a period of stability" }, { "ref": 1, "quote": "The population of Austria rose to 37.5 million by 1843" }, { "ref": 1, "quote": "the population of Vienna reached 400,000" }],
+    "ended": [{ "ref": 1, "quote": "The liberal Revolutions of 1848 in the Austrian Empire forced Metternich's resignation" }, { "ref": 1, "quote": "significant lasting reforms included the abolition of serfdom" }, { "ref": 1, "quote": "Austria was defeated in the 1859 armed conflict. The Treaties of Villafranca and Zürich removed Lombardy" }, { "ref": 1, "quote": "the Hungarians pressed for autonomy" }, { "ref": 1, "quote": "After the Austrian army was defeated in the Austro-Prussian War of 1866" }, { "ref": 1, "quote": "joined on an equal basis to form the Dual Monarchy of Austria-Hungary" }],
+    "left": [{ "ref": 1, "quote": "with the lesser coat of arms (used until 1915 for Austria-Hungary)" }, { "ref": 1, "quote": "significant lasting reforms included the abolition of serfdom" }, { "ref": 1, "quote": "an obstacle to national aspirations in Italy and Germany" }]
+  }
+}

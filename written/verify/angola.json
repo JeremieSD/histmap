@@ -1,0 +1,99 @@
+[
+ {
+  "where": "armed text",
+  "claim": "Angola's civil war ended in 2002.",
+  "ref": "l3",
+  "quote": "during the Angolan Civil War (1975–2002)"
+ },
+ {
+  "where": "armed text",
+  "claim": "The one armed conflict left is a low-intensity separatist struggle in Cabinda",
+  "ref": "l1",
+  "quote": "Rows about this country (start | conflict | continent | places | all deaths | deaths in 2025 | deaths in 2026): 1975 | Cabinda War | Africa | Angola | 30,200 | 200 | 27"
+ },
+ {
+  "where": "armed text",
+  "claim": "a low-intensity separatist struggle in Cabinda",
+  "ref": "l5",
+  "quote": "**Status: Ongoing low-intensity war"
+ },
+ {
+  "where": "armed text",
+  "claim": "a province that is an exclave",
+  "ref": "l4",
+  "quote": "the territory became an exclave province of the newly independent Angola"
+ },
+ {
+  "where": "armed text",
+  "claim": "the Uppsala Conflict Data Program found 24 deaths in 2025",
+  "ref": "l9",
+  "quote": "2025: 24"
+ },
+ {
+  "where": "armed text",
+  "claim": "and none in the first three quarters of 2026",
+  "ref": "l9",
+  "quote": "2026, first three quarters, provisional: 0"
+ },
+ {
+  "where": "armed text",
+  "claim": "while another count gives 200 for 2025 and 27 for 2026",
+  "ref": "l1",
+  "quote": "1975 | Cabinda War | Africa | Angola | 30,200 | 200 | 27"
+ },
+ {
+  "where": "armed text",
+  "claim": "Separatist movements in the Lunda-Tchokwe east",
+  "ref": "l5",
+  "quote": "Central-Eastern Angola *Ethnic group: Lunda-Tchokwé people ** Proposed state or autonomous region: Democratic Republic of Lunda-Tchokwé"
+ },
+ {
+  "where": "armed text",
+  "claim": "in the Kongo north seek a state or a restored kingdom",
+  "ref": "l5",
+  "quote": "Zaire Province and Uíge Province * Ethnic group: Kongo people ** Proposed: restoration of the Kongo Kingdom within Angola"
+ },
+ {
+  "where": "armed text",
+  "claim": "no armed fighting is reported there",
+  "ref": "l5",
+  "quote": null,
+  "why": "Absence: SOURCE L5 names a \"Militant organization\" and a \"low-intensity war\" only for Cabinda; its entries for the Lunda-Tchokwé and Kongo movements name only parties, a government-in-exile, advocacy groups and a movement, and no fighting."
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "Cabinda province",
+  "ref": "l4",
+  "quote": "fighting for the independence of the Angolan Territory of Cabinda"
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "Independence of Cabinda, as a restored Republic of Cabinda",
+  "ref": "l2",
+  "quote": "FLEC aims at the restoration of the self-proclaimed Republic of Cabinda"
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "Its armed wing, the Armed Forces of Cabinda (FLEC-FAC), still wages guerrilla war.",
+  "ref": "l2",
+  "quote": "*Ongoing guerrilla warfare by FLEC-FAC"
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "Its armed wing, the Armed Forces of Cabinda (FLEC-FAC)",
+  "ref": "l5",
+  "quote": "**Militant organization: Forças Armadas de Cabinda"
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "A ceasefire that Cabindan militias declared in March 2020 because of the pandemic ended when the pandemic did.",
+  "ref": "l2",
+  "quote": "*Unilateral ceasefire declared by Cabindan militias on 30 March 2020 to address the COVID-19 pandemic; **Ceasefire ended alongside the end of the pandemic"
+ },
+ {
+  "where": "Front for the Liberation of the Enclave of Cabinda",
+  "claim": "Rodrigues Mingas leads the movement.",
+  "ref": "l4",
+  "quote": "leader: Rodrigues Mingas"
+ }
+]

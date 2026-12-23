@@ -1,0 +1,45 @@
+[
+ {
+  "where": "armed text",
+  "claim": "There is no armed conflict on Zambian territory.",
+  "ref": "l1",
+  "quote": "The list of armed conflicts that go on now has no conflict on the territory of this country."
+ },
+ {
+  "where": "armed text",
+  "claim": "Barotseland for the Barotse (Lozi)",
+  "ref": "l2",
+  "quote": "Barotseland *Ethnic group: Barotse ** Proposed state: Barotseland"
+ },
+ {
+  "where": "armed text",
+  "claim": "Barotse (Lozi)",
+  "ref": "l15",
+  "quote": "Lozi (Barotse) 770,000 (7.8%)"
+ },
+ {
+  "where": "armed text",
+  "claim": "Cuundu for the Tonga",
+  "ref": "l2",
+  "quote": "Cuundu Caitwa * Ethnic group: Tonga people ** Proposed state: Cuundu"
+ },
+ {
+  "where": "armed text",
+  "claim": "Ulubemba for the Bemba",
+  "ref": "l2",
+  "quote": "Ethnic group: Bemba Proposed State Ulubemba"
+ },
+ {
+  "where": "armed text",
+  "claim": "Each proposes a state of its own.",
+  "ref": "l2",
+  "quote": "** Proposed state: Barotseland"
+ },
+ {
+  "where": "armed text",
+  "claim": "The nearest thing is separatist movements of ethnic groups",
+  "ref": "l2",
+  "quote": null,
+  "why": "Logic: with no armed conflict on the list (L1), the separatist list (SOURCE L2) is the only armed-group source for Zambia; it names Barotseland, Cuundu and Ulubemba."
+ }
+]

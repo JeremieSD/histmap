@@ -1,0 +1,52 @@
+{
+  "asOf": "2026-12-23",
+  "when": "3200–539 BCE",
+  "summary": "A civilization in the south-west of what is now Iran, with its centre at Susa. For more than two thousand years its kingdoms were neighbours, and often enemies, of the cities of Mesopotamia. The Persians later built on its way of running a state.",
+  "facts": [
+    ["Main cities", "Susa, Anshan"],
+    ["Languages", "Elamite"],
+    ["Religion", "Elamite gods, each city with its own"],
+    ["Government", "Monarchy; in the early time several small states"]
+  ],
+  "parts": {
+    "began": "Susa was founded around 4000 BCE near the river Karun, and people there were writing by about 3200 BCE in a script that nobody can read today. Several small states lay in the lowlands and the hills. After about 2700 BCE they joined into one, in answer to an invasion from Sumer.",
+    "height": "Elam was most powerful between about 1210 and 1100 BCE. In 1158 BCE its army ended the rule of the Kassite kings in Babylon and put an Elamite prince on the throne there, but the Babylonians drove him out within three years. In earlier times Susa had received beads, seals and shell bracelets from the Indus valley.",
+    "ended": "Rebellions and civil wars weakened the kingdom in the 7th century BCE. In 646 BCE King Ashurbanipal of Assyria sacked Susa and boasted that he had destroyed its temples and the tombs of its kings. The Persian Teispes took Anshan. In the 6th century BCE the Persian Empire of the Achaemenids ended Elam as an independent power.",
+    "left": "Its system of offices became a basis of Persian government. A small kingdom, Elymais, kept a Greek form of the name until 224 CE. Arab writers still heard a separate language, Xūzī, in villages of Khuzestan until the 10th century."
+  },
+  "before": [],
+  "after": ["Achaemenid Empire"],
+  "map": -1149,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was an ancient civilization centered in the far west and southwest of Iran" },
+      { "ref": 1, "quote": "The history of Elam is conventionally divided into three periods, spanning more than two millennia" },
+      { "ref": 1, "quote": "a name derived from its capital Susa" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "The Proto-Elamite city of Susa was founded around 4000 BC in the watershed of the river Karun" },
+      { "ref": 1, "quote": "visible from about 3200 BC, and texts in the still undeciphered Proto-Elamite writing system continue to be present until about 2700 BC" },
+      { "ref": 1, "quote": "it was a combination of the lowlands and the immediate highland areas to the north and east" },
+      { "ref": 1, "quote": "The state of Elam was formed from these lesser states as a response to invasion from Sumer during the Old Elamite period" },
+      { "ref": 1, "quote": "The Old Elamite period began around 2700 BC" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "1210 – 1100 BC), the Elamite empire reached the height of its power" },
+      { "ref": 1, "quote": "In 1158 BC … the Elamites defeated the Kassites permanently, killing the Kassite king of Babylon, Zababa-shuma-iddin, and replacing him with his eldest son, Kutir-Nakhkhunte, who held it no more than three years before being ejected by the native Akkadian-speaking Babylonians" },
+      { "ref": 1, "quote": "Indus carnelian beads with white design, etched in white with an acid, imported to Susa in 2600–1700 BC" },
+      { "ref": 1, "quote": "Indus round seal with impression. Elongated buffalo with Harappan symbol imported to Susa in 2600–1700 BC" },
+      { "ref": 1, "quote": "Indus bracelet made of Fasciolaria trapezium or Turbinella pyrum imported to Susa" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "The Elamite kingdom was greatly weakened by rebellions and civil wars; kings from 651 to 640 had short reigns before being usurped, overthrown, or captured by the Assyrians" },
+      { "ref": 1, "quote": "Teispes, son of Achaemenes, conquered Elamite Anshan in the mid 7th century BC, forming a nucleus that would expand into the Persian Empire" },
+      { "ref": 1, "quote": "The rise of the Achaemenids in the 6th century BC brought an end to the existence of Elam as an independent political power" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Their administrative traditions and organized government were an important foundation of the Iranian administrative system" },
+      { "ref": 1, "quote": "In its Greek form, Elymais, it emerges as designating a semi-independent state under Parthian suzerainty" },
+      { "ref": 1, "quote": "established Elymais from 147 BC to 224 AD" },
+      { "ref": 1, "quote": "Arab sources refer to speakers of \"Xūzī\" which was not \"Hebrew, Aramaic, or Persian\" spoken by servants and isolated rural communities in Khuzestan until the 10th century" }
+    ]
+  }
+}

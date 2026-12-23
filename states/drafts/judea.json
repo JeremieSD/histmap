@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "141 BCE–6 CE",
+  "summary": "The Jewish kingdom around Jerusalem in the 2nd and 1st centuries BCE, first under the Hasmoneans, a family of priests and rebels, and then under Herod the Great, whom Rome made king.",
+  "facts": [
+    ["Capital", "Jerusalem"],
+    ["Religion", "Judaism"],
+    ["Government", "High priests who later also took the title of king; from 63 BCE under Rome"],
+    ["Founder", "Simon Thassi"]
+  ],
+  "parts": {
+    "began": "The Seleucid king Antiochus IV plundered the Temple in Jerusalem and banned Jewish customs. In 167 BCE the Jews rose under Judah Maccabee and his brothers and beat the Seleucid army. One brother, Simon, founded the ruling family of the Hasmoneans in 141 BCE. The Seleucid Empire was falling apart, so Judea slowly became independent.",
+    "height": "From 110 BCE the Hasmoneans conquered their neighbours: Samaria, Idumea, Galilee and land beyond the Jordan. The kings were also high priests. The historian Josephus reports that they forced some of the conquered to become Jews, and that one king crucified 800 Jewish rebels. Two religious parties, the Pharisees and the Sadducees, fought over power.",
+    "ended": "When two brothers fought for the throne, the Roman general Pompey stepped in and in 63 BCE made the kingdom depend on Rome. In 37 BCE Rome put Herod, from an Idumean family, in the place of the last Hasmonean. After his death his sons divided the land, and in 6 CE its centre became a Roman province.",
+    "left": "The books of the Maccabees and the works of the historian Josephus tell its story. The rulings of the Pharisees on worship and law live on in the Mishnah and the Talmud, basic texts of Judaism."
+  },
+  "before": ["Seleucid Empire"],
+  "after": ["Roman Empire"],
+  "map": -13,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was the Jewish ruling dynasty of Judea during the Hellenistic times of the Second Temple period" },
+      { "ref": 2, "quote": "ruled from 37 to 4 BCE by Herod the Great, who was appointed \"King of the Jews\" by the Roman Senate" },
+      { "ref": 1, "quote": "identify the family as belonging to the priestly order of Joiarib" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "He sacked Jerusalem and its Temple, suppressing Jewish and Samaritan religious and cultural observances" },
+      { "ref": 1, "quote": "Simon Thassi established the dynasty in 141 BC, two decades after his brother Judah Maccabee … had defeated the Seleucid army during the Maccabean Revolt of 167 to 160 BC" },
+      { "ref": 1, "quote": "from roughly 110 BC, with the empire disintegrating, gained further autonomy" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "expanded into the neighboring regions of Perea, Samaria, Idumea, Galilee, and Iturea" },
+      { "ref": 1, "quote": "In 110 BC, John Hyrcanus carried out the first military conquests of the newly independent Hasmonean kingdom" },
+      { "ref": 1, "quote": "according to Josephus, forcibly converted Itureans to Judaism" },
+      { "ref": 1, "quote": "reigned as a king as well as a high priest from 103–76 BC" },
+      { "ref": 1, "quote": "he crucified 800 Jewish rebels in Jerusalem" },
+      { "ref": 1, "quote": "Pharisees and Sadducees were rival sects of Judaism, all through the Hasmonean period, they functioned primarily as political factions" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Forces of the Roman Republic intervened in the Hasmonean Civil War in 63 BC, turning the kingdom into a client state" },
+      { "ref": 1, "quote": "having decided to bring Judea under the rule of the Romans" },
+      { "ref": 1, "quote": "The installation of Herod the Great (an Idumean) as king in 37 BC made Judea a Roman client state and marked the end of the Hasmonean dynasty" },
+      { "ref": 2, "quote": "When Herod died, the kingdom was divided among his sons into the Herodian tetrarchy" },
+      { "ref": 1, "quote": "In 6 AD, Rome joined Judea proper, Samaria and Idumea into the Roman province of Judaea" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "According to 1 Maccabees, 2 Maccabees, and the first book of The Jewish War by historian Josephus" },
+      { "ref": 1, "quote": "Later texts such as the Mishnah and the Talmud record a host of rulings ascribed to the Pharisees concerning sacrifices and other ritual practices in the Temple, torts, criminal law, and governance" }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1358–1808",
+  "summary": "A small trading republic around the city of Dubrovnik on the Adriatic coast, governed by its noble families. It paid tribute to one great power after another, ran its own affairs, and sent its ships and consuls far beyond the Adriatic.",
+  "facts": [["Capital", "Ragusa, today Dubrovnik"], ["Religion", "Catholicism"], ["Government", "Republic of noble families, headed by a rector"]],
+  "parts": {
+    "began": "By a Byzantine account, people from a destroyed Greek city founded Ragusa in the 7th century; it may be older. It was under Byzantium until 1204 and then under Venice, which used it as a base for the trade in slaves from the Balkans. In 1358 Venice had to give up the coast, and Ragusa governed itself under the distant king of Hungary.",
+    "height": "Its trade was at its best in the 15th and 16th centuries, when it was a serious rival of Venice. From 1458 it paid the Ottoman sultan a yearly tribute, 12,500 gold coins in 1481, but was almost independent. The sultans let it trade even with their enemies, because its ships brought them goods from there.",
+    "ended": "An earthquake in 1667 killed about 2,000 people in the city, among them many nobles and the head of state. Later the republic turned to the Habsburgs for protection. Napoleon's troops occupied it in 1806, and Russians and Montenegrins besieged them there. In 1808 a French marshal abolished the republic and joined it to Napoleon's Kingdom of Italy.",
+    "left": "In 1814 the nobles tried to bring the republic back, but the Congress of Vienna gave its land to the Habsburgs, who kept it until 1918. The city is Dubrovnik in the far south of Croatia. The motto of the republic said that liberty is not well sold for all the gold."
+  },
+  "before": ["Republic of Venice"],
+  "after": ["Napoleonic Kingdom of Italy", "Illyrian Provinces", "Habsburg Monarchy"],
+  "map": null,
+  "today": ["Croatia"],
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was an aristocratic maritime republic centered on the city of Dubrovnik" }, { "ref": 1, "quote": "the Republic had a highly organized network of consulates and consular offices in more than eighty cities and ports around the world" }, { "ref": 1, "quote": "Sovereign state which was a tributary state of" }],
+    "began": [{ "ref": 1, "quote": "the city was founded, probably in the 7th century, by the inhabitants of the Greek city of Epidaurum (modern Cavtat) after its destruction" }, { "ref": 1, "quote": "the city was established much earlier, at least in the 5th century" }, { "ref": 1, "quote": "The city remained under Byzantine domination until 1204" }, { "ref": 1, "quote": "The Venetians used Ragusa as an important base for the traffic of the ancient Balkan slave trade" }, { "ref": 1, "quote": "In 1358, the Treaty of Zadar forced Venice to yield all claims to Dalmatia" }, { "ref": 1, "quote": "The Republic profited from the suzerainty of Louis of Hungary, whose kingdom was not a naval power" }],
+    "height": [{ "ref": 1, "quote": "reaching its commercial peak in the 15th and 16th centuries" }, { "ref": 1, "quote": "Ragusa was one of Venice's most damaging competitors in the 15th century" }, { "ref": 1, "quote": "an annual tribute, which was in 1481 defined at 12,500 gold coins" }, { "ref": 1, "quote": "the republic retained its autonomous status and was virtually independent" }, { "ref": 1, "quote": "the latter tolerated the situation as the trade of Ragusa permitted the importation of goods from states with which the Ottoman Empire was at war" }],
+    "ended": [{ "ref": 1, "quote": "On 6 April 1667, a devastating earthquake struck and killed around 2,000 citizens … including many patricians and the Rector" }, { "ref": 1, "quote": "accepted the sovereignty of Habsburg as Hungarian Kings over Ragusa" }, { "ref": 1, "quote": "Russian and Montenegrin troops entered Ragusan territory … culminating in a siege of the occupied city" }, { "ref": 1, "quote": "In 1808, Marshal Marmont issued a proclamation abolishing the Republic of Ragusa and amalgamating its territory into the Napoleonic Kingdom of Italy" }, { "ref": 1, "quote": "The republic was conquered by Napoleon's French Empire in 1806" }],
+    "left": [{ "ref": 1, "quote": "met for the last time on 18 January 1814 … in an effort to restore the Republic of Ragusa" }, { "ref": 1, "quote": "At the Congress of Vienna, Ragusa and the territories of the former Republic were made part of the crown land of the Kingdom of Dalmatia, ruled by the Habsburg monarchy … which it remained a part of until 1918" }, { "ref": 1, "quote": "today in southernmost Croatia" }, { "ref": 1, "quote": "\"Liberty is not well sold for all the gold\"" }]
+  }
+}

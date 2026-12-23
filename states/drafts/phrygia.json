@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1200–675 BCE",
+  "summary": "A kingdom in the west and centre of what is now Turkey, with its capital at Gordion. It is the land of the Gordian Knot and of King Midas, who in Greek legend turned all that he touched to gold. There was also a real King Midas.",
+  "facts": [
+    ["Capital", "Gordion"],
+    ["Languages", "Phrygian, a relative of Greek"],
+    ["Religion", "Phrygian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "Greek writers said that the Phrygians had come from the Balkans. Some scholars think that they moved into Anatolia around 1200 BCE, when the Hittite Empire fell and left the land without a master. Others think that they had been there for longer. Historical kings are known only from the 8th century BCE on.",
+    "height": "In the late 8th century BCE Phrygia held most of western and central Anatolia. Its king, Midas, competed with Assyria and Urartu for the lands farther east. From 715 BCE he fought Assyria over the small kingdoms that the Hittites had left behind; by 709 BCE he seems to have made peace.",
+    "ended": "Cimmerians, invaders who were raiding all over Anatolia, sacked and destroyed Gordion, about 695 BCE by one account and around 675 BCE by the evidence of the ruins. Midas was the last independent king. Lydia, the neighbour in the west, drove the Cimmerians out by about 620 BCE and took much of the land; Persia followed in the 540s.",
+    "left": "Phrygian was spoken until the 6th century CE; by then the people were becoming Greek-speaking Christians. The region kept its name into the late Middle Ages. In 333 BCE Alexander the Great cut the knot at Gordion: by legend, whoever untied it would rule Asia."
+  },
+  "before": ["Hittite Empire"],
+  "after": ["Lydia", "Achaemenid Empire"],
+  "map": -699,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was a civilization and kingdom in the west-central part of Anatolia, in what is now Asian Turkey" },
+      { "ref": 1, "quote": "Midas, who turned whatever he touched to gold" },
+      { "ref": 1, "quote": "under another historical king, Midas" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "According to ancient tradition among Greek historians, the Phrygians migrated to Anatolia from the Balkans" },
+      { "ref": 1, "quote": "the Phrygians invaded just before or after the collapse of the Hittite Empire at the beginning of the 12th century BC, filling the political vacuum in central-western Anatolia" },
+      { "ref": 1, "quote": "year_leader1: 8th Century–740 BC leader1: Gordias" },
+      { "ref": 1, "quote": "Some scholars believe that the Phrygians were already established on the Sakarya River during the Late Bronze Age" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Phrygian power reached its peak in the late 8th century BC under another historical king, Midas, who dominated most of western and central Anatolia and rivaled Assyria and Urartu for power in eastern Anatolia" },
+      { "ref": 1, "quote": "Phrygia engaged in military conflict with Assyria from 715 BC with both vying for control of Neo-Hittite lands in central Anatolia" },
+      { "ref": 1, "quote": "dated to 709 BC, during the reign of Sargon of Assyria, suggests Phrygia had offered its submission and struck a truce by that time" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "the last independent king of Phrygia before Cimmerians sacked the Phrygian capital, Gordium, around 695 BC" },
+      { "ref": 1, "quote": "Excavations confirm a violent destruction of Gordium around 675 BC" },
+      { "ref": 1, "quote": "warred with Lydia, which eventually expelled them by around 620 BC, and then expanded to incorporate much of Phrygia" },
+      { "ref": 1, "quote": "Some time in the 540s BC, Phrygia passed to the Achaemenid (Great Persian) Empire" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Phrygian continued to be spoken until the 6th century AD" },
+      { "ref": 1, "quote": "Over this time Phrygians became Christian and Greek-speaking" },
+      { "ref": 1, "quote": "after the Turkish conquest of Byzantine Anatolia in the late Middle Ages, the name \"Phrygia\" passed out of usage as a territorial designation" },
+      { "ref": 1, "quote": "passed through Gordium in 333 BC and severed the Gordian Knot in the temple of Sabazios" },
+      { "ref": 1, "quote": "whoever untied the knot would be master of Asia" }
+    ]
+  }
+}

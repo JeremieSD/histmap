@@ -1,0 +1,417 @@
+[
+ {
+  "where": "armed text",
+  "claim": "Many armed groups outside the army operate in Iraq.",
+  "ref": "l11",
+  "quote": null,
+  "why": "A summary of the group list: the sources name the PMF (about 67 factions), the Islamic Resistance in Iraq, Kata'ib Hezbollah, IS, the Tribal Mobilization and others; see the quotes for each group."
+ },
+ {
+  "where": "armed text",
+  "claim": "Islamic State has run a low-level insurgency since 2017, mostly in rural northern areas.",
+  "ref": "l3",
+  "quote": "followed by a low-level IS insurgency in certain rural northern parts of the country"
+ },
+ {
+  "where": "armed text",
+  "claim": "Islamic State has run a low-level insurgency since 2017",
+  "ref": "l7",
+  "quote": "The Iraqi insurgency is an ongoing low-intensity insurgency that began in 2017"
+ },
+ {
+  "where": "armed text",
+  "claim": "Iran-backed militias, many of them inside the state-funded Popular Mobilization Forces",
+  "ref": "l11",
+  "quote": "The PMF is composed of about 67 primarily Shia armed factions, almost all of which are Iranian-backed"
+ },
+ {
+  "where": "armed text",
+  "claim": "took part in the Iran war that began on 28 February 2026, with strikes mainly on US facilities in the Kurdistan Region and Baghdad",
+  "ref": "l5",
+  "quote": "Iranian forces and allied militias based in the country have conducted missile and drone strikes against facilities primarily of the United States, mostly in the Kurdistan Region and Baghdad."
+ },
+ {
+  "where": "armed text",
+  "claim": "the Iran war that began on 28 February 2026",
+  "ref": "l5",
+  "quote": "date: 28 February – present"
+ },
+ {
+  "where": "armed text",
+  "claim": "The last US soldiers left on 30 September 2026",
+  "ref": "2",
+  "quote": "30 September – **The Trump administration concludes the withdrawal of US soldiers from their final bases in Iraq"
+ },
+ {
+  "where": "armed text",
+  "claim": "Iraq gave Iran-backed armed groups until 30 June 2027 to disarm.",
+  "ref": "2",
+  "quote": "Iraq grants Iran-backed armed groups until 30 June 2027, to disarm."
+ },
+ {
+  "where": "armed text",
+  "claim": "The prime minister dissolved three brigades of the militia Kata'ib Hezbollah on 15 December.",
+  "ref": "2",
+  "quote": "15 December – Prime Minister al-Zaidi issues a directive ordering the dissolution of the PMF's Al-Jazeera Operations Command and its Kata'ib Hezbollah-affiliated 45th, 46th, and 47th Brigades, following the group's failure to meet a deadline to vacate Jurf al-Sakhar."
+ },
+ {
+  "where": "armed text",
+  "claim": "The Uppsala Conflict Data Program counted 134 deaths in armed conflict in 2025",
+  "ref": "l24",
+  "quote": "Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): 2025: 134"
+ },
+ {
+  "where": "armed text",
+  "claim": "90 in the first three quarters of 2026",
+  "ref": "l24",
+  "quote": "2026, first three quarters, provisional: 90."
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "Across Iraq, with its headquarters in Baghdad",
+  "ref": "l11",
+  "quote": "is a paramilitary umbrella group that operates within Iraq [...] headquarters: Baghdad, Iraq"
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "230,000 by its own claim (2022)",
+  "ref": "l11",
+  "quote": "size: 60,000 (2014); 230,000 (self-claimed in 2022)"
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "Remain a permanent, independent armed force; the head of the al-Khorasani Brigades said the model is Iran's Revolutionary Guard (AP interviews)",
+  "ref": "p4",
+  "quote": "According to AP interviews with government officials and militia leaders, the militias want to remain a permanent, independent armed force; the head of the al-Khorasani Brigades said that the model is the Islamic Revolutionary Guard Corps."
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "Formally part of the army, but in practice it answers to Iran's Supreme Leader.",
+  "ref": "l11",
+  "quote": "Although formally and legally part of the Iraqi Armed Forces and reporting directly to the prime minister, PMF leaders act independently from state control and, in practice, answer to the supreme leader of Iran."
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "Saudi and US air strikes on its bases killed at least 20 on 29 July 2026, after drone attacks on Saudi energy sites from Iraq.",
+  "ref": "2",
+  "quote": "29 July – Saudi Arabia and the United States carry out joint air strikes targeting PMF bases in Iraq killing at least 20 and wounding 32 militia members in retaliation for drone attacks on Saudi energy infrastructure that originated from inside Iraq."
+ },
+ {
+  "where": "Popular Mobilization Forces",
+  "claim": "On 15 December the prime minister dissolved one of its commands.",
+  "ref": "2",
+  "quote": "15 December – Prime Minister al-Zaidi issues a directive ordering the dissolution of the PMF's Al-Jazeera Operations Command"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "Jurf al-Sakhar",
+  "ref": "2",
+  "quote": "After Kataib Hezbollah refused to allow the first investigative team to visit Jurf al-Sakhar"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "An Iran-aligned government in Iraq",
+  "ref": "p5",
+  "quote": "The group seeks to establish an Iran-aligned government in Iraq, expel American forces from the country, and advance the interests of Iran in Iraq and the region."
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "Expel American forces from Iraq",
+  "ref": "p5",
+  "quote": "expel American forces from the country"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "In November 2026 it refused an investigative team access to Jurf al-Sakhar.",
+  "ref": "2",
+  "quote": "After Kataib Hezbollah refused to allow the first investigative team to visit Jurf al-Sakhar, Prime Minister al-Zaidi designates a PMF official to lead the probe into allegations of oil smuggling in the area."
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "The prime minister dissolved three of its brigades on 15 December",
+  "ref": "2",
+  "quote": "its Kata'ib Hezbollah-affiliated 45th, 46th, and 47th Brigades"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "and security forces took the town on 18 December.",
+  "ref": "2",
+  "quote": "18 December – Security forces take control of Jurf al-Sakhar following the withdrawal of dissolved Kata'ib Hezbollah brigades"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "It rejects demands to disarm.",
+  "ref": "2",
+  "quote": "despite the militia rejecting demands to surrender its weapons"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "A suspected drone strike killed one of its commanders on 21 December.",
+  "ref": "2",
+  "quote": "21 December – Four people, including Kata'ib Hezbollah commander Abu Saleh al-Halfi and two Quds Force advisers, are killed in a suspected drone strike"
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "Iraq; attacks US forces and Israel from there",
+  "ref": "l12",
+  "quote": "an informal network of Iranian-backed Shia Islamist factions in Iraq [...] Since November 2023, the IRI has attacked Israel with multiple drones and missiles."
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "The name that factions use when they attack US forces or their allies.",
+  "ref": "l12",
+  "quote": "The name is used by members of the network when carrying out attacks against American forces or its allies in the region."
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "It has fired rockets and drones at US bases since October 2023.",
+  "ref": "l12",
+  "quote": "In October 2023, the IRI began launching rockets and drones at US bases in Iraq, Jordan and Syria"
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "In April 2025 it said it was ready to disarm to avoid an escalating conflict with the Trump administration.",
+  "ref": "l12",
+  "quote": "In April 2025, the IRI had said that it was prepared to disarm in order to avert an escalating conflict with the Trump administration."
+ },
+ {
+  "where": "Islamic State",
+  "claim": "Rural areas of northern Iraq",
+  "ref": "l3",
+  "quote": "a low-level IS insurgency in certain rural northern parts of the country"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "About 2,500 fighters in Iraq and Syria together",
+  "ref": "l7",
+  "quote": "around 2,500 ISIS fighters remain active in Syria and Iraq"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "A worldwide caliphate under strict Salafi-jihadist rule, which it declared in 2014",
+  "ref": "p6",
+  "quote": "The Islamic State declared a worldwide caliphate in 2014 [...] a global caliphate governed by a strict Salafi-jihadist doctrine"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "Fights the army and police in hit-and-run attacks.",
+  "ref": "l7",
+  "quote": "status: Ongoing as a hit-and-run campaign combatant1: * Iraq; ** Iraqi Police; ** Iraqi Armed Forces"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "On 6 October 2026 an attack on a federal police site near Hawija killed a policeman.",
+  "ref": "2",
+  "quote": "6 October – A policeman is killed and four others are injured in an Islamic State attack on a federal police site in the vicinity of Hawija."
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Qandil Mountains in the Kurdistan Region; fights Turkey, also in Syria",
+  "ref": "l13",
+  "quote": "headquarters: Qandil Mountains, Kurdistan Region, Iraq [...] primarily based in the mountainous Kurdish-majority regions of southeastern Turkey, northern Iraq and north-eastern Syria"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "fights Turkey",
+  "ref": "l13",
+  "quote": "involved in asymmetric warfare in the Kurdistan Workers' Party insurgency"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "About 5,000 (estimate)",
+  "ref": "l13",
+  "quote": "size: 5,000 (estimate)"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Autonomy and more political and cultural rights for Kurds within Turkey",
+  "ref": "l13",
+  "quote": "in the 1990s, its official platform changed to seeking autonomy and increased political and cultural rights for Kurds within Turkey"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Has its headquarters in the Qandil Mountains in the Kurdistan Region.",
+  "ref": "l13",
+  "quote": "headquarters: Qandil Mountains, Kurdistan Region, Iraq"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Turkey, the United States, the EU, Australia and Japan list it as a terrorist organisation, while some analysts say it no longer systematically targets civilians.",
+  "ref": "l13",
+  "quote": "The PKK is designated as a terrorist organization by Turkey, the United States, the European Union, Australia, and Japan. Some analysts and organizations disagree with this designation, believing that the PKK no longer engages in organized terrorist activities or systemically targets civilians."
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "It fought the Islamic State beside the Kurdish government from 2014 to 2017.",
+  "ref": "l4",
+  "quote": "* Kurdistan Regional Government; ** Kurdistan Democratic Party [...] Kurdistan Workers' Party (2014-2017)"
+ },
+ {
+  "where": "Tribal Mobilization",
+  "claim": "Iraq, among Sunni tribesmen",
+  "ref": "l16",
+  "quote": "is a group of former sunni tribesmen and insurgents in Iraq"
+ },
+ {
+  "where": "Tribal Mobilization",
+  "claim": "About 25,000 (2025)",
+  "ref": "l16",
+  "quote": "size: 25,000 (2025)"
+ },
+ {
+  "where": "Tribal Mobilization",
+  "claim": "Formed from Sunni tribesmen and former insurgents to fight the Islamic State",
+  "ref": "l16",
+  "quote": "a group of former sunni tribesmen and insurgents in Iraq that was formed to combat the Islamic State (IS)"
+ },
+ {
+  "where": "Tribal Mobilization",
+  "claim": "and counted as fighting on the government side against it.",
+  "ref": "l7",
+  "quote": "combatant1: * Iraq [...] * Tribal Mobilization"
+ },
+ {
+  "where": "Nineveh Plain Protection Units",
+  "claim": "Nineveh Plain",
+  "ref": "l18",
+  "quote": "The Nineveh Plains is a region where Assyrians originate from and have lived there for thousands of years."
+ },
+ {
+  "where": "Nineveh Plain Protection Units",
+  "claim": "600 active, 2,000 registered (2020)",
+  "ref": "l18",
+  "quote": "size: 600 active (2020); 2,000 registered (2020)"
+ },
+ {
+  "where": "Nineveh Plain Protection Units",
+  "claim": "Defend Assyrians, whose homeland is the Nineveh Plain",
+  "ref": "l18",
+  "quote": "formed in late 2014, largely but not exclusively by Assyrians in Iraq to defend themselves against the Islamic State of Iraq and Syria (ISIS). The Nineveh Plains is a region where Assyrians originate from"
+ },
+ {
+  "where": "Nineveh Plain Protection Units",
+  "claim": "Formed in late 2014 to defend Assyrians against the Islamic State and still active.",
+  "ref": "l18",
+  "quote": "status: Active [...] that was formed in late 2014, largely but not exclusively by Assyrians in Iraq to defend themselves against the Islamic State of Iraq and Syria (ISIS)"
+ },
+ {
+  "where": "Nineveh Plain Protection Units",
+  "claim": "The Assyrian movement that lists it as its militant organisation proposes an autonomous Nineveh Plain.",
+  "ref": "l19",
+  "quote": "Assyria * Proposed autonomous area: Nineveh Plains [...] *** Militant organisation: Nineveh Plain Protection Units"
+ },
+ {
+  "where": "Kurdistan Freedom Party",
+  "claim": "Kurdistan Region, with headquarters in Erbil; a group of Kurds from Iran",
+  "ref": "l17",
+  "quote": "militant group of Kurds in Iran, based in the Kurdistan Region of Iraq [...] headquarters: Erbil, Kurdistan Region, Iraq"
+ },
+ {
+  "where": "Kurdistan Freedom Party",
+  "claim": "1,000 (its own claim)",
+  "ref": "l17",
+  "quote": "size: 1,000 (claimed)"
+ },
+ {
+  "where": "Kurdistan Freedom Party",
+  "claim": "An independent Kurdish country, a Republic of Kurdistan",
+  "ref": "l17",
+  "quote": "The group has declared the creation of an independent Kurdish country or a 'Republic of Kurdistan' as its main aim."
+ },
+ {
+  "where": "Kurdistan Freedom Party",
+  "claim": "An armed group of Kurds from Iran that is based in the Kurdistan Region of Iraq.",
+  "ref": "l17",
+  "quote": "a Kurdish nationalist and separatist militant group of Kurds in Iran, based in the Kurdistan Region of Iraq"
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "About 50,000 fighters in all Iran-backed factions (2026)",
+  "ref": "p24",
+  "quote": "are the iran-backed iraq factions facing a financial crisis? 2026-10-18 the iran-backed factions in iraq have about 50,000 fighters, sources told the newspaper."
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "It claimed at least 823 attacks in the war of 2026 and announced a halt on 8 April.",
+  "ref": "p22",
+  "quote": "spotlight on iran and the shiite axis (march 30 - april 15, 2026) 2026-04-16 the islamic resistance in iraq claimed at least 823 attacks from 28 february 2026, and on 8 april it announced a halt"
+ },
+ {
+  "where": "Islamic Resistance in Iraq",
+  "claim": "By October five militias had agreed to give up their weapons, while Kata'ib Hezbollah and Harakat al-Nujaba refused.",
+  "ref": "p23",
+  "quote": "us flag trampling, militia disarmament dispute mark iraq's post-us withdrawal era 2026-10-06 five iraqi militias agreed to place their weapons under state control. kata'ib hezbollah, harakat al-nujaba and others still refused."
+ },
+ {
+  "where": "Islamic State",
+  "claim": "Low hundreds in Iraq; up to 3,000 with Syria (2026, UN)",
+  "ref": "p30",
+  "quote": "thirty-eighth report of the monitoring team on isil and al-qaida (s/2026/651) 2026-08-10 the islamic state had up to 3,000 fighters in all, most of them in syria, un experts estimated in 2026."
+ },
+ {
+  "where": "Islamic State",
+  "claim": "Low hundreds in Iraq; up to 3,000 with Syria (2026, UN)",
+  "ref": "p29",
+  "quote": "its strength there was in the low hundreds of fighters"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "UN experts say it was at its weakest in Iraq in 2026.",
+  "ref": "p29",
+  "quote": "twenty-third report of the secretary-general on the threat posed by isil (da'esh) 2026-07-31 the islamic state in iraq was at its weakest, largely because of steady pressure by the security forces, un experts say. it had"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "On 5 October an attack on a federal police site near Hawija killed a policeman, the first such attack after US forces left Iraq.",
+  "ref": "p31",
+  "quote": "that killed policeman near iraq's kirkuk 2026-10-05 an attack of the islamic state on 5 october 2026 killed at least one iraqi federal police officer. it was the first reported attack on iraqi forces since the"
+ },
+ {
+  "where": "Islamic State",
+  "claim": "On 5 October an attack on a federal police site near Hawija killed a policeman, the first such attack after US forces left Iraq.",
+  "ref": "2",
+  "quote": "- a policeman is killed and four others are injured in an islamic state attack on a federal police site in the vicinity of hawija. 7 october - the central bank of iraq devalues the iraqi"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Mountains of the Kurdistan Region, such as Qandil; also in Syria",
+  "ref": "l13",
+  "quote": ": kurdistan workers' party (2026-12-15) ideology: kurdish nationalism (disputed); democratic confederalism; libertarian socialism; progressivism; anti-capitalism; anti-imperialism; communalism; jineologyhistorical:marxism-leninism; maoism position: far-left founded: 27 november 1978 headquarters: qandil mountains, kurdistan region, iraq size: 5,000 (estimate) the kurdistan"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Mountains of the Kurdistan Region, such as Qandil; also in Syria",
+  "ref": "l13",
+  "quote": "northern iraq and north-eastern syria"
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "About 3,800 armed members (2026, Turkish reports)",
+  "ref": "p27",
+  "quote": "turkey nears certifying the pkk dissolved as pjak expands along the iranian frontier 2026-08-17 turkish reports speak of about 3,800 armed members of the pkk in 18 camps in northern iraq."
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "It left 18 sites in northern Iraq in October and November 2026, but a senior leader says it keeps its weapons until its founder Abdullah Öcalan is free.",
+  "ref": "p26",
+  "quote": "pkk evacuates additional positions in northern iraq: security officials 2026-11-23 the pkk left 14 more places in northern iraq on 18 november, after four in october."
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "It left 18 sites in northern Iraq in October and November 2026, but a senior leader says it keeps its weapons until its founder Abdullah Öcalan is free.",
+  "ref": "p28",
+  "quote": "lay down arms or return to turkey unless ocalan is freed 2026-09-18 cemil bayık, a senior leader of the pkk, said that the group will not lay down its arms unless abdullah ocalan is freed."
+ },
+ {
+  "where": "Kurdistan Workers' Party",
+  "claim": "Said in May 2025 that it would give up its armed struggle with Turkey and disband.",
+  "ref": "p32",
+  "quote": "announced its decision to abandon armed struggle and disband"
+ },
+ {
+  "where": "Kata'ib Hezbollah",
+  "claim": "held the town of Jurf al-Sakhar until December 2026",
+  "ref": "2",
+  "quote": "Security forces take control of Jurf al-Sakhar following the withdrawal of dissolved Kata'ib Hezbollah brigades"
+ }
+]

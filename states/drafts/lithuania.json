@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1236–1795",
+  "summary": "A grand duchy that began among the pagan Lithuanians and became one of the largest states in Europe. In the early 15th century it reached from the Baltic Sea to the Black Sea and held today's Lithuania, Belarus and much of Ukraine.",
+  "facts": [["Capital", "Kernavė, Trakai, Vilnius (from 1323)"], ["Languages", "Lithuanian, Ruthenian, Polish, Latin, German, Yiddish"], ["Religion", "Pagan until 1387, then Catholic; also Eastern Orthodox, Protestant, Jewish and Muslim"], ["Founder", "Mindaugas"]],
+  "parts": {
+    "began": "In the early 13th century German orders of knights began to conquer the pagan peoples of the Baltic. This threat helped to bring the Lithuanian dukes together. One of them, Mindaugas, became ruler of all, was baptised, and was crowned king in 1253. He later gave up Christianity and was murdered in 1263, but the state lived on.",
+    "height": "The grand dukes took over much of the former Kievan Rus', with Kiev itself. In 1386 Grand Duke Jogaila became a Catholic and king of Poland, and Lithuania was made Christian from 1387. The duchy was at its largest under his cousin Vytautas the Great. In 1410 Poles and Lithuanians together defeated the Teutonic Order at Grunwald.",
+    "ended": "The growing power of Moscow pushed Lithuania closer to Poland. In 1569 the two formed one Commonwealth with one elected ruler and one parliament, but the duchy kept its own laws, army and treasury. Wars in the 17th and 18th centuries devastated it. In 1795 its neighbours divided what was left, and most of its land went to Russia.",
+    "left": "Its law book, the Third Statute of Lithuania, stayed in force until 1840. The council that declared Lithuania independent in 1918 spoke of restoring the old state, with Vilnius as its capital. Historians in Belarus hold that Mindaugas was crowned at Navahrudak."
+  },
+  "before": ["Kievan Rus'", "Galicia–Volhynia"],
+  "after": ["Poland–Lithuania", "Russian Empire", "Prussia"],
+  "map": 1422,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "At its greatest territorial extent in the early 15th century, the grand duchy was one of the largest states in Europe, stretching from the Baltic Sea to the Black Sea" }, { "ref": 1, "quote": "encompassed present-day Lithuania and Belarus, much of Ukraine" }],
+    "began": [{ "ref": 1, "quote": "posed a significant threat to the pagan Baltic peoples and further stimulated the formation of the Lithuanian state" }, { "ref": 1, "quote": "culminated in the establishment of a unified Lithuanian state under Mindaugas, who converted to Catholicism and was crowned King of Lithuania in 1253. Following his assassination in 1263, the state reverted to paganism" }, { "ref": 1, "quote": "Mindaugas later renounced Christianity and converted back to paganism" }],
+    "height": [{ "ref": 1, "quote": "incorporating much of the territory of the former Kievan Rus'" }, { "ref": 1, "quote": "In 1321, Gediminas captured Kiev" }, { "ref": 1, "quote": "Jogaila converted to Catholicism, married Jadwiga of Poland and became King of Poland in 1386, initiating the official Christianization of Lithuania in 1387" }, { "ref": 1, "quote": "Under Vytautas the Great, the grand duchy reached its greatest territorial extent, while the combined forces of Poland and Lithuania defeated the Teutonic Order at the Battle of Grunwald in 1410" }, { "ref": 1, "quote": "his cousin Vytautas the Great" }],
+    "ended": [{ "ref": 1, "quote": "the growing military threat posed by Muscovy, particularly during the Livonian War, contributed to efforts towards closer political integration" }, { "ref": 1, "quote": "with a common elected monarch and parliament. The grand duchy retained its own central offices, laws, army, and treasury" }, { "ref": 1, "quote": "was severely devastated by the Russian invasion of 1654 and the Great Northern War (1700–1721)" }, { "ref": 1, "quote": "most of the lands of the former Grand Duchy of Lithuania were directly annexed by the Russian Empire" }],
+    "left": [{ "ref": 1, "quote": "The Third Statute of Lithuania was valid in the former territory of the Grand Duchy of Lithuania until 7 July 1840" }, { "ref": 1, "quote": "proclaims the restoration of the independent state of Lithuania, founded on democratic principles, with Vilnius as its capital" }, { "ref": 1, "quote": "In Belarusian historiography, however, the 16th-century chronicler Maciej Stryjkowski identified Navahrudak as the coronation site" }]
+  }
+}

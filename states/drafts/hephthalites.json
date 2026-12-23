@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 440–560 CE",
+  "summary": "A people of Central Asia, also called the White Huns, who ruled from northern Afghanistan for about a century and made the kings of Persia pay tribute. Where they came from, and whether they were related to the Huns who invaded Europe, is not settled.",
+  "facts": [["Capital", "Kunduz, Balkh"], ["Languages", "Bactrian (official), Sogdian, Turkic, Chorasmian, Prakrit"], ["Religion", "Zoroastrianism, Manichaeism, Nestorian Christianity"], ["Government", "Union of tribes, both nomads and people of the towns"]],
+  "parts": {
+    "began": "Their early history is dark. They came to Bactria from the east, perhaps from the Pamir mountains. About 450 CE they defeated the Kidarites, the rulers before them. The land north of the Hindu Kush, in today's Afghanistan and Uzbekistan, became their stronghold. South of these mountains ruled the Alchon Huns, who were once thought to be Hephthalites too.",
+    "height": "From 474 the Persian king Peroz fought three wars against them. In the last, in 484, they killed him, and Persia had to pay a heavy tribute. A later king, overthrown at home, got 30,000 soldiers from them and gave them land in return. They took the region of Samarkand about 479 and parts of the Tarim Basin, now in China, by 493.",
+    "ended": "Around 560 CE two enemies joined forces: the Sasanian Empire of Persia and the new empire of the Turks. Together they destroyed the Hephthalite state. Small Hephthalite princes stayed on in the region for about 150 years, as vassals of the Turks in the north and of Persia in the south.",
+    "left": "They left coins with Bactrian writing in Greek letters, but no list of their kings. Wall paintings in the style of their time, with caftans and crowns with crescents, are known from Kucha in China. Those beside the great Buddhas of Bamiyan were lost when the Taliban destroyed the statues in 2001."
+  },
+  "before": ["Kidarites", "Sasanian Empire"],
+  "after": ["First Turkic Khaganate", "Sasanian Empire", "Western Turkic Khaganate"],
+  "map": 469,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "sometimes called the White Huns" }, { "ref": 1, "quote": "scholars have reached no consensus about any such connection" }],
+    "began": [{ "ref": 1, "quote": "having arrived from the east of Bactria, possibly from the area of Pamir" }, { "ref": 1, "quote": "but they never went beyond the Hindu Kush, which was occupied by the Alchon Huns, previously thought to be an extension of the Hephthalites" }, { "ref": 1, "quote": "were militarily important from 450 CE, when they defeated the Kidarites" }, { "ref": 1, "quote": "The stronghold of the Hephthalites was Tokharistan (present-day southern Uzbekistan and northern Afghanistan) on the northern slopes of the Hindu Kush" }],
+    "height": [{ "ref": 1, "quote": "from 474 CE, Peroz I fought three wars with his former allies the Hephthalites" }, { "ref": 1, "quote": "Victories over the Sasanian Empire (474–484 CE)" }, { "ref": 1, "quote": "With the Sasanian Empire paying a heavy tribute" }, { "ref": 1, "quote": "The Hephthalite king agreed to provide him with 30,000 troops, in return Kavad I was obliged to make territorial concessions" }, { "ref": 1, "quote": "from around 479 CE, the Hephthalites occupied the region of Samarkand" }, { "ref": 1, "quote": "by 493 they had captured parts of Dzungaria and the Tarim Basin (in present-day Northwest China)" }],
+    "ended": [{ "ref": 1, "quote": "Around 560 CE their empire was destroyed by an alliance of the First Turkic Khaganate and the Sasanian Empire, but some of them remained as local rulers in the region of Tokharistan for the next 150 years" }, { "ref": 1, "quote": "under the suzerainty of the Western Turks (in the areas north of the Oxus) and of the Sasanian Empire (in the areas south of the Oxus)" }],
+    "left": [{ "ref": 1, "quote": "The Hephthalites inscribed their coins in Bactrian." }, { "ref": 1, "quote": "There is no king-list" }, { "ref": 1, "quote": "with the caftans with a triangular collar folded on the right, the particular cropped hairstyle, the crowns with crescents" }, { "ref": 1, "quote": "or in Kucha in the Tarim Basin (modern Xinjiang, China)" }, { "ref": 1, "quote": "These murals disappeared with the destruction of the statues by the Taliban in 2001." }]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1192–1489",
+  "summary": "A crusader kingdom on the island of Cyprus. For nearly three centuries a Catholic royal house from France stood above a people who mostly spoke Greek and were Orthodox. When the crusaders lost Palestine, Cyprus became the centre of Europe's trade with Asia and Africa.",
+  "facts": [["Capital", "Nicosia"], ["Languages", "Latin and French among the rulers, Greek among the people"], ["Religion", "Catholic (state religion); most people were Greek Orthodox"], ["Founder", "Guy of Lusignan"]],
+  "parts": {
+    "began": "King Richard I of England took the island in 1191, on his way to the Third Crusade, from a Byzantine prince who had made himself its ruler. He sold it to the Knights Templar, whose harsh rule led to a revolt and a massacre of Cypriots in 1192. Then he passed it to Guy of Lusignan, who had just lost the crown of Jerusalem.",
+    "height": "When the crusaders lost Acre in Palestine in 1291, Cyprus took the first place in the trade between Europe, Africa and Asia. The kings still called themselves kings of Jerusalem, and from 1361 they also held ports on the coast of Anatolia. Catholics had the power and lived in towns; the Orthodox people lived in the countryside.",
+    "ended": "In the 14th century merchants from Genoa gained more and more control, and the kings had to pay tribute to their republic. In 1426 the Mamluks made the kingdom their tributary instead. Little of its independence was left. In 1489 the last queen, Catherine Cornaro, was forced to sell the island to Venice.",
+    "left": "Noble families went on claiming the crown, among them the house of Savoy. As late as 1880 a former Maronite priest called himself prince of Cyprus. The Orthodox Church of Cyprus, with its own archbishop, had been allowed to stay, although the Catholic Church took much of its property and rank."
+  },
+  "before": ["Byzantine Empire", "Knights Templar"],
+  "after": ["Republic of Venice"],
+  "map": 1363,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was established as an independent Christian kingdom by the French House of Lusignan after the Third Crusade" }, { "ref": 1, "quote": "existed between 1192 and 1489 on the island of Cyprus" }, { "ref": 1, "quote": "Greek; (native language)" }, { "ref": 1, "quote": "Greek Orthodox Christianity (popular)" }],
+    "began": [{ "ref": 1, "quote": "was conquered by Richard I of England in 1191 during the Third Crusade, from Isaac Komnenos, an upstart local governor, Byzantine prince" }, { "ref": 1, "quote": "he sold it to the Knights Templar" }, { "ref": 1, "quote": "The severity of their rule in Cyprus quickly incurred the hatred of the native population. On Easter Day in 1192, the Cypriots attempted a massacre of their Templar rulers" }, { "ref": 1, "quote": "The subsequent massacre was merciless and widespread" }, { "ref": 1, "quote": "he was ousted from his claim to the crown of Jerusalem. Since Guy was a long-time vassal of Richard I, he offered Guy the lordship of the kingdom of Cyprus" }],
+    "height": [{ "ref": 1, "quote": "Cyprus had become the centre of European trade with Africa and Asia after the fall of Acre in 1291" }, { "ref": 1, "quote": "The territory in Palestine was finally lost while Henry II was king in 1291, but the kings of Cyprus continued to claim the title" }, { "ref": 1, "quote": "on the Anatolia mainland, Antalya between 1361 and 1373, and Corycus between 1361 and 1448" }, { "ref": 1, "quote": "Roman Catholics kept the reins of power and control, while the Orthodox inhabitants lived in the countryside" }],
+    "ended": [{ "ref": 1, "quote": "came to be dominated more and more in the 14th century by Genoese merchants" }, { "ref": 1, "quote": "Tributary state of the Republic of Genoa (1372–1426)" }, { "ref": 1, "quote": "The Mameluks then made the kingdom a tributary state in 1426; the remaining monarchs gradually lost almost all independence, until 1489 when the last queen, Catherine Cornaro, was forced to sell the island to Venice" }],
+    "left": [{ "ref": 1, "quote": "Charles I of Savoy (1482–1490), legitimate great-grandson of Janus of Cyprus" }, { "ref": 1, "quote": "In 1880, former Maronite priest Kalfa Narbei declared that he was a descendant of Guy de Lusignan and styled himself as the Prince of Lusignan of Cyprus" }, { "ref": 1, "quote": "with its own archbishop and subject to no patriarch, was allowed to remain on the island, but the Roman Catholic Church largely displaced it in stature and holding property" }]
+  }
+}

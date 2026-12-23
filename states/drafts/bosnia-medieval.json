@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1377–1463",
+  "summary": "A Balkan kingdom that lived from its silver mines and was run as much by its great nobles as by its kings. Around 1390 it was one of the strongest states of the region. It lasted for less than a century before the Ottomans conquered it.",
+  "facts": [["Capital", "Visoko, Bobovac, Jajce"], ["Religion", "Catholicism, the Bosnian Church and Eastern Orthodoxy"], ["Government", "Monarchy with a powerful assembly of nobles, the stanak"], ["Founder", "Tvrtko I"]],
+  "parts": {
+    "began": "Bosnia had long been a banate, on paper a land of the Hungarian crown but in practice independent. In 1371 the last Serbian emperor died without an heir, and the Bosnian ruler Tvrtko had the strongest claim to the empty title. In 1377 he was crowned with a Serbian crown in an Orthodox monastery, and Bosnia became a kingdom.",
+    "height": "By 1390 Tvrtko held parts of western Serbia, Croatia and Dalmatia, and most of the Adriatic coast south of the Neretva River. Most people lived in the countryside, and there were few towns. Silver mining was a main source of the king's income. An assembly of nobles, the stanak, chose kings, made treaties and could even sell land.",
+    "ended": "Most of Tvrtko's gains were lost by 1394, and rival kings fought for the throne with help from Hungary or the Ottomans. The Ottomans took parts of eastern Bosnia in the 1440s and 1450s. In 1463 they conquered the kingdom and killed its last king, Stephen Tomašević. The south, called Herzegovina by then, held out until 1481.",
+    "left": "Bosnia became the westernmost province of the Ottoman Empire. The two names of the time, Bosnia and Herzegovina, are together the name of the country of today. The golden lily in the coat of arms of the kings is a flower that is native to the area."
+  },
+  "before": ["Banate of Bosnia"],
+  "after": ["Ottoman Empire"],
+  "map": 1395,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "During the late part of his reign, Bosnia became one of the strongest states in the Balkan Peninsula" }, { "ref": 1, "quote": "lasted for nearly a century, from 1377 to 1463" }],
+    "began": [{ "ref": 1, "quote": "Although nominally belonging to the Kingdom of Hungary crown lands, it was a de facto independent state" }, { "ref": 1, "quote": "existed until 1377, when it was elevated into a kingdom through the Serbian crown coronation of Tvrtko I, held at the Serbian Orthodox Mileševa Monastery" }, { "ref": 1, "quote": "who died childless and without an heir in 1371" }, { "ref": 1, "quote": "Tvrtko had the strongest claim to the royal title at that time" }],
+    "height": [{ "ref": 1, "quote": "acquired portions of western Serbia and most of the Adriatic coast south of the Neretva River" }, { "ref": 1, "quote": "By 1390, Tvrtko had expanded his realm to include a part of Croatia and Dalmatia" }, { "ref": 1, "quote": "The overwhelming majority of the population was rural, with few significant urban centers" }, { "ref": 1, "quote": "Mining, especially for silver, was a major source of income for Bosnian kings" }, { "ref": 1, "quote": "including election of the new king or queen and coronation, foreign policy, sale or cession of territory, contracting and signing treaties" }],
+    "ended": [{ "ref": 1, "quote": "Much of Tvrtko's extraordinary legacy was lost in the summer of 1394" }, { "ref": 1, "quote": "The first Ottoman troops attacked Bosnia in May 1414; in August they also brought the deposed monarch, Tvrtko, and set him up as anti-king" }, { "ref": 1, "quote": "in 1409 he restored Ostoja to the throne" }, { "ref": 1, "quote": "annexed portions of eastern Bosnia in the 1440s and 1450s and went on to conquer Hum, by then renamed to Herzegovina, with the last fortress, Novi, falling in December 1481" }, { "ref": 1, "quote": "the last king of Bosnia, was captured by the Ottomans and killed in 1463" }],
+    "left": [{ "ref": 1, "quote": "The Kingdom fell in 1463 and eventually became the westernmost province of the Ottoman Empire" }, { "ref": 1, "quote": "over the area that is present day Bosnia-Herzegovina" }, { "ref": 1, "quote": "which is a native lily to the area" }]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "asOf": "2026-12-23",
+  "when": "281 BCE–62 CE",
+  "summary": "A kingdom on the south coast of the Black Sea, where kings of Persian origin ruled over Greeks, Persians and Anatolians. Its last great king, Mithridates VI, fought Rome in three wars over a quarter of a century.",
+  "facts": [
+    ["Capital", "Amaseia, Sinope"],
+    ["Languages", "Greek (official), Persian (of the royal family), Anatolian languages"],
+    ["Religion", "A mixture of Greek, Iranian and Anatolian religion"],
+    ["Government", "Monarchy"],
+    ["Founder", "Mithridates I"]
+  ],
+  "parts": {
+    "began": "Mithridates came from a Persian family that had ruled a Greek city in the west of Anatolia. When a successor of Alexander the Great wanted to kill him, he fled east with six horsemen. In the north of Anatolia he built up a power of his own, and in 281 BCE he called himself king.",
+    "height": "Pontus grew along the coast and took the Greek port of Sinope in 182 BCE. It was largest under Mithridates VI (120–63 BCE), who ruled from Colchis to Bithynia and even held Greek cities north of the Black Sea. In 88 BCE he took Roman Asia and ordered the massacre of at least 80,000 Romans and Italians.",
+    "ended": "Rome struck back in three wars, and Pompey broke the kingdom in 63 BCE. Rome took the western half and the Greek cities. The rest stayed a kingdom that obeyed Rome, until the emperor Nero made the last king give up his throne in 62 CE.",
+    "left": "Rome kept the name for a province, Bithynia et Pontus. A later king, Pharnaces, tried to win back the lost land; Julius Caesar beat him at Zela and said \"Veni, vidi, vici\", one of his most famous sayings."
+  },
+  "before": ["Achaemenid Empire", "Empire of Alexander the Great"],
+  "after": ["Roman Republic", "Roman Empire"],
+  "map": -99,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "in northern Anatolia (Western Asia), on the southern coast of the Black Sea" },
+      { "ref": 1, "quote": "It was ruled by the Mithridatic dynasty of Persian origin" },
+      { "ref": 1, "quote": "The kingdom had three cultural strands—Greek (mostly on the coast and urban centres), Persian, and Anatolian" },
+      { "ref": 1, "quote": "In the summer of 89 BC, Mithridates invaded Bithynia and defeated Nicomedes and Aquillius in battle" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "The Persian dynasty which was to found this kingdom had, during the 4th century BC, ruled the Greek city of Cius (or Kios) in Mysia" },
+      { "ref": 1, "quote": "Antigonus planned to kill Mithridates' son … warned him and he escaped to the east with six horsemen" },
+      { "ref": 1, "quote": "in 281 (or 280) BC, declared himself king (basileus)" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "He took Sinope in 182BC" },
+      { "ref": 1, "quote": "reached its greatest extent under Mithridates VI the Great, who conquered Colchis, Cappadocia, Bithynia and the Greek colonies of the Tauric Chersonesos, plus (only temporarily) the Roman province of Asia" },
+      { "ref": 1, "quote": "year_leader8: 120–63 BC" },
+      { "ref": 1, "quote": "In 88 Mithridates also ordered the massacre of at least 80,000 Romans and Italians" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "event1: Conquered by Pompey of the Roman Republic, remained as a client state (eastern part of the kingdom). date_event1: 63 BC" },
+      { "ref": 1, "quote": "Most of the western half of Pontus and the Greek cities of the coast, including Sinope, were annexed by Rome directly" },
+      { "ref": 1, "quote": "until PolemonII was forced to abdicate the Pontic throne by Nero in AD 62" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "as part of the Roman province of Bithynia et Pontus" },
+      { "ref": 1, "quote": "PharnacesII later made an attempt at reconquering Pontus" },
+      { "ref": 1, "quote": "Caesar responded swiftly and defeated him at Zela, where he uttered the famous phrase 'Veni, vidi, vici'" }
+    ]
+  }
+}

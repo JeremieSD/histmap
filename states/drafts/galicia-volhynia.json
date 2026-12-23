@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1199–1349",
+  "summary": "A principality and later a kingdom, mostly in today's Ukraine. It was one of the three strongest states that followed Kievan Rus'. It lived under the Mongols but had close ties with its western neighbours, and its ruler received a crown from the pope.",
+  "facts": [["Capital", "Halych and Volodymyr, later Chełm and Lviv"], ["Languages", "Old East Slavic"], ["Religion", "Eastern Orthodoxy"], ["Founder", "Roman the Great"]],
+  "parts": {
+    "began": "Galicia and Volhynia were two principalities of Kievan Rus'. Around 1199 the last prince of Galicia died without an heir, and Roman of Volhynia joined the two. For a short time he was the strongest prince of all Rus' and held Kiev. In 1205 he was killed by Polish troops, and almost 40 years of war over his lands followed.",
+    "height": "Daniel put the two lands together again in 1238. The Mongols soon came, and in 1246 he had to submit to their khan. In 1253 an envoy of the pope crowned him king, in the hope of an alliance against the Mongols. Under him it was one of the strongest states of east central Europe. His son Leo made Lviv the capital in 1272.",
+    "ended": "The family died out in 1323, when two brothers who ruled together fell in battle against the Mongols. A Lithuanian prince took Volhynia, and the great landowners, the boyars, controlled Galicia. They poisoned their next prince in 1340. Casimir III of Poland conquered Galicia in 1349; Volhynia remained with Lithuania.",
+    "left": "The kings of Poland added Ruthenia to their title, and the old Ruthenian law was used in Galicia until 1506. Historians in Ukraine see the kingdom as the state that carried on the culture and politics of Rus' after the decline of Kyiv."
+  },
+  "before": ["Kievan Rus'"],
+  "after": ["Kingdom of Poland", "Grand Duchy of Lithuania"],
+  "map": 1200,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "Its territory was predominantly located in modern-day Ukraine" }, { "ref": 1, "quote": "it was one of the three most important powers to emerge from the collapse of Kievan Rus'" }, { "ref": 1, "quote": "differed from the northern and eastern principalities of the former Kievan Rus' in terms of its relationship with its western neighbors" }],
+    "began": [{ "ref": 1, "quote": "was created following the death in 1198 or 1199 (and without a recognized heir in the paternal line) of the last Prince of Galicia" }, { "ref": 1, "quote": "Roman acquired the Principality of Galicia and united his lands into one state" }, { "ref": 1, "quote": "In 1204 Roman recaptured Kiev once more, marking the height of his reign: he briefly became the most powerful of the Rus' princes" }, { "ref": 1, "quote": "Roman was subsequently killed by Polish forces in the Battle of Zawichost (1205), triggering a war of succession, while his dominion entered a period of rebellion and chaos that lasted almost 40 years" }],
+    "height": [{ "ref": 1, "quote": "conquered Galicia in 1238, reunited Galicia and Volhynia, and ruled for a quarter century" }, { "ref": 1, "quote": "pledged allegiance to Batu Khan of the Golden Horde in 1246. In 1253 Daniel was crowned King of Ruthenia by the Pope in an attempt to create an anti-Mongol alliance" }, { "ref": 1, "quote": "was one of the most powerful states in east central Europe" }, { "ref": 1, "quote": "he was succeeded by his son Leo, who moved the capital from Chełm to Lviv in 1272" }],
+    "ended": [{ "ref": 1, "quote": "The brothers died together in 1323, in battle, fighting against the Mongols, and left no heirs" }, { "ref": 1, "quote": "Volhynia passed into the control of the Lithuanian prince Liubartas, while the boyars took control over Galicia" }, { "ref": 1, "quote": "led to conflicts with the boyars, who then poisoned him in 1340" }, { "ref": 1, "quote": "Casimir III mounted a successful invasion, capturing and annexing Galicia in 1349" }, { "ref": 1, "quote": "formally became a Lithuanian province in 1452" }],
+    "left": [{ "ref": 1, "quote": "adopted the title of King of Poland and Ruthenia" }, { "ref": 1, "quote": "in 1506 Ruthenian law was replaced with the introduction of Polish courts" }, { "ref": 1, "quote": "In Ukrainian historiography, the Kingdom of Galicia–Volhynia is recognized to have played an important role … continuing the political and cultural tradition of the Rus' state … following the decline of Kyiv" }]
+  }
+}

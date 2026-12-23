@@ -1,0 +1,130 @@
+{
+  "asOf": "2026-12-23",
+  "when": "618–907",
+  "summary": "A dynasty that ruled China for almost three centuries. Historians generally see it as a high point of Chinese civilisation: its capital was for a long time the most populous city in the world, and two of China's most famous poets lived under it.",
+  "facts": [
+    [
+      "Capital",
+      "Chang'an (present-day Xi'an), Luoyang"
+    ],
+    [
+      "Languages",
+      "Middle Chinese; Literary Chinese as the official language"
+    ],
+    [
+      "Government",
+      "Absolute monarchy, with officials chosen by examinations and recommendations"
+    ],
+    [
+      "Founder",
+      "Li Yuan (Emperor Gaozu)"
+    ]
+  ],
+  "parts": {
+    "began": "Li Yuan rose against the failing Sui dynasty in 617. His son fought beside him, and so did his daughter, Princess Pingyang, who raised and led her own troops. They took Chang'an that winter, and Li Yuan ruled there in the name of a child. When the Sui emperor was murdered in 618, he declared himself emperor.",
+    "height": "In the 7th century and the first half of the 8th, Tang armies defeated the Western Turks, and the court claimed protectorates as far away as Herat in Afghanistan. Two censuses counted about 50 million people. The Silk Road brought trade, and Li Bai and Du Fu wrote their poems. From 690 to 705 a woman, Wu Zetian, ruled as emperor.",
+    "ended": "The rebellion of An Lushan, from 755 to 763, destroyed the prosperity of the Tang, and military governors became more and more independent. In the revolt of Huang Chao, from 874 to 884, his army massacred foreign merchants in the port of Guangzhou, and both Chang'an and Luoyang were sacked. The last emperor gave up his throne in 907, and China split into several states.",
+    "left": "The Tang age is traditionally seen as the greatest for Chinese poetry; many of its poems are in the collection Three Hundred Tang Poems. Printing with carved wooden blocks developed in this time. Tang culture also had a strong influence on Japan and Korea."
+  },
+  "before": [
+    "Sui dynasty",
+    "Western Turkic Khaganate"
+  ],
+  "after": [
+    "Five Dynasties and Ten Kingdoms",
+    "Liao dynasty"
+  ],
+  "map": 700,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "Historians generally regard the Tang as a high point of Chinese civilisation"
+      },
+      {
+        "ref": 1,
+        "quote": "The Tang capital at Chang'an (present-day Xi'an) was the world's most populous city for much of the dynasty's existence."
+      },
+      {
+        "ref": 1,
+        "quote": "Two of China's most famous poets, Li Bai and Du Fu, belonged to this age"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Li Yuan rose in rebellion in 617, along with his son and his equally militant daughter Princess Pingyang (), who raised and commanded her own troops. In winter 617, Li Yuan occupied Chang'an … acted as regent to the puppet child-emperor Yang You. On the news of Emperor Yang's murder by General Yuwen Huaji on June 18, 618, Li Yuan declared himself emperor"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "The 7th and first half of the 8th century are generally considered to be the era in which the Tang reached the zenith of its power."
+      },
+      {
+        "ref": 1,
+        "quote": "the Western Turkic Khaganate was finally annexed after General Su Dingfang's defeat of Khagan Ashina Helu in 657"
+      },
+      {
+        "ref": 1,
+        "quote": "Emperor Gaozong established several protectorates governed by a Protectorate General or Grand Protectorate General, which extended the Chinese sphere of influence as far as Herat in Western Afghanistan."
+      },
+      {
+        "ref": 1,
+        "quote": "Two censuses of the 7th and 8th centuries estimated the empire's population at about 50 million people"
+      },
+      {
+        "ref": 1,
+        "quote": "the lucrative trade-routes along the Silk Road"
+      },
+      {
+        "ref": 1,
+        "quote": "The dynasty was formally interrupted from 690 to 705 when Empress Wu Zetian seized the throne, proclaiming the Wu Zhou dynasty and becoming the only legitimate Chinese female emperor."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the An Lushan rebellion (755–763) ultimately destroyed the prosperity of the Tang."
+      },
+      {
+        "ref": 1,
+        "quote": "led to devastation and the decline of central authority during the latter half of the dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "The rise of regional military governors known as jiedushi during the 9th century undermined civil order. … jiedushi claiming autonomy"
+      },
+      {
+        "ref": 1,
+        "quote": "a rebellion by Huang Chao (874–884) devastated both northern and southern China, took an entire decade to suppress, and resulted in the sacking of both Chang'an and Luoyang."
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Abdication in favour of Later Liang"
+      },
+      {
+        "ref": 1,
+        "quote": "followed by the Five Dynasties and Ten Kingdoms period"
+      },
+      {
+        "ref": 1,
+        "quote": "In 878–879, Huang's army committed a massacre in the southern port of Guangzhou against foreign Arab and Persian Muslim, Zoroastrian, Jewish and Christian merchants."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "It is traditionally considered the greatest age for Chinese poetry. … the monumental Three Hundred Tang Poems"
+      },
+      {
+        "ref": 1,
+        "quote": "Notable innovations included the development of woodblock printing."
+      },
+      {
+        "ref": 1,
+        "quote": "the Tang exerted a powerful cultural influence over neighbouring East Asian nations such as Japan and Korea"
+      }
+    ]
+  }
+}

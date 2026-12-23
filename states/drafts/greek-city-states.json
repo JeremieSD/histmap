@@ -1,0 +1,129 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 800–146 BCE",
+  "summary": "About 1,500 small states of the ancient Greeks, most of them in Greece and Asia Minor, others around the Mediterranean and the Black Sea. They shared a language and a culture but not a government. Athens and Sparta, among the strongest, fought a long war against each other.",
+  "facts": [
+    [
+      "Main cities",
+      "Athens, Sparta, Corinth, Thebes, Syracuse"
+    ],
+    [
+      "Languages",
+      "Greek"
+    ],
+    [
+      "Government",
+      "Each city had its own: citizen assembly, kings and elders, or a tyrant"
+    ]
+  ],
+  "parts": {
+    "began": "After the fall of the Mycenaean palaces there was no strong power in Greece, and mountains cut off many settlements from their neighbours. In the 8th century BCE such places became independent city-states. Many sent out settlers, who founded new Greek cities along the coasts. In Athens all citizen men could take part in an assembly; Sparta had two kings and a council of elders.",
+    "height": "In 480 and 479 BCE the Greeks beat a great Persian invasion. Democratic Athens was then at its strongest, and theatre, sculpture, science and philosophy flourished. But many people were not free: Athens had tens of thousands of slaves, and in Sparta the helots, who farmed the land for the citizens, far outnumbered them. Most writers favoured Athens, so less is known about other cities.",
+    "ended": "The cities wore each other down. Athens and Sparta went to war in 431 BCE, and later Thebes broke the power of Sparta. This left room for the kings of Macedon, who made themselves masters of Greece in 338 BCE. Some cities kept part of their freedom in leagues, until Rome defeated the last of these in 146 BCE.",
+    "left": "Rome took over Greek culture and spread it across the Mediterranean and much of Europe. Byzantium kept Greek learning alive, and from there it reached the Islamic world and later western Europe. Politics, philosophy, science and art still draw on it."
+  },
+  "before": [
+    "Mycenaean Greece"
+  ],
+  "after": [
+    "Macedon",
+    "Roman Republic"
+  ],
+  "map": -399,
+  "proof": {
+    "summary": [
+      {
+        "ref": 2,
+        "quote": "About 1,500 such states are known to have existed. Primarily located in Greece & Asia Minor, Greek cultural poleis were founded throughout the Mediterranean and Black Sea regions."
+      },
+      {
+        "ref": 1,
+        "quote": "a loose collection of culturally and linguistically related but independent city-states and regions"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The absence of powerful states in Greece after the collapse of Mycenaean power, and the geography of Greece, where many settlements were separated from their neighbours by mountainous terrain, encouraged the development of small independent city-states."
+      },
+      {
+        "ref": 1,
+        "quote": "Greek urban city-states, or poleis, began to form in the 8th century BC"
+      },
+      {
+        "ref": 2,
+        "quote": "poleis sent out settlers to found new colonies"
+      },
+      {
+        "ref": 1,
+        "quote": "the right of all citizen men to attend the assembly appears to have been established"
+      },
+      {
+        "ref": 1,
+        "quote": "In Sparta, a political system with two kings, a council of elders, and five ephors developed"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "In 480 BC, the first major battle of the invasion was fought at Thermopylae"
+      },
+      {
+        "ref": 1,
+        "quote": "The Persians were decisively defeated at sea by a primarily Athenian naval force at the Battle of Salamis, and on land in 479 BC at the Battle of Plataea."
+      },
+      {
+        "ref": 3,
+        "quote": "the peak flourishing of democratic Athens"
+      },
+      {
+        "ref": 3,
+        "quote": "Much of the early defining mathematics, science, artistic thought (architecture, sculpture), theatre, literature, philosophy, and politics of Western civilization derive from this period"
+      },
+      {
+        "ref": 1,
+        "quote": "Herodotus was succeeded by authors such as Thucydides, Xenophon, Demosthenes, Plato and Aristotle. Most were either Athenian or pro-Athenian, which is why far more is known about the history and politics of Athens than of many other cities."
+      },
+      {
+        "ref": 1,
+        "quote": "the loss of Messenia's fertile land and the helot workforce it provided"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "in 431 BC the Peloponnesian War began"
+      },
+      {
+        "ref": 1,
+        "quote": "Sparta never recovered from the loss of Messenia's fertile land"
+      },
+      {
+        "ref": 1,
+        "quote": "none were successful, and their resulting weakness led to a power vacuum which was eventually filled by Macedon under Philip II and then Alexander the Great"
+      },
+      {
+        "ref": 1,
+        "quote": "officially unified only once, from 338 to 323 BC under the Kingdom of Macedon"
+      },
+      {
+        "ref": 1,
+        "quote": "Although the Achaean league outlasted both the Aetolian league and Macedon, it was also soon defeated and absorbed by the Romans in 146 BC, bringing Greek independence to an end."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "had a powerful influence on Ancient Rome, which propagated variants of it throughout the Mediterranean and much of Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "the preservation of Classical Greek learning in medieval Byzantine tradition further exerted a strong influence on the Slavs and later on the Islamic Golden Age and the Western European Renaissance"
+      },
+      {
+        "ref": 1,
+        "quote": "immensely influential on language, politics, educational systems, philosophy, science, and the arts"
+      }
+    ]
+  }
+}

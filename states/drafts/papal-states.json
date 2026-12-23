@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-23",
+  "when": "756–1870",
+  "summary": "The lands in central Italy that the popes ruled like kings for more than a thousand years. Here the head of the Catholic Church was also an ordinary ruler, who made treaties and fought wars. Only the Vatican City is left of it.",
+  "facts": [
+    [
+      "Capital",
+      "Rome; from 1305 to 1378 the popes lived in Avignon"
+    ],
+    [
+      "Main cities",
+      "Rome, Ravenna, Ferrara, Bologna"
+    ],
+    [
+      "Languages",
+      "Latin (official), Italian, Romagnol, Emilian and others"
+    ],
+    [
+      "Religion",
+      "Catholicism, the state religion"
+    ],
+    [
+      "Government",
+      "Monarchy under the pope"
+    ]
+  ],
+  "parts": {
+    "began": "The bishops of Rome, the popes, had long owned land in Italy. When the Byzantine emperors could no longer protect Rome from the Lombards, the popes turned to the Franks. King Pepin the Short led an army into Italy in 754 and 756, defeated the Lombards and gave the pope the land around Ravenna. This gift made the pope the ruler of a state.",
+    "height": "For centuries the popes ruled much of this land only in name, while small princes held it. From 1305 to 1378 they even lived in Avignon. In the 16th century they won real control, partly by war: Julius II was called the “Warrior Pope”. In 1649 the state was at its largest and reached from Rome through Umbria and Marche to Ferrara and Bologna.",
+    "ended": "Napoleon’s empire annexed Rome in 1809. The papal state came back after him, but its people rebelled in 1830 and 1848, and foreign troops had to save it. In 1860 the Kingdom of Sardinia conquered the greater part. French soldiers still protected Rome; when they left in 1870, the Kingdom of Italy took the city and the rest of the land.",
+    "left": "The popes did not accept the loss. In 1929 the Lateran Treaty with Italy, then led by Mussolini, settled the quarrel: it created the Vatican City, a very small independent state inside Rome, and paid some money for the lost land."
+  },
+  "before": [
+    "Kingdom of the Lombards",
+    "Byzantine Empire",
+    "Duchy of Rome"
+  ],
+  "after": [
+    "Italy",
+    "Vatican City"
+  ],
+  "map": 1650,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "under the direct sovereign rule of the pope from 756 to 1870"
+      },
+      {
+        "ref": 1,
+        "quote": "signing treaties with other sovereigns and fighting wars"
+      },
+      {
+        "ref": 1,
+        "quote": "the sovereignty of the Holy See over the Vatican City, a newly created city-state within Rome"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "real estate formerly acquired and held by the bishops of Rome as landlords"
+      },
+      {
+        "ref": 1,
+        "quote": "failure of the emperors (or their exarchs in Italy) to protect Rome"
+      },
+      {
+        "ref": 1,
+        "quote": "The popes renewed earlier attempts to secure the support of the Franks"
+      },
+      {
+        "ref": 1,
+        "quote": "Pepin led a Frankish army into Italy in 754 and 756, defeated the Lombards, thus taking control of northern Italy, and made a gift of the lands formerly constituting the Exarchate of Ravenna to the pope"
+      },
+      {
+        "ref": 1,
+        "quote": "The state was legally established in the 8th century when Pepin the Short"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "most of the Papal States were still only nominally controlled by the Pope, and much of the territory was ruled by minor princes"
+      },
+      {
+        "ref": 1,
+        "quote": "it took until the 16th century for the Pope to have any genuine control over all his territories"
+      },
+      {
+        "ref": 1,
+        "quote": "From 1305 to 1378, the popes lived in the papal enclave of Avignon"
+      },
+      {
+        "ref": 1,
+        "quote": "Julius II, the \"Warrior Pope\", fought on their behalf"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1649, after the annexation of the Duchy of Castro, the Papal States reached their greatest extent, including most of central Italy – Latium, Umbria, Marche, and the legations of Ravenna, Ferrara, and Bologna"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "on 17 May 1809, the remainder of the Papal States (including Rome) was annexed to the First French Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "Popular opposition to the reconstituted and corrupt clerical government led to revolts in 1830 and in 1848, which were suppressed by the intervention of the Austrian army"
+      },
+      {
+        "ref": 1,
+        "quote": "The revolution was suppressed with French help in 1849"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1860 … Piedmont-Sardinia invaded and conquered the eastern two-thirds of the Papal States"
+      },
+      {
+        "ref": 1,
+        "quote": "prompted Napoleon III to recall his garrison from Rome"
+      },
+      {
+        "ref": 1,
+        "quote": "The city was captured on 20 September 1870. Rome and what was left of the Papal States were annexed to the Kingdom of Italy"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the papacy rejected the 1871 \"Law of Guarantees\" and any substantial accommodation with the Italian kingdom"
+      },
+      {
+        "ref": 1,
+        "quote": "The Lateran Treaty with Italy (then ruled by the National Fascist Party under Benito Mussolini) was signed on 11 February 1929, creating the State of the Vatican City, forming the sovereign territory of the Holy See, which was also indemnified to some degree for loss of territory"
+      }
+    ]
+  },
+  "without": [
+    "San Marino"
+  ]
+}

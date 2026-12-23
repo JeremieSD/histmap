@@ -1,0 +1,141 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1099–1291",
+  "summary": "A Christian kingdom that crusaders, most of them from France, set up in the Holy Land. It held the city of Jerusalem for less than ninety years before Saladin took it. The kingdom lived on for another century around the port of Acre.",
+  "facts": [
+    [
+      "Capital",
+      "Jerusalem, Tyre, Acre"
+    ],
+    [
+      "Languages",
+      "Latin (official), Old French, Italian, Greek, Arabic, Aramaic"
+    ],
+    [
+      "Religion",
+      "Latin and Eastern Christianity, Islam, Judaism"
+    ],
+    [
+      "Government",
+      "Feudal monarchy"
+    ],
+    [
+      "Founder",
+      "Godfrey of Bouillon"
+    ]
+  ],
+  "parts": {
+    "began": "In 1095 Pope Urban II called on Christians to help the Byzantine Empire against the Turks. The army of this First Crusade took Jerusalem in July 1099 and massacred thousands of Muslims and Jews there. Godfrey of Bouillon became the first ruler. The kingdom was small at first: a chronicler counted barely three hundred knights and two thousand foot soldiers in 1100.",
+    "height": "By 1180 about half a million people or more lived in the kingdom. It wrote down its first laws in 1120, and two orders of knights, the Hospitallers and the Templars, were founded there. Merchants from Venice and Genoa had their own quarters and grew sugar with the work of slaves and serfs. Artists mixed western, Byzantine and Islamic styles.",
+    "ended": "In 1187 Saladin overran nearly the whole kingdom and took Jerusalem. After the Third Crusade it was set up again in 1192, with Acre as its capital. Treaties later gave back a part of Jerusalem, but the city was sacked and lost in 1244. When the Mamluks took Acre in 1291, Christians who could not flee were killed or enslaved.",
+    "left": "The Mamluks destroyed much of the kingdom’s art, and only its strongest fortresses survived. The title “King of Jerusalem” outlived the state by centuries: kings of Naples used it, and after 1441 the kings of Spain claimed it."
+  },
+  "before": [
+    "Fatimid Caliphate"
+  ],
+  "after": [
+    "Ayyubid dynasty",
+    "Mamluk Sultanate"
+  ],
+  "map": 1147,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "one of the Crusader states established in the Levant immediately after the First Crusade"
+      },
+      {
+        "ref": 1,
+        "quote": "The vast majority of the Crusaders who settled the Kingdom of Jerusalem were from the Kingdom of France"
+      },
+      {
+        "ref": 1,
+        "quote": "capital: Jerusalem (1099–1187); Tyre (1187–1191); Acre (1191–1291)"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The First Crusade was preached at the Council of Clermont in 1095 by Pope Urban II, with the goal of assisting the Byzantine Empire against the invasions of the \"Turks and Arabs\""
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Capture of Jerusalem"
+      },
+      {
+        "ref": 1,
+        "quote": "date_start: 15 July"
+      },
+      {
+        "ref": 1,
+        "quote": "from the accession of Godfrey of Bouillon in 1099"
+      },
+      {
+        "ref": 1,
+        "quote": "\"barely three hundred knights and two thousand foot soldiers could be found\" in the kingdom in 1100"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year2: 1180"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop2: 480000–650000"
+      },
+      {
+        "ref": 1,
+        "quote": "His reign saw the establishment of the first military orders, the Knights Hospitaller and the Knights Templar; the earliest surviving written laws of the kingdom, compiled at the Council of Nablus in 1120"
+      },
+      {
+        "ref": 1,
+        "quote": "the Venetian and Genoese merchant colonies"
+      },
+      {
+        "ref": 1,
+        "quote": "To work on the sugar fields, Italian colonists utilized slaves or serfs of Arab or Syrian origin, or local serfs"
+      },
+      {
+        "ref": 1,
+        "quote": "Crusader art was a mix of Western, Byzantine, and Islamic styles"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "The original kingdom lasted from 1099 to 1187 before being almost entirely overrun by the Ayyubid Sultanate under Saladin. Following the Third Crusade, it was re-established in Acre in 1192"
+      },
+      {
+        "ref": 1,
+        "quote": "the Crusaders' establishment of partial control over Jerusalem during the Sixth Crusade, through the diplomacy of Emperor Frederick II"
+      },
+      {
+        "ref": 1,
+        "quote": "they sacked Jerusalem in the summer of 1244"
+      },
+      {
+        "ref": 1,
+        "quote": "his son al-Ashraf Khalil arrived to besiege Acre in April 1291"
+      },
+      {
+        "ref": 1,
+        "quote": "and Acre (1291), those Christians unable to leave the cities were massacred or enslaved"
+      },
+      {
+        "ref": 1,
+        "quote": "s2: Mamluk Sultanate"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "many of these were destroyed by the Mamluks in the 13th century; only the most durable fortresses survived the reconquest"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1441, control of the Kingdom of Naples was lost to Alfonso V of Aragon and the title thus was claimed by the kings of Spain"
+      }
+    ]
+  }
+}

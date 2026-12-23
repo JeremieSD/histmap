@@ -1,0 +1,167 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1115–1234",
+  "summary": "The empire of the Jurchens, a people of Manchuria. They overthrew the Liao dynasty, which had ruled them, and then took northern China from the Song. They held it for about a century, until the Mongols destroyed their state.",
+  "facts": [
+    [
+      "Capital",
+      "Huiningfu, Zhongdu, Kaifeng, Caizhou"
+    ],
+    [
+      "Languages",
+      "Chinese, Jurchen, Khitan"
+    ],
+    [
+      "Religion",
+      "Buddhism, Taoism, Confucianism, Chinese folk religion"
+    ],
+    [
+      "Founder",
+      "Aguda (Emperor Taizu)"
+    ]
+  ],
+  "parts": {
+    "began": "In the middle of the 11th century the Jurchen tribes had no script, no calendar and no offices of state. The Liao dynasty took yearly tribute from them by force, and they hated it. The Wanyan clan became the strongest among them. Its chief Aguda rebelled and founded the Jin dynasty in 1115, and ten years later the Liao empire was gone.",
+    "height": "The Jin took Kaifeng, the Song capital, in 1127. By a treaty of 1142 the Huai River became the border, and the Song had to pay a tribute of silver and silk each year. North of it the empire reached as far as Outer Manchuria, and it had about 53 million people in 1186. Its emperors took on many Han Chinese customs.",
+    "ended": "In 1210 Genghis Khan heard that the Jin suffered from a severe famine, and the next year the Mongols laid waste the north. Rebellions, coups and defections made things worse, and by 1224 only a small state around the Yellow River was left. The Jin fought back with thunder crash bombs. Kaifeng held out for a year; the last refuge, Caizhou, fell in 1234.",
+    "left": "Most of the land passed to the Mongol Empire. The Jin time had seen a revival of Confucianism, a code of 1202 that brought older laws together, and new work on the Great Wall, which was meant to stop the Mongols."
+  },
+  "before": [
+    "Liao dynasty",
+    "Song dynasty"
+  ],
+  "after": [
+    "Mongol Empire",
+    "Song dynasty"
+  ],
+  "map": null,
+  "today": [
+    "China",
+    "North Korea",
+    "Russia"
+  ],
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "dominating all of eastern Manchuria from Mount Changbai to the Wuguo tribes"
+      },
+      {
+        "ref": 1,
+        "quote": "They were finally conquered by the Mongols in 1234."
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "They had no script, calendar, or offices during the mid-11th century."
+      },
+      {
+        "ref": 1,
+        "quote": "there was widespread discontent against Khitan rule among the Jurchens as the Liao violently extorted annual tribute from the Jurchen tribes"
+      },
+      {
+        "ref": 1,
+        "quote": "The Jin dynasty emerged from Wanyan Aguda's rebellion against the Liao dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Founded by Aguda"
+      },
+      {
+        "ref": 1,
+        "quote": "event1: Destruction of the Liao dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "date_event1: 26 March 1125"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "event2: Capture of Bianliang from the Northern Song"
+      },
+      {
+        "ref": 1,
+        "quote": "The failure of the Song to defend Kaifeng in 1127"
+      },
+      {
+        "ref": 1,
+        "quote": "the entire course of the Huai River would become the new border, Tangzhou and Dengzhou would be ceded to the Jin, 250,000 ounces of silver and silk would be paid annually to the Jin as tribute"
+      },
+      {
+        "ref": 1,
+        "quote": "At its peak, the empire extended from Outer Manchuria in the north to the Qinling–Huaihe Line in the south."
+      },
+      {
+        "ref": 1,
+        "quote": "stat_year2: 1186"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop2: 53,000,000"
+      },
+      {
+        "ref": 1,
+        "quote": "their emperors adapted to Han customs"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Genghis broke off tributary relations with the Jin in 1210 and decided to invade them when he received news that the Jin were suffering from a severe famine."
+      },
+      {
+        "ref": 1,
+        "quote": "In the spring of 1211, the Mongols attacked the Jin in two directions."
+      },
+      {
+        "ref": 1,
+        "quote": "the Jin faced several defeats, internal revolts, defections, and coups"
+      },
+      {
+        "ref": 1,
+        "quote": "By the end of Xuanzong's reign in 1224, The Mongol invasions and rebellions had reduced the Jin dynasty to a small state surrounding the Yellow River."
+      },
+      {
+        "ref": 1,
+        "quote": "Heaven-shaking-thunder bombs, also known as thunder crash bombs, had been used in 1231 by a Jin general to destroy a Mongol warship."
+      },
+      {
+        "ref": 1,
+        "quote": "Bianjing managed to hold out for a year"
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Fall of Caizhou to the Mongol Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "devastating parts of Hebei, Shandong, and Shanxi"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "s1: Mongol Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "s2: Southern Song"
+      },
+      {
+        "ref": 1,
+        "quote": "the revival of Confucianism"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1202, Zhangzong promulgated the Taihe Code to unify existing legislations."
+      },
+      {
+        "ref": 1,
+        "quote": "even fortified the Great Wall against the ascendant Mongol Empire"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1395–1796",
+  "summary": "A wealthy duchy in the plain of northern Italy, created by the Visconti family and enriched by silk. France and the Habsburgs fought over it for decades, and in the end it was ruled from Spain and then from Austria.",
+  "facts": [
+    [
+      "Capital",
+      "Milan"
+    ],
+    [
+      "Languages",
+      "Lombard, Italian"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism"
+    ],
+    [
+      "Government",
+      "Hereditary duchy; under Spain from 1556 and Austria from 1707"
+    ],
+    [
+      "Founder",
+      "Gian Galeazzo Visconti"
+    ]
+  ],
+  "parts": {
+    "began": "The Visconti had ruled the city of Milan since 1277 and had spread their power over northern Italy. Gian Galeazzo Visconti seized control in a coup in 1385 and united the scattered lands of the family. In 1395 he received the title of duke by an imperial charter of Wenceslaus of Bohemia, signed in Prague. At that time he held twenty-six towns.",
+    "height": "At the beginning of the 15th century the duchy held almost all of today’s Lombardy and parts of Piedmont, Veneto, Tuscany and Emilia-Romagna. When the last Visconti died in 1447, the city declared a republic, but in 1450 the mercenary captain Francesco Sforza conquered it and became duke. Under his family the silk industry made Milan one of the wealthiest states of the Renaissance.",
+    "ended": "Louis XII of France claimed Milan as heir of the Visconti and invaded it in 1499. After decades of war the Habsburgs kept it: first those of Spain, then, from 1707, those of Austria. It had lost its independence and later lost much of its land too. Napoleon’s army took it in 1796, and a year later Austria gave it up by treaty.",
+    "left": "The duchy was not restored after Napoleon. Its land went to a kingdom under the emperor of Austria, and Lombardy came to the Kingdom of Italy, founded in 1861. The land on the road to the Gotthard Pass, which the Swiss kept after 1515, is now the canton of Ticino."
+  },
+  "before": [
+    "Lordship of Milan",
+    "Holy Roman Empire"
+  ],
+  "after": [
+    "Transpadane Republic",
+    "Cisalpine Republic",
+    "Austrian Empire"
+  ],
+  "map": 1422,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "a state in Northern Italy, created in 1395 by Gian Galeazzo Visconti"
+      },
+      {
+        "ref": 1,
+        "quote": "From the late 15th century, the Duchy of Milan was contested between the forces of the Habsburg Monarchy and the Kingdom of France. It was ruled by Habsburg Spain from 1556"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "the important Visconti family, which had ruled the city since 1277"
+      },
+      {
+        "ref": 1,
+        "quote": "came to power with a coup in 1385 and gradually unified the vast family domains scattered across Northern Italy"
+      },
+      {
+        "ref": 1,
+        "quote": "obtained the title of Duke of Milan by means of a diploma signed in Prague by Wenceslaus of Bohemia"
+      },
+      {
+        "ref": 1,
+        "quote": "At that time, it included twenty-six towns"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "The duchy was at its largest at the beginning of the 15th century, at which time it included almost all of what is now Lombardy and parts of what are now Piedmont, Veneto, Tuscany, and Emilia-Romagna"
+      },
+      {
+        "ref": 1,
+        "quote": "died in 1447 without a male heir, the Milanese declared the so-called Golden Ambrosian Republic"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1450 mercenary captain Francesco Sforza … conquered the city and restored the duchy"
+      },
+      {
+        "ref": 1,
+        "quote": "Under the House of Sforza, Milan experienced a period of great prosperity with the introduction of the silk industry, becoming one of the wealthiest states during the Renaissance"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Louis XII, claiming to be the legitimate heir of the Viscontis, invaded the Milanese state in 1499"
+      },
+      {
+        "ref": 1,
+        "quote": "It was ruled by Habsburg Spain from 1556 and it passed to Habsburg Austria in 1707"
+      },
+      {
+        "ref": 1,
+        "quote": "having lost all forms of independence"
+      },
+      {
+        "ref": 1,
+        "quote": "was further reduced, reaching a much smaller extension than present-day Lombardy"
+      },
+      {
+        "ref": 1,
+        "quote": "until 1796 when a French army under Napoleon Bonaparte captured it in the War of the First Coalition, and it ceased to exist a year later as a result of the Treaty of Campo Formio, when Austria ceded it to the new Cisalpine Republic"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "its former territory became part of the Kingdom of Lombardy–Venetia, with the Emperor of Austria as its king. In 1859, Lombardy was ceded to the Kingdom of Piedmont-Sardinia, which became the new Kingdom of Italy in 1861"
+      },
+      {
+        "ref": 1,
+        "quote": "the Swiss managed to retain the territories along the road that leads from the Gotthard Pass to the gates of Como (today's Canton of Ticino)"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1515, after the bloody Battle of Marignano"
+      }
+    ]
+  }
+}

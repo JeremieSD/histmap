@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "247 BCE–224 CE",
+  "summary": "An Iranian empire between Rome and China, a centre of trade on the Silk Road. Its mounted archers destroyed a Roman army, and for nearly five centuries it outlived every invasion, until a rebel from its own lands brought it down.",
+  "facts": [
+    ["Capital", "Several, among them Mithradatkirt, Hecatompylos, Ecbatana and Ctesiphon"],
+    ["Languages", "Parthian, Greek, Aramaic"],
+    ["Religion", "Zoroastrianism, Babylonian religion, Buddhism"],
+    ["Government", "Monarchy over many vassal kings"],
+    ["Founder", "Arsaces I"]
+  ],
+  "parts": {
+    "began": "Arsaces, chief of a tribe called the Parni, conquered Parthia, a province in the north-east of Iran that was breaking away from the Seleucid Empire. The Parthians counted their years from 247 BCE; why they chose that year is not known. About a century later King Mithridates I took Media and Babylonia and made it an empire.",
+    "height": "At its largest Parthia reached from the upper Euphrates to what is now Afghanistan and western Pakistan. In 53 BCE at Carrhae about 10,000 horsemen, supplied with arrows by 1,000 camels, destroyed a Roman army four times as large. The court used Greek at first and later turned back to Iranian traditions.",
+    "ended": "Rome invaded Mesopotamia several times and took Ctesiphon, but wars between rival Parthian princes did more harm. Ardashir, a local ruler in Persis in the south, rebelled. In 224 CE he killed the last king in battle and founded the Sasanian Empire.",
+    "left": "Branches of the royal family went on ruling in Armenia and in two small Caucasian kingdoms next to it. The Sasanians took over the capital Ctesiphon and the long rivalry with Rome. Few Parthian writings survive, so most of what is known comes from Greeks, Romans and Chinese."
+  },
+  "before": ["Seleucid Empire", "Greco-Bactrian Kingdom"],
+  "after": ["Sasanian Empire"],
+  "map": 0,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "located on the Silk Road trade route between the Roman Empire in the Mediterranean Basin and the Han dynasty of China, became a center of trade and commerce" },
+      { "ref": 1, "quote": "centered in ancient Iran from 247 BC to 224 AD" },
+      { "ref": 1, "quote": "Several Roman emperors invaded Mesopotamia in the Roman–Parthian Wars" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "who led the Parni tribe in conquering the region of Parthia in Iran's northeast, then a satrapy (province) under Andragoras, who was rebelling against the Seleucid Empire" },
+      { "ref": 1, "quote": "Why the Arsacid court retroactively chose 247 BC as the first year of the Arsacid era is uncertain" },
+      { "ref": 1, "quote": "Mithridates I invaded Media and occupied Ecbatana in 148 or 147 BC" },
+      { "ref": 1, "quote": "This victory was followed by the Parthian conquest of Babylonia in Mesopotamia" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "stretched from the northern reaches of the Euphrates, in what is now central-eastern Turkey, to present-day Afghanistan and western Pakistan" },
+      { "ref": 1, "quote": "The Parthians destroyed the army of Marcus Licinius Crassus at the Battle of Carrhae in 53 BC" },
+      { "ref": 1, "quote": "Surena's 1,000 cataphracts (armed with lances) and 9,000 horse archers were outnumbered roughly four to one by Crassus' army" },
+      { "ref": 1, "quote": "Using a baggage train of about 1,000 camels, the Parthian army provided the horse archers with a constant supply of arrows" },
+      { "ref": 1, "quote": "The Arsacid court initially adopted elements of Greek culture, though it eventually saw a gradual revival of Iranian cultural traditions" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "capturing the cities of Seleucia and Ctesiphon. Frequent civil wars between Parthian contenders to the throne proved more dangerous to the Empire's stability than foreign invasion" },
+      { "ref": 1, "quote": "Ardashir I, ruler of Istakhr in Persis, revolted against the Arsacids and killed their last ruler, Artabanus IV, in 224 AD" },
+      { "ref": 1, "quote": "He confronted Artabanus IV at the Battle of Hormozdgān on 28 April 224 AD" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "the Arsacid dynasty lived on through branches of the family that ruled Armenia, Caucasian Iberia, and Caucasian Albania" },
+      { "ref": 1, "quote": "The Sassanians would not only assume Parthia's legacy as Rome's Persian nemesis" },
+      { "ref": 1, "quote": "much of Parthian history is only known through external sources. These include mainly Greek and Roman histories, but also Chinese histories" }
+    ]
+  }
+}

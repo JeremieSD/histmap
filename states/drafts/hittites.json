@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1650–1190 BCE",
+  "summary": "A great power of the Bronze Age, ruled from Hattusa in the middle of what is now Turkey. It sacked Babylon, made a famous peace with Egypt, and left some of the oldest texts in any Indo-European language.",
+  "facts": [
+    ["Capital", "Hattusa; for a time Šamuḫa and Tarḫuntašša"],
+    ["Languages", "Hittite, Hattic, Luwian, Hurrian"],
+    ["Religion", "Hittite religion"],
+    ["Government", "Monarchy; the king was also high priest"],
+    ["Founder", "Labarna I or Hattusili I"]
+  ],
+  "parts": {
+    "began": "The Hittites came to Anatolia long before they had a state. Small kingdoms on the river Kızılırmak fought one another until one line of kings, that of Labarna I and Hattusili I, took Hattusa and the land around it. Writing had come with Assyrian merchants, who had colonies there.",
+    "height": "In 1595 BCE King Mursili I marched down the Euphrates and sacked Babylon, but he was murdered soon after. The empire was largest in the mid-14th century BCE, with most of Anatolia and part of northern Syria. About 1258 BCE it made a treaty with Egypt after the battle of Kadesh, one of the oldest treaties that survive complete.",
+    "ended": "Around 1190 BCE the court left Hattusa, and parts of the city burned. Who set the fires is not known. War had become too costly, three years of drought came one after another, and the trade of the whole region was breaking down. Assyria took much of the land.",
+    "left": "Small Hittite states lived on in southern Anatolia and northern Syria until Assyria took the last ones in the 8th century BCE. After 1923 the young Republic of Turkey took an interest in the Hittites: a state bank, Etibank, was named after them, and a museum in Ankara shows their art."
+  },
+  "before": ["Hattians", "Kussara", "Kanesh"],
+  "after": ["Assyria", "Neo-Hittite states", "Phrygia"],
+  "map": -1219,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "formed one of the first major civilizations of the Bronze Age in West Asia" },
+      { "ref": 1, "quote": "it and the closely-related Luwian language are the oldest historically attested Indo-European languages" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "arriving in central Anatolia some time before 2000 BC" },
+      { "ref": 1, "quote": "from small polities on the Kızılırmak River in north-central Anatolia" },
+      { "ref": 1, "quote": "The founding of the Hittite Kingdom is attributed to either Labarna I or Hattusili I" },
+      { "ref": 1, "quote": "Hattusili I did eventually capture Hattusa and was credited for the foundation of the Hittite Empire" },
+      { "ref": 1, "quote": "There were also Assyrian colonies in the region … it was from the Assyrian speakers of Upper Mesopotamia that the Hittites adopted the cuneiform script" },
+      { "ref": 1, "quote": "the Kanesh or Neša (–1650 BC), and then an empire with its capital at Hattusa" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "In 1595 BC (middle chronology) or 1587 BC (low middle chronology), Mursili I conducted a major raid down the Euphrates River, bypassing Assyria and sacking Aleppo and Babylon" },
+      { "ref": 1, "quote": "Mursili was assassinated by his brother-in-law Hantili I during his journey back to Hattusa or shortly after his return home" },
+      { "ref": 1, "quote": "The Hittite Empire reached its peak in the mid-14th century BC, encompassing most of Anatolia and parts of northern Syria and Upper Mesopotamia" },
+      { "ref": 1, "quote": "The Treaty of Kadesh, one of the oldest completely surviving treaties in history" },
+      { "ref": 1, "quote": "was signed in the 21st year of Rameses (c. 1258 BC)" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Hattusa, was gradually abandoned around 1190 BC, with archaeological evidence suggesting that the royal administration and elites had departed before parts of the city were destroyed by fire" },
+      { "ref": 1, "quote": "The precise circumstances of its abandonment and destruction remain uncertain" },
+      { "ref": 1, "quote": "Casualties from war became ever more costly and unsustainable" },
+      { "ref": 1, "quote": "with drought for three consecutive years in 1198, 1197 and 1196 BC" },
+      { "ref": 1, "quote": "The resulting disruption of regional political and trade networks coincided with the decline of the Hittite Empire" },
+      { "ref": 1, "quote": "much of the territory being seized by Assyria" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "there emerged a number of \"Neo-Hittite states\" in Anatolia and northern Syria" },
+      { "ref": 1, "quote": "some of these survived into the 8th century BC before being absorbed into the Neo-Assyrian Empire" },
+      { "ref": 1, "quote": "After the founding of the Republic of Turkey in 1923, Hittites attracted the attention of Turkish archaeologists" },
+      { "ref": 1, "quote": "the state-owned Etibank (\"Hittite bank\"), and the founding of the Museum of Anatolian Civilizations in Ankara" }
+    ]
+  }
+}

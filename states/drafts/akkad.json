@@ -1,0 +1,58 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 2334–2154 BCE",
+  "summary": "A kingdom of ancient Iraq that put the independent cities of Sumer and Akkad under one ruler and sent armies as far as Syria, Iran and the Persian Gulf. It is often seen as the first empire in history.",
+  "facts": [
+    ["Capital", "Akkad"],
+    ["Languages", "Akkadian, Sumerian"],
+    ["Religion", "Ancient Mesopotamian religion"],
+    ["Government", "Monarchy"],
+    ["Founder", "Sargon"]
+  ],
+  "parts": {
+    "began": "Sargon was a usurper: he took a throne that was not his, around 2334 BCE, though the dates of this time are uncertain. He defeated King Lugal-zage-si and so held all the land down to the Persian Gulf. Then he led armies to the north-west and into Iran, much farther away than the kings before him.",
+    "height": "The empire was strongest under Naram-Sin, Sargon's grandson, from about 2254 BCE. He crushed a great revolt, placed permanent garrisons and officials outside the south, and declared himself a living god. Akkadian became the common language. Enheduanna, a daughter of Sargon and a high priestess, is often called the first author known by name.",
+    "ended": "After Naram-Sin the empire came apart step by step, until about 2154 BCE. Gutians raided and settled, and Uruk, Lagash and Susa went their own way. Why it fell is still debated: a long drought and famine may have been one cause, revolts and outside attacks others.",
+    "left": "Mesopotamia long remembered Sargon as the model of a king and Naram-Sin as a warning against pride. People still honoured their statues under Persian rule, in the 6th and 5th centuries BCE. The ruins of the city of Akkad have not yet been found."
+  },
+  "before": ["Sumer"],
+  "after": ["Gutian dynasty", "Sumer"],
+  "map": -2249,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "often seen as the first empire in world history, succeeding and unifying the long-lived city-states of the Early Dynastic Period" },
+      { "ref": 1, "quote": "its influence stretching from the Mediterranean to Iran and from Anatolia to the Persian Gulf" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "Sargon was a usurper. … He therefore ascended the throne (around 2334 BC, or later around 2316, or even around 2285)" },
+      { "ref": 1, "quote": "The absolute dates of their reigns are approximate" },
+      { "ref": 1, "quote": "Established by Sargon of Akkad after defeating the king Lugal-zage-si" },
+      { "ref": 1, "quote": "bringing all of Lower Mesopotamia as far as the Persian Gulf under his control" },
+      { "ref": 1, "quote": "Sargon undertook military campaigns much farther afield than the kings who preceded him" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "The reign of Naram-Sin marked the moment when the Akkadian Empire \"reached the heights of its power and internal development.\"" },
+      { "ref": 1, "quote": "Naram-Sin ascended the throne around 2254 BC" },
+      { "ref": 1, "quote": "permanent Akkadian administrative and military settlements were established outside of Lower Mesopotamia" },
+      { "ref": 1, "quote": "Naram-Sin took the unprecedented step of declaring himself a living god" },
+      { "ref": 1, "quote": "the Akkadian armies managed to quell them after several battles" },
+      { "ref": 1, "quote": "The Semitic Akkadian language became the empire's lingua franca" },
+      { "ref": 1, "quote": "Enheduanna, Sargon's daughter, served as high priestess and is often recognized as the first known named author in history" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "The Akkadian period is generally dated to 2334–2154 BC" },
+      { "ref": 1, "quote": "The Gutians launched several raids into Mesopotamia during the final decades of the Akkadian Empire and ultimately settle in the vicinity of Adab" },
+      { "ref": 1, "quote": "The causes of the fall of the Akkadian Empire remain a mystery and a matter of debate" },
+      { "ref": 1, "quote": "this seems to indicate that the fall of Akkad was gradual" },
+      { "ref": 1, "quote": "This is evidenced in Susa, with king Puzur-Inshushinak, who led raids into Akkad" },
+      { "ref": 1, "quote": "probably due to a combination of internal unrest and severe environmental and economic stress caused by a major drought" },
+      { "ref": 1, "quote": "triggered a widespread famine" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "the former became the example to follow, symbolizing the empire’s rise to power, while the latter became the example to avoid, symbolizing its excessive pride and decline" },
+      { "ref": 1, "quote": "It nonetheless remained a point of reference throughout the rest of Mesopotamian history" },
+      { "ref": 1, "quote": "Their statues were still venerated under the rule of the Achaemenid Persians (6th-5th century BC)" },
+      { "ref": 1, "quote": "the city of Akkad has not yet been identified on the ground" }
+    ]
+  }
+}

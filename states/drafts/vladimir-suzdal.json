@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1125–1389",
+  "summary": "A principality in the northeast of the old Kievan Rus', in today's Russia. When Kiev lost its power, the leading prince was the one who sat in Vladimir. One of its younger towns, Moscow, later took over the title and the land.",
+  "facts": [["Capital", "Suzdal, Vladimir (from 1157)"], ["Languages", "Russian, Church Slavonic"], ["Religion", "Russian Orthodoxy"], ["Founder", "Yuri Dolgoruky"]],
+  "parts": {
+    "began": "Rostov and Suzdal were minor posts for the princes of Kievan Rus'. In 1125 Yuri Dolgoruky, a younger son of the prince of Kiev, moved his seat from Rostov to Suzdal and ruled there almost independently. He founded new towns; Moscow is first mentioned in 1147. His son Andrey moved the capital to Vladimir in 1157.",
+    "height": "In 1169 Andrey had Kiev sacked but went on living in Vladimir, a sign that power had moved to the northeast. He put up buildings of white stone, which became the style of the region. His brother Vsevolod, who died in 1212, added land in the east, west and north and founded towns such as Kostroma.",
+    "ended": "The Mongols invaded in 1237–1238 and killed the grand prince. From then on the khan decided who received the title. The land broke up into about a dozen small principalities, and the princes of Moscow and Tver fought to be grand prince. From 1331 it was nearly always the prince of Moscow, and by 1389 the two thrones were one.",
+    "left": "Its first lands became the core of the Russian state. The tsars and emperors of Russia carried Vladimir in their long list of titles until 1917."
+  },
+  "before": ["Kievan Rus'"],
+  "after": ["Grand Principality of Moscow", "Tver", "Nizhny Novgorod"],
+  "map": 1200,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "It was originally established during the disintegration of Kievan Rus'" }, { "ref": 1, "quote": "From the mid-13th century, the grand prince of Vladimir was the leading prince" }],
+    "began": [{ "ref": 1, "quote": "By the early 12th century, the towns of Rostov, Suzdal and Murom remained junior postings" }, { "ref": 1, "quote": "Yuri Dolgorukiy, a younger son of Vladimir Monomakh, was assigned Rostov at an early age. Following the death of his father in 1125, Yuri moved the capital from Rostov to Suzdal. The principality was virtually independent at this point" }, { "ref": 1, "quote": "the future capital Moscow, which was first mentioned in 1147" }, { "ref": 1, "quote": "Vladimir (1157–1389)" }],
+    "height": [{ "ref": 1, "quote": "moved the capital to Vladimir and had Kiev sacked in 1169, leading to political power shifting to the north-east" }, { "ref": 1, "quote": "constructing new buildings using white stone, characteristic of the developing Vladimir-Suzdal school of architecture" }, { "ref": 1, "quote": "Vsevolod's long reign was marked by a significant increase in territory. He extended the border westward" }, { "ref": 1, "quote": "founded Kostroma, Nerekhta, and Sol Velikaya. He also made incursions into Novgorodian territory in the north" }, { "ref": 1, "quote": "Following Vsevolod's death in 1212" }],
+    "ended": [{ "ref": 1, "quote": "was killed during the Mongol invasions of 1237–1238" }, { "ref": 1, "quote": "with the Grand Prince appointed by the Great Khan" }, { "ref": 1, "quote": "had fragmented into over a dozen appanages. Moscow and Tver emerged as the two dominant principalities, leading to a struggle between them" }, { "ref": 1, "quote": "From 1331, the prince of Moscow was also the grand prince of Vladimir, except for one brief interruption" }, { "ref": 1, "quote": "by 1389, the two thrones were permanently united" }],
+    "left": [{ "ref": 1, "quote": "The original territory of the grand principality would later serve as the core of the centralized Russian state" }, { "ref": 1, "quote": "up to 1917, they were all styled as rulers of various historical polities, including Vladimir and Rostov" }]
+  }
+}

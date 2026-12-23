@@ -1,0 +1,158 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1115–1860",
+  "summary": "Two states in the middle of Italy, one after the other: the Republic of Florence and, from 1569, the Grand Duchy of Tuscany. The republic’s gold coin was used all over Western Europe, and the Renaissance was born in its capital.",
+  "facts": [
+    [
+      "Capital",
+      "Florence"
+    ],
+    [
+      "Languages",
+      "Latin, Italian"
+    ],
+    [
+      "Religion",
+      "Roman Catholicism"
+    ],
+    [
+      "Government",
+      "Republic led by guild members; hereditary dukes from 1532, grand dukes from 1569"
+    ]
+  ],
+  "parts": {
+    "began": "Florence belonged to the margraves, the border lords, of Tuscany. When the margravine Matilda died in 1115, the people rebelled against her successor and formed a commune, a city that governed itself. The exact date is not known; the republic is first mentioned in 1138. A council, the Signoria, ruled it, and members of the guilds elected its head every two months.",
+    "height": "The florin, a gold coin first struck in 1252, became the main money for large trade in Western Europe, and for a time Florence was the leading banking city. In 1406 it gained Pisa. From 1434 the Medici, a family of bankers, controlled the city, although it stayed a republic. In this period Florence became the birthplace of the Renaissance.",
+    "ended": "Florence drove out the Medici in 1527, but after an 11-month siege Emperor Charles V brought them back, as dukes. Cosimo I conquered Siena, and in 1569 the pope made him grand duke of Tuscany. In 1737 the Medici died out and a prince of Lorraine followed. His descendants lost power in 1859, and in 1860 Tuscany voted to join the future Kingdom of Italy.",
+    "left": "The cathedral of Santa Maria del Fiore, begun in 1294, and the Palazzo della Signoria were built under the republic. Two men of the Medici family became popes, and Catherine de’ Medici became queen of France."
+  },
+  "before": [
+    "March of Tuscany",
+    "Republic of Pisa",
+    "Republic of Siena"
+  ],
+  "after": [
+    "Italy"
+  ],
+  "map": 1492,
+  "proof": {
+    "summary": [
+      {
+        "ref": 2,
+        "quote": "existed, with interruptions, from 1569 to 1860, replacing the Republic of Florence"
+      },
+      {
+        "ref": 1,
+        "quote": "the florin, was the dominant trade coin of Western Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "Florence was also the birthplace of the Renaissance"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The republic originated in 1115, when the Florentine people rebelled against the Margraviate of Tuscany upon the death of Matilda of Tuscany"
+      },
+      {
+        "ref": 1,
+        "quote": "The Florentines formed a commune"
+      },
+      {
+        "ref": 1,
+        "quote": "It is not known precisely when Florence formed its own republican/oligarchical government"
+      },
+      {
+        "ref": 1,
+        "quote": "The first official mention of the Florentine republic was in 1138"
+      },
+      {
+        "ref": 1,
+        "quote": "The signoria was chosen by the gonfaloniere (titular ruler of the city), who was elected every two months by Florentine guild members"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "the introduction of a new coin, the florin, in 1252"
+      },
+      {
+        "ref": 1,
+        "quote": "the dominant trade coin of Western Europe for large scale transactions"
+      },
+      {
+        "ref": 1,
+        "quote": "Florence's reign as the foremost banking city of Europe did not last long"
+      },
+      {
+        "ref": 1,
+        "quote": "Incorporation of Pisa … date_event3: 1406"
+      },
+      {
+        "ref": 1,
+        "quote": "The famous Medici bank was established by Giovanni di Bicci de' Medici"
+      },
+      {
+        "ref": 1,
+        "quote": "The Medici faction gained governance of the city in 1434 under Cosimo de' Medici"
+      },
+      {
+        "ref": 1,
+        "quote": "During the Republican period, Florence was also the birthplace of the Renaissance"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Florence repudiated Medici authority for a second time in 1527"
+      },
+      {
+        "ref": 1,
+        "quote": "after an 11-month siege of the city, aided by Emperor Charles V"
+      },
+      {
+        "ref": 1,
+        "quote": "conquering Siena. In 1569, the pope declared Cosimo the first grand duke of Tuscany"
+      },
+      {
+        "ref": 2,
+        "quote": "until the extinction of its senior branch in 1737"
+      },
+      {
+        "ref": 2,
+        "quote": "Francis Stephen of Lorraine, a cognatic descendant of the Medici, succeeded the family"
+      },
+      {
+        "ref": 2,
+        "quote": "His descendants ruled, and resided in, the grand duchy until its end in 1859"
+      },
+      {
+        "ref": 2,
+        "quote": "Tuscany was formally annexed to the Kingdom of Italy the following year after a landslide plebiscite"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the cathedral of Santa Maria del Fiore, begun in 1294"
+      },
+      {
+        "ref": 1,
+        "quote": "the building of the famed Palazzo della Signoria"
+      },
+      {
+        "ref": 1,
+        "quote": "Giovanni de' Medici, who later became Pope Leo X"
+      },
+      {
+        "ref": 1,
+        "quote": "Pope Clement VII, himself a Medici"
+      },
+      {
+        "ref": 1,
+        "quote": "Catherine de' Medici, the future Queen of France"
+      }
+    ]
+  }
+}

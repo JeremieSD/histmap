@@ -1,0 +1,33 @@
+[
+ {
+  "where": "armed text",
+  "claim": "No armed conflict takes place in Malawi.",
+  "ref": "l1",
+  "quote": "The list of armed conflicts that go on now has no conflict on the territory of this country."
+ },
+ {
+  "where": "armed text",
+  "claim": "Some movements propose separate or self-governing areas: a Northern Nyika Republic",
+  "ref": "l2",
+  "quote": "Nyika * Proposed state: Northern Nyika Republic"
+ },
+ {
+  "where": "armed text",
+  "claim": "an Ngoni kingdom in Mzimba District",
+  "ref": "l2",
+  "quote": "Mzimba District * Ethnic group: Ngoni people ** Proposed autonomous area: Ngoni Kingdom"
+ },
+ {
+  "where": "armed text",
+  "claim": "and a state of the Lomwe people in the south",
+  "ref": "l2",
+  "quote": "Southern Region * Ethnic group: Lomwe people ** Proposed state: United States of Thyolo and Mulanje"
+ },
+ {
+  "where": "armed text",
+  "claim": "None of them has a known armed wing.",
+  "ref": "l2",
+  "quote": null,
+  "why": "Absence: SOURCE L2 gives a \"Militant organization\" line for other countries' movements, but its three Malawi entries (Nyika, Mzimba District, Southern Region) have only a proposed state or area and a political party, if any."
+ }
+]

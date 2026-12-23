@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1547–1721",
+  "summary": "Russia from the first tsar, Ivan IV, to Peter the Great, who made it an empire. In less than two centuries it spread over Siberia to the borders of China. At home the tsar's power became almost unlimited, and the peasants were bound to the land.",
+  "facts": [["Capital", "Moscow, Saint Petersburg (from 1712)"], ["Languages", "Russian"], ["Religion", "Russian Orthodoxy"], ["Government", "Absolute monarchy under a tsar"], ["Founder", "Ivan IV"]],
+  "parts": {
+    "began": "When the Ottomans took Constantinople in 1453, the Orthodox world lost its emperor, and a Russian churchman wrote in 1510 that Moscow was now the third Rome. In 1547 Ivan IV, the ruler of Moscow, was crowned tsar. He made a new law code, reformed the army, and conquered the khanates of Kazan and Astrakhan on the Volga in the 1550s.",
+    "height": "Between 1550 and 1700 Russia grew by about 35,000 square kilometres a year. Fur drew it east: in 1581 a merchant family sent the Cossack Yermak to western Siberia, and by the middle of the 17th century Russians had reached the Amur River. Meanwhile a law code of 1649 tied the peasants to their homes as serfs.",
+    "ended": "It had nearly broken apart around 1600, after Ivan's years of terror, when the ruling family died out, a famine came and Polish troops occupied the Kremlin. A new dynasty, the Romanovs, made peace with Sweden and Poland. In the end Peter the Great remade the government, brought Russia closer to western Europe and defeated Sweden. In 1721 he proclaimed the Russian Empire.",
+    "left": "The Russian Empire was the same state under a new name, with Siberia as part of it. One wound of the time never closed: in 1667 the Russian Church split over reforms, and those who refused them became the Old Believers."
+  },
+  "before": ["Grand Principality of Moscow", "Khanate of Kazan", "Astrakhan Khanate", "Khanate of Sibir"],
+  "after": ["Russian Empire"],
+  "map": 1715,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "from the assumption of the title of tsar by Ivan IV in 1547 until the foundation of the Russian Empire by Peter the Great in 1721" }, { "ref": 1, "quote": "Russians had reached the Amur River and the outskirts of the Chinese Empire" }, { "ref": 1, "quote": "it came to imply unlimited (autocratic) rule" }],
+    "began": [{ "ref": 1, "quote": "claimed in 1510 that after Constantinople fell to the Ottoman Empire, the Russian tsar remained the only legitimate Orthodox ruler and that Moscow was the Third Rome" }, { "ref": 1, "quote": "since it had been conquered by the Ottoman Empire in 1453" }, { "ref": 1, "quote": "he declared a new law code, revamped the military, and reorganized local government" }, { "ref": 1, "quote": "annexed the Khanate of Kazan on the middle Volga in 1552 and later the Astrakhan Khanate in 1556" }],
+    "height": [{ "ref": 1, "quote": "From 1550 to 1700, Russia grew by an average of 35,000 km2 per year" }, { "ref": 1, "quote": "In 1581, the Stroganov merchant family, interested in the fur trade, hired a Cossack leader, Yermak Timofeyevich, to lead an expedition into western Siberia" }, { "ref": 1, "quote": "By the middle of the 17th century, Russians had reached the Amur River" }, { "ref": 1, "quote": "the 1649 code officially attached peasants to their home" }, { "ref": 1, "quote": "The state fully sanctioned serfdom" }],
+    "ended": [{ "ref": 1, "quote": "Thus began a decade of terror in Russia" }, { "ref": 1, "quote": "In 1598, Feodor died without an heir, ending the Rurik dynasty" }, { "ref": 1, "quote": "Widespread crop failures caused the Russian famine of 1601–1603" }, { "ref": 1, "quote": "captured Vasili IV of Russia and his family, and occupied the Kremlin" }, { "ref": 1, "quote": "the transition from the Rurik to the Romanov dynasties" }, { "ref": 1, "quote": "to make peace with Sweden in 1617. The Polish–Muscovite War was ended with the Truce of Deulino in 1618" }, { "ref": 1, "quote": "into the mainstream of European culture and politics" }, { "ref": 1, "quote": "he implemented substantial reforms and proclaimed the Russian Empire after victory over Sweden in 1721" }],
+    "left": [{ "ref": 1, "quote": "who took power in 1689 and transformed the tsardom into an empire" }, { "ref": 1, "quote": "When the Orthodox Church forced Nikon's reforms, a schism resulted in 1667" }, { "ref": 1, "quote": "The split afterwards became permanent, and many merchants and peasants joined the Old Believers" }]
+  }
+}

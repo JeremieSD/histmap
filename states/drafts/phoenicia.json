@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 2000–64 BCE",
+  "summary": "A chain of independent port cities on the coast of what is now Lebanon, never one state. Their sailors and merchants traded across the whole Mediterranean, founded Carthage, and spread the alphabet from which the Greek and Latin letters grew.",
+  "facts": [
+    ["Main cities", "Byblos, Sidon, Tyre, Arwad"],
+    ["Languages", "Phoenician"],
+    ["Religion", "Canaanite religion"],
+    ["Government", "City-states under kings; rich merchant families had much influence"]
+  ],
+  "parts": {
+    "began": "The Phoenicians were Canaanites: the people had lived on this coast for thousands of years and called their land Canaan. \"Phoenicia\" is a Greek name. In the Bronze Age the cities were under Egypt, which wanted their cedar wood. When the great powers around them broke down after 1200 BCE, they became independent.",
+    "height": "The cities did best from about 1200 to 800 BCE, and their shipping and trade still grew after that. They linked Egypt, Mesopotamia and Greece, and set up trading posts from Cyprus to Spain. Settlers from Tyre founded Carthage, probably in 814 BCE; it later became a great power of its own.",
+    "ended": "Assyria took the north of the coast by 738 BCE and made the other cities pay tribute. Babylon and Persia followed; the Phoenicians supplied most of the Persian war fleet. Alexander the Great took the coast in 332 BCE and had 2,000 leading men of Tyre crucified. Greek kings ruled next, and in 64 BCE Rome took them.",
+    "left": "The Phoenician alphabet is the oldest that is known for certain. The Greek alphabet came from it, and from the Greek one the Latin and Cyrillic letters. Genetic studies suggest that the Lebanese of today descend mostly from a people related to the Canaanites."
+  },
+  "before": ["Canaanites", "New Kingdom of Egypt", "Hittite Empire"],
+  "after": ["Achaemenid Empire", "Seleucid Empire", "Roman Republic"],
+  "map": -749,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "who inhabited city-states in Canaan along the Levantine coast of the eastern Mediterranean, primarily in present-day Lebanon" },
+      { "ref": 1, "quote": "there is no evidence of a shared national identity" },
+      { "ref": 1, "quote": "extended their influence across the Mediterranean" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "They referred to themselves as Canaanites and their land as Canaan" },
+      { "ref": 1, "quote": "archaeological and historical evidence alike indicate millennia of population continuity in the region" },
+      { "ref": 1, "quote": "The name Phoenicia is a Greek exonym" },
+      { "ref": 1, "quote": "The cities provided Egypt with access to Mesopotamian trade and abundant stocks of the region's native cedarwood" },
+      { "ref": 1, "quote": "Sometime between 1200 and 1150 BC, the Late Bronze Age collapse severely weakened or destroyed most civilizations in the region, including those of the Egyptians and the Hittites" },
+      { "ref": 1, "quote": "maintained political independence, asserted their maritime interests" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Ascendance and high point (1200–800 BC)" },
+      { "ref": 1, "quote": "The Late Iron Age saw the height of Phoenician shipping, mercantile, and cultural activity, particularly between 750 and 650 BC" },
+      { "ref": 1, "quote": "This network facilitated exchanges among cradles of civilization such as Mesopotamia, Egypt, and Greece" },
+      { "ref": 1, "quote": "from Cyprus to the Maghreb and Iberian Peninsula" },
+      { "ref": 1, "quote": "Carthage was founded by Phoenicians coming from Tyre" },
+      { "ref": 1, "quote": "places the foundation of Carthage in 814 BC, which is the date generally accepted by modern historians" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "By 738 BC, most of the Levant, including northern Phoenicia, was annexed; only Tyre and Byblos, the most powerful city-states, remained tributary states" },
+      { "ref": 1, "quote": "they furnished the bulk of the Persian fleet during the Greco-Persian Wars" },
+      { "ref": 1, "quote": "2,000 of its leading citizens were crucified" },
+      { "ref": 1, "quote": "Hellenistic period (332–152 BC)" },
+      { "ref": 1, "quote": "the Phoenicians came under the control of the largest of its successors, the Seleucids" },
+      { "ref": 1, "quote": "event_end: Roman annexation year_end: 64 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "the development of the earliest verified alphabet, derived from the Proto-Sinaitic script, which spread across the Mediterranean and gave rise to the Greek alphabet, ancestor of the Latin and Cyrillic scripts" },
+      { "ref": 1, "quote": "recent genetic research indicates that present-day Lebanese derive most of their ancestry from a Canaanite-related population" }
+    ]
+  }
+}

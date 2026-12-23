@@ -1,0 +1,126 @@
+{
+ "asOf": "2026-12-23",
+ "when": "1042–1222",
+ "summary": "A Hindu-Buddhist kingdom in East Java that left hardly any buildings but famous poems. Its court poets retold the great epics of India in Old Javanese, and its love stories of Panji travelled as far as Siam.",
+ "facts": [
+  [
+   "Capital",
+   "Dahanapura, near modern Kediri"
+  ],
+  [
+   "Languages",
+   "Old Javanese and Sanskrit"
+  ],
+  [
+   "Religion",
+   "Mainly Hinduism; also Buddhism and local beliefs"
+  ],
+  [
+   "Government",
+   "Monarchy"
+  ]
+ ],
+ "parts": {
+  "began": "In 1042 King Airlangga of Kahuripan divided his kingdom between his sons and withdrew to live as an ascetic. One half was called Janggala, the other Panjalu or Kediri. The first king who left written records began to rule in 1051. In 1135 King Jayabhaya of Kediri conquered Janggala, and the two halves were one kingdom again.",
+  "height": "The reign of Jayabhaya, 1135–1159, was the great time of Old Javanese literature: the poets Sedah and Panuluh wrote a Javanese version of the Mahabharata, an epic from India. The kingdom lived from farming and later also controlled the spice route to Maluku. A Chinese book from around 1225 calls it rich and powerful, and says that its people loved cockfights and pigfights.",
+  "ended": "In 1222 King Kertajaya lost a battle at Ganter against Ken Arok and had to give up his throne. Ken Arok's new kingdom, Singhasari, took the land. In 1292 a lord of Kediri, Jayakatwang, brought the old kingdom back, but only for a year: in 1293 the Mongols and the new state of Majapahit put an end to it.",
+  "left": "The city of Kediri keeps the name. Many Javanese know the prophecies that tradition ascribes to King Jayabhaya, with their promise of a \"Just Prince\", Ratu Adil. The stories of Panji spread through Southeast Asia."
+ },
+ "before": [
+  "Kahuripan",
+  "Mataram Kingdom"
+ ],
+ "after": [
+  "Singhasari",
+  "Majapahit"
+ ],
+ "map": 1147,
+ "proof": {
+  "summary": [
+   {
+    "ref": 1,
+    "quote": "was a Hindu-Buddhist Javanese kingdom based in East Java"
+   },
+   {
+    "ref": 1,
+    "quote": "despite the lack of archaeological remains, the age of Kediri saw much development in classical literature"
+   },
+   {
+    "ref": 1,
+    "quote": "The tales of this story, known as the Panji cycle, spread throughout Southeast Asia as far as Siam."
+   }
+  ],
+  "began": [
+   {
+    "ref": 1,
+    "quote": "In 1042, Airlangga divided his kingdom of Kahuripan into two, Janggala and Panjalu (Kadiri), and abdicated in favour of his sons to live as an ascetic."
+   },
+   {
+    "ref": 1,
+    "quote": "event1: Janggala conquered by Jayabaya\ndate_event1: 1135"
+   },
+   {
+    "ref": 1,
+    "quote": "The first king of Kediri who left historical records was Çri Jyitêndrakara Parakrama Bhakta (1051–1112)"
+   }
+  ],
+  "height": [
+   {
+    "ref": 1,
+    "quote": "Jayabhaya (1135–1159) succeeded Bamesvara."
+   },
+   {
+    "ref": 1,
+    "quote": "Jayabhaya's reign was considered the golden age of Old Javanese literature."
+   },
+   {
+    "ref": 1,
+    "quote": "Sedah's Kakawin Bharatayuddha, a Javanese version of the Mahabharata, written in 1135. This Kakawin was perfected by his brother, Mpu Panuluh."
+   },
+   {
+    "ref": 1,
+    "quote": "based on agriculture rather than trade. Later Kediri managed to control the spice trade routes to Maluku."
+   },
+   {
+    "ref": 1,
+    "quote": "the book of Chu-fan-chi written around 1225, Chou Ju-kua described that in the Southeast Asian archipelago, there were two powerful and rich kingdoms: Srivijaya and Java (Kediri)"
+   },
+   {
+    "ref": 1,
+    "quote": "Their favourite pastimes were cockfighting and pigfighting."
+   }
+  ],
+  "ended": [
+   {
+    "ref": 1,
+    "quote": "In 1222, he was forced to surrender his throne to Ken Arok and so lost the sovereignty of his kingdom to the new kingdom of Singhasari. This was the result of his defeat at the battle of Ganter."
+   },
+   {
+    "ref": 1,
+    "quote": "event4: Revival of the Kediri by Jayakatwang\ndate_event4: 1292\nevent_end: Conquered by the Mongols and Majapahit"
+   },
+   {
+    "ref": 1,
+    "quote": "year_end: 1293"
+   }
+  ],
+  "left": [
+   {
+    "ref": 1,
+    "quote": "somewhere near modern Kediri city"
+   },
+   {
+    "ref": 1,
+    "quote": "a prophetic book ascribed to Jayabhaya, is well known among Javanese"
+   },
+   {
+    "ref": 1,
+    "quote": "The Jayabhaya prophecies mention Ratu Adil, the Just Prince"
+   },
+   {
+    "ref": 1,
+    "quote": "known as the Panji cycle, spread throughout Southeast Asia"
+   }
+  ]
+ }
+}

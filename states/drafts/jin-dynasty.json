@@ -1,0 +1,121 @@
+{
+  "asOf": "2026-12-23",
+  "when": "266–420",
+  "summary": "The dynasty that reunited China in 280, after the Three Kingdoms, and lost the north again only a generation later. Large numbers of Chinese fled to the south, and there the dynasty went on for another century.",
+  "facts": [
+    [
+      "Capital",
+      "Luoyang, Chang'an, Jiankang (Nanjing)"
+    ],
+    [
+      "Languages",
+      "Eastern Han Chinese, an early form of Chinese"
+    ],
+    [
+      "Religion",
+      "Buddhism, Taoism, Chinese folk religion"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Sima Yan (Emperor Wu)"
+    ]
+  ],
+  "parts": {
+    "began": "The Sima family were regents of Wei, the state that dominated the north in the time of the Three Kingdoms. Step by step they took all power there. In 266 Sima Yan forced the last emperor of Wei to give up the throne and founded the Jin dynasty. In 280 he conquered Wu and so united China for the first time since the Han.",
+    "height": "After 280 the country had ten years of peace and prosperity, and stories were told of the extravagant life of the nobles. Later, when it held only the south, the dynasty won its most famous battle. In 383, at the Fei River, a much smaller Jin army beat the state of Former Qin, which had just united northern China.",
+    "ended": "From 291 to 306 the princes of the family fought one civil war after another. Peoples of the north who were not Han Chinese rebelled; they sacked Luoyang in 311 and took Chang'an in 316. The court fled south to Jiankang. There too generals often rebelled, and in 420 one of them, Liu Yu, took the throne and founded the Liu Song dynasty.",
+    "left": "The flight changed China: the south now had more people than the north, and families from the north became the nobility there. The refugees gave the Jin River in Quanzhou its name."
+  },
+  "before": [
+    "Three Kingdoms of China"
+  ],
+  "after": [
+    "Sixteen Kingdoms",
+    "Southern dynasties of China"
+  ],
+  "map": 300,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "In 280 CE, after conquering Eastern Wu, the Western Jin ended the Three Kingdoms period and reunited China proper for the first time since the end of the Han dynasty."
+      },
+      {
+        "ref": 1,
+        "quote": "large numbers of Han Chinese from the North China Plain, subsequently fled to southern China"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "the Sima clan—with its most accomplished individual being Sima Yi—rose to prominence within the kingdom of Cao Wei that dominated northern China"
+      },
+      {
+        "ref": 1,
+        "quote": "Sima Yan declared himself emperor of the Jin dynasty on 4 February 266 and forced the final Wei ruler Cao Huan to abdicate"
+      },
+      {
+        "ref": 1,
+        "quote": "In 280, Emperor Wu conquered the Eastern Wu and united China proper"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Following the unification, China entered a decade of peace and economic prosperity, with accounts detailing the extravagant and outlandish lifestyles of the aristocracy."
+      },
+      {
+        "ref": 1,
+        "quote": "Most notably, in 383, a heavily outnumbered Eastern Jin force inflicted a devastating defeat on the state of Former Qin at the Battle of Fei River."
+      },
+      {
+        "ref": 1,
+        "quote": "which had recently unified northern China"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "From 291 to 306 CE, a series of civil wars known as the War of the Eight Princes were fought over control of the Jin state"
+      },
+      {
+        "ref": 1,
+        "quote": "a wave of rebellions by non-Han ethnicities"
+      },
+      {
+        "ref": 1,
+        "quote": "sacked Luoyang in 311, captured Chang'an in 316"
+      },
+      {
+        "ref": 1,
+        "quote": "He reestablished the Jin government at Jiankang (modern Nanjing)"
+      },
+      {
+        "ref": 1,
+        "quote": "including the rebellions of generals Wang Dun and Su Jun"
+      },
+      {
+        "ref": 1,
+        "quote": "The Eastern Jin was eventually usurped by General Liu Yu in 420 CE and replaced with the Liu Song dynasty."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The southern Chinese aristocracy was formed from the offspring of these migrants."
+      },
+      {
+        "ref": 1,
+        "quote": "Southern China overtook the north in population due to depopulation of the north and the migration of northern Chinese to southern China."
+      },
+      {
+        "ref": 1,
+        "quote": "they gave Quanzhou's Jin River its name upon their settlement there"
+      }
+    ]
+  }
+}

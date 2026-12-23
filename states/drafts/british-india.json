@@ -1,0 +1,122 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1858–1947",
+  "summary": "The rule of the British Crown over the Indian subcontinent, also called the British Raj. British officials governed one part directly; in the other part, Indian princes ruled under British control. It ended in 1947, when the land was divided into India and Pakistan.",
+  "facts": [
+    [
+      "Capital",
+      "Calcutta, New Delhi"
+    ],
+    [
+      "Languages",
+      "English, Hindustani (Urdu) and other Indian languages"
+    ],
+    [
+      "Religion",
+      "Hinduism, Islam and others"
+    ],
+    [
+      "Government",
+      "British viceroy; princes in the princely states"
+    ]
+  ],
+  "parts": {
+    "began": "The rebellion of 1857 shook British rule but did not end it. In 1858 India was taken from the East India Company and given to the Crown, in the person of Queen Victoria; in 1876 she was proclaimed Empress of India. Lower Burma belonged to India from the start, and Upper Burma was added in 1886.",
+    "height": "Railways tied the economy of India closely to that of Britain; by 1909 they were the fourth largest network in the world. In Bihar, British planters forced farmers to grow indigo and sell it to them cheaply. Famines killed millions: more than five million in the late 1870s, while grain was still exported, and up to 3.8 million in Bengal in 1943.",
+    "ended": "In 1919 a British officer had hundreds of unarmed people shot in Amritsar. In 1920 Mohandas Gandhi called for a boycott of British goods. In 1940 the Muslim League demanded separate states for regions with a Muslim majority. In August 1947 the land was partitioned and became independent as India and Pakistan. The violence killed perhaps a million people, and more than ten million fled.",
+    "left": "Three states of today come from the partition: India, Pakistan, and Bangladesh, which became independent of Pakistan in 1971. Burma had been separated in 1937; it is now Myanmar. Sri Lanka was a British colony too, but not part of the Raj. Railways and buildings such as Victoria Terminus in Bombay date from the Raj."
+  },
+  "before": [
+    "East India Company rule in India"
+  ],
+  "after": [
+    "India",
+    "Pakistan",
+    "Bangladesh",
+    "Myanmar"
+  ],
+  "map": 1885,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The British Raj"
+      },
+      {
+        "ref": 1,
+        "quote": "included areas directly administered by the United Kingdom, which were collectively called British India, and areas ruled by indigenous rulers, but under British paramountcy, called the princely states"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Although the Indian Rebellion of 1857 had shaken the British enterprise in India, it had not derailed it."
+      },
+      {
+        "ref": 1,
+        "quote": "the rule of the East India Company was transferred to the Crown in the person of Queen Victoria (who, in 1876, was proclaimed Empress of India)"
+      },
+      {
+        "ref": 1,
+        "quote": "Lower Burma was already a part of British India; Upper Burma was added in 1886"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "closely intertwining the economies of India and Great Britain"
+      },
+      {
+        "ref": 1,
+        "quote": "The 1909 map of Indian Railways, the fourth largest in the world."
+      },
+      {
+        "ref": 1,
+        "quote": "had been forced into planting indigo (for dyes) on a portion of their land and then selling it at below-market prices to the British planters who had leased them the land"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop1: 389,000,000"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "First meeting session of the Indian National Congress in Bombay, 1885"
+      },
+      {
+        "ref": 1,
+        "quote": "Gandhi began his campaign of non-cooperation, prompting many Indians to return British awards and honours, to resign from the civil services, and to again boycott British goods"
+      },
+      {
+        "ref": 1,
+        "quote": "On 24 March 1940 in Lahore, the League passed the \"Lahore Resolution\", demanding that, \"the areas in which the Muslims are numerically in majority as in the North-Western and Eastern zones of India should be grouped to constitute independent states"
+      },
+      {
+        "ref": 1,
+        "quote": "It lasted until 1947 when the British Raj was partitioned into two sovereign dominion states"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "People's Republic of Bangladesh after the 1971 Proclamation of Bangladeshi Independence"
+      },
+      {
+        "ref": 1,
+        "quote": "administered as an autonomous province until 1937, when it became a separate British colony"
+      },
+      {
+        "ref": 1,
+        "quote": "It was renamed Myanmar in 1989."
+      },
+      {
+        "ref": 1,
+        "quote": "Stereographic image of Victoria Terminus, Bombay, completed in 1888"
+      }
+    ]
+  },
+  "without": [
+    "Sri Lanka"
+  ]
+}

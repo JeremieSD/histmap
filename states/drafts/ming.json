@@ -1,0 +1,156 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1368–1644",
+  "summary": "The last dynasty of China with emperors of the Han people, between the Mongol Yuan and the Manchu Qing. It made Beijing its capital, sent huge fleets as far as Africa, and later gave the Great Wall its modern form.",
+  "facts": [
+    [
+      "Capital",
+      "Nanjing, Beijing"
+    ],
+    [
+      "Religion",
+      "Confucianism, Taoism, Buddhism, Chinese folk religion, Islam, Roman Catholicism"
+    ],
+    [
+      "Government",
+      "Absolute monarchy"
+    ],
+    [
+      "Founder",
+      "Zhu Yuanzhang (the Hongwu Emperor)"
+    ]
+  ],
+  "parts": {
+    "began": "Zhu Yuanzhang was a penniless peasant and Buddhist monk who joined a rebellion against the Mongol Yuan dynasty in 1352 and rose fast. In 1368 he founded the Ming dynasty in Nanjing, and the Mongol rulers were driven out. He wanted a country of villages that fed themselves, with a large standing army, and in 1380 he had his chancellor executed and governed without one.",
+    "height": "The Yongle Emperor built a new capital at Beijing and occupied Vietnam for about twenty years. From 1405 his admiral Zheng He led seven voyages, as far as Arabia and East Africa. Later, traders from Europe paid for Chinese goods with silver from South America. Maize and potatoes from the Americas made famines rarer, and the population grew to about 160 million by 1600.",
+    "ended": "In the early 17th century cold, dry weather ruined harvests, and an epidemic killed many people. Silver from abroad ran short, so farmers could not pay their taxes. Hungry rebels took Beijing in April 1644. Then a Ming general let the Manchus through the Great Wall. They defeated the rebels and took over. Ming princes held out in the south until 1662.",
+    "left": "The Great Wall owes its modern form to the Ming, and Beijing was rebuilt by them. The chili peppers in the food of Sichuan came to China in their time. Macau became a Portuguese trading base in 1557."
+  },
+  "before": [
+    "Yuan dynasty"
+  ],
+  "after": [
+    "Qing dynasty"
+  ],
+  "map": 1422,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Ming was the last imperial dynasty of China ruled by the Han people"
+      },
+      {
+        "ref": 1,
+        "quote": "as far as Arabia and the eastern coasts of Africa"
+      },
+      {
+        "ref": 1,
+        "quote": "connected and fortified the Great Wall into its modern form"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Zhu Yuanzhang was a penniless peasant and Buddhist monk who joined the Red Turbans in 1352; he soon gained a reputation"
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Established in Nanjing"
+      },
+      {
+        "ref": 1,
+        "quote": "After the overthrow of the Yuan dynasty in 1368"
+      },
+      {
+        "ref": 1,
+        "quote": "attempted to create a society of self-sufficient rural communities ordered in a rigid, immobile system that would guarantee and support a permanent class of soldiers for his dynasty: the empire's standing army exceeded one million troops"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1380 the Hongwu Emperor had the Chancellor Hu Weiyong executed upon suspicion of a conspiracy plot to overthrow him; after that the Hongwu Emperor abolished the Chancellery and assumed this role"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1380 the Hongwu Emperor had the Chancellor Hu Weiyong executed upon suspicion of a conspiracy plot to overthrow him"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Construction of a new city there lasted from 1407 to 1420, employing hundreds of thousands of workers daily."
+      },
+      {
+        "ref": 1,
+        "quote": "Beginning in 1405, the Yongle Emperor entrusted his favored eunuch commander Zheng He (1371–1433) as the admiral"
+      },
+      {
+        "ref": 1,
+        "quote": "led seven enormous voyages of exploration into the Indian Ocean as far as Arabia and the eastern coasts of Africa"
+      },
+      {
+        "ref": 1,
+        "quote": "highly productive maize and potatoes, which diminished famines and spurred population growth. The growth of Portuguese, Spanish, and Dutch trade created new demand for Chinese products and produced a massive influx of South American silver."
+      },
+      {
+        "ref": 1,
+        "quote": "stat_year4: 1600"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop4: 160,000,000"
+      },
+      {
+        "ref": 1,
+        "quote": "the brief occupation of Vietnam, from the initial invasion in 1406 until the Ming withdrawal in 1427"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Famines became common in northern China in the early 17th century because of unusually dry and cold weather that shortened the growing season"
+      },
+      {
+        "ref": 1,
+        "quote": "a widespread epidemic, the Great Plague of 1633–1644, spread across China from Zhejiang to Henan, killing an unknown but large number of people"
+      },
+      {
+        "ref": 1,
+        "quote": "The value of silver rapidly increased because of a disruption in the supply of imported silver from Spanish and Portuguese sources, making it impossible for Chinese farmers to pay their taxes."
+      },
+      {
+        "ref": 1,
+        "quote": "masses of Chinese peasants who were starving, unable to pay their taxes, and no longer in fear of the frequently defeated Chinese army, began to form into huge bands of rebels"
+      },
+      {
+        "ref": 1,
+        "quote": "On 25 April 1644, Beijing fell to a rebel army led by Li Zicheng"
+      },
+      {
+        "ref": 1,
+        "quote": "the Eight Banners crossed the Great Wall after the Ming border general Wu Sangui (1612–1678) opened the gates at Shanhai Pass"
+      },
+      {
+        "ref": 1,
+        "quote": "numerous rump regimes ruled by remnants of the Ming imperial family, collectively called the Southern Ming, survived until 1662"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "connected and fortified the Great Wall into its modern form"
+      },
+      {
+        "ref": 1,
+        "quote": "Construction of a new city there lasted from 1407 to 1420"
+      },
+      {
+        "ref": 1,
+        "quote": "introducing chili peppers to Sichuan cuisine"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1557 to settle Macau as their permanent trade base in China"
+      }
+    ]
+  }
+}

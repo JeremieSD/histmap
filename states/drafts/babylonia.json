@@ -1,0 +1,50 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1894–539 BCE",
+  "summary": "The land around the city of Babylon, in the south of what is now Iraq. It was twice the strongest power of the region, more than a thousand years apart, and in the long time between it was often a small kingdom under foreign kings.",
+  "facts": [
+    ["Capital", "Babylon"],
+    ["Languages", "Akkadian, Sumerian (in sacred texts), Aramaic"],
+    ["Religion", "Babylonian religion"]
+  ],
+  "parts": {
+    "began": "After the Sumerian kingdom of Ur fell in 2002 BCE, Amorites, a people from the west, moved into the south of Mesopotamia and set up small kingdoms. Babylon was one of them; its first line of kings is dated from 1894 BCE. The people spoke Akkadian, and the kings used it too.",
+    "height": "King Hammurabi made Babylon the leading power of the region. His laws, carved on a tall stone, are among the best known of the ancient world. His empire fell apart soon after his death. From 1595 to 1155 BCE a foreign dynasty, the Kassites, ruled the country. Babylon was a great power again under Nebuchadnezzar II, king from 605 to 562 BCE.",
+    "ended": "Hittites, Elamites and above all Assyrians took the city or ruled the land in different centuries. Babylonia freed itself from Assyria for the last time in the late 7th century BCE. In 539 BCE Cyrus of Persia invaded, and Babylonia became a province of his empire. Alexander the Great later took Babylon and died there.",
+    "left": "Babylon lives on as an image in the Bible: a symbol of luxury and of power without limits. The stories of the Tower of Babel and of the Hanging Gardens belong to it. Sumerian, long dead as a spoken language, was kept in its sacred texts."
+  },
+  "before": ["Sumer", "Akkadian Empire"],
+  "after": ["Neo-Babylonian Empire", "Achaemenid Empire"],
+  "map": -1749,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "based on the city of Babylon in central-southern Mesopotamia (present-day Iraq and parts of Syria)" },
+      { "ref": 1, "quote": "reverted to a small kingdom centered around the city of Babylon" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "collapse of the Sumerian \"Ur-III\" dynasty at the hands of the Elamites in 2002 BC, the Amorites, a foreign Northwest Semitic-speaking people, began to migrate into southern Mesopotamia from the northern Levant, gradually gaining control over most of southern Mesopotamia, where they formed a series of small kingdoms" },
+      { "ref": 1, "quote": "First Babylonian dynasty – Amorite dynasty, 1894–1595 BC" },
+      { "ref": 1, "quote": "retained the written Akkadian language for official use, despite its Northwest Semitic-speaking Amorite founders" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Babylonia briefly became the major power in the region after Hammurabi" },
+      { "ref": 1, "quote": "The Babylonian Empire rapidly fell apart after the death of Hammurabi" },
+      { "ref": 1, "quote": "Kassite dynasty, 1595–1155 BC" },
+      { "ref": 1, "quote": "his son Nebuchadnezzar II (605–562 BC), whose reign of 43 years made Babylon once more the ruler of much of the civilized world" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Mursili I, the Hittite king, first conquered Aleppo … but his main geopolitical target was Babylon" },
+      { "ref": 1, "quote": "Shutruk-Nahhunte pushed deep into the heart of Babylonia itself, sacking the city and slaying the king" },
+      { "ref": 1, "quote": "Babylon found itself once again under the domination and rule of its fellow Mesopotamian state for the next three centuries" },
+      { "ref": 1, "quote": "Assyrian rule, 911–619 BC" },
+      { "ref": 1, "quote": "In 539 BC Cyrus invaded Babylonia" },
+      { "ref": 1, "quote": "Babylonia was absorbed into the Achaemenid Empire in 539 BC, becoming the satrapy of Babirush" },
+      { "ref": 1, "quote": "Alexander the Great conquered Babylon in 333 BC for the Macedonians, and died there in 323 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "has long held a place in the Abrahamic religions as a symbol of excess and dissolute power" },
+      { "ref": 1, "quote": "The legendary Hanging Gardens of Babylon and the Tower of Babel are seen as symbols of luxurious and arrogant power respectively" },
+      { "ref": 1, "quote": "The state retained the Sumerian language in sacred texts for the Babylonian religion, but already by the time Babylon was founded, this was no longer a spoken language" }
+    ]
+  }
+}

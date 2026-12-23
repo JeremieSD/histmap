@@ -1,0 +1,134 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 897–207 BCE",
+  "summary": "A state on the western edge of the Chinese world that became stronger than all its rivals. In 221 BCE its king had conquered them all, united China, and called himself the First Emperor.",
+  "facts": [
+    [
+      "Capital",
+      "Quanqiu, Yong, Yueyang, Xianyang"
+    ],
+    [
+      "Languages",
+      "Old Chinese"
+    ],
+    [
+      "Religion",
+      "Chinese folk religion, worship of ancestors"
+    ],
+    [
+      "Government",
+      "Monarchy"
+    ],
+    [
+      "Founder",
+      "Feizi, by tradition"
+    ]
+  ],
+  "parts": {
+    "began": "Tradition gives the year 897 BCE, but the date is not sure. The first lords of Qin, descended from a horse breeder, lived in what is now Gansu and guarded the border against the Xirong, peoples of the west. When nomads sacked the Zhou capital in 771 BCE, the new king promised Qin the lost land there, if it could drive them out.",
+    "height": "From 356 BCE the minister Shang Yang reformed Qin, and it became one of the strongest Chinese states. In 316 BCE it conquered Shu and Ba, in modern Sichuan. In 260 BCE it beat Zhao at Changping, and its commander is said to have had 400,000 prisoners buried alive. Under King Ying Zheng it conquered the last six rivals between 230 and 221 BCE.",
+    "ended": "In 221 BCE Qin became the empire of the Qin dynasty. The First Emperor gave it one money, one script and equal weights, and he used masses of forced labourers, for example to join the walls along the northern border. Plots at the court and a great revolt followed his death. The empire fell in 207 BCE, and the so-called Eighteen Kingdoms took its place.",
+    "left": "The Qin dynasty was short, but it had a strong influence on the later history of China. Ying Zheng, known as Qin Shi Huang, was the first ruler of a united China. An army of life-size clay soldiers was buried to guard his tomb."
+  },
+  "before": [
+    "Zhou dynasty",
+    "Chinese Warring States"
+  ],
+  "after": [
+    "Eighteen Kingdoms",
+    "Han dynasty"
+  ],
+  "map": -255,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "Its location at the western edge of Chinese civilisation allowed for expansion and development that was not available to its rivals"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "It is traditionally dated to 897 BC."
+      },
+      {
+        "ref": 1,
+        "quote": "Founded by Feizi"
+      },
+      {
+        "ref": 1,
+        "quote": "having a horse-breeder as their ancestor"
+      },
+      {
+        "ref": 1,
+        "quote": "modern Li County, Gansu"
+      },
+      {
+        "ref": 1,
+        "quote": "served as a buffer state for the Shang dynasty against invasions by the Xirong"
+      },
+      {
+        "ref": 1,
+        "quote": "attacked and sacked the Zhou capital Haojing"
+      },
+      {
+        "ref": 1,
+        "quote": "He further promised to permanently grant Qin the lands west of Qishan, the former heartland of Zhou, if Qin could expel the Rong tribes that were occupying it."
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Shang Yang implemented his first set of reforms in Qin"
+      },
+      {
+        "ref": 1,
+        "quote": "After extensive reform during the 4th century BC, Qin emerged as one of the dominant powers among the Seven Warring States."
+      },
+      {
+        "ref": 1,
+        "quote": "In 316 BC, Qin completed the conquests of the southern states of Ba and Shu, in modern Sichuan."
+      },
+      {
+        "ref": 1,
+        "quote": "Following the Qin victory at the Battle of Changping, the Qin commander, Bai Qi, ordered the 400,000 prisoners of war from Zhao to be executed by burying them alive."
+      },
+      {
+        "ref": 1,
+        "quote": "In 230, Qin attacked Han, the weakest of the Seven Warring States"
+      },
+      {
+        "ref": 1,
+        "quote": "Following the fall of Qi in 221 BC, China was unified under the rule of Qin."
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "This unification established the Qin dynasty, which, despite its short duration, had a significant influence on later Chinese history."
+      },
+      {
+        "ref": 1,
+        "quote": "year_end: 207 BC"
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Dissolution"
+      },
+      {
+        "ref": 1,
+        "quote": "s2: Eighteen Kingdoms"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "had a significant influence on later Chinese history"
+      },
+      {
+        "ref": 1,
+        "quote": "Ying Zheng declared himself \"Qin Shi Huang\" (meaning \"First Emperor of Qin\"), founded the Qin dynasty, and became the first sovereign ruler of a united China."
+      }
+    ]
+  }
+}

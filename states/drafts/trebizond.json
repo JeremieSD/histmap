@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1204–1461",
+  "summary": "A small Greek empire on the Black Sea, around today's Trabzon in northeastern Turkey. It was one of three states that grew out of the Byzantine Empire in 1204. It lay at the end of the trade road from Asia, and it outlived Constantinople by eight years.",
+  "facts": [["Capital", "Trebizond (Trabzon)"], ["Languages", "Greek (official), also Laz, Armenian and Turkish"], ["Religion", "Greek Orthodoxy"], ["Founder", "Alexios I Komnenos"]],
+  "parts": {
+    "began": "In April 1204, while crusaders were camped outside Constantinople, two grandsons of a deposed Byzantine emperor marched in from Georgia. With soldiers of their relative, Queen Tamar, Alexios and David Komnenos took Trebizond, a remote port with a long habit of ruling itself. Alexios was proclaimed emperor. How much the new state depended on Georgia is disputed.",
+    "height": "When the Mongols destroyed Baghdad in 1258, the western end of the Silk Road moved north to the Black Sea, and Trebizond, their vassal, grew rich. Marco Polo came through in 1295. In the 14th century the city was known for trade and art, but most of the emperors' income probably came from land. The emperors married princesses to the Turkish rulers around them.",
+    "ended": "In the 1340s civil war and the Black Death struck, and Turks and Genoese took some of its towns. The Ottomans conquered Constantinople in 1453. In the summer of 1461 Sultan Mehmed II came to Trebizond. The city held out for a month; then the last emperor, David, surrendered and was led away with his family.",
+    "left": "The capital is the Turkish city of Trabzon. An offshoot in Crimea, the Principality of Theodoro, lasted until 1475. Of the states that followed the Byzantine Empire after 1204, Trebizond was the one whose monarchy survived the longest."
+  },
+  "before": ["Byzantine Empire"],
+  "after": ["Ottoman Empire", "Principality of Theodoro"],
+  "map": 1363,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "was one of the three Byzantine rump states of the Byzantine Empire" }, { "ref": 1, "quote": "Trebizond (now Trabzon in Turkey)" }, { "ref": 1, "quote": "The restored empire ended in 1453 with the conquest of Constantinople by the Ottomans. Trebizond lasted until 1461" }],
+    "began": [{ "ref": 1, "quote": "The empire traces its foundation to April 1204, when Alexios Komnenos and his brother David took advantage" }, { "ref": 1, "quote": "with troops provided by their relative, Tamar of Georgia" }, { "ref": 1, "quote": "Trebizond already had a long history of autonomous rule" }, { "ref": 1, "quote": "grandsons and last male descendants of the deposed emperor Andronikos I Komnenos" }, { "ref": 1, "quote": "the links between Trebizond and Georgia remained close, but their nature and extent have been disputed" }],
+    "height": [{ "ref": 1, "quote": "The destruction of Baghdad by Hulagu Khan in 1258 diverted the western terminus of the Silk Road north to the Black Sea … Trebizond accumulated tremendous wealth under the suzerainty of the Mongols" }, { "ref": 1, "quote": "Marco Polo, who returned to Europe in 1295 by way of Trebizond" }, { "ref": 1, "quote": "was renowned for its great wealth and artistic accomplishment" }, { "ref": 1, "quote": "marrying the princesses of the Grand Komnenos to neighboring Turkish dynasts" }, { "ref": 1, "quote": "as much as three quarters of the income of the Emperor came from land" }],
+    "ended": [{ "ref": 1, "quote": "date_event5: 1340–1349" }, { "ref": 1, "quote": "conquering Oinaion and besieging Trebizond, while the Genoese seized Kerasus. In addition, the Black Death spread from Caffa to ravage Trebizond" }, { "ref": 1, "quote": "when the Ottoman sultan Mehmed II conquered it after a month-long siege and took its ruler and his family into captivity" }, { "ref": 1, "quote": "The city held out for a month before David surrendered on 15 August 1461" }],
+    "left": [{ "ref": 1, "quote": "an offshoot of Trebizond, lasted another 14 years, falling to the Ottomans in 1475" }, { "ref": 1, "quote": "The Trapezuntine monarchy survived the longest among the Byzantine successor states" }]
+  }
+}

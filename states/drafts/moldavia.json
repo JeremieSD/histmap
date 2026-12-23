@@ -1,0 +1,119 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1346–1859",
+  "summary": "A principality between the eastern Carpathian mountains and the Dniester River, long under the Ottoman sultan and squeezed between stronger neighbours. One part of it helped to form modern Romania in 1859. Another part is now the Republic of Moldova.",
+  "facts": [
+    [
+      "Capital",
+      "Baia or Siret, from 1388 Suceava, from 1564 Iași"
+    ],
+    [
+      "Languages",
+      "Romanian; Church Slavonic, Latin and Greek in writing"
+    ],
+    [
+      "Religion",
+      "Eastern Orthodox"
+    ],
+    [
+      "Government",
+      "Princes; Ottoman supremacy from 1498, for a time Polish"
+    ],
+    [
+      "Founder",
+      "Dragoș"
+    ]
+  ],
+  "parts": {
+    "began": "In the middle of the 14th century the king of Hungary sent a nobleman, Dragoș, to the Siret River to hold a line against the Mongols of the Golden Horde. The date is given as 1346 or 1353. The princes soon turned away from Hungary, and in 1387 one of them became a vassal of the king of Poland instead.",
+    "height": "It was strongest under Stephen the Great, who became prince in 1457. He held off Hungary and Poland and beat an Ottoman army at Vaslui in 1475. Yet he lost his two main southern fortresses to the Ottomans in 1484, and in 1498 he had to accept the sultan as overlord. Moldavian cattle went to market in Central Europe.",
+    "ended": "Its neighbours took it apart. The northwest, called Bukovina, went to the Habsburgs in 1775, and the eastern half, renamed Bessarabia, to Russia in 1812. In 1857 an assembly in what remained asked for union with Wallachia. The two joined in 1859 under one prince, and in 1862 the principality of Moldavia formally ceased to exist.",
+    "left": "The western half is now in Romania, which became an independent kingdom in 1881. The eastern side is the Republic of Moldova, whose name is the Romanian name of the old principality. Parts in the north and southeast belong to Ukraine."
+  },
+  "before": [
+    "Golden Horde",
+    "Kingdom of Hungary"
+  ],
+  "after": [
+    "Romania",
+    "Russian Empire",
+    "Habsburg Monarchy"
+  ],
+  "map": 1468,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "corresponding to the territory between the Eastern Carpathians and the Dniester River"
+      },
+      {
+        "ref": 1,
+        "quote": "existed from the 14th century to 1859, when it united with Wallachia (Țara Românească) as the basis of the modern Romanian state"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "In 1353, Dragoș, mentioned as a Vlach Knyaz in Maramureș, was sent by Louis I to establish a line of defense against the Golden Horde forces of Mongols on the Siret River"
+      },
+      {
+        "ref": 1,
+        "quote": "year_leader1: 1346–1353 (first)"
+      },
+      {
+        "ref": 1,
+        "quote": "becoming a vassal of Władysław II on September 26, 1387"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "Under Stephen the Great, who took the throne and subsequently came to an agreement with Casimir IV of Poland in 1457, the state reached its most glorious period"
+      },
+      {
+        "ref": 1,
+        "quote": "dealt with Ottoman reprisals in a major victory (the 1475 Battle of Vaslui)"
+      },
+      {
+        "ref": 1,
+        "quote": "the two main fortresses in the Budjak, to the Ottomans in 1484, and in 1498 he had to accept Ottoman suzerainty"
+      },
+      {
+        "ref": 1,
+        "quote": "a major blow to the cattle trade, as the region stood on the trade route to Central Europe"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In 1775, Moldavia ceded to the Habsburg Empire its northwestern part, which became known as Bukovina"
+      },
+      {
+        "ref": 1,
+        "quote": "the cession of the eastern half of Moldavia (renamed as Bessarabia) to the Russian Empire in 1812"
+      },
+      {
+        "ref": 1,
+        "quote": "the Powers allowed the two states to convene ad hoc divans, which were to decide a new constitutional framework; the result showed overwhelming support for the union"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1862 … thus officially ending the existence of the Principality of Moldavia"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The western half of Moldavia is now part of Romania, the eastern side belongs to the Republic of Moldova, and the northern and southeastern parts are territories of Ukraine"
+      },
+      {
+        "ref": 1,
+        "quote": "the creation of an independent Kingdom of Romania in 1881"
+      },
+      {
+        "ref": 1,
+        "quote": "native_name: Moldova"
+      }
+    ]
+  }
+}

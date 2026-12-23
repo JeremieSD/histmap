@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1949–1990",
+  "summary": "The communist state in the eastern part of divided Germany, officially the German Democratic Republic and in practice a satellite of the Soviet Union. It built the Berlin Wall to stop its own people from leaving. When the Wall fell in 1989, the state lasted less than another year.",
+  "facts": [["Capital", "East Berlin"], ["Languages", "German, Sorbian"], ["Government", "Communist state under one ruling party, the SED"]],
+  "parts": {
+    "began": "After the defeat of Nazi Germany the Allies divided the country into zones. In the Soviet zone the communists and the social democrats were forced into one party, the SED, in 1946. When the zones of the western Allies became an independent West Germany, a second German state was founded in the east in October 1949, with East Berlin as its capital.",
+    "height": "The state owned and planned the economy, which became the most successful of the Eastern Bloc. A secret police of tens of thousands protected its power. But many people left for the West, often the young and well educated. A rising in 1953 was put down with Soviet troops. In 1961 came the Berlin Wall; guards and mines killed many who tried to flee.",
+    "ended": "In 1989 peaceful protests, which started in Leipzig, helped to bring down the communist government and the Berlin Wall. A free election followed in 1990. The two German states and the four former Allies agreed on the status and borders of a united Germany, and on 3 October 1990 the five eastern states joined the Federal Republic.",
+    "left": "In 30 years Germany spent more than 2 trillion dollars to repair the roads, railways and buildings of the east. Differences remain: fewer people there are religious, and parties of the far right and the left win more votes. Some look back with nostalgia, but in 2014 the vast majority preferred one Germany."
+  },
+  "before": ["Soviet occupation zone in Germany", "Nazi Germany"],
+  "after": ["Germany"],
+  "map": 1990,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "often described as a Soviet satellite state; historians describe it as an authoritarian regime" }],
+    "began": [{ "ref": 1, "quote": "agreed to divide defeated Nazi Germany into occupation zones" }, { "ref": 1, "quote": "was established in 1946 through a forced merger of the East German branches of the Communist Party of Germany and the Social Democratic Party of Germany" }, { "ref": 1, "quote": "As West Germany was reorganized and gained independence from its occupiers (1945–1949), the GDR was established in eastern Germany in October 1949." }],
+    "height": [{ "ref": 1, "quote": "The economy of the country was centrally planned and state-owned. Although the GDR had to pay substantial war reparations to the Soviet Union, its economy became the most successful in the Eastern Bloc." }, { "ref": 1, "quote": "as many emigrants were well-educated young people, this trend economically weakened the state" }, { "ref": 1, "quote": "on 18 June 1953 the government of the GDR enlisted the Soviet Occupation Forces to aid the police in ending the riot" }, { "ref": 1, "quote": "built the Berlin Wall in 1961. Many people attempting to flee were killed by border guards or booby traps such as landmines." }],
+    "ended": [{ "ref": 1, "quote": "peaceful protests starting in the city of Leipzig—led to the fall of the Berlin Wall and the establishment of a government committed to liberalization. The following year, a free and fair election was held" }, { "ref": 1, "quote": "international negotiations between the four former Allied countries and the two German states commenced" }, { "ref": 1, "quote": "On 3 October 1990, the five states officially joined the Federal Republic of Germany" }],
+    "left": [{ "ref": 1, "quote": "Over the next 30 years, unified German public spending invested more than $2 trillion into former East Germany" }, { "ref": 1, "quote": "more Germans are non-believers in the former East Germany than in the former West Germany" }, { "ref": 1, "quote": "The region also sees disproportionate support for the Alternative for Germany (AfD), a far-right party" }, { "ref": 1, "quote": "The left-wing populist Die Linke party (which has roots in the SED) continues to have a stronghold" }, { "ref": 1, "quote": "As of 2014, the vast majority of residents in the former GDR prefer to live in a unified Germany." }]
+  }
+}

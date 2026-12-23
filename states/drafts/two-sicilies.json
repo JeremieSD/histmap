@@ -1,0 +1,134 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1816–1861",
+  "summary": "The largest state in Italy before the country was united. It joined the island of Sicily and the south of the mainland under one Bourbon king and ended when Giuseppe Garibaldi overthrew that king in 1860.",
+  "facts": [
+    [
+      "Capital",
+      "Palermo, Naples from 1817"
+    ],
+    [
+      "Languages",
+      "Italian (official), Neapolitan, Sicilian"
+    ],
+    [
+      "Religion",
+      "Catholic"
+    ],
+    [
+      "Government",
+      "Absolute monarchy; with a constitution in 1848–1849"
+    ]
+  ],
+  "parts": {
+    "began": "Since the Middle Ages there had been two kingdoms with the name Sicily: the island, and the mainland around Naples. In the 18th century one Bourbon king ruled both. War with France cost King Ferdinand the mainland for a time, but in 1815 he got it back. In 1816 he cancelled the constitution of Sicily and merged the two countries into one state.",
+    "height": "Around 1850 about 9 million people lived here, more than a third of all people in Italy. Naples was the largest city in Italy and the third largest in Europe. The kings would not share their power and crushed the revolutions of 1820 and 1848. The British politician Gladstone, who visited Naples in 1850, called their rule “the negation of God”.",
+    "ended": "King Francis II found himself without allies. In 1860 Garibaldi landed in Sicily with an expedition called “the Thousand”, and many people joined him. He crossed to the mainland and won the battle of the Volturno. After a vote, the kingdom was joined to the Kingdom of Sardinia, which became the Kingdom of Italy in 1861.",
+    "left": "Its land is now the south of Italy, the Mezzogiorno, with the island of Sicily. Its end completed the first phase of the union of Italy, and the new Kingdom of Italy was proclaimed in March 1861."
+  },
+  "before": [
+    "Kingdom of Naples",
+    "Kingdom of Sicily"
+  ],
+  "after": [
+    "Kingdom of Sardinia",
+    "Italy"
+  ],
+  "map": 1849,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The kingdom was the largest sovereign state by population and land area in Italy before the Italian unification"
+      },
+      {
+        "ref": 1,
+        "quote": "The king of the Two Sicilies was overthrown by Giuseppe Garibaldi in 1860"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "event_start: Bourbon Restoration … year_start: 1815"
+      },
+      {
+        "ref": 1,
+        "quote": "so that there were now two kingdoms called Sicily"
+      },
+      {
+        "ref": 1,
+        "quote": "Infante Charles of the House of Bourbon ruled both Sicilies from the mid 18th century"
+      },
+      {
+        "ref": 1,
+        "quote": "The Treaty of Casalanza restored Ferdinand IV of Bourbon to the throne of Naples"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1816 he annulled the constitution and Sicily became fully reintegrated into the new state"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "It held approximately 36% of Italy's population around 1850"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_pop2: 9,034,719"
+      },
+      {
+        "ref": 1,
+        "quote": "its capital Naples was the biggest city in Italy"
+      },
+      {
+        "ref": 1,
+        "quote": "Naples was the largest city in the kingdom and the third largest city in Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1820 a revolution planned by Carbonari … On 23 February 1821, in front of 50,000 Austrian troops paraded outside his capital, King Ferdinand cancelled the constitution"
+      },
+      {
+        "ref": 1,
+        "quote": "over the course of 1848–1849, had been able to suppress the revolution"
+      },
+      {
+        "ref": 1,
+        "quote": "After visiting Naples in 1850, Gladstone … it is the negation of God erected to a system of government"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "left the kingdom diplomatically isolated and set the stage for Garibaldi's invasion in 1860"
+      },
+      {
+        "ref": 1,
+        "quote": "did Giuseppe Garibaldi, at the head of the Expedition of the Thousand, launch his invasion of Sicily, with the connivance of Cavour (once in Sicily, many rallied to his colours); after a successful campaign in Sicily, he crossed over to the mainland and won the battle of the Volturno"
+      },
+      {
+        "ref": 1,
+        "quote": "the people voted in a plebiscite to join the Kingdom of Sardinia"
+      },
+      {
+        "ref": 1,
+        "quote": "the Two Sicilies were annexed into the Kingdom of Sardinia, which became the Kingdom of Italy in 1861"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "comprising Sicily and most of the area of today's Mezzogiorno (southern Italy)"
+      },
+      {
+        "ref": 1,
+        "quote": "The annexation of the Kingdom of the Two Sicilies completed the first phase of Italian unification"
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Proclamation of the Kingdom of Italy … date_end: 17 March … year_end: 1861"
+      }
+    ]
+  }
+}

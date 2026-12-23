@@ -1,0 +1,148 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1861–1865",
+  "summary": "Eleven southern states that left the United States, above all to keep slavery. This led to a civil war of four years, which they lost. No foreign government ever recognised their state.",
+  "facts": [
+    [
+      "Capital",
+      "Montgomery, Alabama; from May 1861 Richmond, Virginia"
+    ],
+    [
+      "Main cities",
+      "New Orleans, the largest"
+    ],
+    [
+      "Languages",
+      "English"
+    ],
+    [
+      "Government",
+      "Confederation of states, from 1862 a federal republic"
+    ]
+  ],
+  "parts": {
+    "began": "In November 1860 Abraham Lincoln was elected president. He did not want slavery to spread to the western territories. Seven states whose cotton economy depended on enslaved workers left the United States (the \"Union\") and founded the Confederacy in February 1861. In April it attacked Fort Sumter in South Carolina, and the war began. Virginia, Arkansas, Tennessee and North Carolina then joined.",
+    "height": "The South had about 9.1 million people in 1860, and 3.5 million of them were enslaved. The Confederacy won victories in 1861 and carried the war into the North in 1862. But it needed war supplies from outside, while the Union navy blockaded its ports. In April 1862 it made military service compulsory, before the North did.",
+    "ended": "The Confederacy lost land in one campaign after another. In early 1865 Union troops laid waste to the Carolinas. General Robert E. Lee surrendered on 9 April, the government broke up, and by May most of the other forces had stopped fighting. In 1869 the Supreme Court ruled that no state may leave the Union by its own decision.",
+    "left": "The states came back to Congress after they had accepted the end of slavery. Later, groups in the South spread the \"Lost Cause\", a myth that the Confederacy had fought for something just, and put up monuments. From 1948 its battle flag became a sign of those who defended racial segregation."
+  },
+  "before": [
+    "United States"
+  ],
+  "after": [
+    "United States"
+  ],
+  "map": 1861,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "the preservation of the institution of slavery was the principal aim of the 11 Southern states"
+      },
+      {
+        "ref": 1,
+        "quote": "After four years of heavy fighting"
+      },
+      {
+        "ref": 1,
+        "quote": "unrecognized as a sovereign nation by either foreign governments or the United States"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Abraham Lincoln won the 1860 presidential election"
+      },
+      {
+        "ref": 1,
+        "quote": "Lincoln's insistence that slavery not be permitted to expand into the Western territories"
+      },
+      {
+        "ref": 1,
+        "quote": "whose cotton‑based economies depended on enslaved labor"
+      },
+      {
+        "ref": 1,
+        "quote": "The Confederacy was formed on February 8, 1861, by seven states"
+      },
+      {
+        "ref": 1,
+        "quote": "The Civil War began in April 1861, when South Carolina's militia attacked Fort Sumter. Four slave states of the Upper South—Virginia, Arkansas, Tennessee, and North Carolina—then seceded and joined the Confederacy"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year1: 1860 … stat_pop1: 9,103,332 … stat_year2: Slaves … stat_pop2: 3,521,110"
+      },
+      {
+        "ref": 1,
+        "quote": "The victories of 1861 were followed by a series of defeats"
+      },
+      {
+        "ref": 1,
+        "quote": "two major Confederate incursions into Union territory had been launched in August and September 1862"
+      },
+      {
+        "ref": 1,
+        "quote": "The Confederacy relied on external sources for war materiels"
+      },
+      {
+        "ref": 1,
+        "quote": "The Union Navy began a blockade of the major southern ports"
+      },
+      {
+        "ref": 1,
+        "quote": "The Confederacy passed the first American law of national conscription on April 16, 1862"
+      },
+      {
+        "ref": 1,
+        "quote": "(A year later, on March 3, 1863, the United States Congress passed the Enrollment Act.)"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "As the Confederate government lost control of territory in campaign after campaign"
+      },
+      {
+        "ref": 1,
+        "quote": "The first three months of 1865 saw the federal Carolinas campaign, devastating a wide swath of the remaining Confederate heartland"
+      },
+      {
+        "ref": 1,
+        "quote": "Lee surrendered at Appomattox Court House, Virginia, on April 9, 1865"
+      },
+      {
+        "ref": 1,
+        "quote": "most Confederate land and naval forces either surrendered or otherwise ceased hostilities by May 1865"
+      },
+      {
+        "ref": 1,
+        "quote": "In Texas v. White (1869)"
+      },
+      {
+        "ref": 1,
+        "quote": "The Court held that the Constitution did not permit a state to unilaterally secede"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "the Confederate states were readmitted to Congress after each ratified the Thirteenth Amendment to the U.S. Constitution, which outlawed slavery"
+      },
+      {
+        "ref": 1,
+        "quote": "Lost Cause mythology, an idealized view of the Confederacy valiantly fighting for a just cause"
+      },
+      {
+        "ref": 1,
+        "quote": "building Confederate monuments"
+      },
+      {
+        "ref": 1,
+        "quote": "started primarily during the 1948 presidential election, when it was used by the pro-segregationist and white supremacist Dixiecrat Party"
+      }
+    ]
+  }
+}

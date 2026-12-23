@@ -1,0 +1,52 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 860–590 BCE",
+  "summary": "A kingdom of fortresses in the highlands around Lake Van, where Turkey, Armenia and Iran meet today. For a time it was one of the strongest states of the Near East, and a rival of Assyria. It was known for its metalwork and its horses.",
+  "facts": [
+    ["Capital", "Sugunia, Arzashkun, Tushpa (today Van)"],
+    ["Languages", "Urartian, Akkadian, Proto-Armenian"],
+    ["Religion", "Urartian gods, above all Ḫaldi"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "For centuries many small states and tribes lived in these highlands, and Assyrian armies raided them again and again. By about 860 BCE they had become one kingdom under King Arame. Assyria took his capitals, but Sarduri I beat off the next attacks and moved the seat of power to Tushpa, on the shore of Lake Van.",
+    "height": "Urartu was strongest under Argishti I, in the first half of the 8th century BCE. Its lands reached from the upper Euphrates to Lake Urmia and north beyond Lake Sevan. He founded the fortress of Erebuni in 782 BCE and settled 6,600 prisoners of war there. Assyrians admired the riding horses that the kingdom bred.",
+    "ended": "In 714 BCE Sargon II of Assyria crushed its army, while Cimmerian riders raided the land. Urartu recovered, but later attacks by Cimmerians and Scythians wore it down. The Medes probably took the capital in 590 BCE. Some historians think that a weak kingdom lasted until Cyrus of Persia, in the middle of the 6th century.",
+    "left": "A Persian province called Armenia took its place, and a Persian inscription of about 522 BCE uses the names Armenia and Urartu for the same land. Its memory lived on in Armenian legends. Today it has an important place in the way Armenian nationalists see their past."
+  },
+  "before": ["Nairi"],
+  "after": ["Median Kingdom", "Achaemenid Empire", "Kingdom of Armenia"],
+  "map": -749,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "centered on the Armenian highlands between Lake Van, Lake Urmia, and Lake Sevan" },
+      { "ref": 1, "quote": "extended over the modern frontiers of Turkey, Iran, Iraq, and Armenia" },
+      { "ref": 1, "quote": "it is noted for its large fortresses and sophisticated metalwork" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "a loose confederation of smaller kingdoms and tribal states in the Armenian Highlands in the thirteenth to eleventh centuries BC" },
+      { "ref": 1, "quote": "The Nairi states were repeatedly subjected to further attacks and invasions by the Middle and Neo-Assyrian Empires" },
+      { "ref": 1, "quote": "The Nairi states and tribes became a unified kingdom under King Arame of Urartu (c. 860–843 BC), whose capitals, first at Sugunia and then at Arzashkun, were captured by the Assyrians" },
+      { "ref": 1, "quote": "successfully resisted Assyrian attacks from the south led by Shalmaneser III, consolidated the military power of the state, and moved the capital to Tushpa (modern Van, Turkey, on the shore of Lake Van)" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Urartu reached the highest point of its military might under Menua's son Argishti I (c. 785–760 BC)" },
+      { "ref": 1, "quote": "stretched north beyond the Aras and Lake Sevan … west to the sources of the Euphrates; east to present-day Tabriz, Lake Urmia, and beyond" },
+      { "ref": 1, "quote": "most notably Erebuni Fortress in 782 BC. 6600 prisoners of war from Hatti and Supani were settled in the new city" },
+      { "ref": 1, "quote": "There the Assyrians found horsemen and horses, tamed as colts for riding, that were unequalled in the south" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "In 714 BC, the Urartian kingdom suffered heavily from Cimmerian raids and the campaigns of Sargon II" },
+      { "ref": 1, "quote": "was crushingly defeated by Sargon II at Mount Waush" },
+      { "ref": 1, "quote": "helped Urartu enter a long period of development and prosperity" },
+      { "ref": 1, "quote": "Urartu grew weaker under constant attacks from Cimmerian and Scythian invaders" },
+      { "ref": 1, "quote": "The Medes then took over the Urartian capital of Van in 590 BC, effectively ending the sovereignty of Urartu. However, some historians believe that Urartu survived until the middle of the 6th century BC and was eventually destroyed by Cyrus the Great" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "by the late 6th century, the Satrapy of Armenia had replaced it" },
+      { "ref": 1, "quote": "The Behistun Inscription (c. 522 BC) refers to Armenia and Armenians as synonyms of Urartu and Urartians" },
+      { "ref": 1, "quote": "Parts of its history passed down as popular stories and were preserved in Armenia" },
+      { "ref": 1, "quote": "has played a significant role in Armenian nationalism" }
+    ]
+  }
+}

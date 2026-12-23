@@ -1,0 +1,131 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1521–1821",
+  "summary": "Spain's great colony in North America, ruled from Mexico City for three hundred years. It held Mexico, Central America, the south-west of today's United States and, across the Pacific, the Philippines. Its silver changed the economy of the world.",
+  "facts": [
+    [
+      "Capital",
+      "Mexico City"
+    ],
+    [
+      "Languages",
+      "Spanish, Nahuatl and many others"
+    ],
+    [
+      "Religion",
+      "Catholicism"
+    ],
+    [
+      "Government",
+      "A viceroy, the deputy of the king of Spain"
+    ]
+  ],
+  "parts": {
+    "began": "In 1521 Hernán Cortés conquered the Aztec Empire. He named the land New Spain and built Mexico City where the Aztec capital had stood. His men received the tribute and labour of native people as their reward. In 1535 the king sent a viceroy who was loyal to him and not to Cortés, and the crown took control itself.",
+    "height": "From the 1540s silver from mines in the north, such as Zacatecas, made the Spanish crown rich, and ships carried goods between Acapulco and the Philippines. New diseases killed most of the native people: in Mexico their number fell in the 16th century from an estimated 8 to 20 million to less than two million. By 1810 the whole colony had about 8 million people.",
+    "ended": "In 1808 Napoleon invaded Spain, and the king lost his throne. In New Spain American-born Spaniards wanted power for themselves. A war of independence began in 1810 and ended in 1821 with a Mexican Empire. Its emperor, Agustín de Iturbide, had been an officer on the Spanish side.",
+    "left": "Mexico is the main successor, and many of its states have the borders of late colonial districts. Large parts of the north went to the United States in the middle of the 19th century. Albuquerque, founded in 1706, and all but one of the twenty-one missions in California go back to Spanish rule."
+  },
+  "before": [
+    "Aztec Empire",
+    "Tarascan (Purépecha) Empire",
+    "Maya city-states"
+  ],
+  "after": [
+    "Mexico",
+    "Federal Republic of Central America"
+  ],
+  "map": 1799,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "mainly what became Mexico and the Southwestern United States"
+      },
+      {
+        "ref": 1,
+        "quote": "several Pacific archipelagos, including the Philippines and Guam"
+      },
+      {
+        "ref": 1,
+        "quote": "which marked a transformation in the global economy"
+      },
+      {
+        "ref": 1,
+        "quote": "spans three hundred years"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "After the 1521 Spanish conquest of the Aztec Empire, conqueror Hernán Cortés named the territory New Spain, and established the new capital, Mexico City, on the site of Tenochtitlan"
+      },
+      {
+        "ref": 1,
+        "quote": "awarded their men grants of native tribute and labor, known as encomiendas"
+      },
+      {
+        "ref": 1,
+        "quote": "The crown established New Spain as a viceroyalty in 1535, appointing as viceroy Antonio de Mendoza, an aristocrat loyal to the monarch rather than the conqueror Cortés"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "In the 1540s, the discovery of silver in Zacatecas attracted Spanish mining entrepreneurs"
+      },
+      {
+        "ref": 1,
+        "quote": "the enrichment of the Spanish crown"
+      },
+      {
+        "ref": 1,
+        "quote": "New Spain's port of Acapulco became the New World terminus of the transpacific trade with the Philippines"
+      },
+      {
+        "ref": 1,
+        "quote": "During the 16th century, the native population of Mexico fell from an estimated pre-Columbian population of 8 to 20 million to less than two million"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_year2: 1810 … stat_pop2: 8 million"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the 1808 Napoleonic invasion of Spain and the forced abdication of the Spanish monarch"
+      },
+      {
+        "ref": 1,
+        "quote": "Conspiracies of American-born Spaniards sought to take power, leading to the Mexican War of Independence, 1810–1821"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1821, the viceroyalty was dissolved and the Mexican Empire was established. Former royalist military officer turned insurgent-for-independence Agustín de Iturbide would be crowned as emperor"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "In 1821, New Spain officially became the independent nation of Mexico"
+      },
+      {
+        "ref": 1,
+        "quote": "Many of the intendancy boundaries became Mexican state boundaries after Mexican independence"
+      },
+      {
+        "ref": 1,
+        "quote": "Areas of northern Mexico were incorporated into the United States in the mid-nineteenth century"
+      },
+      {
+        "ref": 1,
+        "quote": "was founded in 1706"
+      },
+      {
+        "ref": 1,
+        "quote": "between 1769 and 1833 twenty-one missions were established"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1124–1218",
+  "summary": "An empire that refugees built in Central Asia. When the Liao dynasty of the Khitans fell in northern China, some of them fled west and ruled a mostly Turkic and Iranian population there, with Chinese forms of government.",
+  "facts": [
+    [
+      "Capital",
+      "Balasagun"
+    ],
+    [
+      "Languages",
+      "Khitan, Middle Chinese, Persian, Old Uyghur"
+    ],
+    [
+      "Religion",
+      "Buddhism, Church of the East"
+    ],
+    [
+      "Government",
+      "Monarchy; two of its rulers were women, as regents"
+    ],
+    [
+      "Founder",
+      "Yelü Dashi"
+    ]
+  ],
+  "parts": {
+    "began": "The Khitans had ruled much of northeast Asia as the Liao dynasty until the Jurchens conquered them between 1114 and 1125. Yelü Dashi fled northwest with a group of followers in 1124, and from 1130 he moved farther west in search of new land. In 1134 he took Balasagun, a city of the Kara-Khanids in modern Kyrgyzstan, and made it his capital.",
+    "height": "In 1141 Yelü Dashi defeated the Seljuk sultan on the steppe near Samarkand. By 1143 his realm covered roughly modern Xinjiang, Kyrgyzstan, Uzbekistan, Tajikistan and southern Kazakhstan. Only the land around Balasagun was ruled directly. The other kingdoms kept their own rulers as vassals, and Khwarazm paid 30,000 dinars each year. The dream of winning back northern China came to nothing.",
+    "ended": "In 1208 Kuchlug, a Naiman prince who had fled from the Mongols, was welcomed at the court and married the emperor's daughter. In 1211 he rebelled and captured the emperor on a hunt. Genghis Khan sent a general after him. Kuchlug was caught and beheaded in 1218, and by 1220 the Mongols held all the land.",
+    "left": "Some Khitans founded a dynasty in Kirman, in southern Iran. Others were scattered over Eurasia with the Mongol army and slowly lost their identity. Names of clans and places still recall them from Afghanistan to Moldova, and a Khitay tribe lives in northern Kyrgyzstan."
+  },
+  "before": [
+    "Kara-Khanid Khanate",
+    "Kingdom of Qocho",
+    "Liao dynasty"
+  ],
+  "after": [
+    "Mongol Empire",
+    "Khwarazmian Empire"
+  ],
+  "map": 1147,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "synthesizing Khitan and Liao traditions with Chinese administrative forms while governing a predominantly Turkic and Iranian population"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Khitans had ruled the Liao dynasty (907–1125), covering much of Northeast Asia, until they were defeated by the Jurchens."
+      },
+      {
+        "ref": 1,
+        "quote": "From 1114 to 1125, the Jurchen-led Jin dynasty conquered the Liao."
+      },
+      {
+        "ref": 1,
+        "quote": "In 1124, Yelü Dashi fled northwest"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1130, Dashi led his host further west in search of new territory"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1134 he conquered the Karakhanid city of Balasaghun (in modern Kyrgyzstan)"
+      },
+      {
+        "ref": 1,
+        "quote": "Yelü Dashi captures Balasagun and establishes capital"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "The Battle of Qatwan took place on the Qatwan steppe, north of Samarkand, on 9 September 1141."
+      },
+      {
+        "ref": 1,
+        "quote": "met in battle with Seljuk forces"
+      },
+      {
+        "ref": 1,
+        "quote": "The Qara Khitai in 1143 constituted a realm encompassing a territory roughly equivalent to modern Xinjiang, Kyrgyzstan, Uzbekistan, Tajikistan, and south Kazakhstan. Under the empire's direct rule was the region around their capital, Balasagun. Around it were the subject kingdoms"
+      },
+      {
+        "ref": 1,
+        "quote": "forced Atsiz to agree to pay 30,000 dinars annual tribute"
+      },
+      {
+        "ref": 1,
+        "quote": "Yelü Dashi had originally hoped to recapture northern China … gave up the idea after a disastrous attack on the Jin dynasty in 1134"
+      },
+      {
+        "ref": 1,
+        "quote": "Empress Gantian (regent)"
+      },
+      {
+        "ref": 1,
+        "quote": "Empress Dowager Chengtian (regent)"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In 1208, a Naiman prince, Kuchlug, fled his homeland after being defeated by Mongols. Kuchlug was welcomed by the Qara Khitai, and was allowed to marry Zhilugu's daughter. However, in 1211, Kuchlug revolted, and later captured Yelü Zhilugu while the latter was hunting."
+      },
+      {
+        "ref": 1,
+        "quote": "Genghis Khan dispatched his general Jebe to pursue Kuchlug; Kuchlug fled, but in 1218, he was finally captured and decapitated. The Mongols fully conquered the former territories of the Qara-Khitai in 1220."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "in a dynasty founded by Buraq Hajib, survived in Kirman as a vassal of the Mongols"
+      },
+      {
+        "ref": 1,
+        "quote": "established the Qutlugh-Khanid dynasty in southern Iran"
+      },
+      {
+        "ref": 1,
+        "quote": "The Qara-Khitans were dispersed widely all over Eurasia as part of the Mongol army. In the 14th century, they began to lose their ethnic identity, traces of their presence however may be found as clan names or toponyms from Afghanistan to Moldova. Today a Khitay tribe still lives in northern Kyrgyzstan."
+      }
+    ]
+  }
+}

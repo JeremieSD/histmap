@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 2040–1700 BCE",
+  "summary": "Egypt after its first long break-up: kings from Thebes joined north and south again, and their successors pushed the border far up the Nile into Nubia. Forts there marked where Egypt ended.",
+  "facts": [
+    ["Capital", "Thebes, Itjtawy"],
+    ["Languages", "Ancient Egyptian"],
+    ["Religion", "Ancient Egyptian religion"],
+    ["Government", "Absolute monarchy under a god-king"],
+    ["Founder", "Mentuhotep II"]
+  ],
+  "parts": {
+    "began": "After the Old Kingdom fell apart, two rival families of kings held the country: one ruled the north from Herakleopolis, the other the south from Thebes. Mentuhotep II of Thebes became king in 2055 BCE. He used a revolt to attack the north, met little resistance, and slowly brought all of Egypt under his power.",
+    "height": "Senusret III, a king who often led his army himself, built massive forts in Nubia, with the border at Semna. Nubian herders could come to a fort to trade, but not pass it with their animals. Egypt was richest under Amenemhat III. A project of several generations was to turn the Faiyum oasis into farmland, and valuable wood came from Byblos.",
+    "ended": "After the ruling queen, Sobekneferu, died without an heir, many kings followed one another quickly, most of them not related. Later, Xois and Avaris in the north began to govern themselves. After about 1700 BCE no king left his name outside the south. Egypt was divided again, and foreign kings, the Hyksos, came to rule the north.",
+    "left": "Osiris became the most important god of ordinary people in this time. The custom of a king who rules together with his son was used again in the New Kingdom. Greek historians told of a conqueror Sesostris, a mixture of Senusret and later warrior kings."
+  },
+  "before": ["Early and Old Kingdom Egypt"],
+  "after": ["Hyksos", "New Kingdom of Egypt"],
+  "map": -1749,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "stretching from the reunification of Egypt under the reign of Mentuhotep II" },
+      { "ref": 1, "quote": "to establish the formal boundary between Egyptian conquests and unconquered Nubia at Semna" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "two rival dynasties, known in Egyptology as the Tenth and Eleventh, fought for control of the entire country" },
+      { "ref": 1, "quote": "To the north, Lower Egypt was ruled by the rival Tenth Dynasty from Herakleopolis" },
+      { "ref": 1, "quote": "Mentuhotep II, who ascended the Theban throne in 2055 BC" },
+      { "ref": 1, "quote": "he took advantage of a revolt in the Thinite Nome to launch an attack on Herakleopolis, which met little resistance" },
+      { "ref": 1, "quote": "Mentuhotep began consolidating his power over all of Egypt, a process that he finished by his 39th regnal year" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Senusret III was a warrior-king, often taking to the field himself" },
+      { "ref": 1, "quote": "Senusret built a series of massive forts" },
+      { "ref": 1, "quote": "Medjay were not allowed north of the border by ship, nor could they enter by land with their flocks, but they were permitted to travel to local forts to trade" },
+      { "ref": 1, "quote": "The reign of Amenemhat III was the height of the Middle Kingdom's economic prosperity" },
+      { "ref": 1, "quote": "This multi-generational project aimed to convert the Faiyum oasis into a productive swath of farmland" },
+      { "ref": 1, "quote": "the contact was particularly strong with Byblos, known for its valuable wood" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "as she apparently had no heirs, when she died the Twelfth Dynasty came to a sudden end" },
+      { "ref": 1, "quote": "Egypt was ruled by a series of ephemeral kings" },
+      { "ref": 1, "quote": "most kings of the Thirteenth Dynasty were not related" },
+      { "ref": 1, "quote": "At some point during the 13th Dynasty, Xois, and Avaris began governing themselves" },
+      { "ref": 1, "quote": "until Merneferre Ay around 1700 BC, last king of this dynasty to be attested in both Upper and Lower Egypt" },
+      { "ref": 1, "quote": "After Merneferre Ai, however, no king left his name on any object found outside the south" },
+      { "ref": 1, "quote": "another period of division that involved foreign rule of Lower Egypt by the Hyksos of West Asia" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "During the Middle Kingdom period, Osiris became the most important deity in popular religion" },
+      { "ref": 1, "quote": "established his son Senusret I as his coregent, beginning a practice which would be used repeatedly throughout the rest of the Middle Kingdom and again during the New Kingdom" },
+      { "ref": 1, "quote": "His name was Hellenized by later Greek historians as Sesostris, a name which was then given to a conflation of Senusret and several New Kingdom warrior pharaohs" }
+    ]
+  }
+}

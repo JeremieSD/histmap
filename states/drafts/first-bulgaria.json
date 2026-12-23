@@ -1,0 +1,142 @@
+{
+  "asOf": "2026-12-23",
+  "when": "681–1018",
+  "summary": "An empire of Bulgars and Slavs in the Balkans that competed with the Byzantine Empire for more than three centuries. It became Christian in 864, and its books in Old Church Slavonic spread through much of Eastern Europe.",
+  "facts": [
+    [
+      "Capital",
+      "Pliska, Preslav, Skopje, Ohrid, Bitola"
+    ],
+    [
+      "Languages",
+      "Bulgar, Slavic, Greek; Old Church Slavonic official from 893"
+    ],
+    [
+      "Religion",
+      "Tengrism and Slavic paganism; Orthodox Christianity from 864"
+    ],
+    [
+      "Government",
+      "Absolute monarchy"
+    ],
+    [
+      "Founder",
+      "Asparuh"
+    ]
+  ],
+  "parts": {
+    "began": "Asparuh led a group of Bulgars, semi-nomadic warriors from the steppe, into the northeastern Balkans. In 680 they defeated a Byzantine army, perhaps with help from Slavs of the region. In 681 the Byzantines had to accept a peace. They gave up the land north of the Balkan Mountains, paid tribute every year, and recognised Bulgaria as a state.",
+    "height": "Bulgaria was largest under Simeon I (893–927), who took the title of tsar, or emperor. At its greatest the state reached from the Black Sea to the Adriatic. In 917 Simeon destroyed a Byzantine army at Anchialus, but his sieges of Constantinople failed. The country was also the centre of Slavic Christian writing.",
+    "ended": "Kievan Rus' invaded in the 960s, and the Byzantines recovered their strength. After 1000 the emperor Basil II attacked every year. In 1014 he won at Kleidion and is said to have had 15,000 prisoners blinded; one man in each hundred kept an eye to lead the others home. In 1018 the last strongholds surrendered and Byzantium annexed the country.",
+    "left": "The Bulgars gradually took over the Slavic language of their neighbours, and out of this mixture came the Bulgarian nation. Old Church Slavonic became a common language of much of Eastern Europe. Several attempts to become independent again failed, until two brothers set up a second Bulgarian empire in 1185."
+  },
+  "before": [
+    "Byzantine Empire",
+    "Avar Khaganate"
+  ],
+  "after": [
+    "Byzantine Empire",
+    "Second Bulgarian Empire"
+  ],
+  "map": 990,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "becoming a major power capable of competing with the Byzantine Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "the eventual adoption of Christianity in 864"
+      },
+      {
+        "ref": 1,
+        "quote": "The literature produced in Old Church Slavonic soon began to spread north, leading to Old Church Slavonic becoming the lingua franca of much of Eastern Europe"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "It was founded in 680–681 after a group of Bulgars, led by Asparuh, moved south to the northeastern Balkans"
+      },
+      {
+        "ref": 1,
+        "quote": "date_pre: 680"
+      },
+      {
+        "ref": 1,
+        "quote": "by defeatingpossibly with the help of local South Slavic tribesthe Byzantine army led by Constantine IV"
+      },
+      {
+        "ref": 1,
+        "quote": "The Bulgars were Turkic semi-nomadic warrior tribes that flourished in the Pontic–Caspian steppe"
+      },
+      {
+        "ref": 1,
+        "quote": "In 681, the Byzantines were compelled to sign a humiliating peace treaty, forcing them to acknowledge Bulgaria as an independent state, to cede the territories to the north of the Balkan Mountains and to pay an annual tribute"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "he was recognized by the title tsar (caesar), and proceeded to expand the empire to its greatest territorial extent"
+      },
+      {
+        "ref": 1,
+        "quote": "year_leader7: 893–927"
+      },
+      {
+        "ref": 1,
+        "quote": "Simeon I assumes the title of tsar (emperor)"
+      },
+      {
+        "ref": 1,
+        "quote": "stretched from the Danube Bend to the Black Sea and from the Dnieper River to the Adriatic Sea"
+      },
+      {
+        "ref": 1,
+        "quote": "After the annihilation of the Byzantine army in the Battle of Anchialus in 917, the Bulgarians laid siege to Constantinople in 923 and 924. The siege failed"
+      },
+      {
+        "ref": 1,
+        "quote": "Bulgaria became the foremost cultural and spiritual centre of Slavic Europe"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "suffered a brutal invasion by Sviatoslav I Igorevich, the Grand-Prince of the Kievan Rus, between 967 and 969"
+      },
+      {
+        "ref": 1,
+        "quote": "After 1000 the tides of the war turned in favor of the Byzantines under the personal leadership of BasilII, who launched annual campaigns"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1014, under Basil II \"the Bulgar Slayer\", a crushing defeat was inflicted on the Bulgarians at the Battle of Kleidion, with Basil famously ordering the 15,000 Bulgarian prisoners to be blinded, with every 100th soldier spared one eye to guide the rest back home"
+      },
+      {
+        "ref": 1,
+        "quote": "By 1018, the last Bulgarian strongholds had surrendered to the Byzantine Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "Bulgaria was annexed by the Byzantine Empire"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "gradually mixed and adopted the prevailing Slavic language, thus gradually forming the Bulgarian nation from the 7th to the 10th century"
+      },
+      {
+        "ref": 1,
+        "quote": "Old Church Slavonic becoming the lingua franca of much of Eastern Europe"
+      },
+      {
+        "ref": 1,
+        "quote": "Despite several major attempts at restoring its independence, Bulgaria remained under Byzantine rule until the brothers Asen and Peter liberated the country in 1185, establishing the Second Bulgarian Empire"
+      }
+    ]
+  }
+}

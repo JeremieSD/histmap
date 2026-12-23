@@ -1,0 +1,110 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "Japan has had an emperor for more than a thousand years, but for long periods others held the power. After American ships forced it to open in 1854, it became an industrial empire that conquered its neighbours, until its defeat in 1945. The democracy of today rests on the constitution of 1947, made under Allied occupation.",
+ "points": [
+  {
+   "when": "4th–9th centuries",
+   "title": "One state under an emperor",
+   "text": "Many small kingdoms were gradually united under one court. Buddhism came from Korea, and China was the model for government, taxes, writing and art. By legend, the line of the emperors goes back to 660 BCE. The dynasty that was established in these centuries is still there today, but its role is almost only ceremonial.",
+   "refs": [1, 2],
+   "map": 724,
+   "proof": [
+    { "ref": 2, "quote": "Between the 4th and 9th centuries, Japan's many kingdoms and tribes were gradually unified under a centralized government, nominally controlled by the Emperor of Japan. The imperial dynasty established at this time continues to this day, albeit in an almost entirely ceremonial role." },
+    { "ref": 1, "quote": "According to legend, Emperor Jimmu (descendant of Amaterasu) founded a kingdom in central Japan in 660 BC, beginning a continuous imperial line." },
+    { "ref": 1, "quote": "Buddhism was introduced to Japan from Baekje (a Korean kingdom) in 552" },
+    { "ref": 1, "quote": "the imperial court, which was also based on the governmental structure of China. Envoys and students were dispatched to China to learn about Chinese writing, politics, art, and religion" }
+   ]
+  },
+  {
+   "when": "1185",
+   "title": "Warriors take power from the court",
+   "text": "After a civil war Minamoto no Yoritomo, the leader of a warrior clan, set up a military government in Kamakura and took the title of shogun. From then on warriors, the samurai, were the ruling class, and the emperor had little power. The shoguns drove back two Mongol invasions, in 1274 and 1281. From 1467 regional lords fought one another for a century.",
+   "refs": [1, 2],
+   "map": 1192,
+   "proof": [
+    { "ref": 1, "quote": "Japan's feudal era was characterized by the emergence and dominance of a ruling class of warriors, the samurai. In 1185, following the defeat of the Taira clan by the Minamoto clan in the Genpei War, samurai Minamoto no Yoritomo established a military government at Kamakura." },
+    { "ref": 2, "quote": "Yoritomo set up his capital in Kamakura and took the title of shōgun. In 1274 and 1281, the Kamakura shogunate withstood two Mongol invasions" },
+    { "ref": 2, "quote": "the power of the imperial house decreased, passing first to great clans of civilian aristocrats – most notably the Fujiwara – and then to the military clans and their armies of samurai" },
+    { "ref": 1, "quote": "a civil war began in 1467, opening the century-long Sengoku period" }
+   ]
+  },
+  {
+   "when": "1603–1639",
+   "title": "The Tokugawa close the country",
+   "text": "Strong lords reunited Japan in the late 16th century and twice invaded Korea without success. Tokugawa Ieyasu became shogun in 1603 and ruled from Edo, the Tokyo of today. In 1639 his dynasty cut off almost all contact with the outside world; the Dutch kept a post in Nagasaki. More than two centuries of peace followed, in a society with strict classes.",
+   "refs": [1, 2],
+   "map": 1609,
+   "proof": [
+    { "ref": 1, "quote": "unified the nation in the early 1590s and launched two unsuccessful invasions of Korea in 1592 and 1597" },
+    { "ref": 1, "quote": "He was appointed by Emperor Go-Yōzei in 1603 and established the Tokugawa shogunate at Edo (modern Tokyo)." },
+    { "ref": 1, "quote": "in 1639 the isolationist () policy that spanned the two and a half centuries of tenuous political unity known as the Edo period (1603–1868)" },
+    { "ref": 1, "quote": "contact with the Dutch enclave in Nagasaki" },
+    { "ref": 2, "quote": "presided over a prosperous and peaceful era known as the Edo period (1600–1868). The Tokugawa shogunate imposed a strict class system on Japanese society and cut off almost all contact with the outside world." }
+   ]
+  },
+  {
+   "when": "1853–1868",
+   "title": "American ships force Japan to open",
+   "text": "In 1853 American warships arrived to make Japan open itself to the world, and a treaty followed in 1854. Similar treaties with other Western countries brought economic and political crises. In 1868 the shogun lost a civil war and power went back to the emperor. The new leaders took Western institutions as their model and made Japan an industrial power.",
+   "refs": [1, 2],
+   "map": 1870,
+   "proof": [
+    { "ref": 1, "quote": "The United States Navy sent Commodore Matthew C. Perry to force the opening of Japan to the outside world. Arriving at Uraga with four \"Black Ships\" in July 1853, the Perry Expedition resulted in the March 1854 Convention of Kanagawa. Subsequent similar treaties with other Western countries brought economic and political crises." },
+    { "ref": 2, "quote": "this contributed to the fall of the shogunate and the return of power to the emperor during the Boshin War in 1868. The new national leadership of the following Meiji era (1868–1912) transformed the isolated feudal island country into an empire that closely followed Western models and became a great power." },
+    { "ref": 1, "quote": "the Empire of Japan emerged as the most developed state in Asia and as an industrialized world power" }
+   ]
+  },
+  {
+   "when": "1872–1910",
+   "title": "Japan builds an empire",
+   "text": "The new state forced the Ainu, the Indigenous people of Hokkaido in the north, off their land and did not allow their religion. In the south it abolished the Ryukyu Kingdom in 1879 and made it Okinawa Prefecture. It defeated China in 1895 and Russia in 1905, and gained Taiwan, the south of Sakhalin island and control of Korea, which it annexed in 1910.",
+   "refs": [1, 3, 4],
+   "map": 1911,
+   "proof": [
+    { "ref": 4, "quote": "an Indigenous ethnic group who reside in northern Japan and southeastern Russia, including Hokkaido" },
+    { "ref": 4, "quote": "Japanese assimilation policies in the 19th century around the Meiji Restoration included forcing Ainu peoples off their land. … Ainu people were not allowed to practice their religion and were placed into Japanese-language schools" },
+    { "ref": 3, "quote": "until it was transformed into the Ryukyu Domain by the Empire of Japan in 1872. The Ryukyu Domain was abolished by the Meiji government in 1879 and reorganized as Okinawa Prefecture" },
+    { "ref": 1, "quote": "After victories in the First Sino-Japanese War (1894–1895) and the Russo-Japanese War (1904–1905), Japan gained control of Taiwan, Korea and the southern half of Sakhalin, and annexed Korea in 1910." }
+   ]
+  },
+  {
+   "when": "1931–1945",
+   "title": "War across Asia, and defeat",
+   "text": "The military, which civilian leaders could not control, occupied Manchuria in 1931, and in 1937 Japan invaded the rest of China. Its attack on Pearl Harbor in 1941 brought war with the United States. Japanese forces massacred people, did experiments on humans and forced many women into sexual slavery. Japan surrendered in August 1945, after atomic bombs on Hiroshima and Nagasaki and a Soviet attack.",
+   "refs": [1, 2],
+   "map": 1932,
+   "proof": [
+    { "ref": 2, "quote": "Japan's powerful military had great autonomy and overruled Japan's civilian leaders in the 1920s and 1930s. The Japanese military invaded Manchuria in 1931, and from 1937 the conflict escalated into a prolonged war with China. Japan's attack on Pearl Harbor in 1941 led to war with the United States and its allies. During this period, Japan committed various war crimes in the Asia-Pacific ranging from forced sexual slavery, human experimentation and large scale killings and massacres." },
+    { "ref": 1, "quote": "The Empire of Japan invaded other parts of China in 1937" },
+    { "ref": 1, "quote": "Many women were forced into sexual slavery." },
+    { "ref": 2, "quote": "Emperor Hirohito announced Japan's surrender on 15 August 1945, following the atomic bombings of Hiroshima and Nagasaki and the Soviet invasion of Manchuria." }
+   ]
+  },
+  {
+   "when": "1945–1952",
+   "title": "Occupation and a new constitution",
+   "text": "The Allies, led by the United States, occupied Japan until 1952. Japan lost Korea, Taiwan, the Kuril Islands and other lands, and millions of settlers were brought home. A court of the Allies tried Japanese leaders for war crimes, but not Emperor Hirohito. The constitution of 1947 made Japan a parliamentary democracy in which the emperor has almost no power.",
+   "refs": [1, 2],
+   "map": 1945,
+   "proof": [
+    { "ref": 2, "quote": "The Allies occupied Japan until 1952, during which a new constitution was enacted in 1947 that transformed Japan into a constitutional monarchy and the parliamentary democracy it is today." },
+    { "ref": 1, "quote": "The Allies, led by the United States, repatriated millions of Japanese settlers from their former colonies and military camps throughout Asia" },
+    { "ref": 1, "quote": "to prosecute Japanese leaders, notably excluding Emperor Hirohito, for war crimes and crimes against humanity" },
+    { "ref": 2, "quote": "in an almost entirely ceremonial role" },
+    { "ref": 1, "quote": "The war cost Japan millions of lives and many of its conquered territories, including de jure parts of Japan such as Korea, Taiwan, Karafuto, and the Kurils." }
+   ]
+  },
+  {
+   "when": "1955–2011",
+   "title": "An economic giant slows down",
+   "text": "After 1955 the economy grew very fast under governments of the Liberal Democratic Party, until it was the second largest in the world. The boom ended in the 1990s, when a bubble of very high prices burst, and growth has been slower since. In March 2011 the strongest earthquake in the country's records and a tsunami caused a nuclear accident at Fukushima.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "After 1955, Japan enjoyed very high economic growth under the governance of the Liberal Democratic Party, and became a world economic powerhouse. Since the Lost Decade of the 1990s, Japanese economic growth has slowed." },
+    { "ref": 1, "quote": "A period of record growth propelled Japan to become the world's second-largest economy at that time; this ended in the mid-1990s after the popping of an asset price bubble" },
+    { "ref": 1, "quote": "On March 11, 2011, Japan suffered the Tōhoku earthquake—the largest by magnitude in its recorded history—which, along with the ensuing tsunami, triggered the Fukushima nuclear accident." }
+   ]
+  }
+ ]
+}

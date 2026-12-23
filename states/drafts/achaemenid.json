@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-12-23",
+  "when": "550–330 BCE",
+  "summary": "The first Persian Empire, the largest of its time, from the Balkans and Egypt to the Indus. It ruled many peoples with many languages through governors, roads and a post service, and let them keep their own gods.",
+  "facts": [
+    ["Main cities", "Persepolis, Susa, Ecbatana, Babylon"],
+    ["Languages", "Persian, Aramaic"],
+    ["Religion", "Zoroastrianism (official); many others"],
+    ["Government", "Monarchy, with governors called satraps"],
+    ["Founder", "Cyrus the Great"]
+  ],
+  "parts": {
+    "began": "The Persians were an Iranian people who had settled beside the Elamites in the south-west of Iran. Their king Cyrus rose against the Medes and defeated them in 550 BCE. In little more than ten years he also conquered Lydia, in the west of Anatolia, and Babylon, and so ruled most of the Near East.",
+    "height": "The empire was largest around 500 BCE, under Darius the Great, with about 5.5 million square kilometres and perhaps 17 to 35 million people. The Royal Road and an organized post tied it together. Two attempts to conquer Greece failed: his own in 490 BCE, and that of his son Xerxes, which ended in 479 BCE.",
+    "ended": "In the 4th century BCE governors rebelled, Egypt broke away for decades, and two kings in a row were poisoned by the same man. In 334 BCE Alexander the Great of Macedon invaded. He won three great battles against the armies of Darius III, Persepolis burned in 330 BCE, and the whole empire was his.",
+    "left": "Later empires, among them those of Greeks and Romans, took over much of its way of governing. The Parthians, and after them the Sasanians, brought Iranian rule back to the same lands. Because it held so many peoples, it has been called the first \"world empire\"."
+  },
+  "before": ["Median Kingdom", "Neo-Babylonian Empire", "Lydia", "Late Egypt"],
+  "after": ["Empire of Alexander the Great"],
+  "map": -499,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "making it the largest empire of its time" },
+      { "ref": 1, "quote": "it stretched from the Balkans and Cyrenaica in the west to the Indus Valley in the east" },
+      { "ref": 1, "quote": "as it contained in the words of Persian kings \"many people and many languages\"" },
+      { "ref": 1, "quote": "its multicultural policy and religious tolerance, especially under Cyrus" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "settled a region including north-western Iran, the Zagros Mountains and Persis alongside the native Elamites" },
+      { "ref": 1, "quote": "Cyrus revolted against the Median Empire in 553 BC, and in 550 BC succeeded in defeating the Medes" },
+      { "ref": 1, "quote": "event1: Conquest of Lydia date_event1: 547 BC event2: Conquest of Babylonia date_event2: 539 BC" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "stat_area1: 5500000 stat_year1: 500 BC stat_pop1: 17–35 million" },
+      { "ref": 1, "quote": "year_leader4: 522–486 BC leader4: Darius the Great" },
+      { "ref": 1, "quote": "such as the Royal Road and an organized postal system" },
+      { "ref": 1, "quote": "it was repulsed from Scythia in 513 BC and from Greece in 490 BC and 479 BC" },
+      { "ref": 1, "quote": "He organized a massive invasion aiming to conquer Greece" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "event9: Great Satraps' Revolt date_event9: 372–362 BC event10: Reconquest of Egypt date_event10: 343 BC" },
+      { "ref": 1, "quote": "An attempt to reconquer Egypt in 373 BC was completely unsuccessful" },
+      { "ref": 1, "quote": "In 338 BC Artaxerxes was poisoned by Bagoas" },
+      { "ref": 1, "quote": "who before he could act was also poisoned by Bagoas" },
+      { "ref": 1, "quote": "defeated the Persian armies at Granicus (334 BC), followed by Issus (333 BC), and lastly at Gaugamela (331 BC). Afterwards, he marched on Susa and Persepolis which surrendered and was destroyed by fire in early 330 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Many of these systems were adopted and expanded upon by later empires in the Greco-Roman world and beyond" },
+      { "ref": 1, "quote": "established the Parthian Empire, which existed for nearly half a millennium before being succeeded by the Iranian Sasanian Empire" },
+      { "ref": 1, "quote": "has been referred to as the first \"world empire\" as it contained in the words of Persian kings \"many people and many languages\"" }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1356–1918",
+  "summary": "A German state around Dresden and Leipzig, an electorate of the Holy Roman Empire and from 1806 a kingdom. The Reformation began on its land, and between 1697 and 1763 its rulers were, with a break, kings of Poland as well.",
+  "facts": [["Capital", "Wittenberg, Dresden (from 1547)"], ["Main cities", "Dresden, Leipzig, Wittenberg"], ["Government", "Monarchy under an elector of the emperor; from 1806 under a king"]],
+  "parts": {
+    "began": "In 1356 the Golden Bull, the basic law of the Holy Roman Empire, confirmed the duke of Saxony as one of the seven princes who elected its king. His land around Wittenberg was small, about 5,000 square kilometres. When his line died out in 1422, the Wettin family took it over and joined it to their own, much larger lands of Meissen and Thuringia.",
+    "height": "In 1482 Saxony was the second power of the empire after the Habsburg lands. Leipzig held trade fairs three times a year and began to print books. Three years later two brothers split the state, and the Reformation began in one of the halves. In 1697 the elector Augustus the Strong turned Catholic and won the crown of Poland, with bribes and military pressure.",
+    "ended": "In 1806 Saxony fought beside Prussia against Napoleon and lost. It changed sides, and Napoleon's peace made its elector a king. When Napoleon was beaten, it had to give a large part of its land to Prussia. The kingdom joined the German Empire in 1871. In 1918 the last king abdicated and Saxony became a free state of the Weimar Republic.",
+    "left": "The Free State of Saxony, a part of Germany, is its successor. The tradition of printing books in Leipzig goes back to a printer who settled there in 1480. A small part of the old electorate lies in Poland."
+  },
+  "before": ["Duchy of Saxe-Wittenberg", "Margravate of Meissen", "Duchy of Thuringia"],
+  "after": ["Weimar Republic"],
+  "map": 1636,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "It was within the Ernestine Electorate of Saxony that the major religious movement that transformed the Western Christianity initially occurred." }, { "ref": 1, "quote": "date_event5: 1697–1706 & 1709–63" }],
+    "began": [{ "ref": 1, "quote": "the Golden Bull, the fundamental law of the Holy Roman Empire that established the procedure for electing the German king by seven prince-electors" }, { "ref": 1, "quote": "an area of only about 4,500 to 5,000 square kilometres" }, { "ref": 1, "quote": "In 1422, Elector and Duke Albert III of Saxe-Wittenberg, died without direct male heirs" }, { "ref": 1, "quote": "event1: Merged with Meissen and Thuringia" }],
+    "height": [{ "ref": 1, "quote": "following the death Duke William III in 1482, Saxony became the second power in the Holy Roman Empire next to the Habsburg domains" }, { "ref": 1, "quote": "the emperor granted it the right to hold fairs three times a year" }, { "ref": 1, "quote": "the two brothers Ernest and Albert and culminated in the Partition of Leipzig of 11 November 1485" }, { "ref": 1, "quote": "Augustus II the Strong converted to Catholicism and with Habsburg support, military pressure and bribes, won the free election for the kingship in 1697" }],
+    "ended": [{ "ref": 1, "quote": "At the outbreak of the War of the Fourth Coalition against Napoleon in 1806, the Electorate of Saxony was allied with Prussia." }, { "ref": 1, "quote": "Saxony concluded the Treaty of Poznań with France, which brought it into French dependence" }, { "ref": 1, "quote": "Elector Frederick Augustus III of Saxony received the title of king" }, { "ref": 2, "quote": "Beginning in 1871, it was part of the German Empire. It became a free state of the Weimar Republic in 1918 after the end of World War I and the abdication of King Frederick Augustus III." }],
+    "left": [{ "ref": 2, "quote": "its modern successor is the Free State of Saxony" }, { "ref": 1, "quote": "In 1480 the printer Konrad Kachelofen from Nuremberg settled in Leipzig and with his letterpress began the Leipzig tradition of book printing." }, { "ref": 1, "quote": "today: Germany; Poland" }]
+  }
+}

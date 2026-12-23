@@ -1,0 +1,334 @@
+[
+ {
+  "where": "armed text",
+  "claim": "The Taliban govern the whole country",
+  "ref": "l6",
+  "quote": "The Taliban controls all of Afghanistan's territory under the re-established Islamic Emirate since September 2021"
+ },
+ {
+  "where": "armed text",
+  "claim": "face several armed enemies",
+  "ref": "l3",
+  "quote": "The principal anti-Taliban organizations involved in the insurgency include the National Resistance Front of Afghanistan (NRF) and the Afghanistan Freedom Front (AFF), alongside a number of smaller resistance groups and local militias."
+ },
+ {
+  "where": "armed text",
+  "claim": "Since February 2026 they have also been at war with Pakistan",
+  "ref": "l5",
+  "quote": "Since February 2026, Pakistan and Afghanistan have been engaged in the most sustained cross-border conflict between the two countries since the Taliban's 2021 return to power"
+ },
+ {
+  "where": "armed text",
+  "claim": "which began with Pakistani air strikes on alleged camps of the Pakistani Taliban and of Islamic State in eastern Afghanistan",
+  "ref": "l5",
+  "quote": "The conflict began with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan"
+ },
+ {
+  "where": "armed text",
+  "claim": "Two short ceasefires in March and May did not last",
+  "ref": "l5",
+  "quote": "Two ceasefire agreements in March and May 2026 for the Islamic holidays of Eid al-Fitr and Eid al-Adha briefly reduced hostilities and fighting continued at lower intensity since June 2026"
+ },
+ {
+  "where": "armed text",
+  "claim": "fighting flared again in September after an attack in Kohat, Pakistan",
+  "ref": "l5",
+  "quote": "flared again in September following a mass-casualty attack in Kohat, Pakistan"
+ },
+ {
+  "where": "armed text",
+  "claim": "UNAMA counted 358 Afghan civilians killed in this war",
+  "ref": "l5",
+  "quote": "358 Afghan civilians killed, 220 injured (per UNAMA)"
+ },
+ {
+  "where": "armed text",
+  "claim": "the Afghan government says 779",
+  "ref": "l5",
+  "quote": "779 Afghan civilians killed, 626 injured (per Afghanistan)"
+ },
+ {
+  "where": "armed text",
+  "claim": "The Uppsala Conflict Data Program counted 743 conflict deaths in Afghanistan in the first nine months of 2026, against 330 in all of 2025.",
+  "ref": "l26",
+  "quote": "Uppsala Conflict Data Program [...] Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): 2025: 330; 2026, first three quarters, provisional: 743."
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "Afghanistan, also Pakistan, Tajikistan and Uzbekistan",
+  "ref": "l10",
+  "quote": "active in Central and South Asia, primarily Afghanistan, Pakistan, Tajikistan and Uzbekistan"
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "About 2,000 fighters in Afghanistan (2025, UN Security Council)",
+  "ref": "l10",
+  "quote": "size: 2,000 fighters in Afghanistan (2025, per UNSC)"
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "A caliphate under a strict form of Islamic law, in the region and then worldwide",
+  "ref": "l10",
+  "quote": "with the goal of establishing a caliphate, governed under a strict interpretation of Islamic sharia law, which they plan to expand beyond the region through the establishment of a worldwide Islamic state"
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "The Islamic State claimed a bombing at a restaurant in Kabul that killed seven people on 19 January 2026.",
+  "ref": "2",
+  "quote": "19 January – Seven people are killed in a bomb attack at a restaurant in Shahr-e Naw, Kabul. Islamic State claims responsibility."
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "ISKP has attacked civilians in Afghanistan and Pakistan, mostly Shia Muslims, politicians and government employees",
+  "ref": "l10",
+  "quote": "ISIS–K is responsible for numerous terror attacks targeting civilians in Afghanistan and Pakistan, predominately against Shia Muslims, politicians, and government employees."
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "is an enemy of the Taliban",
+  "ref": "l6",
+  "quote": "Islamic State–Taliban conflict since 2015"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "Panjshir and other provinces",
+  "ref": "l9",
+  "quote": "The NRF exercised de facto control over the Panjshir Valley [...] the group continues to carry out hit-and-run guerilla attacks in Afghanistan against the Taliban, with operations reported in multiple provinces beyond its original base"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "political base in Dushanbe, Tajikistan",
+  "ref": "l9",
+  "quote": "headquarters: Dushanbe, Tajikistan (political base)"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "Unknown; it claims 10,000 fighters",
+  "ref": "l9",
+  "quote": "size: Unknown; NRF reported claim of 10,000 fighters"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "A democratic, decentralised state that keeps human rights",
+  "ref": "l9",
+  "quote": "The NRF's ideology consists of decentralization, and a commitment to a democratic political system that upholds human rights."
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "Led by Ahmad Massoud, who is in Tajikistan.",
+  "ref": "l9",
+  "quote": "leader1_name: Ahmad Massoud [...] while Massoud subsequently sought refuge in neighboring Tajikistan"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "It carries out hit-and-run attacks on the Taliban.",
+  "ref": "l9",
+  "quote": "the group continues to carry out hit-and-run guerilla attacks in Afghanistan against the Taliban"
+ },
+ {
+  "where": "National Resistance Front",
+  "claim": "The Taliban killed one of its senior commanders in an ambush in Parwan on 19 August 2026.",
+  "ref": "2",
+  "quote": "19 August – Senior National Resistance Front commander Hasib Quwayi Markaz is killed in an ambush by the Taliban in Salang District, Parwan province."
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "Reported to recruit in different parts of the country",
+  "ref": "l7",
+  "quote": "The AFF has reportedly tried to recruit and support pro-NRF fighters in different parts of country"
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "Overthrow of Taliban rule",
+  "ref": "l7",
+  "quote": "seeks to overthrow Taliban rule in Afghanistan"
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "An Afghanistan free from extremism, and the defence of freedom, justice and the rights of Afghans, as the group says",
+  "ref": "p3",
+  "quote": "seeks to establish an Afghanistan free from extremism. The group states that its objectives include defending freedom, justice, and the rights of the Afghan people."
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "Founded in 2022 by Yasin Zia, a former army chief of staff.",
+  "ref": "l7",
+  "quote": "It was founded in March 2022 by Yasin Zia, a former Chief of General Staff of the Afghan National Army"
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "A UN Security Council report of 2026 called it the largest anti-Taliban group.",
+  "ref": "l7",
+  "quote": "A 2026 report published by UNSC identified AFF as the largest anti-Taliban resistance group in Afghanistan."
+ },
+ {
+  "where": "Afghanistan Freedom Front",
+  "claim": "It has cooperated with the NRF.",
+  "ref": "l7",
+  "quote": "The two groups have also cooperated in fighting Taliban-led Afghan armed forces."
+ },
+ {
+  "where": "Homeland Corps Front",
+  "claim": "Badakhshan Province",
+  "ref": "l16",
+  "quote": "The front was founded in July 2026 and is active in Badakhshan Province."
+ },
+ {
+  "where": "Homeland Corps Front",
+  "claim": "1,300 to 1,400 fighters",
+  "ref": "l16",
+  "quote": "size: 1,300–1,400 fighters"
+ },
+ {
+  "where": "Homeland Corps Front",
+  "claim": "Founded in July 2026 and led by Qayyum Malang, a former special forces commander.",
+  "ref": "l16",
+  "quote": "The front was founded in July 2026 and is active in Badakhshan Province. The front is led by former Afghan special forces commander Qayyum Malang"
+ },
+ {
+  "where": "Homeland Corps Front",
+  "claim": "It fights in the same republican insurgency as the Afghanistan United Front and the Afghanistan Liberation Movement.",
+  "ref": "l3",
+  "quote": "** Afghanistan United Front; ** Afghanistan Liberation Movement; ** Homeland Corps Front"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "Based in eastern Afghanistan",
+  "ref": "l8",
+  "quote": "headquarters: Eastern Afghanistan"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "attacks in Khyber Pakhtunkhwa and Balochistan in Pakistan",
+  "ref": "l5",
+  "quote": "as the TTP and allied groups intensified attacks in Khyber Pakhtunkhwa and Balochistan"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "Overthrow the Pakistani government and set up an Islamic state in Pakistan",
+  "ref": "p4",
+  "quote": "ultimately seeking to overthrow the Pakistani government and establish an Islamic state"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "Pakistan says it is the reason for its air strikes on Afghan soil.",
+  "ref": "l2",
+  "quote": "said that the presence of terrorists belonging to the TTP on Afghan soil is the reason for sporadic shelling of, and airstrikes on, Afghanistan's territory by the Pakistan Armed Forces"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "A UN report of July 2024 called it the largest terrorist group in Afghanistan.",
+  "ref": "l8",
+  "quote": "A United Nations report released in July 2024 called the TTP \"the largest terrorist group” in Afghanistan"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "It has sworn loyalty to the Taliban but has its own command.",
+  "ref": "l8",
+  "quote": "The TTP has publicly pledged allegiance to and fought alongside the Taliban, which has governed Afghanistan since 2021, but it operates independently and does not share the Taliban's command structure."
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "Its leader is Noor Wali Mehsud.",
+  "ref": "l8",
+  "quote": "it has been led by Noor Wali Mehsud since 2018"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "Northern Afghanistan, near the border with Tajikistan",
+  "ref": "l13",
+  "quote": "primarily operates along the Afghanistan–Tajikistan border. [...] believed to be in northern Afghanistan"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "About 100",
+  "ref": "l13",
+  "quote": "size: ~100"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "Overthrow of the government of Tajikistan and an Islamic emirate there",
+  "ref": "l13",
+  "quote": "Its stated aim is to overthrow the Republic of Tajikistan under President Emomali Rahmon and establish an Islamic emirate there."
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "As of July 2021, its members have served as partial border security for the Taliban government.",
+  "ref": "l13",
+  "quote": "As of July 2021, members of the organization has served as the Islamic Emirate of Afghanistan’s partial border security"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "stance allied: on the side of the Taliban state",
+  "ref": "l3",
+  "quote": "combatant1: * Afghanistan; * Al-Qaeda; * Jamaat Ansarullah"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "Tajikistan accuses the Taliban of sheltering such militants; the Taliban accuse Tajikistan of training anti-Taliban groups.",
+  "ref": "l4",
+  "quote": "Tajikistan also accuses the Afghan Taliban of sheltering anti-Tajikistan militants, while the Taliban, in turn, accuses Tajikistan of training anti-Taliban groups."
+ },
+ {
+  "where": "armed text",
+  "claim": "A three-day ceasefire in March and another in May did not last; fighting flared again in September, and new Pakistani strikes came in December.",
+  "ref": "l5",
+  "quote": "and balochistan. two ceasefire agreements in march and may 2026 for the islamic holidays of eid al-fitr and eid al-adha briefly reduced hostilities and fighting continued at lower intensity since june 2026 and flared again in"
+ },
+ {
+  "where": "armed text",
+  "claim": "A three-day ceasefire in March and another in May did not last; fighting flared again in September, and new Pakistani strikes came in December.",
+  "ref": "p6",
+  "quote": "new pakistan strike kills 12 civilians, taliban spokesperson says 2026-12-23 a pakistani airstrike hit three homes in the barmal district of paktika province in december 2026. the deputy spokesman of the taliban, hamdullah fitrat, said that"
+ },
+ {
+  "where": "Islamic State – Khorasan Province",
+  "claim": "Killed 12 people in a bombing at a Chinese restaurant in Kabul on 19 January 2026.",
+  "ref": "p10",
+  "quote": "seventeenth report of the analytical support and sanctions monitoring team (taliban sanctions) 2026-12-03 on 19 january 2026 isil-k carried out a suicide bombing at a chinese restaurant in central kabul; twelve people were killed and 15"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "6,000 to 7,000 fighters in Afghanistan (2026, UN)",
+  "ref": "p10",
+  "quote": "twelve people were killed and 15 injured. its strength is largely unchanged from earlier reports. the un calls the ttp the most active terrorist group based in afghanistan, with between 6,000 and 7,000 fighters there, and"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "The UN calls it the most active terrorist group based there and says that the Taliban support it, which they deny.",
+  "ref": "p10",
+  "quote": "from earlier reports. the un calls the ttp the most active terrorist group based in afghanistan, with between 6,000 and 7,000 fighters there, and says that the taliban support it. the taliban deny this. jamaat ansarullah"
+ },
+ {
+  "where": "Tehreek-e-Taliban Pakistan",
+  "claim": "It has its own command.",
+  "ref": "l8",
+  "quote": "by noor wali mehsud since 2018. the ttp has publicly pledged allegiance to and fought alongside the taliban, which has governed afghanistan since 2021, but it operates independently and does not share the taliban's command structure."
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "Patrols important parts of the border with Tajikistan for the Taliban, and its members have Afghan passports, says the UN.",
+  "ref": "p10",
+  "quote": "and execution of attacks in the gorno-badakhshan region of tajikistan since 2025. the taliban gave it the task to patrol the most important sections of the tajik-afghan border, and afghan passports. the taliban deny the presence"
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "It took part in attacks inside Tajikistan since 2025.",
+  "ref": "p10",
+  "quote": "6,000 and 7,000 fighters there, and says that the taliban support it. the taliban deny this. jamaat ansarullah has taken part in the planning and execution of attacks in the gorno-badakhshan region of tajikistan since 2025."
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "The Taliban deny that such groups are on their soil.",
+  "ref": "p10",
+  "quote": "gorno-badakhshan region of tajikistan since 2025. the taliban gave it the task to patrol the most important sections of the tajik-afghan border, and afghan passports. the taliban deny the presence of such groups."
+ },
+ {
+  "where": "Tajikistan Jamaat Ansarullah",
+  "claim": "100 to 500, by recent estimates",
+  "ref": "p11",
+  "quote": "between 100 and 500 fighters within afghanistan"
+ },
+{"where":"armed text","claim":"Short ceasefires in March and May did not last; fighting flared again in September","ref":"l5","quote":"Two ceasefire agreements in March and May 2026 for the Islamic holidays of Eid al-Fitr and Eid al-Adha briefly reduced hostilities and fighting continued at lower intensity since June 2026 and flared again in September"},
+{"where":"armed text","claim":"new Pakistani strikes came in December","ref":"p7","quote":"Pakistan said that it struck two sites in eastern Afghanistan and that at least 19 people were killed."}
+]

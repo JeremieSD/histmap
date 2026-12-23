@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 4000–2000 BCE",
+  "summary": "The land of the earliest known civilization, in the south of what is now Iraq. It was a group of city-states, each with its own temple and ruler, which often fought one another. The oldest texts that we know come from its cities.",
+  "facts": [
+    ["Main cities", "Uruk, Ur, Lagash, Umma, Kish, Larsa"],
+    ["Languages", "Sumerian, later also Akkadian"],
+    ["Religion", "Sumerian religion"],
+    ["Government", "City-states; at times one city ruled the others"]
+  ],
+  "parts": {
+    "began": "Farmers along the Tigris and Euphrates grew more grain than they needed, and the surplus fed towns. This began between the 5th and the 4th millennium BCE; no exact date is known. It is also unknown whether the first settlers already spoke Sumerian, a language with no known relatives.",
+    "height": "Trade on rivers and canals made cities of more than 10,000 people grow around their temples. Uruk was the first to pass 50,000. Writing began with lists of goods and debts; from about 2600 BCE it also carried letters, legends and mathematics. The cities competed: Lagash forced its rival Umma to pay tribute.",
+    "ended": "The kings of Akkad conquered the cities in the 23rd century BCE. Around 2100 BCE the kings of Ur brought back Sumerian rule for about a century. Then Elamites sacked Ur, and Amorite rulers took over. Salt was spoiling the fields, and by 1700 BCE the south had lost perhaps three-fifths of its people.",
+    "left": "Sumerian died out as a spoken language but stayed in use in temples and schools, as Latin did in medieval Europe, for as long as people wrote cuneiform. Later kings of Assyria and Babylonia still sometimes called themselves \"King of Sumer and Akkad\"."
+  },
+  "before": ["Ubaid culture"],
+  "after": ["Akkadian Empire", "Babylonia"],
+  "map": -2099,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "is the earliest known civilization, located in the historical region of southern Mesopotamia (now south-central Iraq)" },
+      { "ref": 1, "quote": "The world's earliest known texts come from the Sumerian cities of Uruk and Jemdet Nasr" },
+      { "ref": 1, "quote": "The first true city-states arose in Sumer" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "emerging during the Chalcolithic and early Bronze Ages between the 5th and 4th millennium BC" },
+      { "ref": 1, "quote": "Sumerian farmers grew an abundance of grain and other crops, a surplus of which enabled them to form urban settlements" },
+      { "ref": 1, "quote": "It is not known whether or not these were the actual Sumerians who are identified with the later Uruk culture" },
+      { "ref": 1, "quote": "a non-Semitic and non-Indo-European agglutinative language isolate" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "the volume of trade goods transported along the canals and rivers of southern Mesopotamia facilitated the rise of many large, stratified, temple-centered cities, with populations of over 10,000 people" },
+      { "ref": 1, "quote": "During this period Uruk became the most urbanized city in the world, surpassing for the first time 50,000 inhabitants" },
+      { "ref": 1, "quote": "the use of writing expanded beyond debt/payment certificates and inventory lists to be applied for the first time, about 2600 BC, to messages and mail delivery, history, legend, mathematics" },
+      { "ref": 1, "quote": "reduced to tribute the city-state of Umma, arch-rival of Lagash" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "The Akkadian Empire was the first state that successfully united larger parts of Mesopotamia in the 23rd century BC" },
+      { "ref": 1, "quote": "Sumer was conquered by the Semitic-speaking kings of the Akkadian Empire around 2270 BC (short chronology)" },
+      { "ref": 1, "quote": "Native Sumerian rule re-emerged for about a century in the Third Dynasty of Ur at approximately 2100–2000 BC" },
+      { "ref": 1, "quote": "Following an Elamite invasion and sack of Ur during the rule of Ibbi-Sin … Sumer came under Amorite rule" },
+      { "ref": 1, "quote": "during the period from 2100 BC to 1700 BC, it is estimated that the population in this area declined by nearly three-fifths" },
+      { "ref": 1, "quote": "Soil salinity in this region had been long recognized as a major problem" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "The Sumerian language continued as a sacerdotal language taught in schools in Babylonia and Assyria, much as Latin was used in the Medieval period, for as long as cuneiform was used" },
+      { "ref": 1, "quote": "Later rulers who dominated Assyria and Babylonia occasionally assumed the old Sargonic title \"King of Sumer and Akkad\"" }
+    ]
+  }
+}

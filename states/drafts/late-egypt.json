@@ -1,0 +1,54 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1077–332 BCE",
+  "summary": "The last seven centuries of Egypt under its pharaohs, from the end of the New Kingdom to Alexander the Great. The country was often divided or under kings from outside: from Libya, Nubia, Assyria and Persia. Between these came the last kings who were Egyptians.",
+  "facts": [
+    ["Capital", "Sais, Mendes, Sebennytos (from 664 BCE)"],
+    ["Languages", "Ancient Egyptian"],
+    ["Religion", "Ancient Egyptian religion"],
+    ["Government", "Monarchy"]
+  ],
+  "parts": {
+    "began": "The New Kingdom ended in 1077 BCE, and for about four centuries Egypt was unstable and often split. Two lines of kings had Libyan ancestors. Then kings from Nubia ruled it until the Assyrians drove them out. The Assyrians left Psamtik I of Sais as their vassal, but by 656 or 655 BCE he had united the country for himself.",
+    "height": "Under the kings of Sais, Egypt was again a power abroad. In the late 7th century BCE it collected tribute in the lands to the east, and later it took Cyprus. It beat off an attack by Babylon and began a canal from the Nile to the Red Sea.",
+    "ended": "Persia conquered Egypt in 525 BCE. The Egyptians revolted several times and were independent again from 404 to 343 BCE. Nectanebo II, the last native ruler, lost to the Persians in battle. In 332 BCE the Persian governor surrendered to Alexander the Great, and one of Alexander's generals, Ptolemy, later founded a Greek dynasty there.",
+    "left": "After Nectanebo II no Egyptian king ruled the whole country again. Animal mummies and works of art about sacred animals are typical of this time. A medical book of the time, the Brooklyn Papyrus, lists cures for the bites of different snakes."
+  },
+  "before": ["New Kingdom of Egypt"],
+  "after": ["Achaemenid Empire", "Empire of Alexander the Great", "Ptolemaic Egypt"],
+  "map": -614,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "the last flowering of native Egyptian rulers after the Third Intermediate Period in the 26th Saite Dynasty founded by Psamtik I, but includes the time of Achaemenid rule over Egypt" },
+      { "ref": 1, "quote": "following a period of foreign rule by the Nubian 25th Dynasty and beginning with a short period of Neo-Assyrian suzerainty" }
+    ],
+    "began": [
+      { "ref": 2, "quote": "began with the death of Pharaoh Ramesses XI in 1077 BC, which ended the New Kingdom" },
+      { "ref": 2, "quote": "is viewed as one of decline and political instability including division of the state" },
+      { "ref": 2, "quote": "following the departure of the Nubian Kushite rulers of the Twenty-fifth Dynasty after they were driven out by the Assyrians" },
+      { "ref": 1, "quote": "with Psamtik I initially ruling as their vassal" },
+      { "ref": 1, "quote": "It started with the unification of Egypt under Psamtik I in 656/655 BC" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "shows an Egyptian occupation and control in the late decades of the 7th century BC … documents showing a tribute/tax system" },
+      { "ref": 1, "quote": "He annexed Cyprus during his reign" },
+      { "ref": 1, "quote": "the Babylonians were initially successful during the invasion and gained a foothold in Egypt, but they were repelled by Amasis' forces" },
+      { "ref": 1, "quote": "Canal construction from the Nile to the Red Sea began" },
+      { "ref": 1, "quote": "a collection of medical and magical remedies for victims of snakebites based on snake type or symptoms" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "the conquest by Cambyses II in 525 BC" },
+      { "ref": 1, "quote": "successfully rebelled against the Persians, inaugurating Egypt's last significant phase of independence under native sovereigns" },
+      { "ref": 1, "quote": "from 404 BC to 398 BC" },
+      { "ref": 1, "quote": "A series of three Pharaohs ruled from 380 to 343 BC" },
+      { "ref": 1, "quote": "the final native ruler of Egypt, was Nectanebo II who was defeated in battle" },
+      { "ref": 1, "quote": "accepted the surrender of the Persian satrap of Egypt Mazaces in 332 BC" },
+      { "ref": 1, "quote": "the establishment of the Ptolemaic dynasty by his general Ptolemy I Soter" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "The final ruler of this dynasty, and the final native ruler of Egypt, was Nectanebo II" },
+      { "ref": 1, "quote": "Artwork during this time was representative of animal cults and animal mummies" },
+      { "ref": 1, "quote": "One major contribution from the Late Period of ancient Egypt was the Brooklyn Medical Papyrus" }
+    ]
+  }
+}

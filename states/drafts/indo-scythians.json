@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 150 BCE–400 CE",
+  "summary": "Horse nomads of Iranian language, also called Saka, who moved south from Central Asia and founded kingdoms in the Afghanistan, Pakistan and India of today. They ended the rule of the Greeks there, gave to Buddhist shrines, and kept Gujarat until about 400 CE.",
+  "facts": [["Main cities", "Taxila, Mathura"], ["Languages", "Saka, Greek, Pali, Sanskrit, Prakrit"], ["Religion", "Hinduism, Jainism, Buddhism"], ["Government", "Monarchy, with governors called satraps"], ["Founder", "Maues, the first king in India"]],
+  "parts": {
+    "began": "In the 2nd century BCE one people pushed the next across Central Asia. The Xiongnu drove out the Yuezhi, and the Yuezhi drove the Saka south, towards Bactria and Afghanistan. In the 1st century BCE their king Maues crossed the Karakoram mountains and took Taxila, in the Pakistan of today, from its Greek king. His kingdom fell apart after his death.",
+    "height": "In 55 BCE, under Azes, they defeated the Greeks again and held the north-west of India. Satraps, or governors, ruled at Mathura in the east and in Gujarat in the south-west. The Saka made stone dishes in the style of the Greeks before them. At Mathura a queen gave a Buddhist shrine with a relic of the Buddha, as writing on a stone tells.",
+    "ended": "Late in the 1st century BCE the north-west went to the Indo-Parthians, and later to the Kushans, who also made the satraps of Mathura their vassals. The Western Satraps in Gujarat stayed in power much longer. Around 400 CE the Gupta emperor Chandragupta II defeated the last of them, and Saka rule in India was over.",
+    "left": "The Vikrama era, a calendar that counts from 58 BCE, is said to celebrate an Indian king's victory over them. A rock at Junagadh tells of the deeds of one of their satraps. The Bimaran casket, from the time of Azes or a little later, has one of the earliest pictures of the Buddha."
+  },
+  "before": ["Indo-Greek Kingdom", "Greco-Bactrian Kingdom"],
+  "after": ["Indo-Parthian Kingdom", "Kushan Empire", "Western Satraps", "Gupta Empire"],
+  "map": -13,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "were a group of nomadic people of Iranic Scythian origin who migrated from Central Asia southward into the present-day regions of Afghanistan, eastern Iran and the northwestern Indian subcontinent" }, { "ref": 1, "quote": "The Indo-Scythians were connected with Buddhism." }, { "ref": 1, "quote": "Kathiawar and Gujarat were under Western Satrap rule until the fifth century" }],
+    "began": [{ "ref": 1, "quote": "Modu Shanyu of the Xiongnu attacked the Yuezhi" }, { "ref": 1, "quote": "They were forced to move south, again displacing the Scythians, who migrated toward Bactria and present-day Afghanistan" }, { "ref": 1, "quote": "the route across the Karakoram mountains used by Maues (the first Indo-Scythian king) to capture Taxila from Indo-Greek King Apollodotus II" }, { "ref": 1, "quote": "but his kingdom disintegrated after his death" }],
+    "height": [{ "ref": 1, "quote": "In 55 BCE, under Azes I, the Indo-Scythians took control of northwestern India with their victory over Hippostratos." }, { "ref": 1, "quote": "with two satraps: one at Mathura in the east, and the other at Surastrene (Gujarat) in the southwest" }, { "ref": 1, "quote": "Several of them are toilet trays roughly imitative of finer Hellenistic examples" }, { "ref": 1, "quote": "the gift of a stupa with a relic of the Buddha by Nadasi Kasa (Rajuvula's queen)" }],
+    "ended": [{ "ref": 1, "quote": "Indo-Scythian rule in northwestern India ended with the rise of the Indo-Parthian ruler Gondophares late in the first century BCE" }, { "ref": 1, "quote": "Indo-Parthian rule was gradually replaced with that of the Kushans" }, { "ref": 1, "quote": "After Rajuvula, several successors are known to have ruled as vassals of the Kushans." }, { "ref": 1, "quote": "ended when the last Western Satrap, Rudrasimha III, was defeated by the Gupta emperor Chandragupta II in 395 CE" }],
+    "left": [{ "ref": 1, "quote": "retook Ujjain from the Indo-Scythians and celebrated his victory by establishing the Vikrama era in 58 BCE" }, { "ref": 1, "quote": "Rudradaman I's exploits are inscribed in the Junagadh rock inscription." }, { "ref": 1, "quote": "Azes is connected to the Bimaran casket, one of the earliest representations of the Buddha." }]
+  }
+}

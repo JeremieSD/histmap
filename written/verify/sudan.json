@@ -1,0 +1,417 @@
+[
+ {
+  "where": "armed text",
+  "claim": "Sudan is in a civil war between its two main armed forces.",
+  "ref": "l3",
+  "quote": "there has been a civil war in Sudan between the two main factions of the country's military government"
+ },
+ {
+  "where": "armed text",
+  "claim": "The army (SAF) of General al-Burhan, the recognised government",
+  "ref": "l3",
+  "quote": "the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan"
+ },
+ {
+  "where": "armed text",
+  "claim": "holds an estimated 60% of the country",
+  "ref": "l3",
+  "quote": "SAF controls an estimated 60% of Sudan"
+ },
+ {
+  "where": "armed text",
+  "claim": "It fights the Rapid Support Forces (RSF) of Hemedti, who run a rival government",
+  "ref": "l3",
+  "quote": "against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti"
+ },
+ {
+  "where": "armed text",
+  "claim": "in parts of Darfur and Kordofan",
+  "ref": "l3",
+  "quote": "RSF occupies parts of Darfur and Kordofan"
+ },
+ {
+  "where": "armed text",
+  "claim": "Smaller movements have taken sides.",
+  "ref": "l3",
+  "quote": "Smaller armed groups have also taken part on both sides"
+ },
+ {
+  "where": "armed text",
+  "claim": "More than 14 million people have been forced from their homes, 4.5 million of them abroad.",
+  "ref": "l3",
+  "quote": "the conflict has forcibly displaced over 14 million people, with 4.5 million fleeing the country as refugees"
+ },
+ {
+  "where": "armed text",
+  "claim": "about 75,000 deaths in 2025",
+  "ref": "l28",
+  "quote": "2025: 75164"
+ },
+ {
+  "where": "armed text",
+  "claim": "about 4,000 in the first nine months of 2026 (provisional)",
+  "ref": "l28",
+  "quote": "2026, first three quarters, provisional: 4062"
+ },
+ {
+  "where": "armed text",
+  "claim": "The Uppsala Conflict Data Program counts",
+  "ref": "l28",
+  "quote": null,
+  "why": "The name of the programme is the title of SOURCE L28 (Uppsala Conflict Data Program, by Our World in Data); the numbers are in the two entries above."
+ },
+ {
+  "where": "armed text",
+  "claim": "in South Darfur the Salamat and Beni Halba clashed again in May 2026",
+  "ref": "l4",
+  "quote": "In May 2026, the war broke out again, leaving over 100 civilians dead."
+ },
+ {
+  "where": "armed text",
+  "claim": "Tribes also fight each other: in South Darfur the Salamat and Beni Halba",
+  "ref": "l4",
+  "quote": "a war has been ongoing between the Salamat tribe and the Beni Halba tribe in South Darfur, Sudan over land rights"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Parts of Darfur, Kordofan",
+  "ref": "l3",
+  "quote": "RSF occupies parts of Darfur and Kordofan"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Blue Nile",
+  "ref": "l5",
+  "quote": "RSF and SPLM-N (al-Hilu) control southern parts of the state"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "and the south and west",
+  "ref": "l2",
+  "quote": "Southern and western Sudan"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "its seat is Nyala",
+  "ref": "l2",
+  "quote": "Hemedti | Nyala, Sudan"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "280,000 (2023 estimate)",
+  "ref": "l9",
+  "quote": "size: 280,000 (2023) to 450,000"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "450,000 (2026, claimed by its leader Hemedti)",
+  "ref": "l9",
+  "quote": "450,000 (2026) (Per Hemedti)"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "A secular, democratic \"New Sudan\" government with a bill of rights, as it announced in February 2025",
+  "ref": "p2",
+  "quote": "In February 2025 the RSF announced that it had formed an agreement with its allies to set up a secular and democratic \"New Sudan\" government with a bill of rights."
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "observers doubt this",
+  "ref": "p2",
+  "quote": "Observers widely doubt this commitment"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Set up the Government of Peace and Unity in 2025.",
+  "ref": "l9",
+  "quote": "In 2025, it established a parallel government called the Government of Peace and Unity"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "The International Criminal Court, Human Rights Watch and the United States accuse it of crimes against humanity, including the genocide of non-Arabs in Sudan.",
+  "ref": "p2",
+  "quote": "The International Criminal Court, Human Rights Watch, Genocide Watch and the United States government have accused the RSF of crimes against humanity, including the genocide of non-Arabs in Sudan."
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "It also attacked northern Arabs in Khartoum and Gezira.",
+  "ref": "l9",
+  "quote": "war crimes on a vast scale against members of non-Arab ethnicities in Darfur and against northern Sudanese Arabs (Ja'alin and Shaigiya) in Khartoum State and Gezira State"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Attacks Blue Nile State since January 2026.",
+  "ref": "l5",
+  "quote": "25 January 2026–present"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Attacks Blue Nile State",
+  "ref": "l5",
+  "quote": "an ongoing military campaign by the Rapid Support Forces, SPLM-N (al-Hilu) and SPLM-N (Toka) to capture Blue Nile State"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "Parts of South Kordofan and Blue Nile",
+  "ref": "l3",
+  "quote": "SPLM–N (al-Hilu) occupies parts of South Kordofan and Blue Nile"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "runs a quasi-state in the south",
+  "ref": "l10",
+  "quote": "administers a quasi-state in southern Sudan called \"New Sudan\""
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "from Kauda",
+  "ref": "l2",
+  "quote": "Abdelaziz al-Hilu | Kauda"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "A secular, democratic state, which it calls New Sudan",
+  "ref": "l10",
+  "quote": "ideology: New Sudan; Constitutionalism; Democracy; Secularism"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "Fights the army",
+  "ref": "l10",
+  "quote": "the al-Hilu faction is fighting against Sudanese Armed Forces (SAF)"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "is allied with the RSF side since July 2025",
+  "ref": "l3",
+  "quote": "SPLM–N (al-Hilu) (from Jul. 2025)"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "It controls parts of Blue Nile with the RSF after the campaign of 2026.",
+  "ref": "l5",
+  "quote": "By the end of summer 2026, RSF and SPLM-N (al-Hilu) control southern parts of the state"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "Its Agar faction is in the army's government and fights the RSF.",
+  "ref": "l10",
+  "quote": "the Agar faction was appointed into the military-run government and is engaged in fighting the SAF-opposed Rapid Support Forces (RSF)"
+ },
+ {
+  "where": "SLM (al-Nur)",
+  "claim": "Parts of Darfur",
+  "ref": "l3",
+  "quote": "SLM (al-Nur) occupies parts of Darfur"
+ },
+ {
+  "where": "SLM (al-Nur)",
+  "claim": "in western Sudan",
+  "ref": "l2",
+  "quote": "SLM (al-Nur)(Liberated Areas) | 2021 | Part of western Sudan"
+ },
+ {
+  "where": "SLM (al-Nur)",
+  "claim": "its seat is Torung Tonga, and it calls the land the Liberated Areas",
+  "ref": "l2",
+  "quote": "Abdul Wahid al-Nur | Torung Tonga"
+ },
+ {
+  "where": "SLM (al-Nur)",
+  "claim": "Has held ground in Darfur since 2021.",
+  "ref": "l2",
+  "quote": "SLM (al-Nur)(Liberated Areas) | 2021"
+ },
+ {
+  "where": "SLM (al-Nur)",
+  "claim": "It stands apart from both the army and the RSF.",
+  "ref": "l3",
+  "quote": "Chadian mercenaries; -----; * Liberated Areas; ** SLM-al Nur"
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "Darfur",
+  "ref": "l16",
+  "quote": "the force's limited capabilities and logistical support have prevented it from deploying forces across Darfur"
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "Protect civilians in Darfur, as it says",
+  "ref": "l16",
+  "quote": "claiming to neutrally protect civilians during the ongoing war in Sudan by peacekeeping"
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "Formed in April 2023 by four former rebel groups",
+  "ref": "l16",
+  "quote": "It was formed on 27 April 2023 by four former rebel groups and signatories of the Juba peace agreement."
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "led by Darfur governor Minni Minnawi",
+  "ref": "l16",
+  "quote": "It is currently led by Darfur Region Governor Minni Minnawi."
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "fights on the side of the army since November 2023",
+  "ref": "l3",
+  "quote": "Joint Force (from Nov. 2023)"
+ },
+ {
+  "where": "Darfur Joint Protection Force",
+  "claim": "It has been criticised for failing to protect civilians.",
+  "ref": "l16",
+  "quote": "The Joint Force has been criticised for its incompetence in ensuring the safety of civilians across Darfur."
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "The Khartoum front lines",
+  "ref": "l13",
+  "quote": "currently fighting with the SAF on the Khartoum front lines against the RSF"
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "About 20,000 (2025)",
+  "ref": "l13",
+  "quote": "size: 20,000 (2025)"
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "Fights beside the army against the RSF.",
+  "ref": "l13",
+  "quote": "The organization is currently fighting with the SAF on the Khartoum front lines against the RSF"
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "The United States listed it as a terrorist group in March 2026",
+  "ref": "l13",
+  "quote": "was designated as a terrorist group by the US government in March 2026"
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "it is accused of war crimes",
+  "ref": "l13",
+  "quote": "The militia is accused of committing war crimes during the conflict"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "Its headquarters is in Gezira",
+  "ref": "l17",
+  "quote": "headquarters: Gezira"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "in Blue Nile from April 2026",
+  "ref": "l5",
+  "quote": "Sudan Shield Forces (from April 2026)"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "35,000 to 75,000 men",
+  "ref": "l17",
+  "quote": "size: 35,000-75,000 men"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "Fights beside the army against the RSF.",
+  "ref": "l17",
+  "quote": "Sudan Shield Forces is fighting alongside the Sudanese Armed Forces (SAF), in the current Sudanese civil war."
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "Fights beside the army against the RSF.",
+  "ref": "l3",
+  "quote": "** SSF;"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "Created in 2022",
+  "ref": "l17",
+  "quote": "is an armed group which was created in 2022"
+ },
+ {
+  "where": "Sudan Shield Forces",
+  "claim": "it joined the Blue Nile campaign on the army side in April 2026",
+  "ref": "l5",
+  "quote": "Sudan Shield Forces (from April 2026)"
+ },
+ {
+  "where": "Tamazuj",
+  "claim": "Darfur and Kordofan",
+  "ref": "l19",
+  "quote": "a rebel group based in the Darfur and Kordofan regions of Sudan"
+ },
+ {
+  "where": "Tamazuj",
+  "claim": "Joined the RSF side after the war began.",
+  "ref": "l3",
+  "quote": "various rebel groups entered the war: the SPLM–North attacked the SAF in the south; the Tamazuj movement joined the RSF"
+ },
+ {
+  "where": "Tamazuj",
+  "claim": "Since August 2025 it is reported to fight on the army's side.",
+  "ref": "l3",
+  "quote": "Tamazuj (from Aug. 2025)"
+ },
+ {
+  "where": "armed text",
+  "claim": "It fights the Rapid Support Forces (RSF) of Hemedti, who hold most of Darfur and run a rival government there.",
+  "ref": "l3",
+  "quote": "government of sudan led by the sudanese armed forces (saf), under general abdel fattah al-burhan; against the rival government of peace and unity led by the rapid support forces (rsf) paramilitary group, commanded by general hemedti"
+ },
+ {
+  "where": "armed text",
+  "claim": "It fights the Rapid Support Forces (RSF) of Hemedti, who hold most of Darfur and run a rival government there.",
+  "ref": "p7",
+  "quote": "the rsf controls most of darfur"
+ },
+ {
+  "where": "armed text",
+  "claim": "About 13 million people have been forced from their homes, 4.5 million of them abroad.",
+  "ref": "p7",
+  "quote": "sudan army gains, rsf defections reshape course of war 2026-12-16 the rsf controls most of darfur, with el fasher, which it took in october 2025. the war has driven about 13 million people from their homes."
+ },
+ {
+  "where": "armed text",
+  "claim": "About 13 million people have been forced from their homes, 4.5 million of them abroad.",
+  "ref": "l3",
+  "quote": "fighting began on 15 april 2023 following a power struggle within the transitional administration established after the 2021 coup. 2026, the conflict has forcibly displaced over 14 million people, with 4.5 million fleeing the country as"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Set up a rival government in 2025.",
+  "ref": "l9",
+  "quote": "has been fighting a civil war against the sudanese armed forces (saf) for control of sudan, after seizing power along with the saf in the 2021 sudanese coup d'etat. in 2025, it established a parallel government"
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "A UN investigation found in July 2026 that it committed genocide in El Fasher, which it took in October 2025; it denies this.",
+  "ref": "p8",
+  "quote": "un probe finds mass killings, gang rapes by sudan's rsf amount to genocide 2026-07-09 a un investigation found that the rsf committed genocide in el fasher. the rsf denies such abuses."
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "A UN investigation found in July 2026 that it committed genocide in El Fasher, which it took in October 2025; it denies this.",
+  "ref": "p7",
+  "quote": "sudan army gains, rsf defections reshape course of war 2026-12-16 the rsf controls most of darfur, with el fasher, which it took in october 2025. the war has driven about 13 million people from their homes."
+ },
+ {
+  "where": "Rapid Support Forces",
+  "claim": "Some commanders have changed sides under an amnesty.",
+  "ref": "p10",
+  "quote": "tide shifts in sudan's war as commanders defect from a notorious militia 2026-11-30 senior rsf commanders change sides almost every week with hundreds of fighters, because of an amnesty."
+ },
+ {
+  "where": "Al-Bara' ibn Malik Battalion",
+  "claim": "it fought on the Khartoum front lines",
+  "ref": "l13",
+  "quote": "fighting with the SAF on the Khartoum front lines against the RSF"
+ },
+ {
+  "where": "SPLM–N (al-Hilu)",
+  "claim": "The other faction of the movement, under Malik Agar, is in the army's government and fights the RSF.",
+  "ref": "l10",
+  "quote": "the Agar faction was appointed into the military-run government and is engaged in fighting the SAF-opposed Rapid Support Forces (RSF)"
+ }
+]

@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 950–586 BCE",
+  "summary": "Two small neighbouring kingdoms of the Israelites, Israel in the north and Judah in the south around Jerusalem. Great empires destroyed both, but the religion and the writings that grew there became the ground of Judaism and, through it, of Christianity.",
+  "facts": [
+    ["Main cities", "Samaria and Shechem (Israel), Jerusalem (Judah)"],
+    ["Religion", "Israelite religion, which later became Judaism"],
+    ["Government", "Two monarchies"]
+  ],
+  "parts": {
+    "began": "In the 13th and 12th centuries BCE new villages of farmers and herders appeared in the hills between Jerusalem and Shechem. Their culture grew out of that of Canaan. The Bible tells of one great kingdom under Saul, David and Solomon, which then split in two. Scholars debate this; two separate kingdoms are certain by the 9th century BCE.",
+    "height": "Israel, the northern kingdom, was largest in the 8th century BCE under Jeroboam II, a time of prosperity. Judah lasted longer, as a client of stronger empires. Under King Josiah (640–609 BCE) it acted more freely, and an early form of the book of Deuteronomy was probably written, part of a turn to the worship of one god.",
+    "ended": "Assyria conquered Israel in the late 8th century BCE and deported many people; its records name 27,290 from Samaria. Judah rebelled against Babylon. In 587 or 586 BCE Babylonian troops destroyed Jerusalem and Solomon's Temple and took many into exile. Judah's population fell from about 110,000 to 40,000 or fewer.",
+    "left": "After Babylon fell, the Persian king Cyrus let the exiles return, and a second temple was built. In exile and after it, the old religion became Judaism, with one god only. The stories of the two kingdoms are read to this day in the Bible."
+  },
+  "before": ["Canaanites", "New Kingdom of Egypt"],
+  "after": ["Neo-Assyrian Empire", "Neo-Babylonian Empire"],
+  "map": -749,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "two Israelite kingdoms emerged, covering much of Canaan: the Kingdom of Israel in the north and the Kingdom of Judah in the south" },
+      { "ref": 1, "quote": "Iron Age II: 950–586 BCE" },
+      { "ref": 1, "quote": "which have shaped much of the Judeo-Christian tradition" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "By the 13th–12th centuries BCE, new villages began to appear in the central hill country, particularly in the region between Jerusalem and Shechem, which scholars identify as the earliest Israelite settlements" },
+      { "ref": 1, "quote": "The inhabitants lived by farming and herding" },
+      { "ref": 1, "quote": "Archaeological evidence suggests that ancient Israelite culture evolved from the pre-existing Canaanite civilization" },
+      { "ref": 1, "quote": "under the reigns of Saul, David, and Solomon; the great kingdom later was separated into two smaller kingdoms" },
+      { "ref": 1, "quote": "There is firm evidence that by the 9th century BCE, two distinct successor states existed—though scholars debate whether they split from a previously united monarchy" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "During the long reign of Jeroboam II (788–747 BCE), Israel experienced renewed prosperity and reached a territorial high point" },
+      { "ref": 1, "quote": "it became a client state of first the Neo-Assyrian Empire and then the Neo-Babylonian Empire" },
+      { "ref": 1, "quote": "Josiah (reigned 640–609 BCE) asserted greater independence" },
+      { "ref": 1, "quote": "with the composition of a core of the Torah (widely believed to be an early version of the Book of Deuteronomy), as part of a movement toward strict monotheism" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "Fall of the Kingdom of Israel (8th century BCE)" },
+      { "ref": 1, "quote": "In 733–732 BCE, Assyrian king Tiglath-Pileser III conquered Aram-Damascus and seized much of northern Israel's territory" },
+      { "ref": 1, "quote": "Sargon's annals record the deportation of 27,290 people from Samaria to Assyria" },
+      { "ref": 1, "quote": "The Iron Age II ends with the Babylonian conquest of Judah in 587/6 BCE" },
+      { "ref": 1, "quote": "which led to the destruction of Solomon's Temple and the exile of the Jews to Babylon" },
+      { "ref": 1, "quote": "Judah's population collapsed from an estimated 110,000 to somewhere between 15,000 and 40,000" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "which authorized and encouraged exiled Jews to return to Judah" },
+      { "ref": 1, "quote": "the destroyed Solomon's Temple was replaced by the Second Temple" },
+      { "ref": 1, "quote": "The exilic period saw the development of the Israelite religion towards a monotheistic Judaism" },
+      { "ref": 1, "quote": "primarily due to the selective narratives in the Books of Samuel, Kings, and Chronicles, which were included in the Bible" }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1650–1540 BCE",
+  "summary": "Kings of Near Eastern origin who ruled the north of Egypt from the city of Avaris in the Nile Delta. They were the first foreign rulers in Egypt, and later Egyptians remembered them as cruel invaders, a picture that most scholars now doubt.",
+  "facts": [
+    ["Capital", "Avaris"],
+    ["Languages", "A Western Semitic language"],
+    ["Government", "Monarchy; the kings are counted as Egypt's Fifteenth Dynasty"]
+  ],
+  "parts": {
+    "began": "People from Canaan had lived in and around Avaris for more than 150 years before the Hyksos kings. As Egypt broke up into several kingdoms after about 1725 BCE, a new line of kings took power there. An old history tells of an invasion, but bones and houses point to slow settlement.",
+    "height": "Six Hyksos kings ruled for about 108 years. They held the Delta and the Nile valley as far south as Cusae, while Egyptian kings ruled in Thebes. How far their power really reached is not certain. They mixed Canaanite and Egyptian customs. The horse and the chariot may have come to Egypt with them, but this is disputed.",
+    "ended": "The kings of Thebes went to war with them. Around 1542 BCE Kamose attacked towns loyal to the Hyksos, and Ahmose I finished the war and united Egypt. A later history says that all of them were driven out to the east, but finds suggest that many stayed in Egypt as craftsmen.",
+    "left": "Later pharaohs condemned them and seem to have tried to wipe out the memory of their rule. The account of Manetho, an Egyptian priest who wrote nearly 1,300 years later, made them known as violent conquerors until modern times. Digging at Avaris since 1966 has changed that picture."
+  },
+  "before": ["Middle Kingdom of Egypt"],
+  "after": ["New Kingdom of Egypt"],
+  "map": null,
+  "today": ["Egypt"],
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "Their seat of power was the city of Avaris in the Nile Delta" },
+      { "ref": 1, "quote": "The Hyksos period marks the first in which foreign rulers ruled Egypt" },
+      { "ref": 1, "quote": "While Manetho portrayed the Hyksos as invaders and oppressors, this interpretation is questioned in modern Egyptology" },
+      { "ref": 1, "quote": "Manetho's invasion narrative is \"nowadays rejected by most scholars.\"" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "Archaeology shows a continuous Asiatic presence at Avaris for over 150 years before the beginning of Hyksos rule, with gradual Canaanite settlement beginning there during the Twelfth Dynasty" },
+      { "ref": 1, "quote": "Sobekhotep IV, who died around 1725 BC, after which Egypt appears to have splintered into various kingdoms" },
+      { "ref": 1, "quote": "Strontium isotope analysis of the inhabitants of Middle Kingdom and Second Intermediate Period Avaris also dismissed the invasion model in favor of a migration one" },
+      { "ref": 1, "quote": "found similarities in architecture, ceramics and burial practices" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "there were six Hyksos kings who collectively ruled 108 years" },
+      { "ref": 1, "quote": "from where they ruled over Lower Egypt and Middle Egypt up to Cusae" },
+      { "ref": 1, "quote": "They coexisted with the Sixteenth and Seventeenth Dynasties, which were based in Thebes" },
+      { "ref": 1, "quote": "the true extent of their kingdom and even the names and order of their kings, remain uncertain" },
+      { "ref": 1, "quote": "The Hyksos practiced many Levantine or Canaanite customs alongside Egyptian ones" },
+      { "ref": 1, "quote": "such as the horse and chariot, as well as the khopesh (sickle sword) and the composite bow, a theory which is disputed" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "c. 1542 BC, Seqenenre Tao's successor Kamose initiated a campaign against several cities loyal to the Hyksos" },
+      { "ref": 1, "quote": "culminated in the defeat of the Hyksos by Ahmose I, who founded the Eighteenth Dynasty of Egypt" },
+      { "ref": 1, "quote": "Although Manetho indicates that the Hyksos population was expelled to the Levant, there is no archaeological evidence for this" },
+      { "ref": 1, "quote": "numerous Asiatics were resettled in other locations in Egypt as artisans and craftsmen" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "The Hyksos' rule continued to be condemned by New Kingdom pharaohs" },
+      { "ref": 1, "quote": "deliberate attempt to obliterate the memory of their kingship after their defeat" },
+      { "ref": 1, "quote": "written nearly 1300 years after the end of Hyksos rule" },
+      { "ref": 1, "quote": "\"as violent conquerors and oppressors of Egypt\" has been highly influential for perceptions of the Hyksos until modern times" },
+      { "ref": 1, "quote": "Until the excavation and discovery of Tell El-Dab'a (the site of the Hyksos capital Avaris) in 1966, historians relied on these accounts" }
+    ]
+  }
+}

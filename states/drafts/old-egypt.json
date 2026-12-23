@@ -1,0 +1,54 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 3150–2181 BCE",
+  "summary": "Egypt in its first centuries as one kingdom: the Early Dynastic Period, when north and south were joined, and then the Old Kingdom (2686–2181 BCE), the age of the great pyramids. Its king was held to be a living god.",
+  "facts": [
+    ["Capital", "Thinis, Memphis"],
+    ["Languages", "Ancient Egyptian"],
+    ["Religion", "Ancient Egyptian religion"],
+    ["Government", "Absolute monarchy under a god-king"]
+  ],
+  "parts": {
+    "began": "Independent villages along the Nile grew into two lands, Upper Egypt in the south and Lower Egypt in the north, and then, around 3150 BCE, into one kingdom. Its first two dynasties set up royal governors and moved the capital to Memphis. The Old Kingdom is counted from the Third Dynasty, when Djoser built a pyramid with steps, in stone.",
+    "height": "Royal power was greatest under the Fourth Dynasty (2613–2494 BCE). Sneferu used more stone than any other pharaoh, and his son Khufu built the Great Pyramid at Giza. Egypt mined gold in Nubia, fetched cedar from Lebanon, and sent ships whose planks were tied with rope down the Red Sea for ebony and incense.",
+    "ended": "Provincial governors made their posts hereditary and stopped depending on the king. Civil wars followed the very long reign of Pepi II. Then, for some years between 2200 and 2150 BCE, drought kept the Nile from flooding the fields. Decades of famine and fighting followed, and Egypt was no longer united.",
+    "left": "The pyramids and the Great Sphinx still stand at Giza. Egyptian art, building and much of the religion took their lasting shape in these first centuries, and for much of its later history the country went on being called \"The Two Lands\"."
+  },
+  "before": ["Upper Egypt", "Lower Egypt"],
+  "after": ["Middle Kingdom of Egypt"],
+  "map": -2199,
+  "proof": {
+    "summary": [
+      { "ref": 2, "quote": "the era of ancient Egypt that immediately follows the unification of Upper and Lower Egypt" },
+      { "ref": 1, "quote": "the period from the Third Dynasty to the Sixth Dynasty (2686–2181 BC)" },
+      { "ref": 1, "quote": "became a living god who ruled absolutely" }
+    ],
+    "began": [
+      { "ref": 2, "quote": "Before the unification of Egypt, the land was settled with autonomous villages" },
+      { "ref": 2, "quote": "The pharaohs established a national administration and appointed royal governors" },
+      { "ref": 2, "quote": "With the First Dynasty, the Egyptian capital moved from Thinis to Memphis" },
+      { "ref": 1, "quote": "The first King of the Old Kingdom was Djoser … of the Third Dynasty, who ordered the construction of a pyramid (the Step Pyramid)" },
+      { "ref": 1, "quote": "is credited with the development of building with stone" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "The Old Kingdom and its royal power reached a zenith under the Fourth Dynasty (2613–2494 BC)" },
+      { "ref": 1, "quote": "Sneferu used more stones than any other Pharaoh" },
+      { "ref": 1, "quote": "Sneferu was succeeded by his son, Khufu (2589–2566 BC), who commissioned the Great Pyramid of Giza" },
+      { "ref": 1, "quote": "They traded with Lebanon for cedar and travelled the length of the Red Sea to the Kingdom of Punt- modern-day Eritrea—for ebony, ivory, and aromatic resins" },
+      { "ref": 1, "quote": "Planks and the superstructure were tightly tied and bound together" },
+      { "ref": 1, "quote": "sent expeditions to the stone quarries and gold mines of Nubia and the mines of Sinai" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "their charge became hereditary, thus creating local dynasties largely independent from the central authority of the Pharaoh" },
+      { "ref": 1, "quote": "The country slipped into civil wars mere decades after the close of Pepi II's reign" },
+      { "ref": 1, "quote": "For at least some years between 2200 and 2150 BC, this prevented the normal flooding of the Nile" },
+      { "ref": 1, "quote": "the collapse of the Old Kingdom was followed by decades of famine and strife" },
+      { "ref": 1, "quote": "it was followed by a period of disunity" }
+    ],
+    "left": [
+      { "ref": 2, "quote": "the hallmarks of ancient Egyptian civilization, such as Egyptian art, Egyptian architecture, and many aspects of Egyptian religion, took shape during the Early Dynastic Period" },
+      { "ref": 2, "quote": "for much of Egypt's history thereafter, the country came to be known as \"The Two Lands\"" },
+      { "ref": 1, "quote": "The latter commissioned the second pyramid and (in traditional thinking) the Great Sphinx of Giza" }
+    ]
+  }
+}

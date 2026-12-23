@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 256–120 BCE",
+  "summary": "A Greek kingdom deep in Asia, in the Afghanistan, Uzbekistan, Tajikistan and Turkmenistan of today. It was rich and full of cities, some with a Greek theatre and gymnasium, and its kings carried the Greek language and Greek art as far as India.",
+  "facts": [["Capital", "Bactra, Ai-Khanoum"], ["Languages", "Greek (official), Bactrian, Sogdian, Aramaic, Pali, Sanskrit"], ["Religion", "Greek gods, Buddhism, Zoroastrianism, Hinduism"], ["Government", "Monarchy"], ["Founder", "Diodotus I"]],
+  "parts": {
+    "began": "Greeks lived in Bactria even before Alexander the Great, because the Persians had deported a Greek community there. Alexander conquered the land by 327 BCE, founded cities and settled more Greeks and Macedonians. After his death it became a part of the Seleucid Empire. About 256 BCE, or a little later, its governor, Diodotus, broke away and made himself king.",
+    "height": "An ancient historian called it the empire of a thousand cities. In Ai-Khanoum, in the north-east of today's Afghanistan, archaeologists found a Greek theatre, a gymnasium and houses with columned courtyards. King Demetrius invaded India early in the 2nd century BCE. Eucratides, who took the throne around 171 BCE, struck the largest gold coin of all the Greek kings after Alexander.",
+    "ended": "The Parthians defeated Eucratides, and around 145 BCE his own son killed him. About the same time nomads burnt Ai-Khanoum to the ground, and nobody settled there again. The weakened kingdom could not stop the peoples from the north: first the Saka, around 140 BCE, and then the Yuezhi, who took Bactria around 120 BCE.",
+    "left": "The Yuezhi learned from the Greeks. Their Kushan Empire took over Greek gods and wrote its own language, Bactrian, in Greek letters, which stayed in use until the 9th century CE. In India, Greek and Buddhist art met in a new style."
+  },
+  "before": ["Seleucid Empire", "Empire of Alexander the Great"],
+  "after": ["Kushan Empire", "Indo-Greek Kingdom", "Parthian Empire"],
+  "map": -201,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "At its peak the kingdom consisted of present-day Afghanistan, Tajikistan, Uzbekistan and Turkmenistan" }, { "ref": 1, "quote": "highly urbanized and considered one of the richest of the Orient" }],
+    "began": [{ "ref": 1, "quote": "was inhabited by Greek settlers since the time of Darius I, when the majority of the population of Barca, in Cyrenaica, was deported to the region" }, { "ref": 1, "quote": "Alexander the Great had conquered the region by 327 BC, founding many cities, most of them named Alexandria, and further settling Macedonians and other Greeks." }, { "ref": 1, "quote": "The kingdom was founded by the Seleucid satrap Diodotus I Soter in about 256 BC" }],
+    "height": [{ "ref": 1, "quote": "\"The extremely prosperous Bactrian empire of the thousand cities\", according to the historian Justin" }, { "ref": 1, "quote": "The city of Ai-Khanoum, in north-eastern Afghanistan, had all the hallmarks of a true Hellenistic city with a Greek theater, gymnasium and some houses with colonnaded courtyards." }, { "ref": 1, "quote": "invaded north-western India between 190 and 180 BC under king Demetrius, the son of Euthydemus" }, { "ref": 1, "quote": "who seems to have seized power through a coup around 171 BC" }, { "ref": 1, "quote": "the largest coins to be minted in the Hellenistic world: the largest gold coin was minted by Eucratides" }],
+    "ended": [{ "ref": 1, "quote": "Eucratides was attacked and defeated by the Parthian king Mithridates I" }, { "ref": 1, "quote": "Eucratides was killed by his own son in about 145 BC" }, { "ref": 1, "quote": "Around 140 BC, eastern Scythians (the Saka, or Sacaraucae of Greek sources)" }, { "ref": 1, "quote": "The Yuezhi further expanded southward into Bactria around 120 BC" }, { "ref": 1, "quote": "the city was burnt to the ground around that date during nomadic invasions and never re-settled" }],
+    "left": [{ "ref": 1, "quote": "They subsequently founded the Kushan Empire around 30 AD, and adopted the Greek alphabet to write their language and added Greek deities to their pantheon." }, { "ref": 1, "quote": "continued to be written in the Greek script until the 9th century AD" }, { "ref": 1, "quote": "leading to a new style of syncretic art called Greco-Buddhist art" }]
+  }
+}

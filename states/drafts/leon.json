@@ -1,0 +1,146 @@
+{
+  "asOf": "2026-12-23",
+  "when": "910–1230",
+  "summary": "A Christian kingdom in north-western Spain, for a long time the most important on the peninsula. Castile and Portugal were once counties of it. Its parliament of 1188 was the first in Europe with representatives of the citizens.",
+  "facts": [
+    [
+      "Capital",
+      "León"
+    ],
+    [
+      "Languages",
+      "Old Leonese, Galician-Portuguese, Castilian, Latin, Mozarabic"
+    ],
+    [
+      "Religion",
+      "Latin Christianity, with a Jewish minority"
+    ],
+    [
+      "Government",
+      "Feudal monarchy"
+    ],
+    [
+      "Founder",
+      "García I"
+    ]
+  ],
+  "parts": {
+    "began": "Three sons of Alfonso III of Asturias took the crown from their father and, it seems, divided his kingdom. García received León. In 910 he moved the capital from Oviedo to the city of León, which a Roman legion had founded long before. Settlers followed from the north to the high plains; their churches mixed Visigothic, Islamic and Byzantine forms.",
+    "height": "In the 11th century the Caliphate of Córdoba fell apart, and its small successor states paid the Christian kings for peace and help. Ferdinand I of León became hugely rich in this way. In 1085 Alfonso VI took Toledo, the first large city of the Muslim south to fall to Christians. Pilgrims from Western Europe crossed the country on the Way of Saint James.",
+    "ended": "Castile separated from León in the 10th century and Portugal in 1139. Alfonso IX wanted his daughters Sancha and Dulce to rule León after him. But when he died in 1230, his son Ferdinand III, already king of Castile, invaded and took the crown. He needed two years to put down the revolts. León then became a part of the Crown of Castile.",
+    "left": "León remained a kingdom in name until 1833, when Spain was divided into new provinces, among them León, Zamora and Salamanca. The University of Salamanca was founded in 1212 under the last king who ruled León alone."
+  },
+  "before": [
+    "Kingdom of Asturias",
+    "Kingdom of Galicia"
+  ],
+  "after": [
+    "Crown of Castile",
+    "Portugal"
+  ],
+  "map": 1046,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The Kingdom of León continued to be the most important of all those of the Iberian Peninsula"
+      },
+      {
+        "ref": 1,
+        "quote": "The County of Castile split off in 931, and the County of Portugal separated to become the independent Kingdom of Portugal in 1139"
+      },
+      {
+        "ref": 1,
+        "quote": "summoning in 1188 the first parliament with representation of the citizenry ever seen in Europe, the Cortes of León"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "It is generally assumed that the old Asturian kingdom was divided among the three sons of Alfonso III of Asturias: García (León), Ordoño (Galicia) and Fruela (Asturias), as all three participated in deposing their father"
+      },
+      {
+        "ref": 1,
+        "quote": "It was founded in 910, when the Christian princes of Asturias along the northern coast of the peninsula shifted their capital from Oviedo to the city of León"
+      },
+      {
+        "ref": 1,
+        "quote": "The city of León was founded by the Legio VII Gemina"
+      },
+      {
+        "ref": 1,
+        "quote": "repopulating the Meseta high plains, with people coming from Galicia and especially from Asturias and León"
+      },
+      {
+        "ref": 1,
+        "quote": "Mozarabic art is a mixing of Visigoth, Islamic, and Byzantine elements. Notable examples of the Mozarabic style are the Leonese churches"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "When internal dissensions divided Al-Andalus' loyalties in the 11th century, leading to the age of smaller Taifa successor states of the Caliphate"
+      },
+      {
+        "ref": 1,
+        "quote": "to demand payments (parias) instead, in return for favours to particular factions or as simple extortion"
+      },
+      {
+        "ref": 1,
+        "quote": "became hugely wealthy from the parias of the Taifas"
+      },
+      {
+        "ref": 1,
+        "quote": "The 1085 taking of Toledo by Alfonso VI of León was seen as an epochal event in medieval Iberia, as Toledo was the first major Andalusi city conquered by Christians"
+      },
+      {
+        "ref": 1,
+        "quote": "The Way of Saint James called pilgrims from Western Europe"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "The County of Castile split off in 931"
+      },
+      {
+        "ref": 1,
+        "quote": "had won independence in 1139 to become the Kingdom of Portugal"
+      },
+      {
+        "ref": 1,
+        "quote": "designated his heirs as Sancha and Dulce, the daughters of his first wife"
+      },
+      {
+        "ref": 1,
+        "quote": "when Alfonso IX died in 1230, his son by Berenguela of Castile, Ferdinand III of Castile, invaded León and assumed the crown"
+      },
+      {
+        "ref": 1,
+        "quote": "King Ferdinand III needed two years to suppress the secessionist revolts"
+      },
+      {
+        "ref": 1,
+        "quote": "It remained from then on and up to 1833 a constituent realm of the Crown of Castile"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "up to 1833 a constituent realm of the Crown of Castile and then the Spanish Crown"
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: 1833 territorial division of Spain"
+      },
+      {
+        "ref": 1,
+        "quote": "was divided into León, Zamora, and Salamanca provinces"
+      },
+      {
+        "ref": 1,
+        "quote": "founding the University of Salamanca in 1212"
+      }
+    ]
+  }
+}

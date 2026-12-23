@@ -1,0 +1,133 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1912–1949",
+  "summary": "The republic that replaced the last emperor of China in 1912. It rarely controlled the whole country: warlords, a Japanese invasion and a civil war pulled it apart. In 1949 its government went to Taiwan, where it remains.",
+  "facts": [
+    [
+      "Capital",
+      "Beijing, Nanjing"
+    ],
+    [
+      "Main cities",
+      "Shanghai (the largest)"
+    ],
+    [
+      "Languages",
+      "Standard Chinese"
+    ],
+    [
+      "Government",
+      "Republic; one-party state under the Kuomintang from 1928"
+    ],
+    [
+      "Founder",
+      "Sun Yat-sen, the first provisional president"
+    ]
+  ],
+  "parts": {
+    "began": "An uprising in Wuchang in October 1911 grew into a revolution against the Qing dynasty. On 1 January 1912 the revolutionaries proclaimed a republic under Sun Yat-sen, and in February the last emperor abdicated. Sun soon left the presidency to Yuan Shikai, who led an army. Yuan even tried to become emperor himself. When he died in 1916, military commanders divided the country among themselves.",
+    "height": "In 1926 Chiang Kai-shek marched north from Guangzhou with the army of the Kuomintang, the nationalist party. By 1928 he had united the country, at least in name, with Nanjing as the capital. The next years, until 1937, brought some prosperity. But it was a dictatorship of one party, which persecuted the Communists, and it never got a firm hold on the villages.",
+    "ended": "Japan took Manchuria in 1931 and invaded the rest of China in 1937. Its troops murdered and raped masses of people in Nanjing. Japan surrendered in 1945, and the civil war between the Kuomintang and the Communists began again. Both sides also massacred civilians. The Communists won and proclaimed the People's Republic of China in October 1949, and the old government retreated to Taiwan.",
+    "left": "The Republic of China still exists on Taiwan, and 10 October, the day of the uprising of 1911, is its national day. The People's Republic governs the mainland. The two sides never signed a peace treaty."
+  },
+  "before": [
+    "Qing dynasty"
+  ],
+  "after": [
+    "China",
+    "Taiwan"
+  ],
+  "map": 1912,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "Central authority waxed and waned in response to warlordism (1915–1928), a Japanese invasion (1937–1945), and a full-scale civil war (1927–1949)"
+      },
+      {
+        "ref": 1,
+        "quote": "the ROC government retreated to Taiwan, where it remains to date"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "which itself began with the Wuchang uprising on 10 October 1911, successfully overthrowing the Qing dynasty"
+      },
+      {
+        "ref": 1,
+        "quote": "The Republic of China was officially proclaimed on 1 January 1912 by revolutionaries under Sun Yat-sen, who became provisional president of the new republic. Puyi, the final Qing emperor, abdicated on 12 February 1912. Sun served briefly before handing the presidency to Yuan Shikai, the leader of the Beiyang Army."
+      },
+      {
+        "ref": 1,
+        "quote": "In 1915, Yuan attempted to replace the Republic with his own imperial dynasty until popular unrest forced him to back down. After he died in 1916, the country fragmented between local commanders of the Beiyang Army"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "In 1926, Chiang led the Northern Expedition with the intention of defeating the Beiyang warlords and unifying the country."
+      },
+      {
+        "ref": 1,
+        "quote": "the two parties cooperated to build a revolutionary base in Guangzhou"
+      },
+      {
+        "ref": 1,
+        "quote": "By 1928, Chiang's army overthrew the Beiyang government and unified the entire nation, at least nominally"
+      },
+      {
+        "ref": 1,
+        "quote": "While there was relative prosperity during the Nanjing decade (1927–1937)"
+      },
+      {
+        "ref": 1,
+        "quote": "the authoritarian, one-party military dictatorship of the nationalist Kuomintang party (KMT). Neither the Nanjing government nor the earlier Beiyang government succeeded in consolidating governance in rural China."
+      },
+      {
+        "ref": 1,
+        "quote": "purged the Communists"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "In 1931, Japan invaded Manchuria, followed by a full-scale invasion of China in 1937."
+      },
+      {
+        "ref": 1,
+        "quote": "The capital, Nanking fell in December 1937, which was followed by mass murders and rapes known as the Nanjing Massacre."
+      },
+      {
+        "ref": 1,
+        "quote": "Japan surrendered in September 1945"
+      },
+      {
+        "ref": 1,
+        "quote": "Civil war resumed, and the CCP's People's Liberation Army began to gain the upper hand in 1948. The People's Republic of China was proclaimed in October 1949 amid the ROC's exodus to Taiwan."
+      },
+      {
+        "ref": 1,
+        "quote": "both the Nationalists and Communists carried out mass atrocities, with millions of non-combatants killed by both sides"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "which is now celebrated annually as the ROC's national day"
+      },
+      {
+        "ref": 1,
+        "quote": "the ROC government retreated to Taiwan, where it remains to date"
+      },
+      {
+        "ref": 3,
+        "quote": "no armistice or peace treaty has ever been signed"
+      },
+      {
+        "ref": 3,
+        "quote": "with the ROC in Taiwan and the PRC on the mainland"
+      }
+    ]
+  }
+}

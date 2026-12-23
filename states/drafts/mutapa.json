@@ -1,0 +1,125 @@
+{
+  "asOf": "2026-12-23",
+  "when": "15th–19th centuries",
+  "summary": "A Shona empire between the Zimbabwean Plateau and the Zambezi. Its gold drew Portuguese traders, priests and soldiers, who for a time made its ruler their vassal.",
+  "facts": [
+    [
+      "Capital",
+      "Several places, among them Zvongombe"
+    ],
+    [
+      "Languages",
+      "Shona"
+    ],
+    [
+      "Religion",
+      "Shona traditional religion"
+    ],
+    [
+      "Government",
+      "Monarchy under the Mwenemutapa, \"lord of the conquered land\""
+    ],
+    [
+      "Founder",
+      "Nyatsimba Mutota, according to tradition"
+    ]
+  ],
+  "parts": {
+    "began": "Shona tradition says that people from Great Zimbabwe slowly moved north. In the 15th century a hunter and warrior, Nyatsimba Mutota, is said to have conquered the land of Dande and built a stone enclosure there as his capital. He may be only a symbol: no tradition written down before the 1860s names him as the founder.",
+    "height": "By tradition a later king, Matope, conquered land as far as the Indian Ocean. Foreigners had to pay the ruler a tax, the kuruva, before they could trade. The Portuguese, who held the port of Sofala from 1506, wanted the gold for themselves. They sent a Jesuit to convert the ruler and then an army to take the mines, but that invasion failed.",
+    "ended": "In wars over the throne some rivals called in the Portuguese, who made the ruler their vassal in 1629. In 1678 a later ruler, Mukombwe, threw off this bond. But the empire lost the plateau, and from 1723 its capital was down in the Zambezi Valley. In 1884 the Portuguese attacked, and a year later they annexed what was left.",
+    "left": "In 1890 the former lands were divided between Portugal and Britain. But by 1901 a ruler named Chioko, who dreamed of restoring the empire, held most of what is now Tete Province in Mozambique."
+  },
+  "before": [
+    "Great Zimbabwe"
+  ],
+  "after": [
+    "Rozvi Empire",
+    "Portuguese Mozambique"
+  ],
+  "map": 1530,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "was a Shona empire in the north of the Zimbabwean Plateau"
+      },
+      {
+        "ref": 1,
+        "quote": "aiming to gain control of its gold reserves"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Shona tradition says that some Karanga from Great Zimbabwe migrated slowly to the northern Zimbabwean Plateau"
+      },
+      {
+        "ref": 1,
+        "quote": "Mutota is said to have been an hunter-warrior in the militaristic Nzou Samanyanga clan, which he led to conquer Dande. He established the capital of the nascent Mutapa Kingdom at Chitako-Changonya Hill where he built a stone enclosure"
+      },
+      {
+        "ref": 1,
+        "quote": "Mutota may have been a symbolic figure, as there is no mention of him as Mutapa's founder in traditions recorded before the 1860s"
+      },
+      {
+        "ref": 1,
+        "quote": "year_leader1: 15th century"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "the kuruva (a tax granting permission to trade in Mutapa)"
+      },
+      {
+        "ref": 1,
+        "quote": "in 1506 the Portuguese gained control of Sofala"
+      },
+      {
+        "ref": 1,
+        "quote": "who sought to convert the Mwenemutapa to Christianity"
+      },
+      {
+        "ref": 1,
+        "quote": "the Portuguese Crown sent Francisco Barreto to lead an army and invade and conquer Mutapa, aiming to gain control of its gold reserves"
+      },
+      {
+        "ref": 1,
+        "quote": "abandoned plans of conquering Mutapa"
+      },
+      {
+        "ref": 1,
+        "quote": "traditions vary on whether Matope extended his rule to the Indian Ocean at this time or just before his death"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Portuguese vassal … date_event1: 1629–late-17th century"
+      },
+      {
+        "ref": 1,
+        "quote": "Mukombwe fought a conflict against the Portuguese, and refused to acknowledge their suzerainty in 1678"
+      },
+      {
+        "ref": 1,
+        "quote": "From 1723 onwards the capital was located in the Zambezi Valley rather than on the Plateau"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1884 the Portuguese attacked Mutapa and curtailed Dzuda's power, annexing Chidima a year later"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The British ultimatum to the Portuguese in 1890 led to the partition of Mutapa's former territories between the two colonial powers"
+      },
+      {
+        "ref": 1,
+        "quote": "by 1901 Chioko's forces (with Mapondera leading the military) were in control of most of modern-day Tete Province, as his dream of re-establishing the Mutapa Empire's former glory neared realisation"
+      }
+    ]
+  }
+}

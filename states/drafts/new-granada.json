@@ -1,0 +1,146 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1717–1822",
+  "summary": "The north of South America under Spain: today's Colombia, Ecuador, Panama and Venezuela, governed from Bogotá. Mountains and bad roads kept its parts away from each other, and after independence they did not stay together.",
+  "facts": [
+    [
+      "Capital",
+      "Santa Fe de Bogotá"
+    ],
+    [
+      "Languages",
+      "Spanish and native languages, among them Chibchan and Arawakan ones"
+    ],
+    [
+      "Religion",
+      "Catholicism"
+    ],
+    [
+      "Government",
+      "A viceroy under the king of Spain"
+    ]
+  ],
+  "parts": {
+    "began": "Bogotá was under the viceroy in Lima, and messages between the two cities took too long. So in 1717 King Philip V made the north a viceroyalty of its own. Six years later it was closed because there was not enough money. In 1739 it was set up again, now with Panama.",
+    "height": "In 1810 a little more than 2 million people lived here. Spain never had firm control: from 1777 Caracas had its own government, and Quito did mostly what it wanted. The Wayuu in the far north were never conquered. In 1769 they rose with guns from English and Dutch smugglers and burned nearly all the Spanish settlements of their region.",
+    "ended": "In 1810 a movement for independence took over. Spain won the land back in 1816, but not for long. In 1819 Simón Bolívar led an army across the Andes and defeated the royal troops at Boyacá. The Spanish side was beaten in today's Colombia in 1822 and in Venezuela in 1823, and the land became a republic, now called Gran Colombia.",
+    "left": "Gran Colombia soon broke up into Ecuador, Venezuela and the Republic of New Granada. That republic kept the old name until 1858 and later became Colombia. Some scholars see the roots of the separate countries already in the separate governments of the colonial time."
+  },
+  "before": [
+    "Viceroyalty of Peru",
+    "New Spain"
+  ],
+  "after": [
+    "United Provinces of New Granada",
+    "Gran Colombia"
+  ],
+  "map": 1799,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "corresponding to modern Colombia, Ecuador, Panama and Venezuela"
+      },
+      {
+        "ref": 1,
+        "quote": "the limited range of proper roads made travel and communications within the viceroyalty difficult"
+      },
+      {
+        "ref": 1,
+        "quote": "which the unifying efforts of Simón Bolívar could not overcome"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "in 1717 the slowness of communications between the two capitals led to the creation of an independent Viceroyalty of New Granada"
+      },
+      {
+        "ref": 1,
+        "quote": "leader1: Philip V"
+      },
+      {
+        "ref": 1,
+        "quote": "it was suspended in 1723 for financial problems"
+      },
+      {
+        "ref": 1,
+        "quote": "The territory corresponding to Panama was incorporated in 1739"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year2: 1810 … stat_pop2: 2,150,000"
+      },
+      {
+        "ref": 1,
+        "quote": "control from Spain was never very effective"
+      },
+      {
+        "ref": 1,
+        "quote": "autonomous Captaincy General in Caracas in 1777 and the preservation of the older Audiencia of Quito, nominally subject to the Viceroy but for most purposes independent"
+      },
+      {
+        "ref": 1,
+        "quote": "The Spanish had never subjugated the Wayuu"
+      },
+      {
+        "ref": 1,
+        "quote": "Many had firearms acquired from English and Dutch smugglers"
+      },
+      {
+        "ref": 1,
+        "quote": "to take nearly all the settlements of the region, which they burned"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "the independence movement suspended it again in 1810"
+      },
+      {
+        "ref": 1,
+        "quote": "event5: Reconquest … date_event5: 3 September 1816"
+      },
+      {
+        "ref": 1,
+        "quote": "Bolivar led an army over the Andes and captured New Granada after a quick campaign that ended at the Battle of Boyacá, on 7 August 1819"
+      },
+      {
+        "ref": 1,
+        "quote": "The pro-Spanish resistance was defeated in 1822 in the present territory of Colombia"
+      },
+      {
+        "ref": 1,
+        "quote": "uniting in a republic now known as Gran Colombia"
+      },
+      {
+        "ref": 1,
+        "quote": "and in 1823 in Venezuela"
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Battle of Pichincha"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "With the dissolution of Gran Colombia, the states of Ecuador, Venezuela, and the Republic of New Granada were created"
+      },
+      {
+        "ref": 1,
+        "quote": "lasted from 1831 to 1858"
+      },
+      {
+        "ref": 1,
+        "quote": "The name \"Colombia\" reappeared"
+      },
+      {
+        "ref": 1,
+        "quote": "Some analysts also consider that these measures reflected a degree of local traditions that eventually contributed to the differing political and national differences"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-12-23",
+  "when": "16th–11th centuries BCE",
+  "summary": "Egypt at the peak of its power, when it ruled an empire from Nubia to Syria. This is the Egypt of Tutankhamun, Nefertiti and Ramesses II, of the temple of Luxor and the tombs in the Valley of the Kings.",
+  "facts": [
+    ["Capital", "Thebes, Amarna, Thebes again, Pi-Ramesses, Memphis"],
+    ["Languages", "Egyptian, Kushite, Canaanite, Amorite"],
+    ["Religion", "Egyptian religion; for a short time the worship of the Aten"],
+    ["Government", "Absolute monarchy under a god-king"],
+    ["Founder", "Ahmose I"]
+  ],
+  "parts": {
+    "began": "Kings of Thebes fought the Hyksos, foreign rulers who held the north. Ahmose I finished the war and made Egypt one country again, at some time between 1570 and 1544 BCE. He then marched on into the lands east of Egypt, so that no one from there would invade again.",
+    "height": "Thutmose III led at least 16 campaigns in 20 years and ruled from the Euphrates to Nubia. Under Amenhotep III the court was at its wealthiest. Then Akhenaten gave up the old gods for one, the Aten, and moved the capital into the desert; Tutankhamun undid this. Later Ramesses II fought the Hittites and then made peace.",
+    "ended": "Ramesses III beat back the Sea Peoples, raiders who came by ship and by land, but the wars slowly drained the treasury. His heirs quarrelled, the Nile floods failed, and famine and corruption spread. When Ramesses XI died in 1077 BCE, the high priests of Amun already ruled the south, and another man, Smendes, the north.",
+    "left": "Abu Simbel, the temple of Luxor and the royal tombs are among its buildings. The title \"pharaoh\", at first the name of the king's palace, was used for the king himself from this time on. Sea Peoples who settled in Canaan may have helped to form the five Philistian cities there."
+  },
+  "before": ["Middle Kingdom of Egypt", "Hyksos"],
+  "after": ["Late Egypt"],
+  "map": -1399,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "It was the most prosperous time for ancient Egypt and marked the peak of its power" },
+      { "ref": 1, "quote": "including Ahmose I, Hatshepsut, Thutmose III, Amenhotep III, Akhenaten, and Tutankhamun" },
+      { "ref": 1, "quote": "the tomb he built for his sons (many of whom he outlived) in the Valley of the Kings" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "He continued the campaigns of his father Seqenenre Tao and of Kamose against the Hyksos until he reunified the country once more" },
+      { "ref": 1, "quote": "the establishment of the New Kingdom has been placed between 1570 and 1544 BC" },
+      { "ref": 1, "quote": "Ahmose would then continue to campaign in the Levant, the home of the Hyksos, to prevent any future invasions on Egypt" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "Thutmose III conducted at least 16 campaigns in 20 years" },
+      { "ref": 1, "quote": "conquered much of the Near East from the Euphrates to Nubia" },
+      { "ref": 1, "quote": "The wealthiest of all the kings of this dynasty is Amenhotep III, who built the Luxor Temple" },
+      { "ref": 1, "quote": "His worship of the Aten as his personal deity is often interpreted as history's first instance of monotheism" },
+      { "ref": 1, "quote": "shifted from the old capital of Thebes (Waset) to the desert plain of Akhet-Aten (modern-day Amarna)" },
+      { "ref": 1, "quote": "The Amarna Period ended when Tutankhamun moved the capital back to Thebes and restored the polytheistic religion" },
+      { "ref": 1, "quote": "after years of conflict, a peace treaty was concluded between the two states" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "under the term \"Sea Peoples\", including a naval engagement and a land battle" },
+      { "ref": 1, "quote": "The heavy cost of this warfare slowly drained Egypt's treasury" },
+      { "ref": 1, "quote": "Ramesses III's death was followed by years of bickering among his heirs" },
+      { "ref": 1, "quote": "Egypt was increasingly beset by droughts, below-normal flooding of the Nile, famine, civil unrest, and corruption of officials" },
+      { "ref": 1, "quote": "the High Priests of Amun at Thebes became the de facto rulers of Upper Egypt, and Smendes controlled Lower Egypt in the north, even before Rameses XI's death" },
+      { "ref": 1, "quote": "year_leader2: 1077 BC" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Ramesses II constructed many large monuments, including the archaeological complex of Abu Simbel" },
+      { "ref": 1, "quote": "The term pharaoh, originally the name of the king's palace, became a form of address for the person who was king during his reign" },
+      { "ref": 1, "quote": "Their presence in Canaan may have contributed to the formation of new states, such as the Philistian pentapolis" }
+    ]
+  }
+}

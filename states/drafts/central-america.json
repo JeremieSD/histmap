@@ -1,0 +1,125 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1823–1839",
+  "summary": "Five countries of today as one republic: Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica. It broke apart after sixteen years of quarrels and civil wars, but plans to unite the five again have come back ever since.",
+  "facts": [
+    [
+      "Capital",
+      "Guatemala City, Sonsonate, San Salvador"
+    ],
+    [
+      "Languages",
+      "Spanish and indigenous languages"
+    ],
+    [
+      "Religion",
+      "Catholicism"
+    ],
+    [
+      "Government",
+      "Federal republic of five states"
+    ]
+  ],
+  "parts": {
+    "began": "Central America declared its independence from Spain in 1821 and joined the Mexican Empire a few months later. In 1823 it left Mexico and became a federation, with a constitution like that of the United States. It came out of an unequal society: Spaniards had owned most of the land, and indigenous people had done most of the work.",
+    "height": "In 1824 the republic had about 1.3 million people, and in 1836 about 1.9 million. It was always short of money. It sold too few farm products abroad, had trouble collecting taxes and could not pay back its foreign loans. Liberals and conservatives fought a civil war from 1827 to 1829; the liberals won, and their leader, Francisco Morazán, became president.",
+    "ended": "In 1838 a second civil war began, and Nicaragua, Honduras and Costa Rica left the federation. The government went out of office in early 1839, and no new one was elected. In April 1839 Rafael Carrera, the ruler of Guatemala, declared the republic dissolved. El Salvador was the last to declare its independence, in 1841.",
+    "left": "The five states have tried several times to unite again, by treaties and by war. In 1885 Justo Rufino Barrios, president of Guatemala, was killed when he invaded El Salvador for this aim. No union of all five lasted more than a year. Today they work together in the Central American Integration System."
+  },
+  "before": [
+    "New Spain",
+    "First Mexican Empire"
+  ],
+  "after": [
+    "Guatemala",
+    "El Salvador",
+    "Honduras",
+    "Nicaragua",
+    "Costa Rica"
+  ],
+  "map": 1828,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "The republic was composed of five states (Costa Rica, El Salvador, Guatemala, Honduras, and Nicaragua)"
+      },
+      {
+        "ref": 1,
+        "quote": "The republic was politically unstable, experiencing civil wars, rebellions, and insurrections"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "declared its independence from the Spanish Empire in September 1821, it was annexed by the First Mexican Empire in January 1822 before regaining its independence and forming a federal republic in 1823"
+      },
+      {
+        "ref": 1,
+        "quote": "based on that of the federal government of the United States"
+      },
+      {
+        "ref": 1,
+        "quote": "Spaniards owned most of the region's land and wealth, and indigenous people composed most of its labor force"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "stat_year1: 1824 … stat_pop1: 1,287,491"
+      },
+      {
+        "ref": 1,
+        "quote": "stat_year2: 1836 … stat_pop2: 1,900,000"
+      },
+      {
+        "ref": 1,
+        "quote": "Agricultural exports were insufficient and the federal government was unable to repay its foreign loans"
+      },
+      {
+        "ref": 1,
+        "quote": "the federal government's inability to collect taxes"
+      },
+      {
+        "ref": 1,
+        "quote": "From 1827 to 1829, it fell into a civil war between conservatives who supported Arce and liberals who opposed him. Liberal politician Francisco Morazán led the liberals to victory, and was elected president in 1830"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "The republic descended into a second civil war from 1838 to 1840"
+      },
+      {
+        "ref": 1,
+        "quote": "Nicaragua seceded from the Federal Republic of Central America on 30 April 1838. Honduras did the same on 26 October, followed by Costa Rica on 15 November"
+      },
+      {
+        "ref": 1,
+        "quote": "They had no successors, since no federal election was held"
+      },
+      {
+        "ref": 1,
+        "quote": "On 17 April, Guatemalan President Rafael Carrera issued a decree dissolving the Federal Republic of Central America"
+      },
+      {
+        "ref": 1,
+        "quote": "On 30 January 1841, El Salvador declared independence"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "to reunify Central America through diplomatic and military means, but none succeeded in uniting all five former members for more than one year"
+      },
+      {
+        "ref": 1,
+        "quote": "Barrios invaded El Salvador on 29 March 1885 to force it to join the Central American Union, and was killed"
+      },
+      {
+        "ref": 1,
+        "quote": "are members of the Central American Integration System (SICA)"
+      }
+    ]
+  }
+}

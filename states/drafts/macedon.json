@@ -1,0 +1,134 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 650–168 BCE",
+  "summary": "A kingdom on the northern edge of ancient Greece. For centuries it was small and often in danger. In the 4th century BCE Philip II made it the master of the Greek cities, and his son Alexander the Great led its army as far as the Indus River.",
+  "facts": [
+    [
+      "Capital",
+      "Aigai, then Pella"
+    ],
+    [
+      "Languages",
+      "Ancient Macedonian and Greek"
+    ],
+    [
+      "Religion",
+      "Greek polytheism"
+    ],
+    [
+      "Government",
+      "Hereditary monarchy"
+    ]
+  ],
+  "parts": {
+    "began": "Kings of the Argead family made Aigai, in the north of today's Greece, their capital in the mid-7th century BCE; the founders named by tradition belong to legend. The kingdom stood outside the world of Athens and Sparta. For a time it obeyed Persia, and its soldiers fought against the Greeks in 479 BCE. Illyrians and Athenians invaded it.",
+    "height": "Philip II, king from 359 BCE, built a new army of foot soldiers with pikes. In 338 BCE he defeated Athens and Thebes. When Thebes rebelled, his son Alexander burned it down, killed 6,000 people and took 30,000 prisoner. Then he conquered the Persian Empire. After Alexander's death in 323 BCE his generals divided these lands, but Macedon remained one of the great Greek kingdoms.",
+    "ended": "Many Macedonians had left for Egypt and Asia, so the kingdom was short of men. King Philip V made an alliance with Hannibal, the enemy of Rome, in 215 BCE, and a series of wars with Rome followed. In 168 BCE the Romans beat the last king, Perseus, at Pydna and abolished the monarchy. Twenty years later Macedonia was a Roman province.",
+    "left": "Its conquests spread Greek language and culture over western Asia and North Africa. A region of Greece and the country North Macedonia have their names from it. The city of Thessalonica, founded by the ruler Cassander, is named after his wife."
+  },
+  "before": [
+    "Greek city-states",
+    "Achaemenid Empire"
+  ],
+  "after": [
+    "Roman Republic",
+    "Empire of Alexander the Great"
+  ],
+  "map": -199,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "an ancient kingdom on the periphery of Archaic and Classical Greece"
+      },
+      {
+        "ref": 1,
+        "quote": "conquered territory that stretched as far as the Indus River"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "one of the earliest Argead kings established Aigai (modern Vergina) as their capital in the mid-7th centuryBC"
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Legendary foundation by Caranus or Perdiccas I"
+      },
+      {
+        "ref": 1,
+        "quote": "outside of the area dominated by the city-states of Athens, Sparta, and Thebes, and briefly subordinate to the Achaemenid Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "Macedonian soldiers fought on the side of the Persians at the 479BC Battle of Platea"
+      },
+      {
+        "ref": 1,
+        "quote": "owing to a massive invasion by the Illyrians led by Bardylis"
+      },
+      {
+        "ref": 1,
+        "quote": "an Athenian invasion led by Timotheus"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "During the reign of king PhilipII (359–336 BC)"
+      },
+      {
+        "ref": 1,
+        "quote": "With a reformed army containing phalanxes wielding the sarissa pike, PhilipII defeated the old powers of Athens and Thebes at the Battle of Chaeronea in 338BC."
+      },
+      {
+        "ref": 1,
+        "quote": "he overthrew the Achaemenid Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "After Alexander's death in 323BC, the ensuing wars of the Diadochi, and the partitioning of Alexander's short-lived empire, Macedonia remained a Greek cultural and political centre"
+      },
+      {
+        "ref": 1,
+        "quote": "Alexander's forces killed 6,000 Thebans, took 30,000 inhabitants as prisoners of war, and burned the city to the ground"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Macedonians then migrated to Egypt and parts of Asia, but the intensive colonization of foreign lands sapped the available manpower in Macedonia proper, weakening the kingdom"
+      },
+      {
+        "ref": 1,
+        "quote": "In 215 BC, at the height of the Second Punic War with the Carthaginian Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "a treaty composed by Hannibal declaring an alliance with PhilipV"
+      },
+      {
+        "ref": 1,
+        "quote": "At the end of the Third Macedonian War in 168BC, the Macedonian monarchy was abolished and replaced by Roman client states. A short-lived revival of the monarchy during the Fourth Macedonian War in 150–148BC ended with the establishment of the Roman province of Macedonia."
+      },
+      {
+        "ref": 1,
+        "quote": "event_end: Battle of Pydna"
+      },
+      {
+        "ref": 1,
+        "quote": "leader12: Perseus (last)"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Thessalonica by the usurper Cassander (named after his wife Thessalonike of Macedon)"
+      },
+      {
+        "ref": 1,
+        "quote": "the diffusion of Greek culture and language cemented by Alexander's conquests in West Asia and North Africa"
+      }
+    ]
+  }
+}

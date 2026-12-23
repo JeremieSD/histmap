@@ -1,0 +1,123 @@
+{
+  "asOf": "2026-12-23",
+  "when": "c. 1050–1147",
+  "summary": "An empire made by desert nomads: Berbers from what is now Mauritania and the Western Sahara, united by a strict religious reform. It stretched from the Sahara to Spain, and it was the first to join north-west Africa and Muslim Spain under one ruler.",
+  "facts": [
+    [
+      "Capital",
+      "Azuggi, Aghmat, Marrakesh"
+    ],
+    [
+      "Languages",
+      "Arabic (official), Berber languages, Mozarabic"
+    ],
+    [
+      "Religion",
+      "Sunni Islam, with Christian and Jewish minorities"
+    ],
+    [
+      "Government",
+      "Hereditary monarchy"
+    ]
+  ],
+  "parts": {
+    "began": "The Lamtuna, Gudala and Massufa, nomads of the western Sahara, joined in the 11th century under a preacher, Abdallah ibn Yasin. He taught that it was a duty to force a strict form of Sunni Islam on others. They went north, crossed the High Atlas mountains in 1058 and later founded a new capital, Marrakesh, probably in 1070.",
+    "height": "In the 1080s the small Muslim kingdoms of Spain asked for help against their Christian neighbours. The Almoravids beat a Christian army at Sagrajas in 1086. From 1090 they took the Muslim kingdoms for themselves. In the early 12th century they held Seville, Lisbon and Zaragoza, but most land that the Christians had won before stayed lost.",
+    "ended": "The tide turned with the loss of Zaragoza in 1118. In the 1120s a new religious movement of Berbers, the Almohads, began a revolt in Morocco. In 1147 the Almohads took Marrakesh and killed the last ruler, Ishaq ibn Ali. The Almoravids who still fought on withdrew to the Balearic Islands in 1155, and later to the east of North Africa.",
+    "left": "Marrakesh is their foundation. Under their rule Islam spread further in the Sahara region, towns grew in the western part of North Africa, and closer contact between Muslim Spain and Africa brought new developments in culture."
+  },
+  "before": [
+    "Zenata kingdoms",
+    "Taifa kingdoms",
+    "Barghawata Confederacy"
+  ],
+  "after": [
+    "Almohad Caliphate",
+    "Taifa kingdoms"
+  ],
+  "map": 1111,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "This united the Maghreb and al-Andalus politically for the first time"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Almoravids emerged from a coalition of the Lamtuna, Gudala, and Massufa, nomadic Berber tribes living in what is now Mauritania and the Western Sahara"
+      },
+      {
+        "ref": 1,
+        "quote": "sought to forcibly impose a rigorist and orthodox Maliki Sunni Islam on the world around them"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1058, they crossed the High Atlas and conquered Aghmat"
+      },
+      {
+        "ref": 1,
+        "quote": "The year 1070, given by Ibn Idhari, is more commonly used by modern historians"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "By the 1080s, local Muslim rulers in al-Andalus (the Iberian Peninsula) were requesting Ibn Tashfin's help against the encroaching Christian kingdoms to the north"
+      },
+      {
+        "ref": 1,
+        "quote": "with the Battle of Sagrajas in 1086 among their signature victories"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1090, Ibn Tashfin returned to al-Andalus yet again, but by this point he seemed to have given up on the Taifa kings and now intended to take direct control of the region"
+      },
+      {
+        "ref": 1,
+        "quote": "In September 1091, al-Mu'tamid surrendered Seville to the Almoravids"
+      },
+      {
+        "ref": 1,
+        "quote": "occupying Lisbon and Santarém"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1115, the new governor of Zaragoza"
+      },
+      {
+        "ref": 1,
+        "quote": "In general, they had not reconquered any of the lands lost to the Christian kingdoms in the previous century"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "Almoravid power in al-Andalus began to decline after the loss of Zaragoza in 1118"
+      },
+      {
+        "ref": 1,
+        "quote": "the Masmuda-led Almohad rebellion initiated in the Maghreb by Ibn Tumart in the 1120s"
+      },
+      {
+        "ref": 1,
+        "quote": "The last Almoravid ruler, Ishaq ibn Ali, was killed when the Almohads captured Marrakesh in 1147"
+      },
+      {
+        "ref": 1,
+        "quote": "Also in 1155, the remaining Almoravids were forced to retreat to the Balearic Islands and later Ifriqiya"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "they founded the city of Marrakesh as a capital"
+      },
+      {
+        "ref": 1,
+        "quote": "The Almoravid period also contributed significantly to the Islamization of the Sahara region and to the urbanization of the western Maghreb, while cultural developments were spurred by increased contact between al-Andalus and Africa"
+      }
+    ]
+  }
+}

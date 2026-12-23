@@ -1,0 +1,120 @@
+{
+  "asOf": "2026-12-23",
+  "when": "260–274",
+  "summary": "Gaul, Britain, Spain and the Rhine frontier under emperors of their own, at a time when the Roman Empire was close to falling apart. It copied the government of Rome, never tried to take Italy, and came back under Rome in 274.",
+  "facts": [
+    [
+      "Capital",
+      "Cologne, then Trier"
+    ],
+    [
+      "Languages",
+      "Latin and regional languages"
+    ],
+    [
+      "Government",
+      "Rule by an emperor, on the Roman model"
+    ],
+    [
+      "Founder",
+      "Postumus"
+    ]
+  ],
+  "parts": {
+    "began": "The Sasanian Empire had captured the emperor Valerian in the east, and his son Gallienus had little control over the empire. Postumus, the governor who guarded the Rhine, had just beaten an invasion by the Franks. In 260 he besieged Cologne, had the son of Gallienus put to death there, and ruled the west as an emperor.",
+    "height": "At its largest, under Postumus, it reached over Gaul, Britain, Spain and the Roman lands on the Rhine. He did not march on Italy. Instead he set up institutions like those of Rome, with two consuls elected each year, a Praetorian Guard and probably a senate. He beat back Gallienus in 263, and for ten years there were no more Germanic raids.",
+    "ended": "In 269 his own troops killed Postumus, reportedly because he did not let them plunder a city that they had retaken. Much of the land was lost, and emperors came and went. One was murdered, and his mother Victoria helped to choose the next, Tetricus. In 274 the Roman emperor Aurelian defeated Tetricus at Châlons and took back the west.",
+    "left": "Rome did not treat its people as a beaten foreign enemy. Many officials kept their careers, and Tetricus himself was given a post in Italy. The name \"Gallic Empire\" comes from modern historians."
+  },
+  "before": [
+    "Roman Empire"
+  ],
+  "after": [
+    "Roman Empire"
+  ],
+  "map": 270,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "functioned de facto as a separate state from 260 to 274"
+      },
+      {
+        "ref": 1,
+        "quote": "It originated during the Crisis of the Third Century"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "Emperor Valerian was defeated and captured by the Sasanian Empire in the Battle of Edessa"
+      },
+      {
+        "ref": 1,
+        "quote": "This left his son Gallienus in very shaky control."
+      },
+      {
+        "ref": 1,
+        "quote": "This left Postumus, who was governor of Germania Superior and Inferior, in charge at the Rhine border."
+      },
+      {
+        "ref": 1,
+        "quote": "against an invasion led by the Franks in the summer of 260"
+      },
+      {
+        "ref": 1,
+        "quote": "In 260 Postumus besieged Colonia Agrippina and put Saloninus and Silvanus to death, making his revolt official."
+      },
+      {
+        "ref": 1,
+        "quote": "Gallienus's son Saloninus"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "at its height included the territories of Germania, Gaul, Britannia, and Hispania"
+      },
+      {
+        "ref": 1,
+        "quote": "Postumus did not make any effort to extend his control into Italy or to depose Gallienus. Instead, he established parallel institutions modelled on the Roman Empire's central government: his regime had its own Praetorian Guard, two annually elected consuls (not all of the names have survived), and probably its own senate."
+      },
+      {
+        "ref": 1,
+        "quote": "Postumus successfully fended off a military incursion by Gallienus in 263"
+      },
+      {
+        "ref": 1,
+        "quote": "there were no further Germanic raids for ten years"
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "After Postumus' assassination in 269, it lost much of its territory but continued under several emperors and usurpers."
+      },
+      {
+        "ref": 1,
+        "quote": "Postumus was overthrown and killed by his own troops, reportedly because he did not allow them to sack the city"
+      },
+      {
+        "ref": 1,
+        "quote": "He was assassinated in 271, but his mother Victoria took control of his troops and used her power to influence the selection of his successor."
+      },
+      {
+        "ref": 1,
+        "quote": "He moved into Gaul and defeated Tetricus at the Battle of Châlons in 274."
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "Aurelian did not present his recapture of Gaul as a victory over a foreign enemy, and indeed many officials who had served in the army and administration of the Gallic Empire continued their careers, including Tetricus, who was appointed to an administrative post in Italy."
+      },
+      {
+        "ref": 1,
+        "quote": "Gallic Empire or Gallic Roman Empire are names used in modern historiography"
+      }
+    ]
+  }
+}

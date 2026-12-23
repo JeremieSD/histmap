@@ -1,0 +1,139 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1516–1830",
+  "summary": "An Ottoman province on the coast of North Africa that soon went its own way and became a republic of soldiers. Its corsairs, sea raiders with the backing of the state, took ships and captives, until European powers paid for peace.",
+  "facts": [
+    [
+      "Capital",
+      "Algiers"
+    ],
+    [
+      "Languages",
+      "Ottoman Turkish and Arabic (official), Berber, and Sabir for trade"
+    ],
+    [
+      "Religion",
+      "Sunni Islam, with Ibadi, Jewish and Christian minorities"
+    ],
+    [
+      "Government",
+      "Rule by soldiers; a military republic from 1659"
+    ],
+    [
+      "Founder",
+      "The brothers Aruj and Hayreddin Barbarossa"
+    ]
+  ],
+  "parts": {
+    "began": "Around 1510 Spain took several ports of this coast and built an island fortress off Algiers. The brothers Aruj and Hayreddin Barbarossa, privateers from Mytilene, came when the people of Béjaïa, one of these ports, called them, and took Algiers in 1516. In 1519 the city offered itself to the Ottoman sultan, and in 1521 it officially became part of his empire.",
+    "height": "In the 17th century Algiers had perhaps 22,000 janissaries, the elite soldiers of the Ottomans, and its corsairs hunted Dutch, English and French ships. By one count they took more than a thousand European ships and enslaved more than 35,000 people from 1608 to 1634. From 1659 the soldiers chose their own ruler. In the 18th century wheat and tribute brought more than raids.",
+    "ended": "In the early 19th century famine and religious revolts weakened the state. A British and Dutch fleet bombarded the city in 1816 and freed 1,200 slaves. In 1827 the ruler, Hussein, quarrelled with the French consul about an old debt for supplies to Napoleon's soldiers and struck him with a fly whisk. France blockaded the port for three years and invaded in 1830.",
+    "left": "The French conquest led to colonial rule until Algeria became independent in 1962. Historians still argue about the regency. Some saw a foreign army that robbed the country. Others call this a colonial myth, and one believes that the state was slowly becoming Algerian."
+  },
+  "before": [
+    "Hafsid dynasty",
+    "Kingdom of Tlemcen"
+  ],
+  "after": [
+    "French Algeria",
+    "Emirate of Abdelkader",
+    "Beylik of Constantine"
+  ],
+  "map": 1715,
+  "proof": {
+    "summary": [
+      {
+        "ref": 1,
+        "quote": "an early modern semi-independent Ottoman frontier province and vassal state on the Barbary Coast of North Africa from 1516 to 1830"
+      },
+      {
+        "ref": 1,
+        "quote": "the Regency became a sovereign military republic"
+      },
+      {
+        "ref": 1,
+        "quote": "took captives for ransom, plundered booty, hijacked ships and eventually demanded regular tribute payments"
+      }
+    ],
+    "began": [
+      {
+        "ref": 1,
+        "quote": "The Spanish conquered the city of Oran from the Zayyanids, as well as Béjaïa from the Hafsids in 1509, then Tripoli from the Hafsids in 1510, making other coastal cities submit to them, including Algiers, where they built an island fortress"
+      },
+      {
+        "ref": 1,
+        "quote": "Mytilene-born brothers Aruj and Hayreddin Reis, nicknamed the Barbarossa brothers, came to the central Maghreb at the request of Béjaïa citizens in 1512"
+      },
+      {
+        "ref": 1,
+        "quote": "event_start: Capture of Algiers"
+      },
+      {
+        "ref": 1,
+        "quote": "In October 1519, a delegation of Algerian dignitaries and Muslim jurists went to Ottoman Sultan Selim I, proposing that Algiers join the Ottoman Empire"
+      },
+      {
+        "ref": 1,
+        "quote": "in the spring of 1521"
+      }
+    ],
+    "height": [
+      {
+        "ref": 1,
+        "quote": "counting 22,000 soldiers by the mid-17th century"
+      },
+      {
+        "ref": 1,
+        "quote": "more than a thousand European ships were captured from 1608 to 1634, with more than 35,000 people enslaved, many of whom were Dutch, German, French, Spanish and English"
+      },
+      {
+        "ref": 1,
+        "quote": "From 1659 to 1711 the janissaries dominated, selecting the governor from their own ranks"
+      },
+      {
+        "ref": 1,
+        "quote": "Tribute payments to guarantee peace, trade, customs, taxation and increased agricultural production brought in most of the revenue of the Regency in the 18th century, which Merouche termed the \"century of wheat\""
+      }
+    ],
+    "ended": [
+      {
+        "ref": 1,
+        "quote": "beginning with famine from 1803 to 1805"
+      },
+      {
+        "ref": 1,
+        "quote": "failed harvests and the decline of privateering. Violent tribal revolts followed, mainly led by maraboutic orders"
+      },
+      {
+        "ref": 1,
+        "quote": "In August 1816 … a bombardment of Algiers that ended in a British and Dutch victory, a weakened Algerian navy and the liberation of 1,200 slaves"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1827, Hussein Pasha demanded that the restored Kingdom of France pay off a 30-year-old debt dating from the 1790s for providing supplies to the soldiers of Napoleon's campaign in Egypt"
+      },
+      {
+        "ref": 1,
+        "quote": "In 1830, France took advantage of this domestic turmoil to invade"
+      }
+    ],
+    "left": [
+      {
+        "ref": 1,
+        "quote": "The resulting French conquest of Algeria led to colonial rule until 1962"
+      },
+      {
+        "ref": 1,
+        "quote": "argues that the local population resented Military occupation by a republic of foreign \"cutthroats and thieves\""
+      },
+      {
+        "ref": 1,
+        "quote": "James McDougall calls this claim a \"colonial myth\""
+      },
+      {
+        "ref": 1,
+        "quote": "Ruedy believes that the early 18th-century \"deturkification\" could have led to a 19th-century nationalization of the Algerian regime"
+      }
+    ]
+  }
+}

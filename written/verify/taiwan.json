@@ -1,0 +1,45 @@
+[
+ {
+  "where": "armed text",
+  "claim": "No armed conflict is going on in Taiwan",
+  "ref": "l1",
+  "quote": "has no conflict on the territory of this country"
+ },
+ {
+  "where": "armed text",
+  "claim": "although China claims sovereignty over the island.",
+  "ref": "12",
+  "quote": "criticizes China's claims of sovereignty over Taiwan as 'colonialism' or 'imperialism'"
+ },
+ {
+  "where": "armed text",
+  "claim": "The Taiwan independence movement works through political parties and advocacy groups and has no known armed wing.",
+  "ref": "l2",
+  "quote": "** Movement: Taiwan independence movement, Taiwanese nationalism [...] ** Political parties: Pan-Green Coalition (Democratic Progressive Party, Taiwan Solidarity Union, Taiwan Independence Party), New Power Party, Taiwan Statebuilding Party ** Advocacy groups: Keep Taiwan Free"
+ },
+ {
+  "where": "armed text",
+  "claim": "The Taiwan independence movement works through political parties and advocacy groups and has no known armed wing.",
+  "ref": "l2",
+  "quote": null,
+  "why": "Absence in L2: the entry for the Taiwan independence movement names political parties and advocacy groups only, and no militant organisation."
+ },
+ {
+  "where": "armed text",
+  "claim": "The three largest triads are the Bamboo Union, the Four Seas Gang and the Heavenly Way Gang",
+  "ref": "l3",
+  "quote": "The three largest triads in Taiwan are Bamboo Union, Four Seas Gang, and Heavenly Way Gang."
+ },
+ {
+  "where": "armed text",
+  "claim": "triads in Taiwan have been investigated for links to the Chinese government",
+  "ref": "l3",
+  "quote": "triads in Taiwan have been investigated for connections to the government of the People's Republic of China"
+ },
+ {
+  "where": "armed text",
+  "claim": "Crime rates are among the lowest in the world.",
+  "ref": "l4",
+  "quote": "crime statistics show that crime rates in Taiwan are among the lowest in the world"
+ }
+]

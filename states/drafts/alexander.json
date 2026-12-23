@@ -1,0 +1,59 @@
+{
+  "asOf": "2026-12-23",
+  "when": "336–323 BCE",
+  "summary": "One king's conquests: in thirteen years Alexander of Macedon took the whole Persian Empire and marched as far as India. His empire broke up when he died, but Greek became a common language in the lands that he had taken.",
+  "facts": [
+    ["Capital", "Pella; Alexander planned to move it to Babylon"],
+    ["Languages", "Ancient Macedonian, Greek"],
+    ["Religion", "Greek polytheism"],
+    ["Government", "Hereditary monarchy"],
+    ["Founder", "Alexander the Great"]
+  ],
+  "parts": {
+    "began": "Macedon was a kingdom on the northern edge of Greece. King Philip II built a new army, whose foot soldiers fought in close ranks with very long pikes, and made himself master of the Greek cities. He was murdered while he prepared a war against Persia. His son Alexander, twenty years old, became king in 336 BCE.",
+    "height": "Alexander crossed into Asia in 334 BCE and beat the Persian king Darius III in several battles. He took Egypt and all of Iran and in 326 BCE reached the Punjab, where his troops refused to go on. He founded more than twenty cities. Those who resisted could pay dearly: at Thebes in Greece 6,000 were killed and 30,000 taken prisoner.",
+    "ended": "Alexander died in Babylon in 323 BCE, thirty-two years old. His generals fought one another for about fifty years. His young son was put to death, and by 305 BCE the generals called themselves kings. The largest parts went to Seleucus in Asia and to Ptolemy in Egypt.",
+    "left": "Greek language and art spread as far as India, where they mixed with Buddhism, and Greek remained the main language of the Byzantine Empire until 1453 CE. Alexandria in Egypt is the best known of his cities. Legends about him were told in almost every language of Europe and the Islamic world."
+  },
+  "before": ["Achaemenid Empire", "Macedon"],
+  "after": ["Seleucid Empire", "Ptolemaic Egypt", "Macedon"],
+  "map": -322,
+  "proof": {
+    "summary": [
+      { "ref": 2, "quote": "overthrowing its ruler Darius III and conquering the entire empire" },
+      { "ref": 2, "quote": "the Greek language became the region's lingua franca" },
+      { "ref": 1, "quote": "event5: Wars of Alexander the Great date_event5: 336–323 BC" },
+      { "ref": 1, "quote": "the partitioning of Alexander's short-lived empire" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "was an ancient kingdom on the periphery of Archaic and Classical Greece" },
+      { "ref": 1, "quote": "With a reformed army containing phalanxes wielding the sarissa pike" },
+      { "ref": 1, "quote": "subdued mainland Greece" },
+      { "ref": 1, "quote": "commander-in-chief (strategos autokrator) of a forthcoming campaign to invade the Achaemenid Empire" },
+      { "ref": 2, "quote": "Alexander ascended the throne at the age of 20 after his father was assassinated" },
+      { "ref": 2, "quote": "was king of the ancient Greek kingdom of Macedon from 336 BC until his death" }
+    ],
+    "height": [
+      { "ref": 2, "quote": "launched a pan-Hellenic invasion of the Achaemenid Persian Empire in 334 BC" },
+      { "ref": 2, "quote": "a series of decisive battles, particularly at Issus and Gaugamela" },
+      { "ref": 2, "quote": "invaded India in 326 BC, achieving an important victory over Porus, an Indian king of present-day Punjab" },
+      { "ref": 2, "quote": "Facing mutiny from his troops, he was eventually forced to turn back at the Beas River" },
+      { "ref": 2, "quote": "He founded more than twenty cities" },
+      { "ref": 1, "quote": "Alexander's forces killed 6,000 Thebans, took 30,000 inhabitants as prisoners of war" }
+    ],
+    "ended": [
+      { "ref": 2, "quote": "20/21 July 356 BC – 10/11 June 323 BC" },
+      { "ref": 2, "quote": "later died in 323 BC in Babylon" },
+      { "ref": 3, "quote": "Wars of Alexander's Successors of 322–272 BC were a series of conflicts fought between the generals of Alexander the Great" },
+      { "ref": 1, "quote": "Cassander had AlexanderIV and Roxana put to death in the winter of 311/310BC, and between 306 and 305BC the diadochi were declared kings of their respective territories" },
+      { "ref": 3, "quote": "established Ptolemies and Seleucids as the two major dynasties of the Hellenistic world" }
+    ],
+    "left": [
+      { "ref": 2, "quote": "which gave rise to Greco-Buddhism and Hellenistic Judaism" },
+      { "ref": 2, "quote": "influencing regions as far east as the Indian subcontinent" },
+      { "ref": 2, "quote": "was the predominant language of the Byzantine Empire until its collapse in 1453 AD" },
+      { "ref": 2, "quote": "the most prominent being Alexandria in Egypt" },
+      { "ref": 2, "quote": "was translated into almost every European vernacular and every language of the Islamic world" }
+    ]
+  }
+}

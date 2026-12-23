@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-23",
+  "when": "1918–1992",
+  "summary": "The common state of the Czechs and the Slovaks, made when Austria-Hungary fell apart. It was a rare democracy between the wars, was destroyed by Nazi Germany, came back, lived under communism from 1948 to 1989, and then divided itself in two without violence.",
+  "facts": [["Capital", "Prague"], ["Main cities", "Prague, Brno, Ostrava, Plzeň, Bratislava, Košice"], ["Languages", "Czech and Slovak"], ["Government", "Democratic republic; communist state from 1948 to 1989"], ["Founder", "Tomáš Garrigue Masaryk"]],
+  "parts": {
+    "began": "Czech leaders had long asked for more rights inside Austria-Hungary. In the First World War Tomáš Masaryk began to work for independence together with Slovakia, and Czech and Slovak soldiers fought beside the Allies. When Austria-Hungary collapsed in October 1918, the new state was proclaimed, with Masaryk as president. Almost a quarter of its people were Germans, and Hungarians and Ruthenians lived there too.",
+    "height": "After 1933 it was the only democracy in central and eastern Europe. In 1938 Britain and France let Hitler take the border region, the Sudetenland; in 1939 the rest was broken up. More than 70,000 Jews from the Czech lands were killed. Restored in 1945, the state expelled its Germans. The communists seized power in 1948. Soviet tanks ended the Prague Spring reforms of 1968.",
+    "ended": "In November 1989 the people brought down the communist government peacefully, in eleven days: the Velvet Revolution. With democracy came growing national tension between Czechs and Slovaks in the government. The parliament dissolved the common state, and on 31 December 1992 it split into the Czech Republic and Slovakia.",
+    "left": "Two states of today, the Czech Republic and Slovakia, came from it. Its eastern end, Carpathian Ruthenia, went to the Soviet Union in 1945 and is now in Ukraine."
+  },
+  "before": ["Austria-Hungary"],
+  "after": ["Czech Republic", "Slovakia"],
+  "map": 1920,
+  "proof": {
+    "summary": [{ "ref": 1, "quote": "On 31 December 1992, Czechoslovakia split peacefully into the two sovereign states" }, { "ref": 1, "quote": "During the period between the two world wars Czechoslovakia was a democratic state." }],
+    "began": [{ "ref": 1, "quote": "An advocate of democratic reform and Czech autonomy within Austria-Hungary" }, { "ref": 1, "quote": "Masaryk began working for Czech independence in a union with Slovakia" }, { "ref": 1, "quote": "a number of Czechs and Slovaks, the Czechoslovak Legions, fought with the Allies in France and Italy" }, { "ref": 1, "quote": "Czechoslovakia was founded in October 1918" }, { "ref": 1, "quote": "Germans | 3,123,305 | 22.95%" }],
+    "height": [{ "ref": 1, "quote": "After 1933, Czechoslovakia remained the only democracy in central and eastern Europe." }, { "ref": 1, "quote": "Britain and France ceded control in the Appeasement at the Munich Conference" }, { "ref": 1, "quote": "On 14 March 1939, the remainder (\"rump\") of Czechoslovakia was dismembered" }, { "ref": 1, "quote": "Many Jews emigrated after 1939; more than 70,000 were killed" }, { "ref": 1, "quote": "Following the expulsion of the ethnic German population from Czechoslovakia" }, { "ref": 1, "quote": "The Communist Party seized power in a coup in 1948" }, { "ref": 1, "quote": "A period of political liberalization in 1968, the Prague Spring, ended when the Soviet Union, assisted by other Warsaw Pact countries, invaded" }],
+    "ended": [{ "ref": 1, "quote": "Czechoslovaks peacefully deposed their communist government during the Velvet Revolution, which began on 17 November 1989 and ended 11 days later" }, { "ref": 1, "quote": "In 1992, because of growing nationalist tensions in the government, Czechoslovakia was peacefully dissolved by parliament. On 31 December 1992, it formally separated into two independent countries" }],
+    "left": [{ "ref": 1, "quote": "with the exception of Subcarpathian Ruthenia, which was annexed by the Soviet Union and incorporated into the Ukrainian Soviet Socialist Republic" }, { "ref": 1, "quote": "today: Czech Republic; Slovakia; Ukraine" }]
+  }
+}

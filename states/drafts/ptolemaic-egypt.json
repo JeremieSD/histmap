@@ -1,0 +1,58 @@
+{
+  "asOf": "2026-12-23",
+  "when": "305–30 BCE",
+  "summary": "A Greek kingdom in Egypt, founded by a general of Alexander the Great and ended with Cleopatra. For nearly three centuries Greek kings ruled Egypt as pharaohs from Alexandria, the great city of Greek learning and trade.",
+  "facts": [
+    ["Capital", "Alexandria"],
+    ["Languages", "Greek (of the government), Egyptian"],
+    ["Religion", "Egyptian and Greek gods, a state cult that joined them, Judaism"],
+    ["Government", "Monarchy; the king was both basileus and pharaoh"],
+    ["Founder", "Ptolemy I Soter"]
+  ],
+  "parts": {
+    "began": "Alexander the Great took Egypt from the Achaemenid Empire in 332 BCE and founded Alexandria. When he died in 323 BCE, his generals fought over his empire. One of them, Ptolemy, held Egypt, beat off an invasion, and in 305 BCE made himself king and pharaoh.",
+    "height": "Under Ptolemy III (246–221 BCE) the kingdom was the greatest power in the Mediterranean, with land in Libya, Nubia and Cyprus. Greek officials ran a large bureaucracy that drew the wealth of the country to a Greek upper class. Egyptians kept their temples and local offices, and the kings, like the god Osiris, married their sisters.",
+    "ended": "A revolt in the south lasted twenty years, until 186 BCE. Then more than a century of quarrels inside the royal family made Egypt depend on Rome. Cleopatra VII took the side of Mark Antony in a Roman civil war, and lost. After her death in 30 BCE Egypt became a Roman province.",
+    "left": "Greek stayed the language of government until the Muslim conquest in 641 CE, and Alexandria remained a leading city of the Mediterranean into the Middle Ages. The Rosetta Stone comes from this kingdom. It has the same royal decree in Egyptian and in Greek, and so it became the key to reading hieroglyphs."
+  },
+  "before": ["Late Egypt", "Empire of Alexander the Great"],
+  "after": ["Roman Republic", "Roman Empire"],
+  "map": -201,
+  "proof": {
+    "summary": [
+      { "ref": 1, "quote": "was an ancient Greek polity based in Egypt during the Hellenistic period" },
+      { "ref": 1, "quote": "became the capital city and a major center of Greek culture, learning, and trade" },
+      { "ref": 1, "quote": "Reigning for nearly three centuries" }
+    ],
+    "began": [
+      { "ref": 1, "quote": "Alexander conquered Egypt in 332 BC during his campaigns against the Achaemenid Empire. Alexander's death in 323 BC was followed by the rapid unraveling of the Macedonian Empire" },
+      { "ref": 1, "quote": "founded a new Greek city, Alexandria, to be the new capital" },
+      { "ref": 1, "quote": "Ptolemy successfully defended Egypt against an invasion by Perdiccas in 321 BC" },
+      { "ref": 1, "quote": "In 305 BC, Ptolemy took the title of basileus and pharaoh" }
+    ],
+    "height": [
+      { "ref": 1, "quote": "At its peak under Ptolemy III Euergetes, the kingdom was the greatest power in the Mediterranean" },
+      { "ref": 1, "quote": "succeeded his father in 246 BC" },
+      { "ref": 1, "quote": "In 221 BC, Ptolemy III died" },
+      { "ref": 1, "quote": "expanded its territory to include eastern Libya, the Sinai, and northern Nubia" },
+      { "ref": 1, "quote": "he retook Cyprus in 295 BC" },
+      { "ref": 1, "quote": "a complex government bureaucracy that exploited the country's vast economic resources to the benefit of a Greek ruling class" },
+      { "ref": 1, "quote": "Native Egyptians maintained control over local and religious institutions" },
+      { "ref": 1, "quote": "such as marrying their siblings per the Osiris myth" }
+    ],
+    "ended": [
+      { "ref": 1, "quote": "(205–186 BC) was a large, 20-year-long native uprising against the ruling Ptolemaic dynasty" },
+      { "ref": 1, "quote": "Egyptian leaders seized control of Thebes and much of Upper Egypt by 205 BC" },
+      { "ref": 1, "quote": "a series of civil wars and feuds between the members of the Ptolemaic dynasty started and lasted for over a century" },
+      { "ref": 1, "quote": "the country became a de facto protectorate of Rome" },
+      { "ref": 1, "quote": "Egypt became entangled in a Roman civil war, which ultimately led to its conquest by Rome" },
+      { "ref": 1, "quote": "Octavian was quick to declare war on Antony and Cleopatra" },
+      { "ref": 1, "quote": "until the death of Cleopatra VII in 30 BC" },
+      { "ref": 1, "quote": "Roman Egypt became one of Rome's richest provinces" }
+    ],
+    "left": [
+      { "ref": 1, "quote": "Greek remained the language of government and trade until the Muslim conquest of Egypt in 641 AD, while Alexandria maintained its status as one of the leading cities of the Mediterranean well into the late Middle Ages" },
+      { "ref": 1, "quote": "historically significant as the famous Rosetta Stone" }
+    ]
+  }
+}

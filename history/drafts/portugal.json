@@ -1,0 +1,116 @@
+{
+ "asOf": "2026-12-22",
+ "lead": "Portugal has had almost the same land borders since 1297. From the 15th century it built an empire that reached from Brazil to East Asia, and it took part in the slave trade for centuries. A dictatorship tried to keep the last colonies until soldiers overthrew it in 1974, and the democracy that followed turned to Europe.",
+ "points": [
+  {
+   "when": "868–1143",
+   "title": "A Christian county becomes a kingdom",
+   "text": "From about 716 the land was under Muslim rule. Christian states in the north pushed south, and in 868 they made the land between the rivers Minho and Douro into the County of Portugal. Its ruler Afonso Henriques called himself king from 1139. The king of León in effect accepted this in 1143, and the pope did so in 1179.",
+   "refs": [1, 2],
+   "map": 1147,
+   "proof": [
+    { "ref": 1, "quote": "In 711, the Iberian Peninsula was invaded from the south by the Umayyad Caliphate, which expanded rapidly. By 716, present-day mainland Portugal was part of the Muslim Iberian territories known as al-Andalus." },
+    { "ref": 1, "quote": "In 868, the region between the Minho and Douro rivers was secured from the Moors by Christian forces under Vímara Peres and constituted as the County of Portugal under him." },
+    { "ref": 2, "quote": "Afonso Henriques, son of the count Henry of Burgundy, proclaimed himself king of Portugal in 1139." },
+    { "ref": 1, "quote": "Afonso's claim was implicitly recognised by Alfonso VII of León at the Conference of Zamora in 1143, and by Pope Alexander III in 1179" }
+   ]
+  },
+  {
+   "when": "1249–1297",
+   "title": "The borders of today",
+   "text": "The kings moved south against the Muslim states, with help from crusaders and religious orders. In 1249 they took the Algarve, the southernmost part of the country, and in 1255 Lisbon became the capital. A treaty with the neighbouring kingdom of Castile fixed the border in 1297. It has hardly changed since then.",
+   "refs": [1, 2],
+   "map": 1300,
+   "proof": [
+    { "ref": 1, "quote": "With the support of north-European crusaders and Christian military and religious orders, Afonso Henriques and his successors continued pushing south until the capture of Algarve, the southernmost region of mainland Portugal" },
+    { "ref": 2, "quote": "The Algarve (the southernmost province of Portugal) was conquered from the Moors in 1249, and in 1255 Lisbon became the capital." },
+    { "ref": 1, "quote": "With minor readjustments, Portugal's borders have largely remained the same since the signing of the Treaty of Alcañices between Denis of Portugal and Fernando IV of Castile in 1297." }
+   ]
+  },
+  {
+   "when": "1415–1571",
+   "title": "An empire overseas and the slave trade",
+   "text": "Portugal took the town of Ceuta in North Africa in 1415. Its ships sailed along the coast of Africa, reached India in 1498 and came in 1500 to Brazil, which Portugal claimed. By 1571 its bases reached as far as Nagasaki in Japan. In Africa it traded in gold and slaves. It set up the Atlantic slave trade and stayed in it for centuries.",
+   "refs": [1, 3],
+   "map": 1507,
+   "proof": [
+    { "ref": 1, "quote": "Portugal acquired its first colonies by conquering the town of Ceuta on the North African coast in 1415." },
+    { "ref": 1, "quote": "In 1498, Vasco da Gama reached India by sea, and two years later Pedro Álvares Cabral landed in Brazil and claimed it for Portugal." },
+    { "ref": 1, "quote": "explorers sailed the coast of Africa, established trading posts for commodities especially gold and slaves" },
+    { "ref": 3, "quote": "In 1500, Pedro Álvares Cabral, while on a voyage to India, reached what would later be Brazil." },
+    { "ref": 3, "quote": "By 1571, a string of naval outposts connected Lisbon to Nagasaki along the coasts of Africa, the Middle East, and South Asia." },
+    { "ref": 1, "quote": "During the 15thcentury, Portugal established the transatlantic slave-trade circuits and, by the mid-19thcentury, had become one of the longest-active and a significant participant in the Atlantic slave trade." }
+   ]
+  },
+  {
+   "when": "1581–1668",
+   "title": "One king with Spain, then separate again",
+   "text": "King Sebastian died in a battle in Morocco in 1578, and the royal family soon had no heir. In 1581 Philip II of Spain became king of Portugal too, and Portugal lost its own foreign policy. In 1640 nobles rose against this, and the Duke of Braganza became king. After a long war Spain recognised the separate kingdom in 1668.",
+   "refs": [1, 2],
+   "map": 1677,
+   "proof": [
+    { "ref": 2, "quote": "Signs of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian" },
+    { "ref": 1, "quote": "the subsequent 1580 death of King Henry without a named heir, precipitated a succession crisis" },
+    { "ref": 1, "quote": "In 1581 he was Cortes of Tomar king of Portugal, creating a personal union between the two kingdoms. This deprived Portugal of an independent foreign policy" },
+    { "ref": 2, "quote": "the beginning of the Portuguese Restoration War led by John IV in 1640" },
+    { "ref": 1, "quote": "In 1641, John, Duke of Braganza, was proclaimed king by the Cortes after an uprising led by some nobles in the year before" },
+    { "ref": 1, "quote": "In 1668, following the Portuguese Restoration War, Spain recognised Afonso VI as king of Portugal." }
+   ]
+  },
+  {
+   "when": "1807–1822",
+   "title": "The court flees, and Brazil is lost",
+   "text": "Portugal refused to join Napoleon's trade embargo against Britain, and French troops took Lisbon in 1807. The royal family moved to Rio de Janeiro in Brazil, which was the capital from 1808 to 1821, while the British controlled Portugal itself. An uprising in Porto in 1820 demanded a constitution and forced the king to come back. In 1822 Portugal lost Brazil, its largest colony.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "In 1807, Portugal refused Napoleon's demand to join the Continental System of embargo against the United Kingdom; an invasion led by General Junot followed, and Lisbon was captured in 1807. During the Napoleonic invasions, the Portuguese royal family transferred the court to Rio de Janeiro, in Brazil, making it the capital between 1808 and 1821, while control over mainland Portugal was handed over to the British." },
+    { "ref": 1, "quote": "In 1820, an uprising in Porto against British rule under William Beresford, 1st Viscount Beresford, sought to establish a constitution for Portugal, forcing the return of King John VI and his court to mainland Portugal in 1821." },
+    { "ref": 2, "quote": "the loss of its largest colony, Brazil, in 1822" }
+   ]
+  },
+  {
+   "when": "1910–1933",
+   "title": "The republic ends in dictatorship",
+   "text": "A revolution ended the monarchy in 1910, two years after republicans had murdered the king. The new republic was unstable, and the First World War made its crisis deeper. The army overthrew it in 1926. From 1933 António de Oliveira Salazar led the Estado Novo, an authoritarian and nationalist state that stayed in power until 1974.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "In 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974." },
+    { "ref": 1, "quote": "In 1908, King Carlos I and Luís Filipe, Prince Royal, were assassinated by republican partisans." },
+    { "ref": 1, "quote": "The war increased political instability and deepened the economic crisis creating further chaos and unrest during the First Republic." },
+    { "ref": 1, "quote": "the authoritarian nationalist corporative dictatorship of the Estado Novo in 1933, under António de Oliveira Salazar" }
+   ]
+  },
+  {
+   "when": "1961–1975",
+   "title": "Colonial war and the Carnation Revolution",
+   "text": "The dictatorship did not leave its African colonies, where it used forced labour until 1961. From then until 1974 it fought independence movements in Angola, Guinea-Bissau and Mozambique. The long and expensive war became unpopular. In April 1974 soldiers overthrew the regime in the Carnation Revolution. The colonies became independent, and many settlers fled. Portugal came near to civil war, then got a democratic constitution.",
+   "refs": [1, 3, 4],
+   "map": null,
+   "proof": [
+    { "ref": 1, "quote": "The regime kept policies meant to hold the colonies, including forced labour until 1961" },
+    { "ref": 4, "quote": "also known as the Angolan, Guinea-Bissau and Mozambican Wars of Independence, was a 13-year-long conflict" },
+    { "ref": 4, "quote": "in Portugal's African colonies between 1961 and 1974" },
+    { "ref": 4, "quote": "the Portuguese Estado Novo regime did not withdraw from its African territories" },
+    { "ref": 4, "quote": "By 1973, the war had become increasingly unpopular due to its length and financial costs" },
+    { "ref": 4, "quote": "The end of the war came with the Carnation Revolution military coup of April 1974 in mainland Portugal" },
+    { "ref": 3, "quote": "Decolonisation prompted an exodus of Portuguese colonial settlers and mixed-race people from the colonies." },
+    { "ref": 4, "quote": "The former Portuguese territories in Africa became sovereign states" },
+    { "ref": 1, "quote": "led Portugal to near civil war. The 1975 coup cleared the way for the approval of a new constitution and the holding of elections" }
+   ]
+  },
+  {
+   "when": "1986–2014",
+   "title": "Into Europe, and into debt",
+   "text": "Portugal joined the European Economic Community, now the European Union, in 1986. In the 1990s the economy grew fast, but on credit, and private debt rose sharply. In the 2000s growth stopped. The financial crisis of 2010–2014 led to an international bailout and hard cuts in public spending, which caused social tension.",
+   "refs": [1, 2],
+   "map": null,
+   "proof": [
+    { "ref": 2, "quote": "It entered the European Economic Community (now the European Union) in 1986." },
+    { "ref": 1, "quote": "This led in the 1990s to considerable economic growth driven by credit-fuelled consumer spending and a sharp rise in private indebtedness." },
+    { "ref": 1, "quote": "paved the way for economic stagnation after the 2000s. It ultimately led to the 2010–2014 Portuguese financial crisis, which resulted in an international bailout and intense austerity policies, causing social tension" }
+   ]
+  }
+ ]
+}
