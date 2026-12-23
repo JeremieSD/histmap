@@ -2,6 +2,7 @@
 // (Plan I): the painted world toned light under bright flat poster tints of the identity colours,
 // soft relief, a strong blue sea with wave strokes over them, cream names on red ribbons, and a pale
 // band of surf along each coast.
+import { PROVINCE_LETTERINGS } from '../provinces.js';
 import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -78,6 +79,10 @@ const DEF = {
       paint: { 'line-color': '#1f3c5c', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 5, 1.4] },
     },
   ],
+  // The historical provinces (Plan J): the last Ottoman vilayets and Chinese provinces, up to 1918,
+  // in the lettering of the Mappa era (PROVINCE_LETTERINGS: the build measures the names in it, so no third zoom
+  // property is needed).
+  provinces: { ...PROVINCE_LETTERINGS.mappa, ink: 'rgba(29, 36, 51, 0.95)', halo: 'rgba(244, 230, 195, 0.92)' },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: CREAM, ring: '#b3261e', quiet: true, labelsBelow: 'city-labels' },

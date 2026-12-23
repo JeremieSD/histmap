@@ -9,7 +9,7 @@ import { ERA_DEFS, eraArchiveFor, eraHasAreas, eraStyleFor } from '../../src/era
 import { CABLES, RAILWAYS, lineFeatures } from '../../src/era-styles/imperial-lines.js';
 import { graticule } from '../../src/era-styles/lines.js';
 import { ERAS } from '../../src/eras.js';
-import { PROVINCE_FROM, PROVINCE_SIZE } from '../../src/provinces.js';
+import { PROVINCE_FROM, PROVINCE_LETTERINGS, PROVINCE_SIZE } from '../../src/provinces.js';
 import { RELIEF_TILES } from '../../src/relief.js';
 import { CIRCLE_LAYER, DARK_LOOK, LABEL_LAYER, SELECTED_LAYER, withItems } from '../../src/items-layer.js';
 import { TOKENS } from '../../src/tokens.js';
@@ -763,10 +763,10 @@ describe('dynamic coasts (old water)', () => {
   });
 });
 
-/** The historical provinces (Plan J): the Roman provinces on the Ptolemaic and Mappa maps only. */
+/** The historical provinces (Plan J): in every era but today, which has its own provinces. */
 describe('historical province layers', () => {
-  const WITH = ['ptolemaic', 'mappa'];
-  const WITHOUT = ['blaeu', 'imperial', 'pictorial', 'today'];
+  const WITH = ['ptolemaic', 'mappa', 'blaeu', 'imperial', 'pictorial'];
+  const WITHOUT = ['today'];
   const PROVINCE_IDS = ['historical-province-lines', 'historical-province-dots', 'historical-province-names'];
   const styleOf = (era) => buildEraStyle(ERA_DEFS[era], CTX);
   const layerOf = (s, id) => s.layers.find((l) => l.id === id);
@@ -777,7 +777,7 @@ describe('historical province layers', () => {
   };
   const ZOOM = ['interpolate', ['linear'], ['zoom']];
 
-  it('ptolemaic and mappa have the three province layers', () => {
+  it('every old era has the three province layers', () => {
     for (const era of WITH) {
       const s = styleOf(era);
       const [lines, dots, names] = threeOf(era);
@@ -793,7 +793,7 @@ describe('historical province layers', () => {
     }
     // The capitals: Ptolemaic only (its country names are capitals too).
     expect(threeOf('ptolemaic')[2].layout['text-transform']).toBe('uppercase');
-    expect(threeOf('mappa')[2].layout['text-transform']).not.toBe('uppercase');
+    for (const era of WITH.slice(1)) expect(threeOf(era)[2].layout['text-transform'], era).not.toBe('uppercase');
   });
 
   it('the era options: the lettering of each era', () => {
@@ -805,6 +805,12 @@ describe('historical province layers', () => {
       font: 'EB Garamond Italic', ink: 'rgba(34, 22, 14, 0.95)', halo: 'rgba(242, 230, 204, 0.92)', upper: false, spacing: 0.06,
       fit: 'fz_mappa',
     });
+    // The later eras have the lettering of the Mappa era in their own ink: the build measures the names in it.
+    for (const era of ['blaeu', 'imperial', 'pictorial']) {
+      const { ink, halo, ...lettering } = ERA_DEFS[era].provinces;
+      expect(lettering, era).toEqual(PROVINCE_LETTERINGS.mappa);
+      expect([ink, halo], era).not.toContain(undefined);
+    }
     // The fonts are fontstacks that the era draws already (no new glyph files).
     expect(ERA_DEFS.ptolemaic.provinces.font).toBe(ERA_DEFS.ptolemaic.fonts.names);
     expect(ERA_DEFS.mappa.provinces.font).toBe(ERA_DEFS.mappa.fonts.cities);
@@ -870,7 +876,7 @@ describe('historical province layers', () => {
     expect(shownAt({ k: 'pline', [ERA_DEFS[era].provinces.fit]: 4, area: 500000 }, 2)).toEqual([]);
   });
 
-  it('the other eras have none', () => {
+  it('today has none', () => {
     for (const era of WITHOUT) {
       const s = styleOf(era);
       expect(ERA_DEFS[era].provinces, era).toBeUndefined();
@@ -885,7 +891,8 @@ describe('historical province layers', () => {
       const at = (id) => ids.indexOf(id);
       expect(at('historical-province-lines'), era).toBeGreaterThan(at('hillshade'));
       // Just below borders-start (the default anchor of an extra layer is rivers), the solid lines first: the dots over them.
-      expect(ids.slice(at('rivers'), at('rivers') + 4), era).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+      expect(ids.slice(at('rivers'), at('borders-start') + 1).filter((id) => !id.startsWith(`${era}-`)), era).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+      expect(ids[at('borders-start') - 1], era).toBe('historical-province-dots');
       // The sea cover and the old water hide the lines that run on past the coast.
       expect(at('historical-province-dots'), era).toBeLessThan(at('sea-cover'));
     }
@@ -904,7 +911,8 @@ describe('historical province layers', () => {
       expect(at('historical-province-names'), era).toBeGreaterThan(at('country-names'));
       expect(at('historical-province-names'), era).toBeGreaterThan(at('drawings'));
       // The line layers keep their place: above the relief, below borders-start.
-      expect(ids.slice(at('rivers'), at('rivers') + 4), era).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+      expect(ids.slice(at('rivers'), at('borders-start') + 1).filter((id) => !id.startsWith(`${era}-`)), era).toEqual(['rivers', 'historical-province-lines', 'historical-province-dots', 'borders-start']);
+      expect(ids[at('borders-start') - 1], era).toBe('historical-province-dots');
       expect(at('historical-province-lines'), era).toBeGreaterThan(at('hillshade'));
       // The marker labels go below city-labels, so they are placed after the province names; the circles stay on top.
       const w = withItems(s, 'http://x/e.pmtiles', GROUPS, ['==', ['get', 'g'], 0], def.look);

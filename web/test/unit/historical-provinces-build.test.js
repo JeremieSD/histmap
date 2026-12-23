@@ -206,6 +206,47 @@ describe('provincesForSnapshot', () => {
     near(shaped.report.areas.edge, 17550, 0.03)
   })
 
+  it('a group of modern units is a shape whose lines are approximate, also next to its own cells', () => {
+    const units = { polygonsOf: (code) => ({ 'XX-1': [rect(10, 10, 11, 12)], 'XX-2': [rect(11, 10, 11.5, 12)], 'XX-3': [rect(11.5, 10, 12, 12)] })[code] }
+    const table = tableOf([province('alpha', { units: ['XX-1'] }), province('beta', { units: ['XX-2', 'XX-3'] })])
+    const { features, report } = provincesForSnapshot({ table, year: 150, areas: AREAS, ohm: SHAPES, units })
+    const [line, ...more] = plines(features)
+    expect(more).toEqual([])
+    expect(line.properties).toEqual({ k: 'pline', a: 1 })
+    for (const [lon] of line.geometry.coordinates) expect(lon).toBeCloseTo(11, 1)
+    expect(report.placed).toBe(2)
+    expect(report.km.sourced).toBe(0)
+    // next to an exact shape the line is sourced
+    const mixed = tableOf([province('alpha', { ohm: [101] }), province('beta', { units: ['XX-2', 'XX-3'] })])
+    expect(plines(provincesForSnapshot({ table: mixed, year: 150, areas: AREAS, ohm: SHAPES, units }).features).map((f) => f.properties)).toEqual([{ k: 'pline' }])
+    expect(() => provincesForSnapshot({ table, year: 150, areas: AREAS, ohm: SHAPES })).toThrow('province "alpha": the modern units are not loaded')
+  })
+
+  it('in an "across" table a unit lies on the land of every state, with its outer line', () => {
+    // one state 4 x 4 degrees and its neighbour; the unit lies in the first one and in a strip of the second
+    const areas = [area('One', 'One', 10, 10, 14, 14), area('Two', 'Two', 14, 10, 18, 14)]
+    const ohm = new Map([[201, shape(12, 11, 15, 13)]])
+    const table = tableOf([province('circle', { ohm: [201] })], { rulers: ['Nobody'], across: true })
+    const { features, report } = provincesForSnapshot({ table, year: 150, areas, ohm })
+    expect(report).toMatchObject({ placed: 1, emptyShare: 0 })
+    expect(plabels(features).map((f) => f.properties.name)).toEqual(['Circle'])
+    const lines = plines(features)
+    expect(lines.length).toBeGreaterThan(0)
+    // the outer line is that of the shape, and it is sourced
+    for (const f of lines) expect(f.properties).toEqual({ k: 'pline' })
+    const lons = lines.flatMap((f) => f.geometry.coordinates.map(([lon]) => lon))
+    expect(Math.min(...lons)).toBeCloseTo(12, 0)
+    expect(Math.max(...lons)).toBeCloseTo(15, 0)
+    // without `across` the unit has no land: the table has no state here
+    expect(provincesForSnapshot({ table: { ...table, across: false }, year: 150, areas, ohm }).features).toEqual([])
+  })
+
+  it('the line along a bridge is approximate', () => {
+    const table = tableOf([province('alpha', { ohm: [101] }), province('beta', { ohm: [102] })], { bridges: { 101: [[[11, 9], [11, 13]]] } })
+    const { features } = provincesForSnapshot({ table, year: 150, areas: AREAS, ohm: SHAPES })
+    expect(plines(features).map((f) => f.properties)).toEqual([{ k: 'pline', a: 1 }])
+  })
+
   it('lets the first province keep a cell that two shapes cover, and keeps every shape inside the area', () => {
     const table = tableOf([province('first', { ohm: [301] }), province('second', { ohm: [302] })])
     const ohm = new Map([

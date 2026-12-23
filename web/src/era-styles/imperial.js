@@ -3,6 +3,7 @@
 // shading, each state in a pastel tint of its identity colour with a stronger colour band inside
 // its border, and over them a pale blue machine-ruled sea with engraved water lines along the coasts,
 // a fine blue graticule, and the railways and submarine telegraph cables open in the end year of the range.
+import { PROVINCE_LETTERINGS } from '../provinces.js';
 import { YEAR } from './build.js';
 import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { CABLES, RAILWAYS, lineFeatures } from './imperial-lines.js';
@@ -128,6 +129,10 @@ const DEF = {
       },
     },
   ],
+  // The historical provinces (Plan J): the Ottoman eyalets and vilayets, the last imperial circles and the provinces of the Qing,
+  // in the lettering of the Mappa era (PROVINCE_LETTERINGS: the build measures the names in it, so no third zoom
+  // property is needed).
+  provinces: { ...PROVINCE_LETTERINGS.mappa, ink: 'rgba(31, 36, 48, 0.95)', halo: 'rgba(244, 239, 226, 0.92)' },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#b5352b', quiet: true, labelsBelow: 'city-labels' },

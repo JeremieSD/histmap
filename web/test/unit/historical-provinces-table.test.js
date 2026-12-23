@@ -65,8 +65,8 @@ describe('validateTable', () => {
       ['a numbered region', (t) => (t.provinces[1].name = 'Regio I'), /^province "asia": name "Regio I" is a numbered region/],
       ['no English name', (t) => delete t.provinces[1].en, /^province "asia": en must be a non-empty string/],
       ['a qid that is not an item', (t) => (t.provinces[1].qid = '210718'), /^province "asia": qid "210718" is not a Wikidata item/],
-      ['neither seeds nor ohm', (t) => delete t.provinces[1].seeds, /^province "asia": needs seeds or ohm/],
-      ['empty seeds and no ohm', (t) => (t.provinces[1].seeds = []), /^province "asia": needs seeds or ohm/],
+      ['neither seeds nor ohm', (t) => delete t.provinces[1].seeds, /^province "asia": needs seeds, ohm or units/],
+      ['empty seeds and no ohm', (t) => (t.provinces[1].seeds = []), /^province "asia": needs seeds, ohm or units/],
       ['a seed east of lon 80', (t) => (t.provinces[1].seeds = [[80.5, 37.94]]), /^province "asia": seed \[80\.5, 37\.94\] is outside lon -30\.\.80, lat 0\.\.65/],
       ['a seed west of lon -30', (t) => (t.provinces[1].seeds = [[27.34, 37.94], [-30.01, 40]]), /^province "asia": seed \[-30\.01, 40\] is outside/],
       ['a seed south of lat 0', (t) => (t.provinces[1].seeds = [[27.34, -0.5]]), /^province "asia": seed \[27\.34, -0\.5\] is outside/],
@@ -133,6 +133,34 @@ describe('validateTable', () => {
   it('does not throw on a table that is not a table', () => {
     for (const bad of [null, undefined, 42, 'Rome', []]) expect(validateTable(bad)).toEqual(['the table is not an object'])
     expect(validateTable({ state: 'Rome', rulers: ['Rome'] })[0]).toMatch(/provinces must be a list/)
+  })
+
+  it('takes a table with its own box, groups of modern units and bridges', () => {
+    const china = table({
+      box: [70, 15, 145, 56],
+      bridges: { 2694526: [[[125.7, 40.8], [131, 41.3], [134.5, 53.6]]] },
+      provinces: [
+        { id: 'henan', name: 'Henan', en: 'Henan', from: 1644, to: 1912, units: ['CN-41'] },
+        { id: 'outer-mongolia', name: 'Outer Mongolia', en: 'Outer Mongolia', from: 1691, to: 1912, units: ['MN', 'BIH-4802'], maxKm: 80 },
+        { id: 'sili', name: 'Sili', en: 'Sili', from: -105, to: 220, seeds: [[108.9, 34.3]] },
+      ],
+    })
+    expect(validateTable(china)).toEqual([])
+    // without the box a seed in China is a typing mistake
+    expect(validateTable({ ...china, box: undefined }).join('\n')).toMatch(/province "sili": seed \[108\.9, 34\.3\] is outside lon -30\.\.80/)
+  })
+
+  it('names the defects of the box, the units, the bridges and an "across" table', () => {
+    const units = (list) => [{ id: 'x', name: 'X', en: 'X', from: 1, to: 2, units: list }]
+    expect(validateTable(table({ box: [10, 20, 5, 30] }))).toContain('box must be [west, south, east, north]')
+    expect(validateTable(table({ provinces: units(['Turkey']) })).join()).toMatch(/province "x": units must be a list of codes/)
+    expect(validateTable(table({ provinces: units('GE') })).join()).toMatch(/units must be a list/)
+    for (const bridges of [[], { x: [] }, { 12: [[1, 2]] }, { 12: [[[1, 2]]] }]) {
+      expect(validateTable(table({ bridges })).join(), JSON.stringify(bridges)).toMatch(/bridges must give a list of lines/)
+    }
+    expect(validateTable(table({ across: 'yes' }))).toContain('across must be true or false')
+    // a capital alone cannot place a unit that lies across the borders of states
+    expect(validateTable(table({ across: true })).join()).toMatch(/province "asia": needs ohm or units/)
   })
 
   it('knows the two barrier sets', () => {

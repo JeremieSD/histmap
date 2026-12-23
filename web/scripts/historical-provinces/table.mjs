@@ -1,16 +1,18 @@
 // The province table of one state (design spec section 7): the checks the build makes on it, the provinces and the
 // barrier set of a year, and the choice of the state's areas in a border snapshot. Pure functions; no files here.
 //
-// A table is { state, rulers: [name], barriers: [{ from, to, set }],
-//   provinces: [{ id, name, en, qid?, from, to, seeds?, ohm?, maxKm?, note? }] }
+// A table is { state, rulers: [name], across?, box?, bridges?: { relation id: [line] }, barriers: [{ from, to, set }],
+//   provinces: [{ id, name, en, qid?, from, to, seeds?, ohm?, units?, maxKm?, note? }] }
 // with astronomical years (1 BCE = 0); from is included, to is not.
 
 /** The barrier sets a table can name: the AWMC province boundary lines of about 200 CE and after Diocletian. */
 export const BARRIER_SETS = ['awmc-200', 'awmc-late']
 
-// the box that the seeds of a table must lie in (Europe, the Near East, North Africa): a seed outside it is a typing mistake
-const SEED_LON = [-30, 80]
-const SEED_LAT = [0, 65]
+// the box that the seeds of a table must lie in, when the table has no `box` of its own (Europe, the Near East, North
+// Africa): a seed outside it is a typing mistake
+const SEED_BOX = [-30, 0, 80, 65]
+// a whole country ("GE"), one unit of it by its ISO 3166-2 code ("TR-06"), or a unit by the code of Natural Earth ("BIH-4802")
+const UNIT = /^([A-Z]{2}(-[A-Z0-9]{1,3})?|[A-Z]{3}[-+][0-9?]+)$/
 const NAME = /^[A-Za-z]+( [A-Za-z]+)*$/ // plain Latin letters and single spaces (the city rule)
 const REGION_NUMBER = /^Regio [IVXLC]+$/ // "Regio I": the Augustan regions of Italy have names, not numbers, on the map
 const QID = /^Q[1-9][0-9]*$/
@@ -20,7 +22,14 @@ const isWord = (v) => typeof v === 'string' && v.trim() !== ''
 // an empty list counts as none: `seeds: []` gives no seed
 const present = (v) => v !== undefined && v !== null && !(Array.isArray(v) && v.length === 0)
 
-function checkSeeds(label, seeds, errors) {
+const isBox = (b) => Array.isArray(b) && b.length === 4 && b.every((v) => typeof v === 'number' && Number.isFinite(v)) && b[0] < b[2] && b[1] < b[3]
+
+const isLine = (l) => Array.isArray(l) && l.length >= 2 && l.every((p) => Array.isArray(p) && p.length === 2 && p.every((v) => typeof v === 'number' && Number.isFinite(v)))
+
+/** True for a province with a shape: OpenHistoricalMap relations or a group of modern units. */
+export const hasShape = (p) => present(p.ohm) || present(p.units)
+
+function checkSeeds(label, seeds, [west, south, east, north], errors) {
   if (!Array.isArray(seeds)) {
     errors.push(`${label}: seeds must be a list of [lon, lat]`)
     return
@@ -28,13 +37,13 @@ function checkSeeds(label, seeds, errors) {
   for (const seed of seeds) {
     if (!Array.isArray(seed) || seed.length !== 2 || !seed.every((v) => typeof v === 'number' && Number.isFinite(v))) {
       errors.push(`${label}: seed ${JSON.stringify(seed)} is not [lon, lat]`)
-    } else if (seed[0] < SEED_LON[0] || seed[0] > SEED_LON[1] || seed[1] < SEED_LAT[0] || seed[1] > SEED_LAT[1]) {
-      errors.push(`${label}: seed [${seed[0]}, ${seed[1]}] is outside lon ${SEED_LON[0]}..${SEED_LON[1]}, lat ${SEED_LAT[0]}..${SEED_LAT[1]}`)
+    } else if (seed[0] < west || seed[0] > east || seed[1] < south || seed[1] > north) {
+      errors.push(`${label}: seed [${seed[0]}, ${seed[1]}] is outside lon ${west}..${east}, lat ${south}..${north}`)
     }
   }
 }
 
-function checkProvince(p, label, errors) {
+function checkProvince(p, label, { box, across }, errors) {
   if (!isWord(p.name)) {
     errors.push(`${label}: name must be a non-empty string`)
   } else {
@@ -51,10 +60,14 @@ function checkProvince(p, label, errors) {
   if (Number.isInteger(p.from) && Number.isInteger(p.to) && p.from >= p.to) {
     errors.push(`${label}: from ${p.from} is not before to ${p.to}`)
   }
-  if (!present(p.seeds) && !present(p.ohm)) errors.push(`${label}: needs seeds or ohm (a capital or a shape)`)
-  if (present(p.seeds)) checkSeeds(label, p.seeds, errors)
+  if (!present(p.seeds) && !hasShape(p)) errors.push(`${label}: needs seeds, ohm or units (a capital or a shape)`)
+  if (across && !hasShape(p)) errors.push(`${label}: needs ohm or units (the units of an "across" table have shapes)`)
+  if (present(p.seeds)) checkSeeds(label, p.seeds, box, errors)
   if (present(p.ohm) && !(Array.isArray(p.ohm) && p.ohm.every((id) => Number.isSafeInteger(id) && id > 0))) {
     errors.push(`${label}: ohm must be a list of relation ids (positive whole numbers)`)
+  }
+  if (present(p.units) && !(Array.isArray(p.units) && p.units.every((u) => typeof u === 'string' && UNIT.test(u)))) {
+    errors.push(`${label}: units must be a list of codes such as "GE", "TR-06" or "BIH-4802"`)
   }
   if (p.maxKm !== undefined && !(typeof p.maxKm === 'number' && Number.isFinite(p.maxKm) && p.maxKm > 0)) {
     errors.push(`${label}: maxKm must be a positive number`)
@@ -107,6 +120,12 @@ export function validateTable(table) {
       if (!isWord(r)) errors.push(`rulers[${i}] must be a non-empty string`)
     })
   }
+  if (table.across !== undefined && typeof table.across !== 'boolean') errors.push('across must be true or false')
+  if (table.box !== undefined && !isBox(table.box)) errors.push('box must be [west, south, east, north]')
+  const box = isBox(table.box) ? table.box : SEED_BOX
+  if (table.bridges !== undefined && !(isObject(table.bridges) && Object.entries(table.bridges).every(([id, lines]) => /^[1-9]\d*$/.test(id) && Array.isArray(lines) && lines.every(isLine)))) {
+    errors.push('bridges must give a list of lines ([[lon, lat], ...]) for each relation id')
+  }
   checkBarriers(table.barriers, errors)
   if (!Array.isArray(table.provinces)) {
     errors.push('provinces must be a list')
@@ -123,7 +142,7 @@ export function validateTable(table) {
     if (!named) errors.push(`${label}: id must be a non-empty string`)
     else if (ids.has(p.id)) errors.push(`${label}: duplicate id`)
     else ids.add(p.id)
-    checkProvince(p, label, errors)
+    checkProvince(p, label, { box, across: table.across === true }, errors)
   })
   return errors
 }

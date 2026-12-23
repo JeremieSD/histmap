@@ -1,6 +1,8 @@
 // The open sources of the historical-provinces build, downloaded once into a cache folder:
 // - OpenHistoricalMap (CC0): the exact shapes of Roman provinces, by relation id, through its Overpass API;
-// - the Ancient World Mapping Center's geodata (ODbL 1.0): province boundary lines, from two pinned files.
+// - the Ancient World Mapping Center's geodata (ODbL 1.0): province boundary lines, from two pinned files;
+// - Natural Earth (public domain): the modern first-level units, whose groups stand for the provinces that have no exact
+//   shape (scripts/provinces pins the same file for the provinces of today).
 // files.json holds the sha256 of each pinned AWMC file, by set name ('awmc-200', 'awmc-late').
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
@@ -80,6 +82,55 @@ export async function ensureAwmc(cacheDir, fetch = globalThis.fetch, pins = read
 }
 
 // ---------------------------------------------------------------------------------------------------------
+// Natural Earth
+
+export const UNITS_FILE = 'ne_10m_admin_1_states_provinces.geojson'
+export const UNITS_URL = `https://raw.githubusercontent.com/nvkelso/natural-earth-vector/693f11422f4e08d2da4566b854dda53eb7c39fb3/geojson/${UNITS_FILE}` // as in scripts/provinces/build.mjs
+const readUnitsPin = () => JSON.parse(readFileSync(join(here, '../provinces/files.json'), 'utf8'))[UNITS_FILE]
+
+/**
+ * The polygons of modern units by code: { polygonsOf(code) }. A code is a country ("GE": all its units), an ISO 3166-2
+ * code ("TR-06") or a Natural Earth code ("BIH-4802"); a code that no unit has throws. `collection` is the GeoJSON.
+ */
+export function unitIndex(collection) {
+  const byCode = new Map()
+  const add = (code, feature) => {
+    if (typeof code !== 'string' || code === '' || code === '-1' || code === '-99') return
+    const list = byCode.get(code)
+    if (list === undefined) byCode.set(code, [feature])
+    else if (!list.includes(feature)) list.push(feature)
+  }
+  for (const feature of collection.features) {
+    const p = feature.properties
+    add(p.iso_a2, feature)
+    add(p.iso_3166_2, feature)
+    add(p.adm1_code, feature)
+  }
+  return {
+    polygonsOf(code) {
+      const features = byCode.get(code)
+      if (features === undefined) throw new Error(`Natural Earth has no unit "${code}"`)
+      return features.flatMap(({ geometry: g }) => (g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : []))
+    },
+  }
+}
+
+/** Downloads the pinned file of modern units into `cacheDir` (once) and gives its unitIndex. */
+export async function loadUnits(cacheDir, fetch = globalThis.fetch, pin = readUnitsPin()) {
+  const file = join(cacheDir, UNITS_FILE)
+  let bytes = existsSync(file) ? readFileSync(file) : null
+  if (bytes === null || sha256(bytes) !== pin) {
+    console.log(`download ${UNITS_FILE}`)
+    const res = await fetch(UNITS_URL, { headers: { 'User-Agent': defaultUserAgent() } })
+    if (!res.ok) throw new Error(`${UNITS_FILE}: HTTP ${res.status}`)
+    bytes = Buffer.from(await res.arrayBuffer())
+    if (sha256(bytes) !== pin) throw new Error(`${UNITS_FILE}: the checksum of the download does not match the pin`)
+    writeCache(file, bytes)
+  }
+  return unitIndex(JSON.parse(bytes.toString('utf8')))
+}
+
+// ---------------------------------------------------------------------------------------------------------
 // OpenHistoricalMap
 
 const pointKey = (p) => `${p[0]},${p[1]}`
@@ -94,7 +145,7 @@ function ringArea(ring) {
 // Joins ways (lists of [lon, lat] that share their end points) into closed rings. A ring starts with the first way
 // not used yet and takes on the ways that have its last point as an end point, whichever way they run, until its
 // last point is its first.
-function joinRings(ways, where, role) {
+function joinRings(ways, where, role, { skipOpen = false } = {}) {
   const ends = new Map() // end point → the ways that start or end there
   ways.forEach((way, i) => {
     for (const end of [way[0], way[way.length - 1]]) {
@@ -105,7 +156,7 @@ function joinRings(ways, where, role) {
   })
   const used = new Uint8Array(ways.length)
   const rings = []
-  for (let first = 0; first < ways.length; first++) {
+  next: for (let first = 0; first < ways.length; first++) {
     if (used[first]) continue
     used[first] = 1
     const ring = ways[first].slice()
@@ -113,7 +164,10 @@ function joinRings(ways, where, role) {
     while (pointKey(ring[ring.length - 1]) !== start) {
       const tail = ring[ring.length - 1]
       const next = (ends.get(pointKey(tail)) ?? []).find((i) => !used[i])
-      if (next === undefined) throw new Error(`${where}: the ${role} ways do not close (the ring stops at ${tail[0]}, ${tail[1]})`)
+      if (next === undefined) {
+        if (skipOpen) continue next
+        throw new Error(`${where}: the ${role} ways do not close (the ring stops at ${tail[0]}, ${tail[1]})`)
+      }
       used[next] = 1
       const way = ways[next]
       const along = pointKey(way[0]) === pointKey(tail) ? way : way.slice().reverse()
@@ -125,13 +179,36 @@ function joinRings(ways, where, role) {
   return rings
 }
 
+const BRIDGE_KM = 5 // an end of a bridge lies at most this far from the free end that it closes
+
+// The bridges with their ends on the free ends of the ways.
+function bridgeWays(bridges, ways, where) {
+  if (bridges.length === 0) return []
+  const degree = new Map()
+  for (const way of ways) {
+    for (const end of [way[0], way[way.length - 1]]) degree.set(pointKey(end), { end, count: (degree.get(pointKey(end))?.count ?? 0) + 1 })
+  }
+  const free = [...degree.values()].filter(({ count }) => count % 2 === 1).map(({ end }) => end)
+  const nearest = ([lon, lat]) => {
+    const km = (p) => Math.hypot((p[0] - lon) * 111.32 * Math.cos((lat * Math.PI) / 180), (p[1] - lat) * 110.57)
+    const best = free.reduce((a, b) => (a === null || km(b) < km(a) ? b : a), null)
+    if (best === null || km(best) > BRIDGE_KM) throw new Error(`${where}: a bridge ends at ${lon}, ${lat}, where no way ends`)
+    return best
+  }
+  return bridges.map((line) => [nearest(line[0]), ...line.slice(1, -1), nearest(line[line.length - 1])])
+}
+
 /**
  * The shape of an Overpass relation element (out geom): MultiPolygon coordinates, [[outer ring, ...holes], ...]
  * with closed rings of [lon, lat]. The member ways of role outer (or no role) and inner are joined into rings by
  * their equal end points, in either direction; each inner ring goes to the smallest outer ring that contains it.
  * Throws an error that names the relation when a ring does not close or a way has no geometry.
+ *
+ * `bridges` are lines of [lon, lat] that close the gaps of a relation with a missing way: each end of a bridge goes to
+ * the nearest free end of the outer ways (an end point where an odd number of ways meet), at most BRIDGE_KM away. In a
+ * relation with bridges (also an empty list) an inner ring that does not close, or that lies in no outer ring, is left out.
  */
-export function assembleRelation(element) {
+export function assembleRelation(element, bridges = null) {
   const where = `relation ${element.id}`
   const outerWays = []
   const innerWays = []
@@ -149,11 +226,12 @@ export function assembleRelation(element) {
     list.push(g.map((p) => [p.lon, p.lat]))
   }
   if (outerWays.length === 0) throw new Error(`${where}: it has no outer way`)
+  outerWays.push(...bridgeWays(bridges ?? [], outerWays, where))
   const outerRings = joinRings(outerWays, where, 'outer')
   const polygons = outerRings.map((ring) => [ring])
   const areas = outerRings.map(ringArea)
   const corners = outerRings.map((ring) => new Set(ring.map(pointKey)))
-  for (const hole of joinRings(innerWays, where, 'inner')) {
+  for (const hole of joinRings(innerWays, where, 'inner', { skipOpen: bridges !== null })) {
     let best = -1
     outerRings.forEach((ring, o) => {
       // why: a hole may touch its outer ring at a corner, and a point on the ring is neither safely in nor out; the
@@ -161,7 +239,10 @@ export function assembleRelation(element) {
       const probe = hole.find((p) => !corners[o].has(pointKey(p))) ?? hole[0]
       if (pointInPolygon(probe, [ring]) && (best < 0 || areas[o] < areas[best])) best = o
     })
-    if (best < 0) throw new Error(`${where}: an inner ring lies in no outer ring`)
+    if (best < 0) {
+      if (bridges !== null) continue // a relation that the table repairs can have a wrong inner ring too: it is left out
+      throw new Error(`${where}: an inner ring lies in no outer ring`)
+    }
     polygons[best].push(hole)
   }
   return polygons
@@ -207,7 +288,7 @@ async function queryOhm(ids, fetch, sleep) {
 }
 
 // The relations of an Overpass answer: Map(id → { name, version, timestamp, polygons }) for the ids asked.
-function readAnswer(text, ids) {
+function readAnswer(text, ids, bridges) {
   let answer
   try {
     answer = JSON.parse(text)
@@ -224,7 +305,7 @@ function readAnswer(text, ids) {
     ids.map((id) => {
       const element = elements.get(id)
       const { tags, version, timestamp } = element
-      return [id, { name: tags?.name ?? null, version: version ?? null, timestamp: timestamp ?? null, polygons: assembleRelation(element) }]
+      return [id, { name: tags?.name ?? null, version: version ?? null, timestamp: timestamp ?? null, polygons: assembleRelation(element, bridges.get(id) ?? null) }]
     }),
   )
 }
@@ -234,22 +315,23 @@ function readAnswer(text, ids) {
  * `polygons` as MultiPolygon coordinates. One request asks for all the ids; its answer is cached in `cacheDir` as
  * ohm-relations-<12 hex of sha256 of the sorted ids>.json, so the same ids are never fetched twice and a new list
  * of ids is a new fetch. An answer that lacks a relation or has one that does not close throws and is not cached.
- * `sleep(ms)` waits between the tries of a failed request.
+ * `sleep(ms)` waits between the tries of a failed request. `bridges` maps the id of a relation with gaps to the lines
+ * that close them (assembleRelation).
  */
-export async function loadOhm(ids, cacheDir, fetch = globalThis.fetch, { sleep = sleepFor } = {}) {
+export async function loadOhm(ids, cacheDir, fetch = globalThis.fetch, { sleep = sleepFor, bridges = new Map() } = {}) {
   const sorted = sortedIds(ids)
   if (sorted.length === 0) return new Map()
   const file = join(cacheDir, `ohm-relations-${sha256(sorted.join(',')).slice(0, 12)}.json`)
   if (existsSync(file)) {
     try {
-      return readAnswer(readFileSync(file, 'utf8'), sorted)
+      return readAnswer(readFileSync(file, 'utf8'), sorted, bridges)
     } catch (err) {
       // why: the cache is only a shortcut; a file that is not a good answer is asked for again
       console.log(`OHM cache ${file} is not usable (${err.message}); asking again`)
     }
   }
   const text = await queryOhm(sorted, fetch, sleep)
-  const relations = readAnswer(text, sorted)
+  const relations = readAnswer(text, sorted, bridges)
   writeCache(file, text)
   return relations
 }

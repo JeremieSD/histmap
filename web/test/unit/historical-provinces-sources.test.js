@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto'
 import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { AWMC_COMMIT, AWMC_SETS, assembleRelation, ensureAwmc, loadOhm } from '../../scripts/historical-provinces/sources.mjs'
+import { AWMC_COMMIT, AWMC_SETS, UNITS_FILE, assembleRelation, ensureAwmc, loadOhm, loadUnits, unitIndex } from '../../scripts/historical-provinces/sources.mjs'
 import { BARRIER_SETS } from '../../scripts/historical-provinces/table.mjs'
 
 // why: the tests make no network request: every download goes through a fake fetch
@@ -335,6 +335,65 @@ function fakeGithub(files) {
   fn.calls = []
   return fn
 }
+
+describe('bridges', () => {
+  // a square whose east side is missing: two free ends, at [10, 0] and [10, 10]
+  const open = relation(7, way(71, 'outer', [10, 10], [0, 10], [0, 0], [10, 0]))
+
+  it('closes the gap of a relation with a line of the table, whose ends go to the free ends', () => {
+    expect(() => assembleRelation(open)).toThrow(/relation 7: the outer ways do not close/)
+    expect(assembleRelation(open, [[[10.01, 0.01], [12, 5], [10, 9.99]]])).toEqual([[[[10, 10], [0, 10], [0, 0], [10, 0], [12, 5], [10, 10]]]])
+  })
+
+  it('refuses a bridge that ends where no way ends', () => {
+    expect(() => assembleRelation(open, [[[10, 0], [10, 9]]])).toThrow(/relation 7: a bridge ends at 10, 9, where no way ends/)
+  })
+
+  it('leaves out the inner rings that do not close or lie in no outer ring, only in a relation with bridges', () => {
+    const holes = relation(8, closed(81, 'outer', 0, 0, 10, 10), closed(82, 'inner', 20, 20, 21, 21), way(83, 'inner', [2, 2], [3, 2], [3, 3]), closed(84, 'inner', 5, 5, 6, 6))
+    expect(() => assembleRelation(holes)).toThrow(/relation 8/)
+    expect(assembleRelation(holes, [])).toEqual([[ring(0, 0, 10, 10), ring(5, 5, 6, 6)]])
+  })
+
+  it('loadOhm gives each relation its bridges', async () => {
+    const fetch = async () => ({ ok: true, status: 200, text: async () => JSON.stringify({ elements: [{ ...open, tags: { name: 'Open' } }] }) })
+    const bridges = new Map([[7, [[[10, 0], [10, 10]]]]])
+    expect((await loadOhm([7], tempDir(), fetch, { bridges })).get(7).polygons).toEqual([[[[10, 10], [0, 10], [0, 0], [10, 0], [10, 10]]]])
+  })
+})
+
+describe('modern units', () => {
+  const unit = (iso, code, adm, ...box) => ({ type: 'Feature', properties: { iso_a2: iso, iso_3166_2: code, adm1_code: adm }, geometry: { type: 'Polygon', coordinates: [ring(...box)] } })
+  const collection = {
+    type: 'FeatureCollection',
+    features: [
+      unit('GE', 'GE-AJ', 'GEO-1', 0, 0, 1, 1),
+      { ...unit('GE', 'GE-GU', 'GEO-2'), geometry: { type: 'MultiPolygon', coordinates: [[ring(1, 0, 2, 1)], [ring(5, 5, 6, 6)]] } },
+      unit('-1', '-99', 'BIH-4802', 3, 0, 4, 1),
+    ],
+  }
+
+  it('gives the polygons of a country, of an ISO 3166-2 code and of a Natural Earth code', () => {
+    const units = unitIndex(collection)
+    expect(units.polygonsOf('GE-AJ')).toEqual([[ring(0, 0, 1, 1)]])
+    expect(units.polygonsOf('GE')).toHaveLength(3)
+    expect(units.polygonsOf('BIH-4802')).toEqual([[ring(3, 0, 4, 1)]])
+    // -1 and -99 mean "no code" in Natural Earth
+    for (const code of ['-1', '-99', 'XX']) expect(() => units.polygonsOf(code)).toThrow(`Natural Earth has no unit "${code}"`)
+  })
+
+  it('downloads the pinned file once, and refuses another file', async () => {
+    const dir = tempDir()
+    const bytes = Buffer.from(JSON.stringify(collection))
+    const fetch = vi.fn(async () => ({ ok: true, status: 200, arrayBuffer: async () => bytes }))
+    expect((await loadUnits(dir, fetch, sha256(bytes))).polygonsOf('GE')).toHaveLength(3)
+    await loadUnits(dir, fetch, sha256(bytes))
+    expect(fetch).toHaveBeenCalledTimes(1)
+    expect(readdirSync(dir)).toEqual([UNITS_FILE])
+    await expect(loadUnits(tempDir(), fetch, sha256('other'))).rejects.toThrow(/checksum/)
+    await expect(loadUnits(tempDir(), async () => ({ ok: false, status: 404 }), sha256(bytes))).rejects.toThrow(/HTTP 404/)
+  })
+})
 
 describe('ensureAwmc', () => {
   it('ensureAwmc checks the pinned checksum', async () => {

@@ -4,6 +4,7 @@
 // watercolour band along the inner side of its border, and over all of that the light stippled sea with
 // an engraved coast and the rhumb lines from the compass roses.
 import { PLACEMENTS } from '../drawings/placements.js';
+import { PROVINCE_LETTERINGS } from '../provinces.js';
 import { eraTone, identityPaint, seaOpacity } from './identity.js';
 import { hillshade, terrainArchive, terrainRaster, terrainSources } from './terrain.js';
 
@@ -145,6 +146,10 @@ const DEF = {
       paint: { 'line-color': '#3d3022', 'line-width': ['interpolate', ['linear'], ['zoom'], 0, 0.6, 5, 1.1] },
     },
   ],
+  // The historical provinces (Plan J): the Ottoman eyalets, the circles of the Holy Roman Empire and the provinces of the Ming and Qing,
+  // in the lettering of the Mappa era (PROVINCE_LETTERINGS: the build measures the names in it, so no third zoom
+  // property is needed).
+  provinces: { ...PROVINCE_LETTERINGS.mappa, ink: 'rgba(43, 33, 24, 0.95)', halo: 'rgba(243, 233, 210, 0.92)' },
   // The quiet marker look of the today era ("map first, markers second"), in the colours of this era:
   // the marker labels go below the city and country names, so those names are placed first.
   look: { stroke: INK, strokeWidth: 1.5, label: INK, halo: PAPER, ring: '#a3262a', quiet: true, labelsBelow: 'city-labels' },

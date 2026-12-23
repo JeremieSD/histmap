@@ -1388,7 +1388,7 @@ test('the Roman provinces of 117 show in the Mappa era too', async ({ page }) =>
   await expect.poll(() => renderedCount(page, 'historical-province-lines')).toBeGreaterThan(0);
 });
 
-test('no province names after a change to 1783', async ({ page }) => {
+test('the provinces change with the borders: Rome in 117, the imperial circles in 1783, none today', async ({ page }) => {
   test.slow(); // why: two era changes, each with a border swap: 3 to 6 s each when several pages run at once
   await open(page, ROMAN_VIEW);
   await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2); // 117 has them first
@@ -1396,20 +1396,22 @@ test('no province names after a change to 1783', async ({ page }) => {
   await expect.poll(() => era(page), { timeout: 10000 }).toBe('blaeu');
   await expect.poll(() => borders(page), { timeout: 30000 }).toEqual({ start: 1500, end: 1783 });
   await idle(page);
-  // The tiles of 1783 are in the end source (its country names), and no province feature with them
-  await expect.poll(async () => (await sourceNames(page)).length, { timeout: 15000 }).toBeGreaterThan(0);
-  expect(await provinceFeatures(page)).toEqual({ solid: 0, dotted: 0, names: 0 });
-  // The swap took the layers of the old snapshot away too: no province layer is left, and none draws a feature
-  expect(await provinceLayers(page)).toEqual([]);
-  for (const id of ['historical-province-lines', 'historical-province-dots', 'historical-province-names']) {
-    expect(await renderedCount(page, id), id).toBe(0);
-  }
-  // And back: the swap to 117 brings the layers and the names of the provinces again
-  await page.locator('#eras button', { hasText: 'Antiquity' }).click();
-  await expect.poll(() => era(page), { timeout: 10000 }).toBe('ptolemaic');
-  await expect.poll(() => borders(page), { timeout: 30000 }).toEqual({ start: null, end: 117 });
-  await expect.poll(() => viewNameCount(page), { timeout: 15000 }).toBeGreaterThanOrEqual(2);
-  expect((await provinceLayers(page)).sort()).toEqual(['historical-province-dots', 'historical-province-lines', 'historical-province-names']);
+  // The view reaches the Holy Roman Empire: its circles have names and lines, and no Roman name is left
+  await expect.poll(async () => (await provinceNames(page)).filter((n) => n.endsWith(' Circle')).length, { timeout: 15000 }).toBeGreaterThan(0);
+  expect(await viewNameCount(page)).toBe(0);
+  await expect.poll(() => renderedCount(page, 'historical-province-lines')).toBeGreaterThan(0);
+  // The today era has its own provinces: the swap takes the layers of the old eras away
+  await page.locator('#eras button', { hasText: 'Today' }).click();
+  await expect.poll(() => era(page), { timeout: 10000 }).toBe('today');
+  await expect.poll(() => provinceLayers(page), { timeout: 30000 }).toEqual([]);
+});
+
+test('the Ottoman vilayets of 1900 show in the Pictorial era, with dotted lines', async ({ page }) => {
+  await open(page, '#lat=39&lon=33&z=5&y=1900,1950');
+  await expect.poll(() => era(page)).toBe('pictorial');
+  await expect.poll(async () => (await provinceNames(page)).filter((n) => ['Konya', 'Ankara', 'Sivas', 'Aydin', 'Aleppo'].includes(n)).length, { timeout: 15000 }).toBeGreaterThanOrEqual(2);
+  // Their lines follow modern provinces: approximate
+  await expect.poll(() => renderedCount(page, 'historical-province-dots')).toBeGreaterThan(0);
 });
 
 test('missing historical-provinces.json: no message, no errors', async ({ page }) => {

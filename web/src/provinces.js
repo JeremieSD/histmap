@@ -30,7 +30,8 @@ export const PROVINCE_FIT_ZOOMS = [4, 5, 6, 7, 8];
  * The lettering of the historical province names in each older era that draws them (Plan J), by era: the fontstack
  * `font`, capitals (`upper`), the letter spacing (`spacing`, em), and `fit`, the property of a province name that
  * holds the first zoom at which the name has room in this lettering. The era styles take their lettering from here
- * (ptolemaic.js, mappa.js), and the historical provinces build measures the names with it.
+ * (ptolemaic.js, mappa.js; blaeu.js, imperial.js and pictorial.js take that of mappa), and the historical
+ * provinces build measures the names with it.
  */
 export const PROVINCE_LETTERINGS = {
   ptolemaic: { font: 'Cinzel Regular', upper: true, spacing: 0.18, fit: 'fz_ptolemaic' },

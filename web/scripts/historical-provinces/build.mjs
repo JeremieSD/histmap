@@ -1,9 +1,9 @@
 // The historical provinces build (design spec 2026-10-26-historical-provinces-design.md, sections 6-8): for each border
 // snapshot where a state of a table in states/ has an area, the area is divided between the provinces of the table on a
-// grid (exact OpenHistoricalMap shapes, capitals as seeds, AWMC boundary lines as barriers), and the lines between the
-// provinces and the province names go to <out>/borders/<year>.provinces.json. The tiler then merges those features into
+// grid (exact OpenHistoricalMap shapes, groups of modern units as approximate shapes, capitals as seeds, AWMC boundary
+// lines as barriers), and the lines between the provinces and the province names go to <out>/borders/<year>.provinces.json. The tiler then merges those features into
 // the lines archives of the years that changed.
-// Usage: node scripts/historical-provinces/build.mjs --out <dir> [--cache <dir>]
+// Usage: node scripts/historical-provinces/build.mjs --out <dir> [--cache <dir>] [--ne-cache <dir>] [--states <dir>]
 import { existsSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -11,16 +11,19 @@ import { PROVINCE_FIT_ZOOMS, PROVINCE_LETTERINGS } from '../../src/provinces.js'
 import { tileBorders } from '../borders/tiles.mjs'
 import { fillProvinces, labelPoints, makeGrid, rasteriseLines, rasterisePolygons, snapSeed, traceLines } from './grid.mjs'
 import { NO_FIT, fitZooms } from './names.mjs'
-import { AWMC_COMMIT, AWMC_SETS, ensureAwmc, loadOhm } from './sources.mjs'
-import { activeProvinces, barrierSetFor, pointInPolygon, splitAreas, validateTable } from './table.mjs'
+import { AWMC_COMMIT, AWMC_SETS, UNITS_URL, ensureAwmc, loadOhm, loadUnits } from './sources.mjs'
+import { activeProvinces, barrierSetFor, hasShape, pointInPolygon, splitAreas, validateTable } from './table.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const STATES_DIR = join(here, 'states')
 const CACHE_DIR = resolve(here, '../../../../histmap-provinces-cache')
+const UNITS_CACHE_DIR = resolve(here, '../../../../histmap-borders-cache') // where scripts/provinces keeps the same file
 
 const MAX_BYTES = 3e6 // the size limit of each output file
 const SHAPE_CAP_KM = 50 // a province with an exact shape spreads this far beyond it (into the slivers up to the border data)
+const ACROSS_CAP_KM = 3 // in a table whose units cross the borders of states, a shape only closes the slivers next to it
 const SEED_CAP_KM = 800 // a province with seeds spreads this far from its nearest seed (its maxKm changes this)
+const BRIDGE_CELLS = 5 // the cells this near to a bridge (a line that closes a gap of a shape) are not exact
 const SNAP_CELLS = 60 // a seed that is not in the area moves at most this many cells to a free cell of it
 const MIN_LABEL_KM2 = 2000 // a province smaller than this gets no name
 const MARGIN_DEGREES = 1 // the grid reaches this far beyond the area
@@ -31,9 +34,10 @@ const EMPTY_WARNING = 0.05 // the summary names the snapshots where more of the 
 const SHARE_DIGITS = 4 // the empty share is kept to this many decimals
 
 const MIN_RING_KM = 10 // a closed line shorter than this goes round a few cells (about 6 km2) and is left out
+const MIN_ENCLAVE_KM = 120 // the same limit for units with many small enclaves (an "across" table)
+const OUTLINE_CELLS = 12 // the outer line of such a unit is left out this near to a border of the snapshot
 const LAST_FIT_ZOOM = PROVINCE_FIT_ZOOMS[PROVINCE_FIT_ZOOMS.length - 1] // a name with no room up to it never shows
 
-const hasShape = (p) => Array.isArray(p.ohm) && p.ohm.length > 0
 const isRing = (c) => c.length > 3 && c[0][0] === c[c.length - 1][0] && c[0][1] === c[c.length - 1][1]
 const round3 = (v) => Math.round(v * 1000) / 1000 + 0 // + 0: no negative zero
 const thousands = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
@@ -68,9 +72,14 @@ function lengthKm(coordinates) {
  * The lines and names of one state in one border snapshot. `table` is a valid province table, `areas` the areas of
  * the snapshot (the `features` of its areas file, or the collection itself), `ohm` a Map from OHM relation id to
  * { polygons } (as loadOhm gives it), `barriers` the AWMC lines by set name (as ensureAwmc gives them; needed only in
- * a year where the table has a barrier set), `res` the size of a grid cell in degrees.
+ * a year where the table has a barrier set), `units` the modern units (loadUnits; needed only for a table with groups of
+ * units), `res` the size of a grid cell in degrees.
  *
- * Gives { features, report }. The features are `{ k: 'pline', a?: 1 }` LineStrings (`a: 1` marks a computed line) and
+ * In a table with `across: true` the units lie across the borders of the states of the border data (the circles of the Holy
+ * Roman Empire): the domain is then all land of the snapshot, the grid is the box of the shapes, and a shape spreads only
+ * into the slivers next to it.
+ *
+ * Gives { features, report }. The features are `{ k: 'pline', a?: 1 }` LineStrings (`a: 1` marks a computed line, or one along modern units) and
  * `{ k: 'plabel', name, area, fz_ptolemaic, fz_mappa }` Points (for each lettering of PROVINCE_LETTERINGS, the first
  * zoom at which the name has room in it, see names.mjs); there are none when no province is active or the state has
  * no area in the snapshot. The report has:
@@ -91,7 +100,7 @@ function lengthKm(coordinates) {
  *   no province reached, 0 to 1); labels (the number of names); km { sourced, approx } (the length of the two kinds
  *   of line that are drawn).
  */
-export function provincesForSnapshot({ table, year, areas, ohm, barriers = null, res = 0.01 }) {
+export function provincesForSnapshot({ table, year, areas, ohm, barriers = null, units = null, res = 0.01 }) {
   const active = activeProvinces(table, year)
   const report = {
     year, state: table.state, active: active.length, placed: 0, snapped: [], unplaced: [], seedOutside: [], empty: [],
@@ -105,8 +114,13 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     if (relation === undefined) throw new Error(`${table.state} ${year}: province "${p.id}": OHM relation ${id} is not loaded`)
     return relation.polygons ?? relation
   }
-  // the exact shape of a province with OHM relations: the polygons of all of them
-  const shapeOf = (p) => p.ohm.flatMap((id) => partsOf(p, id))
+  // the polygons of a group of modern units: an approximate shape
+  const groupOf = (p) => (p.units ?? []).flatMap((code) => {
+    if (units === null) throw new Error(`${table.state} ${year}: province "${p.id}": the modern units are not loaded`)
+    return units.polygonsOf(code)
+  })
+  // the shape of a province: the polygons of its OHM relations and of its units
+  const shapeOf = (p) => [...(p.ohm ?? []).flatMap((id) => partsOf(p, id)), ...groupOf(p)]
   // a province with a shape and seeds: the shape is used, and each seed is checked to lie in it (a hole of the shape is
   // outside). This does not depend on the area, so it is done in every snapshot where the province is active.
   for (const p of active) {
@@ -128,9 +142,12 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   // the area of the state: its own areas, and the client areas that an active province has a seed in (of a province
   // with a shape too: the shape does not need the seed, the client area does); the other areas are the land that a
   // name must not lie on
-  const { domain: polygons, other } = splitAreas(Array.isArray(areas) ? areas : areas.features, table.rulers, active.flatMap((p) => p.seeds ?? []))
+  const areaFeatures = Array.isArray(areas) ? areas : areas.features
+  const { domain: polygons, other } = table.across
+    ? { domain: areaFeatures.filter((f) => f.properties?.k === 'area').flatMap((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates)), other: [] }
+    : splitAreas(areaFeatures, table.rulers, active.flatMap((p) => p.seeds ?? []))
   if (polygons.length === 0) return withoutArea()
-  const [west, south, east, north] = boundsOf(polygons)
+  const [west, south, east, north] = boundsOf(table.across ? active.flatMap(shapeOf) : polygons)
   const box = [Math.floor(west) - MARGIN_DEGREES, Math.floor(south) - MARGIN_DEGREES, Math.ceil(east) + MARGIN_DEGREES, Math.ceil(north) + MARGIN_DEGREES]
   const cells = Math.round((box[2] - box[0]) / res) * Math.round((box[3] - box[1]) / res)
   if (cells > MAX_CELLS) throw new Error(`${table.state} ${year}: the grid would have ${cells} cells (the limit is ${MAX_CELLS}); check the rulers of the table`)
@@ -141,13 +158,33 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   // the exact shapes, in table order: a cell keeps the first province that covers it, and a cell outside the area
   // is no one's (a fixed cell outside the area would be named and would spread)
   const fixed = new Uint16Array(grid.size)
+  // why: a line next to a cell of an exact shape is sourced; a line between two groups of modern units is approximate
+  const exact = new Uint8Array(grid.size)
   const caps = [0] // the spread limit in km of each label; a label without one would spread without a limit
   active.forEach((p, k) => {
     const label = k + 1
-    caps[label] = hasShape(p) ? SHAPE_CAP_KM : p.maxKm ?? SEED_CAP_KM
+    caps[label] = table.across ? ACROSS_CAP_KM : p.ohm?.length > 0 ? SHAPE_CAP_KM : p.maxKm ?? (hasShape(p) ? SHAPE_CAP_KM : SEED_CAP_KM)
     if (!hasShape(p)) return
-    for (const id of p.ohm) rasterisePolygons(grid, partsOf(p, id), fixed, label, (i) => domain[i] === 1 && fixed[i] === 0)
+    const free = (i) => domain[i] === 1 && fixed[i] === 0
+    for (const id of p.ohm ?? []) {
+      rasterisePolygons(grid, partsOf(p, id), fixed, label, (i) => {
+        if (!free(i)) return false
+        exact[i] = 1
+        return true
+      })
+    }
+    rasterisePolygons(grid, groupOf(p), fixed, label, free)
   })
+  // why: in an "across" table the outer line of a shape is drawn too, and it lies ACROSS_CAP_KM beyond the shape
+  if (table.across) widen(grid, exact, ACROSS_CAP_KM)
+  // why: a bridge is a guess, so the line along it is approximate: the cells next to it do not count as exact
+  const guessed = active.flatMap((p) => p.ohm ?? []).flatMap((id) => table.bridges?.[id] ?? [])
+  if (guessed.length > 0) {
+    const near = new Uint8Array(grid.size)
+    rasteriseLines(grid, guessed, near)
+    widen(grid, near, BRIDGE_CELLS)
+    for (let i = 0; i < grid.size; i++) if (near[i] !== 0) exact[i] = 0
+  }
 
   let barrier = null
   const set = barrierSetFor(table, year)
@@ -183,7 +220,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   })
 
   const { labels, capped } = fillProvinces(grid, { domain, fixed, seeds, caps, barrier })
-  const lines = traceLines(grid, labels, { fixed, barrier })
+  const lines = traceLines(grid, table.across ? withOutline(grid, { labels, domain, polygons, outside: active.length + 1 }) : labels, { fixed: exact, barrier })
   const points = labelPoints(grid, labels, 0) // every province with a cell; the 2,000 km2 limit is applied below
 
   // the share of the area that no province reached
@@ -202,7 +239,8 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     emptyKm2 += outside * cell
   }
   report.domainKm2 = Math.round(domainKm2)
-  report.emptyShare = domainKm2 > 0 ? Number((emptyKm2 / domainKm2).toFixed(SHARE_DIGITS)) : 0
+  // why: the domain of an "across" table is all land in the box of its shapes, so land without a unit is no defect there
+  report.emptyShare = domainKm2 > 0 && !table.across ? Number((emptyKm2 / domainKm2).toFixed(SHARE_DIGITS)) : 0
 
   // the lines that are drawn: a ring that only goes round a few cells is a speck of the fill, and a line is drawn
   // once also when two chains of cells between the same corners (the two sides of a one-cell region) come to the
@@ -211,11 +249,13 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   for (const line of lines) {
     const c = line.coordinates
     const length = lengthKm(c)
-    if (c.length < 2 || (isRing(c) && length < MIN_RING_KM)) continue
+    if (c.length < 2 || (isRing(c) && length < (table.across ? MIN_ENCLAVE_KM : MIN_RING_KM))) continue
     // why: two chains between the same two corners are both walked from the corner met first, so they run the same way
     const key = JSON.stringify(c)
     if (!drawn.has(key)) drawn.set(key, { coordinates: c, approx: line.approx, km: length })
   }
+  // why: near a border the outer line of a unit is left out, and what stays of it can be a short piece that joins nothing
+  if (table.across) dropLoosePieces(drawn)
   const features = []
   const km = { sourced: 0, approx: 0 }
   for (const line of drawn.values()) {
@@ -241,7 +281,7 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
     }
   })
   // the zoom from which each name shows in each lettering: the first at which its text box has room (names.mjs)
-  const fits = fitZooms(names.map(({ feature: f }) => ({ name: f.properties.name, area: f.properties.area, point: f.geometry.coordinates })), { domain: polygons, other, res })
+  const fits = fitZooms(names.map(({ feature: f }) => ({ name: f.properties.name, area: f.properties.area, point: f.geometry.coordinates })), { domain: table.across ? active.flatMap(shapeOf) : polygons, other, res })
   names.forEach(({ index, feature }, i) => {
     Object.assign(feature.properties, fits[i])
     const letterings = Object.keys(PROVINCE_LETTERINGS).filter((key) => fits[i][PROVINCE_LETTERINGS[key].fit] === NO_FIT)
@@ -255,6 +295,54 @@ export function provincesForSnapshot({ table, year, areas, ohm, barriers = null,
   report.capped = [...capped].sort((a, b) => a - b).map((label) => active[label - 1].id)
   report.km = { sourced: Math.round(km.sourced), approx: Math.round(km.approx) }
   return { features, report }
+}
+
+// Removes the pieces of line that are short and join no other line (runs that meet at an end are one piece).
+function dropLoosePieces(drawn) {
+  const pieceOf = new Map() // an end point → the piece that reaches it
+  const pieces = new Set()
+  for (const [key, line] of drawn) {
+    const piece = { keys: [key], km: line.km, ends: new Set([line.coordinates[0], line.coordinates[line.coordinates.length - 1]].map(String)) }
+    for (const end of [...piece.ends]) {
+      const other = pieceOf.get(end)
+      if (other === undefined || other === piece || !pieces.has(other)) continue
+      piece.keys.push(...other.keys)
+      piece.km += other.km
+      for (const e of other.ends) piece.ends.add(e)
+      pieces.delete(other)
+      for (const e of other.ends) pieceOf.set(e, piece)
+    }
+    pieces.add(piece)
+    for (const end of piece.ends) pieceOf.set(end, piece)
+  }
+  for (const piece of pieces) if (piece.km < MIN_ENCLAVE_KM) for (const key of piece.keys) drawn.delete(key)
+}
+
+// Sets every cell of a mask that lies at most `cells` rows and columns from a cell with 1.
+function widen(grid, mask, cells) {
+  const along = (step, count, stride, lines) => {
+    const source = mask.slice()
+    for (let l = 0; l < lines; l++) {
+      for (let k = 0, i = l * stride; k < count; k++, i += step) {
+        if (source[i] === 0) continue
+        for (let d = Math.max(-k, -cells); d <= Math.min(count - 1 - k, cells); d++) mask[i + d * step] = 1
+      }
+    }
+  }
+  along(1, grid.W, grid.W, grid.H)
+  along(grid.W, grid.H, 1, grid.W)
+}
+
+// The labels with the free land as one more label, `outside`, so that a unit of an "across" table gets its outer line too:
+// no border of the snapshot shows it, because the unit is no state. Free land near a border of the snapshot stays without
+// a label, so no line runs next to that border.
+function withOutline(grid, { labels, domain, polygons, outside }) {
+  const near = new Uint8Array(grid.size)
+  rasteriseLines(grid, polygons.flat(), near)
+  widen(grid, near, OUTLINE_CELLS)
+  const out = labels.slice()
+  for (let i = 0; i < grid.size; i++) if (labels[i] === 0 && domain[i] !== 0 && near[i] === 0) out[i] = outside
+  return out
 }
 
 /**
@@ -328,7 +416,7 @@ function archiveIsOlder(bordersDir, entry, file) {
 }
 
 // The text of historical-provinces-SOURCE.txt: the sources that this build used, with their licences.
-function sourceText({ tables, ohm, awmc }) {
+function sourceText({ tables, ohm, awmc, grouped }) {
   const lines = ['Historical provinces (borders/<year>.provinces.json, historical-provinces.json): the lines between the provinces of a state and the province names, per border snapshot.']
   if (ohm.size > 0) {
     lines.push(
@@ -343,6 +431,9 @@ function sourceText({ tables, ohm, awmc }) {
       ...Object.values(AWMC_SETS).map((path) => `  ${path}`),
       'Province boundaries derived from AWMC geodata are made available under the ODbL 1.0.',
     )
+  }
+  if (grouped) {
+    lines.push(`Groups of modern first-level units that stand for provinces without an exact shape (approximate lines): Natural Earth 1:10m, public domain, ${UNITS_URL}`)
   }
   if (tables.some(({ table }) => table.provinces.some((p) => p.qid))) {
     lines.push('Province names, dates and capitals: Wikidata, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ (the QIDs and Latin labels used while the tables were curated; the build does not read Wikidata), and the standard lists of Roman provinces.')
@@ -413,6 +504,9 @@ function summaryLines(reports) {
   ]
 }
 
+/** The bridges of all tables: Map(OHM relation id → lines that close its gaps). */
+export const bridgesOf = (tables) => new Map(tables.flatMap((table) => Object.entries(table.bridges ?? {}).map(([id, lines]) => [Number(id), lines])))
+
 /**
  * Builds the historical provinces of every table in `statesDir` for the border snapshots of `<out>/borders`. Gives
  * { reports, tiled }: the report of each snapshot where a province was active (see provincesForSnapshot; one per
@@ -425,7 +519,7 @@ function summaryLines(reports) {
  * an OHM relation is missing or does not close, an AWMC file is not the pinned one, or a file would pass `maxBytes`.
  * `cache` holds the downloads; `pins` the checksums of the AWMC files (default: files.json); `fetch` is for tests.
  */
-export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, fetch, statesDir = STATES_DIR, pins, maxBytes = MAX_BYTES } = {}) {
+export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, unitsCache = UNITS_CACHE_DIR, fetch, statesDir = STATES_DIR, pins, maxBytes = MAX_BYTES } = {}) {
   if (!out) throw new Error('buildHistoricalProvinces: out is missing')
   const started = performance.now()
   const bordersDir = join(out, 'borders')
@@ -435,9 +529,11 @@ export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, fetch, 
   const tables = readTables(statesDir)
 
   const ohmIds = [...new Set(tables.flatMap(({ table }) => table.provinces.flatMap((p) => p.ohm ?? [])))]
-  const ohm = await loadOhm(ohmIds, cache, fetch)
+  const ohm = await loadOhm(ohmIds, cache, fetch, { bridges: bridgesOf(tables.map(({ table }) => table)) })
   const awmc = tables.some(({ table }) => (table.barriers ?? []).length > 0)
   const barriers = awmc ? await ensureAwmc(cache, fetch, pins) : null
+  const grouped = tables.some(({ table }) => table.provinces.some((p) => p.units?.length > 0))
+  const units = grouped ? await loadUnits(unitsCache, fetch) : null
 
   // why: nothing is written before every output is made and is inside the size limit
   const checkSize = (name, text) => {
@@ -455,7 +551,7 @@ export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, fetch, 
       if (activeProvinces(table, entry.year).length === 0) continue
       areas ??= JSON.parse(readFileSync(join(bordersDir, entry.areas), 'utf8')).features
       const t0 = performance.now()
-      const result = provincesForSnapshot({ table, year: entry.year, areas, ohm, barriers })
+      const result = provincesForSnapshot({ table, year: entry.year, areas, ohm, barriers, units })
       console.log(reportLine(result.report, (performance.now() - t0) / 1000))
       reports.push(result.report)
       features.push(...result.features)
@@ -467,7 +563,7 @@ export async function buildHistoricalProvinces({ out, cache = CACHE_DIR, fetch, 
   }
   const qids = [...new Set(tables.flatMap(({ table }) => table.provinces.filter((p) => p.qid).map((p) => Number(p.qid.slice(1)))))].sort((a, b) => a - b)
   const qidText = JSON.stringify(qids)
-  const sourcesText = sourceText({ tables, ohm, awmc })
+  const sourcesText = sourceText({ tables, ohm, awmc, grouped })
   checkSize('historical-provinces.json', qidText)
   checkSize('historical-provinces-SOURCE.txt', sourcesText)
   console.log(summaryLines(reports).join('\n'))
@@ -520,7 +616,7 @@ async function main() {
   // Own parser, as the other builds: a value can start with a dash.
   const args = { cache: CACHE_DIR }
   for (let i = 2; i < process.argv.length; i += 2) {
-    const m = /^--(out|cache)$/.exec(process.argv[i])
+    const m = /^--(out|cache|ne-cache|states)$/.exec(process.argv[i])
     if (!m || process.argv[i + 1] === undefined) {
       args.out = undefined
       break
@@ -528,10 +624,10 @@ async function main() {
     args[m[1]] = process.argv[i + 1]
   }
   if (!args.out) {
-    console.error('usage: node scripts/historical-provinces/build.mjs --out <dir> [--cache <dir>]')
+    console.error('usage: node scripts/historical-provinces/build.mjs --out <dir> [--cache <dir>] [--ne-cache <dir>] [--states <dir>]')
     process.exit(1)
   }
-  await buildHistoricalProvinces({ out: args.out, cache: args.cache })
+  await buildHistoricalProvinces({ out: args.out, cache: args.cache, unitsCache: args['ne-cache'], statesDir: args.states })
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
