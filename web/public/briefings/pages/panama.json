@@ -19,17 +19,22 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy rests on services, which are nearly 80% of GDP, and on the canal, which gave 7.7% of GDP in 2025. The state counts at least 20% of its income from canal dividends. Growth was 4.4% in 2025, among the fastest in Latin America, and prices fell slightly. The World Bank expects growth of 4.2% and inflation of 2.0% in 2026. Unemployment is 8.4%, and the budget deficit fell to 3.7% of GDP in 2025, while public debt stays high.",
+   "text": "The economy rests on services, which are nearly 80% of GDP, and on the canal, which gave 7.7% of GDP in 2025. The state counts at least 20% of its income from canal dividends. Growth was 4.4% in 2025 and became faster: GDP was 7.1% higher in the third quarter of 2026 than a year earlier, says the statistics office. Prices rose 2.8% in the year to September. Unemployment fell to 8.5% in August, from 10.4% in September 2025, but 45.8% of workers have informal jobs. The budget deficit fell to 3.7% of GDP in 2025, while public debt stays high. The large Cobre Panamá copper mine stays closed: the government promises a public consultation before it decides.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -50,10 +55,11 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank estimates 4.2% for 2026, and about 4.1% a year in 2027 and 2028 in its earlier forecast.",
+   "text": "Growth stays strong. The economy grew by 6.1% in the first nine months of 2026, more than the 4.2% that the World Bank estimates for the year. For 2027 and 2028 its earlier forecast gives about 4.1% a year.",
    "refs": [
-    6,
-    7
+    7,
+    8,
+    9
    ]
   },
   {
@@ -68,8 +74,8 @@
    "text": "The next general election takes place in May 2029. Before it, Vamos plans to become a registered party, which could change the opposition.",
    "refs": [
     3,
-    11,
-    12
+    16,
+    17
    ]
   }
  ],
@@ -79,7 +85,7 @@
    "text": "General election: president, National Assembly and local governments",
    "refs": [
     3,
-    11
+    16
    ]
   }
  ],
@@ -96,7 +102,7 @@
   "text": "The Assembly splits its members into government (17), support (25) and opposition (29). Some independents sit in each group. Vamos is a coalition of independent candidates that decided in August 2026 to become a registered party.",
   "refs": [
    3,
-   12
+   17
   ]
  },
  "parties": [
@@ -107,14 +113,15 @@
    "position": "Conservative, right-wing populist",
    "seats": 15,
    "aims": [
-    "Decide the future of the closed Cobre Panamá copper mine, with no new contract law through the National Assembly",
+    "Hold talks on a new agreement for the closed Cobre Panamá copper mine, and decide only after a public consultation",
     "End irregular migration through the Darién Gap"
    ],
    "refs": [
     4,
-    17,
-    18,
-    19
+    12,
+    22,
+    23,
+    24
    ]
   },
   {
@@ -129,7 +136,7 @@
    ],
    "refs": [
     3,
-    20
+    25
    ]
   },
   {
@@ -145,8 +152,8 @@
    ],
    "refs": [
     3,
-    21,
-    22
+    26,
+    27
    ]
   },
   {
@@ -161,7 +168,7 @@
    ],
    "refs": [
     3,
-    23
+    28
    ]
   },
   {
@@ -176,7 +183,7 @@
    ],
    "refs": [
     3,
-    12
+    17
    ]
   },
   {
@@ -184,11 +191,16 @@
    "short": "PP",
    "role": "opposition",
    "position": "National conservative, populist",
-   "seats": 8,
-   "aims": [],
+   "seats": 7,
+   "aims": [
+    "No higher ceiling for private money in election campaigns, and less public campaign money: 0.75% instead of 1%",
+    "No election of one person to two posts unless they give one up"
+   ],
    "refs": [
     3,
-    24
+    5,
+    29,
+    30
    ]
   },
   {
@@ -202,16 +214,16 @@
    ],
    "refs": [
     3,
-    25
+    31
    ]
   }
  ],
  "armed": {
   "text": "Panama has no armed conflict on its territory. The security problem is crime: there were about 581 homicides in 2024, a rate of 12.9 per 100,000 people, up from 11.5 the year before and below the 15 of ten years earlier. Two ethnic groups have proposals for more self-rule: the Guna want a second reserve, and the Bribri of Bocas del Toro want autonomy.",
   "refs": [
-   8,
-   9,
-   10
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -224,7 +236,7 @@
     "refs": [
      1,
      2,
-     13
+     18
     ]
    },
    {
@@ -232,18 +244,19 @@
     "text": "About 23% of Panamanians aged 15 to 64 used a generative AI tool in early 2026, more than the world level of 18.8% (Microsoft's estimate). The ILO counts 18% of workers in jobs that AI can change and 2.4% in jobs where most tasks could be automated. Services, led by the canal, logistics, tourism and finance, give nearly 80% of GDP, and office work is the most exposed kind of job worldwide. Much of the employment is in informal, low-productivity work.",
     "refs": [
      2,
-     5,
-     7,
-     14,
-     15,
-     16
+     6,
+     8,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
-    "text": "Growth was 4.4% in 2025, led by the canal, trade, logistics, tourism and finance, and the World Bank estimates 4.2% in 2026. Poverty at the US$8.30 line fell from 19.8% in 2024 to 18.6% in 2025. The deficit fell from 6.2% of GDP in 2024 to 3.7% in 2025, after reforms of pensions and taxes, and public debt is 65.6% of GDP. Work is concentrated in informal, low-productivity jobs, and the gaps between town and country, and between indigenous people and others, remain large. The canal is also a risk: a drought linked to El Niño can reduce water and canal revenue.",
+    "text": "Growth was 4.4% in 2025, led by the canal, trade, logistics, tourism and finance, and it was 6.1% in the first nine months of 2026. Poverty at the US$8.30 line fell from 19.8% in 2024 to 18.6% in 2025. The deficit fell from 6.2% of GDP in 2024 to 3.7% in 2025, after reforms of pensions and taxes, and public debt is 65.6% of GDP. Work is concentrated in informal, low-productivity jobs, and the gaps between town and country, and between indigenous people and others, remain large. The canal is also a risk: a drought linked to El Niño can reduce water and canal revenue.",
     "refs": [
-     7
+     8,
+     9
     ]
    },
    {
@@ -251,7 +264,7 @@
     "text": "Panama is one of three countries in the world that absorb more carbon dioxide than they release, with Bhutan and Suriname. It lies outside the main hurricane belt, and rain is heavy but varies from under 1,300 mm to over 3,000 mm a year between regions. The main risk the World Bank names is El Niño, which can reduce water, harm rural harvests and cut the revenue of the canal.",
     "refs": [
      1,
-     7
+     8
     ]
    }
   ]
@@ -278,6 +291,12 @@
    "date": "2026-11-29"
   },
   {
+   "title": "Bancada Panameñista se queda solo con siete diputados tras renuncia de Medin Jiménez",
+   "url": "https://www.prensa.com/politica/bancada-panamenista-se-queda-solo-con-siete-diputados-tras-renuncia-de-medin-jimenez/",
+   "date": "2026-09-26",
+   "publisher": "La Prensa (Panamá)"
+  },
+  {
    "title": "Economy of Panama",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391251212",
    "date": "2026-12-13"
@@ -292,6 +311,30 @@
    "url": "https://www.worldbank.org/en/country/panama/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "PIB de Panamá sube 7.1% en el tercer trimestre de 2026",
+   "url": "https://www.laestrella.com.pa/economia/pib-de-panama-sube-71-en-el-tercer-trimestre-de-2026-MJ28031508",
+   "date": "2026-12-16",
+   "publisher": "La Estrella de Panamá"
+  },
+  {
+   "title": "Economía de Panamá crece 7.1% en el tercer trimestre y acumula un 6.1% a septiembre, pero persiste el desafío del empleo",
+   "url": "https://www.prensa.com/economia/panama-crece-71-en-el-tercer-trimestre-y-acumula-un-61-a-septiembre-pero-persiste-el-desafio-del-empleo/",
+   "date": "2026-12-16",
+   "publisher": "La Prensa (Panamá)"
+  },
+  {
+   "title": "La inflación en Panamá sube 2.8% interanual a septiembre",
+   "url": "https://www.laestrella.com.pa/economia/la-inflacion-en-panama-sube-28-interanual-a-septiembre-EN26818826",
+   "date": "2026-10-26",
+   "publisher": "La Estrella de Panamá"
+  },
+  {
+   "title": "Panama Says No Rush on Idle Copper Mine",
+   "url": "https://riotimesonline.com/panama-navarro-no-rush-cobre-panama-mine-consultation-2026",
+   "date": "2026-12-16",
+   "publisher": "The Rio Times"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -381,6 +424,12 @@
    "title": "Panameñista Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390120076",
    "date": "2026-12-07"
+  },
+  {
+   "title": "Reformas electorales: Blandón defiende el 3% para nuevos partidos y rechaza aumento del financiamiento privado",
+   "url": "https://www.tvn-2.com/nacionales/reformas-electorales-blandon-defiende-3_1_2264565.html",
+   "date": "2026-10-06",
+   "publisher": "TVN Panamá"
   },
   {
    "title": "Another Way Movement",

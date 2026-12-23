@@ -19,15 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Republicans hold the presidency and both houses of Congress until the new Congress starts. In the midterm election of 3 November 2026, Democrats won a majority in the House and the Senate and flipped six governorships. Analysts called the result a rejection of Trump, his tariffs and the Iran war. Democrats have won 260 House seats, their largest majority since 1992. On 16 December Trump vetoed a bill on the release of Epstein files; Congress overrode the veto the next day by large majorities. On 1 December Senate Democrats chose Chuck Schumer as their leader, 38 votes to 12. He has said he will retire in 2028.",
-   "refs": [
-    1,
-    2
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "Prices were the main theme of the election. Inflation rose, helped by Trump's tariffs and by the Strait of Hormuz crisis that came from the 2026 Iran war. The Federal Reserve raised its interest rate on 9 December, for the second time this year, to a range of 4% to 4.25%, to ease inflation. Federal debt passed $40 trillion in August. Voters also voiced fears about job losses and other harms from artificial intelligence.",
+   "text": "Republicans hold the presidency and both houses of Congress until the new Congress starts. In the midterm election of 3 November 2026, Democrats won a majority in the House and the Senate and flipped six governorships. Analysts called the result a rejection of Trump, his tariffs and the Iran war. Democrats have won 260 House seats, their largest majority since 1992, and will hold 56 of the 100 Senate seats. On 16 December Trump vetoed a bill on the release of Epstein files; Congress overrode the veto the next day by large majorities. On 1 December Senate Democrats chose Chuck Schumer as their leader, 38 votes to 12. He has said he will retire in 2028.",
    "refs": [
     1,
     2,
@@ -35,10 +27,23 @@
    ]
   },
   {
-   "title": "Foreign relations",
-   "text": "The Iran war is a main dispute at home: on 20 December the Senate failed to advance the annual defence bill, for the first time in 65 years, amid a fight over limits on US operations in the war. Trump hosted the G20 summit in Miami on 14 December. India and the US signed an interim trade deal, and Trump says President Putin agreed to short ceasefires with Ukraine at New Year and Orthodox Christmas.",
+   "title": "Economy",
+   "text": "Prices were the main theme of the election. Inflation was 3.7% in the year to November, pushed up by Trump's tariffs and by the Strait of Hormuz crisis that came from the 2026 Iran war. The Federal Reserve raised its interest rate on 9 December, for the second time this year, to a range of 4% to 4.25%, to ease inflation. Unemployment was low, at 4.0% in November. Federal debt passed $40 trillion in August. Voters also voiced fears about job losses and other harms from artificial intelligence.",
    "refs": [
-    1
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "The Iran war is a main dispute at home: on 20 December the annual defence bill got only 56 of the 60 votes that it needs in the Senate, so Congress may fail to pass it for the first time in 65 years, amid a fight over limits on US operations in the war. Trump hosted the G20 summit in Miami on 14 December. India and the US signed an interim trade deal, and Trump says President Putin agreed to short ceasefires with Ukraine at New Year and Orthodox Christmas.",
+   "refs": [
+    1,
+    8
    ]
   }
  ],
@@ -49,21 +54,21 @@
    "refs": [
     1,
     2,
-    11
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Trump cannot run in 2028 because of the term limit, so the presidential election of November 2028 has no incumbent on the ballot. The new president takes office on 20 January 2029.",
    "refs": [
-    12
+    17
    ]
   },
   {
    "likelihood": "likely",
    "text": "The OECD expects growth of 2.5% in 2026 and 2.4% in 2027, which is steady but not fast.",
    "refs": [
-    13
+    18
    ]
   },
   {
@@ -80,15 +85,15 @@
    "date": "2028-11-07",
    "text": "Presidential election and elections for the House of Representatives and at least 35 Senate seats",
    "refs": [
-    11,
-    12
+    16,
+    17
    ]
   },
   {
    "date": "2029-01-20",
    "text": "Inauguration of the next president",
    "refs": [
-    12
+    17
    ]
   }
  ],
@@ -105,11 +110,11 @@
   "text": "Seats are those of the present 119th Congress: one House member in the Republican group is independent, and four seats are vacant. Democrats take control of both houses with the 120th Congress. The Senate now has 52 Republicans and 46 Democrats. The Green Party and the Libertarian Party hold no seats in Congress.",
   "refs": [
    1,
-   28,
-   29,
-   30,
-   31,
-   32
+   33,
+   34,
+   35,
+   36,
+   37
   ]
  },
  "parties": [
@@ -127,8 +132,8 @@
    ],
    "refs": [
     2,
-    29,
-    33
+    34,
+    38
    ]
   },
   {
@@ -138,12 +143,14 @@
    "position": "Centre to left-wing",
    "seats": 213,
    "aims": [
+    "In the first 100 days of the new Congress: reverse cuts to Medicaid and restore tax credits for health insurance",
     "An \"all of the above\" energy policy with more renewable power, and higher taxes on oil companies",
     "Easier voting, an end to gerrymandering, abolition of the electoral college and campaign finance reform",
     "More border security, which a majority of its voters support"
    ],
    "refs": [
-    30
+    3,
+    35
    ]
   }
  ],
@@ -151,13 +158,13 @@
   "text": "The United States has no armed conflict of its own, but the Mexican drug war spills over into Texas. Since 2021 Texas runs Operation Lone Star, with National Guard troops and state police against smuggling, and the US lists several Mexican cartels as foreign terrorist organisations. Crime rates have generally fallen since 1992, and the FBI’s final figures for 2025 show violent crime down 9.3% and murder down 18.1%. In December the US named the neo-Nazi group Maniac Murder Cult a foreign terrorist organisation, citing links to a 2025 school shooting in Nashville and a foiled plot in New York. Texas and California have separatist movements.",
   "refs": [
    1,
-   4,
-   5,
-   6,
-   7,
-   8,
    9,
-   10
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -168,10 +175,10 @@
     "title": "Population",
     "text": "American women have 1.6 children on average, and have had fewer than 2.1 since 2007. The UN expects the population to grow from 349 million to 381 million in 2050 and 421 million in 2100 (the Census Bureau's 342.3 million for July 2026 is lower, in part because it leaves out the US territories), but migration is the swing factor: the Census Bureau projects 364 million in 2060 in its main series, and 299 million if immigration stops. Net migration turned slightly negative in 2026, and growth fell to 0.15%. The median age rises from 39 to 42 by 2050, and by 2050 23% of people will be 65 or more. The Social Security Administration expects the number of older people for each worker to double between 2005 and 2080, and skilled workers are already short.",
     "refs": [
-     14,
-     15,
-     16,
-     17
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -179,12 +186,12 @@
     "text": "The US is seen as the world leader in AI, and about 31% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide (Microsoft's estimate). Federal policy aims to speed up AI: an order of January 2025 revoked the Biden rules on AI safety, and in December 2025 an order tries to override state AI laws. The Stargate project plans $500 billion for data centres, beginning in Texas, and spending on building them passed spending on transport structures in April 2026; New York has put a moratorium on new data centres. The World Bank puts the risk of automation at 14.2% of jobs in high-income countries, and the ILO says office work is the most exposed. Fears of lost jobs were a theme of the 2026 vote.",
     "refs": [
      1,
-     18,
-     19,
-     20,
-     21,
-     22,
-     23
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
     ]
    },
    {
@@ -192,19 +199,19 @@
     "text": "The US has the world's largest immigrant population, 53.3 million people or 15.8% of the total in January 2025. An older workforce and a falling inflow of migrants now meet a federal debt that passed $40 trillion in August 2026. Social Security is paid from taxes on current workers, so fewer workers for each retiree put pressure on it. The country is the leading producer of semiconductors and has a large defence and AI industry.",
     "refs": [
      1,
-     16,
-     17,
-     24
+     21,
+     22,
+     29
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The US has warmed by 1.4 °C since 1970, and the 2010s were its hottest decade on record. Sea level on most US coasts is expected to rise faster than the global average, and the Gulf coast land is sinking. By 2050 damaging floods are expected to be more than ten times as frequent as now, and 40% of Americans live near a coast. Climate change affects the cost and availability of insurance. The country has emitted the largest share of the carbon dioxide that causes today's warming, about 20% since 1850. In 2021 it set a goal of halving emissions by 2030, but oil and gas companies still get tax breaks. Wind and solar gave 19% of net electricity in 2025, and the AI boom brings new demand for power.",
     "refs": [
-     20,
      25,
-     26,
-     27
+     30,
+     31,
+     32
     ]
    }
   ]
@@ -221,9 +228,39 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Democrats secure biggest House majority in decades with affordability agenda ahead",
+   "url": "https://www.kptv.com/2026/11/22/democrats-clinch-historic-house-majority-least-258-seats-largest-since-1992/?outputType=amp",
+   "date": "2026-11-22",
+   "publisher": "AP (KPTV)"
+  },
+  {
    "title": "United States",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392697736",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Consumer Price Index Summary - 2026 M11 Results",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm?ftag=YHF4eb9d17",
+   "date": "2026-12",
+   "publisher": "US Bureau of Labor Statistics"
+  },
+  {
+   "title": "Employment Situation Summary - 2026 M11 Results",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "date": "2026-12-04",
+   "publisher": "US Bureau of Labor Statistics"
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "publisher": "Federal Reserve"
+  },
+  {
+   "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+   "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+   "date": "2026-12-21",
+   "publisher": "Defense News"
   },
   {
    "title": "List of ongoing armed conflicts",

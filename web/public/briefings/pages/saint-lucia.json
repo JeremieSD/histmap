@@ -19,28 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Saint Lucia Labour Party won the election of 1 December 2025 by a landslide and took 14 of 17 seats. It was the first time since independence that a government did better in its second election, and the first re-election of a government since 2001. The United Workers Party, led by former tourism minister Allen Chastanet, won one seat, one fewer than before, and two independents were elected. On 31 July 2026 Errol Charles stepped down as governor-general, and Felix Finisterre has acted in the post since 1 August.",
+   "text": "The Saint Lucia Labour Party won the election of 1 December 2025 by a landslide and took 14 of 17 seats. It was the first time since independence that a government did better in its second election, and the first re-election of a government since 2001. The United Workers Party, led by former tourism minister Allen Chastanet, won one seat, one fewer than before, and two independents were elected. Chastanet offered to resign, but his party refused. On 31 July 2026 Errol Charles stepped down as governor-general, and Felix Finisterre has acted in the post since 1 August.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Society",
-   "text": "The killing of Joy St. Omer by her former husband on 20 May 2026 started a public debate, which included calls for a return of the death penalty.",
+   "text": "The killing of Joy St. Omer by her former husband on 20 May 2026 started a public debate, which included calls for a return of the death penalty. Prime Minister Pierre answered that the country must think about this very carefully. The last execution was in 1995.",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism is the largest industry, at about 65% of GDP, and the island is also a base for offshore banking and for the most diverse manufacturing in the eastern Caribbean. GDP fell 0.6% in 2025 after 4.8% growth in 2024, and unemployment was 9.5%. The World Bank forecasts growth of 1.9% in 2026.",
+   "text": "Tourism is the largest industry. Estimates of its share of GDP differ widely, from about 21% to about 65%. The island is also a base for offshore banking and for the most diverse manufacturing in the eastern Caribbean. GDP fell 0.6% in 2025 after 4.8% growth in 2024, as fewer visitors came. Unemployment was 10.1% in the second quarter of 2026, down from 12.1% in the first, says the statistics office. The World Bank forecasts growth of 1.9% in 2026. In December the government accepted the EU’s date for the end of the sale of citizenship to investors, 1 January 2030, but it asks for support.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -50,31 +55,39 @@
    "text": "The Labour Party governs for the full term, with 14 of 17 seats. The next election is due by 1 December 2030.",
    "refs": [
     3,
-    9
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth is slow: the World Bank forecasts 1.9% in 2026, 1.8% in 2027 and 1.7% in 2028.",
    "refs": [
-    6
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether the debate on the death penalty leads to a change in law is open. Calls for it began in May 2026, and no bill or government plan has been reported.",
+   "text": "Whether the debate on the death penalty leads to a change in law is open. Calls for it began in May 2026. The prime minister was cautious, and the government took no position. The last execution was in 1995.",
    "refs": [
-    2
+    2,
+    6
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2030-01-01",
+   "text": "Planned end of the sale of citizenship to investors, the date set by the EU",
+   "refs": [
+    11
+   ]
+  },
+  {
    "date": "2030-12-01",
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    9
+    14
    ]
   }
  ],
@@ -108,9 +121,9 @@
    ],
    "refs": [
     3,
-    13,
-    15,
-    16
+    18,
+    20,
+    21
    ]
   },
   {
@@ -119,18 +132,24 @@
    "role": "opposition",
    "position": "Centre-right, conservative",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Remove the 2.5% health and security levy and lower fuel prices (2025 manifesto)",
+    "Free tuition at the Sir Arthur Lewis Community College",
+    "National health insurance that covers up to $75,000 a year",
+    "Stronger border control, and pensions for banana farmers"
+   ],
    "refs": [
     3,
-    17
+    22,
+    23
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Saint Lucia. Violent crime such as robbery and murder is a concern, partly from drug trafficking and gang activity, and the government works to increase police presence.",
   "refs": [
-   7,
-   8
+   12,
+   13
   ],
   "groups": []
  },
@@ -141,7 +160,7 @@
     "title": "Population",
     "text": "Saint Lucia has about 180,500 people, and the UN expects the number to peak near 181,500 around 2032 and then fall to 172,100 in 2050 and 108,200 in 2100. A woman has 1.4 children on average, against 6.8 in 1960. The median age rises from 35 to 46 by 2050, and the share of people aged 65 or more doubles from 10% to 20%, while the share of working age falls from 73% to 67%. The number of people of working age shrinks while the number of old people grows, so each worker supports more retired people and fewer young people enter the job market.",
     "refs": [
-     10
+     15
     ]
    },
    {
@@ -149,9 +168,9 @@
     "text": "Services make up 87% of the economy (2020). Tourism is the main source of jobs and income, with offshore banking next, so many jobs are in hotels and other tourist work, which AI is likely to change less than office work. The Labour Party's 2025 manifesto promises a National Artificial Intelligence Centre and digital learning spaces in half of all classrooms by 2035, and aims to make Saint Lucia the most technologically driven small island state by then. Foreign firms have come to the island partly for its educated workforce. The World Bank says that for developing countries the gain from AI lies more in help with tasks, such as teaching or tax collection, than in replacing workers.",
     "refs": [
      1,
-     11,
-     12,
-     13
+     16,
+     17,
+     18
     ]
    },
    {
@@ -159,7 +178,7 @@
     "text": "The Caribbean expects stronger hurricanes, longer dry seasons and a sea level rise of about 1.4 metres by 2100. The island's dry season already runs from December to May. Tourism is the main source of income, and the beaches, hotels, port and marina of the coast are the places at risk.",
     "refs": [
      1,
-     14
+     19
     ]
    }
   ]
@@ -186,6 +205,18 @@
    "date": "2026-11-23"
   },
   {
+   "title": "UWP Rejects Chastanet’s Resignation",
+   "url": "https://thevoiceslu.com/2025/12/uwp-rejects-chastanets-resignation/",
+   "date": "2025-12-09",
+   "publisher": "The Voice (St. Lucia)"
+  },
+  {
+   "title": "St. Lucia PM cautious on restoring death penalty amid growing public calls",
+   "url": "https://www.caribbeannationalweekly.com/news/st-lucia-pm-cautious-on-restoring-death-penalty-amid-growing-public-calls/",
+   "date": "2026-05-29",
+   "publisher": "Caribbean National Weekly"
+  },
+  {
    "title": "Economy of Saint Lucia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391618131",
    "date": "2026-12-15"
@@ -194,6 +225,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Saint Lucia’s Unemployment Rate Falls: 10.1% in Second Quarter of 2026",
+   "url": "https://thevoiceslu.com/?p=154639",
+   "date": "2026-09-09",
+   "publisher": "The Voice (St. Lucia)"
+  },
+  {
+   "title": "Special Edition-Inside Edge 100-Power Breakfast Budget Breakdown",
+   "url": "https://www.stluciachamber.org/inside-edge-newsletter-articles/special-edition-inside-edge-100-power-breakfast-budget-breakdown",
+   "date": null,
+   "publisher": "St. Lucia Chamber of Commerce"
+  },
+  {
+   "title": "Saint Lucia CBI End Date: Government Accepts 2030 but Wants EU Support",
+   "url": "https://www.imidaily.com/program-updates/saint-lucia-cbi-end-date-2030/",
+   "date": "2026-12-09",
+   "publisher": "IMI Daily"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -253,6 +302,12 @@
    "title": "United Workers Party (Saint Lucia)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388980026",
    "date": "2026-12-01"
+  },
+  {
+   "title": "A look at the UWP’s 2025 manifesto",
+   "url": "https://stluciatimes.com/175568/2025/11/a-look-at-the-uwps-2025-manifesto/",
+   "date": "2025-11-24",
+   "publisher": "St. Lucia Times"
   }
  ]
 }

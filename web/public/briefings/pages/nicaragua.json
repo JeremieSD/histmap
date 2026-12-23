@@ -2,7 +2,7 @@
  "id": "nicaragua",
  "name": "Nicaragua",
  "asOf": "2026-12-22",
- "summary": "Nicaragua is ruled by co-presidents Daniel Ortega and Rosario Murillo. In July 2026 Ortega announced that no more elections will be held, so the country has no scheduled vote, and the United States has put new sanctions and a tariff on it.",
+ "summary": "Nicaragua is ruled by co-presidents Daniel Ortega and Rosario Murillo. A reform that passed its first vote in September 2026 would bar opposition parties from elections, and the United States has put new sanctions and a tariff on the country.",
  "system": "Co-presidency under one-party dominance",
  "leaders": [
   {
@@ -19,70 +19,86 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Constitutional changes in 2025, passed unanimously by the Assembly, created a co-presidency that coordinates the legislature, courts, electoral bodies and police, and extended the term to six years. On 20 July 2026 Ortega announced the end of the electoral system, saying that this would stop the opposition from seizing power. The vote that was due in 2026, and then pushed to November 2027, will not take place. The OAS, the United States and the EU called the 2021 election a sham. Parties other than the Sandinista Front have faced arrests of candidates and activists.",
+   "text": "Constitutional changes in 2025, passed unanimously by the Assembly, created a co-presidency that coordinates the legislature, courts, electoral bodies and police, and extended the term to six years. In July 2026 Ortega said that there would be no more elections, to stop the opposition from seizing power. The head of the Assembly then said that votes would go on, but that the government decides when and how. On 1 September the Assembly approved in a first vote a reform that bars opposition parties and extends the term to seven years, which moves the next election to 2028. The second vote is planned from 18 January 2027. The OAS, the United States and the EU called the 2021 election a sham. Opposition candidates and activists have been arrested.",
    "refs": [
     1,
     2,
     3,
-    4
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "Nicaragua is one of the poorest countries in the Americas, based on farming, with money sent home by migrants equal to over 15% of GDP. Growth was 4.9% in 2025 and inflation 2.1%. The World Bank expects growth of 3.6% and inflation of 2.9% in 2026, because of the conflict in the Middle East. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
-   "refs": [
-    1,
+    4,
     5,
     6,
     7
    ]
   },
   {
+   "title": "Economy",
+   "text": "Nicaragua is one of the poorest countries in the Americas, based on farming, with money sent home by migrants equal to over 15% of GDP. Growth was 4.9% in 2025, and the World Bank expects 3.6% in 2026. Prices rise faster than before: by 4.16% in the year to November 2026, after 2.89% a year earlier, says the statistics office. The central bank gives international prices and El Niño as the reasons. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "refs": [
+    1,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
    "title": "Foreign relations",
    "text": "The United States has imposed several sanctions in 2026. In April it sanctioned two children of the co-presidents, saying they used gold revenues to support the government, and in June it sanctioned more than 100 officials and relatives after the activist Brooklyn Rivera died in custody. On 3 October Nicaragua left the Central American Parliament, after an OAS resolution that called for the release of political prisoners. In February it ended visa-free entry for Cubans.",
    "refs": [
-    5
+    8
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Ortega and Murillo stay in power with no election. Ortega announced the end of elections, the Assembly has approved every reform, and no vote is planned.",
+   "text": "Ortega and Murillo stay in power without a free election. In September 2026 the Assembly approved in a first vote a reform that bars opposition parties and moves the next election to 2028. The second vote can start on 18 January 2027.",
    "refs": [
     2,
     4,
-    10,
-    11
+    5,
+    6,
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Pressure from the United States continues. It imposed sanctions in April and June 2026 and a new tariff in July.",
    "refs": [
-    5
+    8
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays moderate. The World Bank forecasts 3.6% in 2026 and 3.2% in 2027, as remittances and foreign investment slow.",
    "refs": [
-    6
+    9
    ]
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "date": "2027-01-18",
+   "text": "The National Assembly can begin the second and final vote on the reform that bars opposition parties from elections",
+   "refs": [
+    5
+   ]
+  }
+ ],
  "next": null,
  "chamber": {
   "name": "National Assembly",
   "seats": 90
  },
  "partiesNote": {
-  "text": "Elections were cancelled in 2026, so the Assembly chosen in 2021 stays in place. The Sandinista Front holds 76 of 90 seats and the other seats go to small liberal parties. The OAS, the EU and the United States called the 2021 vote a sham, citing the arrest of opposition candidates before it.",
+  "text": "The vote due in 2026 was put off, so the Assembly chosen in 2021 stays in place. The Sandinista Front holds 76 of 90 seats and the other seats go to small liberal parties. A reform that passed its first vote in September 2026 would bar opposition parties from elections. The OAS, the EU and the United States called the 2021 vote a sham, citing the arrest of opposition candidates before it.",
   "refs": [
    3,
    4,
-   11
+   5,
+   16
   ]
  },
  "parties": [
@@ -93,13 +109,14 @@
    "position": "Left-wing, Sandinista",
    "seats": 76,
    "aims": [
-    "Hold power without further elections, which Ortega says stops the opposition from seizing power",
+    "Bar opposition parties from elections and lengthen the presidential term from six to seven years, in the reform of 2026",
     "Define Nicaragua as a revolutionary socialist state, as the 2025 reform does"
    ],
    "refs": [
     1,
     4,
-    19
+    5,
+    24
    ]
   },
   {
@@ -110,8 +127,8 @@
    "seats": 9,
    "aims": [],
    "refs": [
-    11,
-    20
+    16,
+    25
    ]
   },
   {
@@ -122,8 +139,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    11,
-    21
+    16,
+    26
    ]
   },
   {
@@ -134,8 +151,8 @@
    "seats": 2,
    "aims": [],
    "refs": [
-    11,
-    22
+    16,
+    27
    ]
   },
   {
@@ -146,16 +163,16 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    11,
-    23
+    16,
+    28
    ]
   }
  ],
  "armed": {
   "text": "Nicaragua has no armed conflict of its own, but the Mexican drug war reaches it. The Miskito, an ethnic group, have a movement that asks for greater autonomy or independence; its political party is the General Assembly of the Council of Elders.",
   "refs": [
-   8,
-   9
+   13,
+   14
   ],
   "groups": []
  },
@@ -166,35 +183,35 @@
     "title": "Population",
     "text": "Nicaraguan women had 7.2 children on average in 1960 and have 2.2 now; the UN expects 1.9 in 2050. The population still grows, from 7.1 million to 8.8 million in 2050, and peaks at 9.2 million around 2071 before it falls to 8.6 million in 2100. The median age rises from 26 to 35 by 2050, and the share of people aged 65 or more doubles to 13%, so pensions and care for old people become a larger task. More than 800,000 Nicaraguans left between 1990 and 2004, and poverty and lack of work are named as reasons for the leaving that continues. Money sent home by migrants is about 15% of GDP. About 1% of the people were born abroad.",
     "refs": [
-     12,
-     13,
-     14
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "Only about 12% of Nicaraguans aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide, by Microsoft's estimate. Power supply is one limit: Nicaragua has the lowest share of people with access to electricity in Central America. In 2022, 28% of workers were in farming, and coffee gives over half of farm jobs, so most work is far from the office tasks that AI changes most. The World Bank says that new technology can disrupt jobs in Central America and also create new ones. A school project has introduced digital learning in 80 schools.",
     "refs": [
-     7,
-     15,
-     16,
-     17
+     10,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
     "text": "The economy grew by 4.9% in 2025, driven by services, construction, mining and strong remittances, and the World Bank expects 3.6% in 2026 and 3.2% in 2027. The state runs a budget surplus (3.2% of GDP in 2025) and public debt is falling, to 46.7% of GDP by 2027. The risks are lower remittances and investment, slower growth among its trade partners, and disasters such as El Niño. The country has free trade agreements with the United States, Mexico and others.",
     "refs": [
-     7,
-     18
+     10,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Nicaragua is one of the most disaster-prone countries in Central America, hit by hurricanes Mitch in 1998 and Eta and Iota in 2020. The temperature has risen 1 °C since 1950 and is estimated to triple or quadruple over the next hundred years, and the country will become hotter and drier. Coffee is the largest export and gives over half of farm jobs, and the coffee zones are expected to get less rain and more heat by 2050, which narrows the land where coffee grows. The electricity sector has depended on oil more than any other in the region, and a 2006 energy crisis was hard to overcome. A 2022 national climate change policy sets out plans for adapting, but the country finds it hard to carry them out.",
     "refs": [
-     16,
-     17
+     21,
+     22
     ]
    }
   ]
@@ -221,6 +238,24 @@
    "date": "2026-11-29"
   },
   {
+   "title": "Nicaragua aprueba reforma y excluye a opositores de comicios",
+   "url": "https://www.teletica.com/deutsche-welle/nicaragua-aprueba-reforma-y-excluye-a-opositores-de-comicios_416526",
+   "date": "2026-09-02",
+   "publisher": "Deutsche Welle (Teletica)"
+  },
+  {
+   "title": "¿Qué cambia en Nicaragua con la nueva reforma constitucional de Ortega y Murillo?",
+   "url": "https://crhoy.com/mundo/que-cambia-en-nicaragua-con-la-nueva-reforma-constitucional-de-ortega-y-murillo/",
+   "date": "2026-09-03",
+   "publisher": "CR Hoy"
+  },
+  {
+   "title": "El régimen de Nicaragua asegura que sí habrá elecciones pero solo bajo sus propias reglas",
+   "url": "https://www.tvazteca.com/aztecanoticias/el-regimen-nicaragua-asegura-que-si-habra-elecciones-solo-sus-propias-reglas/",
+   "date": "2026-07-23",
+   "publisher": "TV Azteca"
+  },
+  {
    "title": "2026 in Nicaragua",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389054380",
    "date": "2026-12-01"
@@ -235,6 +270,18 @@
    "url": "https://www.worldbank.org/en/country/nicaragua/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Evolución Índice de Precios al Consumidor (IPC) Noviembre 2026 / INIDE",
+   "url": "https://canal6.com.ni/evolucion-indice-de-precios-al-consumidor-ipc-noviembre-2026-inide/",
+   "date": "2026-12-15",
+   "publisher": "INIDE, statistics office (Canal 6 Nicaragua)"
+  },
+  {
+   "title": "Nicaragua Inflation Slows to 4.16%",
+   "url": "https://riotimesonline.com/nicaragua-inflation-november-2026-inide",
+   "date": "2026-12-16",
+   "publisher": "The Rio Times"
   },
   {
    "title": "List of ongoing armed conflicts",

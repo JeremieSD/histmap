@@ -30,14 +30,15 @@
   },
   {
    "title": "Economy",
-   "text": "Tourism is the largest industry. It makes up about a fifth of output and over 60% of foreign currency income, and more than 90% of tax revenue comes from import duties and tourism-related taxes. Growth was 6.3% in 2025, but the World Bank forecasts only 0.7% for 2026. Public debt is close to 125% of output, and the central bank warned that the 2027 budget does not add up. The MDP held a protest in August about inflation and shortages of foreign currency. A large building project is also under way: the government signed a deal with the firm Eagle Hills for a waterfront and marina at Rasmalé, and on 21 December the president signed the law that allows it. The Islamic affairs minister resigned over the plan.",
+   "text": "Tourism is the largest industry. It makes up about a fifth of output and over 60% of foreign currency income, and more than 90% of tax revenue comes from import duties and tourism-related taxes. Growth was near 7% in 2025, but the World Bank expects only 2% in 2026, because the war in the Middle East disturbed flights. Public debt is close to 125% of output, and the central bank warned that the 2027 budget does not add up. The MDP held a protest in August about inflation and shortages of foreign currency. A large building project is also under way: the government signed a deal with the firm Eagle Hills for a waterfront and marina at Rasmalé, and on 21 December the president signed the law that allows it. The Islamic affairs minister resigned over the plan.",
    "refs": [
     1,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11
    ]
   },
   {
@@ -53,7 +54,7 @@
    "refs": [
     1,
     9,
-    11
+    12
    ]
   }
  ],
@@ -63,13 +64,13 @@
    "text": "The presidential election takes place in September 2028. Muizzu can run for a second term. The attempt to link it with the parliamentary vote has failed, so the two votes stay separate.",
    "refs": [
     1,
-    13,
-    14
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The Rasmalé project goes ahead. On 21 December 2026 the president signed the law that opens the way to lease about 500 hectares of new land to a developer from the Emirates. Two ministers resigned, and protests and calls for a referendum continue.",
+   "text": "The Rasmalé project goes ahead. On 21 December 2026 the president signed the law that opens the way to lease about 500 hectares of new land to a developer from the Emirates. The Islamic affairs minister resigned over it, and protests and calls for a referendum continue.",
    "refs": [
     1,
     9
@@ -80,7 +81,7 @@
    "text": "It is open whether the opposition can keep up pressure. The three former presidents formed a coalition in May, but the MDP has no president now, and a former MDP president, Nasheed, supports the Rasmalé project while other opposition groups ask for a referendum.",
    "refs": [
     1,
-    15
+    16
    ]
   }
  ],
@@ -89,14 +90,14 @@
    "date": "2028-09",
    "text": "Presidential election",
    "refs": [
-    13
+    14
    ]
   },
   {
    "date": "2029-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    14
+    15
    ]
   }
  ],
@@ -114,9 +115,9 @@
   "refs": [
    2,
    6,
-   25,
    26,
-   27
+   27,
+   28
   ]
  },
  "parties": [
@@ -135,7 +136,7 @@
     1,
     3,
     9,
-    11
+    12
    ]
   },
   {
@@ -151,14 +152,14 @@
    ],
    "refs": [
     1,
-    15
+    16
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in the Maldives.",
   "refs": [
-   12
+   13
   ],
   "groups": []
  },
@@ -169,33 +170,34 @@
     "title": "Population",
     "text": "The UN expects the population to peak at about 597,000 in 2057 and to fall to 475,000 by 2100. The fertility rate is 1.5 children per woman and stays there, well below the 2.1 that keeps a population stable. It is 2.05 in the capital Malé and almost 4 in Faafu atoll, so families are larger outside the capital. The median age rises from 33 to 49 by 2050, and the share of people aged 65 or more from 5% to 21%. Working-age people fall from 76% to 65% of the total, so there will be far fewer workers for each older person.",
     "refs": [
-     16,
-     17
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "The ILO counts 35% of workers in occupations that AI can change, well above the world's 25%, and 5% in jobs where most tasks can be automated. A change of tasks is more likely than a loss of jobs. The ILO finds office work the most exposed, so in an economy built on tourism, the booking, accounting and administration jobs of resorts and government are the likeliest to change first, while serving guests in person is not. Missing skills and weak infrastructure slow the change in many countries.",
     "refs": [
-     18,
      19,
-     20
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
-    "text": "Tourism, about 21% of GDP, brings in most of the foreign currency, so the economy follows the number of visitors and how long they stay. The World Bank warns of a high risk of debt distress: public debt was 126.9% of GDP in mid-2025 and could be near 135% by 2026-27, usable reserves covered less than one month of imports, and a 500 million dollar Sukuk (Islamic bond) falls due in 2026. The government announced reforms in 2024 to replace general subsidies with targeted payments, but they were delayed. Debt of this size limits what the state can spend on adapting to the sea.",
+    "text": "Tourism, about 21% of GDP, brings in most of the foreign currency, so the economy follows the number of visitors and how long they stay. The World Bank warns of a high risk of debt distress: public debt was 123.9% of GDP in June 2026 and is expected to pass 130%. The state repaid a 500 million dollar Sukuk (Islamic bond) in April 2026, and by September its reserves covered only about 1.1 months of imports. The government announced reforms in 2024 to replace general subsidies with targeted payments, but they were delayed. Debt of this size limits what the state can spend on adapting to the sea.",
     "refs": [
-     21
+     11,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The Maldives has the lowest land of any country, with islands only a few metres above the sea. The World Bank gives a sea level rise of 10 to 100 centimetres by 2100, a range in which the whole country could be submerged. One estimate says that 80% of the country could be uninhabitable by 2050. In 2021, 90% of islands had severe erosion, 97% of the country had no fresh groundwater, and more than half of the national budget went on adaptation. Malé is surrounded by sea walls and cannot change shape with the sea. A 2020 study found that tides can build up islands, but that sea walls stop this. Island nations such as the Maldives already have to consider controlled migration abroad. Climate change also affects the coral reefs and tourism.",
     "refs": [
-     22,
      23,
-     24
+     24,
+     25
     ]
    }
   ]
@@ -254,6 +256,12 @@
    "url": "https://maldivesindependent.com/economy/budget-passes-unchanged-despite-watchdogs-warning-that-the-numbers-dont-add-up-5080",
    "date": "2026-11-25",
    "publisher": "Maldives Independent"
+  },
+  {
+   "title": "Maldives Development Update 2026",
+   "url": "https://www.worldbank.org/en/country/maldives/publication/maldives-development-update-2026",
+   "date": "2026-12",
+   "publisher": "World Bank"
   },
   {
    "title": "2024 Maldivian parliamentary election",

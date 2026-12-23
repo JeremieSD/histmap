@@ -24,17 +24,19 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism is the main driver: estimates put it at between half and 70% of GDP, and it employs a large part of the workforce. A record 11.2 million visitors came in 2024. Growth was 3.8% in 2025 and unemployment 9.2%. The country imports about 80% of its food. In July 2026 the United States put a 12.5% tariff on the Bahamas, citing alleged forced labour in supply chains.",
+   "text": "Tourism is the main driver: estimates put it at between half and 70% of GDP, and it employs a large part of the workforce. In the third quarter of 2026 3.3 million visitors came, 20.3% more than a year earlier. Growth was 3.8% in 2025 and unemployment 9.2%. The central bank says that the economy still grew at a healthy pace in the third quarter, but that oil prices pushed inflation to 3.4%, from 1.7% a year earlier. The country imports about 80% of its food. In July 2026 the United States put a 12.5% tariff on the Bahamas, citing alleged forced labour in supply chains.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -44,15 +46,16 @@
    "text": "The Progressive Liberal Party governs with a very large majority. The next election is due by May 2031, although the prime minister may call it earlier.",
    "refs": [
     2,
-    5,
-    9
+    6,
+    11
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows, as the World Bank forecasts 2.2% in 2026, 1.9% in 2027 and 1.8% in 2028.",
+   "text": "Growth slows, as the World Bank forecasts 2.2% in 2026, 1.9% in 2027 and 1.8% in 2028. The central bank still saw a healthy pace in the third quarter of 2026, with 20% more visitors.",
    "refs": [
-    7
+    8,
+    9
    ]
   },
   {
@@ -60,7 +63,7 @@
    "text": "How far the 12.5% US tariff hurts an economy that relies on tourism and imported goods is open. No effect has been reported yet.",
    "refs": [
     1,
-    5
+    6
    ]
   }
  ],
@@ -69,7 +72,7 @@
    "date": "2031-05",
    "text": "Latest date for the next general election",
    "refs": [
-    9
+    11
    ]
   }
  ],
@@ -86,7 +89,7 @@
   "text": "The Senate has 16 appointed members: nine on the advice of the prime minister, four on the advice of the opposition leader and three after both are consulted. Only the two big parties hold seats. A Coalition of Independents won about 12% of the votes in 2026 but no seat.",
   "refs": [
    3,
-   5
+   6
   ]
  },
  "parties": [
@@ -116,14 +119,14 @@
     "Government accountability and administrative reform"
    ],
    "refs": [
-    15
+    17
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in the Bahamas.",
   "refs": [
-   8
+   10
   ],
   "groups": []
  },
@@ -134,26 +137,26 @@
     "title": "Population",
     "text": "The population is about 405,000 and the UN expects it to peak at 424,300 in 2050 and then fall to 385,000 in 2100. Growth is slow, and women have only 1.4 children on average, well below the 2.1 that keep a number stable. The median age rises from 36 to 43 by 2050, and the share of people aged 65 or more rises from 12% to 21%, while the share of working age falls from 70% to 64%. About two thirds of the people live on New Providence, the island of Nassau. With fewer young people and more old people, the tourist workforce that employs about half or more of all workers will need to be filled from a smaller group.",
     "refs": [
-     10,
-     11
+     12,
+     13
     ]
    },
    {
     "title": "AI and work",
     "text": "The ILO counts 26% of Bahamian workers in occupations that AI can change, and 3.8% in jobs where most tasks could be automated, a little above the world average of 25%. Tourism employs between half and nearly 70% of the workforce, and financial services add about 9% of GDP. Hotel and restaurant work needs people on the spot, while bookings, accounts and bank work are office tasks. AI is more likely to change such tasks than to remove jobs.",
     "refs": [
-     6,
-     12,
-     13
+     7,
+     14,
+     15
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The Bahamas is named among the Caribbean states expected to be most affected by sea level rise, and among those expected to lose most tourism. A rise of 2 °C above pre-industrial levels could make extreme hurricane rainfall four to five times as likely. The Caribbean expects a sea level rise of about 1.4 metres by 2100. Tourism pays for half or more of the economy and the country imports about 80% of its food.",
     "refs": [
-     5,
      6,
-     14
+     7,
+     16
     ]
    }
   ]
@@ -180,6 +183,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "PLP Secures Historic Consecutive Win at the Polls",
+   "url": "https://ournews.bs/?p=143706",
+   "date": "2026-05-13",
+   "publisher": "Our News Bahamas"
+  },
+  {
    "title": "The Bahamas",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390516769",
    "date": "2026-12-09"
@@ -193,6 +202,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Quarterly Economic Review, September 2026",
+   "url": "https://cdn.centralbankbahamas.com/tenantcbob_prod/assets/documents/Quarterly-Economic-Review-September-2026-1796935278-1ZOxKS.pdf",
+   "date": "2026-12-10",
+   "publisher": "Central Bank of The Bahamas"
   },
   {
    "title": "List of ongoing armed conflicts",

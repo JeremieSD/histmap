@@ -2,7 +2,7 @@
  "id": "saint-vincent",
  "name": "Saint Vincent",
  "asOf": "2026-12-22",
- "summary": "Saint Vincent and the Grenadines changed government in November 2025: the New Democratic Party won 14 of 15 seats and Godwin Friday became prime minister, after 24 years of Ralph Gonsalves. Unemployment is high at 18%.",
+ "summary": "Saint Vincent and the Grenadines changed government in November 2025: the New Democratic Party won 14 of 15 seats and Godwin Friday became prime minister, after 24 years of Ralph Gonsalves. Unemployment is high at 18%, and public debt is larger than a year of GDP.",
  "system": "Parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -24,15 +24,18 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy depends on farming, especially bananas and arrowroot, and on tourism, so storms and external shocks hurt it. Growth fell to 1.2% in 2025 after 4.5% in 2024. Unemployment was 18% and prices rose 0.8%. The World Bank forecasts growth of 3% in 2026.",
+   "text": "The economy depends on farming, especially bananas and arrowroot, and on tourism, so storms and external shocks hurt it. Growth fell to 1.2% in 2025 after 4.5% in 2024. Unemployment was 18% and prices rose 0.8%. The World Bank forecasts growth of 3% in 2026. The new government says that it took over a public debt of 113% of GDP, and that debt service takes about 39 cents of each dollar it earns. In August 2026 it set out a plan to steady the budget, restructure the debt and attract private investment. The deficit was 34.3% smaller from January to October than a year earlier, while capital spending fell by more than half.",
    "refs": [
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -49,23 +52,24 @@
    "text": "The New Democratic Party governs with a supermajority of 14 of 15 elected seats, and the next election is due by December 2030.",
    "refs": [
     3,
-    8,
-    9
+    11,
+    12
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth recovers, according to the World Bank forecast: 3% in 2026, 3.1% in 2027 and 2.9% in 2028.",
    "refs": [
-    6
+    7
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether the new government can cut unemployment, now 18%, is open. It depends largely on tourism and farming, and the government has not yet set out a plan.",
+   "text": "Whether the new government can cut unemployment, now 18%, is open. It depends largely on tourism and farming. The government's plan of August 2026 puts public debt first, now 113% of GDP, and counts on private investment for growth.",
    "refs": [
-    5,
-    6
+    6,
+    7,
+    8
    ]
   }
  ],
@@ -74,7 +78,7 @@
    "date": "2030-12",
    "text": "Latest date for the next general election",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -92,7 +96,7 @@
   "refs": [
    1,
    3,
-   14
+   17
   ]
  },
  "parties": [
@@ -110,8 +114,8 @@
    ],
    "refs": [
     3,
-    9,
-    15
+    12,
+    18
    ]
   },
   {
@@ -120,10 +124,16 @@
    "role": "opposition",
    "position": "Democratic socialist, left-wing",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Cut income tax to 22% and raise the income from which people pay it to EC$30,000 (2025 manifesto)",
+    "Build or rebuild 3,000 homes and create 6,000 jobs",
+    "Open the new hospital at Arnos Vale"
+   ],
    "refs": [
     3,
-    16
+    19,
+    20,
+    21
    ]
   }
  ],
@@ -131,7 +141,7 @@
   "text": "No armed conflict takes place in Saint Vincent and the Grenadines. In February 2026 the United States attacked a boat suspected of carrying drugs in Vincentian waters and killed three people.",
   "refs": [
    2,
-   7
+   10
   ],
   "groups": []
  },
@@ -143,7 +153,7 @@
     "text": "The population grew to about 113,600 around 2000, and the UN expects it to fall from 99,300 now to 88,900 in 2050 and 64,200 in 2100. A woman has 1.7 children on average, against 7.3 in 1960. The median age rises from 35 to 40 by 2050, and the share of people aged 65 or more rises from 13% to 19%, while the share of working age falls from 67% to 64%. For a country in which 18% of people have no work, a smaller workforce does not solve the lack of jobs, and the share of older people who need care rises.",
     "refs": [
      1,
-     10
+     13
     ]
    },
    {
@@ -151,8 +161,8 @@
     "text": "Farming, with bananas and arrowroot, tourism and a small offshore financial sector give the island its income, so office jobs, the kind that AI changes most, are probably a small part of the work. The World Bank says that for developing countries the gain from AI lies more in advice for farmers, medical diagnosis and teaching than in replacing workers, and that weak electricity, internet and skills slow it.",
     "refs": [
      1,
-     11,
-     12
+     14,
+     15
     ]
    },
    {
@@ -160,7 +170,7 @@
     "text": "Storms and external shocks hurt an economy based on bananas, arrowroot and tourism. The Caribbean expects stronger hurricanes, longer dry seasons and shorter wet seasons, and a sea level rise of about 1.4 metres by 2100. The beaches and hotels of the coast are the places at risk.",
     "refs": [
      1,
-     13
+     16
     ]
    }
   ]
@@ -187,6 +197,12 @@
    "date": "2026-11-24"
   },
   {
+   "title": "Opposition ‘ramping up’ actions against gov’t",
+   "url": "https://www.iwnsvg.com/2026/04/16/opposition-ramping-up-actions-against-govt/",
+   "date": "2026-04-16",
+   "publisher": "iWitness News"
+  },
+  {
    "title": "Economy of Saint Vincent and the Grenadines",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1376635601",
    "date": "2026-09-25"
@@ -195,6 +211,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "PM pitches new growth model to tame runaway debt",
+   "url": "https://www.iwnsvg.com/2026/08/04/pm-pitches-new-growth-model-to-tame-runaway-debt/",
+   "date": "2026-08-04",
+   "publisher": "iWitness News"
+  },
+  {
+   "title": "St Vincent Deficit Falls 34% to US$76M",
+   "url": "https://riotimesonline.com/st-vincent-deficit-falls-34-percent",
+   "date": "2026-11-25",
+   "publisher": "The Rio Times"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -248,6 +276,18 @@
    "title": "Unity Labour Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388980036",
    "date": "2026-12-01"
+  },
+  {
+   "title": "ULP manifesto -- the difference between ‘plans and a postcard,’ says Camillo",
+   "url": "https://www.iwnsvg.com/2025/11/17/ulp-manifesto-the-difference-between-plans-and-a-postcard-says-camillo/",
+   "date": "2025-11-17",
+   "publisher": "iWitness News"
+  },
+  {
+   "title": "ULP’s Manifesto Officially Launched: View It Here",
+   "url": "https://onenewsstvincent.com/2025/11/16/ulps-manifesto-officially-launched-view-it-here",
+   "date": "2025-11-16",
+   "publisher": "One News SVG"
   }
  ]
 }

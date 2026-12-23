@@ -2,7 +2,7 @@
  "id": "argentina",
  "name": "Argentina",
  "asOf": "2026-12-22",
- "summary": "President Javier Milei, a libertarian who wants a much smaller state, won the 2025 midterm election. In 2026 he faces strikes, slow progress against inflation and a fight over the rules of the 2027 election, in which he plans to run again.",
+ "summary": "President Javier Milei, a libertarian who wants a much smaller state, won the 2025 midterm election. In 2026 he faces a recession, strikes, inflation that is still high and a fight over the rules of the 2027 election, in which he plans to run again.",
  "system": "Federal presidential republic",
  "leaders": [
   {
@@ -19,19 +19,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Milei's party, La Libertad Avanza, won the midterm election of 26 October 2025 and now has 95 of the 257 seats in the Chamber of Deputies, plus 24 allied deputies. The main opposition is the Peronist coalition Fuerza Patria with 93 seats. Turnout was a record low for modern Argentina. On 16 December 2026 the Chamber voted 139 to 113 to give final approval to a government-backed bill that suspends the open primaries for the 2027 election and ends required televised debates unless there is a runoff. In April Milei sent the whole presidential press corps out of the Casa Rosada, citing unauthorised filming in his office.",
+   "text": "Milei's party, La Libertad Avanza, won the midterm election of 26 October 2025 and now has 95 of the 257 seats in the Chamber of Deputies, plus 24 allied deputies. The main opposition is the Peronist coalition Fuerza Patria with 93 seats. On 16 December 2026 the Chamber voted 139 to 113 to give final approval to a government-backed bill that suspends the open primaries for the 2027 election and ends required televised debates unless there is a runoff. The next day the Senate passed the 2027 budget by 44 votes to 27, but it changed the money for the universities, so the Chamber must vote again. In April Milei sent the whole presidential press corps out of the Casa Rosada, citing unauthorised filming in his office.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth was strong in 2025, at 4.5%. Forecasts for 2026 differ: the World Bank projects 3.0%, while the OECD expects only 0.8%. Protests marked the year: a general strike on 19 February against a labour reform bill, and a march on 15 October against Milei's cuts to education spending. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
+   "text": "The economy grew 4.5% in 2025 but is now in recession: GDP fell by 1% in the second quarter of 2026 and by 1.6% in the third, says the statistics office. Unemployment rose to 8.3%, the highest since 2021. Prices rose 31.9% in the year to November. For all of 2026 the World Bank projected growth of 3.0%, while the OECD expects only 0.8%. A general strike on 19 February opposed a labour reform bill, and a march on 15 October opposed Milei’s cuts to education. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
    "refs": [
     1,
-    4
+    5,
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -47,15 +52,17 @@
    "likelihood": "likely",
    "text": "Argentina votes for president, Congress and most governors on 24 October 2027. Milei is running for a second term.",
    "refs": [
-    9,
-    10
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Forecasts of growth differ. For 2026 the World Bank projects 3.0% and the OECD 0.8%; the OECD expects 2.1% in 2027 and 3.3% in 2028.",
+   "text": "Growth stays weak at first. Argentina fell into recession in 2026: the economy shrank in the second and the third quarter, so the 3.0% that the World Bank projected is out of reach. The OECD expects 0.8% in 2026, 2.1% in 2027 and 3.3% in 2028.",
    "refs": [
-    4
+    5,
+    6,
+    7
    ]
   },
   {
@@ -79,8 +86,8 @@
    "date": "2027-10-24",
    "text": "General election: president, vice president, Congress and most governors",
    "refs": [
-    9,
-    10
+    14,
+    15
    ]
   }
  ],
@@ -115,7 +122,7 @@
    ],
    "refs": [
     2,
-    22
+    27
    ]
   },
   {
@@ -130,7 +137,7 @@
    ],
    "refs": [
     2,
-    23
+    28
    ]
   },
   {
@@ -139,10 +146,15 @@
    "role": "support",
    "position": "Social liberal",
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Defend the money and the autonomy of the public universities in the 2027 budget",
+    "A state that does not withdraw from infrastructure and from support for people with disabilities"
+   ],
    "refs": [
     2,
-    24
+    29,
+    30,
+    31
    ]
   },
   {
@@ -158,7 +170,7 @@
    ],
    "refs": [
     2,
-    25
+    32
    ]
   },
   {
@@ -167,11 +179,15 @@
    "role": "opposition",
    "position": "Regional and centrist, federalist",
    "seats": 18,
-   "aims": [],
+   "aims": [
+    "Cut the export taxes on farm goods by 25% a year, to zero in 2029",
+    "Forbid by law that these export taxes come back"
+   ],
    "refs": [
     2,
     3,
-    26
+    33,
+    34
    ]
   },
   {
@@ -180,20 +196,25 @@
    "role": "opposition",
    "position": "Trotskyist, revolutionary socialist",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "A working day of 6 hours, 5 days a week, with wages that cover the cost of living (2025 campaign)",
+    "Do not pay the debt to the IMF, and use the money for wages, pensions, education and health",
+    "An emergency rise for pensioners, and pensions of 82% of wages"
+   ],
    "refs": [
     2,
-    27
+    35,
+    36
    ]
   }
  ],
  "armed": {
   "text": "Argentina has no armed conflict of its own, though the Brazilian drug war reaches it. The Uppsala Conflict Data Program counted 45 deaths in armed conflict in 2025 and none in the first nine months of 2026. Violent crime is low for the region: the murder rate was about 3.8 per 100,000 people in 2024, the third lowest in Latin America. Several movements ask for a state, autonomy or independence, among them groups for Wallmapu, for Patagonia and for Río Negro Province.",
   "refs": [
-   5,
-   6,
-   7,
-   8
+   10,
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -204,36 +225,38 @@
     "title": "Population",
     "text": "Argentina's women have 1.5 children on average, down from 3.3 in 1980, and the UN expects the rate to stay near that level. The population still grows from 46 million to a peak of 48.3 million in 2050, then falls to 38.3 million in 2100. The median age rises from 33 to 42 by 2050, and the share of people aged 65 or more rises from 13% to 20%, while the share of working age falls from 67% to 65%. Argentina has long had the second-largest share of older people in Latin America, after Uruguay. Immigration made it grow fast in the past: 6.2 million Europeans came between 1850 and 1950.",
     "refs": [
-     11,
-     12
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 22% of Argentines aged 15 to 64 used a generative AI tool in early 2026, more than the world level of 18.8% (Microsoft's estimate), and the state is writing rules for its own use: guides for civil servants, a guide for AI agents in national offices, and a provincial protocol in Santa Fe (December 2025). An AI National Plan is meant to promote AI in line with ethical and legal principles. The World Bank expects developing countries to gain mostly from advice for farmers and help for teachers and doctors, which fits an economy in which farms and livestock make Argentina a leading food producer.",
     "refs": [
-     13,
-     14,
-     15,
-     16
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
-    "text": "The economy grew by 4.5% in 2025 after a stabilisation programme that began in late 2023. Inflation fell from over 20% a month to 2.5% to 3% a month, but remains high, and the country has a history of crises: a default in 2001, in a crisis that cut GDP by 20%, and inflation of 211% in 2023. The World Bank projects growth of 3.0% in 2026, driven by energy investment and farming. The World Bank counts gas and lithium reserves, fertile land and renewable energy as the main strengths. Whether stability lasts is the open question.",
+    "text": "The economy grew by 4.5% in 2025 after a stabilisation programme that began in late 2023. Inflation fell from over 20% a month to 1.5% in November 2026, but it is still 31.9% over a year, and the country has a history of crises: a default in 2001, in a crisis that cut GDP by 20%, and inflation of 211% in 2023. In 2026 the economy fell into recession, with two quarters of decline. The World Bank counts gas and lithium reserves, fertile land and renewable energy as the main strengths. Whether stability lasts is the open question.",
     "refs": [
-     16,
-     17
+     7,
+     9,
+     21,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "A 65% rise in the frequency of drought is predicted for Argentina by 2050. In the Andean part of Patagonia nearly all glaciers have retreated, which cuts water for dry regions, and the Cuyo region could face a water crisis. Losses of up to 40% have been seen in hydropower as river flows fall. Buenos Aires faces more storm surges as the sea rises. More than half of the land is degraded by desertification, which could disrupt food supply. Electricity demand grows by over 6% a year and about 53% of power comes from thermal plants, so the country needs about 1,000 MW of new capacity every year. Wind in Patagonia has a very large potential.",
     "refs": [
-     18,
-     19,
-     20,
-     21
+     23,
+     24,
+     25,
+     26
     ]
    }
   ]
@@ -255,9 +278,39 @@
    "date": "2026-12-13"
   },
   {
+   "title": "El Senado aprobó el Presupuesto 2027 con 44 votos positivos y ahora volverá a Diputados",
+   "url": "https://www.forbesargentina.com/money/el-senado-aprobo-presupuesto-2027-44-votos-positivos-ahora-volvera-diputados-n104828",
+   "date": "2026-12",
+   "publisher": "Forbes Argentina"
+  },
+  {
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Informe de avance del nivel de actividad. Tercer trimestre de 2026",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/pib_12_267EA6C16527.pdf",
+   "date": "2026-12-16",
+   "publisher": "INDEC, statistics office"
+  },
+  {
+   "title": "Según el INDEC el PBI cayó un 1,6% en el tercer trimestre y confirma que la Argentina entró en recesión técnica",
+   "url": "https://www.forbesargentina.com/money/segun-indec-pbi-cayo-16-tercer-trimestre-confirma-argentina-entro-recesion-tecnica-n104750/amp",
+   "date": "2026-12",
+   "publisher": "Forbes Argentina"
+  },
+  {
+   "title": "La desocupación aumentó al 8,3% en el tercer trimestre de 2026: el valor más alto en 5 años",
+   "url": "https://chequeado.com/el-explicador/la-desocupacion-aumento-al-83-en-el-tercer-trimestre-de-2026-el-valor-mas-alto-en-5-anos",
+   "date": "2026-12-18",
+   "publisher": "Chequeado"
+  },
+  {
+   "title": "La inflación de noviembre fue de 1,5% y acumula un 28,3% en lo que va del año",
+   "url": "https://www.elancasti.com.ar/politica-y-economia/la-inflacion-noviembre-fue-15-y-acumula-un-283-lo-que-va-del-ano-n628064",
+   "date": "2026-12-15",
+   "publisher": "El Ancasti"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -362,6 +415,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "La UCR exhortó a sus legisladores a defender el financiamiento universitario en el Presupuesto 2027",
+   "url": "https://www.parlamentario.com/2026/10/08/la-ucr-exhorto-a-sus-legisladores-a-defender-el-financiamiento-universitario-en-el-presupuesto-2027/",
+   "date": "2026-10-08",
+   "publisher": "Parlamentario"
+  },
+  {
+   "title": "Leonel Chiarella cuestionó las formas agresivas de Javier Milei y pidió consensos",
+   "url": "https://elintransigente.com/2026/10/leonel-chiarella-formas-milei/",
+   "date": "2026-10-02",
+   "publisher": "El Intransigente"
+  },
+  {
    "title": "Fuerza Patria",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392428163",
    "date": "2026-12-19"
@@ -372,9 +437,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Presentaron un proyecto de ley para eliminar las retenciones y prohibir que se puedan reimplantar",
+   "url": "https://www.lanacion.com.ar/economia/campo/presentaron-un-proyecto-de-ley-para-eliminar-las-retenciones-y-prohibir-que-se-puedan-reimplantar-nid06052026/",
+   "date": "2026-05-06",
+   "publisher": "La Nación"
+  },
+  {
    "title": "Workers' Left Front",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392211604",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Conocé las propuestas del Frente de Izquierda",
+   "url": "https://www.izquierdadiario.es/Conoce-las-propuestas-del-Frente-de-Izquierda",
+   "date": "2025-08-31",
+   "publisher": "La Izquierda Diario"
   }
  ]
 }
