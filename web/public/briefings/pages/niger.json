@@ -1,7 +1,7 @@
 {
  "id": "niger",
  "name": "Niger",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "summary": "Niger is ruled by a military junta under Abdourahamane Tiani, which took power in a coup in July 2023 and dissolved the political parties. Jihadist attacks continue, and the junta looks to Russia instead of France and the West.",
  "system": "Military junta",
  "leaders": [
@@ -225,6 +225,7 @@
     ],
     "now": "Active around Lake Chad and in the Diffa region, where its leader was reportedly killed on an island in August 2025. It kidnaps more people for ransom than before, and it fights the Islamic State's West Africa Province.",
     "refs": [
+     24,
      30,
      31
     ]

@@ -1,7 +1,7 @@
 {
  "id": "iraq",
  "name": "Iraq",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "summary": "Iraq has a new government under Prime Minister Ali al-Zaidi, and US troops left in September 2026. He is now pushing Iran-backed armed groups and the Kurdistan Region to accept federal control, while the economy is forecast to shrink.",
  "system": "Federal parliamentary republic",
  "leaders": [
@@ -88,8 +88,8 @@
    "text": "It is not clear whether Zaidi can hold his coalition together. He has made a deal with Kata'ib Hezbollah to stay in Jurf al-Sakhar under oversight, then dissolved its brigades, and the ruling alliance's parties have their own armed allies.",
    "refs": [
     1,
-    37,
-    38
+    38,
+    39
    ]
   }
  ],
@@ -105,7 +105,7 @@
    "date": "2029-12",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    39
+    40
    ]
   }
  ],
@@ -123,7 +123,7 @@
   "refs": [
    2,
    3,
-   48
+   49
   ]
  },
  "parties": [
@@ -140,8 +140,8 @@
    ],
    "refs": [
     2,
-    48,
-    49
+    49,
+    50
    ]
   },
   {
@@ -156,10 +156,10 @@
    ],
    "refs": [
     2,
-    48,
-    50,
+    49,
     51,
-    52
+    52,
+    53
    ]
   },
   {
@@ -174,9 +174,9 @@
    ],
    "refs": [
     2,
-    53,
     54,
-    55
+    55,
+    56
    ]
   },
   {
@@ -192,8 +192,8 @@
    ],
    "refs": [
     2,
-    56,
-    57
+    57,
+    58
    ]
   },
   {
@@ -210,9 +210,9 @@
    "refs": [
     2,
     3,
-    58,
     59,
-    60
+    60,
+    61
    ]
   },
   {
@@ -227,9 +227,9 @@
    ],
    "refs": [
     2,
-    37,
-    61,
-    62
+    38,
+    62,
+    63
    ]
   },
   {
@@ -245,8 +245,8 @@
    "refs": [
     1,
     3,
-    63,
-    64
+    64,
+    65
    ]
   },
   {
@@ -258,7 +258,7 @@
    "aims": [],
    "refs": [
     2,
-    65
+    66
    ]
   },
   {
@@ -274,9 +274,9 @@
    ],
    "refs": [
     2,
-    38,
-    66,
-    67
+    39,
+    67,
+    68
    ]
   },
   {
@@ -299,7 +299,7 @@
    "aims": [],
    "refs": [
     2,
-    68
+    69
    ]
   },
   {
@@ -313,7 +313,7 @@
    ],
    "refs": [
     2,
-    69
+    70
    ]
   },
   {
@@ -329,7 +329,7 @@
    ],
    "refs": [
     2,
-    70
+    71
    ]
   }
  ],
@@ -429,14 +429,15 @@
     "aims": [
      "Autonomy and more political and cultural rights for Kurds within Turkey"
     ],
-    "now": "Called a ceasefire with Turkey in March 2025 and said in May 2025 that it would disband. It left 18 sites in northern Iraq in October and November 2026, but a senior leader says it keeps its weapons until its founder Abdullah Öcalan is free.",
+    "now": "Said in May 2025 that it would give up its armed struggle with Turkey and disband. It left 18 sites in northern Iraq in October and November 2026, but a senior leader says it keeps its weapons until its founder Abdullah Öcalan is free.",
     "refs": [
      27,
      28,
      29,
      30,
      31,
-     32
+     32,
+     33
     ]
    },
    {
@@ -450,7 +451,7 @@
     "now": "Formed from Sunni tribesmen and former insurgents to fight the Islamic State, and counted as fighting on the government side against it.",
     "refs": [
      13,
-     33
+     34
     ]
    },
    {
@@ -465,8 +466,8 @@
     ],
     "now": "Formed in late 2014 to defend Assyrians against the Islamic State and still active. The Assyrian movement that lists it as its militant organisation proposes an autonomous Nineveh Plain.",
     "refs": [
-     34,
-     35
+     35,
+     36
     ]
    },
    {
@@ -481,7 +482,7 @@
     ],
     "now": "An armed group of Kurds from Iran that is based in the Kurdistan Region of Iraq.",
     "refs": [
-     36
+     37
     ]
    }
   ]
@@ -494,34 +495,34 @@
     "text": "Iraq is one of the youngest countries in the region: the median age is 21 and nearly 29% of people are aged 15 to 29. A woman has 3.1 children on average now, and the UN expects 2.4 in 2050 and 1.9 in 2100. The population still grows from about 48 million to 71.9 million in 2050 and 100.7 million in 2100. The share of people of working age rises from 61% to 65% by 2050, and people over 65 stay few (7%). That means a large cohort entering a labour market with 13.5% unemployment (the World Bank's modelled figure for 2025 is 15.5%) and only 38% of people in the labour force, where many look for public-sector jobs.",
     "refs": [
      5,
-     40,
-     41
+     41,
+     42
     ]
    },
    {
     "title": "AI and work",
     "text": "AI is little used so far: 13% of people aged 15 to 64 used a generative AI tool in early 2026, up from 10% a year before, against 18.8% in the world (a Microsoft estimate). The ILO counts 23% of workers in jobs that AI can change (2021), and 1% in jobs where most tasks could be automated. The main brake is infrastructure: water and electricity shortages already slowed Iraq's non-oil growth in 2025. Many young Iraqis look for public-sector jobs, which are largely office work, the kind that generative AI changes most worldwide.",
     "refs": [
-     41,
      42,
      43,
-     44
+     44,
+     45
     ]
    },
    {
     "title": "Economy",
     "text": "Oil made up 53% of GDP, 88% of government revenue and 91% of exports in 2025. Iraq has the third-largest proved oil reserves in the world, and its production to 2030 is set to be the third-largest addition to world supply. The World Bank warns that this model leaves Iraq open to the global shift away from oil. In 2025 GDP fell 2.4% in the first nine months because of OPEC+ output limits, and the blockade of the Strait of Hormuz, where most of Iraq's oil goes out, cut export capacity in 2026. The state expects renewables to reach 5% of power capacity by 2030.",
     "refs": [
-     41,
-     45,
-     46
+     42,
+     46,
+     47
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Iraq is a very dry country, and the UN ranks it fifth among the countries most vulnerable to climate change. The Tigris and Euphrates give 98% of its surface water, and their flow has fallen by 30 to 40% in 40 years. Models expect 9% less rain and 2 C more heat by 2050, and a fall in river flow of 25 to 50%. By 2022, 39% of the land was affected by desertification. Salt in the water is already a problem in the south, near Basra, and dust storms are growing. The two rivers are shared with neighbouring countries, so the water question also depends on them.",
     "refs": [
-     47
+     48
     ]
    },
    {
@@ -529,7 +530,7 @@
     "text": "The balance between Baghdad, the Kurdistan Region and the armed groups is the open question. In November 2026 the prime minister ordered the federal Oil Ministry to manage the oilfields that remain under Kurdish security control and placed the region's border crossings under federal authority. On 1 December the two governments settled three of four old disputes. The deadline of 30 June 2027 for Iran-backed groups to disarm, and the fight over Jurf al-Sakhar, will show whether the state can bring them under its control. Basra has also proposed to become an autonomous region or independent.",
     "refs": [
      1,
-     35
+     36
     ]
    }
   ]
@@ -711,6 +712,12 @@
    "url": "https://www.turkishminute.com/2026/09/18/senior-pkk-figure-says-group-wont-lay-down-arms-or-return-to-turkey-unless-ocalan-is-freed/",
    "date": "2026-09-18",
    "publisher": "Turkish Minute"
+  },
+  {
+   "title": "Turkey: the PKK's historic decision to disband",
+   "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-05-13/turkey-pkks-historic-decision-to-disband",
+   "date": "2025-05-13",
+   "publisher": "OSW Centre for Eastern Studies"
   },
   {
    "title": "Tribal Mobilization",

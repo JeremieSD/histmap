@@ -1,7 +1,7 @@
 {
  "id": "nigeria",
  "name": "Nigeria",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "summary": "Nigeria votes for president and parliament on 16 January 2027, and President Bola Tinubu seeks a second term. His party dominates both houses, and the economy is growing at 4 to 5%. Armed gangs and jihadists kill many people across the north and centre.",
  "system": "Federal presidential republic",
  "leaders": [
@@ -74,7 +74,7 @@
    "refs": [
     13,
     14,
-    33
+    34
    ]
   },
   {
@@ -160,7 +160,7 @@
     3,
     4,
     6,
-    52
+    53
    ]
   },
   {
@@ -177,7 +177,7 @@
    "refs": [
     2,
     6,
-    53
+    54
    ]
   },
   {
@@ -196,7 +196,7 @@
     4,
     6,
     7,
-    54
+    55
    ]
   },
   {
@@ -216,7 +216,7 @@
     5,
     6,
     10,
-    55
+    56
    ]
   },
   {
@@ -233,9 +233,9 @@
    ],
    "refs": [
     2,
-    56,
     57,
-    58
+    58,
+    59
    ]
   },
   {
@@ -248,7 +248,7 @@
    "refs": [
     2,
     6,
-    59
+    60
    ]
   },
   {
@@ -260,7 +260,7 @@
    "aims": [],
    "refs": [
     2,
-    60
+    61
    ]
   },
   {
@@ -275,7 +275,7 @@
    ],
    "refs": [
     2,
-    61
+    62
    ]
   },
   {
@@ -290,7 +290,7 @@
    "refs": [
     2,
     6,
-    62
+    63
    ]
   }
  ],
@@ -328,7 +328,8 @@
      26,
      27,
      28,
-     29
+     29,
+     30
     ]
    },
    {
@@ -347,9 +348,9 @@
      19,
      24,
      27,
-     30,
      31,
-     32
+     32,
+     33
     ]
    },
    {
@@ -364,7 +365,7 @@
     "refs": [
      1,
      20,
-     33
+     34
     ]
    },
    {
@@ -381,10 +382,10 @@
     "refs": [
      1,
      22,
-     34,
      35,
      36,
-     37
+     37,
+     38
     ]
    },
    {
@@ -400,8 +401,8 @@
     "now": "Split from Boko Haram in 2012 and pledged loyalty to al-Qaeda. After a pause from 2013 it was revived in 2020 and has been involved in the bandit conflict.",
     "refs": [
      24,
-     38,
-     39
+     39,
+     40
     ]
    },
    {
@@ -417,9 +418,9 @@
     "now": "Has fought a low-level guerrilla war against the state since January 2021, and says it defends communities from armed herders and bandits. Its leader, Nnamdi Kanu, was arrested in 2021. IPOB was declared terrorist in 2017; a court overturned this in 2023, and an appeal court upheld it.",
     "refs": [
      21,
-     40,
      41,
-     42
+     42,
+     43
     ]
    },
    {
@@ -434,8 +435,8 @@
     ],
     "now": "UN experts say that it has spread from Sokoto State into Kebbi and Zamfara states, partly by the recruitment of hundreds of men linked to Lakurawa.",
     "refs": [
-     32,
-     43
+     33,
+     44
     ]
    }
   ]
@@ -447,9 +448,9 @@
     "title": "Population",
     "text": "The UN expects Nigeria to grow from 242 million people in 2026 to 359 million in 2050, and to 477 million in 2100, so it keeps growing to the end of the century (an older UN projection gave 375 million for 2050). A woman has 4.2 children on average, and the UN expects 2.7 in 2050. The median age is 18, and the working-age share rises from 57% to 65%. About 3.5 million people enter the labour force each year, and the World Bank says that weak job creation and rising emigration show the need for more good jobs. More than half of the people already live in towns, so the extra people will mostly need jobs and housing in cities.",
     "refs": [
-     33,
-     44,
-     45
+     34,
+     45,
+     46
     ]
    },
    {
@@ -457,9 +458,9 @@
     "text": "Around 27% of Nigerian workers were in occupations that AI can change in 2025, and 0.3% in those where most tasks can be automated. In early 2026, 10% of people aged 15 to 64 used a generative AI tool. The state published a National AI Strategy in September 2025 for 2025 to 2029, and set up a National AI Trust with ten experts and two ministers to guide investment, and Google supports talent training. The weak power supply remains a limit: the national grid collapsed on 16 and 17 December 2026.",
     "refs": [
      1,
-     46,
      47,
-     48
+     48,
+     49
     ]
    },
    {
@@ -467,17 +468,17 @@
     "text": "Growth was 4.2% in the first half of 2026 and the World Bank expects an average of 4.4% for 2026 to 2028, but this is not enough to create the jobs needed or cut poverty: in 2025 an estimated 50.8%, or 123 million people, lived in extreme poverty. Inflation fell from 27.4% in March 2025 to 15.1% in February 2026. Reforms since 2023 improved stability, and the World Bank says that lasting gains need private investment, productivity and better roads and power. Nigeria is Africa's biggest oil producer, but oil makes up about two thirds of government revenue, which makes the budget depend on one product.",
     "refs": [
      1,
-     33,
-     49
+     34,
+     50
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Nigeria is highly vulnerable to climate change and not well prepared for it. Drought and desertification threaten the north, and floods and sea-level rise the coast, and agriculture is the sector most at risk. Climate change, land degradation and population growth have made the violent herder–farmer conflicts worse. Nigeria has promised to cut emissions by 20% by 2030 on its own and by 47% with outside help, and to reach net zero by 2060, which will be hard for an economy that depends on oil. Most primary energy still comes from biomass, and power reaches only about half of the population in an older estimate.",
     "refs": [
-     49,
      50,
-     51
+     51,
+     52
     ]
    },
    {
@@ -486,7 +487,7 @@
     "refs": [
      1,
      22,
-     33
+     34
     ]
    }
   ]
@@ -647,6 +648,12 @@
    "url": "https://acleddata.com/expert-comment/borno-peace-deal-boko-haram-fails-quell-regional-violence",
    "date": "2026",
    "publisher": "ACLED"
+  },
+  {
+   "title": "Vast recruiting structures sustain Boko Haram, ISWAP",
+   "url": "https://www.eurasiareview.com/20112026-vast-recruiting-structures-sustain-boko-haram-iswap/",
+   "date": "2026-11-20",
+   "publisher": "Africa Defense Forum, in Eurasia Review"
   },
   {
    "title": "Islamic State – West Africa Province",
