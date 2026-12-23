@@ -74,9 +74,11 @@
   },
   {
    "likelihood": "possible",
-   "text": "Hamas gives up power and weapons in Gaza. It announced in July that its civilian administration would resign under the Gaza peace plan, and US President Donald Trump said an agreement to disarm Hamas had been reached.",
+   "text": "Hamas gives up power and weapons in Gaza. In July 2026 it accepted a road map to disarm and said that its civilian administration would resign. But Israel rejected the plan in August, and in December Hamas was reported to be in control again where Israel has no troops.",
    "refs": [
-    6
+    6,
+    27,
+    28
    ]
   },
   {
@@ -109,7 +111,7 @@
    1,
    3,
    6,
-   44
+   45
   ]
  },
  "parties": [
@@ -125,8 +127,8 @@
    ],
    "refs": [
     11,
-    45,
-    46
+    46,
+    47
    ]
   },
   {
@@ -154,7 +156,7 @@
     "A one-state solution; it does not recognise Israel"
    ],
    "refs": [
-    47
+    48
    ]
   },
   {
@@ -169,7 +171,7 @@
     "Peaceful struggle against the occupation"
    ],
    "refs": [
-    48
+    49
    ]
   },
   {
@@ -182,7 +184,7 @@
     "A \"people's democratic Palestine\" where Arabs and Jews live without discrimination"
    ],
    "refs": [
-    49
+    50
    ]
   }
  ],
@@ -211,7 +213,7 @@
      "A state on the 1967 borders and a long-term truce with Israel (2017 charter); some scholars say it still seeks one state in all of Palestine",
      "Heavy weapons in Gaza to pass to a Palestinian administration after an Israeli withdrawal, under the draft agreement announced by Trump (Hamas leader Ghazi Hamad, 2026)"
     ],
-    "now": "Has governed Gaza since 2007 and attacked Israel on 7 October 2023. In July 2026 it said that its civilian administration would resign, and agreed to a road map to disarm. In December the New York Times found that it had reasserted control, and Israel killed its armed wing's leader.",
+    "now": "Has governed Gaza since 2007 and attacked Israel on 7 October 2023. In July 2026 it agreed to disarm and give up its administration; Israel rejected the plan in August. In December the New York Times found it back in control, and Israel killed its armed wing's leader.",
     "refs": [
      1,
      6,
@@ -220,7 +222,8 @@
      24,
      25,
      26,
-     27
+     27,
+     28
     ]
    },
    {
@@ -238,7 +241,7 @@
      15,
      16,
      23,
-     28
+     29
     ]
    },
    {
@@ -254,11 +257,11 @@
     "now": "Founded in 2023 as the Abu Shabab militia. Its leader Yasser Abu Shabab was shot dead in a dispute in December 2025, and Ghassan Duhine became leader. Reuters reports that Israel gives such militias money and equipment. Hamas calls it a tool of Israel; critics call it a gang.",
     "refs": [
      18,
-     29,
      30,
      31,
      32,
-     33
+     33,
+     34
     ]
    },
    {
@@ -271,10 +274,10 @@
     "aims": [],
     "now": "Appeared in 2025 near Khan Yunis under Hosam al-Astal, a former officer of the Palestinian Authority. Reuters reports that Israel gives such militias money and equipment; al-Astal denied army support in 2025.",
     "refs": [
-     33,
      34,
      35,
-     36
+     36,
+     37
     ]
    },
    {
@@ -289,8 +292,8 @@
     ],
     "now": "Fight Hamas and carry out attacks on civilians and on Israel. Their insurgency has run at a low level since 2001, with direct clashes with Islamic State-linked forces from 2015.",
     "refs": [
-     37,
-     38
+     38,
+     39
     ]
    }
   ]
@@ -304,8 +307,8 @@
     "refs": [
      11,
      17,
-     39,
-     40
+     40,
+     41
     ]
    },
    {
@@ -314,8 +317,8 @@
     "refs": [
      11,
      12,
-     41,
-     42
+     42,
+     43
     ]
    },
    {
@@ -323,7 +326,7 @@
     "text": "Palestine contributes little to global emissions but is one of the countries most exposed to climate change, because it has few water and financial resources and no sovereignty. It has no oil or gas, and the only domestic source, the Gaza Marine gas field, is undeveloped. Electricity generation grew from 0.5% to 4% of consumption between 2000 and 2023, while consumption rose from 6 to 24 TWh. Solar is the main way out: Palestine is said to have the highest density of rooftop solar systems in the world, and over half of households use solar water heaters. The renewable plans depend on infrastructure and on an Oslo-era legal framework that limits investment.",
     "refs": [
      11,
-     43
+     44
     ]
    },
    {
@@ -334,7 +337,7 @@
      6,
      19,
      22,
-     29
+     30
     ]
    }
   ]
@@ -484,6 +487,12 @@
    "url": "https://dailypioneer.com/news/slug-lite/hamas-agrees-to-a-roadmap-to-disarm-faces-challenges-in-deal?year=2026",
    "date": "2026-08-01",
    "publisher": "Associated Press, in The Pioneer"
+  },
+  {
+   "title": "Hamas's waiting game buys terror group time as Israel rejects Gaza plan, Palestinian analysts claim",
+   "url": "https://jpost.com/israel-news/article-905081",
+   "date": "2026-08-10",
+   "publisher": "The Jerusalem Post"
   },
   {
    "title": "Palestinian Islamic Jihad",
