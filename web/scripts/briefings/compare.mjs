@@ -30,6 +30,23 @@ function texts(page) {
   return out;
 }
 
+/** Two versions of the page of an armed group: the same form as comparePages. */
+export function compareGroups(before, after) {
+  const facts = [...new Set([...before.facts, ...after.facts].map(([k]) => k))].map((k) => [k, ...[before, after].map((g) => g.facts.find(([x]) => x === k)?.[1] ?? 'none')]).filter(([, a, b]) => a !== b).map(([k, a, b]) => `${k}: ${a} -> ${b}`);
+  const part = (name, of) => ({ part: name, ...sentenceDiff(of(before) ?? '', of(after) ?? '') });
+  const parts = [part('summary', (g) => g.summary), ...after.parts.map(({ title }) => part(title, (g) => g.parts.find((p) => p.title === title)?.text))];
+  return { facts, texts: parts.filter((t) => t.gone.length || t.added.length) };
+}
+
+/** Two versions of forecasts.json: the new claims and the new results, one line each. */
+export function compareForecasts(before, after) {
+  const old = new Map(before.items.map((f) => [f.id, f]));
+  return [
+    ...after.items.filter((f) => f.result && !old.get(f.id)?.result).map((f) => `${f.result.outcome.toUpperCase()}: ${f.claim} (${f.result.text})`),
+    ...after.items.filter((f) => !old.has(f.id)).map((f) => `New, by ${formatDate(f.by)}: ${f.claim}`),
+  ];
+}
+
 /** @returns {{ facts: string[], texts: { part: string, gone: string[], added: string[] }[] }} */
 export function comparePages(before, after) {
   const facts = [];

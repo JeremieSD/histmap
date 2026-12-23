@@ -292,6 +292,12 @@ body[data-view='compare'] #page { max-width: none; }
   .by-country dt, .by-country dd { grid-column: 1; }
   .by-country dt:not(:first-child) + dd { border-top: 0; }
   .every th, .every td { padding-left: 16px; }
+  .world .dot { stroke-width: 5; }
+  .map .chosen path { stroke-width: 2; }
+  .map .chosen .dot { stroke-width: 9; }
+  .compare .line .tick { font-size: 13px; }
+  .side th, .side td { min-width: 6.5rem; }
+  .side tbody th { min-width: 6rem; }
   .facts div { grid-template-columns: 8rem minmax(0, 1fr); }
   .expected li, .calendar { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .calendar dt, .calendar dd { grid-column: 1; }

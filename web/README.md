@@ -23,16 +23,34 @@ npm run e2e        # end-to-end tests (Playwright, offline base map)
 
 ## Countries tab
 
-`countries.html` (`src/countries/`) shows for 197 countries the current situation, how the country got here (five to eight
-turning points, most of them with a small map of the borders of that year), the armed groups and what they want, the
-outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with their aims.
-It is a page of its own that loads no map code. A country name of the today map opens its page; "Show on the map" goes
-back. The texts are static files in `public/briefings/` (in git):
+The tab is a set of static HTML pages that load no map code (`src/countries/`, `scripts/pages/`):
+
+| Address | What it shows |
+|---|---|
+| `countries` | The list of 197 countries, the search and the next national votes |
+| `country/<id>` | One country: the current situation, how it got here (five to eight turning points, most of them with a small map of the borders of that year), the armed groups, the outlook, the long term (population, fertility, AI and work, economy, climate), and the political parties with their aims |
+| `compare` | A world map coloured by one of 14 numbers, up to four countries side by side, and a table to sort. The address keeps the choice: `compare?by=gdp&region=Europe&with=poland,germany` |
+| `groups`, `group/<id>` | All armed groups by country; one page for each group that is active in more than one |
+| `forecasts` | Each "likely" and "possible" statement as a sentence that will be right or wrong on a certain day, and the results |
+
+`src/countries/site.js` makes a page from the files below as HTML text (`html.js`). The build (`scripts/pages/plugin.mjs`)
+takes `countries.html` as the form and writes one file for each address, with its own title, link preview and canonical
+address, and `sitemap.xml`, `robots.txt` and `404.html`. `npm run dev` makes the pages when you open them. So a page opens
+without a script; the script adds the search, the pointer on the charts, the page `compare`, and it hides what is over
+(`clock.js`). Old links `countries.html#poland` go to the new address. `HISTMAP_SITE` changes the address in the previews
+and in the sitemap (default: the live site).
+
+A country name of the today map opens its page; "Show on the map" goes back. The texts are static files in
+`public/briefings/` (in git):
 
 | File | Contents |
 |---|---|
 | `pages/<id>.json` | One country: texts, parties, seats, sources, and `asOf`, the day it was written |
 | `history/<id>.json` | The turning points of one country: texts, own sources, and the small maps as SVG paths |
+| `groups/<id>.json` | One armed group that is active in more than one country, and `groups/index.json`, the list |
+| `forecasts.json` | The claims that we test later, and their results |
+| `world.json` | The world map as SVG paths (Natural Earth, Equal Earth projection) |
+| `cards/<id>.jpg` | The pictures of the link previews (`npm run briefings:cards`; the build has no browser) |
 | `index.json` | The list, the search words and the next votes (made from the pages) |
 | `figures.json` | Population, GDP per person, inflation, unemployment, growth with forecast (World Bank, OECD) |
 | `long-term.json` | Population, fertility rate and age from 1950 to 2100, users of generative AI, jobs that it can change, deaths in armed conflicts |
@@ -44,6 +62,7 @@ run (an AI agent does it, a person approves it):
 ```bash
 npm run briefings:due                            # which pages are out of date, and the news since the last run
 npm run briefings:renew -- france germany        # new source texts, a draft from the live page, and only what is new
+npm run briefings:claims                         # which forecasts to test now, and new statements without a claim
 npm run briefings:changes                        # what differs from the live site (origin/master)
 ```
 

@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { comparePages } from '../../scripts/briefings/compare.mjs';
+import { compareForecasts, compareGroups, comparePages } from '../../scripts/briefings/compare.mjs';
 import { COUNTRY_LIST } from '../../scripts/briefings/countries.mjs';
 import { draftOf, moveProofs, plainRefs, withSources } from '../../scripts/briefings/refs.mjs';
 import { dossierNews, flat, quoteParts, sentenceDiff, sentences, sourceTexts } from '../../scripts/briefings/text.mjs';
@@ -165,5 +165,13 @@ describe('the report of changes', () => {
     expect(facts.find((f) => f.startsWith('Next vote'))).toMatch(/-> none$/);
     expect(texts.find((t) => t.part === 'situation Politics')).toEqual({ part: 'situation Politics', gone: [], added: ['A new sentence.'] });
     expect(texts.some((t) => t.part === 'expected')).toBe(false);
+  });
+  it('does the same for an armed group and for the forecasts', () => {
+    const group = { facts: [['Leader', 'A'], ['Money', 'Taxes']], summary: 'It fights.', parts: [{ title: 'Where it stands now', text: 'It holds a town. It grows.' }] };
+    const next = { ...group, facts: [['Leader', 'B'], ['Money', 'Taxes']], parts: [{ title: 'Where it stands now', text: 'It lost the town. It grows.' }] };
+    expect(compareGroups(group, next)).toEqual({ facts: ['Leader: A -> B'], texts: [{ part: 'Where it stands now', gone: ['It holds a town.'], added: ['It lost the town.'] }] });
+    const claim = { id: 'x-1', claim: 'X votes.', by: '2027-06', result: null };
+    const tested = { ...claim, result: { outcome: 'wrong', text: 'The vote was put off.' } };
+    expect(compareForecasts({ items: [claim] }, { items: [tested, { ...claim, id: 'x-2', claim: 'Y grows.' }] })).toEqual(['WRONG: X votes. (The vote was put off.)', 'New, by June 2027: Y grows.']);
   });
 });

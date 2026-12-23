@@ -7,7 +7,9 @@ era (from a Ptolemaic map to a modern strategy map), with the historical borders
 **Live site:** https://histmap-1nn.pages.dev
 
 The **Countries** tab shows for each of 197 countries the current situation, how it got here (the turning points of its
-history, with a small map of the borders of that year), the armed groups, what is likely to come next, the long term (population, fertility, AI, economy, climate), and what each political party wants, with sources
+history, with a small map of the borders of that year), the armed groups, what is likely to come next, the long term (population, fertility, AI, economy, climate), and what each political party wants, with sources.
+**Compare** puts the countries on one world map and side by side, **Armed groups** follows the groups across borders, and
+**Forecasts** tests later what the pages called likely or possible
 ([`web/README.md`](web/README.md), "Countries tab").
 
 ## How it works
