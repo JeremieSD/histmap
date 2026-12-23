@@ -9,6 +9,7 @@ import { checkAgainstDossier, checkPage, checkProgramme } from './check.mjs';
 import { COUNTRY_LIST } from './countries.mjs';
 import { indexEntry } from './index-entry.mjs';
 import { plainRefs, withSources } from './refs.mjs';
+import { keptDossier } from './text.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const work = `${root}briefings-work/`;
@@ -49,7 +50,10 @@ for (const id of wanted) {
     if (!bad.length) bad = checkAgainstDossier(draft, [readFileSync(`${work}dossiers/${id}.md`, 'utf8'), readFileSync(`${work}dossiers-long/${id}.md`, 'utf8'), ...more.map((m) => `${m.title}\n${m.date}\n${m.text}`)].join('\n'));
     if (!bad.length && !onlyCheck) {
       writeFileSync(`${pages}${id}.json`, `${JSON.stringify({ id, name, ...withSources(draft, all) }, null, 1)}\n`);
-      for (const kind of ['dossiers', 'dossiers-long']) for (const end of ['.md', '.sources.json']) copyFileSync(`${work}${kind}/${id}${end}`, `${work}written/${kind}/${id}${end}`);
+      for (const [kind, sources] of [['dossiers', own], ['dossiers-long', long]]) {
+        writeFileSync(`${work}written/${kind}/${id}.md`, keptDossier(readFileSync(`${work}${kind}/${id}.md`, 'utf8'), sources));
+        copyFileSync(`${work}${kind}/${id}.sources.json`, `${work}written/${kind}/${id}.sources.json`);
+      }
       if (existsSync(`${work}verify/${id}.json`)) copyFileSync(`${work}verify/${id}.json`, `${work}written/verify/${id}.json`);
     }
   } catch (e) {

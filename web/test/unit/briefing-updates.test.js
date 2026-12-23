@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { compareForecasts, compareGroups, comparePages } from '../../scripts/briefings/compare.mjs';
 import { COUNTRY_LIST } from '../../scripts/briefings/countries.mjs';
 import { draftOf, moveProofs, plainRefs, withSources } from '../../scripts/briefings/refs.mjs';
-import { dossierNews, flat, quoteParts, sentenceDiff, sentences, sourceTexts } from '../../scripts/briefings/text.mjs';
+import { dossierNews, flat, keptDossier, quoteParts, sentenceDiff, sentences, sourceTexts } from '../../scripts/briefings/text.mjs';
 import { MAX_RUN, electionRows, leadersOf, newsOf, passedEvents, planRun, reasonsOf, rowOf, voteLine } from '../../scripts/briefings/watch.mjs';
 
 const country = (id) => COUNTRY_LIST.find((c) => c.id === id);
@@ -143,6 +143,18 @@ describe('a new draft from the live page', () => {
       + '## SOURCE 3: New [NEW SOURCE]\nAll of it.\n\n## SOURCES THAT ARE NOT THERE ANY MORE\n- Old');
     expect(dossierNews(before, before)).toBe('');
   });
+
+  it('keeps only hashes of a text that is not free, and still finds the new sentences', () => {
+    const dossier = '# X\n\n## SOURCE L1: War in X (2026-12-01)\nA truce holds.\n\n## SOURCE L2: X: overview\nThe economy grows. Prices rise.\n';
+    const sources = [{ url: 'https://en.wikipedia.org/w/index.php?oldid=1' }, { url: 'https://www.worldbank.org/en/country/x/overview' }];
+    const kept = keptDossier(dossier, sources);
+    expect(kept).toContain('A truce holds.');
+    expect(kept).not.toMatch(/economy|Prices/);
+    expect(keptDossier(kept, sources)).toBe(kept);
+    expect(dossierNews(kept, dossier)).toBe('');
+    expect(dossierNews(kept, dossier.replace('Prices rise', 'Prices fall'))).toBe('## SOURCE L2: X: overview\n+ Prices fall.');
+    expect(() => keptDossier(dossier, sources.slice(1))).toThrow('2 sources, its list 1');
+  });
 });
 
 describe('the report of changes', () => {
@@ -170,8 +182,8 @@ describe('the report of changes', () => {
     const group = { facts: [['Leader', 'A'], ['Money', 'Taxes']], summary: 'It fights.', parts: [{ title: 'Where it stands now', text: 'It holds a town. It grows.' }] };
     const next = { ...group, facts: [['Leader', 'B'], ['Money', 'Taxes']], parts: [{ title: 'Where it stands now', text: 'It lost the town. It grows.' }] };
     expect(compareGroups(group, next)).toEqual({ facts: ['Leader: A -> B'], texts: [{ part: 'Where it stands now', gone: ['It holds a town.'], added: ['It lost the town.'] }] });
-    const claim = { id: 'x-1', claim: 'X votes.', by: '2027-06', result: null };
+    const claim = { id: 'x-1', claim: 'X votes.', by: '2027-06', p: 60, result: null };
     const tested = { ...claim, result: { outcome: 'wrong', text: 'The vote was put off.' } };
-    expect(compareForecasts({ items: [claim] }, { items: [tested, { ...claim, id: 'x-2', claim: 'Y grows.' }] })).toEqual(['WRONG: X votes. (The vote was put off.)', 'New, by June 2027: Y grows.']);
+    expect(compareForecasts({ items: [claim] }, { items: [tested, { ...claim, id: 'x-2', claim: 'Y grows.' }] })).toEqual(['WRONG: X votes. (The vote was put off.)', 'New, 60% by June 2027: Y grows.']);
   });
 });

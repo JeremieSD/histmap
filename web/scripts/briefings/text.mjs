@@ -1,4 +1,5 @@
 // Sentences: to compare a text with its source or with its older version.
+import { createHash } from 'node:crypto';
 
 /** The same text for the same words: no accents, plain quotation marks and hyphens, one space, small letters. */
 export const flat = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '').replace(/[‘’`´]/g, "'").replace(/[“”«»]/g, '"')
@@ -34,6 +35,30 @@ const sourceParts = (dossier) => dossier.split(/^(?=## SOURCE )/m).slice(1).map(
   return { head, title: head.replace(/^## SOURCE L?\d+: /, '').replace(/ \((revision of )?\d{4}(-\d\d){0,2}\)$/, ''), text: rest.join('\n').trim() };
 });
 
+/** The sites whose texts can stand in a public repository (CC BY-SA, CC BY). */
+const FREE = /^https:\/\/(en\.wikipedia\.org|ourworldindata\.org|data\.worldbank\.org|ilostat\.ilo\.org|data-explorer\.oecd\.org)\//;
+const HASHED = '[Not a free text: only a hash of each sentence]';
+const hashOf = (sentence) => createHash('sha256').update(flat(sentence)).digest('hex').slice(0, 10);
+
+/** The dossier as briefings-work/written/ keeps it: a text that is not free becomes a list of hashes. That is enough to see which
+ *  sentences are new. `sources` = its list, in the order of the dossier. */
+export function keptDossier(dossier, sources) {
+  const [start, ...parts] = dossier.split(/^(?=## SOURCE )/m);
+  if (parts.length !== sources.length) throw new Error(`the dossier has ${parts.length} sources, its list ${sources.length}`);
+  return [start, ...parts.map((part, i) => {
+    if (FREE.test(sources[i].url) || part.includes(HASHED)) return part;
+    const [head, ...rest] = part.split('\n');
+    return `${head}\n${HASHED}\n${sentences(rest.join('\n')).map(hashOf).join(' ')}\n\n`;
+  })].join('');
+}
+
+/** sentenceDiff, also when the older text is a list of hashes: then nobody can say what is gone. */
+function newsOf(before, after) {
+  if (!before.includes(HASHED)) return sentenceDiff(before, after);
+  const known = new Set(before.split(/\s+/));
+  return { gone: [], added: sentences(after).filter((s) => !s.endsWith('[…]') && !known.has(hashOf(s))) };
+}
+
 /** title -> the whole text: one article can be two sources (its lead, and its sentences about AI). */
 const byTitle = (parts) => parts.reduce((map, { title, text }) => map.set(title, `${map.get(title) ?? ''}\n${text}`), new Map());
 
@@ -44,10 +69,10 @@ export function dossierNews(before, after) {
   const out = [];
   parts.forEach(({ head, title, text }, i) => {
     if (!old.has(title)) { out.push(`${head} [NEW SOURCE]\n${text}`); return; }
-    const { added } = sentenceDiff(old.get(title), text);
+    const { added } = newsOf(old.get(title), text);
     // The list of events shows only the latest: older ones leave it at the start, that is no news.
     const first = parts.findIndex((p) => p.title === title) === i;
-    const gone = first && !/^\d{4} in /.test(title) ? sentenceDiff(old.get(title), now.get(title)).gone : [];
+    const gone = first && !/^\d{4} in /.test(title) ? newsOf(old.get(title), now.get(title)).gone : [];
     if (added.length || gone.length) out.push([head, ...added.map((s) => `+ ${s}`), ...gone.map((s) => `- ${s}`)].join('\n'));
   });
   const lost = [...old.keys()].filter((t) => !now.has(t));
