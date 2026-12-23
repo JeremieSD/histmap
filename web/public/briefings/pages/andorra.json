@@ -24,21 +24,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The head of state is shared by two co-princes: the president of France and the Bishop of Urgell. Andorran voters do not choose either of them. Real power sits with the head of government, Xavier Espot, who has led the country since 2019. His party, Democrats for Andorra, and its partner Committed Citizens won an absolute majority in the election of April 2023. Concord, a new party, became the main opposition. Espot cannot stand again because the office has a limit of two terms.",
+   "text": "The head of state is shared by two co-princes: the president of France and the Bishop of Urgell. Andorran voters do not choose either of them. Real power sits with the head of government, Xavier Espot, who has led the country since 2019. His party, Democrats for Andorra, and its partner Committed Citizens won an absolute majority in the election of April 2023. Concord, a new party, became the main opposition. Espot cannot stand again because the office has a limit of two terms. In October 2026 he signed an association agreement with the European Union. It needs a referendum, which he expects only after the 2027 election, while opposition parties want it before.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism is the mainstay of the economy. Millions of visitors come each year for duty-free shopping and for the ski resorts in winter and the mountains in summer. Banking and insurance add a large share. Growth was 3.9% in 2025. On 1 December 2026 Andorra Airlines was declared insolvent. Andorra is not in the European Union but has a special trade relationship with it.",
+   "text": "Tourism is the mainstay of the economy. Millions of visitors come each year for duty-free shopping and for the ski resorts in winter and the mountains in summer. Banking and insurance add a large share. Growth was 3.9% in 2025 and 3.3% in the first quarter of 2026, says the statistics department. On 1 December 2026 Andorra Airlines was declared insolvent. Andorra is not in the European Union but has a special trade relationship with it. The association agreement signed on 19 October 2026 would open the single market to it.",
    "refs": [
     1,
     4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -48,17 +52,18 @@
    "text": "A parliamentary election takes place by 5 June 2027. Espot cannot run again, so the governing parties need a new candidate for head of government.",
    "refs": [
     3,
-    8
+    11
    ]
   },
   {
    "likelihood": "open",
-   "text": "The future link with the European Union is undecided. Concord criticises the association agreement and wants a new approach for micro-states, Andorra Forward is eurosceptic, and Action for Andorra is pro-European. The result of the 2027 election will shape the course.",
+   "text": "It is open if the association agreement with the European Union takes effect. The government signed it in October 2026, but the voters must still approve it, and the referendum may come only after the election of 2027. Concord criticises the agreement, and Andorra Forward is eurosceptic.",
    "refs": [
     3,
-    9,
-    10,
-    11
+    4,
+    5,
+    12,
+    13
    ]
   }
  ],
@@ -83,8 +88,8 @@
  "partiesNote": {
   "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest count of the General Council, where one independent member sits in the government group. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
   "refs": [
-   16,
-   17
+   18,
+   19
   ]
  },
  "parties": [
@@ -101,10 +106,10 @@
    ],
    "refs": [
     1,
-    5,
-    16,
-    17,
-    18
+    7,
+    18,
+    19,
+    20
    ]
   },
   {
@@ -113,10 +118,17 @@
    "role": "government",
    "position": "Social liberal, centrist",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "A referendum on the association agreement with the EU, with a free vote for its members",
+    "Connect the ski slopes of Pal and Arinsal",
+    "End the state control of rents step by step, with aid for tenants"
+   ],
    "refs": [
-    16,
-    19
+    18,
+    21,
+    22,
+    23,
+    24
    ]
   },
   {
@@ -132,10 +144,10 @@
     "A new approach to the European single market for micro-states, instead of the present association agreement"
    ],
    "refs": [
-    10,
-    16,
-    20,
-    21
+    13,
+    18,
+    25,
+    26
    ]
   },
   {
@@ -150,9 +162,9 @@
     "Create a register of rental contracts and support a tenants' union"
    ],
    "refs": [
-    16,
-    22,
-    23
+    18,
+    27,
+    28
    ]
   },
   {
@@ -167,9 +179,9 @@
     "Curb shell companies of foreign investors and put empty flats on the rental market for 10 years at a government-set price (2023 programme)"
    ],
    "refs": [
-    9,
-    16,
-    24
+    12,
+    18,
+    29
    ]
   },
   {
@@ -181,14 +193,14 @@
    "aims": [],
    "refs": [
     2,
-    11
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Andorra.",
   "refs": [
-   7
+   10
   ],
   "groups": []
  },
@@ -200,7 +212,7 @@
     "text": "Andorra grew from 5,000 people in 1900 to about 84,000 now (UN estimate for 2026; the national count for 2025 is 82,900). Most of the growth came from young workers who arrived for jobs in tourism, hotels and services, with recent waves from Colombia and Peru. The UN expects the number to peak at 86,200 in 2035, fall to 82,200 in 2050 and reach 47,200 in 2100. A woman has 1.1 children on average, and the UN expects only 1.2 by 2050, so growth depends on migration. The share of people aged 65 or more goes from 17% to 37% by 2050, and the working-age share from 71% to 54%. Fewer workers will have to pay for many more pensioners, unless migrants keep coming.",
     "refs": [
      1,
-     12
+     14
     ]
    },
    {
@@ -208,8 +220,8 @@
     "text": "The International Labour Organization (ILO) finds that office work is the most exposed to generative AI, and that in high-income countries about 34% of workers are in jobs it can change, mostly by changing tasks, not by removing the job. In Andorra the most exposed work is probably in banking and insurance, which make up about 19% of the economy. Tourism, the mainstay of the economy, relies on hands-on work in hotels, shops and ski resorts, where such tools matter less.",
     "refs": [
      1,
-     13,
-     14
+     15,
+     16
     ]
    },
    {
@@ -224,7 +236,7 @@
     "text": "Between 55% and two-thirds of the residents, depending on the count, do not hold Andorran nationality. By national group, Spaniards are the largest (34%), followed by Andorrans (32%), Portuguese (10%) and French (6%). Residents without Andorran nationality cannot vote in communal elections, cannot be head of government and cannot own more than a third of the capital of a private company. Because the population relies on new arrivals to keep its size, the share of residents without these rights will probably stay large. Catalan is the only official language. A language law of 2024 calls it a fundamental element of the national identity and requires the media to use it. Most residents also speak the language of their home country.",
     "refs": [
      1,
-     15
+     17
     ]
    }
   ]
@@ -246,6 +258,18 @@
    "date": "2026-11-30"
   },
   {
+   "title": "Andorra opens up to Europe: what does the association agreement consist of?",
+   "url": "https://en.ara.cat/international/andorra-signs-an-association-agreement-with-the-eu-to-access-the-single-market_1_5883912.html",
+   "date": "2026-10-19",
+   "publisher": "Ara in English"
+  },
+  {
+   "title": "Espot insinua que el referèndum sobre l'acord d'associació quedarà per a la legislatura vinent",
+   "url": "https://www.vilaweb.cat/noticies/espot-referendum-acord-ue/",
+   "date": "2026-10-21",
+   "publisher": "VilaWeb"
+  },
+  {
    "title": "2026 in Andorra",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390044281",
    "date": "2026-12-07"
@@ -259,6 +283,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "A093. Comptabilitat Nacional Trimestral, 1r trimestre del 2026",
+   "url": "https://www.altaveu.com/uploads/s1/25/23/43/5/a093-20260618-a.pdf",
+   "date": "2026-06-18",
+   "publisher": "Departament d'Estadística, Govern d'Andorra"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -278,11 +308,6 @@
   {
    "title": "Concord (political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389035262",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Action for Andorra",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
    "date": "2026-12-01"
   },
   {
@@ -329,6 +354,24 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Ciutadans Compromesos es planta davant Landry Riba: referèndum sobre la UE i llibertat de vot",
+   "url": "https://www.altaveu.com/actualitat/politica/ciutadans-compromesos-es-planta-davant-landry-riba-referendum-sobre-ue-llibertat-vot_82226_102.html",
+   "date": "2026-12",
+   "publisher": "Altaveu"
+  },
+  {
+   "title": "La Massana supedita el pacte amb DA a unir les pistes de Pal i Arinsal",
+   "url": "https://www.diariandorra.ad/nacional/261202/massana-supedita-pacte-amb-da-unir-les-pistes-pal-i-arinsal_210110.html",
+   "date": "2026-12-02",
+   "publisher": "Diari d'Andorra"
+  },
+  {
+   "title": "El debat sobre l'habitatge al Consell General d'Andorra: hi ha bons i dolents?",
+   "url": "https://www.diariandorra.ad/nacional/261127/habitatge-hi-bons-i-dolents_209740.html",
+   "date": "2026-11-27",
+   "publisher": "Diari d'Andorra"
+  },
+  {
    "title": "Programa electoral (annex) – Concòrdia, 2023 general election",
    "url": "https://concordia.ad/wp-content/uploads/2023/03/Programa-electoral-Annex-DL.pdf",
    "date": "2023-03-19",
@@ -356,6 +399,11 @@
    "url": "https://www.programaelectoralandorraendavant.info/",
    "date": "2023-03",
    "publisher": "Andorra Endavant"
+  },
+  {
+   "title": "Action for Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
+   "date": "2026-12-01"
   }
  ]
 }

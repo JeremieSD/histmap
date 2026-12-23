@@ -19,25 +19,28 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bulgaria went through seven snap elections since April 2021. The last government under Rosen Zhelyazkov resigned in December 2025 after anti-corruption protests. Rumen Radev quit as president in January 2026, founded Progressive Bulgaria and won the election of 19 April with 44% of the vote and 131 of 240 seats. He became prime minister on 8 May. Iliana Iotova took over the presidency and won a full term on 1 November, with 57.6% against Andrey Gurov. The first round had the lowest turnout in Bulgarian history. Observers link this to distrust in the government and political apathy.",
+   "text": "Bulgaria went through seven snap elections since April 2021. The last government under Rosen Zhelyazkov resigned in December 2025 after anti-corruption protests. Rumen Radev quit as president in January 2026, founded Progressive Bulgaria and won the election of 19 April with 44% of the vote and 131 of 240 seats. He became prime minister on 8 May. Iliana Iotova took over the presidency and won a full term on 1 November, with 57.6% against Andrey Gurov. The first round had the lowest turnout in Bulgarian history. Observers link this to distrust in the government and political apathy. In a Market Links poll of December, 36% approved of the government and 42% did not.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Bulgaria replaced the lev with the euro on 1 January 2026 and is now a member of the eurozone. The World Bank puts growth at 3.1% in 2025 and 2.9% in the first quarter of 2026. In 2025 consumer prices rose by 4.6% and unemployment was 3.5%. The new government plans left-leaning economic policy, with higher pensions and more state healthcare, and has proposed price controls, which Revival criticises.",
+   "text": "Bulgaria replaced the lev with the euro on 1 January 2026 and is now a member of the eurozone. The World Bank puts growth at 3.1% in 2025 and 2.9% in the first quarter of 2026. In 2025 consumer prices rose by 4.6% and unemployment was 3.5%. Inflation was 5.9% in November 2026, says the statistics institute. The 2027 budget, passed on 11 December, cuts the target deficit from 5.7% to 3.5% of GDP, but the EU says that Bulgaria has not done enough against its deficit. The new government plans left-leaning economic policy, with higher pensions and more state healthcare, and has proposed price controls, which Revival criticises.",
    "refs": [
     1,
-    5,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -47,7 +50,7 @@
     1,
     2,
     4,
-    6
+    7
    ]
   }
  ],
@@ -58,14 +61,14 @@
    "refs": [
     2,
     3,
-    13
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth slows a little: the OECD forecasts 2.7% in 2026, 2.3% in 2027 and 2.5% in 2028.",
    "refs": [
-    9
+    10
    ]
   },
   {
@@ -73,7 +76,7 @@
    "text": "It is open how far Bulgaria turns away from the EU line on Russia and Ukraine. The government ended weapons deliveries to Ukraine, but says it keeps EU and NATO membership and wants a more assertive stance on energy and climate.",
    "refs": [
     1,
-    6
+    7
    ]
   }
  ],
@@ -89,7 +92,7 @@
    "date": "2031-10",
    "text": "Next presidential election",
    "refs": [
-    14
+    17
    ]
   }
  ],
@@ -107,7 +110,7 @@
   "refs": [
    2,
    3,
-   22
+   25
   ]
  },
  "parties": [
@@ -124,8 +127,8 @@
    ],
    "refs": [
     2,
-    6,
-    13
+    7,
+    16
    ]
   },
   {
@@ -140,10 +143,10 @@
     "Support dual vocational training, with tax relief for employers who offer it (2024 programme)"
    ],
    "refs": [
-    13,
-    20,
+    16,
     23,
-    24
+    26,
+    27
    ]
   },
   {
@@ -157,8 +160,8 @@
     "Cut VAT from 20% to 18% and add a tax-free minimum for income tax"
    ],
    "refs": [
-    13,
-    22
+    16,
+    25
    ]
   },
   {
@@ -172,9 +175,9 @@
     "Fund a national programme for year-round tourism with 5 million euros, and give children, young families and disabled people preferential access to culture (2027 budget)"
    ],
    "refs": [
-    13,
-    25,
-    26
+    16,
+    28,
+    29
    ]
   },
   {
@@ -189,8 +192,8 @@
     "Quality education and healthcare for all"
    ],
    "refs": [
-    13,
-    27
+    16,
+    30
    ]
   },
   {
@@ -206,16 +209,16 @@
     "Work towards unification with North Macedonia"
    ],
    "refs": [
-    7,
-    13
+    8,
+    16
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Bulgaria, and the country is generally seen as safe within Europe. Corruption and organised crime are typically linked to political and economic elites, construction projects, business moguls, smuggling and the drug trade, and do not directly affect tourists or the general public.",
   "refs": [
-   11,
-   12
+   14,
+   15
   ],
   "groups": []
  },
@@ -226,35 +229,35 @@
     "title": "Population",
     "text": "Bulgaria had almost 9 million people in the 1980s. The UN puts it at 6.67 million for 2026, while national statistics counted 6.4 million in 2024; the UN figure is higher than the national count. The UN expects 5.4 million in 2050 and 3.5 million in 2100, with a fertility rate that stays near 1.7. The World Bank calls the decline one of the fastest in the world and says it puts pressure on health care and pensions. People aged 65 or more go from 22% to 29% by 2050, and the working-age share from 63% to 57%, so fewer workers will pay for more pensioners. Immigrants were only 2.8% of the population in 2020, so migration does not fill the gap.",
     "refs": [
-     10,
-     15,
-     16,
-     17
-    ]
-   },
-   {
-    "title": "AI and work",
-    "text": "Bulgarians use AI more than the world average: 30% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8%. The state approved a strategy, the Concept for the Development of AI until 2030, in December 2020. Later measures turn to the state's own staff: an index of how ready the administration is for AI, and training for civil servants and teachers. Spending on research is low, at 0.78% of GDP, and the World Bank wants firms to move up the value chain and the country to improve digital inclusion. As the workforce shrinks, AI is more likely to matter as a way to raise productivity than as a threat to jobs.",
-    "refs": [
-     10,
+     11,
      18,
      19,
      20
     ]
    },
    {
+    "title": "AI and work",
+    "text": "Bulgarians use AI more than the world average: 30% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8%. The state approved a strategy, the Concept for the Development of AI until 2030, in December 2020. Later measures turn to the state's own staff: an index of how ready the administration is for AI, and training for civil servants and teachers. Spending on research is low, at 0.78% of GDP, and the World Bank wants firms to move up the value chain and the country to improve digital inclusion. As the workforce shrinks, AI is more likely to matter as a way to raise productivity than as a threat to jobs.",
+    "refs": [
+     11,
+     21,
+     22,
+     23
+    ]
+   },
+   {
     "title": "Economy",
     "text": "Bulgaria is still among the poorest EU members: by 2025 its output per person was 68% of the EU average, income inequality is the highest in the EU, and the gap between regions grows. The World Bank says that with strong reforms the country could reach average EU income within 15 years. Meanwhile growth rests on rapid wage rises and spending, and the budget deficit is expected to reach 5.3% of GDP in 2026. The EU has begun an excessive deficit procedure, and the government plans to bring the deficit below 3% by 2028.",
     "refs": [
-     10
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Nuclear power from the Kozloduy plant, open since 1974, is the cornerstone of Bulgaria's electricity. In 2020 renewables gave 23.3% of the energy that the country produced, and imports met 37.9% of its energy needs, against 57.5% for the EU. The state owns the coal mines and a thermal plant, and sets household energy prices. In 2026 it widened electricity and fuel subsidies as energy prices rose, which adds to the deficit. The World Bank says that a phased move away from carbon could help incomes to converge with the EU.",
     "refs": [
-     10,
-     21
+     11,
+     24
     ]
    }
   ]
@@ -279,6 +282,12 @@
    "title": "2026 Bulgarian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387573609",
    "date": "2026-11-24"
+  },
+  {
+   "title": "Market Links poll: Radev's government has 42% disapproval, 36% approval",
+   "url": "https://sofiaglobe.com/2026/12/22/market-links-poll-radevs-government-has-42-disapproval-36-approval/",
+   "date": "2026-12-22",
+   "publisher": "The Sofia Globe"
   },
   {
    "title": "Economy of Bulgaria",
@@ -310,6 +319,18 @@
    "url": "https://www.worldbank.org/en/country/bulgaria/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Bulgarian MPs pass 2027 Budget package at second reading",
+   "url": "https://sofiaglobe.com/2026/12/12/bulgarian-mps-pass-2027-budget-package-at-second-reading/",
+   "date": "2026-12-12",
+   "publisher": "The Sofia Globe"
+  },
+  {
+   "title": "NSI: Annual inflation in Bulgaria reaches 5.9% in November",
+   "url": "https://bnrnews.bg/en/post/572884/nsi-annual-inflation-in-bulgaria-reaches-59percent-in-november",
+   "date": "2026-12-15",
+   "publisher": "Bulgarian National Radio"
   },
   {
    "title": "List of ongoing armed conflicts",

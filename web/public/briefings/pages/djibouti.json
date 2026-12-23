@@ -19,21 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Guelleh has led Djibouti since 1999. An age limit of 75 would have barred him from running again. In October and November 2025 all 65 members of the National Assembly voted to lift that limit. The head of the Djiboutian League for Human Rights said that this prepared a presidency for life. In the election of 10 April 2026 most opposition parties boycotted or supported him, and he won 97.81%. He was sworn in on 9 May and named a new cabinet on 17 May. The Economist Democracy Index rated the country authoritarian in 2024.",
+   "text": "Guelleh has led Djibouti since 1999. An age limit of 75 would have barred him from running again. In October and November 2025 all 65 members of the National Assembly voted to lift that limit. The head of the Djiboutian League for Human Rights said that this prepared a presidency for life. In the election of 10 April 2026 he won 97.81%, with a turnout of 80.4%. The two main opposition parties outside parliament, the MRD and the ARD, boycotted it, and the UDJ, the only opposition party in parliament, supported him. Observers of the regional body IGAD noted limited competition. He was sworn in on 9 May and named a new cabinet on 17 May. The Economist Democracy Index rated the country authoritarian in 2024.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy rests on services, above all the port of Djibouti, which handles most of the trade of neighbouring Ethiopia and serves as a refuelling and transshipment hub. Growth was 6.5% in 2025, and the World Bank projects 5.7% in 2026 because disruption in the Red Sea and near Hormuz raises freight and energy costs. Even so, unemployment is very high, at 26% in 2025, and job creation and poverty reduction remain the main challenges.",
+   "text": "The economy rests on services, above all the port of Djibouti, which serves as a refuelling and transshipment hub and handles nearly 97% of the external freight of neighbouring Ethiopia. Growth was 6.5% in 2025, and the World Bank projects 5.7% in 2026 because disruption in the Red Sea and near Hormuz raises freight and energy costs; the IMF expects 5.3%. State revenue was about 19% below plan by May, and the cabinet cut the 2026 budget. Parliament is examining a 2027 budget of 188 billion Djibouti francs. Even so, unemployment is very high, at 26% in 2025, and job creation and poverty reduction remain the main challenges.",
    "refs": [
     1,
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -50,26 +55,27 @@
    "text": "Guelleh stays in power. Parliament removed the age limit, and the next presidential election is due only in 2031.",
    "refs": [
     3,
-    10
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "The ruling coalition wins the parliamentary election due by March 2028 again. It holds 58 of 65 seats, and the main opposition parties boycotted the last vote.",
    "refs": [
-    10,
-    11,
-    12,
-    13
+    16,
+    17,
+    18,
+    19
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows from 6.5% in 2025 to 5.7% in 2026, according to the World Bank, as Red Sea disruption weighs on port trade, which drives the economy. Unemployment stays high.",
+   "text": "Growth slows from 6.5% in 2025 to 5.7% in 2026, according to the World Bank, or 5.3%, according to the IMF, as Red Sea disruption weighs on port trade, which drives the economy. Unemployment stays high.",
    "refs": [
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -78,14 +84,14 @@
    "date": "2028-03",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    11
+    17
    ]
   },
   {
    "date": "2031-05",
    "text": "Latest date for the next presidential election",
    "refs": [
-    10
+    16
    ]
   }
  ],
@@ -99,12 +105,13 @@
   "seats": 65
  },
  "partiesNote": {
-  "text": "The People's Rally for Progress has ruled since 1979. It sits in the Union for the Presidential Majority with the FRUD and other parties. The two largest opposition parties, the ARD and the MRD, boycotted the 2023 election and hold no seats. The MRD said that elections in the country are not free, not transparent and not democratic.",
+  "text": "The People's Rally for Progress has ruled since 1979. It sits in the Union for the Presidential Majority with the FRUD and other parties. The two largest opposition parties, the ARD and the MRD, boycotted the 2023 election and hold no seats. The MRD said that elections in the country are not free, not transparent and not democratic. The UDJ sits in opposition, but it supported President Guelleh in the 2026 election.",
   "refs": [
-   9,
-   12,
-   13,
-   18
+   5,
+   14,
+   18,
+   19,
+   24
   ]
  },
  "parties": [
@@ -122,9 +129,9 @@
    ],
    "refs": [
     3,
-    9,
-    12,
-    19
+    14,
+    18,
+    25
    ]
   },
   {
@@ -136,8 +143,8 @@
    "aims": [],
    "refs": [
     1,
-    12,
-    20
+    18,
+    26
    ]
   },
   {
@@ -148,17 +155,19 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    12,
-    21
+    5,
+    18,
+    27
    ]
   }
  ],
  "armed": {
-  "text": "There is no armed conflict on Djibouti's territory. Some Afar people in the Obock and Tadjourah regions want autonomy for the Afar within Djibouti. The movement is tied to the Front for the Restoration of Unity and Democracy, a party that today sits in the governing coalition.",
+  "text": "There is no war on Djibouti's territory, and the state is in firm control. Some Afar people in the Obock and Tadjourah regions want autonomy for the Afar within Djibouti. The Front for the Restoration of Unity and Democracy (FRUD) once fought for them and today sits in the governing coalition. An armed wing, FRUD-Armé, split from it and attacked state posts in October 2022 and December 2023.",
   "refs": [
-   7,
-   8,
-   9
+   12,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -170,24 +179,24 @@
     "text": "Djibouti's fertility rate fell from 6.5 children per woman in 1980 to 2.5 now, and the UN expects 2.0 in 2050. The UN expects the population to grow from 1.2 million to 1.5 million in 2050 and then to level off at about 1.8 million. The 2024 census counted 1.07 million, fewer than the UN figure, so the two counts differ. The median age rises from 25 to 31 by 2050, and the share of people aged 65 or more doubles from 5% to 10%, so a growing group of old people will rely on a small, young workforce. About 76% of people already live in towns, and the rest are herders. Because the country is a crossing point for Somalis, Yemenis and Ethiopians, migration changes the numbers as much as births do.",
     "refs": [
      1,
-     14
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Work in Djibouti centres on port operations, logistics and trade, services tied to ships and cargo. Office work is the kind that AI changes most, but here the first hold-up is power: in 2020 the national electrification rate was 42%, and only 1% in rural areas. The World Bank names the need for more productive jobs for young people and for women, so the country must create jobs before AI can change them.",
     "refs": [
-     6,
-     15,
-     16,
-     17
+     8,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was 6.5% in 2025, led by the port, and the World Bank projects 5.7% in 2026. The model depends on traffic in the Red Sea and on the corridor to Ethiopia, and disruption near the Bab el-Mandeb Strait and Hormuz already raises freight and energy costs. Public debt has fallen to below 65% of GDP. With only 1,000 square kilometres of arable land and 130 millimetres of rain a year, the country relies heavily on food imports. The government and the World Bank have launched a plan, the AgriConnect Compact, to grow farming and agribusiness.",
     "refs": [
-     6
+     8
     ]
    },
    {
@@ -195,15 +204,15 @@
     "text": "Djibouti is hot and very dry, with a desert or semi-desert climate and average rain of 130 millimetres a year, and the World Bank calls climate change a severe threat to its development. Power comes from oil-fired plants of about 120 MW and from hydropower imported from Ethiopia, which meets 65% of demand but does not always cover it. Plans rest on renewables: more than 300 MW of potential, a 50 MW solar farm in Grand Bara, and geothermal sites near Lake Assal, where Japan has started building.",
     "refs": [
      1,
-     6,
-     17
+     8,
+     23
     ]
    },
    {
     "title": "Power and security",
     "text": "The country lies at the southern entrance to the Red Sea, next to some of the busiest shipping lanes, among neighbours with conflicts and political tension. That brings refugees and risks to shipping, which the World Bank says Djibouti has managed so far. President Ismaïl Omar Guelleh, in power since 1999, won a sixth term in April 2026 after parliament lifted the age limit, so how power passes on in the long run is still open.",
     "refs": [
-     6
+     8
     ]
    }
   ]
@@ -225,6 +234,18 @@
    "date": "2026-11-30"
   },
   {
+   "title": "Guelleh wins sixth presidential term amid opposition boycott",
+   "url": "https://www.idea.int/democracytracker/report/djibouti/april-2026",
+   "date": "2026-04",
+   "publisher": "International IDEA"
+  },
+  {
+   "title": "Djibouti’s RPP nominates Ismail Omar Guelleh as its candidate for 2026 presidential election",
+   "url": "https://www.arabnews.pk/node/2621877/world",
+   "date": "2025-11-08",
+   "publisher": "Arab News"
+  },
+  {
    "title": "Economy of Djibouti",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388842551",
    "date": "2026-11-30"
@@ -241,6 +262,24 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Djibouti's Doraleh Port Handles Over 5 Million Tonnes of Cargo This Year",
+   "url": "https://www.dawan.africa/news/djiboutis-doraleh-port-handles-over-5-million-tonnes-of-cargo-this-year",
+   "date": "2026-12-22",
+   "publisher": "Dawan Africa"
+  },
+  {
+   "title": "Why Djibouti Plans a 2.2% Budget Cut",
+   "url": "https://www.riotimesonline.com/djibouti-supplementary-budget-revenue-gap-2026/",
+   "date": "2026-10-30",
+   "publisher": "The Rio Times"
+  },
+  {
+   "title": "Djibouti Parliament Begins Review of 2027 Budget Worth 188 Billion Francs",
+   "url": "https://www.dawan.africa/news/djibouti-parliament-begins-review-of-2027-budget-worth-188-billion-francs",
+   "date": "2026-12-22",
+   "publisher": "Dawan Africa"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -254,6 +293,12 @@
    "title": "People's Rally for Progress",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388972533",
    "date": "2026-12-01"
+  },
+  {
+   "title": "BTI 2026 Country Report: Djibouti",
+   "url": "https://bti-project.org/en/reports/country-report/DJI",
+   "date": "2026",
+   "publisher": "Bertelsmann Stiftung (BTI)"
   },
   {
    "title": "List of next general elections",

@@ -2,7 +2,7 @@
  "id": "comoros",
  "name": "Comoros",
  "asOf": "2026-12-22",
- "summary": "Comoros is led by President Azali Assoumani, whose party holds 31 of 33 seats. A fuel price rise in May 2026 caused deadly protests, and the president suspended the rise. Observers no longer consider elections free or fair.",
+ "summary": "Comoros is led by President Azali Assoumani, whose party holds 31 of 33 seats. A fuel price rise in May 2026 caused deadly protests and was suspended; a smaller rise followed in November. Observers no longer consider elections free or fair.",
  "system": "Federal presidential republic",
  "leaders": [
   {
@@ -19,30 +19,36 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Azali Assoumani won the presidential election of 14 January 2024. Officials first announced 63% of the vote with 16% turnout, and the Supreme Court later approved 57% with 56% turnout. Ten days before the campaign he had dismissed the magistrate who monitored the election. His Convention for the Renewal of the Comoros (CRC) won 31 of 33 seats in the parliamentary election of January 2025, which was re-run after the Supreme Court found procedural irregularities. Observers say the country has slid back from democracy, and elections are no longer considered free or fair. The party system is weak, and parties form around leaders.",
+   "text": "Azali Assoumani won the presidential election of 14 January 2024. Officials first announced 63% of the vote with 16% turnout, and the Supreme Court later approved 57% with 56% turnout. Ten days before the campaign he had dismissed the magistrate who monitored the election. His Convention for the Renewal of the Comoros (CRC) won 31 of 33 seats in the parliamentary election of January 2025, which was re-run after the Supreme Court found procedural irregularities. Observers say the country has slid back from democracy, and elections are no longer considered free or fair. The president's son, Nour El Fath Azali, coordinates the work of the government as its secretary-general. Only one deputy, the head of the opposition, did not vote for the revised 2026 budget.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Comoros is among the poorest countries. Most people farm or fish, and exports are vanilla, cloves and ylang-ylang. Money sent from the large diaspora is about 20% of GDP and has cut poverty. Growth in 2026 is estimated at 3.2%, down from 3.7% in 2025, because of higher energy and food prices; the World Bank projects 4% in 2027. On 9 May the government raised diesel prices by 46% and gasoline prices by 35% after global oil prices rose during the 2026 Iran war.",
+   "text": "Comoros is among the poorest countries. Most people farm or fish, and exports are vanilla, cloves and ylang-ylang. Money sent from the large diaspora is about 20% of GDP and has cut poverty. Growth was 3.7% in 2025. For 2026 the government cut its forecast from 4.6% to 3.1%, because energy and other imports cost more; the World Bank projects 4% in 2027. On 9 May the government raised diesel prices by 46% and petrol prices by 35%, after oil prices rose during the 2026 Iran war, but had to suspend this. In November it raised petrol by 10% and diesel by 11.54%, to cut losses at the state fuel company.",
    "refs": [
     5,
-    6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
    "title": "Society",
-   "text": "Nationwide protests and deadly unrest followed the fuel increase, and on 16 May Assoumani suspended it pending talks. On 19 March the bodies of 17 people, thought to be migrants from Madagascar and Mozambique, were found on a boat that washed ashore. In July six towns of the sultanate era became UNESCO World Heritage Sites.",
+   "text": "Nationwide protests and deadly unrest followed the fuel price rise of May, and on 16 May Assoumani suspended it. Before the smaller rise of November, the government held talks with the transport union and traders. On 19 March the bodies of 17 people, thought to be migrants from Madagascar and Mozambique, were found on a boat that washed ashore. In July six towns of the sultanate era became UNESCO World Heritage Sites.",
    "refs": [
-    6
+    8,
+    12
    ]
   }
  ],
@@ -52,22 +58,23 @@
    "text": "The next presidential election takes place in January 2029, and the next parliamentary election in about April 2030. The CRC dominates parliament until then.",
    "refs": [
     2,
-    11,
-    12
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth recovers from 3.2% in 2026 to 4% in 2027, helped by tourists who come for the Indian Ocean Island Games, and then slows to 3.5% in 2028, according to the World Bank.",
    "refs": [
-    9
+    11
    ]
   },
   {
    "likelihood": "open",
-   "text": "The fuel price rise is on hold, not cancelled. Whether it returns, and whether it brings new protests, depends on the talks and on world oil prices.",
+   "text": "In November 2026 the state raised fuel prices again, by less than in May: petrol by 10%, diesel by 11.54%. Whether this brings new protests, and whether more rises follow, is not clear.",
    "refs": [
-    6
+    8,
+    12
    ]
   }
  ],
@@ -76,14 +83,14 @@
    "date": "2029-01",
    "text": "Presidential election",
    "refs": [
-    11
+    15
    ]
   },
   {
    "date": "2030-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -100,7 +107,7 @@
   "text": "Parties form mainly around leaders. The one lasting ideological split is between supporters of a strong federal government and supporters of autonomous island governments. The Party for the Reform of Institutions holds one seat, and one member is independent.",
   "refs": [
    4,
-   12
+   16
   ]
  },
  "parties": [
@@ -116,9 +123,9 @@
    ],
    "refs": [
     3,
-    12,
-    19,
-    20
+    13,
+    16,
+    23
    ]
   },
   {
@@ -150,7 +157,7 @@
  "armed": {
   "text": "There is no armed conflict on the territory of Comoros.",
   "refs": [
-   10
+   14
   ],
   "groups": []
  },
@@ -161,35 +168,35 @@
     "title": "Population",
     "text": "A woman in Comoros has 3.7 children on average, down from 7 in 1980. The UN expects 2.8 in 2050. The population grows from about 0.9 million now to 1.3 million in 2050 and 1.9 million in 2100, and it is still young: the median age is 21 now and 25 in 2050. So more young people will look for work each year, and the islands will need more schools, on land where Anjouan already had 772 people per square kilometre in 2017. Between 200,000 and 350,000 Comorians live in France, so migration and the money sent home shape the islands as much as births do.",
     "refs": [
-     5,
-     13,
-     14
+     7,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "The African Union has launched a continental AI strategy. The World Bank expects that in poor countries AI helps more by supporting doctors, farmers and teachers than by replacing workers, and it warns that missing electricity, internet and skills widen the gap. Both limits apply here. Most people farm or fish, and the economy lives on money sent from abroad, so few jobs depend on the office work that AI changes most.",
     "refs": [
-     9,
-     15,
-     16,
-     17
+     11,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Growth has averaged 2.6% over four decades. The World Bank names the causes: distance from markets, a very small home market and weak state capacity. State-owned companies dominate key sectors, and trade taxes bring about 60% of the state's own revenue, so the budget suffers when trade is disrupted, as it was by the energy prices of 2026. The country is at high risk of debt distress, according to the IMF and the World Bank in January 2026. Poverty fell from 25.9% in 2020 to 18% in 2024, but mostly on the island of Ngazidja.",
     "refs": [
-     9
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Cyclones are rare, but Cyclone Kenneth in 2019 caused damage worth 14% of GDP and affected over 40% of the people. Poor infrastructure on the coasts and in towns makes each storm worse. The national adaptation plan lists farming, fishing, water, housing and health, and it plans to protect the slopes above the basins from erosion, because soil that washes down silts up the coral reefs. Erosion and storms are the main risks to food and homes.",
     "refs": [
-     5,
-     9,
-     18
+     7,
+     11,
+     22
     ]
    }
   ]
@@ -216,6 +223,18 @@
    "date": "2026-10-09"
   },
   {
+   "title": "Assemblée de l’Union des Comores : le projet de loi de finances rectificative 2026 adopté",
+   "url": "https://alwatwan.net/politique/assembl%C3%A9e-de-l%E2%80%99union-des-comores-i-le-projet-de-loi-de-finances-rectificative-2026-adopt%C3%A9.html",
+   "date": "2026",
+   "publisher": "Al-Watwan"
+  },
+  {
+   "title": "Comores: Le gouvernement contre-attaque face aux accusations visant l'entourage du président Azali Assoumani",
+   "url": "https://fr.allafrica.com/stories/202607270038.html",
+   "date": "2026-07-27",
+   "publisher": "allAfrica"
+  },
+  {
    "title": "Comoros",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392817321",
    "date": "2026-12-22"
@@ -240,6 +259,18 @@
    "url": "https://www.worldbank.org/en/country/comoros/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Comores : après les émeutes de mai, l’État hausse à nouveau les prix des carburants",
+   "url": "https://www.mayottehebdo.com/actualite/politique/comores-apres-les-emeutes-de-mai-letat-hausse-a-nouveau-les-prix-des-carburants/",
+   "date": "2026-11-20",
+   "publisher": "Mayotte Hebdo"
+  },
+  {
+   "title": "Comores-FMI/Programme FEC: un accord de principe ouvre la voie à un nouveau financement",
+   "url": "https://alwatwan.net/economie/comores-fmi/programme-fec-i-un-accord-de-principe-ouvre-la-voie-%C3%A0-un-nouveau-financement.html",
+   "date": "2026-11",
+   "publisher": "Al-Watwan"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -292,12 +323,6 @@
    "title": "Convention for the Renewal of the Comoros",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390131252",
    "date": "2026-12-07"
-  },
-  {
-   "title": "Comores-FMI/Programme FEC: un accord de principe ouvre la voie à un nouveau financement",
-   "url": "https://alwatwan.net/economie/comores-fmi/programme-fec-i-un-accord-de-principe-ouvre-la-voie-%C3%A0-un-nouveau-financement.html",
-   "date": "2026-11",
-   "publisher": "Al-Watwan"
   }
  ]
 }

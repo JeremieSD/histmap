@@ -28,19 +28,23 @@
   },
   {
    "title": "Society",
-   "text": "A government plan to end the licence fees for Czech Television and Czech Radio and pay for them from the state budget has set off large protests. Between 200,000 and 250,000 people demonstrated in Prague in March, and hundreds of thousands did so again on 15 November. Staff of the two broadcasters held one-day strikes on 22 June and 3 November. Students also took part.",
+   "text": "A government plan to end the licence fees for Czech Television and Czech Radio and pay for them from the state budget has set off large protests. Between 200,000 and 250,000 people demonstrated in Prague in March, and hundreds of thousands did so again on 15 November. Staff of the two broadcasters held one-day strikes on 22 June and 3 November. Students also took part. In December the coalition said that it was rewriting the bill and that the new version would come after Christmas.",
    "refs": [
-    1
+    1,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is built on exports, mainly cars, machinery and electronics, and Germany is the largest market. Unemployment is the lowest in the EU, at 2.8%, but employers lack workers. Growth reached 2.7% in 2025 and is forecast to slow to 1.7% in 2026. On 2 December the Chamber passed the 2027 budget, with a deficit of 386 billion koruna.",
+   "text": "The economy is built on exports, mainly cars, machinery and electronics, and Germany is the largest market. Unemployment is the lowest in the EU, at 2.8%, but employers lack workers. Growth reached 2.7% in 2025 and is forecast to slow to 1.7% in 2026. In the third quarter it was 1.7%, and inflation was 2.4% in November, says the statistics office. On 2 December the Chamber passed the 2027 budget by 104 votes to 88, with a deficit of 386 billion koruna, 76 billion more than in 2026.",
    "refs": [
     1,
-    4,
     5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -48,7 +52,7 @@
    "text": "Government figures differ on Ukraine. Speaker Tomio Okamura of the SPD opposed further weapons for Ukraine in his New Year speech and removed the EU flag from his office. Babiš, though, confirmed in 2026 that the ammunition initiative for Ukraine would continue. In March the country boycotted the opening of the Winter Paralympics because Russian athletes could compete under their flag.",
    "refs": [
     1,
-    7
+    11
    ]
   }
  ],
@@ -57,15 +61,15 @@
    "likelihood": "likely",
    "text": "A presidential election takes place by January 2028. Pavel can run again, and said in January 2026 that he would if he has enough public support and good health.",
    "refs": [
-    9,
-    10
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth slows in 2026 and then recovers a little: the OECD forecasts 1.7% in 2026, 2.1% in 2027 and 2.3% in 2028.",
    "refs": [
-    6
+    7
    ]
   },
   {
@@ -79,7 +83,7 @@
    "likelihood": "open",
    "text": "Who the government parties back for president is open. Babiš wants a joint candidate and does not plan to run himself, while Macinka said a candidate from civil society would be better.",
    "refs": [
-    10
+    14
    ]
   }
  ],
@@ -88,15 +92,15 @@
    "date": "2028-01",
    "text": "Latest date for the presidential election",
    "refs": [
-    9,
-    10
+    13,
+    14
    ]
   },
   {
    "date": "2029-10",
    "text": "Latest date for the next election to the Chamber of Deputies",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -125,7 +129,7 @@
    ],
    "refs": [
     2,
-    7
+    11
    ]
   },
   {
@@ -142,7 +146,7 @@
    ],
    "refs": [
     2,
-    19
+    23
    ]
   },
   {
@@ -158,7 +162,7 @@
    ],
    "refs": [
     2,
-    20
+    24
    ]
   },
   {
@@ -174,7 +178,7 @@
    ],
    "refs": [
     2,
-    21
+    25
    ]
   },
   {
@@ -191,7 +195,7 @@
    ],
    "refs": [
     2,
-    22
+    26
    ]
   },
   {
@@ -207,7 +211,7 @@
    ],
    "refs": [
     2,
-    23
+    27
    ]
   },
   {
@@ -223,8 +227,8 @@
    ],
    "refs": [
     2,
-    24,
-    25
+    28,
+    29
    ]
   },
   {
@@ -238,14 +242,14 @@
    ],
    "refs": [
     2,
-    26
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place on Czech territory.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -256,27 +260,27 @@
     "title": "Population",
     "text": "Czechia has about 10.5 million people, and the UN expects the number to fall from now on, to 9.83 million in 2050 and 8.23 million in 2100. The fertility rate has recovered from 1.15 in 2000 to 1.5 now, but this is still below the 2.1 that keeps a population stable. People aged 65 or more go from 21% to 30% by 2050, and the working-age share from 64% to 56%, so fewer workers will pay for pensions and care. In 2020 foreigners with legal residence were 5.1% of the population, led by Ukrainians and Slovaks, and Vietnamese form a long-standing community. With employers already short of workers, migration decides how many hands the export industry has.",
     "refs": [
-     12,
-     13
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 30% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. 27% of workers are in occupations that it can change, and 4.2% in jobs where most tasks could be automated (2024). In a country with 2.8% unemployment and a lack of workers, AI is more likely to fill gaps than to create a queue at the labour office. The state updated its AI strategy in 2024 with a view to 2030, and a programme called TWIST, running from 2025 to 2031, funds industrial AI research, quantum technology and semiconductors. Foxconn makes electronics in Czechia, and Onsemi makes semiconductors there. The Government Analytical Office built a system of AI agents to check the regulated professions and find rules that could be simpler.",
     "refs": [
-     4,
-     14,
-     15,
-     16,
-     17
+     5,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Nuclear power gave about 42% of electricity in 2025 and renewables 16.3%, with brown coal still used for electricity and district heating. In June 2025 the power company ČEZ signed a contract with Korea Hydro & Nuclear Power for two new reactors at Dukovany, and it plans a small modular reactor at Temelín with Rolls-Royce. Renewable energy comes mostly from bioenergy for heating. Since 2022 the country has replaced Russian crude oil by supplies through the TAL pipeline and Trieste, and it gets gas from Norway and LNG terminals.",
     "refs": [
-     4,
-     18
+     5,
+     22
     ]
    }
   ]
@@ -298,6 +302,12 @@
    "date": "2026-12-08"
   },
   {
+   "title": "Komplexní návrh vlády na změnu financování ČT a ČRo má být až po Vánocích",
+   "url": "https://www.mediaguru.cz/komplexni-navrh-vlady-na-zmenu-financovani-ct-a-cro-ma-byt-az-po-vanocich",
+   "date": "2026-12-10",
+   "publisher": "MediaGuru (ČTK)"
+  },
+  {
    "title": "Czech Republic",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390775835",
    "date": "2026-12-10"
@@ -311,6 +321,24 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Česká ekonomika ve třetím čtvrtletí vzrostla, daří se jí navzdory šoku",
+   "url": "https://www.ceskenoviny.cz/zpravy/ceska-ekonomika-ve-tretim-ctvrtleti-vzrostla-dari-se-ji-navzdory-soku/2909019",
+   "date": "2026-12-01",
+   "publisher": "ČTK (České noviny)"
+  },
+  {
+   "title": "Indexy spotřebitelských cen - inflace - listopad 2026",
+   "url": "https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026",
+   "date": "2026-12-10",
+   "publisher": "Český statistický úřad"
+  },
+  {
+   "title": "Vláda uhájila ve Sněmovně rozpočet, podle opozice je \"prožírací\"",
+   "url": "https://www.seznamzpravy.cz/clanek/322047",
+   "date": "2026-12-02",
+   "publisher": "Seznam Zprávy"
   },
   {
    "title": "ANO 2011",

@@ -24,22 +24,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The state is split under the Dayton Agreement of 1995 into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and power is shared among Bosniaks, Serbs and Croats. An international High Representative supervises peace and can dismiss officials. Christian Schmidt announced his resignation in May 2026, and Louis Crishock now holds the post as acting High Representative. General elections took place on 4 October 2026, with record-low turnout, about 43%. Denis Bećirović and Željka Cvijanović were re-elected to the three-member presidency, and Darijana Filipović replaced Željko Komšić as Croat member. The Party of Democratic Action and the SNSD again won the most seats in the House of Representatives. In Republika Srpska, Savo Minić of the SNSD is the new president, and the assembly elected Igor Dodik of the same party as prime minister on 16 December.",
+   "text": "The Dayton Agreement of 1995 splits the state into two entities, the Federation of Bosnia and Herzegovina and Republika Srpska, and Bosniaks, Serbs and Croats share power. An international High Representative supervises peace and can dismiss officials. Christian Schmidt announced his resignation in May 2026, and Louis Crishock holds the post until a successor is named. General elections on 4 October 2026 had a record-low turnout, about 43%. Denis Bećirović and Željka Cvijanović were re-elected to the three-member presidency, and Darijana Filipović replaced Željko Komšić. The Party of Democratic Action and the SNSD won the most seats in the House of Representatives. They still negotiate about the state government, and no majority is known. In Republika Srpska, Savo Minić of the SNSD is president, and his party colleague Igor Dodik became prime minister on 16 December.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is a developing one that depends on its trade with the European Union and its neighbours. Growth was 2.4% in 2025. Inflation was 4%, and unemployment 11%. A trade deficit is financed by money sent home by emigrants, and the country relies on foreign aid. Complex politics strains economic and fiscal policy. In April 2026 Bosnia and Croatia signed an agreement to build a gas pipeline that links Bosnia to the LNG terminal on the island of Krk.",
+   "text": "The economy is a developing one that depends on its trade with the European Union and its neighbours. In 2025 growth was 2.4%, inflation 4% and unemployment 11%. Inflation rose to 6.6% in October 2026, says the statistics agency, mainly because of transport and housing. A trade deficit is financed by money sent home by emigrants, and the country relies on foreign aid. Complex politics strains economic and fiscal policy. In April 2026 Bosnia and Croatia signed an agreement to build a gas pipeline that links Bosnia to the LNG terminal on the island of Krk.",
    "refs": [
     2,
-    6,
-    7
+    8,
+    9,
+    10
    ]
   },
   {
@@ -60,11 +63,12 @@
  ],
  "expected": [
   {
-   "likelihood": "likely",
-   "text": "A new High Representative takes office, because Christian Schmidt announced in May 2026 that he would resign. The post is now held by an acting officeholder.",
+   "likelihood": "open",
+   "text": "It is open who becomes the next High Representative. Christian Schmidt announced in May 2026 that he would resign, and Louis Crishock holds the post for now, because there is no agreement on a successor.",
    "refs": [
     1,
-    2
+    2,
+    7
    ]
   },
   {
@@ -72,7 +76,7 @@
    "text": "It is open which parties form the next state government. The Troika alliance said in January 2025 that it no longer supported the coalition with the SNSD and HDZ BiH, and the new House of Representatives has 16 parties and no clear majority bloc.",
    "refs": [
     3,
-    11
+    14
    ]
   },
   {
@@ -88,8 +92,8 @@
    "date": "2030-10-06",
    "text": "Next general election, including the presidency",
    "refs": [
-    11,
-    12
+    14,
+    15
    ]
   }
  ],
@@ -107,7 +111,7 @@
   "refs": [
    1,
    3,
-   12
+   15
   ]
  },
  "parties": [
@@ -124,7 +128,7 @@
    ],
    "refs": [
     4,
-    11
+    14
    ]
   },
   {
@@ -139,10 +143,10 @@
     "Pass the judicial laws needed to open EU accession talks"
    ],
    "refs": [
-    11,
-    19,
-    20,
-    21
+    14,
+    22,
+    23,
+    24
    ]
   },
   {
@@ -151,10 +155,14 @@
    "role": "government",
    "position": "Centre-right, Serbian nationalist",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Better infrastructure in all municipalities of Republika Srpska",
+    "Demographic renewal of Republika Srpska"
+   ],
    "refs": [
-    12,
-    22
+    15,
+    25,
+    26
    ]
   },
   {
@@ -169,8 +177,8 @@
     "Promote Bosniak identity and the Bosnian language"
    ],
    "refs": [
-    11,
-    23
+    14,
+    27
    ]
   },
   {
@@ -185,8 +193,8 @@
     "No privatisation of public goods"
    ],
    "refs": [
-    11,
-    24
+    14,
+    28
    ]
   },
   {
@@ -199,8 +207,8 @@
     "Oppose splitting political power along ethnic lines through the two entities"
    ],
    "refs": [
-    11,
-    25
+    14,
+    29
    ]
   },
   {
@@ -209,10 +217,15 @@
    "role": "opposition",
    "position": "Serb nationalist, conservative",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "A special fund for housing in underdeveloped municipalities",
+    "Incentives to keep teachers and health workers",
+    "Stronger institutions, with the fight against corruption as a priority"
+   ],
    "refs": [
-    11,
-    26
+    14,
+    30,
+    31
    ]
   },
   {
@@ -221,10 +234,15 @@
    "role": "opposition",
    "position": "Centre-right, liberal-conservative",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "Keep state property with the state until the parliament passes a law on it (2021)",
+    "A civic state, with no division into three ethnic entities",
+    "A time limit to form governments after an election"
+   ],
    "refs": [
-    11,
-    27
+    14,
+    32,
+    33
    ]
   },
   {
@@ -233,10 +251,15 @@
    "role": "opposition",
    "position": "Multi-ethnic, social-liberal",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "A civic state in place of ethnic divisions",
+    "Remove the HDZ BiH and the SNSD from the state institutions",
+    "No pardon for Milorad Dodik"
+   ],
    "refs": [
-    11,
-    28
+    14,
+    34,
+    35
    ]
   },
   {
@@ -245,10 +268,14 @@
    "role": "opposition",
    "position": "Conservative, Croat nationalist",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "A reform of the election law as a top priority",
+    "More political pluralism among Croats, against the dominance of HDZ BiH"
+   ],
    "refs": [
-    11,
-    29
+    14,
+    36,
+    37
    ]
   },
   {
@@ -257,10 +284,15 @@
    "role": "opposition",
    "position": "Centre to centre-right, Bosniak nationalist",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "A 'Project factory' that helps the smallest municipalities",
+    "A business zone in each municipality",
+    "An 'Investment radar' to bring in new investors"
+   ],
    "refs": [
-    11,
-    30
+    14,
+    38,
+    39
    ]
   },
   {
@@ -276,8 +308,8 @@
     "Membership of the EU and of NATO"
    ],
    "refs": [
-    11,
-    31
+    14,
+    40
    ]
   },
   {
@@ -286,10 +318,15 @@
    "role": "opposition",
    "position": "Anti-corruption, Republika Srpska",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Lustration, and an examination of how public officials got their property",
+    "Respect for the Dayton peace agreement and the rule of law",
+    "Remove the SNSD and the HDZ BiH from power"
+   ],
    "refs": [
-    11,
-    32
+    14,
+    41,
+    42
    ]
   }
  ],
@@ -297,9 +334,9 @@
   "text": "No armed conflict takes place in Bosnia and Herzegovina. The United Nations found low levels of terrorism there between the late 2010s and the early 2020s. The separatist movement in Republika Srpska, the entity of the Bosnian Serbs, is linked to its government and to parties such as the SNSD, with independence or union with Serbia as the proposed outcome. The SNSD itself supports \"special parallel relations\" with Serbia, and has threatened many times that Republika Srpska will secede.",
   "refs": [
    4,
-   8,
-   9,
-   10
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -311,33 +348,33 @@
     "text": "The war of the 1990s and emigration have already cut the population: the census of 2013 counted 3.53 million, about 20% fewer than in 1991. The UN counts 3.11 million for 2026 and expects 2.46 million in 2050 and 1.37 million in 2100. A woman has 1.5 children on average. The median age goes from 46 to 52, and people aged 65 or more from 23% to 34% by 2050, while the working-age share falls from 64% to 54%. Fewer workers will have to support a growing number of pensioners, in a country where the public sector is large. The World Bank says that the country cannot afford to keep losing its people, and that it must give them reasons to stay.",
     "refs": [
      1,
-     13,
-     14
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 22% of people aged 15 to 64 used a generative AI tool in early 2026, a little above the world 18.8%. A quarter of workers are in occupations that it can change, and 3.4% in jobs where most tasks could be automated (2025). The country has a cheap and well-skilled workforce, but unemployment is 11.2%, know-how is slowly getting out of date, e-government is weak, and the economy needs foreign firms to invest in industries where it can compete. Manufacturing is weak, while hotels and restaurants are growing, so the first effects of AI are likelier in offices than on factory floors. Where AI helps, the gain is in productivity, since the workforce is shrinking.",
     "refs": [
-     6,
-     14,
-     15,
-     16,
-     17
+     8,
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was stable at around 3% in recent years, and 2.3% to 2.4% in the first half of 2026. This is too low: at that rate, the World Bank says, it would take over 100 years to reach EU living standards. The model rests on consumption, money sent home by emigrants and a large public sector, and it has not produced much investment, exports or good jobs. About 40% of adults say they could not cover expenses for more than a month if they lost their main income. Political uncertainty slows reform, and the aim of EU membership depends on reforms that the state has to agree on.",
     "refs": [
-     14
+     17
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The country is vulnerable to climate change and has little capacity to adapt. It warmed between 1961 and 2016, and rain became more intense. The drought of 2012 and the floods of 2014 did severe economic harm, and flood control has not been updated or maintained since the war of the 1990s, although many towns lie next to rivers. Farming, which supports a mostly rural population, is affected, as are tourism and energy. Rivers are also an asset: more water raised electricity production and exports.",
     "refs": [
-     18
+     21
     ]
    }
   ]
@@ -369,6 +406,18 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Izetbegović i Dodik danas u Tešnju: Šta traže SNSD i HDZ BiH, gdje SDA kaže ne i zašto Vijeće ministara još nema mandatara",
+   "url": "https://n1info.ba/vijesti/izetbegovic-i-dodik-danas-u-tesnju-sta-traze-snsd-i-hdz-bih-gdje-sda-kaze-ne-i-zasto-vijece-ministara-jos-nema-mandatara",
+   "date": "2026-12-23",
+   "publisher": "N1 BiH"
+  },
+  {
+   "title": "Chrishock pozvao Republiku Srpsku da izabere sudije u Ustavni sud BiH",
+   "url": "https://www.slobodnaevropa.org/a/bih-pic-chrishock-rs-ustavni-sud/33911906.html",
+   "date": "2026-12-02",
+   "publisher": "Radio Slobodna Evropa"
+  },
+  {
    "title": "Economy of Bosnia and Herzegovina",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1385323910",
    "date": "2026-11-12"
@@ -377,6 +426,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Inflacija u Bosni i Hercegovini ubrzala na 6,6 odsto",
+   "url": "https://capital.ba/inflacija-u-bosni-i-hercegovini-ubrzala-na-66-odsto/",
+   "date": "2026-11-28",
+   "publisher": "Capital.ba"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -458,6 +513,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "DNS i NPS ozvaničili zajednički nastup na Opštim izborima",
+   "url": "https://srpskainfo.com/politika/foto-strateski-dogovor-u-banjaluci-dns-i-nps-ozvanicili-zajednicki-nastup-na-opstim-izborima/",
+   "date": "2026-05-29",
+   "publisher": "Srpskainfo"
+  },
+  {
    "title": "Party of Democratic Action",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392758184",
    "date": "2026-12-22"
@@ -478,9 +539,21 @@
    "date": "2026-12-18"
   },
   {
+   "title": "Božović poručio da interesi Srpske moraju uvijek biti iznad interesa pojedinca",
+   "url": "https://srpskainfo.com/politika/foto-sds-ce-insistirati-na-jacanju-institucija-bozovic-porucio-da-interesi-srpske-moraju-uvijek-biti-iznad-interesa-pojedinca/",
+   "date": "2026-09-14",
+   "publisher": "Srpskainfo"
+  },
+  {
    "title": "People and Justice",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392688370",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Kongresni dokumenti: Programska orijentacija",
+   "url": "https://nip-cms.cdn.prismic.io/nip-cms/ZqIsuB5LeNNTxfPz_Kongresni-Dokumenti-A4-FINAL.pdf",
+   "date": "2021-11",
+   "publisher": "Narod i Pravda (NiP)"
   },
   {
    "title": "Democratic Front (Bosnia and Herzegovina)",
@@ -488,14 +561,32 @@
    "date": "2026-12-21"
   },
   {
+   "title": "DF u Lukavcu, Gračanici i Gradačcu: Zaustaviti HDZ i SNSD, nema pomilovanja Dodika",
+   "url": "https://www.klix.ba/vijesti/bih/df-u-lukavcu-gracanici-i-gradaccu-zaustaviti-hdz-i-snsd-nema-pomilovanja-dodika/260919111",
+   "date": "2026-09-19",
+   "publisher": "Klix.ba"
+  },
+  {
    "title": "Croatian Five",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391472461",
    "date": "2026-12-14"
   },
   {
+   "title": "Five Croat parties to field own candidate for Bosnia Presidency",
+   "url": "https://n1info.ba/english/news/five-croat-parties-to-field-own-candidate-for-bosnia-presidency/",
+   "date": "2026",
+   "publisher": "N1 BiH"
+  },
+  {
    "title": "People's European Union of Bosnia and Herzegovina",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392687819",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Veliki predizborni skup NES-a u Bužimu: Mi smo tim koji na izbore izlazi s rezultatima i planovima",
+   "url": "https://www.klix.ba/vijesti/bih/veliki-predizborni-skup-nes-a-u-buzimu-mi-smo-tim-koji-na-izbore-izlazi-s-rezultatima-i-planovima/260919132",
+   "date": "2026-09-19",
+   "publisher": "Klix.ba"
   },
   {
    "title": "Our Party (Bosnia and Herzegovina)",
@@ -506,6 +597,12 @@
    "title": "For Justice and Order",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390939857",
    "date": "2026-12-11"
+  },
+  {
+   "title": "Vukanović: Pomest ćemo Dodika i Čovića gvozdenom metlom, nisu oni \"fiks\" kako tvrdi Izetbegović",
+   "url": "https://www.klix.ba/vijesti/bih/vukanovic-pomest-cemo-dodika-i-covica-gvozdenom-metlom-nisu-oni-fiks-kako-tvrdi-izetbegovic/260223116",
+   "date": "2026-02-23",
+   "publisher": "Klix.ba"
   }
  ]
 }

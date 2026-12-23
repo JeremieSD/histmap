@@ -2,7 +2,7 @@
  "id": "belgium",
  "name": "Belgium",
  "asOf": "2026-12-22",
- "summary": "Belgium has a caretaker government. Prime Minister Bart De Wever resigned on 12 December 2026 after his five-party coalition failed to agree a budget, and the country now waits for a new prime minister amid strikes against austerity.",
+ "summary": "Belgium has a caretaker government. Prime Minister Bart De Wever resigned on 12 December 2026 after his five-party coalition failed to agree a budget, and he now prepares early elections. Unions have held strikes against austerity.",
  "system": "Federal parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bart De Wever became prime minister in February 2025, the first member of a Flemish nationalist party to lead the government. His coalition has five parties: his own N-VA, the liberal MR, Les Engagés, Vooruit and CD&V. On 12 December 2026 he resigned because the five parties could not agree a budget. He stays as a caretaker until a new prime minister is chosen. Unions held a demonstration against the budget plans on 9 October and a strike against austerity on 23 November, which stopped transport across the country. In February, Brussels finally formed a regional government, after a record 20 months of talks.",
+   "text": "Bart De Wever became prime minister in February 2025, the first member of a Flemish nationalist party to lead the government. His coalition has five parties: his own N-VA, the liberal MR, Les Engagés, Vooruit and CD&V. On 12 December 2026 he resigned because the five parties could not agree how to cut 10 billion euros off the deficit. He stays as a caretaker, and has told parliament that he prepares early elections, which the MR opposes. Unions held a demonstration against the budget plans on 9 October and a strike against austerity on 23 November, which stopped transport across the country. In February, Brussels finally formed a regional government, after a record 20 months of talks.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth is weak: 0.9% in 2024 and again in 2025. Belgium depends heavily on world trade, since exports are more than two-thirds of national income. The budget is the central dispute: unions protested against the government's budget plans in October and November, and in December the five coalition parties failed to agree a budget. Inflation was 2.5% in 2025 and unemployment 5.9%.",
+   "text": "Growth is weak: 0.9% in 2024 and again in 2025. Belgium depends heavily on world trade, since exports are more than two-thirds of national income. The budget is the central dispute: unions protested against the government's budget plans in October and November, and in December the five coalition parties failed to agree a budget. The National Bank expects a deficit of 4.7% of GDP in 2026 and a higher one in 2027. Unemployment was 5.9% in 2025. Inflation rose from 2.5% in 2025 to 5.1% in November 2026, mainly because of energy, says the statistics office.",
    "refs": [
     1,
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -54,16 +58,17 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "De Wever's government stays in office as a caretaker until a new prime minister is chosen.",
+   "text": "Belgium holds an early federal election in 2027. Prime Minister De Wever said on 17 December that he had started the process, though the liberal MR is against it. His government stays in office as a caretaker.",
    "refs": [
-    1
+    1,
+    5
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays low: the OECD forecasts 0.8% in 2026, 1.0% in 2027 and 1.2% in 2028.",
    "refs": [
-    6
+    8
    ]
   },
   {
@@ -80,7 +85,7 @@
    "date": "2029-07-10",
    "text": "Latest date for the next federal election",
    "refs": [
-    9
+    13
    ]
   }
  ],
@@ -98,7 +103,7 @@
   "refs": [
    1,
    2,
-   20
+   24
   ]
  },
  "parties": [
@@ -133,7 +138,7 @@
    ],
    "refs": [
     2,
-    21
+    25
    ]
   },
   {
@@ -148,7 +153,7 @@
    ],
    "refs": [
     2,
-    22
+    26
    ]
   },
   {
@@ -164,7 +169,7 @@
    ],
    "refs": [
     2,
-    23
+    27
    ]
   },
   {
@@ -181,9 +186,9 @@
    ],
    "refs": [
     2,
-    24,
-    25,
-    26
+    28,
+    29,
+    30
    ]
   },
   {
@@ -200,7 +205,7 @@
    ],
    "refs": [
     2,
-    19
+    23
    ]
   },
   {
@@ -215,7 +220,7 @@
    ],
    "refs": [
     2,
-    27
+    31
    ]
   },
   {
@@ -232,7 +237,7 @@
    ],
    "refs": [
     2,
-    28
+    32
    ]
   },
   {
@@ -247,7 +252,7 @@
    ],
    "refs": [
     2,
-    20
+    24
    ]
   },
   {
@@ -262,7 +267,7 @@
    ],
    "refs": [
     2,
-    29
+    33
    ]
   },
   {
@@ -277,7 +282,7 @@
    ],
    "refs": [
     2,
-    30
+    34
    ]
   },
   {
@@ -292,7 +297,7 @@
    ],
    "refs": [
     2,
-    31
+    35
    ]
   }
  ],
@@ -300,8 +305,8 @@
   "text": "No armed conflict takes place on Belgian territory. The closest case is a single suspected antisemitic attack: on 9 March 2026 explosives damaged a synagogue in Liège. A previously unknown group that seems to side with Hezbollah claimed it, and a Belgian counter-terrorism official said it was directly related to calls from Iran. The Flemish separatist movement, for an independent Flanders or a confederal Belgium with gradual independence, works through two parties, the New Flemish Alliance and Vlaams Belang.",
   "refs": [
    1,
-   7,
-   8
+   11,
+   12
   ],
   "groups": []
  },
@@ -312,18 +317,18 @@
     "title": "Population",
     "text": "Belgium has between 11.8 and 11.9 million people (the UN says 11.77 million for 2026), and migration keeps the number steady: net migration was 4.6 per 1,000 people in 2021, while a woman has 1.4 children on average by the UN count (national estimates are higher, 1.7 in 2021). The UN expects a peak of 11.9 million in 2044 and a slow fall to 11.06 million in 2100. The ageing matters more than the total: people aged 65 or more go from 21% to 28% by 2050, and the working-age share from 63% to 58%, so fewer workers will have to pay for pensions and care. Flanders holds 58% of the population, so its trend largely sets the national one.",
     "refs": [
-     10,
-     11,
-     12
+     14,
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "Belgians use AI at twice the world rate: 39% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 38% of workers are in occupations that it can change, and 8.6% in jobs where most tasks could be automated (2024). The state plan of October 2022, the National Convergence Plan for AI, has nine goals, from innovation to health care and public services. Regions act on their own: Flanders wrote an AI skills framework for civil servants, and its farm research institute tests precision farming and robots for food production. The Brussels region funds AI and coding programmes for young people.",
     "refs": [
-     13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
@@ -331,16 +336,16 @@
     "text": "Belgium depends on world trade and has had weak growth in recent years. The budget split the government coalition in December 2026, and an older population will make questions of spending harder, because the working-age share falls while the number of pensioners rises.",
     "refs": [
      1,
-     10
+     14
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The average temperature has risen 1.9 °C since 1890. Heatwaves are more frequent, winters wetter and snowfall less. By 2100 the sea along the Belgian coast is projected to rise by 60 to 90 cm. The costs of extreme heat, drought and floods are estimated at 9.5 billion euros a year in 2050, against gains of about 3 billion from milder winters. Belgium has promised net zero by 2050 and a cut of 55% by 2030. It closed its last coal plant in 2020 but relies on ageing nuclear reactors and gas plants, and wind power supplies a growing part. A law orders the nuclear plants to close, yet the government has extended the life of five reactors.",
     "refs": [
-     16,
-     17,
-     18
+     20,
+     21,
+     22
     ]
    },
    {
@@ -350,8 +355,8 @@
      1,
      2,
      3,
-     8,
-     19
+     12,
+     23
     ]
    }
   ]
@@ -373,6 +378,18 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Belgian government collapses as king accepts PM De Wever's resignation",
+   "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+   "date": "2026-12-12",
+   "publisher": "Euronews"
+  },
+  {
+   "title": "Vooruit hecht weinig geloof aan doorstart regering",
+   "url": "https://www.vrt.be/vrtnws/nl/liveblog/vooruit-hecht-weinig-geloof-aan-doorstart-regering-nog-altijd-~1796023339820/",
+   "date": "2026-12",
+   "publisher": "VRT NWS"
+  },
+  {
    "title": "Economy of Belgium",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391299659",
    "date": "2026-12-13"
@@ -386,6 +403,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "\"Ça fait plusieurs années que je le dis, on a une politique budgétaire qui n'est pas soutenable\", alerte le gouverneur de la Banque nationale",
+   "url": "https://www.dhnet.be/actu/belgique/2026/12/18/ca-fait-plusieurs-annees-que-je-le-dis-on-a-une-politique-budgetaire-qui-nest-pas-soutenable-alerte-le-gouverneur-de-la-banque-nationale-NWA7IHXFKBEABERX7FIYUUHYCE/",
+   "date": "2026-12-18",
+   "publisher": "DHnet"
+  },
+  {
+   "title": "Consumer price index: Inflation goes from 5.26% to 5.09% in November",
+   "url": "https://statbel.fgov.be/en/themes/consumer-prices/consumer-price-index",
+   "date": "2026-11-27",
+   "publisher": "Statbel (Belgian statistical office)"
   },
   {
    "title": "List of ongoing armed conflicts",

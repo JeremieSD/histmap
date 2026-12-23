@@ -14,20 +14,22 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Nikos Christodoulides is an independent who has held office since 2023. In the parliamentary election of 24 May 2026 the Democratic Rally and the left-wing AKEL kept their seats, but the centrist parties that back the president lost ground: EDEK and DIPA lost all their seats. The far-right ELAM gained four seats and became joint third. Two new parties entered: ALMA, which stands on anti-corruption, and Direct Democracy, founded by a social media personality. In January the head of the president's office resigned amid allegations that he used his position to win favours for would-be investors in return for cash.",
+   "text": "President Nikos Christodoulides is an independent who has held office since 2023. In the parliamentary election of 24 May 2026 the Democratic Rally and the left-wing AKEL kept their seats, but the centrist parties that back the president lost ground: EDEK and DIPA lost all their seats. The far-right ELAM gained four seats and became joint third. Two new parties entered: ALMA, which stands on anti-corruption, and Direct Democracy, founded by a social media personality. In January the head of the president's office resigned amid allegations that he used his position to win favours for would-be investors in return for cash. On 16 December the House passed the 2027 budget by 35 votes to 18, with the votes of the Democratic Rally, DIKO, ELAM and ALMA.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "Services employ about 82% of workers, and tourism is the largest single sector, with 14% of output. Growth was 4.8% in 2025, while prices rose by only 0.1% and unemployment was 4.9%. Financial services and shipping also matter, and large offshore natural gas finds are a factor for the future.",
+   "text": "Services employ about 82% of workers, and tourism is the largest single sector, with 14% of output. Growth was 4.8% in 2025, while prices rose by only 0.1% and unemployment was 4.9%. Inflation then climbed to 4.8% in November 2026, says the statistical service, because of fuel, electricity and food. Financial services and shipping also matter, and large offshore natural gas finds are a factor for the future.",
    "refs": [
-    4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
@@ -39,11 +41,12 @@
   },
   {
    "title": "Foreign relations",
-   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. Parliament has 24 seats reserved for Turkish Cypriots, vacant since 1965. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
+   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. In December 2026 the president and the Turkish Cypriot leader, Tufan Erhurman, agreed at the UN to open two new crossing points, but not to start new talks on a settlement. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
    "refs": [
     1,
-    4,
-    7
+    5,
+    9,
+    10
    ]
   }
  ],
@@ -52,8 +55,8 @@
    "likelihood": "likely",
    "text": "A presidential election takes place in 2028, probably in February. Christodoulides is allowed to run for a second term.",
    "refs": [
-    11,
-    12
+    14,
+    15
    ]
   },
   {
@@ -61,7 +64,7 @@
    "text": "It is open who wins in 2028. The president's centrist backers lost all their seats in 2026, and new parties and the far right gained votes.",
    "refs": [
     2,
-    12
+    15
    ]
   },
   {
@@ -69,8 +72,8 @@
    "text": "The division of the island remains unsettled. The Cyprus dispute is still ongoing, the Turkish army still holds the north, and AKEL supports a federal solution.",
    "refs": [
     1,
-    4,
-    13
+    5,
+    16
    ]
   }
  ],
@@ -79,16 +82,16 @@
    "date": "2028-02",
    "text": "Presidential election",
    "refs": [
-    11,
-    12
+    14,
+    15
    ]
   },
   {
    "date": "2031-05",
    "text": "Next parliamentary election",
    "refs": [
-    7,
-    11
+    9,
+    14
    ]
   }
  ],
@@ -102,12 +105,13 @@
   "seats": 56
  },
  "partiesNote": {
-  "text": "The House has 56 working seats. The 24 seats set aside for Turkish Cypriots have been vacant since 1965. The president is an independent. DIKO is the only party in the government group; EDEK and DIPA, which also backed the president, lost all their seats in 2026. Direct Democracy won 4 seats in May, and the latest seat count of the House shows 3.",
+  "text": "The House has 56 working seats. The 24 seats set aside for Turkish Cypriots have been vacant since 1965. The president is an independent. DIKO is the only party in the government group; EDEK and DIPA, which also backed the president, lost all their seats in 2026. Direct Democracy won 4 seats in May and has 3 since Dimitris Baros became an independent in December.",
   "refs": [
    2,
    3,
-   7,
-   11
+   9,
+   14,
+   24
   ]
  },
  "parties": [
@@ -122,9 +126,9 @@
     "Press in parliament on the government's pension reform"
    ],
    "refs": [
-    7,
-    21,
-    22
+    9,
+    25,
+    26
    ]
   },
   {
@@ -140,10 +144,10 @@
    ],
    "refs": [
     2,
-    7,
-    22,
-    23,
-    24
+    9,
+    26,
+    27,
+    28
    ]
   },
   {
@@ -157,8 +161,8 @@
     "Strong welfare benefits and nationalisation"
    ],
    "refs": [
-    7,
-    13
+    9,
+    16
    ]
   },
   {
@@ -172,8 +176,8 @@
     "Ask the EU to back Cyprus against Turkey as it backs Ukraine against Russia"
    ],
    "refs": [
-    7,
-    25
+    9,
+    29
    ]
   },
   {
@@ -188,7 +192,7 @@
    ],
    "refs": [
     2,
-    26
+    30
    ]
   },
   {
@@ -197,10 +201,17 @@
    "role": "opposition",
    "position": "Direct democracy",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Open the electricity market fully, so that citizens and firms can produce, store and trade energy",
+    "Financial support for every child born, and a minimum decent income",
+    "Pensions in line with the minimum wage, and 10,000 more homes",
+    "A UN truth commission on the events of 1963 and 1974"
+   ],
    "refs": [
     2,
-    27
+    31,
+    32,
+    33
    ]
   }
  ],
@@ -208,10 +219,10 @@
   "text": "No armed conflict takes place in Cyprus. The Uppsala Conflict Data Program counted no deaths in armed conflicts on the island in 2025 and one (provisional) in the first three quarters of 2026. The island has been divided since 1974, when the Turkish army occupied the northern third. On 1 March 2026 Iran fired two ballistic missiles towards the island after Israeli and US strikes on Iran, and both were intercepted. By 10 March a drone strike had hit the British base at Akrotiri.",
   "refs": [
    1,
-   4,
-   8,
-   9,
-   10
+   5,
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -222,8 +233,8 @@
     "title": "Population",
     "text": "Cyprus grew from about 0.5 million people in 1950 to 1.38 million now, and migration drives it: net migration was 9.4 per 1,000 people, and in 2020 39% of children were born to mothers of foreign origin. A woman has 1.4 children on average. The UN expects a peak of 1.51 million around 2052 and a fall to 1.28 million in 2100. The ageing is faster than the total: people aged 65 or more go from 15% to 26% by 2050 in the UN numbers (the national figure was already 17.7% in 2023), and the working-age share from 69% to 61%. This will weigh on the labour supply, pensions and health care.",
     "refs": [
-     10,
-     14
+     13,
+     17
     ]
    },
    {
@@ -231,20 +242,20 @@
     "text": "About 38% of workers are in occupations that generative AI can change, and 10% in jobs where most tasks could be automated (2024). This is above the 34% in high-income countries. Services employ about 82% of workers and include tourism, finance and shipping. The state updated its national AI strategy in 2020 and runs a Digital Assistant on the government portal, the first generative AI tool in its public service. The Human Resource Development Authority offers AI courses to workers. A planned cable project, Quantum Cable, is meant to make Cyprus a telecom hub and to support data centres.",
     "refs": [
      1,
-     4,
-     15,
-     16,
-     17,
-     18
+     5,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Cyprus is among the places most vulnerable to climate change, in a dry subtropical climate. Projections give a rise of 3.6 to 5 °C by the end of the century, more than two extra weeks of very hot days a year and nine more days without rain. Warming has helped the spread of mosquitoes that carry dengue and malaria, and air quality is worse. Most power comes from three oil-burning stations, and the island is the last EU country with no electricity link to others. The EuroAsia Interconnector, a 2,000 MW undersea cable to Greece and Israel, is meant to end this. Solar heating per person was the highest in Europe in 2010.",
     "refs": [
-     4,
-     19,
-     20
+     5,
+     22,
+     23
     ]
    },
    {
@@ -252,8 +263,8 @@
     "text": "The island has been divided since 1974, with Greek Cypriots in the south and Turkish Cypriots in the north, where the Turkish army stays. The UN recognises the Republic of Cyprus as sovereign over the whole island, and only Turkey recognises the northern republic. AKEL, the left-wing party, backs a federal solution. The missile and drone attacks of March 2026 show that the island is also exposed to wars in the wider Middle East. Several European states sent warships and aircraft to protect it.",
     "refs": [
      1,
-     10,
-     13
+     13,
+     16
     ]
    }
   ]
@@ -275,6 +286,12 @@
    "date": "2026-11-27"
   },
   {
+   "title": "Parliament Passes Cyprus' €14.4bn Budget for 2027",
+   "url": "https://en.politis.com.cy/news/economy/1085053/parliament-passes-cyprus-eur144bn-budget-for-2027",
+   "date": "2026-12-16",
+   "publisher": "Politis"
+  },
+  {
    "title": "Cyprus",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392563872",
    "date": "2026-12-20"
@@ -290,9 +307,21 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Electricity and food prices push Cyprus inflation to 4.8 per cent",
+   "url": "https://cyprus-mail.com/2026/12/03/electricity-and-food-prices-push-cyprus-inflation-to-4-8-per-cent",
+   "date": "2026-12-03",
+   "publisher": "Cyprus Mail"
+  },
+  {
    "title": "House of Representatives (Cyprus)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391994592",
    "date": "2026-12-17"
+  },
+  {
+   "title": "NY Trilateral: Two New Crossings, No Deal on Talks",
+   "url": "https://en.politis.com.cy/in-depth/cyprus-issue/1082279/ny-trilateral-two-new-crossings-no-deal-on-talks",
+   "date": "2026-12-11",
+   "publisher": "Politis"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -361,6 +390,12 @@
    "date": "2026-12-19"
   },
   {
+   "title": "What the Law Says About Baros' Seat as He Goes Independent",
+   "url": "https://en.politis.com.cy/news/politics/1085426/what-the-law-says-about-baros-seat-as-he-goes-independent",
+   "date": "2026-12-17",
+   "publisher": "Politis"
+  },
+  {
    "title": "Democratic Party (Cyprus)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391930055",
    "date": "2026-12-16"
@@ -396,6 +431,18 @@
    "title": "Direct Democracy Cyprus",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391688032",
    "date": "2026-12-15"
+  },
+  {
+   "title": "Laouris uses tahinopitta to illustrate state's financial obligations",
+   "url": "https://cyprus-mail.com/2026/12/16/laouris-uses-tahinopitta-to-illustrate-states-financial-obligations",
+   "date": "2026-12-16",
+   "publisher": "Cyprus Mail"
+  },
+  {
+   "title": "'A House Like a Circus?': Direct Democracy Answers Its Critics in Budget Debate",
+   "url": "https://en.politis.com.cy/news/1083905/a-house-like-a-circus-direct-democracy-answers-its-critics-in-budget-debate",
+   "date": "2026-12-14",
+   "publisher": "Politis"
   }
  ]
 }

@@ -19,30 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Croatian Democratic Union (HDZ) has led the country since 2016. Andrej Plenković began his third term as prime minister after the election of April 2024, when his party won the most seats but not a majority. In the parliament it has 58 seats and depends on the votes of smaller groups. President Zoran Milanović, who comes from the Social Democratic Party, won a second term in January 2025 with a record 75% of the vote. The opposition is regrouping. On 20 December 2026 the Social Democrats and the green We Can! signed a coalition agreement. Four right-wing parties agreed in 2025 to run together as the 'Vukovar coalition'.",
+   "text": "The Croatian Democratic Union (HDZ) has led the country since 2016. Andrej Plenković began his third term as prime minister after the election of April 2024, when his party won the most seats but not a majority. In December 2026 his partner, the Homeland Movement, left the government after a dispute over a memorial to a murdered family. On 22 December he presented a new majority of 77 members, with three who left that party and three independents. President Zoran Milanović, who comes from the Social Democratic Party, won a second term in January 2025 with a record 75% of the vote. On 20 December 2026 the Social Democrats and the green We Can! signed a coalition agreement. Four right-wing parties agreed in 2025 to run together as the 'Vukovar coalition'.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth was 3.5% in 2025 and the OECD expects it to slow to 2.2% in 2026. Inflation was 3.7% and unemployment 5%. Tourism is a main source of income and often makes up 10% to 15% of output. Croatia is investing in liquefied natural gas. In April 2026 it signed an agreement with Bosnia and Herzegovina for a gas pipeline from the LNG terminal on Krk.",
+   "text": "Growth was 3.5% in 2025 and the OECD expects it to slow to 2.2% in 2026. In the third quarter of 2026 it was 2.9%, says the statistics office. Inflation was 3.7% in 2025 and 4.9% in October 2026. Unemployment was 5% in 2025. Tourism is a main source of income and often makes up 10% to 15% of output. Croatia is investing in liquefied natural gas. In April 2026 it signed an agreement with Bosnia and Herzegovina for a gas pipeline from the LNG terminal on Krk.",
    "refs": [
     1,
-    6,
     7,
-    8
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Society",
    "text": "On 5 September 2026 tens of thousands of people marched in Zagreb to protest against the illegal dumping of toxic waste in the Lika region. In August a wildfire near Split and Omiš killed one person, injured 43 and displaced about 2,500. On 21 November there were demonstrations in Zagreb, Rijeka and Zadar over the killing of Kristian Josip Periš in a psychiatric clinic in Zagreb.",
    "refs": [
-    6
+    7
    ]
   },
   {
@@ -50,7 +53,7 @@
    "text": "Croatia hosted several European meetings in 2026: the Three Seas summit in Dubrovnik in April and a summit of the MED9 group of Mediterranean EU states in Split in October, with the presidents of the European Commission and the European Council. Its trade is mainly with other EU states, led by Germany, Italy and Slovenia.",
    "refs": [
     1,
-    6
+    7
    ]
   }
  ],
@@ -67,8 +70,8 @@
    "likelihood": "likely",
    "text": "Growth slows after 3.5% in 2025: the OECD forecasts 2.2% in 2026, 2.3% in 2027 and 2.4% in 2028, and the World Bank sees about 2.1% in 2027 and 2028.",
    "refs": [
-    8,
-    10
+    9,
+    13
    ]
   },
   {
@@ -88,14 +91,14 @@
    "refs": [
     2,
     4,
-    11
+    14
    ]
   },
   {
    "date": "2030-01",
    "text": "Next presidential election",
    "refs": [
-    11
+    14
    ]
   }
  ],
@@ -109,11 +112,12 @@
   "seats": 151
  },
  "partiesNote": {
-  "text": "Counts differ on the Homeland Movement: some show it governing with the HDZ, while the latest seat count of the parliament puts its 8 seats in the opposition. The HDZ relies on the support of several small groups and independents.",
+  "text": "The Homeland Movement left the government in December 2026. Three of its members stayed with the HDZ, so the party has fewer than the 8 seats of the latest seat count. The HDZ also relies on the support of several small groups and independents.",
   "refs": [
    2,
    3,
-   11
+   6,
+   14
   ]
  },
  "parties": [
@@ -130,8 +134,8 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    23,
+    24
    ]
   },
   {
@@ -140,10 +144,17 @@
    "role": "support",
    "position": "Classical liberal",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "A social pension for all citizens over 67 (2024)",
+    "Cut the health contribution from 16.5% to 15%, and refund tax for private health services",
+    "Invest 100 million euros a year in geothermal energy, and allow nuclear energy",
+    "A stable tax system that protects small firms"
+   ],
    "refs": [
     2,
-    22
+    25,
+    26,
+    27
    ]
   },
   {
@@ -161,8 +172,8 @@
    "refs": [
     2,
     4,
-    23,
-    24
+    28,
+    29
    ]
   },
   {
@@ -179,7 +190,7 @@
    ],
    "refs": [
     2,
-    25
+    30
    ]
   },
   {
@@ -196,7 +207,7 @@
    ],
    "refs": [
     2,
-    26
+    31
    ]
   },
   {
@@ -205,10 +216,17 @@
    "role": "opposition",
    "position": "National conservative, right-wing populist",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "A universal child allowance for all families",
+    "A new election law with constituencies by the number of voters, and postal and electronic voting",
+    "The lowest possible tax on labour, and help to buy a first home",
+    "Referendums on a constitutional right to drinking water and on the protection of cash"
+   ],
    "refs": [
     2,
-    27
+    32,
+    33,
+    34
    ]
   },
   {
@@ -224,7 +242,7 @@
    ],
    "refs": [
     2,
-    28
+    35
    ]
   },
   {
@@ -240,26 +258,31 @@
    ],
    "refs": [
     2,
-    29
+    36
    ]
   },
   {
    "name": "Independent Democratic Serb Party",
    "short": "SDSS",
    "role": "opposition",
-   "position": null,
+   "position": "Serb minority party, liberal and social-democratic",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Develop the poorest areas, where many Serbs live, and end discrimination in infrastructure",
+    "Make the Serb community and its institutions stronger and more visible",
+    "Protect the constitutional rights of national minorities"
+   ],
    "refs": [
     2,
-    3
+    3,
+    37
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place on Croatian territory.",
   "refs": [
-   9
+   12
   ],
   "groups": []
  },
@@ -270,35 +293,35 @@
     "title": "Population",
     "text": "Croatia reached 4.7 million people in 1991. Deaths have outnumbered births since then, and emigration added to the fall, so the population went below 4 million in 2018. Emigration peaked in 2022, and the number has risen again since 2023, because immigration is larger than the natural decline. The UN expects 3.82 million for 2026, 3.23 million in 2050 and 2.14 million in 2100, with 1.5 children per woman. People aged 65 or more go from 24% to 31% by 2050, and the working-age share from 62% to 57%, so fewer workers will support more pensioners. The country will probably need foreign workers to keep its labour force.",
     "refs": [
-     10,
-     12,
-     13
+     13,
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "AI use by people is above the world level: 26% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. But only 9% of companies apply AI, so firms use it much less than people do. About 31% of workers are in occupations that it can change (2024). The International Labour Organization (ILO) says office work is the most exposed. The state is preparing a national plan for AI. A curriculum on AI for primary and secondary schools was due to start in the 2024/25 school year, and a national centre supports research and training in chips. The World Bank says Croatia aims to raise the uptake of AI in the private sector.",
     "refs": [
-     10,
-     14,
-     15,
-     16,
-     17
+     13,
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "Growth rests on domestic demand, tourism and EU funds, and the World Bank says this model has limits in a country of Croatia's size. Growth is expected to slow to about 2.1 to 2.2% a year from 2026 to 2028, and EU funds are expected to decline. The government has adopted an industrial strategy and raised spending on research to move toward growth that comes from productivity. Labour shortages and competitiveness could weigh on the outlook. Tourism makes the economy exposed: the pandemic of 2020 caused the deepest recession in Croatia's history.",
     "refs": [
-     10
+     13
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Croatia aims to cut emissions by 45% by 2030 and to phase out coal by 2033, under a 2030 energy and climate plan. Most of its electricity comes from hydropower and thermal plants, and the country has the most water per person in the EU. It imports 54% of its energy, including most of its gas and oil. To reduce the dependence, it has built up LNG capacity, geothermal networks and solar and wind power, and it runs the Krško nuclear plant together with Slovenia. Hydropower makes the system depend on rain and rivers.",
     "refs": [
-     18,
-     19
+     21,
+     22
     ]
    }
   ]
@@ -330,6 +353,12 @@
    "date": "2026-11-13"
   },
   {
+   "title": "Plenković ima novu većinu koju čini 77 zastupnika",
+   "url": "https://vijesti.hrt.hr/hrvatska/plenkovic-ima-novu-vecinu-koju-cini-77-zastupnika-13074373",
+   "date": "2026-12-22",
+   "publisher": "HRT (Croatian Radiotelevision)"
+  },
+  {
    "title": "2026 in Croatia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392051289",
    "date": "2026-12-17"
@@ -343,6 +372,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Rast hrvatskog gospodarstva ubrzao na 2,9 posto",
+   "url": "https://informator.hr/vijesti/rast-hrvatskog-gospodarstva-ubrzao-na-2-9-posto",
+   "date": "2026-11",
+   "publisher": "Informator"
+  },
+  {
+   "title": "Inflacija u listopadu 4,9 posto",
+   "url": "https://informator.hr/vijesti/inflacija-u-listopadu-4-9-posto",
+   "date": "2026-11",
+   "publisher": "Informator"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -417,6 +458,18 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Predstavljanje programskih politika HSLS-a 2024.-2028.",
+   "url": "https://hsls.hr/web/predstavljanje-programskih-politika-hsls-a-2024-2028-2/",
+   "date": "2024-04-06",
+   "publisher": "HSLS"
+  },
+  {
+   "title": "HSLS protiv sidrenih cijena: Neće zaustaviti poskupljenja, samo će povećati troškove poduzetnika",
+   "url": "https://hsls.hr/web/hsls-protiv-sidrenih-cijena-nece-zaustaviti-poskupljenja-samo-ce-povecati-troskove-poduzetnika/",
+   "date": "2026-09-22",
+   "publisher": "HSLS"
+  },
+  {
    "title": "Social Democratic Party of Croatia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388968620",
    "date": "2026-12-01"
@@ -443,6 +496,18 @@
    "date": "2026-12-02"
   },
   {
+   "title": "Deklaracija Most 2026",
+   "url": "https://most-hrvatska.hr/wp-content/uploads/2026/03/Deklaracija-Most_2026.pdf",
+   "date": "2026-03",
+   "publisher": "Most"
+  },
+  {
+   "title": "Grmoja prozvao Plenkovića zbog preslagivanja većine: 'Odakle dolaze ti žetoni?'",
+   "url": "https://tportal.hr/vijesti/clanak/grmoja-prozvao-plenkovica-zbog-preslagivanja-vecine-odakle-dolaze-ti-zetoni-20261221",
+   "date": "2026-12-21",
+   "publisher": "tportal"
+  },
+  {
    "title": "Centre (Croatian political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389025526",
    "date": "2026-12-01"
@@ -451,6 +516,12 @@
    "title": "Home and National Rally",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390259492",
    "date": "2026-12-08"
+  },
+  {
+   "title": "Програм рада СДСС-а за 2026. годину",
+   "url": "https://sdss.hr/wp-content/uploads/2025/12/Program-rada-SDSS-a-za-2026.-cirilica-web-1.pdf",
+   "date": "2025-12",
+   "publisher": "Самостална демократска српска странка (SDSS)"
   }
  ]
 }

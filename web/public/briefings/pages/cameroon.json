@@ -19,12 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Cameroon is described as an electoral autocracy: the ruling party wins every election, the opposition is repressed and elections are manipulated in its favour. Paul Biya won the presidential election of 12 October 2025 with 54% of the vote, by official results. The runner-up, Issa Tchiroma, got 35%. In March 2026 Théodore Datouo replaced Cavaye Yeguié Djibril, after 34 years, as president of the National Assembly. In April parliament approved the return of a vice president, who would automatically succeed Biya if he dies, resigns or cannot serve. The post is still vacant. On 18 December the Constitutional Council disqualified the parliamentary list of the opposition leader Maurice Kamto in Yaoundé.",
+   "text": "Cameroon is described as an electoral autocracy: the ruling party wins every election, the opposition is repressed and elections are manipulated in its favour. Paul Biya won the presidential election of 12 October 2025 with 54% of the vote, by official results. The runner-up, Issa Tchiroma, got 35%, rejected the result and has lived in The Gambia since November 2025. In March 2026 Théodore Datouo replaced Cavaye Yeguié Djibril, after 34 years, as president of the National Assembly. In April parliament approved the return of a vice president, who would automatically succeed Biya if he dies, resigns or cannot serve. The post is still vacant. On 18 December the Constitutional Council disqualified the parliamentary list of the opposition leader Maurice Kamto in Yaoundé.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
@@ -32,17 +34,19 @@
    "text": "Violence continues in two regions. Gunmen killed at least 15 people in Gidado in the Northwest Region in January, where the Anglophone crisis between separatists and the state has run for years. Islamist militants killed 15 people in Madegoua in the Far North in September. In February a court-martial convicted three soldiers for the killing of 21 civilians in the Ngarbuh massacre of 2020.",
    "refs": [
     2,
-    5
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth is steady and moderate: the World Bank puts it at 3.4% in 2025 and expects 3.7% a year on average in 2026–28, but says that this is too little to create enough jobs. Inflation was 3.4% in 2025. Cameroon has oil, cocoa, coffee and cotton exports, and most people farm. In February it signed an agreement with Equatorial Guinea to jointly extract gas from the Yoyo-Yolanda field.",
+   "text": "Growth is steady and moderate: the World Bank puts it at 3.4% in 2025 and expects 3.7% a year on average in 2026–28, but says that this is too little to create enough jobs. Prices rise faster again: inflation was 2.7% in May 2026 and 3.4% in July, mainly because of food, says the statistics office. Cameroon has oil, cocoa, coffee and cotton exports, and most people farm. In February it signed an agreement with Equatorial Guinea to jointly extract gas from the Yoyo-Yolanda field.",
    "refs": [
     1,
     2,
-    6,
-    7
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -59,8 +63,8 @@
    "text": "Parliamentary and local elections take place on 7 February 2027, as Biya announced on 9 November. The ruling party holds 152 of 180 seats and is the favourite given past results, but the date was moved several times.",
    "refs": [
     2,
-    23,
-    24
+    28,
+    29
    ]
   },
   {
@@ -73,9 +77,10 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether the opposition can take part is undecided. The Constitutional Council struck Kamto's list in Yaoundé from the 2027 vote.",
+   "text": "How far the opposition can take part is undecided. In December 2026 the Constitutional Council struck out Maurice Kamto's list in Yaoundé and several lists in Moungo-Sud, and restored others.",
    "refs": [
-    2
+    2,
+    5
    ]
   }
  ],
@@ -84,15 +89,15 @@
    "date": "2027-02-07",
    "text": "Parliamentary and local elections",
    "refs": [
-    23,
-    25
+    28,
+    30
    ]
   },
   {
    "date": "2032-11",
    "text": "Next presidential election",
    "refs": [
-    25
+    30
    ]
   }
  ],
@@ -120,9 +125,9 @@
     "Give a legal statute to political parties in Parliament and a specialised unit against cybercrime"
    ],
    "refs": [
-    24,
-    32,
-    33
+    29,
+    37,
+    38
    ]
   },
   {
@@ -131,10 +136,16 @@
    "role": "opposition",
    "position": "Draws its support mainly from the north",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "Cut the presidential term to five years, renewable once, and elect the president in two rounds",
+    "Hold a referendum on the form of the state, federalism included",
+    "Hold a national dialogue on the crisis in the English-speaking regions, and an amnesty for people held for their opinions",
+    "Lower the voting age to 18 and change the electoral code"
+   ],
    "refs": [
-    24,
-    34
+    29,
+    39,
+    40
    ]
   },
   {
@@ -143,10 +154,15 @@
    "role": "opposition",
    "position": null,
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "A \"community federalism\" that gives more autonomy and resources to the communities",
+    "Raise the minimum wage to 140,000 CFA francs a month",
+    "Give each commune 2 billion CFA francs for roads, hospitals, schools and farming"
+   ],
    "refs": [
-    24,
-    35
+    29,
+    41,
+    42
    ]
   },
   {
@@ -155,10 +171,16 @@
    "role": "opposition",
    "position": "Social democratic, federalist",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "A federal state with three levels (municipalities, regions, federation) and a semi-parliamentary system",
+    "End the crises through dialogue, disarmament and transitional justice",
+    "Bring in universal health coverage step by step, first for primary care",
+    "Make officials declare their assets, and open public procurement to view"
+   ],
    "refs": [
-    24,
-    36
+    29,
+    43,
+    44
    ]
   },
   {
@@ -172,8 +194,8 @@
     "Decentralisation of state power"
    ],
    "refs": [
-    24,
-    37
+    29,
+    45
    ]
   },
   {
@@ -182,24 +204,29 @@
    "role": "opposition",
    "position": "Economic liberal",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "A federal state",
+    "One transitional presidential term with a government of union, to hand power to a new generation (2025 programme)",
+    "A new electoral code, with two rounds in the presidential election and limits on terms of office"
+   ],
    "refs": [
     4,
-    24,
-    38
+    29,
+    46,
+    47
    ]
   }
  ],
  "armed": {
   "text": "Cameroon fights two main insurgencies. In the English-speaking Northwest and Southwest, separatists have fought the army since 2017 for an independent Ambazonia, in a war that has killed over 6,000 civilians (as of 2023) and displaced hundreds of thousands. In the north, Boko Haram and the Islamic State's West Africa Province are active, groups based mainly in Nigeria and the Chad Basin. A pro-Biafran insurgency in the Bakassi peninsula began in 2021. The Uppsala Conflict Data Program counted 367 deaths in 2025 and 350 in the first three quarters of 2026 (provisional).",
   "refs": [
-   8,
-   9,
-   10,
-   11,
    12,
    13,
-   14
+   14,
+   15,
+   16,
+   17,
+   18
   ],
   "groups": [
    {
@@ -214,10 +241,10 @@
     ],
     "now": "Groups many local militias, among them the Red Dragons, the Tigers of Ambazonia and the Manyu Ghost Warriors. Together they may be larger than the Ambazonia Defence Forces.",
     "refs": [
-     9,
-     15,
-     16,
-     17
+     13,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -232,8 +259,8 @@
     ],
     "now": "Set up on 9 September 2017 by the Ambazonia Governing Council, and led by Julius Nyih as interim commander since 2024. Allied since 2021 with the Biafran separatists of IPOB. In 2021 the then council leader said it would back Cameroonians who rise against Paul Biya.",
     "refs": [
-     17,
-     18
+     21,
+     22
     ]
    },
    {
@@ -248,10 +275,11 @@
     ],
     "now": "Based in Nigeria, active also in northern Cameroon. Fights the Islamic State's West Africa Province as well as the states of the region.",
     "refs": [
-     13,
-     19,
-     20,
-     21
+     17,
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
@@ -266,9 +294,9 @@
     ],
     "now": "A split-off from Boko Haram that fights an extensive insurgency against Nigeria, Cameroon, Chad and Niger, and has a violent rivalry with Boko Haram.",
     "refs": [
-     14,
-     20,
-     22
+     18,
+     24,
+     27
     ]
    }
   ]
@@ -281,18 +309,18 @@
     "text": "A woman in Cameroon has 4.1 children on average, and the UN expects 3.0 in 2050. The population grows from 31 million now to 51 million in 2050, and the share of working age rises from 56% to 62%, so each year more young people look for work than the economy now makes. The country is almost evenly urban and rural, with the largest cities in Douala, Yaounde and Garoua. It also hosts over 414,000 refugees, mostly from the Central African Republic and Nigeria, while more than a million Cameroonians have been displaced inside the country by the two insurgencies.",
     "refs": [
      1,
-     12,
-     26
+     16,
+     31
     ]
    },
    {
     "title": "AI and work",
     "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. Cameroon has a plan of its own: its National AI Strategy of July 2025 aims to make it Africa's leading AI hub by 2040, with a pillar for multilingual AI that suits a country with English-speaking and French-speaking regions. It targets 60,000 people trained and 12,000 jobs. Against this, growth of 3.4% in 2025 is below what is needed to create jobs, and labour is shifting from farms to low-productivity urban services, where office work is the part that AI changes first.",
     "refs": [
-     12,
-     27,
-     28,
-     29
+     16,
+     32,
+     33,
+     34
     ]
    },
    {
@@ -300,7 +328,7 @@
     "text": "Growth, 3.4% in 2025, is too low to cut poverty: about four in ten Cameroonians live below the national poverty line, and 23% below the extreme international line. Oil output is falling, exports are few, and debt, at 42.9% of GDP, is at high risk of distress, with costly external loans. The World Bank expects growth to average 3.7% in 2026 to 2028, helped by better power supply and private investment. Cameroon is the dominant economy of its central African monetary union.",
     "refs": [
      1,
-     12
+     16
     ]
    },
    {
@@ -308,9 +336,9 @@
     "text": "Cameroon has warmed by 0.86 °C in 46 years, and rainfall has fallen by 2.9 mm per decade since 1960. The north is the most exposed, with drought, desert advance, violent winds and floods, in a country where most people farm. Hydropower makes up 57% of installed capacity, with gas and fuel oil making up the rest. The World Bank backs a plan to bring electricity to 6.8 million more people and reach universal access by 2030. In February 2026 Cameroon agreed with Equatorial Guinea to extract gas from the Yoyo-Yolanda field together.",
     "refs": [
      2,
-     12,
-     30,
-     31
+     16,
+     35,
+     36
     ]
    }
   ]
@@ -337,6 +365,18 @@
    "date": "2026-11-27"
   },
   {
+   "title": "Cameroun : Le Conseil constitutionnel examine le contentieux des candidatures aux législatives du 7 février 2027",
+   "url": "https://www.koaci.com/article/2026/12/19/cameroun/politique/cameroun-le-conseil-constitutionnel-examine-le-contentieux-des-candidatures-aux-legislatives-du-7-fevrier-2027_203831.html",
+   "date": "2026-12-19",
+   "publisher": "KOACI"
+  },
+  {
+   "title": "Issa Tchiroma Bakary: La voie de l’exil",
+   "url": "https://cameroon-tribune.cm/article.html/81565/fr.html/details_2",
+   "date": "2026-10",
+   "publisher": "Cameroon Tribune"
+  },
+  {
    "title": "2020 Cameroonian parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388046460",
    "date": "2026-11-26"
@@ -350,6 +390,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Inflation : les prix repartent à la hausse en juillet 2026",
+   "url": "https://ins-cameroun.cm/statistique/inflation-les-prix-repartent-a-la-hausse-en-juillet-2026/",
+   "date": "2026-08",
+   "publisher": "Institut National de la Statistique du Cameroun"
+  },
+  {
+   "title": "Croissance économique : le PIB du Cameroun progresse de 1,6 % au premier trimestre 2026",
+   "url": "https://ins-cameroun.cm/statistique/croissance-economique-le-pib-du-cameroun-progresse-de-16-au-premier-trimestre-2026/",
+   "date": "2026",
+   "publisher": "Institut National de la Statistique du Cameroun"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -424,6 +476,12 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "Borno peace deal with Boko Haram fails to quell regional violence",
+   "url": "https://acleddata.com/expert-comment/borno-peace-deal-boko-haram-fails-quell-regional-violence",
+   "date": "2026",
+   "publisher": "ACLED"
+  },
+  {
    "title": "Islamic State – West Africa Province",
    "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_West_Africa_Province",
    "date": "2026-09-18",
@@ -491,14 +549,32 @@
    "date": "2026-12-01"
   },
   {
+   "title": "UNDP : la feuille de route de Bello Bouba",
+   "url": "https://cameroon-tribune.cm/article.html/72207/fr.html/details_2",
+   "date": "2025-08",
+   "publisher": "Cameroon Tribune"
+  },
+  {
    "title": "Cameroonian Party for National Reconciliation",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391355468",
    "date": "2026-12-13"
   },
   {
+   "title": "Cameroun – Présidentielle 2025 : Cabral Libii promeut le fédéralisme communautaire",
+   "url": "https://africa24tv.com/?p=169221",
+   "date": "2025-09-26",
+   "publisher": "Africa24 TV"
+  },
+  {
    "title": "Social Democratic Front (Cameroon)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388969114",
    "date": "2026-12-01"
+  },
+  {
+   "title": "SDF: Joshua Osih Unveils Political Programme",
+   "url": "https://www.cameroon-tribune.cm/article.html/72408/en.html/details_2",
+   "date": "2025-08",
+   "publisher": "Cameroon Tribune"
   },
   {
    "title": "Cameroon Democratic Union",
@@ -509,6 +585,12 @@
    "title": "Cameroon National Salvation Front",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389040334",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Cameroun : Présidentielle 2025, Issa Tchiroma Bakary brise le silence, « je suis le candidat de la transition »",
+   "url": "https://www.koaci.com/index.php/article/2025/07/25/cameroun/politique/cameroun-presidentielle-2025-issa-tchiroma-bakary-brise-le-silence-je-suis-le-candidat-de-la-transition_188884.html",
+   "date": "2025-07-25",
+   "publisher": "KOACI"
   }
  ]
 }

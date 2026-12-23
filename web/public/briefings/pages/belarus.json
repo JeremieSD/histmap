@@ -19,28 +19,32 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Power is concentrated in President Alexander Lukashenko. He won the vote of 26 January 2025 with over 87%. Critics call it a sham, and international monitors have judged all his elections since 1994, except the first, neither free nor fair. The parliament elected in February 2024 has no opposition members: every candidate came from four pro-government parties or was a pro-government independent. Opposition leader Sviatlana Tsikhanouskaya lives in exile and leads exile bodies. In 2026 courts still sentenced journalists for treason, while the state also pardoned and released political prisoners.",
+   "text": "Power is concentrated in President Alexander Lukashenko. He won the vote of 26 January 2025 with over 87%. Critics call it a sham, and international monitors have judged all his elections since 1994, except the first, neither free nor fair. The parliament elected in February 2024 has no opposition members: every candidate came from four pro-government parties or was a pro-government independent. Opposition leader Sviatlana Tsikhanouskaya lives in exile and leads exile bodies. In 2026 courts still sentenced journalists for treason, while the state also pardoned and released political prisoners. In September the EU said that more than 800 people were still detained.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The state keeps control of key industries and has avoided large-scale privatisation. Russia is by far the main trade partner, with 66% of trade in 2024, against 11% for the EU, which has imposed sanctions since 2020 and 2022. Growth fell from 4.3% in 2024 to 1.3% in 2025, and inflation reached 6.6%. Unemployment is low, at 3.4%.",
+   "text": "The state keeps control of key industries and has avoided large-scale privatisation. Russia is by far the main trade partner, with 66% of trade in 2024, against 11% for the EU, which has imposed sanctions since 2020 and 2022. Growth fell from 4.3% in 2024 to 1.3% in 2025, and inflation reached 6.6%. In the first eleven months of 2026 growth was 2.3%, says the state statistics office, and inflation was 4.7% in October. Unemployment is low, at 3.4%.",
    "refs": [
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Foreign relations",
    "text": "Belarus is closely tied to Russia: in June 2026 the two states signed a memorandum to harmonise their judicial systems. At the same time it deals with the United States. On 19 March it released 250 political prisoners after the US lifted sanctions on the potash industry and several banks, and on 16 September it freed and exiled 25 more in exchange for partial sanctions relief. A border crisis with Poland and the EU continues. The International Criminal Court opened an investigation in March into the forced deportation of critics to Lithuania.",
    "refs": [
-    1
+    1,
+    5
    ]
   }
  ],
@@ -49,8 +53,8 @@
    "likelihood": "likely",
    "text": "Growth stays low: the World Bank projects 2.3% in 2026 and under 1% in 2027 and 2028, with state-supported construction doing most of the work while manufacturing weakens as Russian demand moderates.",
    "refs": [
-    7,
-    13
+    8,
+    16
    ]
   },
   {
@@ -65,7 +69,7 @@
    "text": "How far Belarus joins itself to Russia is undecided. The memorandum on the legal systems of June 2026 points in that direction, but contacts with the United States run alongside, and Belarus trades prisoner releases for relief from US sanctions.",
    "refs": [
     1,
-    5
+    6
    ]
   }
  ],
@@ -74,14 +78,14 @@
    "date": "2028-03-22",
    "text": "Latest date for the next election to the House of Representatives",
    "refs": [
-    14
+    17
    ]
   },
   {
    "date": "2030-03-25",
    "text": "Latest date for the next presidential election",
    "refs": [
-    14
+    17
    ]
   }
  ],
@@ -99,7 +103,7 @@
   "refs": [
    3,
    4,
-   20
+   23
   ]
  },
  "parties": [
@@ -115,8 +119,8 @@
     "Belarusian energy independence as a long-term goal"
    ],
    "refs": [
-    20,
-    21
+    23,
+    24
    ]
   },
   {
@@ -125,10 +129,15 @@
    "role": "support",
    "position": "Democratic socialist, pro-government",
    "seats": 8,
-   "aims": [],
+   "aims": [
+    "Raise the minimum wage and recalculate the pensions of people who still work (2025)",
+    "More chances for older and disabled people to study and work",
+    "Stronger territorial defence, with better training of reservists"
+   ],
    "refs": [
-    20,
-    22
+    23,
+    25,
+    26
    ]
   },
   {
@@ -137,10 +146,15 @@
    "role": "support",
    "position": "Communist, Marxist–Leninist",
    "seats": 7,
-   "aims": [],
+   "aims": [
+    "Taxes on wealth and luxury, and a stronger progressive income tax (2025)",
+    "Cut the gap between the median and the average wage from 29% to 15%",
+    "Raise the profit tax step by step"
+   ],
    "refs": [
-    20,
-    23
+    23,
+    27,
+    28
    ]
   },
   {
@@ -154,19 +168,19 @@
     "Opposes NATO, the European Union and what it calls international monopolies"
    ],
    "refs": [
-    20,
-    24
+    23,
+    29
    ]
   }
  ],
  "armed": {
   "text": "A low-intensity partisan campaign against the authoritarian Alexander Lukashenko has gone on since August 2020, when it began in response to the violent suppression of the 2020–2021 protests. The partisans aim to depose his government and to expel Russian troops from Belarus. The campaign is also counted as a part of the war between Russia and Ukraine. A rail war in Belarus came before the rail war in Russia that began in the spring of 2022. The Community of Railway Workers of Belarus has sabotaged railways since 2022 to undermine the logistics of the Russian army, and the group Busły laciać belongs to the association Supraciŭ with the Cyber Partisans.",
   "refs": [
-   8,
-   9,
-   10,
    11,
-   12
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -182,7 +196,7 @@
     ],
     "now": "Began in August 2020 as a Telegram channel and has carried out railway sabotage since the Russian invasion of Ukraine in 2022. The Belarusian KGB declared it an extremist formation on 21 March 2022.",
     "refs": [
-     12
+     15
     ]
    },
    {
@@ -195,7 +209,7 @@
     "aims": [],
     "now": "Founded on 13 November 2020 to fight the government of Alexander Lukashenko, and still active in 2026. It is part of Supraciŭ, an association that also includes the Cyber Partisans.",
     "refs": [
-     11
+     14
     ]
    }
   ]
@@ -207,34 +221,34 @@
     "title": "Population",
     "text": "The census of 2019 counted 9.41 million people, the national estimate for 2025 is 9.08 million, and the UN counts 8.94 million for 2026, so the fall is already under way. The UN expects 7.45 million in 2050 and 4.35 million in 2100. A woman has 1.2 children on average, and the UN expects 1.4 by 2050, still far below the 2.1 that keeps a population stable. The median age goes from 42 to 48 in 2050, and people aged 65 or more from 19% to 27%. The working-age share falls from 66% to 60%, so fewer workers will have to support more pensioners, and school classes will shrink.",
     "refs": [
-     5,
-     7,
-     14,
-     15
+     6,
+     8,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "Few Belarusians use generative AI: 10% of people aged 15 to 64 in early 2026, against 18.8% worldwide. About 24% of workers are in occupations that it can change, and 0.7% in jobs where most tasks could be automated (2024). Belarus inherited from Soviet times an industry of machine building, electronics and computers, and the state controls key industries, so change will come mainly through factories and state firms. Jobs in offices are the most exposed to the tool, according to the International Labour Organization (ILO). As the workforce shrinks, a gain in productivity may matter more than a loss of jobs.",
     "refs": [
-     6,
-     16,
-     17,
-     18
+     7,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "The World Bank projects growth of 2.3% in 2026 and 0.8 to 0.9% in 2027 and 2028. Growth relies on state-supported construction, while manufacturing is expected to weaken as Russian demand moderates. Exports are fertilizers, petrochemicals, farm and timber products and heavy machinery. This ties the economy to Russia, and Belarus must pay for an older population with a slowing economy. The World Bank has made no new loans since 2020 and stopped its programmes in 2022.",
     "refs": [
-     13
+     16
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Belarus gets little energy from renewable sources: 7% of primary energy in 2019, mostly biofuels. Much of the country has district heating, and more renewables could feed into it, but subsidies for fossil fuels hold this back. A 2021 study by the International Renewable Energy Agency (IRENA) recommended an energy master plan with higher shares of renewables, better forecasts for wind and solar power, and training for institutions.",
     "refs": [
-     19
+     22
     ]
    }
   ]
@@ -261,6 +275,12 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Belarus frees 25 political prisoners in return for US sanctions relief",
+   "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief",
+   "date": "2026-09-16",
+   "publisher": "Al Jazeera"
+  },
+  {
    "title": "Belarus",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392745573",
    "date": "2026-12-21"
@@ -274,6 +294,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "ВВП Беларуси вырос на 2,3%: какие отрасли обеспечили ускорение экономики в ноябре",
+   "url": "https://neg.by/novosti/otkrytj/vvp-belarusi-vyros-na-2-3-kakie-otrasli-obespechili-uskorenie-ekonomiki-v-noyabre/",
+   "date": "2026-12",
+   "publisher": "Economic Newspaper (neg.by), Belarus"
+  },
+  {
+   "title": "Belarus's annual inflation accelerates to 4.7% in Oct 2026",
+   "url": "https://interfax.com/newsroom/top-stories/119854/",
+   "date": "2026-11-10",
+   "publisher": "Interfax"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -353,9 +385,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "\"Еще не советский вариант\". Что обещают кандидаты на выборах в РБ",
+   "url": "https://sovanews.tv/2025/01/14/eshhe-ne-sovetskij-variant-chto-obeshhayut-kandidaty-na-vyborah-v-rb/",
+   "date": "2025-01-14",
+   "publisher": "SOVA"
+  },
+  {
    "title": "Communist Party of Belarus",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388969106",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Программа кандидата в Президенты Республики Беларусь Сергея Александровича Сыранкова",
+   "url": "https://comparty.by/programma",
+   "date": "2025",
+   "publisher": "Коммунистическая партия Беларуси"
   },
   {
    "title": "Liberal Democratic Party of Belarus",

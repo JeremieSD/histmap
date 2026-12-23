@@ -19,33 +19,39 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Touadéra has been president since 2016. A referendum in 2023, which the opposition boycotted, removed the two-term limit and lengthened the term from five to seven years. In the election of 28 December 2025 he won with over 70% of the vote, ahead of the former prime minister Anicet-Georges Dologuélé. The Constitutional Court confirmed the result on 19 January 2026. Human Rights Watch accuses his party of repressing the opposition and trying to keep opposition candidates off the ballot. The second round of the parliamentary vote took place on 26 April 2026. The V-Dem democracy indices described the country as autocratising in 2024.",
+   "text": "Touadéra has been president since 2016. A referendum in 2023, which the opposition boycotted, removed the two-term limit and lengthened the term from five to seven years. In the election of 28 December 2025 he won with over 70% of the vote, ahead of the former prime minister Anicet-Georges Dologuélé. Human Rights Watch accuses his party of repressing the opposition and trying to keep opposition candidates off the ballot. It also controls the new National Assembly: by the final results of the two rounds, in December 2025 and April 2026, it won 85 of 144 seats. The V-Dem democracy indices described the country as autocratising in 2024.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Security",
-   "text": "Armed groups held large areas of the country after the civil war began in 2013. Since 2023, 11 groups have dissolved under deals with the government, which says that over a thousand fighters have disarmed, and the World Bank says security has improved. In 2023 the Wagner Group gave security and logistical support for the referendum. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
+   "text": "Armed groups held large areas of the country after the civil war began in 2013. Since 2023, 11 groups have dissolved under deals with the government, and the UN counts 1,907 fighters who disarmed from July 2025 to September 2026. Most of the country is calm, but the north-east and south-east got worse in 2026. On 30 June rebels and Sudanese fighters took the border town of Am Dafok; 29 people died, and the army took it back on 5 July. In November the UN extended its peacekeeping mission until 15 November 2027. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
    "refs": [
     1,
     2,
     4,
-    6
+    6,
+    8,
+    9
    ]
   },
   {
    "title": "Economy",
-   "text": "The country is landlocked and among the least developed in the world, with income per person of $874 in 2025. Most people farm for their own needs, and diamonds, timber and gold bring in export money. Growth was 5.5% in 2025, helped by a one-off statistical boost, and the World Bank expects 2.8% in 2026, below the growth of the population. On 19 August a landslide at an artisanal gold mine at Zamboye killed at least 100 people.",
+   "text": "The country is landlocked and among the least developed in the world, with income per person of $874 in 2025. Most people farm for their own needs, and diamonds, timber and gold bring in export money. Growth was 5.5% in 2025, helped by a one-off statistical boost, and the World Bank expects 2.8% in 2026, below the growth of the population; the IMF expects 2.5%. The state's own revenue pays for less than half of the 2027 budget, and the last IMF programme ended in June 2026. On 19 August a landslide at an artisanal gold mine at Zamboye killed at least 100 people.",
    "refs": [
     2,
-    7,
-    8,
-    9
+    6,
+    10,
+    11,
+    12,
+    13
    ]
   }
  ],
@@ -55,15 +61,16 @@
    "text": "Touadéra stays in power. The seven-year term runs to about January 2033, and the next general election is due then.",
    "refs": [
     4,
-    6
+    8
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows after a strong 2025: the World Bank expects 2.8% in 2026, below the 3.4% growth of the population, so living standards for most people are likely to fall.",
+   "text": "Growth slows after a strong 2025: the World Bank expects 2.8% in 2026 and the IMF 2.5%, below the 3.4% growth of the population, so living standards for most people are likely to fall.",
    "refs": [
-    8,
-    9
+    6,
+    11,
+    12
    ]
   },
   {
@@ -80,7 +87,7 @@
    "date": "2033-01",
    "text": "Next presidential and parliamentary elections",
    "refs": [
-    6
+    8
    ]
   }
  ],
@@ -91,14 +98,17 @@
  },
  "chamber": {
   "name": "National Assembly",
-  "seats": 140
+  "seats": 144
  },
  "partiesNote": {
-  "text": "Seat counts are incomplete: the parties and independents with known seats hold fewer than 140 seats between them, and 15 seats are held by independents. Another count gives the United Hearts Movement 40 seats instead of 50. The party of former president Bozizé, Kwa Na Kwa, has no known seat count.",
+  "text": "The seats are those of the final results of the two rounds. Independents won 37 seats, and several small parties hold between one and four each. A few seats are empty, because the election authority put off the last votes in September 2026. Kwa Na Kwa, the party of the former president Bozizé, won no seat.",
   "refs": [
    3,
    5,
-   28
+   6,
+   7,
+   32,
+   33
   ]
  },
  "parties": [
@@ -107,7 +117,7 @@
    "short": "MCU",
    "role": "government",
    "position": "Social democratic",
-   "seats": 50,
+   "seats": 85,
    "aims": [
     "Build 2,500 classrooms, open 20 vocational training centres and hire 6,000 teachers during 2026-2032",
     "Rehabilitate health facilities and build regional hospitals",
@@ -118,7 +128,9 @@
     3,
     4,
     5,
-    29
+    6,
+    7,
+    34
    ]
   },
   {
@@ -126,11 +138,19 @@
    "short": "URCA",
    "role": "opposition",
    "position": "Social liberal",
-   "seats": 7,
-   "aims": [],
+   "seats": 3,
+   "aims": [
+    "Rebuild the state, with an administration and courts that politics does not control, and fight corruption",
+    "Help private firms to grow, so that they create jobs for young people",
+    "Make agriculture and infrastructure the base of growth"
+   ],
    "refs": [
     3,
-    30
+    6,
+    33,
+    35,
+    36,
+    37
    ]
   },
   {
@@ -141,34 +161,36 @@
    "seats": 0,
    "aims": [],
    "refs": [
-    31
+    38
    ]
   }
  ],
  "armed": {
-  "text": "The Central African Republic has been at war since 2012, when the Seleka rebel coalition took several towns and in 2013 the capital, and militias called Anti-balaka rose against it. UN peacekeepers and Rwandan and Russian forces back the state, and the World Bank says security has improved since a peace agreement with 14 armed groups in 2019. Two former rebel groups, the UPC and 3R, are described as defunct since 2025. The authorities say that 11 groups dissolved between 2023 and 2025 and that more than 1,300 fighters disarmed. The Uppsala Conflict Data Program counted 346 deaths in 2025 and 44 in the first three quarters of 2026.",
+  "text": "The Central African Republic has been at war since 2012, when the Seleka rebel coalition took several towns and in 2013 the capital, and militias called Anti-balaka rose against it. UN peacekeepers and Rwandan and Russian forces back the state, and the World Bank says security has improved since a peace agreement with 14 armed groups in 2019. Two former rebel groups, the UPC and 3R, are described as defunct since 2025. The UN counts 1,907 fighters who disarmed from July 2025 to September 2026, but the north-east and south-east got worse. The Uppsala Conflict Data Program counted 346 deaths in 2025 and 44 in the first three quarters of 2026.",
   "refs": [
-   9,
-   10,
-   11
+   6,
+   12,
+   14,
+   15
   ],
   "groups": [
    {
     "name": "Popular Front for the Rebirth of the Central African Republic",
     "short": "FPRC",
-    "stance": "other",
+    "stance": "fights",
     "kind": "Muslim rebel movement",
     "area": "Northern part of the country",
     "strength": "About 12,000 fighters (its own claim, 2018)",
     "aims": [
      "Autonomy for the north within the country first, and independence in the end, as its Republic of Logone (Dar el-Kuti)"
     ],
-    "now": "Runs a parallel state in the north with its own police, prisons and bases, and collects taxes. It has split: one faction, under Noureddine Adam, is in the Coalition of Patriots for Change; another, under Abdoulaye Hissene, is pro-government.",
+    "now": "Has run a parallel state in the north with its own police and taxes. On 30 June 2026 its fighters, the MDRPC and Sudanese fighters took Am Dafok; 29 people died, and the army took the town back on 5 July.",
     "refs": [
-     12,
-     13,
-     14,
-     15
+     6,
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -183,11 +205,11 @@
     ],
     "now": "Part of the Coalition of Patriots for Change, an alliance formed in 2020 under the former president François Bozizé to disrupt the election. Its headquarters has been in N'Djamena, Chad, since 2021.",
     "refs": [
-     10,
-     12,
-     15,
+     14,
      16,
-     17
+     19,
+     20,
+     21
     ]
    },
    {
@@ -200,9 +222,9 @@
     "aims": [],
     "now": "Formed in 2013 against the Seleka. It is also named as part of the Coalition of Patriots for Change. Anti-balaka groups are accused of killing Muslim civilians in reprisal for Seleka attacks.",
     "refs": [
-     10,
-     16,
-     18
+     14,
+     20,
+     22
     ]
    },
    {
@@ -215,8 +237,8 @@
     "aims": [],
     "now": "Led by Armel Sayo. Described as one of the armed groups fighting the state since 2024.",
     "refs": [
-     10,
-     19
+     14,
+     23
     ]
    },
    {
@@ -229,25 +251,26 @@
     "aims": [],
     "now": "A splinter of the Patriotic Rally for the Renewal of the Central African Republic, led by Nourd Gregaza from Tiringoulou. Described as one of the armed groups that fight the state.",
     "refs": [
-     10,
-     20
+     14,
+     24
     ]
    },
    {
     "name": "Azande Ani Kpi Gbe",
     "short": null,
-    "stance": "allied",
+    "stance": "fights",
     "kind": "Azande ethnic militia",
     "area": "Haut-Mbomou prefecture",
     "strength": "More than 1,000 fighters",
     "aims": [
      "Self-determination for the Azande people"
     ],
-    "now": "Has been active since March 2023, and is also known as Wagner Ti Azande. It is described as fighting on the side of the state and its Russian partners.",
+    "now": "Active since March 2023. It once fought beside the state and its Russian partners, but now attacks the army and civilians in the south-east, says the UN.",
     "refs": [
-     10,
+     6,
      14,
-     21
+     18,
+     25
     ]
    },
    {
@@ -260,8 +283,8 @@
     "aims": [],
     "now": "Recruited mostly from former Anti-balaka and UPC fighters by the Russian Wagner Group. The militias are accused of war crimes and crimes against humanity.",
     "refs": [
-     10,
-     22
+     14,
+     26
     ]
    },
    {
@@ -274,10 +297,11 @@
     "aims": [
      "Says it fights oppression by Uganda's government and demands President Museveni's resignation"
     ],
-    "now": "Still has a low-level presence here. Its founder, Joseph Kony, is in hiding.",
+    "now": "Attacks and abducts people in the south-east. Its founder, Joseph Kony, is in hiding.",
     "refs": [
-     23,
-     24
+     6,
+     27,
+     28
     ]
    }
   ]
@@ -289,8 +313,8 @@
     "title": "Population",
     "text": "A woman in the Central African Republic has 5.7 children on average, and the UN expects 3.4 in 2050. The population grows from 5.7 million now to 10.6 million in 2050, and the working-age share rises from 50% to 60%. The World Bank warns that rapid population growth will push 396,000 more people into poverty by 2028, in a country that has 428,000 displaced people and 719,000 refugees abroad. Schools, clinics and jobs must grow much faster than they do now.",
     "refs": [
-     9,
-     25
+     12,
+     29
     ]
    },
    {
@@ -298,16 +322,16 @@
     "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The limit here is power, not skills: only 15.6% of the population has electricity, and only 1.5% in the countryside, where most people farm for their own needs. Where there is no grid, AI will change little in daily work. Any gain, such as the medical diagnosis and advice for farmers that the World Bank names for poor countries, depends first on building power and roads.",
     "refs": [
      1,
-     9,
-     26,
-     27
+     12,
+     30,
+     31
     ]
    },
    {
     "title": "Economy",
     "text": "Mining drives growth but gives few jobs, so most Central Africans are cut off from the gain. The World Bank expects growth of 2.8% in 2026, below the 3.4% growth of the population, so living standards fall for most people. Domestic revenue is only 7% of GDP, one of the lowest ratios in the world, which leaves little for health, schools and roads. About 67% of people live in extreme poverty, 78% in rural areas.",
     "refs": [
-     9
+     12
     ]
    },
    {
@@ -315,7 +339,7 @@
     "text": "The south has an equatorial climate but is subject to desertification, and the north has a dry, dusty harmattan wind. In the rainy season some roads cannot be used, which cuts markets off. The country relies on hydropower, since few other cheap sources exist, but only 15.6% of people are connected. A $113 million World Bank project is to strengthen the grid and extend connections, with a regional programme for renewable energy.",
     "refs": [
      1,
-     9
+     12
     ]
    }
   ]
@@ -347,9 +371,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Central African Republic: Report of the Secretary-General (S/2026/812)",
+   "url": "https://www.ecoi.net/en/file/local/2147353/n2624307.pdf",
+   "date": "2026-10",
+   "publisher": "United Nations"
+  },
+  {
+   "title": "République centrafricaine : Rapport du Secrétaire général (S/2026/494)",
+   "url": "https://minusca.unmissions.org/sites/default/files/2026-06/S_2026_494-FR.pdf",
+   "date": "2026-06",
+   "publisher": "United Nations"
+  },
+  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "UN security council extends Central African Republic peacekeeping mission until 2027",
+   "url": "https://www.africanews.com/2026/11/13/un-security-council-extends-central-african-republic-peacekeeping-mission-until-2027/",
+   "date": "2026-11-13",
+   "publisher": "Africanews"
   },
   {
    "title": "Economy of the Central African Republic",
@@ -366,6 +408,12 @@
    "url": "https://www.worldbank.org/en/country/centralafricanrepublic/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Centrafrique : Sans appui budgétaire extérieur, Bangui doit trouver 241,5 milliards FCFA pour financer son budget 2027",
+   "url": "https://www.sikafinance.com/marches/centrafrique-sans-appui-budgetaire-exterieur-bangui-doit-trouver-241-5-milliards-fcfa-pour-financer-son-budget-2027_66185",
+   "date": "2026-12",
+   "publisher": "Sika Finance"
   },
   {
    "title": "Central African Republic Civil War",
@@ -465,6 +513,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Élections législatives centrafricaines de 2025-2026",
+   "url": "https://fr.wikipedia.org/w/index.php?title=%C3%89lections_l%C3%A9gislatives_centrafricaines_de_2025-2026&oldid=241094238",
+   "date": "2026-11-06",
+   "publisher": "Wikipedia (French)"
+  },
+  {
    "title": "Centrafrique – Présidentielle 2025 : Faustin-Archange Touadéra présente sa vision 2026–2032",
    "url": "https://africa24tv.com/?p=179752",
    "date": "2025-12-16",
@@ -474,6 +528,18 @@
    "title": "Union for Central African Renewal",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389023260",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Centrafrique – Présidentielle 2025 : Anicet Georges Dologuélé dévoile ses priorités",
+   "url": "https://africa24tv.com/?p=180254",
+   "date": "2025-12-21",
+   "publisher": "Africa24 TV"
+  },
+  {
+   "title": "Centrafrique – Présidentielle 2025 : le candidat Anicet Georges Dologuélé à la quête de l’électorat jeune",
+   "url": "https://africa24tv.com/?p=180174",
+   "date": "2025-12-21",
+   "publisher": "Africa24 TV"
   },
   {
    "title": "Movement for the Liberation of the Central African People",

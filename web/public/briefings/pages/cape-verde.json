@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Politics has been a contest between two parties since 1991: the PAICV and the Movement for Democracy (MpD). In the election of 17 May 2026 the PAICV won 37 of 72 seats, against 33 for the MpD, and ended the MpD government of Ulisses Correia e Silva. Its leader Francisco Carvalho, the former mayor of Praia, became prime minister. On 15 November President José Maria Neves, also of the PAICV, won a second five-year term with 63.8% of the vote against Joana Rosa of the MpD. From 2021 to 2026 a president from the PAICV and a prime minister from the MpD shared power; both now come from the PAICV.",
+   "text": "Politics has been a contest between two parties since 1991: the PAICV and the Movement for Democracy (MpD). In the election of 17 May 2026 the PAICV won 37 of 72 seats, against 33 for the MpD, and ended the MpD government of Ulisses Correia e Silva. Its leader Francisco Carvalho, the former mayor of Praia, became prime minister. On 15 November President José Maria Neves, also of the PAICV, won a second five-year term with 63.96% of the vote against Joana Rosa of the MpD; fewer than a third of the voters took part. So the president and the prime minister now come from the same party. On 27 November the budget for 2027 passed its first vote by 37 to 23: the MpD voted against, because it doubts that the state can pay for the free services.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy rests on services, mainly commerce, transport and tourism, and imports most of its food. Money sent home by emigrants is about 20% of GDP. Growth was 6.3% in 2025 and the World Bank expects 5.3% in 2026. Inflation was 2.3% in 2025 and fell to 0.4% in July 2026. Unemployment was 11.9%, and for young people 28.4%.",
+   "text": "The economy rests on services, mainly commerce, transport and tourism, and imports most of its food. Money sent home by emigrants is about 20% of GDP. Growth was 6.3% in 2025 and the central bank expects 6% in 2026 and 4.6% in 2027. Prices rise faster than before: inflation was 3.9% in November 2026, says the statistics office. The office counted 4.9% unemployment in the second half of 2025, and 15.9% for people under 25; an international estimate for the whole year is 11.9%.",
    "refs": [
-    5,
-    6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -42,7 +47,7 @@
    "text": "A bus fell into a ravine on Fogo island on 5 September 2026 and killed 25 people. In February the United Kingdom issued a travel warning after dozens of British tourists fell ill with stomach infections. Cape Verde is joint second most democratic country in Africa, with Mauritius and South Africa, on the V-Dem electoral democracy score.",
    "refs": [
     1,
-    5
+    7
    ]
   }
  ],
@@ -53,15 +58,16 @@
    "refs": [
     2,
     3,
-    12
+    17
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong: the World Bank forecasts 5.3% in 2026 and about 5.1% a year over the medium term, driven by tourism and investment.",
+   "text": "Growth stays strong: the World Bank forecasts 5.3% in 2026 and about 5.1% a year over the medium term, driven by tourism and investment. The central bank expects 6% in 2026 and 4.6% in 2027.",
    "refs": [
-    7,
-    8
+    9,
+    10,
+    12
    ]
   },
   {
@@ -69,7 +75,7 @@
    "text": "How the MpD recovers is undecided. It lost the government and the presidential vote in 2026 and now sits in opposition under its leader Paulo Veiga.",
    "refs": [
     4,
-    13
+    18
    ]
   }
  ],
@@ -78,14 +84,14 @@
    "date": "2031-06",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    12
+    17
    ]
   },
   {
    "date": "2031-11",
    "text": "Next presidential election",
    "refs": [
-    12
+    17
    ]
   }
  ],
@@ -115,9 +121,9 @@
    "refs": [
     2,
     3,
-    19,
-    20,
-    21
+    24,
+    25,
+    26
    ]
   },
   {
@@ -132,9 +138,9 @@
    ],
    "refs": [
     2,
-    13,
-    22,
-    23
+    18,
+    27,
+    28
    ]
   },
   {
@@ -143,19 +149,27 @@
    "role": "opposition",
    "position": "Conservative",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "Give the regions more powers, without extra cost",
+    "Merge ministries and public institutes that do the same work",
+    "Build a national stadium and a vocational training centre on São Vicente",
+    "Change the 2027 budget so that it helps investment, national firms and jobs"
+   ],
    "refs": [
     2,
-    24
+    6,
+    29,
+    30,
+    31
    ]
   }
  ],
  "armed": {
   "text": "Cape Verde has no armed conflict on its territory. Cape Verdean organised crime is mostly street gangs. The islands are a transshipment point for cocaine, and gangs are active in Cape Verdean communities in New England, Rotterdam and Portugal. The Democratic and Independent Cape Verdean Union backs autonomy for the island of São Vicente.",
   "refs": [
-   9,
-   10,
-   11
+   14,
+   15,
+   16
   ],
   "groups": []
  },
@@ -166,32 +180,32 @@
     "title": "Population",
     "text": "A woman in Cape Verde has 1.5 children on average, well below the 2.1 that keeps a population stable, and the UN expects no recovery. The population peaks at about 566,000 around 2051, then falls. The median age rises from 30 to 41 by 2050, and people aged 65 or more grow from 7% to 16%, while the working-age share slips from 69% to 68%. After 2050 the squeeze gets harder: by 2100 the UN expects 36% aged 65 or more, so a small tourism economy must pay for many old people. Many people leave: of more than a million people of Cape Verdean ancestry, only a little over a third live on the islands, so migration both lowers the population and sends money home.",
     "refs": [
-     14,
-     15
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "In 2026 Cape Verde began work on a Data Strategy for public administration and on a national AI Strategy, to modernise the state and improve public services. With more than two thirds of the people working in tourism, the effects of AI are most likely to come through services and offices. The World Bank sees the main gains for poor countries in help with teaching, medical diagnosis and tax collection.",
     "refs": [
-     8,
-     16,
-     17
+     10,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
     "text": "Tourism employs more than two thirds of the people and gives about a quarter of GDP, or up to 44% with indirect effects. Arrivals reached a record 1.25 million in 2025. The World Bank expects growth of 5.3% in 2026 and about 5.1% later. Public debt was 99.9% of GDP in 2025 and is expected to fall to about 86% by 2028. Risks come from outside: a slowdown in Europe would hit tourism, growth and the balance with the rest of the world. Poverty fell from 35.5% in 2015 to 24.8% in 2023.",
     "refs": [
-     8
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Cape Verde lies in the Sahelian semi-arid belt: rain is irregular, falls between August and October, and often comes as short heavy downpours. Less than 2% of the land is arable, so the islands import most of their food. They also have no significant fossil energy resources and import their fuel. In 2016, 81% of electricity came from thermal plants, 17% from wind and 1.4% from solar.",
     "refs": [
-     5,
-     18
+     7,
+     23
     ]
    }
   ]
@@ -218,6 +232,18 @@
    "date": "2026-11-26"
   },
   {
+   "title": "Cabo Verde Election: Results Data Room",
+   "url": "https://www.riotimesonline.com/ev-cabo-verde-election-results-data-room/",
+   "date": "2026-11",
+   "publisher": "The Rio Times (figures of the election commission CNE)"
+  },
+  {
+   "title": "Cabo Verde Parliament Backs Budget 37 to 23",
+   "url": "https://riotimesonline.com/cabo-verde-parliament-approves-2027-budget-in-principle",
+   "date": "2026-11-28",
+   "publisher": "The Rio Times"
+  },
+  {
    "title": "Cape Verde",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391179274",
    "date": "2026-12-12"
@@ -237,6 +263,24 @@
    "url": "https://www.worldbank.org/en/country/caboverde/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Custo de vida em Cabo Verde aumenta 3,9% em relação ao ano passado",
+   "url": "https://forbesafricalusofona.com/custo-de-vida-em-cabo-verde-aumenta-39-em-relacao-ao-ano-passado/",
+   "date": "2026-12-14",
+   "publisher": "Forbes África Lusófona"
+  },
+  {
+   "title": "Banco de Cabo Verde melhora previsão de crescimento económico de 4,5% para 6% em 2026",
+   "url": "https://www.rtp.pt/noticias/economia/banco-de-cabo-verde-melhora-previsao-de-crescimento-economico-de-4-5-para-6-em-2026_n1782604",
+   "date": "2026-11-30",
+   "publisher": "RTP (Lusa)"
+  },
+  {
+   "title": "Desemprego em Cabo Verde desceu para 4,9% no segundo semestre de 2025",
+   "url": "https://www.noticiasaominuto.com/mundo/2980754/desemprego-em-cabo-verde-desceu-para-4-9-no-segundo-semestre-de-2025",
+   "date": "2026-04-28",
+   "publisher": "Notícias ao Minuto (Lusa)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -323,6 +367,18 @@
    "title": "Democratic and Independent Cape Verdean Union",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388985722",
    "date": "2026-12-01"
+  },
+  {
+   "title": "São Vicente: UCID incita a uma reforma “corajosa estrutural e transformadora” do Estado",
+   "url": "https://inforpress.cv/sao-vicente-ucid-calls-for-a-courageous-structural-and-transformative-reform-of-the-state",
+   "date": null,
+   "publisher": "Inforpress"
+  },
+  {
+   "title": "Legislatives 2026: UCID promises national stadium and vocational training centre in São Vicente",
+   "url": "https://www.inforpress.cv/en/legislatives-2026-ucid-promises-national-stadium-and-vocational-training-centre-in-sao-vicente",
+   "date": "2026-04-24",
+   "publisher": "Inforpress"
   }
  ]
 }

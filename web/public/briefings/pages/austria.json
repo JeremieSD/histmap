@@ -19,23 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The far-right Freedom Party (FPÖ) won the election of 29 September 2024 with 28.8% of the vote, its best result ever. It did not enter the government. Since 3 March 2025 the country has been run by a coalition of the People's Party, the Social Democrats and NEOS under Chancellor Christian Stocker. The three parties hold 109 of the 183 seats in the National Council. The FPÖ, with 57 seats, is the largest opposition party. Walter Rosenkranz, a member of the FPÖ, is the speaker of the National Council.",
+   "text": "The far-right Freedom Party (FPÖ) won the election of 29 September 2024 with 28.8% of the vote, its best result ever. It did not enter the government. Since 3 March 2025 the country has been run by a coalition of the People's Party, the Social Democrats and NEOS under Chancellor Christian Stocker. The three parties hold 109 of the 183 seats in the National Council, and in July 2026 they passed the budgets for 2027 and 2028 together. The FPÖ, with 57 seats, is the largest opposition party. Walter Rosenkranz, a member of the FPÖ, is the speaker of the National Council.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy shrank in 2023 and 2024 and grew by only 0.7% in 2025. Austria relies on industry and tourism, and Germany is its main trade partner, so a weak German economy hurts it. Inflation stood at 3.5% in 2025 and unemployment at 5.6%.",
+   "text": "The economy shrank in 2023 and 2024 and grew by only 0.7% in 2025. Austria relies on industry and tourism, and Germany is its main trade partner, so a weak German economy hurts it. In December 2026 the research institutes WIFO and IHS saw a slight recovery, with growth of 0.9% and 0.8% in 2026, but falling real incomes. Inflation stood at 3.5% in 2025 and at 3.1% in November 2026, says Statistics Austria. Unemployment was 5.6% in 2025.",
    "refs": [
-    6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -58,16 +61,16 @@
    "likelihood": "likely",
    "text": "The economy recovers only slowly: the OECD forecasts growth of 0.8% in 2026, 1.0% in 2027 and 1.2% in 2028.",
    "refs": [
-    9
+    10
    ]
   },
   {
    "likelihood": "likely",
    "text": "A new president is elected in 2028. Alexander Van der Bellen has served two terms and cannot run again.",
    "refs": [
-    11,
-    12,
-    13
+    14,
+    15,
+    16
    ]
   },
   {
@@ -85,8 +88,8 @@
    "date": "2028-10-17",
    "text": "Presidential election, expected date",
    "refs": [
-    11,
-    12
+    14,
+    15
    ]
   },
   {
@@ -94,7 +97,7 @@
    "text": "Latest date for the next election to the National Council",
    "refs": [
     4,
-    11
+    14
    ]
   }
  ],
@@ -122,10 +125,10 @@
    ],
    "refs": [
     2,
-    23,
-    24,
-    25,
-    26
+    26,
+    27,
+    28,
+    29
    ]
   },
   {
@@ -140,8 +143,8 @@
    ],
    "refs": [
     2,
-    27,
-    28
+    30,
+    31
    ]
   },
   {
@@ -174,7 +177,7 @@
    ],
    "refs": [
     2,
-    29
+    32
    ]
   },
   {
@@ -191,8 +194,8 @@
    ],
    "refs": [
     2,
-    30,
-    31
+    33,
+    34
    ]
   }
  ],
@@ -200,7 +203,7 @@
   "text": "There is no armed conflict on Austrian territory. The nearest case is a terrorism plot: in May 2026 a court in Vienna sentenced a 21-year-old man to 15 years in prison for taking part in the 2024 Vienna terrorism plot.",
   "refs": [
    1,
-   10
+   13
   ],
   "groups": []
  },
@@ -211,29 +214,29 @@
     "title": "Population",
     "text": "Austria reached 9 million people in 2023, only because migration made up for more deaths than births. About 27.8% of residents had a migrant background in 2024, among the highest shares in the EU. A woman has 1.3 children on average. The UN expects the population to fall from now on, to 8.72 million in 2050 and 7.4 million in 2100, while the share of people aged 65 or more rises from 22% to 31% by 2050 and the working-age share falls from 64% to 57%. Austria will keep its size only as long as people keep arriving, and the pension system and health care depend on that.",
     "refs": [
-     14,
-     15,
-     16
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "Austrians use AI more than most: 34% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. About 37% of workers are in occupations that it can change, and 8.8% in jobs where most tasks could be automated (2025). The International Labour Organization (ILO) expects changed tasks more often than lost jobs, and office work is the most exposed. In an ageing country this may ease the lack of workers more than it removes jobs. The state uses AI itself: the economy ministry gave AI tools to about 1,200 staff. AI Mission Austria 2030 funded research in 2022 and 2023, a programme for AI skills is being developed for older and rural people, and the Labour Ministry plans an observatory to watch the effect on the labour market.",
     "refs": [
-     14,
      17,
-     18,
-     19,
-     20
+     20,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Temperatures in Austria have risen 1.8 °C since 1950, and the glaciers have lost much of their volume. The cost to the economy is expected to be 4.2 to 5.2 billion euros a year by mid-century: damage to infrastructure, fewer overnight winter tourists because of less snow, and heat-related illness. Alpine winters could become 4 to 6 °C warmer by the end of the century. Austria makes more than half of its electricity from hydropower, and 87% of its electricity came from renewables in 2023, and nuclear power is banned by law. Austrian parties have set climate neutrality by 2040 at the latest as the goal; the national plan to 2030 is a 36% cut in emissions from 2005, and a rise to 48% has been proposed. Rising energy demand in transport and construction pushed emissions up before 2020.",
     "refs": [
-     6,
-     21,
-     22
+     7,
+     24,
+     25
     ]
    }
   ]
@@ -265,6 +268,12 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Nationalrat gibt grünes Licht für Doppelbudget 2027/28 und neuen Finanzrahmen",
+   "url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0724",
+   "date": "2026-07-10",
+   "publisher": "Parlament Österreich"
+  },
+  {
    "title": "Austria",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392311199",
    "date": "2026-12-19"
@@ -283,6 +292,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "WIFO und IHS: Wirtschaft auf leichtem Erholungskurs",
+   "url": "https://orf.at/stories/3451294",
+   "date": "2026-12-17",
+   "publisher": "ORF"
+  },
+  {
+   "title": "Inflation in Österreich im November 2026 bei 3,1 %",
+   "url": "https://www.statistik.at/fileadmin/announcement/2026/12/20261217VPINovember2026.pdf",
+   "date": "2026-12-17",
+   "publisher": "Statistik Austria"
   },
   {
    "title": "List of ongoing armed conflicts",

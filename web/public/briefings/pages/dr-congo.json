@@ -2,7 +2,7 @@
  "id": "dr-congo",
  "name": "DR Congo",
  "asOf": "2026-12-22",
- "summary": "The Democratic Republic of the Congo is fighting M23 rebels in the east and an Ebola epidemic, while the Senate has passed a bill that could let President Tshisekedi seek a third term. The government banned thirteen parties in October.",
+ "summary": "The Democratic Republic of the Congo is fighting M23 rebels in the east and an Ebola epidemic, while a new law on referendums could open the way to a third term for President Tshisekedi. The government banned thirteen parties in October.",
  "system": "Semi-presidential republic",
  "leaders": [
   {
@@ -19,27 +19,34 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Félix Tshisekedi won a second term in December 2023 with 73% of the vote. Church observers reported many irregularities. His Sacred Union coalition won more than 90% of the National Assembly seats. In June 2026 the Senate unanimously adopted a bill to amend the constitution, which would allow a referendum that lets Tshisekedi seek a third term. In October the government banned thirteen political parties, among them the PPRD and LGD. Freedom House rated the country \"not free\" in 2025.",
+   "text": "Félix Tshisekedi won a second term in December 2023 with 73% of the vote. Church observers reported many irregularities. His Sacred Union coalition won more than 90% of the National Assembly seats. In November 2026 he signed a law on referendums, which the opposition sees as a way to a third term after 2028. The election commission adopted the rules in December, but no date or question is set. In October, after the former president Joseph Kabila founded a rebel coalition, the government banned the activities of thirteen parties, among them the LGD and Kabila's PPRD, which a court then dissolved. In December parliament adopted a 2027 budget of more than 25 billion US dollars. Freedom House rated the country \"not free\" in 2025.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Security",
-   "text": "The M23 rebels occupy Goma and other ground in the east. In October the former president Joseph Kabila announced a rebel group, the Front for the Refoundation of the Nation, that includes the AFC and M23; the United States sanctioned him in April. The army retook Uvira in January and a drone strike killed the M23 spokesperson in February. In December the rebels took the town of Sange in South Kivu and moved on Uvira again; on 21 December they were less than 30 km away, local sources said. The ADF and CODECO armed groups killed dozens of civilians in Ituri and North Kivu. Uganda said in November that it would withdraw its forces from Lubero.",
+   "text": "The M23 rebels occupy Goma and other ground in the east. In October the former president Joseph Kabila announced a rebel group, the Front for the Refoundation of the Nation, that includes the AFC and M23; the United States sanctioned him in April. The army retook Uvira in January and a drone strike killed the M23 spokesperson in February. In December the rebels moved on Uvira again. Local sources said that they took the town of Sange, about 36 km to the north, on 20 December; the army denies this. The UN extended its mission MONUSCO to December 2027. The ADF and CODECO armed groups killed dozens of civilians in Ituri and North Kivu. Uganda said in November that it would withdraw its forces from Lubero.",
    "refs": [
     2,
-    4,
-    5
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Society",
-   "text": "An Ebola outbreak (Bundibugyo virus) was confirmed in Ituri Province in May 2026. By August it was the deadliest in the history of the country, with at least 2,325 deaths by government figures. Authorities banned gatherings in several provinces, and neighbours closed borders. A vaccine trial began in Bunia in October. Landslides at the Rubaya mines killed more than 400 people in January and at least 200 in March.",
+   "text": "An Ebola outbreak (Bundibugyo virus) was confirmed in Ituri Province in May 2026. It is the deadliest in the history of the country: 13,392 cases and 6,710 deaths were confirmed in eight provinces by 15 December, most of them in Ituri and North Kivu. Authorities banned gatherings in several provinces, and neighbours closed borders. A vaccine trial began in Bunia in October. Consumer prices rose by 7.25% in the first nine months of 2026, partly because of the war and the epidemic, the central bank said. Landslides at the Rubaya mines killed more than 400 people in January and at least 200 in March.",
    "refs": [
-    2
+    2,
+    11,
+    12
    ]
   },
   {
@@ -53,9 +60,11 @@
  "expected": [
   {
    "likelihood": "open",
-   "text": "Whether Tshisekedi can stand for a third time is undecided. The Senate has passed the bill that would allow a referendum; it depends on whether and when that referendum is held and approved.",
+   "text": "Whether Tshisekedi can stand for a third time is undecided. He signed a law on how to hold a referendum on 9 November, and the election commission adopted the rules on 16 December, but no date is set.",
    "refs": [
-    2
+    2,
+    4,
+    5
    ]
   },
   {
@@ -63,7 +72,7 @@
    "text": "The next general elections are due in December 2028. The 2023 vote saw alleged fraud, and the insurgency in the east continues.",
    "refs": [
     3,
-    27
+    36
    ]
   },
   {
@@ -71,7 +80,7 @@
    "text": "The economy keeps growing fast: the World Bank projects growth to average 5.1% a year in 2026–2028. Growth rests on mining, which creates few jobs, and most people remain poor.",
    "refs": [
     1,
-    9
+    16
    ]
   },
   {
@@ -79,7 +88,7 @@
    "text": "Nobody can say when the conflict in the east and the Ebola epidemic will end. Both depend on the fighting around Goma, Uvira and the Ituri region and on how well the health response works.",
    "refs": [
     2,
-    5
+    9
    ]
   }
  ],
@@ -88,8 +97,8 @@
    "date": "2028-12",
    "text": "Latest date for the next presidential and parliamentary elections",
    "refs": [
-    27,
-    28
+    36,
+    37
    ]
   }
  ],
@@ -103,11 +112,15 @@
   "seats": 500
  },
  "partiesNote": {
-  "text": "Deputies sit in groups, and the seats shown are those of the group of each party, or of the party itself where no group is named. The Sacred Union coalition that backs President Tshisekedi won more than 90% of the seats in 2023. Many more small parties and groups also sit in the Assembly. The government banned thirteen parties, including the PPRD, in October 2026.",
+  "text": "Deputies sit in groups, and the seats shown are those of each party's group, or of the party itself where no group is named. The Sacred Union, the coalition of President Tshisekedi, won more than 90% of the seats in 2023. The MLC, whose leader is deputy prime minister, the UNC and the PALU belong to it. Many more small parties and groups also sit in the Assembly. A separate wing of the PALU wants a dialogue that includes the rebels. The government banned thirteen parties in October 2026.",
   "refs": [
    2,
    3,
-   28
+   6,
+   37,
+   44,
+   45,
+   46
   ]
  },
  "parties": [
@@ -121,47 +134,25 @@
     "Give President Tshisekedi 'additional time' beyond the end of his last term in 2028, because of the war in the east"
    ],
    "refs": [
-    28,
-    35,
-    36
+    37,
+    47,
+    48
    ]
   },
   {
    "name": "Movement for the Liberation of the Congo",
    "short": "MLC",
-   "role": "opposition",
+   "role": "government",
    "position": "Christian democratic, nationalist, economic liberal",
    "seats": 19,
-   "aims": [],
-   "refs": [
-    28,
-    37
-   ]
-  },
-  {
-   "name": "Together for the Republic",
-   "short": "EPR",
-   "role": "opposition",
-   "position": "Liberal",
-   "seats": 18,
-   "aims": [],
-   "refs": [
-    28,
-    38
-   ]
-  },
-  {
-   "name": "Union for the Congolese Nation",
-   "short": "UNC",
-   "role": "opposition",
-   "position": "Centre-left",
-   "seats": 14,
    "aims": [
-    "Private sector growth, job creation and poverty reduction",
-    "More transparency and accountability in government"
+    "A national dialogue that starts in the 26 provinces, with the direct participation of the population",
+    "Peace, national unity, security and state sovereignty as the main subjects of that dialogue"
    ],
    "refs": [
-    39
+    37,
+    44,
+    49
    ]
   },
   {
@@ -170,9 +161,47 @@
    "role": "support",
    "position": "Lumumbist, left-wing nationalist",
    "seats": 17,
-   "aims": [],
+   "aims": [
+    "A national dialogue organised by the legal institutions on Congolese soil, without people involved in deadly violence",
+    "Defend the country's unity, territory and sovereignty, behind the president and the army"
+   ],
    "refs": [
-    40
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "name": "Union for the Congolese Nation",
+   "short": "UNC",
+   "role": "support",
+   "position": "Centre-left",
+   "seats": 14,
+   "aims": [
+    "Private sector growth, job creation and poverty reduction",
+    "More transparency and accountability in government"
+   ],
+   "refs": [
+    45,
+    53
+   ]
+  },
+  {
+   "name": "Together for the Republic",
+   "short": "EPR",
+   "role": "opposition",
+   "position": "Liberal",
+   "seats": 18,
+   "aims": [
+    "No third term for the president and no change of the constitution by referendum",
+    "Elections on time in 2028",
+    "A common front of all political forces that defend the constitution",
+    "An effective chain of command and an end to the theft of army funds, to free the east"
+   ],
+   "refs": [
+    37,
+    54,
+    55
    ]
   }
  ],
@@ -180,12 +209,12 @@
   "text": "More than 120 armed groups are active in the east. The Uppsala Conflict Data Program counted 8,860 deaths in armed conflict in 2025 and 2,374 in the first three quarters of 2026 (provisional). The main war is with the M23 rebels, who hold Goma. The DRC, the UN and the United States say that Rwanda backs them and fights beside them; Rwanda denies supporting the group. Rwanda and the DRC signed a peace agreement on 27 June 2025, but fighting goes on and Rwandan troops remain there. Talks in Doha move slowly. Burundi has sent troops to help the army, and Uganda has had forces in the east. Joseph Kabila founded a rebel coalition, the FRN, on 12 October 2026.",
   "refs": [
    2,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
   ],
   "groups": [
    {
@@ -198,16 +227,17 @@
     "aims": [
      "Stated at its start: human rights, democracy and good governance"
     ],
-    "now": "Joined the Front for the Refoundation of the Nation, founded by former president Joseph Kabila on 12 October 2026. Withdrew from Uvira in January, and the army retook the city. In December the coalition took the town of Sange and came within 30 km of Uvira again.",
+    "now": "Joined the Front for the Refoundation of the Nation, founded by former president Joseph Kabila on 12 October 2026. Withdrew from Uvira in January, and the army retook the city. On 20 December the coalition reportedly took Sange, about 36 km from Uvira; the army denies it.",
     "refs": [
      2,
-     4,
-     5,
-     7,
      8,
-     11,
-     12,
-     13
+     9,
+     10,
+     14,
+     15,
+     18,
+     19,
+     20
     ]
    },
    {
@@ -215,18 +245,20 @@
     "short": "ADF",
     "stance": "fights",
     "kind": "Jihadists of Ugandan origin, Islamic State branch",
-    "area": "Ituri and North Kivu",
-    "strength": "About 700 fighters (2026 estimate); the CIA gives 1,500 to 2,000",
+    "area": "Ituri and North Kivu; since 2026 also Tshopo and Haut-Uélé",
+    "strength": "1,500 to 2,000 members, about 600 of them adult male fighters (2026, UN)",
     "aims": [
      "An Islamic state, since it pledged allegiance to Islamic State in 2019; its 1997 manifesto aimed to overthrow the Ugandan government"
     ],
-    "now": "Its larger faction pledged allegiance to Islamic State in 2019. It killed at least 43 civilians in Mambasa on 2 April 2026 and 33 in North Kivu on 6 November. The UN sanctions the group.",
+    "now": "Its larger faction pledged allegiance to the Islamic State in 2019. UN experts count over 80 attacks with more than 400 deaths from January to May 2026. On 5 November it attacked the village of Cantine in North Kivu; the WHO reported 66 civilians killed. The UN sanctions the group.",
     "refs": [
      2,
-     10,
-     14,
-     15,
-     16
+     17,
+     21,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -242,7 +274,7 @@
     "now": "An attack by CODECO on 9 May 2026 killed at least 69 people in Ituri.",
     "refs": [
      2,
-     17
+     26
     ]
    },
    {
@@ -255,7 +287,7 @@
     "aims": [],
     "now": "Has attacked the army and Teke civilians since June 2022, as Yaka and other groups move into land that the Teke traditionally live on. The Catholic Church counts more than 3,000 dead and 550,400 displaced.",
     "refs": [
-     18
+     27
     ]
    },
    {
@@ -268,8 +300,8 @@
     "aims": [],
     "now": "Began as a self-defence militia against ethnic violence and land conflicts and is now an affiliate of M23 in the war with the army.",
     "refs": [
-     7,
-     19
+     14,
+     28
     ]
    },
    {
@@ -282,8 +314,8 @@
     "aims": [],
     "now": "Rwanda and M23 accuse the DRC of working with it, and the DRC denies this. It is one of the last Rwandan rebel groups in the DRC.",
     "refs": [
-     7,
-     20
+     14,
+     29
     ]
    },
    {
@@ -298,10 +330,10 @@
     ],
     "now": "Has fought on the side of the army against M23 since March 2024. Its members include the NDC-Renovated, which holds large parts of North Kivu, and RUD-Urunana.",
     "refs": [
-     8,
-     21,
-     22,
-     23
+     15,
+     30,
+     31,
+     32
     ]
    },
    {
@@ -316,9 +348,9 @@
     ],
     "now": "Fighters under Gédéon Kyungu Mutanga captured Mitwaba on 29 January 2022 and again declared the aim of independence for Katanga. The Katanga insurgency has gone on in various forms since 1963, and a new group, the MDKC, joined it in 2026.",
     "refs": [
-     24,
-     25,
-     26
+     33,
+     34,
+     35
     ]
    }
   ]
@@ -331,7 +363,7 @@
     "text": "A woman in the DRC has 5.8 children on average, and the median age is 16. The UN expects the population to grow from 116 million now to 218 million in 2050 and 431 million in 2100, when the fertility rate would reach 2.2. Half of the people are of working age now, and the UN expects 59% by 2050. That gives the country a large workforce, but only if schools, power and jobs grow as quickly. Only 12% of formal workers are in the social security fund, so most people have no pension or other protection.",
     "refs": [
      1,
-     29
+     38
     ]
    },
    {
@@ -339,34 +371,34 @@
     "text": "Few jobs in the DRC are open to change by AI. About 8% of workers had an occupation that generative AI can change in 2020, and 0.5% one where most tasks can be automated. In early 2026 about 9% of people aged 15 to 64 used a generative AI tool, half the world figure of 18.8%. The limit is power: less than a quarter of the people have electricity, and 52% have water services. The World Bank sees the gain for poor countries in help with medical diagnosis, farm advice, teaching and tax collection, but only where electricity, internet and skills exist. The African Union has a continental AI strategy.",
     "refs": [
      1,
-     30,
-     31,
-     32,
-     33,
-     34
+     39,
+     40,
+     41,
+     42,
+     43
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was 5.5% in 2025, and the World Bank expects an average of 5.1% in 2026–2028, led by mining. Mining creates few jobs: poverty is 81.1% at $3 a day. The World Bank says that the gain has to come from other sectors, as mining output growth slows when the big projects mature. Conflict in the east raises the security spending that the state could use elsewhere. A new economic agreement of November 2025 aims to stabilise trade and resources across the border.",
     "refs": [
-     9
+     16
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The DRC holds the largest forest carbon store in Africa, about 23 billion tonnes. Over 70% of its greenhouse gas emissions come from land use, mostly from clearing forest for charcoal and slash-and-burn farms. Projections expect more drought and less rain in the west by 2100, and the coast is expected to recede by 50 to 100 metres. The 2021 climate plan promises a 21% cut by 2030 if international help comes. A 1 GW solar plant is in development, and the African Development Bank aims to raise the share of people with electricity, now under a quarter.",
     "refs": [
-     32
+     41
     ]
    },
    {
     "title": "Power and security",
     "text": "In the east, more than 120 armed groups act, key territories remain under rebel influence, and the peace deals of 2025 have not brought disarmament or the integration of fighters. Separatist movements exist in Katanga, Kivu, Kasai and Équateur, and the one in Katanga has armed groups. In the long run the question is whether Kinshasa can extend its power over a country this large, or whether regional powers and rebels keep deciding who rules the east.",
     "refs": [
-     8,
-     9,
-     25
+     15,
+     16,
+     34
     ]
    }
   ]
@@ -388,6 +420,30 @@
    "date": "2026-09-27"
   },
   {
+   "title": "Référendum en RDC: la CENI adopte les mesures d’application de la loi promulguée",
+   "url": "https://actualite.cd/2026/12/17/referendum-en-rdc-la-ceni-adopte-les-mesures-dapplication-de-la-loi-promulguee",
+   "date": "2026-12-17",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "Congo Sets Rules for a Possible Referendum",
+   "url": "https://www.riotimesonline.com/congo-ceni-referendum-rules-2026/",
+   "date": "2026-12-17",
+   "publisher": "The Rio Times"
+  },
+  {
+   "title": "RDC : treize partis politiques suspendus, le PPRD dissous, l’ONU alerte sur le rétrécissement de l’espace civique",
+   "url": "https://actualite.cd/index.php/2026/12/18/rdc-treize-partis-politiques-suspendus-le-pprd-dissous-lonu-alerte-sur-le-retrecissement",
+   "date": "2026-12-18",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "Congo-Kinshasa: Le Parlement clôture sa session de septembre, marquée par l'adoption du budget 2027 et plusieurs textes majeurs",
+   "url": "https://fr.allafrica.com/stories/202612160634.html",
+   "date": "2026-12-16",
+   "publisher": "Radio Okapi (allAfrica)"
+  },
+  {
    "title": "Portal:Current events/2026 December 20",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392840800",
    "date": "2026-12-22"
@@ -396,6 +452,24 @@
    "title": "Portal:Current events/2026 December 21",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392881645",
    "date": "2026-12-22"
+  },
+  {
+   "title": "RDC : alors que le FRN poursuit ses offensives vers Uvira, l’ONU ouvre la voie à une présence de la MONUSCO au Sud-Kivu",
+   "url": "https://actualite.cd/index.php/2026/12/21/rdc-alors-que-le-frn-poursuit-ses-offensives-vers-uvira-lonu-ouvre-la-voie-une-presence",
+   "date": "2026-12-21",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+   "date": "2026-12-17",
+   "publisher": "European Centre for Disease Prevention and Control"
+  },
+  {
+   "title": "RDC: le CPM de la BCC maintient le taux directeur à 12,5% et reste vigilant face aux risques macroéconomiques",
+   "url": "https://actualite.cd/2026/10/09/rdc-le-cpm-de-la-bcc-maintient-le-taux-directeur-125-et-reste-vigilant-face-aux-risques",
+   "date": "2026-10-09",
+   "publisher": "Actualite.cd"
   },
   {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
@@ -454,6 +528,18 @@
    "url": "https://en.wikipedia.org/wiki/Allied_Democratic_Forces",
    "date": "2026-12-21",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Twenty-third report of the Secretary-General on the threat posed by ISIL (Da’esh)",
+   "url": "https://www.ecoi.net/en/file/local/2143668/n2618511.pdf",
+   "date": "2026-07-31",
+   "publisher": "UN Security Council"
+  },
+  {
+   "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
+   "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
+   "date": "2026-12-02",
+   "publisher": "Human Rights Watch"
   },
   {
    "title": "CODECO",
@@ -550,6 +636,24 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Dialogue national : Jean-Pierre Bemba salue l’approche « innovante » de Félix Tshisekedi",
+   "url": "https://actualite.cd/2026/08/29/dialogue-national-jean-pierre-bemba-salue-lapproche-innovante-de-felix-tshisekedi-et",
+   "date": "2026-08-29",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "UNC : la direction politique nationale convoquée ce jeudi après la fronde contre Vital Kamerhe",
+   "url": "https://actualite.cd/2026/11/26/unc-la-direction-politique-nationale-convoquee-ce-jeudi-apres-la-fronde-contre-vital",
+   "date": "2026-11-26",
+   "publisher": "Actualite.cd"
+  },
+  {
+   "title": "Dialogue en RDC : Palu Gizenga plaide pour la participation de tous les Congolais, même ceux qui ont pris les armes",
+   "url": "https://actualite.cd/2026/07/23/dialogue-en-rdc-palu-gizenga-plaide-pour-la-participation-de-tous-les-congolais-meme",
+   "date": "2026-07-23",
+   "publisher": "Actualite.cd"
+  },
+  {
    "title": "Union for Democracy and Social Progress",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388986379",
    "date": "2026-12-01"
@@ -566,9 +670,21 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Together for the Republic",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036562",
+   "title": "Unified Lumumbist Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388991658",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Le Parti lumumbiste Unifié plaide pour un dialogue organisé en RDC",
+   "url": "https://acp.cd/nation/le-parti-lumumbiste-unifie-plaide-pour-un-dialogue-organise-en-rdc/",
+   "date": "2026-02-08",
+   "publisher": "Agence Congolaise de Presse"
+  },
+  {
+   "title": "Kinshasa : un parti politique dénonce l’usurpation de sa dénomination par des dissidents",
+   "url": "https://acp.cd/urbain/kinshasa-un-parti-politique-denonce-lusurpation-de-sa-denomination-par-des-dissidents/",
+   "date": "2026-11-11",
+   "publisher": "Agence Congolaise de Presse"
   },
   {
    "title": "Union for the Congolese Nation",
@@ -576,9 +692,15 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Unified Lumumbist Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388991658",
+   "title": "Together for the Republic",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389036562",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Congo-Kinshasa: 2028 - Ensemble pour la République contre un éventuel glissement du cycle électoral",
+   "url": "https://fr.allafrica.com/stories/202605100139.html",
+   "date": "2026-05-10",
+   "publisher": "Radio Okapi (allAfrica)"
   }
  ]
 }
