@@ -13,35 +13,40 @@
   {
    "role": "Prime Minister",
    "name": "Saleumxay Kommasith",
-   "party": null
+   "party": "Lao People's Revolutionary Party"
   }
  ],
  "situation": [
   {
    "title": "Politics",
-   "text": "The Lao People's Revolutionary Party is the only legal party, and the constitution gives it the leading role in the state. At its 12th Congress, on 8 January 2026, it re-elected Thongloun Sisoulith as general secretary. The parliamentary election of 22 February 2026 gave the party 169 of 175 seats, and six independents, vetted by the party, took the rest. Observers do not consider the vote free or fair, and independent monitoring is not permitted. No organised opposition exists.",
+   "text": "The Lao People's Revolutionary Party is the only legal party, and the constitution gives it the leading role in the state. At its 12th Congress, on 8 January 2026, it re-elected Thongloun Sisoulith as general secretary. The parliamentary election of 22 February 2026 gave the party 169 of 175 seats, and six independents, vetted by the party, took the rest. Observers do not consider the vote free or fair, and independent monitoring is not permitted. No organised opposition exists. In October the assembly elected Saleumxay Kommasith, a former foreign minister, as prime minister by a unanimous vote. His predecessor, Sonexay Siphandone, became president of the assembly.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Laos is a lower-middle income economy that mixes market practice with state control and depends on foreign investment. Subsistence farming gives a large share of output and most jobs. The country sells hydroelectric power to Thailand and Vietnam, and it hopes to attract investment in mining. Inflation was 7.7% in 2025. On 24 November 2026 the UN trade body confirmed that Laos graduates from Least Developed Country status.",
+   "text": "Laos is a lower-middle income economy that mixes market practice with state control and depends on foreign investment. Subsistence farming gives a large share of output and most jobs. The country sells hydroelectric power to Thailand and Vietnam, and it hopes to attract investment in mining. For 2026 the government expects growth of 5.1%, the World Bank only 3.8%. Inflation was 7.7% in 2025 and again 7.7% in November 2026, while the central bank wants less than 7%. On 24 November 2026 Laos graduated from Least Developed Country status.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Security",
    "text": "On 1 October 2026 police at Luang Prabang International Airport stopped a private jet from Malaysia that planned to fly methamphetamine to the Philippines. Malaysia and the Philippines opened a joint investigation, because a Filipino politician is suspected to have been involved.",
    "refs": [
-    5
+    7
    ]
   }
  ],
@@ -52,14 +57,15 @@
    "refs": [
     2,
     3,
-    11
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays moderate: the World Bank forecasts 3.8% for 2026 and 3.7% in both 2027 and 2028, after 4.8% in 2025.",
+   "text": "Growth stays moderate: the World Bank forecasts 3.8% for 2026 and 3.7% in both 2027 and 2028, after 4.8% in 2025. The government is more hopeful, with 5.1% for 2026.",
    "refs": [
-    7
+    6,
+    9
    ]
   },
   {
@@ -67,7 +73,7 @@
    "text": "It is open how far Laos can use its hydropower, mining and rail link to raise incomes. The government wants foreign investment for these, while subsistence farming still gives most of the jobs. The result depends on how much investment arrives.",
    "refs": [
     1,
-    6
+    8
    ]
   }
  ],
@@ -76,7 +82,7 @@
    "date": "2031-02",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -94,7 +100,7 @@
   "refs": [
    2,
    3,
-   20
+   24
   ]
  },
  "parties": [
@@ -111,16 +117,16 @@
    "refs": [
     1,
     4,
-    6
+    8
    ]
   }
  ],
  "armed": {
   "text": "A low-intensity insurgency has gone on in Laos since 1975, by former members of the Secret Army, royalists and Hmong fighters against the communist state. Deaths were counted at 5 to 75 in 2025 and 1 in 2026. The remnants of the royalist insurgency are severely depleted, kept alive by an occasionally active guerrilla force of several thousand or so people. The arrest of Vang Pao in the United States in June 2007 is said to have ended various attempts by Hmong, royalists and right-wing rebels to overthrow the government. The Congress of World Hmong People stands for a Hmong state or autonomous area in northern Laos, called ChaoFa Hmong.",
   "refs": [
-   8,
-   9,
-   10
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -132,34 +138,34 @@
     "text": "A woman in Laos has 2.3 children on average, down from more than 6 in 1980, and the UN expects 1.9 in 2050. The population still grows from 8.0 million now (a national estimate gave 7.8 million in 2024) to 9.8 million in 2050 and peaks at 10.2 million around 2068, then falls to 9.3 million in 2100. The median age rises from 25 to 33 by 2050, and the share of people aged 65 or more doubles from 5% to 10%. The share of working-age people grows to 69%, which could help the economy if there are jobs for them, but the World Bank says young people aged 15 to 24 are more likely than others to be inactive, and that good jobs are few.",
     "refs": [
      1,
-     12,
-     13
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "AI is used little: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. In 2017 about 13% of workers had a job that AI can change, and 0.9% a job where most tasks can be automated. Agriculture is still the main source of work, and most workers are informal or in low-productivity jobs, so the first effects are likely to be in the few offices and services. Laos loses skilled workers to higher wages in Thailand, and the World Bank's hope that AI helps with teaching or medical diagnosis in poorer countries needs reliable power and internet to come true.",
     "refs": [
-     13,
-     14,
-     15,
-     16
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "Growth averaged 5.3% a year from 2015 to 2024 and poverty fell from 24.6% to 15%, but it came from capital-intensive industries that created few good jobs. Debt distress limits what the state can do, and the economy is exposed to fuel prices. Laos left the UN list of least developed countries in November 2026. Health and schooling fall behind its neighbours: stunting affects almost a third of children under five. A child born now would only be half as productive as with full health and schooling, and the lack of skilled labour deters investment.",
     "refs": [
-     13
+     17
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Hydropower gave 80% of electricity in 2023 and 75% of it was exported, mostly to China, Vietnam and Thailand, which earned Laos the name \"battery of Southeast Asia\"; electricity was 15% of exports in 2024. The state power company sells at home below the cost of production. Coal still made up 38% of the energy mix. More dams and a growing population add to the pressure on forests: logs are still smuggled to China and Vietnam despite a ban on timber exports since 2016. Laos is in a region among the most vulnerable to climate change.",
     "refs": [
-     17,
-     18,
-     19
+     21,
+     22,
+     23
     ]
    }
   ]
@@ -186,6 +192,18 @@
    "date": "2026-12-05"
   },
   {
+   "title": "Laos names veteran diplomat with international outlook to be new prime minister",
+   "url": "https://ca.news.yahoo.com/laos-names-veteran-diplomat-international-150158451.html",
+   "date": "2026-10-06",
+   "publisher": "AP (Yahoo News)"
+  },
+  {
+   "title": "Laos National Assembly elects new PM, Assembly President, sets national agenda",
+   "url": "https://asianews.network/laos-national-assembly-elects-new-pm-assembly-president-sets-national-agenda/",
+   "date": "2026-10",
+   "publisher": "Vientiane Times (Asia News Network)"
+  },
+  {
    "title": "2026 in Laos",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389307313",
    "date": "2026-12-03"
@@ -199,6 +217,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Laos' inflation rate remains steady at 7.7 per cent in November",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/laos039-inflation-rate-remains-steady-at-77-per-cent-in-november",
+   "date": "2026-11-29",
+   "publisher": "Xinhua (The Star)"
+  },
+  {
+   "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+   "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
+   "date": "2026-11-30",
+   "publisher": "World Trade Organization"
   },
   {
    "title": "List of ongoing armed conflicts",

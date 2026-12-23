@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Ruto won the 2022 election with 50.49% of the vote against Raila Odinga, who died in 2025. Protests that began against the Finance Bill of 2024 go on: in June 2026 the government announced compensation for 2,000 victims of abuses linked to protests, while 355 people were reportedly arrested without cause at memorial marches. On 30 June the High Court ordered a new cabinet because it broke the two-thirds gender rule. On 3 September the High Court ruled that former presidents may not lead parties, and Uhuru Kenyatta left the leadership of Jubilee. The opposition is split.",
+   "text": "Ruto won the 2022 election with 50.49% of the vote against Raila Odinga, who died in 2025. Protests that began against the Finance Bill of 2024 go on: in June 2026 the government announced compensation for 2,000 victims of abuses linked to protests, while 355 people were reportedly arrested without cause at memorial marches. On 30 June the High Court ordered a new cabinet within 120 days, because it broke the two-thirds gender rule; the government let the deadline pass and has appealed. On 3 September the High Court ruled that former presidents may not lead parties, and Uhuru Kenyatta handed the leadership of Jubilee to Fred Matiang'i, its candidate for president. The opposition is split.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Kenya has the largest economy in East Africa and grows by 4% to 5% a year. Remittances from Kenyans abroad make up over 3.4% of output. Around 30% of workers are in farming. In September Ruto ordered a crackdown on foreigners working in small shops and ordered Tata Chemicals to leave, accusing it of exporting soda ash and not processing it at home. The groundbreaking of the planned Ksh.2 trillion Dangote East Africa Refinery took place on 30 September.",
+   "text": "Kenya has the largest economy in East Africa and grows by 4% to 5% a year. Inflation rose to 7.6% in November, the highest rate since June 2023, because of costly food and transport. Remittances from Kenyans abroad make up over 3.4% of output. Around 30% of workers are in farming. In September Ruto ordered a crackdown on foreigners working in small shops and ordered Tata Chemicals to leave, accusing it of exporting soda ash and not processing it at home. The groundbreaking of the planned Ksh.2 trillion Dangote East Africa Refinery took place on 30 September.",
    "refs": [
     1,
-    4,
-    5,
-    6
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -50,7 +54,7 @@
    "text": "The general election takes place on 10 August 2027, and Ruto runs for a second term. The slogans \"Wantam\" (one term) and \"Tutam\" (two terms) reflect competing positions on whether he should serve again. The campaign is expected to turn on the cost of living, taxation, unemployment and corruption.",
    "refs": [
     3,
-    13
+    18
    ]
   },
   {
@@ -64,8 +68,8 @@
    "likelihood": "likely",
    "text": "Growth stays around 4% to 5%: the World Bank forecasts 4.6% in 2026 and an average of 4.4% to 4.8% a year in the medium term.",
    "refs": [
-    6,
-    14
+    9,
+    19
    ]
   },
   {
@@ -83,7 +87,7 @@
    "text": "General election: president, National Assembly, Senate, governors",
    "refs": [
     3,
-    13
+    18
    ]
   }
  ],
@@ -97,12 +101,13 @@
   "seats": 349
  },
  "partiesNote": {
-  "text": "Parties sit in two coalitions: Kenya Kwanza, led by the president, and Azimio la Umoja. Counts of the roles differ: one count places all of Azimio in government, while other accounts call it the main opposition. The roles below follow the most recent reports. Rigathi Gachagua's party, the DCP, has one seat, won in a by-election in July.",
+  "text": "Parties sit in two coalitions: Kenya Kwanza, led by the president, and Azimio la Umoja. Counts of the roles differ: one count places all of Azimio in government, while other accounts call it the main opposition. The roles below follow the most recent reports. Rigathi Gachagua's party, the DCP, has one seat, won in a by-election in July. The Amani National Congress had merged into Ruto's party, but in January 2026 the High Court declared this void; its leaders have appealed.",
   "refs": [
    1,
    3,
-   23,
-   24
+   28,
+   29,
+   30
   ]
  },
  "parties": [
@@ -119,8 +124,8 @@
    ],
    "refs": [
     3,
-    25,
-    26
+    31,
+    32
    ]
   },
   {
@@ -135,9 +140,9 @@
     "Fight corruption and improve debt management"
    ],
    "refs": [
-    23,
-    26,
-    27
+    28,
+    32,
+    33
    ]
   },
   {
@@ -148,8 +153,8 @@
    "seats": 7,
    "aims": [],
    "refs": [
-    23,
-    28
+    28,
+    34
    ]
   },
   {
@@ -158,10 +163,17 @@
    "role": "government",
    "position": "Social democratic",
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Re-elect President William Ruto in 2027",
+    "Stay a party of its own instead of merging with the president's United Democratic Alliance",
+    "Protect the reforms that give sugar cane growers more power, and curb sugar imports"
+   ],
    "refs": [
-    23,
-    29
+    28,
+    35,
+    36,
+    37,
+    38
    ]
   },
   {
@@ -170,11 +182,19 @@
    "role": "opposition",
    "position": "Conservative",
    "seats": 30,
-   "aims": [],
+   "aims": [
+    "Abolish the housing levy on workers",
+    "Raise the limit for income free of tax to 35,000 shillings",
+    "Review the state budget to end wasteful spending",
+    "Clear rules and equal treatment for all investors"
+   ],
    "refs": [
     1,
-    23,
-    30
+    5,
+    6,
+    28,
+    39,
+    40
    ]
   },
   {
@@ -183,21 +203,27 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 26,
-   "aims": [],
+   "aims": [
+    "Audit public programmes and recover stolen public money",
+    "Lower taxes on basic goods and services",
+    "Raise energy capacity to 6,000 megawatts",
+    "Change how health care is financed, and hire by merit in the public service"
+   ],
    "refs": [
     3,
-    24
+    29,
+    41
    ]
   }
  ],
  "armed": {
   "text": "Kenya has no large war on its own ground, but the Somali civil war, in which the jihadist group al-Shabaab fights, spills over into the country. The Uppsala Conflict Data Program counted 70 deaths in armed conflict in Kenya in 2025 and 3 in the first three quarters of 2026. Al-Shabaab has carried out large attacks in Kenya before, such as the one that killed 67 people at the Westgate shopping mall in Nairobi in 2013. Separatist movements also exist: the Mombasa Republican Council on the coast proposes a Mombasa Republic, and among the Somali people of the north-east some propose independence or union with Somalia.",
   "refs": [
-   7,
-   8,
-   9,
-   10,
-   11
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -206,17 +232,18 @@
     "stance": "fights",
     "kind": "Jihadists, al-Qaeda branch in East Africa",
     "area": "Mainly in Somalia; in Kenya it is active in a more limited way",
-    "strength": "7,000 to 12,000 fighters (UN estimate, 2023)",
+    "strength": "7,000 to 12,000 fighters (2023, UN); up to 18,000 (2026, US Congress researchers)",
     "aims": [
      "Overthrow of Somalia's government, the exit of foreign forces and an Islamic state under its own reading of sharia",
      "A common aim among its factions: one Islamic state for the Somali-inhabited areas of East Africa"
     ],
     "now": "Holds a network of mostly rural areas in southern and central Somalia and calls it the Islamic Wilayaat of Somalia. Many states list it as a terrorist organisation, and the UN Security Council and the EU impose sanctions on it.",
     "refs": [
-     7,
-     8,
      11,
-     12
+     12,
+     15,
+     16,
+     17
     ]
    }
   ]
@@ -228,37 +255,37 @@
     "title": "Population",
     "text": "The UN expects Kenya to grow from 58.6 million people in 2026 to 83.6 million in 2050, and to peak near 104 million around 2098. A woman has 3.1 children on average now, down from 5.1 in 2000, and the UN expects 2.4 in 2050. The median age rises from 20 to 26, so for the next decades many young people will look for work each year. That is a gain only if jobs follow: only about one job in six is in the formal sector.",
     "refs": [
-     14,
-     15
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 9% of people aged 15 to 64 used a generative AI tool, half the world figure of 18.8% (a Microsoft estimate). In 2021 about 10% of workers were in occupations that AI can change, and only 0.5% in jobs where most tasks could be automated. Most Kenyan workers are in low-productivity informal work, which gives AI less to change than in an office economy. Kenya has a national AI strategy for 2025 to 2030 that aims at AI infrastructure, data and skills, and a regulatory sandbox. The government, UNDP and Microsoft are creating a skills centre. In farming, a digital registry of 6.4 million farmers and a data-sharing platform could support advice to growers. About a quarter of Kenyans still have no electricity, which limits how far this goes.",
     "refs": [
-     14,
-     16,
-     17,
-     18,
-     19
+     19,
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Vision 2030, launched in 2008, aimed at middle-income status and growth above 10% a year; the World Bank now expects 4.6% in 2026. Poverty is 43.3% at the $3 a day line, and fell by only 2 points in three years. Public debt is 70.6% of GDP, and about a third of state revenue goes to interest payments. The World Bank assesses Kenya as at high risk of debt distress. This leaves little money for schools, power lines and the training that a young workforce needs.",
     "refs": [
-     5,
-     14,
-     20
+     8,
+     19,
+     25
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Droughts last longer, rains are less regular and floods are more frequent. A rise of up to 2.5 °C by 2050 is predicted to make both worse. Farming makes up about a third of the economy and is mostly rain-fed, and the dry north, where people live from herding, is hit hardest. Lake Victoria and Lake Turkana grew between 2010 and 2020 and flooded lakeside communities, and the coast faces sea-level rise of about 3 mm a year. On the other side, most of Kenya's power is renewable: it is the largest geothermal producer in Africa and has the largest wind farm on the continent. Droughts cut hydropower output, but household solar ownership is among the highest in the world.",
     "refs": [
-     19,
-     21,
-     22
+     24,
+     26,
+     27
     ]
    }
   ]
@@ -280,6 +307,24 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Kenya - October 2026: Government fails to comply with court-ordered Cabinet gender-balance deadline",
+   "url": "https://www.idea.int/democracytracker/report/kenya/october-2026",
+   "date": "2026-10",
+   "publisher": "International IDEA, Democracy Tracker"
+  },
+  {
+   "title": "Takeover: Uhuru hands Jubilee leadership to Matiang'i",
+   "url": "https://www.standardmedia.co.ke/politics/article/2001558386/takeover-uhuru-hands-jubilee-leadership-to-matiang-i",
+   "date": "2026-09",
+   "publisher": "The Standard (Kenya)"
+  },
+  {
+   "title": "Matiang’i pledges investor-friendly environment if elected president",
+   "url": "https://www.the-star.co.ke/news/2025-12-29-matiangi-vows-investor-friendly-environment-if-elected-president",
+   "date": "2025-12-29",
+   "publisher": "The Star (Kenya)"
+  },
+  {
    "title": "Kenya",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392776181",
    "date": "2026-12-22"
@@ -293,6 +338,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Inflation rises to 7.6pc, breaches State’s upper limit band",
+   "url": "https://www.businessdailyafrica.com/bd/economy/inflation-rises-to-7-6pc-breaches-state-s-upper-limit-band-11233850",
+   "date": "2026-11-30",
+   "publisher": "Business Daily (Kenya)"
   },
   {
    "title": "Terrorism in Kenya",
@@ -324,6 +375,12 @@
    "url": "https://www.cfr.org/backgrounders/al-shabaab",
    "date": "2022-12-06",
    "publisher": "Council on Foreign Relations"
+  },
+  {
+   "title": "Somalia (In Focus IF10155)",
+   "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10155/IF10155.18.pdf",
+   "date": "2026-07-21",
+   "publisher": "US Congressional Research Service"
   },
   {
    "title": "List of next general elections",
@@ -387,6 +444,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Mudavadi appeals ANC's revival",
+   "url": "https://www.standardmedia.co.ke/crime-and-justice/article/2001548685/mudavadi-appeals-ancs-revival",
+   "date": "2026",
+   "publisher": "The Standard (Kenya)"
+  },
+  {
    "title": "United Democratic Alliance (Kenya)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390670053",
    "date": "2026-12-10"
@@ -413,9 +476,39 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Ruto has fulfilled key promises, so let's reelect him - Wetang'ula",
+   "url": "https://the-star.co.ke/counties/western/2026-07-15-ruto-has-fulfilled-key-promises-so-lets-reelect-him-wetangula",
+   "date": "2026-07-15",
+   "publisher": "The Star (Kenya)"
+  },
+  {
+   "title": "Wetangula's Ford-K reject plans to merge with UDA",
+   "url": "https://www.standardmedia.co.ke/business/amp/politics/article/2001543783/wetangulas-ford-k-reject-plans-to-merge-with-uda",
+   "date": null,
+   "publisher": "The Standard (Kenya)"
+  },
+  {
+   "title": "Kenya: Wetang'ula Backs Farmers, Rejects Bid to Dilute Sugar Sector Reforms",
+   "url": "https://allafrica.com/stories/202608070081.html",
+   "date": "2026-08-07",
+   "publisher": "allAfrica"
+  },
+  {
    "title": "Jubilee Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389024360",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Matiang’i vows to scrap housing levy if elected president",
+   "url": "https://radiokaya.co.ke/matiangi-vows-to-scrap-housing-levy-if-elected-president/",
+   "date": null,
+   "publisher": "Radio Kaya"
+  },
+  {
+   "title": "Kalonzo launches presidential campaign platform, unveils 13-point plan to transform Kenya",
+   "url": "https://www.the-star.co.ke/news/2026-06-07-kalonzos-13-point-campaign-plan-to-transform-kenya",
+   "date": "2026-06-07",
+   "publisher": "The Star (Kenya)"
   }
  ]
 }

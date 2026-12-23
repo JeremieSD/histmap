@@ -19,23 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Mongolian People's Party governs with two small partners, and the Democratic Party leads the opposition. Gombojavyn Zandanshatar resigned as prime minister in March 2026, and Nyam-Osoryn Uchral took over on 31 March. On 17 November President Ukhnaagiin Khürelsükh resigned amid corruption allegations about the Tavantolgoi-Gashuunsukhait railway project. Parliament relieved him on 19 November. He is the first Mongolian president to resign before the end of his term. He resigned to answer the claims, which have not been proven. The speaker, Sandagiin Byambatsogt, is acting president.",
+   "text": "The Mongolian People's Party governs with two small partners, and the Democratic Party leads the opposition. Gombojavyn Zandanshatar resigned as prime minister in March 2026, and Nyam-Osoryn Uchral took over on 31 March. On 17 November President Ukhnaagiin Khürelsükh resigned amid corruption allegations about the Tavantolgoi-Gashuunsukhait railway project. Parliament accepted this on 19 November, by 96 votes of the 104 members present. He is the first Mongolian president to resign before the end of his term. He denies the claims, which have not been proven, and says that he resigned to clear his name. The speaker, Sandagiin Byambatsogt, is acting president until the election on 25 February 2027.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Mining drives the economy, and minerals are more than 80% of exports. In 2022, 78% of exports went to China, so growth follows Chinese demand and world mining markets. On 17 June 2026 protesters blocked the road for copper exports from the Oyu Tolgoi mine, run by Rio Tinto. They demand a larger domestic share of mining revenue. GDP grew 7.8% in the first half of 2026, and the World Bank expects 5.7% for the year. Inflation was 8.6% in 2025.",
+   "text": "Mining drives the economy, and minerals are more than 80% of exports. In 2022, 78% of exports went to China, so growth follows Chinese demand and world mining markets. On 17 June 2026 protesters blocked the road for copper exports from the Oyu Tolgoi mine, run by Rio Tinto. They demand a larger domestic share of mining revenue. GDP grew 7.8% in the first half of 2026, and the World Bank expects 5.7% for the year. Inflation was 8.6% in 2025 and reached 14% in November 2026, the highest rate since the pandemic, says the statistics office. Fuel shortages add to the pressure.",
    "refs": [
     1,
     2,
     5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -51,9 +55,9 @@
    "likelihood": "likely",
    "text": "Growth stays strong: the World Bank expects 5.7% in 2026 and about 5.5% a year in the medium term, on the back of mining.",
    "refs": [
-    5,
-    6,
-    7
+    7,
+    8,
+    9
    ]
   },
   {
@@ -69,7 +73,7 @@
    "text": "The dispute over mining revenue continues. Protesters demanded a larger domestic share in June, and some people in the Democratic Party favour more national control of minerals.",
    "refs": [
     2,
-    9
+    12
    ]
   }
  ],
@@ -86,7 +90,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     3,
-    10
+    13
    ]
   }
  ],
@@ -114,8 +118,8 @@
    ],
    "refs": [
     3,
-    17,
-    18
+    20,
+    21
    ]
   },
   {
@@ -130,7 +134,7 @@
    ],
    "refs": [
     3,
-    19
+    22
    ]
   },
   {
@@ -145,7 +149,7 @@
    ],
    "refs": [
     3,
-    20
+    23
    ]
   },
   {
@@ -161,7 +165,7 @@
    ],
    "refs": [
     3,
-    9
+    12
    ]
   },
   {
@@ -170,17 +174,22 @@
    "role": "opposition",
    "position": "Green liberal",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "Plant forests to protect soil and water basins and to slow the sand in the Gobi (2024 programme)",
+    "Circular economy with less waste and more recycling",
+    "New limits for protected areas and nature reserves, to protect wildlife"
+   ],
    "refs": [
     3,
-    21
+    24,
+    25
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Mongolia.",
   "refs": [
-   8
+   11
   ],
   "groups": []
  },
@@ -191,7 +200,7 @@
     "title": "Population",
     "text": "A woman in Mongolia has 2.5 children on average, down from over 6 in 1980, and the UN expects 2.0 in 2050. The population grows from 3.6 million now to 4.5 million in 2050 and 5.5 million in 2100, and is still rising then. The median age is 27 and rises to 32 in 2050, when 13% of people will be 65 or older, double today's share. The working-age share stays near 64%, so a large generation will look for work in the 2030s and 2040s.",
     "refs": [
-     11
+     14
     ]
    },
    {
@@ -199,16 +208,16 @@
     "text": "About 17% of people aged 15 to 64 used a generative AI tool in early 2026, near the world figure of 18.8%. The ILO finds 20% of workers in jobs that AI can change (2025) and 1.4% in jobs where most tasks could be automated. The economy rests on mining, and the World Bank says that growth from mines has created few jobs elsewhere. Without more private firms and skilled work, AI has little to change yet. Fuel supply problems also weigh on firms, and Mongolia imports 98% of its fuel.",
     "refs": [
      1,
-     7,
-     12,
-     13
+     9,
+     15,
+     16
     ]
    },
    {
     "title": "Economy",
     "text": "Mongolia became an upper-middle-income country in 2024. Its growth rests on mining: GDP grew 7.8% in the first half of 2026, but private activity and jobs grew little, and non-mining growth of 4.3% mainly reflected the rebound of farming after a dzud, a severe winter event that hits herders. The World Bank warns that the state relies on mineral income, that spending on pensions, wages and infrastructure is rising, and that fuel shortages could slow growth. In 2022, 27.1% of people lived under the national poverty line.",
     "refs": [
-     7
+     9
     ]
    },
    {
@@ -216,9 +225,9 @@
     "text": "Herders are the first to feel the climate. The country has warmed by at least 1.8 °C since 1940, extreme events such as dzuds and storms have doubled from about 20 a year to 40 a year since 2000, and glaciers have lost over a third of their surface since 1990. About 90% of pasture shows some desertification, and the Gobi is expected to move north by 6–7 km a year, so many herders move to the city for work. Mongolia imports 98% of its fuel and is building its first oil refinery. It burns coal for 87% of its electricity (2019), so it faces a double change: dry land and a coal-based power system.",
     "refs": [
      1,
-     14,
-     15,
-     16
+     17,
+     18,
+     19
     ]
    }
   ]
@@ -245,6 +254,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Mongolia heads for snap presidential vote amid reform calls",
+   "url": "https://euronews.com/2026/11/22/mongolia-faces-snap-presidential-vote-as-outgoing-leader-calls-for-constitutional-reform",
+   "date": "2026-11-22",
+   "publisher": "Euronews"
+  },
+  {
+   "title": "Ерөнхийлөгчийн сонгуулийн санал авах өдрийг 2027 оны хоёрдугаар сарын 25-ны Пүрэв гарагт товложээ (Presidential election set for 25 February 2027)",
+   "url": "https://ikon.mn/n/3s2q",
+   "date": "2026-12-02",
+   "publisher": "iKon.mn"
+  },
+  {
    "title": "Economy of Mongolia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1386786870",
    "date": "2026-11-20"
@@ -259,6 +280,12 @@
    "url": "https://www.worldbank.org/en/country/mongolia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Инфляц 2026 оны арваннэгдүгээр сард 14 хувьтай гарч, цар тахлаас хойших хамгийн өндөр түвшинд хүрлээ (Inflation at 14 percent in November)",
+   "url": "https://ikon.mn/n/3s7d",
+   "date": "2026-12-09",
+   "publisher": "iKon.mn"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -330,6 +357,12 @@
    "title": "Civil Will–Green Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392659127",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Guest Post: Analyzing the Environmental Strategies of Five Parties",
+   "url": "https://blogs.ubc.ca/mongolia/?p=9158",
+   "date": "2024",
+   "publisher": "Mongolia Focus (UBC)"
   }
  ]
 }

@@ -24,31 +24,34 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Cambodian People's Party (CPP) holds 120 of 125 seats in the National Assembly and 55 of 62 in the Senate. Hun Sen was prime minister from 1985 to 2023, when his son Hun Manet took over after an election that independent media and foreign politicians judged neither free nor fair. Hun Sen now leads the Senate and the CPP. Observers describe the state as authoritarian: civil society, independent media and opposition parties are repressed. The main opposition party, the CNRP, was banned in 2017. In 2026 the opposition politician Sun Chanthy was freed by royal pardon in February, and Kem Sokha, who had a 27-year sentence for treason, was pardoned in May.",
+   "text": "The Cambodian People's Party (CPP) holds 120 of 125 seats in the National Assembly and 55 of 62 in the Senate. Hun Sen was prime minister from 1985 to 2023, when his son Hun Manet took over after an election that independent media and foreign politicians judged neither free nor fair. Hun Sen now leads the Senate and the CPP. Observers describe the state as authoritarian: civil society, independent media and opposition parties are repressed. The main opposition party, the CNRP, was banned in 2017. In 2026 the opposition politician Sun Chanthy was freed by royal pardon in February. Kem Sokha, who had a 27-year sentence for treason, was pardoned in May, but his lawyers say that he is still barred from politics and from leaving the country for five years.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth was 5.3% in 2025, and the World Bank now forecasts 3.5% for 2026 because of high oil prices, tight credit and falling remittances. Textiles and tourism are the two largest industries. Scam centres were estimated at up to 40% of official GDP in 2024. In January the central bank ordered the liquidation of Prince Bank after its founder Chen Zhi was indicted in the United States and then extradited to China. In July the United States put a 10% tariff on Cambodian goods and cited alleged forced labour.",
+   "text": "Growth was 5.3% in 2025. For 2026 the government expects 3.9%, the World Bank 3.5% and the IMF 3%, because of high oil prices, tight credit and falling remittances. Inflation had reached 5.3%, the central bank governor said in November. Textiles and tourism are the two largest industries. Scam centres were estimated at up to 40% of official GDP in 2024. In January the central bank ordered the liquidation of Prince Bank after its founder Chen Zhi was indicted in the United States and then extradited to China. In July the United States put a 10% tariff on Cambodian goods and cited alleged forced labour.",
    "refs": [
     2,
-    6,
     7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "The border with Thailand is disputed, and the two armies fought in July and December 2025; a ceasefire holds, and Thai forces still hold three temple areas. The maritime border is disputed too. In February the Thai navy seized a Cambodian fishing boat. On 5 May Thailand revoked a 2001 agreement for settling the maritime dispute, and on 2 June Cambodia asked for compulsory conciliation under the UN Convention on the Law of the Sea. A conscription law of 23 May requires two years of military service from men aged 18 to 25.",
+   "text": "The border with Thailand is disputed, and the two armies fought in July and December 2025; a ceasefire holds, and Thai forces still hold three temple areas. The maritime border is disputed too. In February the Thai navy seized a Cambodian fishing boat. On 5 May Thailand revoked a 2001 agreement for settling the maritime dispute, and on 2 June Cambodia asked for compulsory conciliation under the UN Convention on the Law of the Sea. Thailand takes part: the commission has held three rounds and meets both sides again in The Hague on 22 January 2027, but its advice will not be binding. A conscription law of 23 May requires two years of military service from men aged 18 to 25.",
    "refs": [
     2,
-    9
+    11,
+    12
    ]
   }
  ],
@@ -58,35 +61,43 @@
    "text": "The CPP wins the next general election in July 2028. It won 120 of 125 seats in 2023, the CNRP is banned, the Candlelight Party was disqualified in 2023, and elections are not free and fair.",
    "refs": [
     3,
-    12,
-    13,
-    14,
-    15
+    15,
+    16,
+    17,
+    18
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth is weaker in 2026 and then recovers: the World Bank forecasts 3.5% in 2026, with higher oil prices, tight credit and falling remittances as the causes, and a recovery in the two years after.",
+   "text": "Growth is weaker in 2026 and then recovers: the World Bank forecasts 3.5% in 2026, with higher oil prices, tight credit and falling remittances as the causes, and a recovery in the two years after. The government expects 3.9% in 2026 and the IMF 3%.",
    "refs": [
-    7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the maritime dispute with Thailand ends. Cambodia seeks conciliation under the UN Convention on the Law of the Sea, but Thailand cancelled the 2001 agreement for settling the dispute. The outcome depends on whether Thailand takes part.",
+   "text": "It is open how the maritime dispute with Thailand ends. Both take part in a conciliation under the UN Convention on the Law of the Sea; the fourth round starts on 22 January 2027 in The Hague. It ends with a report, but its advice does not bind them.",
    "refs": [
-    2
+    12
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2027-01-22",
+   "text": "Next round of the conciliation with Thailand about the maritime border, in The Hague",
+   "refs": [
+    12
+   ]
+  },
+  {
    "date": "2028-07",
    "text": "General election, on 23 or 30 July",
    "refs": [
-    12,
-    13
+    15,
+    16
    ]
   }
  ],
@@ -104,8 +115,8 @@
   "refs": [
    3,
    5,
-   14,
-   15
+   17,
+   18
   ]
  },
  "parties": [
@@ -122,9 +133,9 @@
    ],
    "refs": [
     4,
-    13,
-    22,
-    23
+    16,
+    25,
+    26
    ]
   },
   {
@@ -135,8 +146,8 @@
    "seats": 5,
    "aims": [],
    "refs": [
-    13,
-    24
+    16,
+    27
    ]
   },
   {
@@ -147,16 +158,16 @@
    "seats": 0,
    "aims": [],
    "refs": [
-    15
+    18
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Cambodia now. The Uppsala Conflict Data Program counted 175 deaths in armed conflict on its territory in 2025 and none in the first three quarters of 2026. In 2025 there was border fighting with Thailand: four days in July, which ended in a ceasefire on 28 July, and again from 7 to 27 December, when Thai forces seized several towns and hills in contested areas. Thai forces have held three temple areas since December 2025, and the ceasefire still held in May 2026, with sporadic incidents and mistrust.",
   "refs": [
-   9,
-   10,
-   11
+   11,
+   13,
+   14
   ],
   "groups": []
  },
@@ -167,32 +178,32 @@
     "title": "Population",
     "text": "The UN expects the population to grow from 18 million in 2026 to 21.9 million in 2050 and to peak at 23.4 million in 2078. The fertility rate falls from 2.5 children per woman to 2.0 in 2050 and 1.8 in 2100. The median age rises from 26 to 32 by 2050, and the share of people aged 65 or more from 7% to 12%. The working-age share stays near two thirds until 2050, so for the next 25 years the country still adds more workers than it loses, and the question is whether there are jobs for them.",
     "refs": [
-     16
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, and the ILO counts 20% of workers in jobs that AI can change. The backbone of formal work is the garment, travel goods and footwear sector, which employs more than one million people, over three quarters of them women. The state has a draft National Artificial Intelligence Strategy for 2025 to 2030 with six priorities, among them skills, data and infrastructure. It also has KIDAI-A, a Khmer-language AI agent for official documents; Khmer is a language on which global AI tools do poorly. The World Bank warns that a growth model of low costs and trade preferences must move to higher value added.",
     "refs": [
-     8,
-     17,
-     18,
-     19
+     9,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
     "text": "Growth averaged 8.2% a year from 2000 to 2019, and the state aims at high-income status by 2050. The World Bank expects growth to slow to 3.5% in 2026 from 5.3% in 2025, because of high oil prices, tight credit and falling remittances as migrant workers return. Exports of goods still grew by 19.2% in the first eight months of 2026, but they have weak links to domestic suppliers, and revenue from Angkor fell by 27.4%. Cambodia is also preparing to graduate from least developed country status, and the World Bank says its model of low costs and trade preferences has to change.",
     "refs": [
-     8
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Droughts and changes in the flow of the Mekong threaten the Tonlé Sap lake, which farming and fishing depend on, and hydropower dams have made this worse. Floods reach about 90,000 people a year now, and the World Bank expects 19% of the population to be exposed to them in 2050. Energy demand grows by about 20% a year, and coal gave 59% of electricity in 2024, mostly imported. The state wants 70% of its power from renewables and has pledged to cut emissions by 41.7% by 2030.",
     "refs": [
-     20,
-     21
+     23,
+     24
     ]
    }
   ]
@@ -224,6 +235,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Cambodian opposition leader Kem Sokha receives royal pardon for treason sentence",
+   "url": "https://wtop.com/world/2026/05/cambodian-opposition-leader-kem-sokha-receives-royal-pardon-for-treason/",
+   "date": "2026-05-25",
+   "publisher": "AP (WTOP News)"
+  },
+  {
    "title": "Economy of Cambodia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1384935193",
    "date": "2026-11-10"
@@ -240,10 +257,22 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Bloomberg Interview: Chea Serey on Cambodia's 3.9% Growth Outlook and the Risks From US Rates and Oil",
+   "url": "https://cambodiainvestmentreview.com/2026/11/23/bloomberg-interview-chea-serey-on-cambodias-3-9-growth-outlook-and-the-risks-from-us-rates-and-oil/",
+   "date": "2026-11-23",
+   "publisher": "Cambodia Investment Review"
+  },
+  {
    "title": "2025 Cambodian–Thai border crisis",
    "url": "https://en.wikipedia.org/wiki/2025_Cambodian–Thai_border_crisis",
    "date": null,
    "publisher": "Wikipedia (English)"
+  },
+  {
+   "title": "Thailand and Cambodia to resume UNCLOS talks in The Hague in January",
+   "url": "https://www.nationthailand.com/news/general/40074800",
+   "date": "2026-12-18",
+   "publisher": "The Nation (Thailand)"
   },
   {
    "title": "List of ongoing armed conflicts",

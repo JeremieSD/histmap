@@ -2,7 +2,7 @@
  "id": "ethiopia",
  "name": "Ethiopia",
  "asOf": "2026-12-22",
- "summary": "Ethiopia's ruling Prosperity Party won the June 2026 election with a huge majority, while fighting goes on in Tigray and Amhara and an alliance of armed groups says it aims to overthrow the government. In December parliament approved constitutional amendments.",
+ "summary": "Ethiopia's ruling Prosperity Party won the June 2026 election with a huge majority, while fighting goes on in Tigray and Amhara and an alliance of armed groups says it aims to overthrow the government. In December parliament voted for an executive presidency, to start in April 2027.",
  "system": "Federal parliamentary republic",
  "leaders": [
   {
@@ -19,12 +19,15 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Prosperity Party of Prime Minister Abiy Ahmed won 438 of the 547 seats in the election of 1 June 2026. Conflict kept many people from voting, and the whole of Tigray did not vote. Before the vote there were concerns about government pressure on the opposition and about a plan to move to a presidential system. On 3 December the House of Peoples' Representatives approved constitutional amendments that include abolishing the office of prime minister and the right of regions to secede. In February the media authority withdrew the licence of the outlet Addis Standard, on charges of harming national interests.",
+   "text": "The Prosperity Party of Prime Minister Abiy Ahmed won 438 of the 547 seats in the election of 1 June 2026. Conflict kept many people from voting, and the whole of Tigray did not vote. Before the vote there were concerns about government pressure on the opposition. On 3 December parliament approved constitutional amendments that end the office of prime minister and the right of regions to secede. Abiy becomes president with executive powers on 9 April 2027, for six years and without a new vote; a president can serve two terms. Opponents fear that too much power comes together in one office. In February the media authority withdrew the licence of the outlet Addis Standard, on charges of harming national interests.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7
    ]
   },
   {
@@ -43,21 +46,23 @@
   },
   {
    "title": "Economy",
-   "text": "Growth has been among the fastest in the world: the World Bank puts it at 9.2% in the fiscal year 2024/25. The government is slowly privatising and opening the financial sector, but it keeps telecoms, insurance, transport and retail as strategic sectors. About half of the people are under 18, and job creation does not keep pace with the number of graduates. Inflation was 13.2% in 2025.",
+   "text": "Growth has been among the fastest in the world: the World Bank puts it at 9.2% in the fiscal year 2024/25. The government is slowly privatising and opening the financial sector, but it keeps telecoms, insurance, transport and retail as strategic sectors. About half of the people are under 18, and job creation does not keep pace with the number of graduates. Inflation was 13.2% in 2025 and 14.7% in November 2026, now driven more by other goods and services than by food, says the statistics office.",
    "refs": [
-    5,
-    6,
-    7
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "open",
-   "text": "How the approved amendments change the system of government is undecided. They end the office of prime minister, and observers feared before the vote that Abiy would move to a presidential system to stay in power. The result depends on what office replaces it.",
+   "text": "How the new system of government works in practice is open. On 9 April 2027 Abiy becomes president with executive powers for six years, without a new vote, and parliament stays until 2033. Opponents fear that too much power comes together in one office.",
    "refs": [
-    1,
-    3
+    5,
+    6,
+    7
    ]
   },
   {
@@ -71,30 +76,31 @@
    "likelihood": "likely",
    "text": "Growth stays strong: the World Bank forecasts 8% in 2026 and 6.9% in 2027.",
    "refs": [
-    6
+    9
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2030-10",
-   "text": "Latest date for the next presidential election",
+   "date": "2027-04-09",
+   "text": "Prime Minister Abiy Ahmed is sworn in as president with executive powers",
    "refs": [
-    2
+    5,
+    6
    ]
   },
   {
-   "date": "2031-06",
-   "text": "Latest date for the next parliamentary election",
+   "date": "2033",
+   "text": "Next parliamentary election, after six years instead of five; the majority in the House then elects the president",
    "refs": [
-    2,
-    4
+    5,
+    7
    ]
   }
  ],
  "next": {
-  "date": "2030-10",
-  "what": "Presidential election",
+  "date": "2033",
+  "what": "Parliamentary election",
   "by": true
  },
  "chamber": {
@@ -107,7 +113,7 @@
    1,
    3,
    4,
-   35
+   39
   ]
  },
  "parties": [
@@ -123,8 +129,8 @@
    ],
    "refs": [
     3,
-    35,
-    36
+    39,
+    40
    ]
   },
   {
@@ -133,10 +139,14 @@
    "role": "government",
    "position": "Liberal",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Replace ethnic politics with politics based on citizenship",
+    "Change the parts of the constitution that rest on ethnic groups and that divide power between the federal state and the regions"
+   ],
    "refs": [
     3,
-    37
+    41,
+    42
    ]
   },
   {
@@ -150,7 +160,7 @@
    ],
    "refs": [
     3,
-    38
+    43
    ]
   },
   {
@@ -172,11 +182,11 @@
   "text": "The Uppsala Conflict Data Program counted 5,419 deaths in armed conflict in Ethiopia in 2025 and 3,175 in the first three quarters of 2026 (provisional). Fighting goes on in Tigray, Amhara and Oromia. On 23 September 2026 a coalition of rebel groups attacked the army in Tigray, Afar and Amhara, and the army took the Tigray capital, Mekelle, in early October. Eritrean troops, who had stayed in Tigray after the 2020–2022 war, were reportedly deployed to several places before they pulled back after drone strikes. Ethiopia calls this an invasion and claims 6,000 Eritrean troops took part; Eritrea calls Ethiopian threats against its ports a declaration of war.",
   "refs": [
    1,
-   8,
-   9,
-   10,
-   11,
-   12
+   12,
+   13,
+   14,
+   15,
+   16
   ],
   "groups": [
    {
@@ -192,8 +202,8 @@
     "now": "Seven groups formed it on 20 September 2026: Fano, the TPLF, the OLA, the ONLF, Ugugumo, the BPLM and the GPDM. The GPDM and one ONLF faction deny being members. It launched an offensive on 23 September, the largest escalation since the Tigray war of 2020–2022.",
     "refs": [
      1,
-     9,
-     13
+     13,
+     17
     ]
    },
    {
@@ -209,10 +219,10 @@
     "now": "Said in April 2026 that it had retaken Tigray's regional government. Calls the offensive a defensive war. Took several border towns, then left Mekelle in early October. The 2022 peace agreement with the government was nullified in 2026.",
     "refs": [
      1,
-     9,
      13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
@@ -227,9 +237,9 @@
     ],
     "now": "Formed on 17 January 2026 from several Fano factions under Zemene Kassie. Has fought the army since the Fano insurgency began in 2023, and has also clashed with the TPLF, the OLA and the Sudanese army.",
     "refs": [
-     12,
      16,
-     17
+     20,
+     21
     ]
    },
    {
@@ -245,10 +255,10 @@
     "now": "Peace talks failed in May 2023. A large faction signed a peace deal with the government on 1 December 2024 and its members moved into camps. The government calls the OLA a terrorist group. It is one of the seven groups of the alliance of September 2026.",
     "refs": [
      1,
-     11,
-     18,
-     19,
-     20
+     15,
+     22,
+     23,
+     24
     ]
    },
    {
@@ -264,9 +274,9 @@
     "now": "Signed a peace agreement in 2018 and became a legal party; tensions came back in 2025. Its Jijiga-based faction denies joining the alliance of September 2026, while the faction of Abdirahman Mahdi says it is a member.",
     "refs": [
      1,
-     13,
-     14,
-     21
+     17,
+     18,
+     25
     ]
    },
    {
@@ -283,10 +293,10 @@
     "now": "Is one of the seven groups of the alliance of September 2026, under the name Ugugumo, which is often used for its militant wing. Reports differ on which Afar group is the member: Al Jazeera names ARDUF, and Addis Standard names ANURF.",
     "refs": [
      1,
-     13,
-     22,
-     23,
-     24
+     17,
+     26,
+     27,
+     28
     ]
    }
   ]
@@ -298,38 +308,38 @@
     "title": "Population",
     "text": "The UN expects Ethiopia to grow from 139 million people now to 225 million in 2050. The country's own statistics service counted 109 million in 2024, about 20 million fewer than the UN, so the base is uncertain. Fertility falls from 3.7 children per woman to 2.6 in 2050, and the median age is 19. About 2 million people reach working age each year, and the World Bank says that the state-led model of the past did not create enough jobs for the 1.8 million new job seekers a year. So the pressure on schools, farmland and the labour market stays high for decades.",
     "refs": [
-     7,
-     25,
-     26
+     10,
+     29,
+     30
     ]
    },
    {
     "title": "AI and work",
     "text": "Ethiopia has a National Artificial Intelligence Policy, issued in June 2024, on skills, data and digital infrastructure, ethics and law. In February 2026 Prime Minister Abiy Ahmed said that the country's first AI university was nearing operation. More than 800 public services are online, and three Tier-3 data centres were built with private investment. Use is still low: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world, and only 8% of workers were in jobs that AI can change in 2021. Most work is in farming, which employs 70% of the workforce, and in 2016 only 26% of rural people had electricity.",
     "refs": [
-     7,
-     27,
-     28,
-     29,
-     30,
+     10,
      31,
-     32
+     32,
+     33,
+     34,
+     35,
+     36
     ]
    },
    {
     "title": "Economy",
     "text": "Growth has been among the fastest in Africa, but the state-led model of the past relied on an overvalued currency, unsustainable debt and rules that limited private investment. Poverty rose from 27% to 32% between 2016 and 2021, and the country defaulted on its debt in 2023. Since July 2024 the government has floated the currency and cut some restrictions, with IMF and World Bank financing and debt relief from the G20. About 15 million people still depend on food aid. The World Bank says that growth must create jobs and that conflict has to end, because displacement and loss of livelihoods make people more open to shocks.",
     "refs": [
-     7
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Ethiopia's farms depend on rain: around 98% of cropland in the Awash basin is rain-fed, and the World Bank's 2024 climate report expects average losses of 1–1.5% of GDP, rising to 5% by the 2040s. The drought of 2022, with four failed rainy seasons, left 7.2 million people needing food aid. Hydropower gives about 90% of the electricity, so droughts also threaten power. The Grand Ethiopian Renaissance Dam adds 1,550 MW, and the state is building geothermal, wind and solar projects. The high cost of solar panels slows their growth. The same report sees a chance for farm surpluses of 20 to 25% of home demand if farming adapts.",
     "refs": [
-     7,
-     33,
-     34
+     10,
+     37,
+     38
     ]
    },
    {
@@ -337,8 +347,8 @@
     "text": "The federal system that gave each region its own ethnic politics is under pressure from several movements: separatist or autonomy movements are active in Amhara, Afar, Ogaden, Oromia, Tigray and Gambela. In December 2026 parliament approved amendments that include abolishing the right of regions to secede. Whether this centralises the state or sets off more war depends on the offensive of the alliance and on the border with Eritrea, which describes Ethiopian threats to invade its ports and coast as a declaration of war.",
     "refs": [
      1,
-     10,
-     23
+     14,
+     27
     ]
    }
   ]
@@ -365,6 +375,24 @@
    "date": "2026-12-08"
   },
   {
+   "title": "The End Of Secession, The Dawn Of Presidency: Power, Land And Identity In Ethiopia’s New Social Contract",
+   "url": "https://www.thereporterethiopia.com/53901/",
+   "date": "2026-12-05",
+   "publisher": "The Reporter (Ethiopia)"
+  },
+  {
+   "title": "Ethiopia’s Prime Minister Abiy to become president after constitutional changes",
+   "url": "https://www.timeslive.co.za/news/africa/2026-12-05-ethiopias-prime-minister-abiy-to-become-president-after-constitutional-changes/",
+   "date": "2026-12-05",
+   "publisher": "Reuters (in TimesLIVE)"
+  },
+  {
+   "title": "A new constitution turns Ethiopia upside down",
+   "url": "https://english.theafricanists.info/analysis/a-new-constitution-turns-ethiopia-upside-down/",
+   "date": "2026-12-06",
+   "publisher": "The Africanists (first in The Conversation)"
+  },
+  {
    "title": "Economy of Ethiopia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392628383",
    "date": "2026-12-21"
@@ -379,6 +407,12 @@
    "url": "https://www.worldbank.org/en/country/ethiopia/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Nonfood Prices Overtake Food as Main Driver of Ethiopia’s Inflation, Which Edges Up to 14.7%",
+   "url": "https://ethiopianbusinessreview.net/nonfood-prices-overtake-food-as-main-driver-of-ethiopias-inflation-which-edges-up-to-14-7/",
+   "date": "2026-12",
+   "publisher": "Ethiopian Business Review"
   },
   {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
@@ -533,6 +567,12 @@
    "title": "Ethiopian Citizens for Social Justice",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389028818",
    "date": "2026-12-01"
+  },
+  {
+   "title": "EZEMA'S New Leader on Elections, Youth Apathy and the Constitution",
+   "url": "https://addisfortune.news/ezemas-new-leader-on-elections-youth-apathy-and-the-consti-tution",
+   "date": "2026",
+   "publisher": "Addis Fortune"
   },
   {
    "title": "National Movement of Amhara",

@@ -14,21 +14,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Maamau's Tobwaan Kiribati Party won 33 of 45 seats in the August 2024 election and used this majority to block opposition candidates from the presidential ballot. The opposition leader, Tessie Lambourne, said Kiribati was now a one-party state. Maamau won the October 2024 vote with about 55%, against a candidate who was also from his own party. Vice-President Teuea Toatu left the post on 15 November 2026, and by December the post was vacant.",
+   "text": "President Maamau's Tobwaan Kiribati Party won 33 of 45 seats in the August 2024 election and used this majority to block opposition candidates from the presidential ballot. The opposition leader, Tessie Lambourne, said Kiribati was now a one-party state. Maamau won the October 2024 vote with about 55%, against a candidate who was also from his own party. Vice-President Teuea Toatu, who was also finance minister, died in November 2026, and by December his post was still vacant.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Kiribati has few natural resources and spreads over about 5,000 km of ocean, so it relies on fishing licence fees from foreign fleets, aid and money sent home by workers abroad, mainly seafarers. Most manufactured goods and many foods are imported. The World Bank expects growth of 3.1% in 2026 after 5.3% in 2025, and inflation was 6.5% in 2025.",
+   "text": "Kiribati has few natural resources and spreads over about 5,000 km of ocean, so it relies on fishing licence fees from foreign fleets, aid and money sent home by workers abroad, mainly seafarers. Most manufactured goods and many foods are imported. The World Bank expects growth of 3.1% in 2026 after 5.3% in 2025. Inflation was 6.5% in 2025; for 2026 the IMF expects 2.5% and the Asian Development Bank 4%. The budget deficit is likely to be 15% of GDP, and the state takes most of the money from its reserve fund, which should hold A$1.72 billion at the end of 2026, three times GDP.",
    "refs": [
     1,
-    5,
-    6
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -36,7 +40,8 @@
    "text": "In January 2026 New Zealand renewed its aid to Kiribati. Australia, New Zealand and Japan provide most of the country's aid. In November the government ordered everyone on Canton Island to move to the main island, Tarawa, because of infrastructure upgrades and strong El Niño weather.",
    "refs": [
     1,
-    2
+    2,
+    5
    ]
   }
  ],
@@ -45,8 +50,8 @@
    "likelihood": "likely",
    "text": "The next parliamentary election is due by August 2028 and the next presidential election in October 2028. The ruling party holds a very large majority.",
    "refs": [
-    8,
-    9
+    12,
+    13
    ]
   },
   {
@@ -54,15 +59,15 @@
    "text": "Growth slows, with forecasts of 3.1% in 2026, 2.4% in 2027 and 2.2% in 2028. The government keeps relying on foreign fishing fees and aid.",
    "refs": [
     1,
-    6
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is undecided who becomes vice-president, and whether Maamau fills the post soon. Teuea Toatu left it on 15 November 2026.",
+   "text": "It is undecided who becomes vice-president, and whether Maamau fills the post soon. Teuea Toatu, who held it since 2019, died in November 2026.",
    "refs": [
     1,
-    2
+    5
    ]
   }
  ],
@@ -71,15 +76,15 @@
    "date": "2028-08",
    "text": "Parliamentary election, latest date",
    "refs": [
-    8,
-    9
+    12,
+    13
    ]
   },
   {
    "date": "2028-10",
    "text": "Presidential election",
    "refs": [
-    8
+    12
    ]
   }
  ],
@@ -96,7 +101,7 @@
   "text": "Party organisation is loose. Opposition groups often form around single issues. The House has 44 elected members and one delegate of the Banaban people of Rabi Island in Fiji. Four members are independents.",
   "refs": [
    1,
-   9
+   13
   ]
  },
  "parties": [
@@ -113,9 +118,9 @@
     "Add MPs for fast-growing outer islands and amend the constitution to recognise I-Kiribati custom"
    ],
    "refs": [
-    15,
-    16,
-    17
+    19,
+    20,
+    21
    ]
   },
   {
@@ -126,15 +131,15 @@
    "seats": 8,
    "aims": [],
    "refs": [
-    9,
-    18
+    13,
+    22
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Kiribati.",
   "refs": [
-   7
+   11
   ],
   "groups": []
  },
@@ -145,16 +150,16 @@
     "title": "Population",
     "text": "A woman in Kiribati has 3.1 children on average, well above the 2.1 that keeps a population stable. The UN expects the rate to fall to 2.5 in 2050 and 1.9 in 2100. The population therefore grows from 138,500 now to 183,000 in 2050 and 223,000 in 2100. The median age is 23 now and 28 in 2050, and only 5% of people are 65 or older, so many young people will look for work each year. They live on atolls only a few metres above the sea, so the growth adds to the pressure on land, freshwater and jobs on islands that are losing land.",
     "refs": [
-     10,
-     11
+     14,
+     15
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, 17% of workers in Kiribati are in jobs that generative AI can change (2023), and 1.9% in jobs where most tasks can be automated. The World Bank says that for developing countries the gain lies in help with medical diagnosis, advice for farmers and teaching rather than in replacing workers, but that weak electricity, internet and skills limit it.",
     "refs": [
-     12,
-     13
+     16,
+     17
     ]
    },
    {
@@ -162,8 +167,8 @@
     "text": "Rising seas threaten the existence of Kiribati: it loses land every year, and two small uninhabited islets, Tebua Tarawa and Abanuea, disappeared underwater in 1999. The UN climate panel expects the sea to rise by about 50 cm by 2100. Higher seas also bring more salt into the soil of the farmland. The state started its Kiribati Adaptation Program in 2003, and in 2014 it bought 20 square kilometres of land on Vanua Levu in Fiji, about 2.5% of its own area, to resettle its people if their islands are lost. King tides already flood low islands. Whether Kiribati stays livable in the second half of the century depends on how fast the sea rises and on how many people move abroad.",
     "refs": [
      1,
-     11,
-     14
+     15,
+     18
     ]
    }
   ]
@@ -190,6 +195,18 @@
    "date": "2026-10-01"
   },
   {
+   "title": "Kiribati vice president Dr Teuea Toatu dies",
+   "url": "https://www.rnz.co.nz/news/pacific/2628417",
+   "date": "2026-11-16",
+   "publisher": "RNZ"
+  },
+  {
+   "title": "Tessie Lambourne claims Kiribati 'now a one-party state', takes aim at Taneti Maamau's leadership",
+   "url": "https://www.rnz.co.nz/international/pacific-news/528864/tessie-lambourne-claims-kiribati-now-a-one-party-state-takes-aim-at-taneti-maamau-s-leadership",
+   "date": "2024-09-24",
+   "publisher": "RNZ"
+  },
+  {
    "title": "Economy of Kiribati",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1376643561",
    "date": "2026-09-25"
@@ -198,6 +215,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "IMF warns of fiscal risks as Kiribati growth slows to three percent",
+   "url": "https://pina.com.fj/2026/10/19/imf-warns-of-fiscal-risks-as-kiribati-growth-slows-to-three-percent/",
+   "date": "2026-10-19",
+   "publisher": "PINA (Pacific Islands News Association)"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -25,16 +25,19 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Singapore is a highly open trading economy with large state-linked companies. The government's Economic Strategy Review set eight themes with 32 recommendations, which include faster use of artificial intelligence and stronger energy and supply security after shocks from the Iran war. In July the trade ministry was renamed Ministry of Energy, Trade and Industry. On 24 July the United States put a 12.5% tariff on Singapore, citing alleged forced labour in supply chains. Growth was 5.0% in 2025 and inflation was 0.9%.",
+   "text": "Singapore is a highly open trading economy with large state-linked companies. The government's Economic Strategy Review set eight themes with 32 recommendations, which include faster use of artificial intelligence and stronger energy and supply security after shocks from the Iran war. In July the trade ministry was renamed Ministry of Energy, Trade and Industry. On 24 July the United States put a 12.5% tariff on Singapore, citing alleged forced labour in supply chains. Growth was 5.0% in 2025. In November the trade ministry raised its forecast for 2026 to about 6%, because of demand for artificial intelligence, and it expects 2.5% to 4.5% in 2027. Inflation was 0.9% in 2025 but reached 2.3% in November 2026.",
    "refs": [
     1,
-    6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -52,7 +55,7 @@
    "refs": [
     3,
     5,
-    11
+    14
    ]
   },
   {
@@ -82,7 +85,7 @@
    "date": "2029-09",
    "text": "Latest date for the next presidential election",
    "refs": [
-    11
+    14
    ]
   },
   {
@@ -124,7 +127,7 @@
     "Keep state welfare limited: in 1992 founder Lee Kuan Yew said welfare and subsidies blunt the drive to succeed"
    ],
    "refs": [
-    22
+    25
    ]
   },
   {
@@ -140,7 +143,7 @@
    ],
    "refs": [
     3,
-    23
+    26
    ]
   },
   {
@@ -154,7 +157,7 @@
    ],
    "refs": [
     4,
-    24
+    27
    ]
   },
   {
@@ -169,7 +172,7 @@
     "Take public housing out of the market"
    ],
    "refs": [
-    25
+    28
    ]
   },
   {
@@ -184,16 +187,16 @@
     "A Youth Assembly SG platform for young people to table and vote on policy ideas"
    ],
    "refs": [
-    26
+    29
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Singapore, and violent crime is extremely rare. The old secret societies began to fade from Singapore from 1890, street gangs have declined as laws were put in place against them, and organised cyber-crime has risen significantly.",
   "refs": [
-   8,
-   9,
-   10
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -204,19 +207,19 @@
     "title": "Population",
     "text": "Singapore has one of the lowest birth rates in the world, about 1.0 child per woman, and the UN expects only 1.2 in 2050. Its total population reached 6.30 million in June 2026, but 1.98 million of them are non-residents, such as foreign workers, and only 3.68 million are citizens. The UN's own series starts lower, at 5.9 million, and expects a peak near 6.2 million around 2040, then a fall to 4.2 million in 2100. By 2050 the median age is 51 and 27% of people are aged 65 or more, up from 15%, while the working-age share drops from 74% to 64%. Immigration has been the main source of growth since 1819, and how many foreign workers the state admits will decide the size of the workforce.",
     "refs": [
-     12,
-     13,
-     14
+     15,
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "Singapore is among the heaviest AI users and also a place where AI is built. About 63% of people aged 15 to 64 used a generative AI tool in early 2026, more than three times the world figure. The state published its first national AI strategy in 2019 and a second in December 2023, which aims to raise the number of AI practitioners from about 4,500 to 15,000. A National AI Council led by the prime minister began in February 2026. More than 70 companies have AI centres of excellence in the city, and OpenAI and Google DeepMind have labs there. Because the labour force is shrinking, the aim is to raise output per worker, with the SkillsFuture programme to retrain workers.",
     "refs": [
-     15,
-     16,
-     17,
-     18
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -224,18 +227,18 @@
     "text": "Singapore rose from a poor country to a high-income one, with GDP growth that averaged about 7% a year since independence in 1965. It is the world's busiest transshipment hub, and semiconductors give about 7% of GDP. The World Bank names the shrinking labour force from ageing as the main long-term challenge. The government pushes productivity growth and the reskilling of workers, and the Economic Strategy Review, with a mid-term update in January 2026 and eight themes and 32 recommendations in May, puts faster AI adoption and energy and supply resilience first.",
     "refs": [
      1,
-     18,
-     19
+     21,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Sea level near Singapore could rise by 0.23 to 1.15 m by 2100, and by up to 2 m by 2150 in a high-emissions case. The island has little room for solar or wind: more than 95% of its electricity comes from natural gas, and its solar target is 2 gigawatt-peak by 2030, which is 3% of expected demand. It plans to import 4 GW of low-carbon electricity by 2035, and has imported hydropower from Laos since 2022. Haze from forest fires in Indonesia often reaches Singapore from July to October. The carbon tax is S$45 per tonne in 2026 and 2027, with S$50 to 80 planned by 2030, on the way to net zero by 2050.",
     "refs": [
-     18,
-     19,
-     20,
-     21
+     21,
+     22,
+     23,
+     24
     ]
    }
   ]
@@ -267,6 +270,12 @@
    "date": "2026-09-19"
   },
   {
+   "title": "PMO Statement in response to the Workers' Party on the Appointment of the Leader of the Opposition",
+   "url": "https://www.pmo.gov.sg/newsroom/statement-by-pm-lawrence-wong-in-response-to-the-workers--party-on-the-appointment-of-the-leader-of-the-opposition/",
+   "date": null,
+   "publisher": "Prime Minister's Office Singapore"
+  },
+  {
    "title": "Economy of Singapore",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392651140",
    "date": "2026-12-21"
@@ -275,6 +284,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Singapore raises 2026 GDP growth forecast to 6pc on AI boom",
+   "url": "https://malaymail.com/news/singapore/2026/11/24/singapore-raises-2026-gdp-growth-forecast-to-6pc-on-ai-boom/244506",
+   "date": "2026-11-24",
+   "publisher": "Malay Mail"
+  },
+  {
+   "title": "Consumer Price Developments in November 2026",
+   "url": "https://www.mti.gov.sg/newsroom/consumer-price-developments-in-november-2026/",
+   "date": "2026-12-23",
+   "publisher": "Ministry of Energy, Trade and Industry (Singapore)"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "All 19 members of parliament won their seats in October 2025 as independents, and parliament elects the president from among its members. In 2026 parliament made several changes by constitutional amendment. In March it extended the parliamentary term from three to four years, after a referendum on the same change failed in October 2025. In April Lionel Aingimea was sworn in as the country's first vice-president. In May it voted to rename the country, and on 3 August the official name became the Republic of Naoero.",
+   "text": "All 19 members of parliament won their seats in October 2025 as independents, and parliament elects the president from among its members. In 2026 parliament made several changes by constitutional amendment. In March it extended the parliamentary term from three to four years, after a referendum on the same change failed in October 2025. In April Lionel Aingimea was sworn in as the country's first vice-president. A unanimous vote to rename the country became law in May, without a referendum, and on 3 August the official name became the Republic of Naoero.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The phosphate that once made the country rich is exhausted. In 2020 its main income came from selling fishing rights in its waters and from an Australian immigration detention centre on the island. The country depends on aid, mainly from Australia and New Zealand. It levies no personal taxes. The World Bank sees growth of about 1.9% a year to 2028.",
+   "text": "The phosphate that once made the country rich is almost exhausted. The state now lives mainly on agreements to host people whom Australia sends to the island, in a processing centre or with visas of 30 years: they give 58% of the budget for 2026-27, A$208.2 million. Fishing rights give 14%. Aid comes mainly from Australia and New Zealand, but in January 2027 the country is due to leave the list of those that can get official development aid. The Asian Development Bank expects growth of 2.5% in 2027, the World Bank about 1.9% a year to 2028.",
    "refs": [
     1,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -51,15 +55,17 @@
    "refs": [
     2,
     3,
-    9
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy stays small and slow, with World Bank forecasts of 1.9% growth in 2026 and 2027 and 1.8% in 2028. The government stays dependent on aid.",
+   "text": "The economy stays small and slow, with World Bank forecasts of 1.9% growth in 2026 and 2027 and 1.8% in 2028; the Asian Development Bank says 2.5%. The state stays dependent on its agreements with Australia, which pay 58% of the budget.",
    "refs": [
     1,
-    6
+    7,
+    8,
+    9
    ]
   },
   {
@@ -67,7 +73,7 @@
    "text": "Groups in parliament are fluid and rest on family ties more than on parties. Whether Adeang keeps a majority for the whole term depends on how those groups hold.",
    "refs": [
     1,
-    10
+    14
    ]
   }
  ],
@@ -77,7 +83,7 @@
    "text": "Parliamentary election; the president is chosen by the new parliament",
    "refs": [
     3,
-    9
+    13
    ]
   }
  ],
@@ -95,17 +101,17 @@
   "refs": [
    1,
    3,
-   10,
-   17,
-   18
+   14,
+   21,
+   22
   ]
  },
  "parties": [],
  "armed": {
   "text": "No armed conflict is going on in Nauru. It has a low crime rate, and most crime is traffic offences.",
   "refs": [
-   7,
-   8
+   11,
+   12
   ],
   "groups": []
  },
@@ -117,17 +123,17 @@
     "text": "The 2021 census counted 11,680 people on an island with about 554 people for each square kilometre. A woman has 3.2 children on average, and the UN expects 2.5 in 2050 and 2.0 in 2100. The population grows from 12,100 now to 15,800 in 2050 and 20,700 in 2100, and only 3% of people are 65 or older, so most of the growth is in young people who will need schools and work. In 2006 the state sent home about 1,500 foreign workers from Kiribati and Tuvalu after layoffs in phosphate mining, which shows how fast the number of people can change when work does.",
     "refs": [
      1,
-     11,
-     12
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, only 6% of workers in Nauru are in jobs that generative AI can change (2021), and 0.5% in jobs where most tasks can be automated. That is far below the 25% for the world. The World Bank sees the main gain for developing countries in medical diagnosis, teaching and tax collection, and says that reliable power, internet and skills decide how much of it reaches a small island.",
     "refs": [
-     13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
@@ -135,7 +141,7 @@
     "text": "Nauru has no streams. People collect water from roofs or get it shipped in, so a drought, which the El Niño cycle brings several times, hits drinking water directly. Rainfall varies strongly from year to year. As a small Pacific island country, Nauru is very exposed to climate change and natural disasters, according to the World Bank.",
     "refs": [
      1,
-     16
+     20
     ]
    }
   ]
@@ -162,6 +168,12 @@
    "date": "2026-12-18"
   },
   {
+   "title": "Nauru officially renamed Republic of Naoero",
+   "url": "https://pina.com.fj/2026/07/30/nauru-officially-renamed-republic-of-naoero/",
+   "date": "2026-07-30",
+   "publisher": "PINA (Pacific Islands News Association)"
+  },
+  {
    "title": "Economy of Nauru",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391805512",
    "date": "2026-12-16"
@@ -170,6 +182,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Budget Paper 1, 2026-27",
+   "url": "https://naurufinance.info/wp-content/uploads/2026/08/BP1_Final_Jul_26_22.07_Website-1.pdf",
+   "date": "2026-07",
+   "publisher": "Department of Finance, Republic of Naoero"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
+  },
+  {
+   "title": "Development cooperation factsheet: Naoero",
+   "url": "https://www.dfat.gov.au/sites/default/files/development-cooperation-fact-sheet-naoero.pdf",
+   "date": "2026-07",
+   "publisher": "Department of Foreign Affairs and Trade (Australia)"
   },
   {
    "title": "List of ongoing armed conflicts",

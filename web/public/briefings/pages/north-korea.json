@@ -28,18 +28,21 @@
   },
   {
    "title": "Economy",
-   "text": "North Korea has a centrally planned economy in which the state owns almost all means of production, but informal markets, called jangmadang, grew after the 1990s. After COVID-19 the government closed the borders and cracked down on private activity. Trade now reopens with China, its largest partner: passenger trains between Beijing and Pyongyang resumed in March, and a new Yalu River bridge opened in October. Reports link the state to large cryptocurrency thefts: an American analysis firm blames its Bureau 121 for a $6.3 billion theft from the Binance exchange, and the FBI said in November that North Korea stole $400 million with fake video calls.",
+   "text": "North Korea has a centrally planned economy in which the state owns almost all means of production, but informal markets, called jangmadang, grew after the 1990s. After COVID-19 the government closed the borders and cracked down on private activity. South Korea's central bank estimates growth of 3.5% in 2025, thanks to cooperation with Russia and trade with China. Trade now reopens with China, its largest partner: passenger trains to Beijing resumed in March, and a new Yalu River bridge opened in October. Reports link the state to large cryptocurrency thefts: an American analysis firm blames its Bureau 121 for a $6.3 billion theft from the Binance exchange, and the FBI said in November that North Korea stole $400 million with fake video calls.",
    "refs": [
     1,
     2,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Security",
-   "text": "North Korea tested ballistic missiles in January, March, April, May, August, October and at other times in 2026. In March it fired 10 missiles into the Sea of Japan. In October Kim Yo Jong announced a test of an intermediate-range missile.",
+   "text": "North Korea tested ballistic missiles in January, March, April, May, August, October and at other times in 2026. In March it fired 10 missiles into the Sea of Japan. In October Kim Yo Jong announced a test of an intermediate-range missile. At a party meeting that ended on 21 December, Kim Jong Un spoke of additional \"decisive measures\" to strengthen the nuclear forces, without details, and said that military and foreign policy do not change.",
    "refs": [
-    2
+    2,
+    7
    ]
   },
   {
@@ -57,7 +60,7 @@
    "refs": [
     1,
     3,
-    8
+    11
    ]
   },
   {
@@ -87,7 +90,7 @@
    "date": "2031-03",
    "text": "Latest date for the next election to the Supreme People's Assembly",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -105,8 +108,8 @@
   "refs": [
    1,
    3,
-   14,
-   15
+   17,
+   18
   ]
  },
  "parties": [
@@ -123,10 +126,10 @@
     "Cut all ties with South Korea, treat it as a hostile state and reject Korean reunification"
    ],
    "refs": [
-    14,
-    15,
-    16,
-    17
+    17,
+    18,
+    19,
+    20
    ]
   },
   {
@@ -137,8 +140,8 @@
    "seats": null,
    "aims": [],
    "refs": [
-    15,
-    18
+    18,
+    21
    ]
   },
   {
@@ -151,17 +154,17 @@
     "Represent followers of the Ch'ŏndogyo religion"
    ],
    "refs": [
-    15,
-    19
+    18,
+    22
    ]
   }
  ],
  "armed": {
   "text": "No fighting is going on in North Korea. The war of 1950 to 1953 between North and South Korea stopped with an armistice, and a final peace settlement has never been reached. The conflict is seen as frozen, and the border between the two states is the most militarised area in the world.",
   "refs": [
-   5,
-   6,
-   7
+   8,
+   9,
+   10
   ],
   "groups": []
  },
@@ -172,9 +175,9 @@
     "title": "Population",
     "text": "The last census was in 2008 and counted 24 million people, so all later figures are estimates. The UN expects the population to peak at 26.8 million around 2032, then fall to 25.8 million in 2050 and 19.5 million in 2100. A woman has about 1.8 children, below the 2.1 needed to keep the number stable, and the UN expects 1.7 in 2050. The median age rises from 37 to 43 by 2050, and people aged 65 or more grow from 13% to 21% of the population, while the working-age share falls from 68% to 63%. The state rarely admits permanent migrants, and most people who leave are refugees or defectors, so migration will not fill the gap.",
     "refs": [
-     9,
-     10,
-     11
+     12,
+     13,
+     14
     ]
    },
    {
@@ -182,7 +185,7 @@
     "text": "The country is highly secretive, so little is known about the use of AI there. Its economic plans have stressed automation and \"scientification\", the use of up-to-date production and management methods, and its schools are meant to train more technicians in fields such as electronics and automation. Whether this reaches the factories depends on electricity: only 52.6% of people had access in 2021, and many households get only about two hours of power a day, because factories come first.",
     "refs": [
      4,
-     12
+     15
     ]
    },
    {
@@ -190,7 +193,7 @@
     "text": "Food security is the main climate risk: low harvests in 2017 and 2018 left an estimated 10.3 million people undernourished, and the country relies on foreign supplies. The environment ministry says the average temperature rose by 1.9 °C between 1918 and 2000. In its report to the UN, North Korea expects sea level to rise by 0.67 to 0.89 m by 2100, which it says would push the west coast back by 670 to 890 m. Coal gives 70% of primary energy and hydropower 17%. The grid is old and loses much power in transmission, so power shortages continue even with imports. The state under Kim Jong Un stresses wind, solar and biomass, with a long-term aim of 5 million kilowatts from renewables.",
     "refs": [
      1,
-     13
+     16
     ]
    }
   ]
@@ -215,6 +218,24 @@
    "title": "Economy of North Korea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391227854",
    "date": "2026-12-13"
+  },
+  {
+   "title": "N. Korean economy grows over 3% for 3rd consecutive year in 2025: BOK",
+   "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/northkorea/20260731/n-korean-economy-grows-over-3-for-3rd-consecutive-year-in-2025-bok",
+   "date": "2026-07-31",
+   "publisher": "The Korea Times (Yonhap)"
+  },
+  {
+   "title": "신압록강대교 개통 뒤 북한 '간이통관 저가물품' 대중 수출 2위 (North Korean exports to China after the opening of the New Yalu River Bridge)",
+   "url": "https://www.rfa.org/korean/in-focus/2026/12/21/north-korea-china-trade-yalu-bridge-exports/",
+   "date": "2026-12-21",
+   "publisher": "Radio Free Asia"
+  },
+  {
+   "title": "NK leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
+   "date": "2026-12-22",
+   "publisher": "The Korea Times (Yonhap)"
   },
   {
    "title": "List of ongoing armed conflicts",

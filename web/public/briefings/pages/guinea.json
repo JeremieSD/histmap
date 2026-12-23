@@ -19,13 +19,15 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Doumbouya, a special forces commander, deposed President Alpha Condé in a coup in 2021. A referendum in September 2025 approved a new constitution with a seven-year presidential term, renewable once, and he won the presidential election of 28 December 2025 by a landslide, with 86.72% as an independent. The United Nations and opposition groups criticised the conduct of the vote. He took office as a civilian president on 17 January 2026 and named Bah Oury prime minister again on 26 January. In March the government dissolved 40 parties, among them the three main opposition parties; opposition leaders say this restricts pluralism. The opposition boycotted the parliamentary election of 31 May 2026, and Doumbouya's coalition won 93 of 147 seats.",
+   "text": "Doumbouya, a special forces commander, deposed President Alpha Condé in a coup in 2021. A referendum in September 2025 approved a new constitution with a seven-year presidential term, renewable once, and he won the presidential election of 28 December 2025 by a landslide, with 86.72% as an independent. The United Nations and opposition groups criticised the conduct of the vote. He took office as a civilian president on 17 January 2026 and named Bah Oury prime minister again on 26 January. In March the government dissolved 40 parties, among them the three main opposition parties; opposition leaders say this restricts pluralism. The opposition boycotted the parliamentary election of 31 May 2026, and Doumbouya's coalition won 93 of 147 seats, or 127 with its allies.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
@@ -40,12 +42,14 @@
   },
   {
    "title": "Economy",
-   "text": "Guinea holds about a quarter of the world's known bauxite, the ore of aluminium, and bauxite and alumina are the main exports. The country also has gold, iron ore and diamonds. The economy depends largely on farming and other rural activities. The World Bank estimates growth at 7.4% in 2025 and expects an average of 10.3% a year in 2026–2028, as the Simandou iron ore mine ramps up.",
+   "text": "Guinea holds about a quarter of the world's known bauxite, the ore of aluminium, and bauxite and alumina are the main exports. The country also has gold, iron ore and diamonds. The economy depends largely on farming and other rural activities. The World Bank estimates growth at 7.4% in 2025 and expects an average of 10.3% a year in 2026–2028, as the Simandou iron ore mine ramps up; the IMF expects 8.7% in 2026. Prices were 5.9% higher in September 2026 than a year before, and food prices 12.4% higher, says the statistics office.",
    "refs": [
     1,
     5,
-    6,
-    7
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -56,15 +60,16 @@
    "refs": [
     2,
     3,
-    9
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth is very fast: the World Bank projects an average of 10.3% a year in 2026–2028, led by iron ore from the Simandou mine.",
+   "text": "Growth is very fast: the World Bank projects an average of 10.3% a year in 2026–2028, led by iron ore from the Simandou mine. The IMF expects 8.7% in 2026 and 9.3% in 2027.",
    "refs": [
     5,
-    7
+    9,
+    11
    ]
   },
   {
@@ -80,14 +85,14 @@
    "date": "2031-05",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9
+    13
    ]
   },
   {
    "date": "2033-01",
    "text": "Latest date for the next presidential election",
    "refs": [
-    9
+    13
    ]
   }
  ],
@@ -101,13 +106,14 @@
   "seats": 147
  },
  "partiesNote": {
-  "text": "Doumbouya's coalition, Generation for Modernity and Development, won 93 of the 147 seats and has more than 100 with its allies. The remaining seats are spread over about twenty small parties, the largest of which won nine. The three main opposition parties were dissolved in March 2026 and sit outside parliament; the opposition boycotted the vote.",
+  "text": "Doumbouya's coalition, Generation for Modernity and Development, won 93 of the 147 seats and has 127 with its allies. The remaining seats are spread over about twenty small parties, the largest of which won nine. The three main opposition parties were dissolved in March 2026 and sit outside parliament; the opposition boycotted the vote.",
   "refs": [
    2,
    3,
-   14,
-   15,
-   16
+   6,
+   18,
+   19,
+   20
   ]
  },
  "parties": [
@@ -124,7 +130,7 @@
    ],
    "refs": [
     3,
-    17
+    21
    ]
   },
   {
@@ -139,7 +145,7 @@
    "refs": [
     2,
     3,
-    15
+    19
    ]
   },
   {
@@ -151,7 +157,7 @@
    "aims": [],
    "refs": [
     2,
-    14
+    18
    ]
   },
   {
@@ -163,7 +169,7 @@
    "aims": [],
    "refs": [
     2,
-    16
+    20
    ]
   }
  ],
@@ -171,7 +177,7 @@
   "text": "There is no armed conflict on the territory of Guinea. On 22 February 2026 Guinean forces detained 16 soldiers from Sierra Leone on the border between the two countries, and released them on 27 February.",
   "refs": [
    2,
-   8
+   12
   ],
   "groups": []
  },
@@ -184,7 +190,7 @@
     "refs": [
      1,
      5,
-     10
+     14
     ]
    },
    {
@@ -192,9 +198,9 @@
     "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world. The first limits are basic: electricity is not available to a large share of Guineans, especially in the countryside, and the supply is intermittent even in Conakry. With farming as the largest employer, the World Bank's examples for poorer countries, advice for farmers and for health and teaching, fit Guinea better than the automation of offices. The World Bank warns that mining can limit the growth of the non-mining sectors that create jobs.",
     "refs": [
      5,
-     11,
-     12,
-     13
+     15,
+     16,
+     17
     ]
    },
    {
@@ -209,7 +215,7 @@
     "text": "Firewood and charcoal are the largest source of energy, and Guinea imports all its petroleum products. Its potential for hydropower is high but largely unused. A project financed with $80 million to link its grid to Mali's aims to make power more reliable and cheaper through trade. The World Bank names adverse weather that disrupts production as a risk to growth.",
     "refs": [
      5,
-     13
+     17
     ]
    }
   ]
@@ -242,6 +248,18 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Guinée: Législatives - Un opposant dénonce «des fraudes», un autre se félicite du «succès» de son parti",
+   "url": "https://fr.allafrica.com/stories/202606220515.html",
+   "date": "2026-06-22",
+   "publisher": "RFI (on allAfrica)"
+  },
+  {
+   "title": "One ‘party state’: Guinea dissolves main opposition parties",
+   "url": "https://www.aljazeera.com/news/2026/3/8/one-party-state-guinea-dissolves-main-opposition-parties",
+   "date": "2026-03-08",
+   "publisher": "Al Jazeera (with AFP and AP)"
+  },
+  {
    "title": "Economy of Guinea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389125666",
    "date": "2026-12-01"
@@ -250,6 +268,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Guinée: Quasi-stabilité du niveau général des prix à la consommation en septembre 2026",
+   "url": "https://fr.allafrica.com/stories/202612020351.html",
+   "date": "2026-12-02",
+   "publisher": "Lejecos (on allAfrica)"
+  },
+  {
+   "title": "Croissance économique : la Guinée en tête de l’Afrique de l’Ouest en 2026, selon le FMI",
+   "url": "https://guineenews.org/2026/07/16/croissance-economique-la-guinee-en-tete-de-lafrique-de-louest-en-2026-selon-le-fmi/?amp=1",
+   "date": "2026-07-16",
+   "publisher": "Guinéenews"
   },
   {
    "title": "List of ongoing armed conflicts",

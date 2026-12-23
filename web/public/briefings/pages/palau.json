@@ -19,19 +19,23 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Palau has no political parties, though no law bans them. Political life depends largely on clan ties and the relations between clans. Whipps beat the former president Tommy Remengesau Jr. in November 2024, with 5,626 votes to 4,103. The next national election is in November 2028. In February 2026 the United States imposed sanctions on Hokkons Baules, the president of the Senate, citing corruption and support for Chinese interests.",
+   "text": "Palau has no political parties, though no law bans them. Political life depends largely on clan ties and the relations between clans. Whipps beat the former president Tommy Remengesau Jr. in November 2024, with 5,626 votes to 4,103. The next national election is in November 2028. In February 2026 the United States banned Hokkons Baules, the president of the Senate, and his family from entry, citing corruption and support for Chinese interests. He rejects the claims. On 17 December Whipps signed the budget for 2027, but cut it from US$165 million to US$158 million.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism, mostly diving, is the main industry, and the government is the largest employer. It relies heavily on US financial help. The World Bank reports growth of 12% in 2024 and 6% in 2025, and expects it to slow to 3% in 2026. Palau has a 10% goods and services tax since 2023.",
+   "text": "Tourism, mostly diving, is the main industry, and the government is the largest employer. Arrivals were 32.6% higher by June 2026, close to the level before the pandemic. The state relies heavily on US financial help, which was 36% of its revenue in 2022. The World Bank reports growth of 12% in 2024 and 6% in 2025, and expects it to slow to 3% in 2026. Palau has a 10% goods and services tax since 2023.",
    "refs": [
-    4,
-    5
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -39,7 +43,7 @@
    "text": "Palau is in free association with the United States, which is responsible for its defence, and it has no army of its own. Taiwan has given money to support Palau's presence in international bodies. Taiwan's president Lai Ching-te congratulated Whipps in 2024.",
    "refs": [
     2,
-    4
+    6
    ]
   }
  ],
@@ -49,22 +53,23 @@
    "text": "Palau holds general elections for president and Congress on 7 November 2028.",
    "refs": [
     2,
-    7,
-    8
+    11,
+    12
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth slows to about 3% in 2026 and 2.7% in 2027, according to World Bank forecasts.",
    "refs": [
-    5
+    7
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the US sanctions on the Senate president, imposed in February 2026, affect relations inside Congress and with the United States. That depends on how Palau's leaders respond.",
+   "text": "It is open how the US entry ban on the Senate president, Hokkons Baules, affects relations inside Congress and with the United States. Washington announced it in February 2026 and speaks of bribes; Baules denies this.",
    "refs": [
-    1
+    1,
+    5
    ]
   }
  ],
@@ -73,8 +78,8 @@
    "date": "2028-11-07",
    "text": "General election for president and National Congress",
    "refs": [
-    7,
-    8
+    11,
+    12
    ]
   }
  ],
@@ -91,15 +96,15 @@
   "text": "Palau has no political parties, and the House of Delegates has 15 independents among its 16 members. Clan ties and relations between clans play the role of parties. Congress has two houses, the House of Delegates and the Senate.",
   "refs": [
    3,
-   4,
-   8
+   6,
+   12
   ]
  },
  "parties": [],
  "armed": {
   "text": "No armed conflict is going on in Palau.",
   "refs": [
-   6
+   10
   ],
   "groups": []
  },
@@ -110,26 +115,26 @@
     "title": "Population",
     "text": "A woman in Palau has 1.8 children on average, a little below the 2.1 that keeps a population stable, and the UN expects it to fall to 1.7. The UN expects the population to fall from 17,600 now to 15,500 in 2050 and 11,100 in 2100. The share of people aged 65 or more rises from 12% to 20% by 2050, while the working-age share falls from 70% to 63%. About 70% of the people live in Koror, so ageing and any loss of people will be felt first in one town.",
     "refs": [
-     9,
-     10
+     13,
+     14
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, 28% of workers in Palau are in jobs that generative AI can change (2020), a little above the 25% for the world, and 6.7% are in jobs where most tasks can be automated. Tourism, mostly diving, is the main industry, and the government is the largest employer, so office and public-sector work is where change would show first. The World Bank sees the gain for developing economies in help with medical diagnosis, teaching and tax collection rather than in replaced workers.",
     "refs": [
-     11,
-     12,
-     13
+     15,
+     16,
+     17
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Rising sea level is a major threat to Palau, as to the other Pacific island states. Palau lies on the edge of the typhoon belt: strong typhoons are rare here, and only Mike, Bopha and Haiyan struck it as typhoons on record. Its tourism rests on its nature, which has a long history of protection. To shield the islands from mass tourism it uses a visa policy and the Palau Pledge. Dynamite fishing, waste in Koror and dredging of sand and coral in the lagoon are areas of concern.",
     "refs": [
-     4,
-     14,
-     15
+     6,
+     18,
+     19
     ]
    }
   ]
@@ -151,6 +156,18 @@
    "date": "2025-09-30"
   },
   {
+   "title": "Whipps Signs FY 2027 Budget With $6.5 Million in Cuts, Proposes Supplemental Funding",
+   "url": "https://islandtimes.org/whipps-signs-fy-2027-budget-with-6-5-million-in-cuts-proposes-supplemental-funding/",
+   "date": "2026-12-18",
+   "publisher": "Island Times"
+  },
+  {
+   "title": "Palau's Baules rejects corruption allegations in US designation",
+   "url": "https://www.rnz.co.nz/news/pacific_palau/588376/palau-s-baules-rejects-corruption-allegations-in-us-designation",
+   "date": "2026-03-02",
+   "publisher": "RNZ"
+  },
+  {
    "title": "Palau",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391523837",
    "date": "2026-12-14"
@@ -159,6 +176,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
+  },
+  {
+   "title": "Compacts of Free Association: Education and Health Remain Priorities, but Implementation and Oversight Are Delayed (GAO-26-107778)",
+   "url": "https://files.gao.gov/reports/GAO-26-107778/index.html",
+   "date": "2026-05-05",
+   "publisher": "U.S. Government Accountability Office"
   },
   {
    "title": "List of ongoing armed conflicts",

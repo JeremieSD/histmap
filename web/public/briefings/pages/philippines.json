@@ -2,7 +2,7 @@
  "id": "philippines",
  "name": "Philippines",
  "asOf": "2026-12-22",
- "summary": "The Philippines has no vice president after the Senate removed Sara Duterte on 17 December 2026. President Marcos has named Tito Sotto as her successor, Congress votes on 23 December, and corruption cases and Rodrigo Duterte's ICC trial dominate politics.",
+ "summary": "The Senate of the Philippines removed Vice President Sara Duterte on 17 December 2026, and on 23 December Congress approved Tito Sotto, the choice of President Marcos, as her successor. Corruption cases and Rodrigo Duterte's ICC trial dominate politics.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -14,21 +14,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The feud between President Bongbong Marcos and the Duterte family shapes politics. The House impeached Vice President Sara Duterte for a second time on 11 May 2026, and on 17 December the Senate convicted her, by 15 votes to 4 with 1 abstaining, of unexplained wealth. The vice presidency is vacant. Marcos nominated Senator Tito Sotto on 21 December. The Senate presidency changed hands twice in 2026, with a dispute in June, and Sherwin Gatchalian has held it since 17 June. A flood control scandal led to protests from September 2025, and courts now charge or suspend lawmakers: Leyte representative Martin Romualdez faces a 90-day suspension in a plunder case. Rodrigo Duterte's trial at the ICC began on 30 November.",
+   "text": "The feud between President Bongbong Marcos and the Duterte family shapes politics. The House impeached Vice President Sara Duterte for a second time on 11 May 2026, and on 17 December the Senate convicted her, by 15 votes to 4 with 1 abstaining, of unexplained wealth. Marcos nominated Senator Tito Sotto in her place, and Congress approved him on 23 December; two senators have asked the Supreme Court to stop this. The Senate presidency changed hands twice in 2026, with a dispute in June, and Sherwin Gatchalian has held it since 17 June. A flood control scandal led to protests from September 2025, and courts now charge or suspend lawmakers: Leyte representative Martin Romualdez faces a 90-day suspension in a plunder case. Rodrigo Duterte's trial at the ICC began on 30 November.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy lives on services, money sent home by overseas Filipinos and outsourcing of business work, with electronics as the main export. Growth was 4.4% in 2025 and the World Bank forecasts 3.7% for 2026. Drought linked to El Niño has led several places, among them Isabela, Bohol and Basilan, to declare a state of calamity. Inflation was low, at 1.7% in 2025.",
+   "text": "The economy lives on services, money sent home by overseas Filipinos and outsourcing of business work, with electronics as the main export. Growth was 4.4% in 2025 but only 2.5% in the first nine months of 2026; the World Bank forecasts 3.7% for the year. Drought linked to El Niño has led several places, among them Isabela, Bohol and Basilan, to declare a state of calamity. Inflation rose from 1.7% in 2025 to 7.4% in November 2026, says the statistics office, and in December the central bank raised its main rate for the fifth time in a row, to 5.75%.",
    "refs": [
     1,
     2,
-    4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -49,11 +53,9 @@
  "expected": [
   {
    "likelihood": "open",
-   "text": "Congress votes on 23 December on Tito Sotto as vice president. The outcome depends on both houses. In the House, Marcos's allies hold 286 of 318 seats, and the Senate is more mixed after the 2025 election.",
+   "text": "It is open whether Tito Sotto stays vice president. Both houses of Congress approved him on 23 December 2026 for the rest of the term, which ends in June 2028. Two senators had asked the Supreme Court to stop the vote.",
    "refs": [
-    2,
-    19,
-    20
+    4
    ]
   },
   {
@@ -61,7 +63,7 @@
    "text": "The presidential election on 8 May 2028 is for an open seat, because Marcos cannot run again. The president and vice president are elected separately, so they may come from different camps.",
    "refs": [
     3,
-    21
+    23
    ]
   },
   {
@@ -73,26 +75,20 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth recovers after a weaker 2026: the World Bank forecasts 5.6% in 2027 and 2028.",
+   "text": "Growth recovers after a weak 2026, when the economy grew by only 2.5% in nine months: the World Bank forecasts 5.6% in 2027 and 2028.",
    "refs": [
-    5
+    6,
+    8
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2026-12-23",
-   "text": "Congress votes on whether to confirm Tito Sotto as vice president",
-   "refs": [
-    2
-   ]
-  },
-  {
    "date": "2028-05-08",
    "text": "Presidential and general election",
    "refs": [
     3,
-    21
+    23
    ]
   }
  ],
@@ -110,8 +106,8 @@
   "refs": [
    1,
    3,
-   19,
-   20
+   33,
+   34
   ]
  },
  "parties": [
@@ -126,9 +122,9 @@
     "Hold peace talks with Muslim separatists and communist rebels"
    ],
    "refs": [
-    19,
-    20,
-    31
+    33,
+    34,
+    35
    ]
   },
   {
@@ -142,10 +138,10 @@
     "Release health-programme budget funds automatically when the budget law takes effect, with no cuts or impoundment"
    ],
    "refs": [
-    19,
-    32,
     33,
-    34
+    36,
+    37,
+    38
    ]
   },
   {
@@ -159,8 +155,8 @@
     "Support for overseas Filipino workers: skills training, retirement plans, health insurance and scholarships"
    ],
    "refs": [
-    19,
-    35
+    33,
+    39
    ]
   },
   {
@@ -169,10 +165,15 @@
    "role": "government",
    "position": "Conservative, nationalist",
    "seats": 36,
-   "aims": [],
+   "aims": [
+    "Keep a constitutional, republican, democratic and secular form of government",
+    "Fight poverty through economic development, by helping industry to grow and attracting foreign investment",
+    "A separate government department for fisheries"
+   ],
    "refs": [
-    19,
-    36
+    33,
+    40,
+    41
    ]
   },
   {
@@ -183,8 +184,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    19,
-    37
+    33,
+    42
    ]
   },
   {
@@ -200,22 +201,22 @@
     "Cleaner air and water and programmes against climate change"
    ],
    "refs": [
-    19,
-    38
+    33,
+    43
    ]
   }
  ],
  "armed": {
   "text": "Several insurgencies go on in a civil conflict that began in 1969; one is by Islamic State groups, and the drug war is counted as a part of it. The Uppsala Conflict Data Program counted 144 deaths in armed conflict in 2025 and 137 in the first three quarters of 2026. The insurgents are communist rebels and jihadist groups that pledged allegiance to the Islamic State. One of them, Dawlah Islamiyah (formerly the Maute Group), fought in the siege of Marawi in 2017; reports differ on whether it is still active or dissolved in May 2026. The Moro Islamic Liberation Front is inactive as an armed group after peace deals. Attackers from the south also raid Sabah in Malaysia.",
   "refs": [
-   6,
-   7,
-   8,
-   9,
    10,
    11,
    12,
-   13
+   13,
+   14,
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -230,8 +231,8 @@
     ],
     "now": "Has waged guerrilla war since 1969 as the armed wing of the Communist Party. The party claimed in 2018 that it operated in 73 of 81 provinces; the government task force put the NPA's strength at only about 785 in 2025.",
     "refs": [
-     9,
-     14
+     13,
+     18
     ]
    },
    {
@@ -244,10 +245,10 @@
     "aims": [],
     "now": "Has shrunk from about 1,250 members in 2000 to about 20 in 2023 and 50 in the army's estimate of December 2025. It uses bombings, kidnappings and extortion, and bombed a ferry in 2004, killing 116 people. Its goals seem to have switched between crime for money and ideology.",
     "refs": [
-     8,
      12,
-     15,
-     16
+     16,
+     19,
+     20
     ]
    },
    {
@@ -262,8 +263,8 @@
     ],
     "now": "Split into three factions after its founder died; one has aligned with the Islamic State and the other two are less radical.",
     "refs": [
-     17,
-     18
+     21,
+     22
     ]
    },
    {
@@ -278,8 +279,8 @@
     ],
     "now": "Is inactive as an armed group but active as a political organisation. After the Bangsamoro Organic Law of 2018 it announced that it would disarm its fighters; a peace agreement with the government dates from 2014.",
     "refs": [
-     7,
-     10
+     11,
+     14
     ]
    }
   ]
@@ -291,36 +292,36 @@
     "title": "Population",
     "text": "Fertility has fallen fast, from 3.75 children per woman in 2000 to about 1.9 now, and the UN expects 1.7 by 2050. The population still grows from 118 million (the 2024 census counted 112.7 million) to 134 million in 2050 and peaks near 135 million around 2057, then falls to 114 million in 2100. The median age rises from 27 to 36 by 2050, but people aged 65 or more are still only 11% in 2050. The working-age share stays near 69%, so the country must create jobs for many young people for two more decades.",
     "refs": [
-     22,
-     23
+     24,
+     25
     ]
    },
    {
     "title": "AI and work",
     "text": "The Philippines lives from business process outsourcing, work that foreign firms send to call centres and offices in the country, and that is the kind of office work that AI changes first. The ILO finds 28% of workers in jobs that AI can change (2024), and 3.6% in jobs where most tasks could be automated. Use is already high: about 20% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world average. The state has a National AI Strategy Roadmap 2.0, built on a 2021 roadmap, and in 2025 it did an AI readiness assessment with UNESCO. Chips are another role: the country does assembly, testing and packaging for the electronics industry rather than chip design.",
     "refs": [
-     4,
-     24,
-     25,
+     5,
      26,
      27,
-     28
+     28,
+     29,
+     30
     ]
    },
    {
     "title": "Economy",
     "text": "The Philippines became an upper-middle-income country in 2025, with GNI per capita of US$4,850, after growth of 5.8% a year from 2021 to 2025. The economy runs on services, remittances from overseas Filipinos and outsourcing. Growth slowed to 4.4% in 2025 and is forecast at 3.7% in 2026, as weak investment and the oil price shock from the Middle East conflict hit households. The goal for 2040 is a mostly middle-class society in which no one lives in poverty. The World Bank says the outlook depends on a recovery of public investment in 2027 and on reforms that attract private investment.",
     "refs": [
-     5,
-     24
+     6,
+     26
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The Philippines is among the most disaster-prone countries: about 20 typhoons a year come near it, a quarter of them destructive, and Typhoon Odette in 2021 affected 9.9 million people. Along its coasts the sea has risen 7 to 10 cm per decade, about three times the world average. Metro Manila is also sinking from groundwater pumping, by up to 109 mm a year in one northern zone, and relative sea level there could rise by 1.5 to 2 m by 2100 in a high-emissions case. The state aims for 50% renewable capacity by 2030, from about 22% in 2023, and a cut of up to 75% in emissions by 2030.",
     "refs": [
-     29,
-     30
+     31,
+     32
     ]
    }
   ]
@@ -342,6 +343,12 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Congress confirms Sotto as vice-president",
+   "url": "https://bworldonline.com/the-nation/2026/12/23/803195/congress-confirms-sotto-as-vice-president/",
+   "date": "2026-12-23",
+   "publisher": "BusinessWorld"
+  },
+  {
    "title": "Economy of the Philippines",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392624544",
    "date": "2026-12-21"
@@ -350,6 +357,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Inflation eases to 7.4% in November 2026",
+   "url": "https://www.philstar.com/headlines/2026/12/04/2574575/inflation-eases-74-november",
+   "date": "2026-12-04",
+   "publisher": "Philstar"
+  },
+  {
+   "title": "PH economic growth slows to 2.1% in Q3 2026",
+   "url": "https://www.gmanetwork.com/news/money/economy/1008794/ph-economic-growth-slows-to-2-1-in-q3-2026/story/",
+   "date": "2026-11-09",
+   "publisher": "GMA News"
+  },
+  {
+   "title": "Bangko Sentral ends year with 25-point rate hike to 5.75%",
+   "url": "https://www.philstar.com/headlines/2026/12/17/2577470/bangko-sentral-ends-year-25-point-rate-hike-575",
+   "date": "2026-12-17",
+   "publisher": "Philstar"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -419,16 +444,6 @@
    "publisher": "Wikipedia"
   },
   {
-   "title": "House of Representatives of the Philippines",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388742028",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "2025 Philippine general election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1383741805",
-   "date": "2026-11-04"
-  },
-  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -480,6 +495,16 @@
    "date": "2026-11-15"
   },
   {
+   "title": "House of Representatives of the Philippines",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388742028",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "2025 Philippine general election",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383741805",
+   "date": "2026-11-04"
+  },
+  {
    "title": "Lakas–CMD",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392184626",
    "date": "2026-12-18"
@@ -510,6 +535,12 @@
    "title": "Nationalist People's Coalition",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392756623",
    "date": "2026-12-21"
+  },
+  {
+   "title": "Party lines: What groups fielding candidates for senator say they stand for",
+   "url": "https://www.abs-cbn.com/news/nation/2025/4/27/party-lines-what-groups-fielding-candidates-for-senator-say-they-stand-for-1159",
+   "date": "2025-04-27",
+   "publisher": "ABS-CBN"
   },
   {
    "title": "Nacionalista Party",

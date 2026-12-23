@@ -30,18 +30,21 @@
   },
   {
    "title": "Security",
-   "text": "The civil war that began after the coup goes on. The army retook the town of Tagaung in March and Mawdaung from the Karen National Union in May. Its air strikes keep killing civilians: 50 people died in Kyauktaw in September, and 21 died at a wedding in Shan State in November. In March the opposition National Unity Government, the Kachin Independence Organisation, the Karen National Union and others formed a joint steering council.",
+   "text": "The civil war that began after the coup goes on and has displaced about 3.8 million people. The army retook the town of Tagaung in March and Mawdaung from the Karen National Union in May. Its air strikes keep killing civilians: 50 people died in Kyauktaw in September, and reportedly more than 70 in three days of November, 21 of them at a wedding in Shan State. In March the opposition National Unity Government, the Kachin Independence Organisation, the Karen National Union and others formed a joint steering council. The government prepares a new plan for talks and wants a peace conference in February 2027, Reuters reported in December, while the army keeps fighting.",
    "refs": [
-    2
+    2,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Myanmar has had an economic crisis since the 2021 coup. The economy shrank by about 2% in 2025, and the World Bank forecasts growth of 2% in 2026. Decades of war and weak infrastructure hold back growth. A large informal economy is linked to smuggling, and Shan State is believed to be the biggest area for methamphetamine production in the world.",
+   "text": "Myanmar has had an economic crisis since the 2021 coup. The economy shrank by about 2% in 2025, and in December the World Bank cut its forecast for the financial year 2026–27 to 1%. Inflation averaged 21.6% in the first seven months of that year, which began in April. Decades of war and weak infrastructure hold back growth. A large informal economy is linked to smuggling, and Shan State is believed to be the biggest area for methamphetamine production in the world.",
    "refs": [
     1,
-    6,
-    7
+    8,
+    9,
+    10
    ]
   },
   {
@@ -55,16 +58,18 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The war continues. The army kept up air strikes on villages in November, and the opposition groups formed a joint steering council in March. No talks to end the fighting have been reported.",
+   "text": "The war continues. The army kept up air strikes on villages in November, and the opposition groups formed a joint steering council in March. The government plans a peace conference in February 2027 but keeps fighting.",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The economy stays weak: after a fall of about 2% in 2025, the World Bank forecasts growth of only 2% in 2026.",
+   "text": "The economy stays weak: after a fall of about 2% in 2025, the World Bank expects growth of only 1% in the fiscal year from April 2026. Inflation was above 21%.",
    "refs": [
-    7
+    9,
+    10
    ]
   },
   {
@@ -94,7 +99,7 @@
    "date": "2031-01",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    34
+    42
    ]
   }
  ],
@@ -128,7 +133,7 @@
    ],
    "refs": [
     3,
-    41
+    49
    ]
   },
   {
@@ -137,10 +142,15 @@
    "role": "government",
    "position": "Army-appointed members",
    "seats": 110,
-   "aims": [],
+   "aims": [
+    "Protect the constitution and what it calls a \"genuine and disciplined multi-party democratic system\"",
+    "Prevent a break-up of the Union and protect its sovereignty",
+    "Build a modern army that can fight a conventional war"
+   ],
    "refs": [
     1,
-    3
+    3,
+    50
    ]
   },
   {
@@ -154,7 +164,7 @@
    ],
    "refs": [
     3,
-    42
+    51
    ]
   },
   {
@@ -169,7 +179,7 @@
    ],
    "refs": [
     3,
-    43
+    52
    ]
   },
   {
@@ -183,7 +193,7 @@
    ],
    "refs": [
     3,
-    44
+    53
    ]
   },
   {
@@ -199,20 +209,21 @@
    "refs": [
     3,
     5,
-    45
+    54
    ]
   }
  ],
  "armed": {
-  "text": "Myanmar has been in armed conflict since 1948, and the fighting grew after the army seized power in February 2021. Hundreds of armed groups fight: ethnic armies that want self-determination or a federal state, and the People's Defence Force of the exiled opposition government. The Uppsala Conflict Data Program counted 2,309 deaths in 2025; another count gives 15,917 for the civil war and linked conflicts. By mid-2025 the UN counted 3.5 million displaced people. In 2026 the army retook Tagaung and captured Mawdaung; air strikes on a school and a wedding each killed at least 20 people. Min Aung Hlaing became president in April 2026. On 30 March the main opposition groups formed a joint steering council.",
+  "text": "Myanmar has been in armed conflict since 1948, and the fighting grew after the army seized power in February 2021. Hundreds of armed groups fight: ethnic armies that want self-determination or a federal state, and the People's Defence Force of the exiled opposition government. The Uppsala Conflict Data Program counted 2,309 deaths in 2025; another count gives 15,917 for the civil war and linked conflicts. About 3.8 million people are displaced. In 2026 the army retook Tagaung and captured Mawdaung; air strikes on a school and a wedding each killed at least 20 people. Min Aung Hlaing became president in April 2026. On 30 March the main opposition groups formed a joint steering council.",
   "refs": [
    2,
-   8,
-   9,
-   10,
+   6,
    11,
    12,
-   13
+   13,
+   14,
+   15,
+   16
   ],
   "groups": [
    {
@@ -228,10 +239,10 @@
     "now": "Held 14 of Rakhine State's 17 townships in February 2025. An army air strike on a prison killed about 116 prisoners of war in March 2026. The army government calls it a terrorist group. In January 2026 the UK voiced concern about possible persecution of Rohingya by the group.",
     "refs": [
      2,
-     14,
-     15,
-     16,
-     17
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
@@ -247,10 +258,10 @@
     "now": "Holds parts of Kachin State. Its political body, the KIO, raises money through regional taxes and trade in jade, timber and gold. On 30 March 2026 the KIO joined the opposition steering council for a federal union.",
     "refs": [
      2,
-     10,
-     18,
-     19,
-     20
+     13,
+     21,
+     22,
+     23
     ]
    },
    {
@@ -266,8 +277,8 @@
     "now": "Lost the border town of Mawdaung to the army on 19 May 2026. On 10 April it ratified an interim charter and set up governing bodies for what it calls Kawthoolei. The army government listed it as a terrorist organisation in 2025.",
     "refs": [
      2,
-     21,
-     22
+     24,
+     25
     ]
    },
    {
@@ -283,9 +294,9 @@
     "now": "Formed in May 2021 after the coup. On 13 March 2026 the army retook Tagaung, the last town in Mandalay Region that the National Unity Government held.",
     "refs": [
      2,
-     10,
-     11,
-     18
+     13,
+     14,
+     21
     ]
    },
    {
@@ -298,28 +309,32 @@
     "aims": [],
     "now": "Member, with the Arakan Army and the Ta'ang National Liberation Army, of the Three Brotherhood Alliance, which launched Operation 1027 against the army in October 2023. It left Lashio in April 2025 under a ceasefire deal. Since February 2026 it has fought the Ta'ang army and took Kutkai in March.",
     "refs": [
-     16,
-     18,
-     23,
-     24
+     19,
+     21,
+     26,
+     27
     ]
    },
    {
     "name": "Arakan Rohingya Salvation Army",
     "short": "ARSA",
-    "stance": "fights",
+    "stance": "allied",
     "kind": "Rohingya insurgents",
     "area": "Northern Rakhine State; bases in the refugee camps near Cox's Bazar, Bangladesh",
-    "strength": "About 5,000 (2025 estimate)",
+    "strength": "3,000 to 5,000 recruits for all Rohingya groups together (2024, Reuters)",
     "aims": [
      "Defend the rights of the Rohingya and free them from oppression by Burmese governments, as the group says"
     ],
-    "now": "Its attacks on border posts in 2016 and 2017 led to army operations in which hundreds of thousands of Rohingya fled to Bangladesh. Myanmar declared it a terrorist group in 2017. A Rakhine media group says it killed 40 Rakhine civilians from May to October 2025; it denies being Islamist.",
+    "now": "Its attacks in 2016 and 2017 led to army operations that drove hundreds of thousands of Rohingya to Bangladesh. Since 2024 it has fought beside the army against the Arakan Army, with more attacks in autumn 2026. Its leader has been in custody in Bangladesh since March 2025.",
     "refs": [
-     14,
-     25,
-     26,
-     27
+     17,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
     ]
    },
    {
@@ -328,13 +343,14 @@
     "stance": "allied",
     "kind": "Rohingya armed group",
     "area": "Northern Rakhine State; Rohingya refugee camps",
-    "strength": "3,000 to 5,000 (2024 reports)",
+    "strength": "5,000 to 6,000 members, not all armed (2024, the group itself)",
     "aims": [],
     "now": "Stopped its armed rebellion in 1998, took up arms again soon after the 2021 coup, and now cooperates with the army in the war.",
     "refs": [
-     14,
-     28,
-     29
+     17,
+     35,
+     36,
+     37
     ]
    },
    {
@@ -347,9 +363,9 @@
     "aims": [],
     "now": "A member of the Three Brotherhood Alliance. Since February 2026 it has fought the MNDAA over Kutkai Township and lost the town to it in March.",
     "refs": [
-     16,
-     24,
-     30
+     19,
+     27,
+     38
     ]
    },
    {
@@ -362,9 +378,9 @@
     "aims": [],
     "now": "Holds ground in eastern Shan State, where its political wing, the Peace and Solidarity Committee, is in effect the sole ruling party. Its leader Sai Leun made a ceasefire with the army in 1989.",
     "refs": [
-     18,
-     31,
-     32
+     21,
+     39,
+     40
     ]
    },
    {
@@ -377,9 +393,9 @@
     "aims": [],
     "now": "It leads the Federal Political Negotiation and Consultative Committee, to which the MNDAA's political party and the NDAA's political wing belong.",
     "refs": [
-     29,
-     32,
-     33
+     36,
+     40,
+     41
     ]
    }
   ]
@@ -392,45 +408,45 @@
     "text": "A woman in Myanmar has about 2.1 children on average, and the UN expects 1.8 by 2050. The population grows from 55 million now (the last census, in 2014, gave 51.4 million, with an estimate for 1.2 million people in conflict areas who were not counted) to a peak of 58.6 million around 2049, then falls to 49.7 million in 2100. The median age rises from 30 to 36 by 2050, and the share of people aged 65 or more from 8% to 14%. Migration also matters: over 600,000 Burmese workers are registered in Thailand, millions more work there without papers, and the World Bank says skilled workers are leaving as the war goes on.",
     "refs": [
      1,
-     13,
-     35
+     16,
+     43
     ]
    },
    {
     "title": "AI and work",
     "text": "AI will change little in Myanmar for now. About 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. In 2020 about 22% of workers were in jobs that AI can change. The more urgent limit is power: an estimated 65% of people had no access to the national grid in 2019, and in 2025 the World Bank named power shortages among the problems that hit factories. Without electricity and a working economy, the gains for schooling and health that AI might bring to poorer countries stay out of reach.",
     "refs": [
-     13,
-     36,
-     37,
-     38,
-     39
+     16,
+     44,
+     45,
+     46,
+     47
     ]
    },
    {
     "title": "Economy",
     "text": "From 2011 to 2019 Myanmar grew by about 6% a year. Since the 2021 coup the economy has stayed weak. The March 2025 earthquake did damage worth about 14% of GDP, output fell by about 2% in 2025, and the World Bank forecasts growth of about 2% in 2026. Inflation was 34.1% in April 2025, and the poverty rate was estimated at 31% in 2024. The World Bank says that reversed reforms, lost schooling and health care, and the exit of skilled workers will weigh on incomes for years.",
     "refs": [
-     13
+     16
     ]
    },
    {
     "title": "Climate and energy",
     "text": "More than 70% of people depend on natural resources for their living, and agriculture, fishing and forestry make up about 40% of GDP. In the dry zone of the centre, longer droughts already force villagers to travel far for water. Climate projections show warming of 0.9 to 2.7 °C by the late 21st century, with the strongest increase in central regions. The country is also hit by cyclones, floods and earthquakes. Most rural people burn wood, and hydropower and gas gave most of the electricity in 2020; the government aimed in 2019 for universal electricity by 2030.",
     "refs": [
-     13,
-     38,
-     40
+     16,
+     46,
+     48
     ]
    },
    {
     "title": "Power and security",
     "text": "Armed ethnic groups have fought the central state since 1948, with demands from independence to autonomy and federalism. In March 2026 the exiled National Unity Government, the Kachin Independence Organisation, the Karen National Union and others formed a council for a federal democratic union, while the army government under President Min Aung Hlaing keeps up air strikes. A lasting settlement depends on whether the army will accept the federal state that the National Unity Government and the main ethnic armies call for. The Arakan Army holds most of Rakhine State, where the Rohingya live, so any settlement there has to include it.",
     "refs": [
-     9,
-     10,
-     14,
-     29
+     12,
+     13,
+     17,
+     36
     ]
    }
   ]
@@ -462,6 +478,18 @@
    "date": "2026-11-10"
   },
   {
+   "title": "Myanmar's military-backed government prepares new peace plan to engage rebels",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/myanmar039s-military-backed-government-prepares-new-peace-plan-to-engage-rebels",
+   "date": "2026-12-14",
+   "publisher": "Reuters (The Star)"
+  },
+  {
+   "title": "Myanmar air raids kill at least 70 civilians, including children",
+   "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
+   "date": "2026-11-29",
+   "publisher": "Al Jazeera"
+  },
+  {
    "title": "Economy of Myanmar",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390374248",
    "date": "2026-12-09"
@@ -470,6 +498,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "World Bank cuts Myanmar's GDP growth forecast to 1 per cent for FY2026-27",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/world-bank-cuts-myanmar039s-gdp-growth-forecast-to-1-per-cent-for-fy2026-27",
+   "date": "2026-12-11",
+   "publisher": "Xinhua (The Star)"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -576,6 +610,30 @@
    "publisher": "Wikipedia"
   },
   {
+   "title": "In world's largest refugee camps, Rohingya mobilise to fight in Myanmar",
+   "url": "https://bdnews24.com/the-long-read/30a4f1434ec8",
+   "date": "2024-11-25",
+   "publisher": "Reuters (bdnews24.com)"
+  },
+  {
+   "title": "Bangladesh: Hold Rohingya Militants Accountable for War Crimes, Cooperate with International Mechanisms",
+   "url": "https://www.fortifyrights.org/bgd-inv-2025-03-18/",
+   "date": "2025-03-18",
+   "publisher": "Fortify Rights"
+  },
+  {
+   "title": "Arakan Army faces second front on Bangladesh border as it advances towards Sittwe",
+   "url": "https://www.tbsnews.net/world/south-asia/arakan-army-faces-second-front-bangladesh-border-it-advances-towards-sittwe-1595131",
+   "date": "2026-11-07",
+   "publisher": "The Business Standard"
+  },
+  {
+   "title": "International Leaders, Lawyers, Advocates, and Experts Call on ICC to Seek Arrest Warrant for ARSA Leader Ata Ullah",
+   "url": "https://www.fortifyrights.org/reg-inv-2026-05-21/",
+   "date": "2026-05-21",
+   "publisher": "Fortify Rights"
+  },
+  {
    "title": "Rohingya Solidarity Organisation",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388059575",
    "date": "2026-11-26"
@@ -584,6 +642,12 @@
    "title": "List of active separatist movements in Asia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
    "date": "2026-12-09"
+  },
+  {
+   "title": "On Myanmar's frontline, Rohingya fighters and junta face a common enemy",
+   "url": "https://en.prothomalo.com/international/south-asia/glda6oorl2",
+   "date": "2024-09-06",
+   "publisher": "Reuters (Prothom Alo)"
   },
   {
    "title": "Ta'ang National Liberation Army",
@@ -645,6 +709,12 @@
    "title": "Union Solidarity and Development Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392518455",
    "date": "2026-12-20"
+  },
+  {
+   "title": "What Did the New Commander-in-Chief Say?",
+   "url": "https://cnimyanmar.com/index.php/english-edition/35392-what-did-the-new-commander-in-chief-say",
+   "date": "2026-03",
+   "publisher": "CNI Myanmar"
   },
   {
    "title": "Pa-O National Organisation",

@@ -28,19 +28,23 @@
   },
   {
    "title": "Economy",
-   "text": "Growth was 4.8% in 2025, driven by services and public works, and the World Bank expects it to ease to 3.8% in 2026. Even so, 34.2% of people were out of work in 2025, and the rate is 52.2% for those aged 15 to 24. About 75% of people work in subsistence farming on land with low productivity. The country sends about 70% of its exports to South Africa. Sugar is its largest export, and exporters of sugar and clothes have relied on trade preferences, the loss of which is a risk.",
+   "text": "Growth was 4.8% in 2025, driven by services and public works. The World Bank expects it to ease to 3.8% in 2026, but the central bank reports 6.5% for the second quarter, compared with a year before. Even so, 34.2% of people were out of work in 2025, and the rate is 52.2% for those aged 15 to 24. About 75% of people work in subsistence farming on land with low productivity. The country sends about 70% of its exports to South Africa. Sugar is its largest export, with revenue of E8 billion in 2025/26. Exporters of sugar and clothes rely on trade preferences, and their loss is a risk; the United States Congress extended the American one, AGOA, until the end of 2028.",
    "refs": [
     1,
     4,
-    5
+    5,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Eswatini was the only African country that recognised Taiwan as of 2022, and Taiwan's president Lai Ching-te visited on 2 May 2026. In March 2026 the government took four more deportees from the United States, after the United States paid an extra $5.1 million.",
+   "text": "Eswatini was the only African country that recognised Taiwan as of 2022, and Taiwan's president Lai Ching-te visited on 2 May 2026. In March 2026 the government took four more deportees from the United States, after the United States paid an extra $5.1 million. In April a court ruled that the first five deportees, held since July 2025, have a right to a lawyer.",
    "refs": [
-    6,
-    7
+    9,
+    10,
+    11
    ]
   },
   {
@@ -50,7 +54,7 @@
     1,
     4,
     5,
-    6
+    9
    ]
   }
  ],
@@ -60,22 +64,24 @@
    "text": "The monarchy stays in full control after the election due by October 2028. Parties stay banned, so every candidate runs as an independent, and parliament stays advisory.",
    "refs": [
     3,
-    9
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays moderate: the World Bank forecasts 3.8% in 2026 and 3.7% in 2027, after 4.8% in 2025, with the conflict in the Middle East and drought as risks.",
+   "text": "Growth goes on: the World Bank forecasts 3.8% in 2026 and 3.7% in 2027, after 4.8% in 2025, with the conflict in the Middle East and drought as risks. In the first half of 2026 growth was faster, near 6%.",
    "refs": [
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether the loss of trade preferences for textiles and sugar hits the export sector hard is undecided. It is a known risk to exports, and the damage depends on how fast the preferences end.",
+   "text": "Whether textile and sugar exports keep their trade preferences is open in the long run. The United States extended its programme AGOA, which gives African goods duty-free access, only until the end of 2028.",
    "refs": [
-    1
+    1,
+    8
    ]
   }
  ],
@@ -85,7 +91,7 @@
    "text": "Latest date for the general election",
    "refs": [
     3,
-    9
+    13
    ]
   }
  ],
@@ -104,8 +110,8 @@
    1,
    2,
    3,
-   7,
-   14
+   10,
+   18
   ]
  },
  "parties": [
@@ -119,7 +125,7 @@
     "\"Total liberation\" of Eswatini, in its Ulibambe Lingashoni campaign"
    ],
    "refs": [
-    14
+    18
    ]
   },
   {
@@ -134,7 +140,7 @@
     "Condemns Eswatini's relations with Taiwan and aims to open relations with China after taking power"
    ],
    "refs": [
-    7
+    10
    ]
   },
   {
@@ -148,7 +154,7 @@
     "Socio-economic policy for workers, the unemployed and the elderly"
    ],
    "refs": [
-    15
+    19
    ]
   },
   {
@@ -161,7 +167,7 @@
     "Replace the absolute monarchy with a constitutional monarchy"
    ],
    "refs": [
-    16
+    20
    ]
   },
   {
@@ -174,14 +180,14 @@
     "A prime minister as head of government, with the monarch as a traditional figurehead and head of state"
    ],
    "refs": [
-    17
+    21
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the territory of Eswatini.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -193,7 +199,7 @@
     "text": "Fertility has fallen from 6.6 children per woman in 1980 to 2.6, and the UN expects 2.1 in 2050, about the level that keeps a population stable. The population then grows from 1.27 million now to a peak of 1.54 million in 2063 and falls to 1.34 million in 2100. The median age rises from 23 to 29 by 2050, and the share of people over 65 grows from 4% to 7%, and to 19% in 2100. For the next two decades the share of working-age people rises from 63% to 68%, a chance for growth, but only if the jobs are there.",
     "refs": [
      5,
-     10
+     14
     ]
    },
    {
@@ -201,8 +207,8 @@
     "text": "The ILO counts 18% of workers in 2025 in occupations that generative AI can change, and 2.9% in jobs where most tasks could be automated. This fits an economy where services, led by government, make up half of output and manufacturing, mostly sugar processing and textiles, about a third. Office work in government and in the garment trade is where tasks may change first. The more pressing issue is that 52.2% of the people aged 15 to 24 were unemployed in 2025: where formal jobs are so scarce, whether AI creates new work depends on the same weak private sector that the World Bank describes.",
     "refs": [
      5,
-     11,
-     12
+     15,
+     16
     ]
    },
    {
@@ -218,7 +224,7 @@
     "refs": [
      1,
      5,
-     13
+     17
     ]
    },
    {
@@ -258,6 +264,24 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Central Bank holds rate at 7%",
+   "url": "https://eswatinipositivenews.online/central-bank-holds-rate-at-7/",
+   "date": "2026-11-20",
+   "publisher": "Eswatini Positive News"
+  },
+  {
+   "title": "Sugar industry hits E8bn revenue despite market squeeze",
+   "url": "https://www.eswatiniobserver.com/?p=12728",
+   "date": "2026-07-16",
+   "publisher": "Eswatini Observer"
+  },
+  {
+   "title": "Africa: U.S. Congress Clears AGOA Extension Through 2028 - Ethiopia's Return Remains Uncertain",
+   "url": "https://allafrica.com/stories/202609030031.html",
+   "date": "2026-09-03",
+   "publisher": "Addis Standard (on allAfrica)"
+  },
+  {
    "title": "2026 in Eswatini",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1375704045",
    "date": "2026-09-19"
@@ -266,6 +290,12 @@
    "title": "Communist Party of Swaziland",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389027883",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Eswatini court rules first Trump deportees in jail have right to lawyer",
+   "url": "https://www.thestar.com.my/news/world/2026/04/10/eswatini-court-rules-first-trump-deportees-in-jail-have-right-to-lawyer",
+   "date": "2026-04-10",
+   "publisher": "Reuters (in The Star, Malaysia)"
   },
   {
    "title": "List of ongoing armed conflicts",

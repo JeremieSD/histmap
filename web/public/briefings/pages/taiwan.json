@@ -24,21 +24,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Democratic Progressive Party has held the presidency since 2016, but lost its majority in parliament in January 2024 and runs a minority government. The Kuomintang and the Taiwan People's Party, which has aligned with it, hold 62 of 113 seats between them. Local elections and a referendum took place on 28 November 2026. The referendum motion to support nuclear power and end the government's nuclear-free policy passed with the support of 25.2% of voters. In March a court sentenced Ko Wen-je, the former Taipei mayor and founder of the People's Party, to 17 years for bribery.",
+   "text": "The Democratic Progressive Party has held the presidency since 2016, but lost its majority in parliament in January 2024 and runs a minority government. The Kuomintang and the Taiwan People's Party, which has aligned with it, hold 62 of 113 seats between them. In the local elections of 28 November 2026 the Democratic Progressive Party won 10 of the 22 cities and counties, six of them taken from the Kuomintang, which won 11. On the same day a referendum backed nuclear power, against the government's nuclear-free policy, with 62% of the valid votes, or 37% of all eligible voters. The government says that its position has not changed. In March a court sentenced Ko Wen-je, the former Taipei mayor and founder of the People's Party, to 17 years for bribery.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Taiwan's economy is export-driven. Semiconductors and other AI-related equipment make up about 80% of exports, and trade reached a record US$1.12 trillion in 2025. In January 2026 Taiwan and the United States agreed that Taiwanese firms invest US$250 billion in the US, in return for a cut of the US tariff on Taiwanese goods from 20% to 15%. In February Taiwan agreed to remove or lower 99% of its own tariffs. On 24 July the US imposed a 10% tariff, citing alleged forced labour in the supply chain.",
+   "text": "Taiwan's economy is export-driven. Semiconductors and other AI-related equipment make up about 80% of exports, and trade reached a record US$1.12 trillion in 2025. For 2026 the statistics office expects growth of 13.28%, the fastest since 1978, and the central bank 13.5%. In January 2026 Taiwan and the United States agreed that Taiwanese firms invest US$250 billion in the US, in return for a cut of the US tariff on Taiwanese goods from 20% to 15%. In February Taiwan agreed to remove or lower 99% of its own tariffs. On 24 July the US imposed a 10% tariff, citing alleged forced labour in the supply chain.",
    "refs": [
     1,
-    2
+    2,
+    8,
+    9
    ]
   },
   {
@@ -63,8 +67,8 @@
    "text": "Presidential and legislative elections are due by 15 January 2028, and the winner of the presidency is due to take office on 20 May 2028. Lai Ching-te may seek a second term.",
    "refs": [
     3,
-    10,
-    11
+    14,
+    15
    ]
   },
   {
@@ -72,14 +76,14 @@
    "text": "The government stays a minority until then. The Democratic Progressive Party has 51 seats against 62 for the Kuomintang and Taiwan People's Party, and the next vote is due in 2028.",
    "refs": [
     3,
-    12
+    16
    ]
   },
   {
    "likelihood": "possible",
    "text": "The rules of the presidential election change. Kuomintang legislators proposed a two-round system for 2028, but Democratic Progressive Party lawmakers call it unconstitutional, and another Kuomintang legislator worried about the cost.",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -89,14 +93,14 @@
    "text": "Presidential and legislative elections",
    "refs": [
     3,
-    10
+    14
    ]
   },
   {
    "date": "2028-05-20",
    "text": "Inauguration of the president elected in 2028",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -141,7 +145,7 @@
    ],
    "refs": [
     3,
-    20
+    24
    ]
   },
   {
@@ -157,7 +161,7 @@
    "refs": [
     3,
     5,
-    12
+    16
    ]
   },
   {
@@ -172,8 +176,8 @@
     "A more left-wing line than the Democratic Progressive Party on labour and welfare"
    ],
    "refs": [
-    21,
-    22
+    25,
+    26
    ]
   }
  ],
@@ -181,10 +185,10 @@
   "text": "No armed conflict is going on in Taiwan, although China claims sovereignty over the island. The Taiwan independence movement works through political parties and advocacy groups and has no known armed wing. The three largest triads are the Bamboo Union, the Four Seas Gang and the Heavenly Way Gang; triads in Taiwan have been investigated for links to the Chinese government. Crime rates are among the lowest in the world.",
   "refs": [
    4,
-   6,
-   7,
-   8,
-   9
+   10,
+   11,
+   12,
+   13
   ],
   "groups": []
  },
@@ -196,17 +200,17 @@
     "text": "Taiwan has fewer than one child per woman, far below the 2.1 that keeps a population stable. The UN expects the population to fall from 23 million now to 19 million in 2050 and 10 million in 2100. The median age rises from 45 to 56 by 2050, when 39% of people are 65 or older. Experts in Taiwan expect the number of dependants for every 100 workers to rise from 35 in 2018 to 93 by 2060. That puts the national health insurance and the support of old people under strain, since fewer workers will pay for them.",
     "refs": [
      1,
-     13,
-     14
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "Taiwan is at the centre of AI, not only a user of it. It makes over 90% of the world's most advanced AI chips, and chips and other AI-related equipment are about 80% of exports, up from about half before the pandemic. Its other exports have fallen by 40% since 2022 under rising competition from China. In 2024 the state named semiconductors, AI, defence, cybersecurity and communications as its five trusted industries. About a third of people aged 15 to 64 used a generative AI tool in early 2026, well above the world level. Office work is the kind of job most exposed to change by AI. In Taiwan the larger risk is dependence: so much of the economy rests on the demand for one product.",
     "refs": [
-     15,
-     16,
-     17
+     19,
+     20,
+     21
     ]
    },
    {
@@ -215,7 +219,7 @@
     "refs": [
      1,
      2,
-     15
+     19
     ]
    },
    {
@@ -223,16 +227,16 @@
     "text": "Sea level around Taiwan is rising at twice the global rate, according to a 2020 Greenpeace report. It says that six municipalities with more than 70% of the people are at risk from sea level and storm surges. Fewer typhoons now bring rain to the reservoirs, which led to water shortages and a drought. Hot days above 36 degrees in the plains could rise from under one a year in 2021 to 48 a year by 2100 if warming is not held to 1.5 degrees. Renewables gave 16.8% of electricity in 2024, well short of the 20% by 2025 that the state set as a target in 2021. The government's nuclear-free policy was challenged in a referendum in November 2026. The state has pledged to cut emissions by 20% by 2030 and 50% by 2050, against 2005.",
     "refs": [
      2,
-     18,
-     19
+     22,
+     23
     ]
    },
    {
     "title": "Power and security",
     "text": "China claims Taiwan, which the Republic of China government has governed since 1949, and the parties in Taiwan disagree on how to deal with that. Taiwan makes over 90% of the world's most advanced AI chips, so a crisis over the island would reach the world economy.",
     "refs": [
-     7,
-     15
+     11,
+     19
     ]
    }
   ]
@@ -262,6 +266,30 @@
    "title": "Taiwan People's Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392478780",
    "date": "2026-12-20"
+  },
+  {
+   "title": "Nuclear energy referendum passes with 7 million 'yes' votes",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+   "date": "2026-11-29",
+   "publisher": "Taipei Times"
+  },
+  {
+   "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+   "url": "https://focustaiwan.tw/politics/202611290003",
+   "date": "2026-11-29",
+   "publisher": "Focus Taiwan (CNA)"
+  },
+  {
+   "title": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
+   "url": "https://focustaiwan.tw/business/202611270017",
+   "date": "2026-11-27",
+   "publisher": "Focus Taiwan (CNA)"
+  },
+  {
+   "title": "Central bank raises forecast of Taiwan's 2026 GDP growth to 13.5%",
+   "url": "https://focustaiwan.tw/business/202612170026",
+   "date": "2026-12-17",
+   "publisher": "Focus Taiwan (CNA)"
   },
   {
    "title": "List of ongoing armed conflicts",

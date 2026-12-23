@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Sanae Takaichi became prime minister in October 2025 with the support of the Japan Innovation Party (Ishin). She called an early election and won it on 8 February 2026: the Liberal Democratic Party (LDP) took 316 of 465 seats, a postwar record and a two-thirds majority on its own. The main opposition force, the Centrist Reform Alliance, a merger of the Constitutional Democratic Party and Komeito, lost most of its seats and fell apart in September, when former members formed the Democratic Reform Party. In July both houses passed a bill on the rules of imperial succession, and 27,000 people protested in 136 places. The government also approved a new intelligence agency, the first since World War II.",
+   "text": "Sanae Takaichi became prime minister in October 2025 with the support of the Japan Innovation Party (Ishin). She called an early election and won it on 8 February 2026: the Liberal Democratic Party (LDP) took 316 of 465 seats, a postwar record and a two-thirds majority on its own. The main opposition force, the Centrist Reform Alliance, a merger of the Constitutional Democratic Party and Komeito, lost most of its seats and fell apart in September, when former members formed the Democratic Reform Party. In July both houses passed a bill on the rules of imperial succession, and 27,000 people protested in 136 places. The government also approved a new intelligence agency, the first since World War II. In December the upper house passed Takaichi's cut of the food tax by only 126 votes to 117.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth is low: the OECD expects 0.9% in 2026 after 1.2% in 2025. Japan has the highest public debt among advanced economies, estimated at 237% of output in 2026. Consumer prices rose 3.2% in 2025, and unemployment is 2.5%. China and the United States are the main export markets. On 24 July the United States put a 12.5% tariff on Japanese goods and cited alleged forced labour in supply chains.",
+   "text": "Growth is low: the OECD expects 0.9% in 2026 after 1.2% in 2025, and output fell in the third quarter. Japan has the highest public debt among advanced economies, estimated at 237% of output in 2026. Consumer prices rose 3.2% in 2025; without fresh food they were 2.6% higher in November 2026 than a year earlier. In December the central bank raised its main rate to 1.5%, and parliament cut the tax on food from 8% to 1% for two years from April 2027. Unemployment is 2.5%. China and the United States are the main export markets. On 24 July the United States put a 12.5% tariff on Japanese goods and cited alleged forced labour in supply chains.",
    "refs": [
     1,
     5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -57,24 +62,24 @@
    "likelihood": "likely",
    "text": "The government is secure for now. The next general election is due by 8 February 2030, and the LDP and Ishin together hold about three-quarters of the seats in the House of Representatives. An earlier election is possible only if the prime minister dissolves the House or it passes a no-confidence motion.",
    "refs": [
-    10,
-    11,
-    12
+    14,
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays weak: the OECD forecasts 0.8% in 2027 and 0.7% in 2028, so the high debt remains a long-term burden.",
    "refs": [
-    5,
-    7
+    6,
+    8
    ]
   },
   {
    "likelihood": "open",
    "text": "It is open whether the government can agree on a revision of the constitution. The LDP favours naming the Self-Defense Forces in the text, while Ishin wants to delete the second paragraph of Article 9. The result depends on whether the two parties settle on one proposal.",
    "refs": [
-    13
+    17
    ]
   },
   {
@@ -83,7 +88,7 @@
    "refs": [
     3,
     4,
-    11
+    15
    ]
   }
  ],
@@ -99,8 +104,8 @@
    "date": "2030-02-08",
    "text": "Latest date for the next election of the House of Representatives",
    "refs": [
-    10,
-    12
+    14,
+    16
    ]
   }
  ],
@@ -118,9 +123,9 @@
   "refs": [
    3,
    4,
-   11,
-   13,
-   26
+   15,
+   17,
+   30
   ]
  },
  "parties": [
@@ -136,9 +141,9 @@
     "Raise defence spending, with a 2021 aim of going above 2% of GDP"
    ],
    "refs": [
-    11,
-    13,
-    27
+    15,
+    17,
+    31
    ]
   },
   {
@@ -154,8 +159,8 @@
     "Make Osaka a second national capital and give regions more autonomy"
    ],
    "refs": [
-    11,
-    13
+    15,
+    17
    ]
   },
   {
@@ -170,8 +175,8 @@
     "Closer relations with China"
    ],
    "refs": [
-    11,
-    26
+    15,
+    30
    ]
   },
   {
@@ -186,8 +191,8 @@
     "Reopen and build nuclear power plants, and raise defence spending"
    ],
    "refs": [
-    11,
-    28
+    15,
+    32
    ]
   },
   {
@@ -203,7 +208,7 @@
    ],
    "refs": [
     3,
-    11
+    15
    ]
   },
   {
@@ -218,8 +223,8 @@
     "Limit imperial succession to the male line"
    ],
    "refs": [
-    11,
-    29
+    15,
+    33
    ]
   },
   {
@@ -234,8 +239,8 @@
     "Cut social insurance premiums rather than the consumption tax"
    ],
    "refs": [
-    11,
-    30
+    15,
+    34
    ]
   },
   {
@@ -250,16 +255,16 @@
     "Condemn North Korea's nuclear tests and call for sanctions, but not a military response"
    ],
    "refs": [
-    11,
-    31
+    15,
+    35
    ]
   }
  ],
  "armed": {
   "text": "In Okinawa, the Ryukyu independence movement proposes a Republic of Ryukyu or a Ryukyu Kingdom. It has a political party, the Kariyushi Club. Its supporters want the Amami Islands in Kagoshima Prefecture, part of the defunct Ryukyu Kingdom until 1609, to be part of independent Ryukyu. No armed conflict is going on in Japan.",
   "refs": [
-   8,
-   9
+   12,
+   13
   ],
   "groups": []
  },
@@ -270,39 +275,39 @@
     "title": "Population",
     "text": "Japan has the second highest median age in the world, 50 years now, and the UN expects 53 by 2050. People aged 65 or more are about 30% of the population and will be 37% in 2050, while the share of working-age people falls from 59% to 51%. A woman has 1.2 children on average; the UN expects 1.3 in 2050. The population falls from 122 million now to 105 million in 2050 and 77 million in 2100. Foreign residents numbered 4.12 million in December 2025, only 3.35% of the population, so migration now fills a very small part of the gap. Care workers and nurses are already hard to find.",
     "refs": [
-     14,
-     15,
-     16
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Japan's workforce is shrinking, so AI meets a labour shortage here, and care and service jobs go unfilled. About 23% of people aged 15 to 64 used a generative AI tool in early 2026, more than the world figure of 18.8%. Office work is the most exposed kind of work in rich countries, and Japanese firms are also researching robots that do human work. The state has an AI Basic Plan and business guidelines (version 1.2, March 2026), and from the 2026 financial year a 40% tax credit for research in strategic technologies including AI. About 40% of the labour force are non-regular workers, such as part-timers and temporary staff, who earn much less than regular employees.",
     "refs": [
-     17,
-     18,
-     19,
-     20,
-     21
+     21,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
     "title": "Economy",
     "text": "Japan sells cars, machinery and semiconductors. Growth is already low (the OECD expects 0.9% in 2026), and public debt is among the highest of rich economies. A shrinking and ageing population weighs further on growth, on the pension and health systems, and on the supply of workers, so fewer young people must support many more old people. Some argue that fewer people could make the crowded cities more liveable.",
     "refs": [
-     5,
-     7,
-     21,
-     22
+     6,
+     8,
+     25,
+     26
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Japan imports 97% of its oil and is the biggest importer of liquefied natural gas in the world. Fossil fuels gave 67% of its primary energy in 2023, and renewables 26.7% of electricity in 2024. The state aims for 40–50% renewable electricity by 2040, cuts of 73% in greenhouse gases by 2040 compared with 2013, and net zero by 2050; critics say there is no credible plan for the last goal. By March 2023 emissions were 23% below 2013, short of the pace needed for the 46% cut aimed at for 2030. In the worst scenario, sea level on Honshu could rise up to 25 cm faster than the world average.",
     "refs": [
-     23,
-     24,
-     25
+     27,
+     28,
+     29
     ]
    }
   ]
@@ -329,6 +334,12 @@
    "date": "2026-12-03"
   },
   {
+   "title": "Japan to cut consumption tax on food and drink from 8% to 1% for two years",
+   "url": "https://www.nationthailand.com/news/40074636",
+   "date": "2026-12-14",
+   "publisher": "The Nation (Thailand)"
+  },
+  {
    "title": "Japan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391747226",
    "date": "2026-12-15"
@@ -342,6 +353,24 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "全国ＣＰＩ、11月は2.6％に上昇幅拡大　電気ガス補助金終了で (National CPI rises 2.6% in November)",
+   "url": "https://www.newsweekjapan.jp/articles/-/343721",
+   "date": "2026-12-18",
+   "publisher": "Reuters (Newsweek Japan)"
+  },
+  {
+   "title": "日銀は政策金利を1.50％に引き上げ　2027年も利上げを継続か (Bank of Japan raises its rate to 1.50%)",
+   "url": "https://www.dir.co.jp/report/research/economics/japan/20261218_026266.html",
+   "date": "2026-12-18",
+   "publisher": "Daiwa Institute of Research"
+  },
+  {
+   "title": "2026年7-9月期GDP（2次速報） (GDP in July to September 2026, second estimate)",
+   "url": "https://www.dir.co.jp/report/research/economics/japan/20261208_026240.html",
+   "date": "2026-12-08",
+   "publisher": "Daiwa Institute of Research"
   },
   {
    "title": "List of ongoing armed conflicts",

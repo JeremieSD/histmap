@@ -19,23 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The election of 7 November 2026 produced a hung parliament, one of the closest in the country's history. The National, ACT and New Zealand First coalition lost its majority, and neither the left nor the right bloc can govern alone. The Opportunity Party, a newcomer, is in the kingmaker role. Parliament has 130 seats after ten overhang seats were added. National has 40, Labour 36 and the Greens 17. Talks on a government are going on, and a repeat election is being discussed. Critics, among them the former prime minister Helen Clark, say tactical vote-splitting and the government's earlier change to the enrolment deadline distorted the result.",
+   "text": "The election of 7 November 2026 produced a hung parliament, one of the closest in the country's history. The National, ACT and New Zealand First coalition lost its majority, and neither the left nor the right bloc can govern alone. The Opportunity Party, a newcomer, is in the kingmaker role. Parliament has 130 seats after ten overhang seats were added. National has 40, Labour 36 and the Greens 17. National is negotiating separate agreements with ACT, New Zealand First and Opportunity, whose leader Qiulae Wong refuses Winston Peters as foreign minister. Parliament must open before 14 January, with or without a new government. A repeat election is also discussed. Critics, among them the former prime minister Helen Clark, say tactical vote-splitting and the government's earlier change to the enrolment deadline distorted the result.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth was weak in 2024 and 2025, and the OECD expects a recovery to 2.3% in 2026. On 9 December the Reserve Bank raised the official cash rate to 3%. Inflation was 2.8% and unemployment 5.1% in 2025. Many workers have been in pay disputes in recent weeks, at the supermarket chain Farmers, at the weather service MetService and at public media.",
+   "text": "Growth was weak in 2024 and 2025, and the OECD expects a recovery to 2.3% in 2026. On 9 December the Reserve Bank raised the official cash rate to 3%. In the September quarter the economy grew by only 0.3%, inflation was 3.7%, above the target of the bank, and unemployment 5.7%, the highest since 2015. Many workers have been in pay disputes in recent weeks, at the retail chain Farmers, at the weather service MetService and at public media.",
    "refs": [
     1,
-    7,
-    8
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -56,11 +60,12 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "Coalition talks after the election decide who governs. The final election results confirmed that no bloc has a majority, so any government needs a deal with the Opportunity Party.",
+   "text": "Coalition talks after the election decide who governs, because no bloc has a majority. The National Party negotiates three separate agreements, with ACT, New Zealand First and the Opportunity Party.",
    "refs": [
     1,
     2,
-    3
+    3,
+    8
    ]
   },
   {
@@ -81,11 +86,19 @@
    "likelihood": "likely",
    "text": "The economy picks up gradually: the OECD forecasts growth of 2.5% in 2027 and 3% in 2028.",
    "refs": [
-    8
+    10
    ]
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "date": "2027-01-14",
+   "text": "Latest date for the opening of the new parliament",
+   "refs": [
+    7
+   ]
+  }
+ ],
  "next": {
   "date": "2030-01-19",
   "what": "General election",
@@ -132,8 +145,8 @@
    ],
    "refs": [
     1,
-    20,
-    21
+    24,
+    25
    ]
   },
   {
@@ -148,8 +161,8 @@
    ],
    "refs": [
     1,
-    22,
-    23
+    26,
+    27
    ]
   },
   {
@@ -167,7 +180,7 @@
    "refs": [
     2,
     5,
-    24
+    28
    ]
   },
   {
@@ -198,8 +211,8 @@
    "refs": [
     1,
     2,
-    25,
-    26
+    29,
+    30
    ]
   },
   {
@@ -216,17 +229,17 @@
    "refs": [
     1,
     3,
-    27,
-    28
+    31,
+    32
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in New Zealand, and the threat of terrorism is generally regarded as very low. A significant attack was the shooting at the Christchurch mosques in 2019, a far-right attack that killed 51 people. Political movements propose a separate South Island, independence for the Cook Islands and Tokelau, and autonomy for the Chatham Islands.",
   "refs": [
-   9,
-   10,
-   11
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -237,8 +250,8 @@
     "title": "Population",
     "text": "A woman in New Zealand has 1.6 children on average, below the 2.1 that keeps a population stable, and the UN expects the rate to stay there to 2100. Even so, the UN expects the population to grow from 5.3 million now to 5.8 million in 2050, which relies on migration: at the 2018 census 27.4% of people were born abroad. The share of people aged 65 or more rises from 18% to 24% by 2050, while the working-age share falls from 64% to 61%. That means fewer taxpayers for each retiree.",
     "refs": [
-     12,
-     13
+     16,
+     17
     ]
    },
    {
@@ -246,9 +259,9 @@
     "text": "New Zealanders use AI heavily: 43% of people aged 15 to 64 used a generative AI tool in early 2026, more than twice the world level. The state's AI strategy, \"Investing with Confidence\", aims at adopting existing AI to raise productivity. As of 2023 the country had no AI-specific law, and existing laws such as the Privacy Act apply. The effects on work are already disputed. In May 2026 hundreds of protesters in Wellington marched against planned public service cuts and a greater use of AI, and parliament passed urgent legislation to let the social development ministry use AI for decisions on benefits. Over 300 staff of The Warehouse Group's distribution centres struck against surveillance AI and job insecurity.",
     "refs": [
      1,
-     14,
-     15,
-     16
+     18,
+     19,
+     20
     ]
    },
    {
@@ -256,9 +269,9 @@
     "text": "New Zealand adds 0.17% of the world's emissions but is a large emitter per person, because agriculture, mainly methane from sheep and cattle, causes 53% of gross emissions. Gross emissions were 75.8 million tonnes in 2024, almost unchanged from 2023. Electricity is already about 87% renewable, mostly hydro and geothermal, so farming is the hard part of any cut. On 9 December 2026 the High Court called the government's climate emissions plan unlawful. A rise of the sea by about a metre would threaten assets worth NZ$25.5 billion. The country has had an emissions trading scheme since 2010 and a Climate Change Commission that advises on emissions budgets.",
     "refs": [
      1,
-     17,
-     18,
-     19
+     21,
+     22,
+     23
     ]
    }
   ]
@@ -295,6 +308,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Wong says she doesn't need to speak to Peters before a deal, Luxon calls it 'overreach'",
+   "url": "https://newsroom.co.nz/2026/12/18/wong-says-she-doesnt-need-to-speak-to-peters-before-a-deal-luxon-calls-it-overreach/",
+   "date": "2026-12-18",
+   "publisher": "RNZ (via Newsroom)"
+  },
+  {
+   "title": "Luxon says Wong overreached on Peters in coalition talks",
+   "url": "https://newswire.co.nz/2026/12/luxon-qiulae-wong-overreach-winston-peters-new-zealand-coalition-talks/",
+   "date": "2026-12-19",
+   "publisher": "News Wire"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
@@ -303,6 +328,18 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Fortnightly Economic Update, 18 December 2026",
+   "url": "https://www.treasury.govt.nz/sites/default/files/2026-12/feu-18dec26.pdf",
+   "date": "2026-12-18",
+   "publisher": "The Treasury (New Zealand)"
+  },
+  {
+   "title": "New Zealand unemployment rises to 5.7%, highest since 2015",
+   "url": "https://newswire.co.nz/2026/11/new-zealand-unemployment-rate-5-7-per-cent-september-2026-quarter/",
+   "date": "2026-11-05",
+   "publisher": "News Wire"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -19,12 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "After the vote of 23 November 2025 both President Umaro Sissoco Embaló and the opposition-backed Fernando Dias claimed to have won. The army seized power on 26 November and arrested Embaló. The junta, the High Military Command, named General Horta Inta-A Na Man transitional president, and its charter bars him from running. A nominated National Transitional Council acts as legislature. In August 2026 about 70% of voters approved a new constitution that gives the president more powers and cuts parliament from 102 to 65 seats. On 26 November the junta put off the elections to November 2028, citing a lack of resources.",
+   "text": "After the vote of 23 November 2025 both President Umaro Sissoco Embaló and the opposition-backed Fernando Dias claimed to have won. The army seized power on 26 November and arrested Embaló. The junta, the High Military Command, named General Horta Inta-A Na Man transitional president, and its charter bars him from running. A nominated National Transitional Council acts as legislature. In August 2026 about 70% of voters approved a new constitution that gives the president more powers and cuts parliament from 102 to 65 seats. On 26 November the junta put off the elections to November 2028, citing a lack of resources. The West African bloc ECOWAS wants the junta to look again at the length of the transition, and its experts come in January to work on an election calendar.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
@@ -37,12 +39,14 @@
   },
   {
    "title": "Economy",
-   "text": "Guinea-Bissau is among the poorest countries in the world, and more than two thirds of its people live below the poverty line. It lives from farming and fishing, with cashew nuts, fish and groundnuts as the main exports. Long political instability has held back activity. The World Bank projects growth to slow to 4.9% in 2026 from 5.8% in 2025, with cashew exports as the main support.",
+   "text": "Guinea-Bissau is among the poorest countries in the world, and more than two thirds of its people live below the poverty line. It lives from farming and fishing, with cashew nuts, fish and groundnuts as the main exports. Long political instability has held back activity. The World Bank projects growth to slow to 4.9% in 2026 from 5.8% in 2025, with cashew exports as the main support; the economy minister expects 5%. The government kept the price for cashew farmers at 410 CFA francs a kilo, as in 2025.",
    "refs": [
     1,
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -66,8 +70,8 @@
    "likelihood": "likely",
    "text": "The economy grows by about 5% a year: the World Bank projects 4.9% in 2026 and an average of 5.0% in 2027–2028, if grants continue and the state keeps fiscal discipline.",
    "refs": [
-    6,
-    7
+    8,
+    9
    ]
   }
  ],
@@ -94,7 +98,7 @@
   "refs": [
    1,
    3,
-   15
+   19
   ]
  },
  "parties": [
@@ -112,7 +116,7 @@
     1,
     2,
     4,
-    10
+    14
    ]
   },
   {
@@ -124,8 +128,8 @@
    "aims": [],
    "refs": [
     2,
-    15,
-    16
+    19,
+    20
    ]
   },
   {
@@ -136,9 +140,9 @@
    "seats": null,
    "aims": [],
    "refs": [
-    9,
-    15,
-    17
+    13,
+    19,
+    21
    ]
   },
   {
@@ -149,8 +153,8 @@
    "seats": null,
    "aims": [],
    "refs": [
-    9,
-    15
+    13,
+    19
    ]
   }
  ],
@@ -158,10 +162,10 @@
   "text": "No armed conflict takes place in Guinea-Bissau. The army holds power: soldiers seized power on 26 November 2025, a day before the results of the election were expected, and removed President Embaló. On 26 November 2026 the junta postponed the elections planned for December 2026 to November 2028, citing insufficient resources.",
   "refs": [
    2,
-   7,
-   8,
    9,
-   10
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -172,25 +176,25 @@
     "title": "Population",
     "text": "The UN expects Guinea-Bissau to grow from 2.3 million people now to 3.4 million in 2050 and 4.7 million in 2100. The World Bank uses about 1.9 million, and the first census since 2009 gave preliminary results in July 2026, so the base is still uncertain. Fertility falls from 3.6 children per woman to 2.6 in 2050, the median age rises from 20 to 26, and the working-age share from 59% to 65%. That is a gain only if young people find work in a very poor economy.",
     "refs": [
-     7,
-     11
+     9,
+     15
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world. In 2022 about 13% of workers had jobs that AI can change, and 0.8% jobs where most tasks could be automated. The economy lives from farming and fishing, so the World Bank's advice about help for farmers and for health and teaching is nearer to Guinea-Bissau than automation. Power is the first limit: the ECOWAS electricity project, which closes in December 2026, had built a medium-voltage network of 1,696 km and 124 substations in the country.",
     "refs": [
-     7,
-     12,
-     13,
-     14
+     9,
+     16,
+     17,
+     18
     ]
    },
    {
     "title": "Economy",
     "text": "Growth is expected to slow to 4.9% in 2026, from 5.8% in 2025, with strong cashew exports as the main support. The fiscal deficit narrows to 5.0% of GDP, and the current account deficit widens to 7.1% as fuel costs rise and grants fall. The World Bank expects growth of 5.0% in 2027–2028 if the state keeps fiscal discipline and concessional finance and grants continue. The Human Capital Project, with a $20 million grant for 2024–2030, supports cash transfers, health care and teacher training.",
     "refs": [
-     7
+     9
     ]
    },
    {
@@ -198,7 +202,7 @@
     "text": "Rain falls almost entirely between June and October, and from December to April the country has drought. This ties farming, which is the base of the economy, to a short season. Electricity is the weak point: the ECOWAS project of $225 million, of which $60 million is for Guinea-Bissau, extends networks from the West African Power Pool, and a solar project works on the power company and on expanding access in Bissau and elsewhere.",
     "refs": [
      1,
-     7
+     9
     ]
    },
    {
@@ -206,7 +210,7 @@
     "text": "The country has had political instability since independence from Portugal in 1974. After the coup of November 2025 a transition charter bars the transitional president, Major-General Horta Inta-A, from standing, and in August 2026 a referendum approved a constitution that expands presidential powers and cuts parliament from 102 to 65 seats. The elections planned for December 2026 were postponed to November 2028. The long-term question is whether any elected government can control the army.",
     "refs": [
      2,
-     7
+     9
     ]
    }
   ]
@@ -233,6 +237,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Guinea-Bissau military leaders delay presidential election until 2028",
+   "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
+   "date": "2026-11-26",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Guiné-Bissau: CEDEAO analisa cronograma eleitoral em janeiro",
+   "url": "https://www.noticiasaominuto.com/mundo/3103280/guine-bissau-cedeao-analisa-cronograma-eleitoral-em-janeiro",
+   "date": "2026-12-21",
+   "publisher": "Lusa (in Notícias ao Minuto)"
+  },
+  {
    "title": "Economy of Guinea-Bissau",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1384327012",
    "date": "2026-11-07"
@@ -247,6 +263,18 @@
    "url": "https://www.worldbank.org/en/country/guineabissau/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Guiné-Bissau prevê crescimento económico de 5% em 2026 e aposta na diversificação da economia",
+   "url": "https://forbesafricalusofona.com/guine-bissau-preve-crescimento-economico-de-5-em-2026-e-aposta-na-diversificacao-da-economia",
+   "date": "2026-10-27",
+   "publisher": "Forbes África Lusófona"
+  },
+  {
+   "title": "Governo de transição da Guiné-Bissau fixa preço da castanha de caju",
+   "url": "https://www.noticiasaominuto.com/mundo/2953227/governo-de-transicao-da-guine-bissau-fixa-preco-da-castanha-de-caju",
+   "date": "2026-03-10",
+   "publisher": "Lusa (in Notícias ao Minuto)"
   },
   {
    "title": "List of ongoing armed conflicts",

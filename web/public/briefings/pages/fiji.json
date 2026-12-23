@@ -19,18 +19,21 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Rabuka leads a coalition of the People's Alliance, the National Federation Party and SODELPA, which took power after the 2022 election and ended Frank Bainimarama's 16 years as prime minister. Bainimarama's party, FijiFirst, split in 2024 and was deregistered. Its former members now sit as independents and form the opposition. They founded new parties, the People First Party and One Nation. In 2026 the government moved to replace the 2013 constitution. The opposition and civil society groups say it is rushing the process, and parliament approved the referendum law on 18 December.",
+   "text": "Rabuka leads a coalition of the People's Alliance, the National Federation Party and SODELPA, which took power after the 2022 election and ended Frank Bainimarama's 16 years as prime minister. Bainimarama's party, FijiFirst, split in 2024 and was deregistered. Its former members sat as independents in the opposition and founded new parties, the People First Party and One Nation. In 2026 the government moved to replace the 2013 constitution. The opposition and civil society groups say it is rushing the process. On 17 December parliament passed the bill by 35 votes to 17, exactly the two-thirds needed. The National Federation Party was against it, but two of its ministers voted for it. Parliament was dissolved on 20 December, and voters decide on 3 February 2027.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Security",
-   "text": "In February 2026 police arrested Bainimarama and a former police commissioner, Sitiveni Qiliho. They are charged with inciting a mutiny against the army commander in 2023, and both pleaded not guilty in March. In June police said over 60 parcels of cocaine had washed up on beaches in several island groups. In July Fiji and Australia signed two treaties, one on defence and one on the economy.",
+   "text": "In February 2026 police arrested Bainimarama and a former police commissioner, Sitiveni Qiliho. They are charged with inciting a mutiny against the army commander in 2023, and both pleaded not guilty in March. The trial is due to start on 5 April 2027. In June police said over 60 parcels of cocaine had washed up on beaches in several island groups. In July Fiji and Australia signed two treaties, one on defence and one on the economy.",
    "refs": [
-    1
+    1,
+    6
    ]
   },
   {
@@ -42,11 +45,12 @@
   },
   {
    "title": "Economy",
-   "text": "Tourism and sugar exports are the main sources of foreign money, and many people still live from subsistence farming. The country has no oil of its own and must import all its refined fuel. The World Bank expects growth of about 2.7% in 2026 after a year of falling prices in 2025.",
+   "text": "Tourism and sugar exports are the main sources of foreign money, and many people still live from subsistence farming. The country has no oil of its own and must import all its refined fuel. The World Bank expects growth of about 2.7% in 2026, but the Reserve Bank of Fiji said in November that it will be 1.8%, and 2.0% in 2027, because of the fuel crisis and drought. Prices fell in 2025, but inflation has now reached 9.0%, the highest since 2011.",
    "refs": [
     1,
-    4,
-    5
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -61,9 +65,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "The economy keeps growing at a moderate pace: the World Bank forecasts 3.2% in 2027 and 3.3% in 2028.",
+   "text": "The economy keeps growing at a slow to moderate pace: the World Bank forecasts 3.2% in 2027 and 3.3% in 2028, but the Reserve Bank of Fiji expects only 2% in 2027 because of the drought of El Niño.",
    "refs": [
-    5
+    8,
+    9
    ]
   },
   {
@@ -89,6 +94,13 @@
    "refs": [
     3
    ]
+  },
+  {
+   "date": "2027-04-05",
+   "text": "Trial of former prime minister Voreqe Bainimarama starts",
+   "refs": [
+    6
+   ]
   }
  ],
  "next": {
@@ -105,7 +117,7 @@
   "refs": [
    2,
    3,
-   15
+   19
   ]
  },
  "parties": [
@@ -121,8 +133,8 @@
    ],
    "refs": [
     3,
-    16,
-    17
+    20,
+    21
    ]
   },
   {
@@ -138,9 +150,9 @@
    ],
    "refs": [
     2,
-    17,
-    18,
-    19
+    21,
+    22,
+    23
    ]
   },
   {
@@ -155,8 +167,8 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    24,
+    25
    ]
   },
   {
@@ -170,8 +182,8 @@
    ],
    "refs": [
     3,
-    15,
-    22
+    19,
+    26
    ]
   },
   {
@@ -189,8 +201,8 @@
  "armed": {
   "text": "No armed conflict is going on in Fiji. Some movements propose autonomy, a separate state or independence for parts of the country, such as Rotuma, Vanua Levu and Ono-i-Lau.",
   "refs": [
-   6,
-   7
+   10,
+   11
   ],
   "groups": []
  },
@@ -201,26 +213,26 @@
     "title": "Population",
     "text": "A woman in Fiji has 2.2 children on average, just above the 2.1 that keeps a population stable. The UN expects the rate to fall to 1.9 in 2050. The population then grows from 937,000 now to a peak of 1 million in 2054, and falls to 879,000 by 2100. The median age rises from 28 to 33 by 2050, and still only 11% of people are 65 or older. Two thirds of people are of working age, so Fiji has a long period with many workers for each dependant, if the economy gives them jobs.",
     "refs": [
-     8
+     12
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, 13% of workers in Fiji are in jobs that generative AI can change (2024), and only 1.2% in jobs where most tasks can be automated. That is well below the 34% for high-income countries, which fits an economy in which tourism, agriculture and fisheries are the largest parts of GDP. The more likely use of AI here is to help with tasks such as farm advice or health care, as in other developing economies, and that depends on reliable power and internet.",
     "refs": [
-     9,
-     10,
-     11,
-     12,
-     13
+     13,
+     14,
+     15,
+     16,
+     17
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Fiji is highly exposed to rising seas, erosion and cyclones, and it emits about 0.004% of the world's greenhouse gases. Cyclone Winston, of category 5, affected about 350,000 people and caused damage of F$2.98 billion. Studies expect cyclones to become stronger, not more frequent. Tourism, agriculture and fisheries are among the most threatened. Fiji's Climate Change Act of 2021 commits it to generate all power from renewable sources by 2030, and renewables supplied 61.5% of its energy mix in 2021, up from 25% in 2019. It hopes for net-zero emissions by 2050.",
     "refs": [
-     12,
-     14
+     16,
+     18
     ]
    }
   ]
@@ -242,6 +254,24 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Fiji Parliament passes Constitution Amendment Bill 2026",
+   "url": "https://pina.com.fj/2026/12/18/fiji-parliament-passes-constitution-amendment-bill-2026/",
+   "date": "2026-12-18",
+   "publisher": "PINA (Pacific Islands News Association)"
+  },
+  {
+   "title": "WRIT ISSUED: Fijians face dual vote on government and new Constitution on 03 February",
+   "url": "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/",
+   "date": "2026-12-21",
+   "publisher": "PINA (Pacific Islands News Association)"
+  },
+  {
+   "title": "Inciting mutiny trial date confirmed",
+   "url": "https://www.fijitimes.com.fj/inciting-mutiny-trial-date-confirmed/",
+   "date": "2026-07-18",
+   "publisher": "The Fiji Times"
+  },
+  {
    "title": "Economy of Fiji",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390125703",
    "date": "2026-12-07"
@@ -250,6 +280,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Press Release No 34 - RBF Monetary Policy Stance Remains Unchanged",
+   "url": "https://www.rbf.gov.fj/press-release-no-34-rbf-monetary-policy-stance-remains-unchanged/",
+   "date": "2026-11-26",
+   "publisher": "Reserve Bank of Fiji"
   },
   {
    "title": "List of ongoing armed conflicts",

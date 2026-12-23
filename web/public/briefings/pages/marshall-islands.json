@@ -14,28 +14,32 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Parliament, the Nitijela, elects the president from among its 33 members. In January 2024 it chose Hilda Heine over the former president David Kabua by 17 votes to 16. Elections are officially nonpartisan, and there are no legal parties, but members still form loose, unofficial groups. In February 2026 the United States put sanctions on a former mayor, Anderson Jibas. It accused him of stealing from a trust for the resettlement of Bikini islanders and of supporting Chinese interests.",
+   "text": "Parliament, the Nitijela, elects the president from among its 33 members. In January 2024 it chose Hilda Heine over the former president David Kabua by 17 votes to 16. Elections are officially nonpartisan, and there are no legal parties, but members still form loose, unofficial groups. In February 2026 the United States put sanctions on a former mayor, Anderson Jibas. It accused him of stealing from a trust for the resettlement of Bikini islanders and of supporting Chinese interests. A convention on changes to the constitution opened on 28 October 2026.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The islands have few resources and import far more than they export. Payments from the United States under the Compact of Free Association make up most of national income, and direct US aid has made up about 60% of a budget of US$90 million. The government is the largest employer. In November 2025 the finance ministry announced a universal basic income called ENRA, paid partly through a digital wallet and a digital bond backed by US Treasuries. The World Bank sees growth of about 2% in 2026.",
+   "text": "The islands have few resources and import far more than they export. Payments from the United States under the Compact of Free Association are a main source of income: US money was 31% of state revenue in 2022, by the US audit office. The budget proposed for 2026 was the largest ever, at US$766.2 million. The government is the largest employer. In November 2025 the finance ministry announced a universal basic income called ENRA, paid partly through a digital wallet and a digital bond backed by US Treasuries. The World Bank sees growth of about 2% in 2026. High prices and fewer ships, results of the war in the Middle East, hold the economy back.",
    "refs": [
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Society",
    "text": "Under the Compact, citizens can live and work in the United States without a visa. This has helped cut the population by more than 22% between 2000 and 2021.",
    "refs": [
-    6
+    7
    ]
   }
  ],
@@ -46,22 +50,24 @@
    "refs": [
     2,
     3,
-    9,
-    10
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays low, with World Bank forecasts of 2% in 2026 and 2.4% in 2027.",
    "refs": [
-    7
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how long the economy keeps depending on US payments under the Compact. The government is the largest employer, and direct US aid has made up most of the budget.",
+   "text": "It is open how long the economy keeps depending on US payments under the Compact. The government is the largest employer, and US money was 31% of its revenue in 2022. The United States promised new money until 2043, and pays into a trust fund that held US$1.3 billion in 2025.",
    "refs": [
-    6
+    7,
+    9,
+    10
    ]
   }
  ],
@@ -71,7 +77,7 @@
    "text": "General election, latest date; parliament then elects the president",
    "refs": [
     2,
-    9
+    13
    ]
   }
  ],
@@ -89,14 +95,14 @@
   "refs": [
    2,
    4,
-   5
+   6
   ]
  },
  "parties": [],
  "armed": {
   "text": "No armed conflict is going on in the Marshall Islands.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -107,26 +113,26 @@
     "title": "Population",
     "text": "The 2021 census counted 42,418 people. The UN puts the population at 35,100 now and expects 25,200 in 2050 and 23,800 in 2100; its series peaked at about 52,000 around 2010. A woman has 2.8 children on average, which on its own would keep the number up, so the fall suggests that many people leave. Under the Compact of Free Association, Marshallese can live and work in the United States without a visa, and about 4,300 live in Springdale, Arkansas. The median age rises from 20 to 28 by 2050. More than half of the people live on Majuro, so what happens to that one atoll matters for the whole nation.",
     "refs": [
-     11,
-     12
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, 22% of workers in the Marshall Islands are in jobs that generative AI can change (2021), and 3.2% in jobs where most tasks can be automated. Office work is the most exposed kind; as the government is the largest employer, public offices may be where tasks change first. The World Bank sees the gain for developing economies in help for medical diagnosis, teaching and tax collection. For a country of scattered atolls, this depends on whether the power and internet are reliable.",
     "refs": [
-     13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "Climate and energy",
     "text": "All the islands are low, less than two metres on average, and the sea has risen about 3.4 millimetres a year. A rise of one metre could cover 80% of Majuro Atoll, where half the people live. Seawater already gets into the underground fresh water. In 2013 over 200 homes were damaged on Majuro, and the airport closed because of high tides, and the same year a drought threatened drinking water and crops. Tuna fishing and the new tourism industry are both exposed. The country has made climate a main subject of its foreign policy, and in 2020 President David Kabua called on wealthy countries to pay for loss and damage.",
     "refs": [
-     5,
-     16,
-     17
+     6,
+     20,
+     21
     ]
    }
   ]
@@ -153,6 +159,12 @@
    "date": "2025-12-17"
   },
   {
+   "title": "Fifth Con-Con launched",
+   "url": "https://marshallislandsjournal.com/fifth-con-con-launched/",
+   "date": "2026-10-28",
+   "publisher": "The Marshall Islands Journal"
+  },
+  {
    "title": "Marshall Islands",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392749571",
    "date": "2026-12-21"
@@ -166,6 +178,24 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Compacts of Free Association: Education and Health Remain Priorities, but Implementation and Oversight Are Delayed (GAO-26-107778)",
+   "url": "https://files.gao.gov/reports/GAO-26-107778/index.html",
+   "date": "2026-05-05",
+   "publisher": "U.S. Government Accountability Office"
+  },
+  {
+   "title": "RMI trust fund hits $1.3B",
+   "url": "https://marshallislandsjournal.com/rmi-trust-fund-hits-1-3b/",
+   "date": "2025-08-21",
+   "publisher": "The Marshall Islands Journal"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
   },
   {
    "title": "List of ongoing armed conflicts",

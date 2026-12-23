@@ -19,22 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Sultan holds full executive power under the constitution of 1959. He is also prime minister, finance minister and defence minister. Emergency powers, in place since the revolt of 1962, are renewed every two years. The last election was in 1965. The Legislative Council has 34 members, all appointed by the Sultan, and its role is mostly to advise. On 4 June 2026 the Sultan reshuffled the cabinet and gave his sons Prince Abdul Malik a post as minister in the Prime Minister's Office and Prince Abdul Mateen the post of foreign minister.",
+   "text": "The Sultan holds full executive power under the constitution of 1959. He is also prime minister, finance minister and defence minister. Emergency powers, in place since the revolt of 1962, are renewed every two years. The last election was in 1965. The Legislative Council has 34 members, all appointed by the Sultan, and its role is mostly to advise. On 4 June 2026 the Sultan made the first large change of the cabinet since 2022. His son Prince Abdul Mateen became foreign minister, a post that the Sultan had held himself, and another son, Prince Abdul Malik, became minister in the Prime Minister's Office.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Oil and gas make up most of the economy, and overseas investments add more income. The state provides free health care and education and heavily subsidises housing, food, fuel and electricity. The country imports about 60% of its food, so the government pushes for more domestic rice. Growth was only 1% in 2025 after 4.1% in 2024. Moves into petrochemicals and other fields are advancing slowly.",
+   "text": "Oil and gas make up most of the economy, and overseas investments add more income. The state provides free health care and education and heavily subsidises housing, food, fuel and electricity. The country imports about 60% of its food, so the government pushes for more domestic rice. Growth was only 1% in 2025 after 4.1% in 2024. In the first quarter of 2026 output was 0.3% higher than a year earlier: oil and gas grew by 4.1%, but the rest of the economy shrank by 3%, says the statistics department. Moves into petrochemicals and other fields are advancing slowly. Consumer prices rose by only 0.3% in the year to October 2026.",
    "refs": [
     1,
-    6,
-    7
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -60,7 +64,7 @@
    "text": "Oil and gas stay the base of the economy while diversification moves slowly, as the long-term development plan of the government aims at a broader economy.",
    "refs": [
     1,
-    6
+    8
    ]
   },
   {
@@ -81,8 +85,8 @@
   "text": "Political parties play no role in government. All members of the Legislative Council are appointed by the Sultan: 14 serve as ministers and 20 are non-partisan. Since 2008 the National Development Party has been the only legally registered party.",
   "refs": [
    4,
-   15,
-   16
+   19,
+   20
   ]
  },
  "parties": [
@@ -94,14 +98,14 @@
    "seats": null,
    "aims": [],
    "refs": [
-    15
+    19
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Brunei.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -113,25 +117,25 @@
     "text": "Brunei has about 470,000 people, and the UN expects the number to peak at 521,000 in 2055 and fall to 465,000 by 2100. The fertility rate of 1.7 children per woman is already below the 2.1 that keeps a population stable, and the UN expects 1.6 to the end of the century. The median age rises from 33 to 41 by 2050, and the share of people aged 65 or more from 8% to 19%, while the working-age share falls from 72% to 65%. A state that pays for free health care and education with oil and gas will have fewer workers for more older people. The country has a large group of foreign residents, which can also change these numbers.",
     "refs": [
      1,
-     9
+     13
     ]
    },
    {
     "title": "AI and work",
     "text": "The ILO counts 33% of workers in occupations that AI can change, above the world's 25%, and 11% in jobs where most tasks can be automated; a change of tasks is more likely than a loss of jobs, and office work is the most exposed. The Authority for Info-communications Technology Industry has published a principles-based guide on AI governance and ethics, with seven principles, for organisations that build or use AI; it is a guide, not a law. With a shrinking workforce, tools that raise output per worker may help a state that must keep its services going with fewer workers.",
     "refs": [
-     9,
-     10,
-     11,
-     12
+     13,
+     14,
+     15,
+     16
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Brunei is low and small, so sea level rise is a serious problem, the average temperature rises by 0.25 degrees each decade, and El Niño years bring forest fires and haze. The country also depends on the fuels that cause the problem: they are an important export, and it would lose more than two thirds of its GDP growth if the world switched away from crude oil. Its emissions per person are about 16 tonnes, against 4 in Malaysia. Only 0.05% of its power came from renewable sources; the official aims for 2035 are 10% to 30% of generation. Protected forest covers 44% of the land.",
     "refs": [
-     13,
-     14
+     17,
+     18
     ]
    }
   ]
@@ -163,6 +167,18 @@
    "date": "2026-08-25"
   },
   {
+   "title": "Sultan shakes up cabinet, names sons to gov't roles",
+   "url": "https://thescoop.co/2026/06/05/sultan-shakes-up-cabinet-names-sons-to-govt-roles/",
+   "date": "2026-06-05",
+   "publisher": "The Scoop (Brunei)"
+  },
+  {
+   "title": "Brunei's sultan announces cabinet shake-up, appoints sons as ministers",
+   "url": "https://www.al-monitor.com/originals/2026/06/bruneis-sultan-announces-cabinet-shake-appoints-sons-ministers",
+   "date": "2026-06-04",
+   "publisher": "Reuters (Al-Monitor)"
+  },
+  {
    "title": "Economy of Brunei",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391009573",
    "date": "2026-12-11"
@@ -171,6 +187,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Gross Domestic Product (GDP) first quarter 2026",
+   "url": "https://deps.mofe.gov.bn/wp-content/uploads/2026/07/GDP_Q12026_PR.pdf",
+   "date": "2026-07",
+   "publisher": "Department of Economic Planning and Statistics (Brunei)"
+  },
+  {
+   "title": "Food prices push Brunei CPI up 0.3pc in October",
+   "url": "https://asianews.network/?p=317635",
+   "date": "2026-11",
+   "publisher": "Borneo Bulletin (Asia News Network)"
   },
   {
    "title": "List of ongoing armed conflicts",

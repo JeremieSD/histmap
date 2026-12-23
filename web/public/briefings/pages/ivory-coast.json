@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Ouattara has led the country since 2010. He won a fourth term on 25 October 2025 with 91% of the vote. In the parliamentary election of 27 December 2025 his Rally of Houphouëtists for Democracy and Peace (RHDP) took 196 of 255 seats, and the Democratic Party of Ivory Coast took 32. The cabinet resigned on 7 January 2026, and Ouattara named Robert Beugré Mambé prime minister again on 21 January. He made the defence minister, Téné Birahima Ouattara, vice prime minister on 23 January. On 6 May the government dissolved the Independent Electoral Commission, after criticism from opposition parties and civil society about its independence.",
+   "text": "Ouattara has led the country since 2010. He won a fourth term on 25 October 2025 with 91% of the vote. In the parliamentary election of 27 December 2025 his Rally of Houphouëtists for Democracy and Peace (RHDP) took 196 of 255 seats, and the Democratic Party of Ivory Coast took 32. The cabinet resigned on 7 January 2026, and Ouattara named Robert Beugré Mambé prime minister again on 21 January. He made the defence minister, Téné Birahima Ouattara, vice prime minister on 23 January. On 6 May the government dissolved the Independent Electoral Commission, after criticism from opposition parties and civil society about its independence. On 16 December the cabinet adopted a draft law under which the Interior Ministry organises the elections and a commission of magistrates counts the votes.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Ivory Coast is the largest economy of the West African monetary union and the world's largest exporter of cocoa beans. Growth was 6.3% in 2025, and the World Bank expects 5.8% in 2026. Inflation was only 0.1% in 2025. The economy depends on farming, which employs almost 70% of people, and on the price of cocoa and coffee. China lifted tariffs on imports from Ivory Coast until 2028. About 46% of people are in multidimensional poverty, in the most recent survey of 2016.",
+   "text": "Ivory Coast is the largest economy of the West African monetary union and the world's largest exporter of cocoa beans. Growth was 6.3% in 2025; for 2026 the World Bank expects 5.8% and the government 6.2%. Inflation was only 0.1% in 2025 and 1.2% in August 2026. The economy depends on farming, which employs almost 70% of people, and on the price of cocoa and coffee. Farmers get 1,200 CFA francs for a kilo of cocoa in the 2026–27 season, far less than the record of 2,800 a year before. China lifted tariffs on imports from Ivory Coast until 2028. About 46% of people are in multidimensional poverty, in the most recent survey of 2016.",
    "refs": [
     1,
-    4,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -51,21 +56,24 @@
    "text": "The RHDP keeps control of government and parliament. The next votes are due in December 2030 for the president and January 2031 for parliament, and the party holds 196 of 255 seats.",
    "refs": [
     2,
-    12
+    17
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays high: the World Bank forecasts 5.8% in 2026, 6.5% in 2027 and 7% in 2028.",
    "refs": [
-    6
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether the opposition accepts the next elections is undecided. It depends on how the new electoral commission is built after the government dissolved the old one in May, following criticism of its independence.",
+   "text": "Whether the opposition accepts the next elections is undecided. The government dissolved the electoral commission in May 2026 after criticism of its independence. Its draft law of December gives the elections to the Interior Ministry and the count to magistrates, while the largest opposition party wants an independent body.",
    "refs": [
-    1
+    1,
+    4,
+    5,
+    18
    ]
   }
  ],
@@ -74,14 +82,14 @@
    "date": "2030-12",
    "text": "Latest date for the next presidential election",
    "refs": [
-    12
+    17
    ]
   },
   {
    "date": "2031-01",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    12
+    17
    ]
   }
  ],
@@ -98,8 +106,8 @@
   "text": "The RHDP was a coalition formed in 2005 and became one party in 2018. It governs with a very large majority. Twenty-four deputies are independents.",
   "refs": [
    2,
-   20,
-   21
+   26,
+   27
   ]
  },
  "parties": [
@@ -117,8 +125,8 @@
    ],
    "refs": [
     2,
-    21,
-    22
+    27,
+    28
    ]
   },
   {
@@ -127,10 +135,17 @@
    "role": "opposition",
    "position": "Centre-right",
    "seats": 32,
-   "aims": [],
+   "aims": [
+    "Create an independent body to supervise elections and a separate technical body to organise them",
+    "Let a special independent court decide election disputes and announce the final results",
+    "An independent audit of the voter roll, and its revision for 2025 and 2026",
+    "An inclusive national dialogue without delay"
+   ],
    "refs": [
     2,
-    23
+    18,
+    29,
+    30
    ]
   },
   {
@@ -139,20 +154,26 @@
    "role": "opposition",
    "position": "Centre-left, democratic socialist",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Release people who are held in cases linked to politics",
+    "Open a political dialogue with all political and social forces",
+    "Put first the fight against the high cost of living, jobs for young people and support for Ivorian companies",
+    "Give more power to local government"
+   ],
    "refs": [
     2,
-    24
+    31,
+    32
    ]
   }
  ],
  "armed": {
   "text": "Ivory Coast has no armed conflict of its own. The jihadist war of the Sahel is fought mainly in Mali, Burkina Faso and Niger. The al-Qaeda branch JNIM has had temporary areas of influence in Ivory Coast, and fuel tankers on their way from Ivory Coast to Mali have been destroyed in its blockade of Malian cities.",
   "refs": [
-   8,
-   9,
-   10,
-   11
+   13,
+   14,
+   15,
+   16
   ],
   "groups": []
  },
@@ -163,28 +184,28 @@
     "title": "Population",
     "text": "The UN expects Ivory Coast to grow from 33.5 million people in 2026 to 55.8 million in 2050. A woman has 4.1 children on average now, and the UN expects 3.1 in 2050, so the country stays young: the median age is 18. In the 2021 survey, women in rural areas had 5.3 children and in towns 3.6. This means a large new group of children needing school places and, later, young adults looking for work. Over five million people from other African countries, mostly from Burkina Faso, already live in Ivory Coast, so it also receives migrants.",
     "refs": [
-     4,
-     13,
-     14
+     6,
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 13% of people aged 15 to 64 had used a generative AI tool, up from 11% a year before and below the world figure of 18.8% (Microsoft's estimate). The state published a national AI strategy, SNIA 2030, in 2024 with the World Bank. It wants Ivory Coast to be a regional AI leader by 2030 and rests on three pillars: investment, inclusion and governance. Almost 70% of Ivorians work in farming, and the World Bank says that in poorer countries AI helps most with things like advice for farmers and teaching, not with replacing workers. But it needs reliable power, internet and skills: the country already supplies electricity to its neighbours, yet in Sub-Saharan Africa nearly a third of rural schools have no reliable electricity.",
     "refs": [
-     5,
-     15,
-     16,
-     17,
-     18
+     7,
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Ivory Coast is the world's top producer of cocoa and cashew, and growth has been among the fastest in Sub-Saharan Africa for over a decade. The government's $206 billion National Development Plan for 2026–30 aims at 7.2% yearly growth, four million jobs and upper-middle-income status by 2035. It also wants to move beyond raw exports: processed products are already above 30% of cashew output. The World Bank names weak human capital, a fragmented land market and limited access to finance as the obstacles. With a median age of 18, the number of jobs that the plan creates will matter more for young people than the growth rate.",
     "refs": [
-     7,
-     13
+     9,
+     19
     ]
    },
    {
@@ -192,9 +213,9 @@
     "text": "Ivory Coast has lost much of its forest to clearing. Floods and landslides already cause deaths and damage in Abidjan, and a climate fund granted $19 million in December for climate damage. The state aims to cut emissions by 28% by 2030 with more renewable power, and to reach 400 MW of solar capacity by then. Production capacity is now 2,200 MW, and the country exports electricity to Ghana, Burkina Faso, Benin, Togo and Mali. A population that grows by more than 20 million by 2050 will need much more power.",
     "refs": [
      1,
-     13,
-     18,
-     19
+     19,
+     24,
+     25
     ]
    }
   ]
@@ -216,6 +237,18 @@
    "date": "2026-09-07"
   },
   {
+   "title": "Communiqué du Conseil des ministres du mercredi 16 décembre 2026",
+   "url": "https://www.aip.ci/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/",
+   "date": "2026-12-16",
+   "publisher": "AIP (Agence Ivoirienne de Presse)"
+  },
+  {
+   "title": "Système électoral en Côte d’Ivoire: Mutation en vue",
+   "url": "https://cameroon-tribune.cm/article.html/83728/fr.html/details_2",
+   "date": "2026-12",
+   "publisher": "Cameroon Tribune"
+  },
+  {
    "title": "Ivory Coast",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392525144",
    "date": "2026-12-20"
@@ -235,6 +268,24 @@
    "url": "https://www.worldbank.org/en/country/cotedivoire/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Côte d’Ivoire: 2027 budget projected at 18 466,1 billion CFA francs (FCFA)",
+   "url": "https://www.economie-ivoirienne.ci/en/actualites/cote-divoire-2027-budget-projected-18-4661-billion-cfa-francs-fcfa.html",
+   "date": "2026-10-16",
+   "publisher": "Information and Promotion Portal for the Economy of Côte d'Ivoire"
+  },
+  {
+   "title": "La Côte d’Ivoire maintient le prix du cacao à 1 200 francs CFA pour la nouvelle campagne",
+   "url": "https://beninwebtv.bj/la-cote-divoire-maintient-le-prix-du-cacao-a-1-200-francs-cfa-pour-la-nouvelle-campagne/",
+   "date": "2026-09-02",
+   "publisher": "Bénin Web TV"
+  },
+  {
+   "title": "Côte d’Ivoire: le taux d’inflation s’établit à 1,2% en août 2026",
+   "url": "https://afrique.le360.ma/economie/cote-divoire-le-taux-dinflation-setablit-a-12-en-aout-2026_KK6SK2LQRJDAJEUW6XBUUPJRKE/",
+   "date": null,
+   "publisher": "Le360 Afrique"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -260,6 +311,12 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Réforme électorale : Le Pdci-Rda propose un dispositif indépendant",
+   "url": "https://www.fratmat.info/article/2645966/politique/reforme-electorale-le-pdci-rda-propose-un-dispositif-independant",
+   "date": "2026-11-17",
+   "publisher": "Fraternité Matin"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -319,9 +376,21 @@
    "date": "2026-12-14"
   },
   {
+   "title": "Côte d’Ivoire : Nouvel organe électoral, le PDCI-RDA suggère une réforme basée sur trois fondements et insiste pour un dialogue inclusif",
+   "url": "https://www.koaci.com/article/2026/11/18/cote-divoire/politique/cote-divoire-nouvel-organe-electoral-le-pdci-rda-suggere-une-reforme-basee-sur-trois-fondements-et-insiste-pour-un-dialogue-inclusif_202768.html",
+   "date": "2026-11-18",
+   "publisher": "KOACI"
+  },
+  {
    "title": "Ivorian Popular Front",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388977013",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Côte d’Ivoire : 66 ans d’Indépendance, Affi au Chef de l’Etat : « Le moment est venu de poser des actes courageux d’apaisement »",
+   "url": "https://www.koaci.com/index.php/article/2026/08/06/cote-divoire/politique/cote-divoire-66-ans-dindependance-affi-au-chef-de-letat-le-moment-est-venu-de-poser-des-actes-courageux-dapaisement_199294.html",
+   "date": "2026-08-06",
+   "publisher": "KOACI"
   }
  ]
 }

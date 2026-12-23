@@ -19,19 +19,22 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Lee Jae Myung has been president since June 2025, after Yoon Suk Yeol was removed over his martial law declaration of December 2024. His Democratic Party holds 161 of 300 seats. Courts have convicted many people over the martial law crisis: on 19 February 2026 Yoon was sentenced to life in prison for insurrection, and former prime minister Han Duck-soo got 23 years. Other sentences against Yoon followed. After the local elections of 3 June, a ballot shortage led to protests, and in July investigators raided the National Election Commission. On 11 December parliament impeached Chief Justice Cho Hee-dae by 169 votes to 4, the first such impeachment. Prime Minister Kim Min-seok resigned on 30 June, and Han Seong-sook replaced him.",
+   "text": "Lee Jae Myung has been president since June 2025, after Yoon Suk Yeol was removed over his martial law declaration of December 2024. His Democratic Party holds 161 of 300 seats. Courts have convicted many people over the martial law crisis: on 19 February 2026 Yoon was sentenced to life in prison for insurrection, and former prime minister Han Duck-soo got 23 years. Other sentences against Yoon followed. After the local elections of 3 June, a ballot shortage led to protests, and in July investigators raided the National Election Commission. On 10 December parliament impeached Chief Justice Cho Hee-dae by 169 votes to 4, the first such impeachment. He calls it an abuse of power, and the Constitutional Court holds a first hearing on 29 December. Prime Minister Kim Min-seok resigned on 30 June, and Han Seong-sook replaced him.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Trade drives the economy: semiconductors and other AI-related equipment make up about 40% of exports, and exports are equal to 46% of output. Growth is concentrated in a few technology firms, and smaller firms, which employ 60% of workers, grow more slowly. In March President Lee ordered a ₩100 trillion stabilisation fund because the Iran war disturbed financial markets. In July the state launched a state-run artificial intelligence company, K-AGI.",
+   "text": "Trade drives the economy: semiconductors and other AI-related equipment make up about 40% of exports, and exports are equal to 46% of output. Growth is concentrated in a few technology firms, and smaller firms, which employ 60% of workers, grow more slowly. In March President Lee ordered a ₩100 trillion stabilisation fund because the Iran war disturbed financial markets. In July the state launched a state-run artificial intelligence company, K-AGI. In November the Bank of Korea raised its growth forecast to 3.9% for 2026 and 4.1% for 2027 because of chip exports, and its key interest rate to 3.25%. Private consumption fell in the third quarter.",
    "refs": [
     1,
-    4
+    6,
+    7
    ]
   },
   {
@@ -48,47 +51,57 @@
    "text": "The National Assembly election takes place by 12 April 2028. The Assembly cannot be dissolved early, so no earlier vote is expected. The Democratic Party holds 161 of the 300 seats until then.",
    "refs": [
     2,
-    9,
-    10
+    12,
+    13
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth recovers: the OECD forecasts 3.8% in 2026 and 3.1% in 2027, after only 1.1% in 2025.",
+   "text": "Growth recovers after only 1.1% in 2025, thanks to computer chips. The OECD forecasts 3.8% in 2026 and 3.1% in 2027; the Bank of Korea expects 3.9% and 4.1%.",
    "refs": [
-    11
+    7,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "A presidential election takes place on 27 March 2030. Lee Jae Myung cannot run again.",
    "refs": [
-    12
+    15
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the impeachment of Chief Justice Cho Hee-dae ends. His powers are suspended, and Chun Daeyup acts as Chief Justice.",
+   "text": "It is open how the impeachment of Chief Justice Cho Hee-dae ends. His powers are suspended, and Chun Daeyup acts as Chief Justice. The Constitutional Court holds a first hearing on 29 December 2026 and should rule within 180 days.",
    "refs": [
-    1
+    1,
+    4,
+    5
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2026-12-29",
+   "text": "First hearing on the impeachment of Chief Justice Cho Hee-dae",
+   "refs": [
+    5
+   ]
+  },
+  {
    "date": "2028-04-12",
    "text": "Latest date for the next National Assembly election",
    "refs": [
     2,
-    9
+    12
    ]
   },
   {
    "date": "2030-03-27",
    "text": "Presidential election",
    "refs": [
-    10,
-    12
+    13,
+    15
    ]
   }
  ],
@@ -117,7 +130,7 @@
    ],
    "refs": [
     2,
-    25
+    28
    ]
   },
   {
@@ -134,7 +147,7 @@
    ],
    "refs": [
     2,
-    26
+    29
    ]
   },
   {
@@ -150,7 +163,7 @@
    ],
    "refs": [
     2,
-    27
+    30
    ]
   },
   {
@@ -166,7 +179,7 @@
    ],
    "refs": [
     2,
-    28
+    31
    ]
   },
   {
@@ -180,7 +193,7 @@
    ],
    "refs": [
     2,
-    29
+    32
    ]
   },
   {
@@ -194,17 +207,17 @@
    ],
    "refs": [
     2,
-    30
+    33
    ]
   }
  ],
  "armed": {
   "text": "No fighting is going on in South Korea. The war of 1950 to 1953 between North and South Korea stopped with an armistice, and a final peace settlement has never been reached. The conflict is seen as frozen, and the border between the two states is the most militarised area in the world. Crime is low compared with other industrialised countries.",
   "refs": [
-   5,
-   6,
-   7,
-   8
+   8,
+   9,
+   10,
+   11
   ],
   "groups": []
  },
@@ -215,10 +228,10 @@
     "title": "Population",
     "text": "A woman in South Korea has 0.8 children on average, among the lowest rates in the world; 2.1 would keep the population stable. The population peaked at about 51.8 million in 2021, and the UN expects 45 million in 2050 and 22 million in 2100. By 2050 the median age is 57, and only 53% of people are of working age, down from 69%. Over 40% of people aged 65 and above already live in poverty, the highest rate in the OECD, so the cost of pensions and care will grow as fewer workers pay for it. Foreign residents are 5.3% of the population (2025), and about a third of them are ethnic Koreans with foreign citizenship, so migration fills only a small part of the gap.",
     "refs": [
-     13,
-     14,
-     15,
-     16
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -226,36 +239,36 @@
     "text": "South Korea is a heavy user of AI: 37% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world level. It also makes the hardware: chips and other AI-related equipment are about 40% of its exports. The AI Basic Act took effect in January 2026 and sets duties of safety and transparency for generative AI, and the state-run company K-AGI started in July 2026. The state also gives free GPU computing to small firms and start-ups, including a manufacturing project for production and quality control. Office work is the kind of job that generative AI can change most. With a workforce that is shrinking anyway, the question is whether AI makes up for missing workers or replaces those who remain.",
     "refs": [
      1,
-     4,
-     17,
-     18,
-     19,
-     20
+     6,
+     20,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Economy",
     "text": "The UN numbers point to a labour force that shrinks from now on. Analysts say this could push potential growth below 2% and weaken the state's credit and finances after 2030. Korea grew an average of 5.6% a year between 1980 and 2024 and became a high-income country, so slower growth will be a break with the past. Chips and related equipment, about 40% of exports, carry much of the economy.",
     "refs": [
-     4,
-     15,
-     21
+     6,
+     18,
+     24
     ]
    },
    {
     "title": "Climate and energy",
     "text": "South Korea is among the largest emitters of greenhouse gases, and it got only 8.6% of its electricity from renewables in 2024, among the lowest shares in the IEA, because land is scarce and the population dense. The state plans 20% renewable energy by 2030 and 35% by 2040. Summer rain has grown heavier, especially in the south of the peninsula, and the range of temperature across the seasons is expected to widen.",
     "refs": [
-     22,
-     23,
-     24
+     25,
+     26,
+     27
     ]
    },
    {
     "title": "Power and security",
     "text": "The number of young men who can be called up is falling, which could affect the army and its budget. Analysts also expect the shrinking workforce to weaken the state's finances after 2030, which would limit what it can spend on pensions, care and defence.",
     "refs": [
-     15
+     18
     ]
    }
   ]
@@ -277,9 +290,27 @@
    "date": "2026-12-19"
   },
   {
+   "title": "Assembly votes to impeach chief justice for first time in history",
+   "url": "https://koreaherald.com/article/10966022",
+   "date": "2026-12-10",
+   "publisher": "The Korea Herald"
+  },
+  {
+   "title": "Constitutional Court sets Dec. 28 review as chief justice contests impeachment",
+   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261221/constitutional-court-sets-dec-28-review-as-chief-justice-contests-impeachment",
+   "date": "2026-12-21",
+   "publisher": "The Korea Times"
+  },
+  {
    "title": "South Korea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392640979",
    "date": "2026-12-21"
+  },
+  {
+   "title": "BOK sharply upgrades 2027 growth forecast to 4.1% from 2.9% on chip boom",
+   "url": "https://www.koreatimes.co.kr/economy/20261126/bok-raises-key-rate-by-quarter-point-to-325-as-inflation-concerns-mount",
+   "date": "2026-11-26",
+   "publisher": "The Korea Times"
   },
   {
    "title": "List of ongoing armed conflicts",
