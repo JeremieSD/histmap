@@ -24,7 +24,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Democratic Progressive Party has held the presidency since 2016, but lost its majority in parliament in January 2024 and runs a minority government. The Kuomintang and the Taiwan People's Party, which has aligned with it, hold 62 of 113 seats between them. In the local elections of 28 November 2026 the Democratic Progressive Party won 10 of the 22 cities and counties, six of them taken from the Kuomintang, which won 11. On the same day a referendum backed nuclear power, against the government's nuclear-free policy, with 62% of the valid votes, or 37% of all eligible voters. The government says that its position has not changed. In March a court sentenced Ko Wen-je, the former Taipei mayor and founder of the People's Party, to 17 years for bribery.",
+   "text": "The Democratic Progressive Party has held the presidency since 2016, but lost its majority in parliament in January 2024 and runs a minority government. The Kuomintang and its ally, the Taiwan People's Party, hold 62 of 113 seats. Premier Cho Jung-tai has refused 11 times to countersign laws that they passed, a first for a premier, and without that the president cannot put a law into force. In the local elections of 28 November 2026 the Democratic Progressive Party won 10 of the 22 cities and counties, six taken from the Kuomintang, which won 11. On the same day a referendum backed nuclear power with 62% of the valid votes, but the government keeps its nuclear-free policy. In March a court sentenced Ko Wen-je, the former Taipei mayor and founder of the People's Party, to 17 years for bribery.",
    "refs": [
     1,
     2,
@@ -32,7 +32,8 @@
     4,
     5,
     6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -41,16 +42,18 @@
    "refs": [
     1,
     2,
-    8,
-    9
+    9,
+    10
    ]
   },
   {
    "title": "Security",
-   "text": "China claims sovereignty over Taiwan, which the Republic of China government has governed since 1949, and the parties disagree on how to deal with that. Courts have convicted people on spying and influence charges: a journalist was detained in January on suspicion of bribing military officials, and in August a court sentenced a woman to seven years for collusion with Beijing. On 1 July the US placed missile and air defence systems in the Luzon Strait and southern Japan as part of a regional plan to defend Taiwan. On 17 November two Russian military aircraft entered Taiwan's air defence zone.",
+   "text": "China claims sovereignty over Taiwan, which the Republic of China government has governed since 1949, and the parties disagree on how to deal with that. In December 2025 China held large military drills around the island that practised a blockade. In May 2026 the opposition majority cut the special defence budget from NT$1.25 trillion to NT$780 billion. There have been cases of spying and influence: a journalist was detained in January on suspicion of bribing military officials, and in August a court sentenced a woman to seven years for collusion with Beijing. On 1 July the US placed missile and air defence systems in the Luzon Strait and southern Japan as part of a regional plan to defend Taiwan.",
    "refs": [
     2,
-    4
+    4,
+    11,
+    12
    ]
   },
   {
@@ -67,8 +70,8 @@
    "text": "Presidential and legislative elections are due by 15 January 2028, and the winner of the presidency is due to take office on 20 May 2028. Lai Ching-te may seek a second term.",
    "refs": [
     3,
-    14,
-    15
+    17,
+    18
    ]
   },
   {
@@ -76,14 +79,14 @@
    "text": "The government stays a minority until then. The Democratic Progressive Party has 51 seats against 62 for the Kuomintang and Taiwan People's Party, and the next vote is due in 2028.",
    "refs": [
     3,
-    16
+    19
    ]
   },
   {
    "likelihood": "possible",
    "text": "The rules of the presidential election change. Kuomintang legislators proposed a two-round system for 2028, but Democratic Progressive Party lawmakers call it unconstitutional, and another Kuomintang legislator worried about the cost.",
    "refs": [
-    15
+    18
    ]
   }
  ],
@@ -93,14 +96,14 @@
    "text": "Presidential and legislative elections",
    "refs": [
     3,
-    14
+    17
    ]
   },
   {
    "date": "2028-05-20",
    "text": "Inauguration of the president elected in 2028",
    "refs": [
-    15
+    18
    ]
   }
  ],
@@ -145,7 +148,7 @@
    ],
    "refs": [
     3,
-    24
+    27
    ]
   },
   {
@@ -161,7 +164,7 @@
    "refs": [
     3,
     5,
-    16
+    19
    ]
   },
   {
@@ -176,8 +179,8 @@
     "A more left-wing line than the Democratic Progressive Party on labour and welfare"
    ],
    "refs": [
-    25,
-    26
+    28,
+    29
    ]
   }
  ],
@@ -185,10 +188,10 @@
   "text": "No armed conflict is going on in Taiwan, although China claims sovereignty over the island. The Taiwan independence movement works through political parties and advocacy groups and has no known armed wing. The three largest triads are the Bamboo Union, the Four Seas Gang and the Heavenly Way Gang; triads in Taiwan have been investigated for links to the Chinese government. Crime rates are among the lowest in the world.",
   "refs": [
    4,
-   10,
-   11,
-   12,
-   13
+   13,
+   14,
+   15,
+   16
   ],
   "groups": []
  },
@@ -200,17 +203,17 @@
     "text": "Taiwan has fewer than one child per woman, far below the 2.1 that keeps a population stable. The UN expects the population to fall from 23 million now to 19 million in 2050 and 10 million in 2100. The median age rises from 45 to 56 by 2050, when 39% of people are 65 or older. Experts in Taiwan expect the number of dependants for every 100 workers to rise from 35 in 2018 to 93 by 2060. That puts the national health insurance and the support of old people under strain, since fewer workers will pay for them.",
     "refs": [
      1,
-     17,
-     18
+     20,
+     21
     ]
    },
    {
     "title": "AI and work",
     "text": "Taiwan is at the centre of AI, not only a user of it. It makes over 90% of the world's most advanced AI chips, and chips and other AI-related equipment are about 80% of exports, up from about half before the pandemic. Its other exports have fallen by 40% since 2022 under rising competition from China. In 2024 the state named semiconductors, AI, defence, cybersecurity and communications as its five trusted industries. About a third of people aged 15 to 64 used a generative AI tool in early 2026, well above the world level. Office work is the kind of job most exposed to change by AI. In Taiwan the larger risk is dependence: so much of the economy rests on the demand for one product.",
     "refs": [
-     19,
-     20,
-     21
+     22,
+     23,
+     24
     ]
    },
    {
@@ -219,24 +222,24 @@
     "refs": [
      1,
      2,
-     19
+     22
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Sea level around Taiwan is rising at twice the global rate, according to a 2020 Greenpeace report. It says that six municipalities with more than 70% of the people are at risk from sea level and storm surges. Fewer typhoons now bring rain to the reservoirs, which led to water shortages and a drought. Hot days above 36 degrees in the plains could rise from under one a year in 2021 to 48 a year by 2100 if warming is not held to 1.5 degrees. Renewables gave 16.8% of electricity in 2024, well short of the 20% by 2025 that the state set as a target in 2021. The government's nuclear-free policy was challenged in a referendum in November 2026. The state has pledged to cut emissions by 20% by 2030 and 50% by 2050, against 2005.",
+    "text": "Sea level around Taiwan is rising at twice the global rate, according to a 2020 Greenpeace report. It says that six municipalities with more than 70% of the people are at risk from sea level and storm surges. Fewer typhoons now bring rain to the reservoirs, which led to water shortages and a drought. Hot days above 36 degrees in the plains could rise from under one a year in 2021 to 48 a year by 2100 if warming is not held to 1.5 degrees. Renewables gave 16.8% of electricity in 2024, well short of the 20% by 2025 that the state set as a target in 2021. In November 2026 voters backed nuclear power in a referendum, against the government's nuclear-free policy. The state has pledged to cut emissions by 20% by 2030 and 50% by 2050, against 2005.",
     "refs": [
      2,
-     22,
-     23
+     25,
+     26
     ]
    },
    {
     "title": "Power and security",
     "text": "China claims Taiwan, which the Republic of China government has governed since 1949, and the parties in Taiwan disagree on how to deal with that. Taiwan makes over 90% of the world's most advanced AI chips, so a crisis over the island would reach the world economy.",
     "refs": [
-     11,
-     19
+     14,
+     22
     ]
    }
   ]
@@ -280,6 +283,12 @@
    "publisher": "Focus Taiwan (CNA)"
   },
   {
+   "title": "Premier Cho stands his ground amid official misconduct complaint",
+   "url": "https://focustaiwan.tw/politics/202612080016",
+   "date": "2026-12-08",
+   "publisher": "Focus Taiwan (CNA)"
+  },
+  {
    "title": "Taiwan's 2026 GDP growth forecast raised to 13.28%, highest since 1978",
    "url": "https://focustaiwan.tw/business/202611270017",
    "date": "2026-11-27",
@@ -290,6 +299,18 @@
    "url": "https://focustaiwan.tw/business/202612170026",
    "date": "2026-12-17",
    "publisher": "Focus Taiwan (CNA)"
+  },
+  {
+   "title": "Premier orders contingency planning after defense budget setback",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/05/14/2003857340",
+   "date": "2026-05-14",
+   "publisher": "Taipei Times"
+  },
+  {
+   "title": "Justice Mission 2025",
+   "url": "https://en.wikipedia.org/wiki/Justice_Mission_2025",
+   "date": null,
+   "publisher": "Wikipedia (English)"
   },
   {
    "title": "List of ongoing armed conflicts",

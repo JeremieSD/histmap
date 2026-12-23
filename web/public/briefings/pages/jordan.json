@@ -58,11 +58,12 @@
   },
   {
    "likelihood": "likely",
-   "text": "A new House of Representatives is due to be elected by September 2028 under rules that give party lists 41 of 138 seats, with that share meant to grow in later elections.",
+   "text": "A new House of Representatives is due to be elected by September 2028. Party lists had 41 of 138 seats in 2024, and the official reform plan gives them half of the seats in the next House.",
    "refs": [
     3,
     18,
-    19
+    19,
+    20
    ]
   },
   {
@@ -86,7 +87,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     18,
-    20
+    21
    ]
   }
  ],
@@ -124,7 +125,7 @@
    ],
    "refs": [
     19,
-    29
+    30
    ]
   },
   {
@@ -139,7 +140,7 @@
    ],
    "refs": [
     19,
-    30
+    31
    ]
   },
   {
@@ -177,7 +178,7 @@
    ],
    "refs": [
     19,
-    31
+    32
    ]
   },
   {
@@ -198,12 +199,13 @@
   }
  ],
  "armed": {
-  "text": "No armed group holds ground in Jordan, and the Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. Iran-backed militias from Iraq have attacked US forces in Jordan since 2023. On 23 October 2026 gunmen killed nine people in a church in Karak. Jordan blamed groups operating in southern Syria and said it struck militant hideouts there, killing 20 Islamic State militants. Syria says that eight people died, among them three children. The three attackers were sentenced to death in November and hanged on 20 December.",
+  "text": "No armed group holds ground in Jordan, and the Uppsala Conflict Data Program counted no deaths in armed conflict in 2025 and three in the first three quarters of 2026. Iran-backed militias from Iraq have attacked US forces in Jordan since 2023. On 23 October 2026 gunmen killed nine people in a church in Karak. Jordan blamed groups operating in southern Syria and said it struck militant hideouts there, killing more than 20 Islamic State militants. Syria says that eight people died, among them three children. The three attackers were sentenced to death in November and hanged on 20 December.",
   "refs": [
    1,
    11,
    12,
-   13
+   13,
+   14
   ],
   "groups": [
    {
@@ -218,8 +220,8 @@
     "refs": [
      11,
      12,
-     14,
-     15
+     15,
+     16
     ]
    },
    {
@@ -235,7 +237,7 @@
     "now": "Jordan said that its air strikes in southern Syria on 26 October 2026 killed more than 20 Islamic State militants. They followed the church attack in Karak, which Jordan blamed on organisations operating there.",
     "refs": [
      1,
-     16,
+     14,
      17
     ]
    }
@@ -248,36 +250,38 @@
     "title": "Population",
     "text": "Jordan's population has grown from just under five million to more than eleven million in two decades, and the UN expects 16.4 million in 2050 and 21.3 million in 2100. Fertility is 2.5 children per woman now and the UN expects 2.0 in 2050 and 1.7 in 2100, so growth slows and the country ages: the median age rises from 25 to 32 by 2050, and people over 65 grow from 5% to 12%. Fertility differs inside the country: in 2023 it was 2.9 to 3.1 in northern governorates such as Irbid and Zarqa, and 1.9 to 2.4 elsewhere. The number of residents includes many people who are not citizens, about 30% in 2016, among them refugees (about 475,000 registered), so schools, housing, water and jobs must serve more people than the citizen count shows.",
     "refs": [
-     21,
      22,
-     23
+     23,
+     24
     ]
    },
    {
     "title": "AI and work",
-    "text": "Jordanians already use AI more than most people: 30% of those aged 15 to 64 used a generative AI tool in early 2026, against a world average of 18.8% (a Microsoft estimate). The ILO counts 22% of workers in jobs that it can change, and 2.4% in jobs where most tasks could be automated. Jordan has a large technology sector: in 2014 ICT gave more than 84,000 jobs and 12% of GDP, and the World Bank backs finance for start-ups and more digital jobs. The weight of this change falls on a labour market with 21.4% unemployment in late 2025 and only 14.4% of women in the labour force, so the question is whether digital work reaches young people and women.",
+    "text": "Jordanians already use AI more than most people: 30% of those aged 15 to 64 used a generative AI tool in early 2026, against a world average of 18.8% (a Microsoft estimate). The ILO counts 22% of workers in jobs that it can change, and 2.4% in jobs where most tasks could be automated. Jordan has a large technology sector: in 2014 ICT gave more than 84,000 jobs and 12% of GDP, and the World Bank backs finance for start-ups and more digital jobs. The weight of this change falls on a labour market with 21.1% unemployment among Jordanian citizens in late 2026 and only 14.4% of women in the labour force, so the question is whether digital work reaches young people and women.",
     "refs": [
-     23,
+     9,
      24,
      25,
-     26
+     26,
+     27
     ]
    },
    {
     "title": "Economy",
-    "text": "The state's main plan is a ten-year Political, Public Sector and Economic Modernization Agenda from 2021, with an Economic Modernization Vision that aims at faster growth and more jobs for Jordanians. Growth was only 2.8% in 2025. Unemployment was 21.4% in the third quarter of 2025 by Jordan's own survey, higher than the World Bank's modelled 16.5% for the whole year. The World Bank says the war in the region could weaken trade, tourism and remittances, and raise energy prices, and that it makes reforms harder to keep going. Hosting Syrian refugees with access to schools, health care and work permits is part of its development approach.",
+    "text": "The state's main plan is a ten-year Political, Public Sector and Economic Modernization Agenda from 2021, with an Economic Modernization Vision that aims at faster growth and more jobs for Jordanians. Growth was only 2.8% in 2025. Unemployment was 21.1% among Jordanian citizens in the third quarter of 2026, and 16% when foreign residents are counted too. The World Bank says the war in the region could weaken trade, tourism and remittances, and raise energy prices, and that it makes reforms harder to keep going. Hosting Syrian refugees with access to schools, health care and work permits is part of its development approach.",
     "refs": [
      8,
-     23
+     9,
+     24
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Jordan is among the most water-scarce countries in the world, and most of its land is desert. Studies show rising temperatures, fewer rainy days at many stations, and more evaporation; in the Zarqa and Yarmouk river basins warming is expected to cut river runoff and to make competition between farms, homes, industry and tourism for water harder. Energy is the second weakness: 96% of Jordan's energy is imported, and in 2021 oil gave 51% of the supply and gas 38%. Attacks on the Arab Gas Pipeline between 2011 and 2014 forced power plants onto costly diesel. Renewables were 10% of final energy use in 2020. About 84% of its Paris climate pledge depends on foreign aid.",
     "refs": [
-     23,
-     27,
-     28
+     24,
+     28,
+     29
     ]
    },
    {
@@ -286,7 +290,7 @@
     "refs": [
      1,
      11,
-     23
+     24
     ]
    }
   ]
@@ -362,6 +366,12 @@
    "date": "2026-12-22"
   },
   {
+   "title": "Jordan says it killed more than 20 Islamic State militants in airstrikes on Syria",
+   "url": "https://www.timeslive.co.za/news/world/2026-10-27-jordan-says-it-killed-more-than-20-islamic-state-militants-in-airstrikes-on-syria/",
+   "date": "2026-10-27",
+   "publisher": "Reuters, in TimesLIVE"
+  },
+  {
    "title": "Spotlight on Iran and the Shiite Axis (March 30 – April 15, 2026)",
    "url": "https://www.lawandisrael.org/wp-content/uploads/Topics/Gaza/2023-Conflict/ITIC/further-reports-2026/E_062_26-Iran-30mar-15apr.pdf",
    "date": "2026-04-16",
@@ -380,12 +390,6 @@
    "publisher": "Wikipedia"
   },
   {
-   "title": "Jordan says it killed more than 20 Islamic State militants in airstrikes on Syria",
-   "url": "https://www.timeslive.co.za/news/world/2026-10-27-jordan-says-it-killed-more-than-20-islamic-state-militants-in-airstrikes-on-syria/",
-   "date": "2026-10-27",
-   "publisher": "Reuters, in TimesLIVE"
-  },
-  {
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
@@ -394,6 +398,12 @@
    "title": "House of Representatives (Jordan)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390325498",
    "date": "2026-12-08"
+  },
+  {
+   "title": "Jordanian Parliamentary Elections: Context and Results",
+   "url": "https://www.dohainstitute.org/en/Lists/ACRPS-PDFDocumentLibrary/jordanian-parliamentary-elections-context-and-results.pdf",
+   "date": "2024-09-17",
+   "publisher": "Arab Center for Research and Policy Studies"
   },
   {
    "title": "Next Jordanian general election",

@@ -2,7 +2,7 @@
  "id": "morocco",
  "name": "Morocco",
  "asOf": "2026-12-23",
- "summary": "Morocco has a new government led by Fatima Ezzahra El Mansouri, its first woman prime minister, after the September 2026 election. The king still chairs the Council of Ministers and names the prime minister. The economy is growing, and Morocco and Israel have named their first ambassadors.",
+ "summary": "Morocco has a new government led by Fatima Ezzahra El Mansouri, its first woman prime minister, after the September 2026 election. The king still chairs the Council of Ministers. The economy is growing. Morocco and Israel have named their first ambassadors, and the UN mission in Western Sahara has ended.",
  "system": "Constitutional monarchy",
  "leaders": [
   {
@@ -31,20 +31,23 @@
   },
   {
    "title": "Economy",
-   "text": "The IMF projects growth of 5% in 2026, and the World Bank forecasts 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs more than a quarter of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment, which the statistics office now counts by a stricter rule, was 10.5% in the third quarter, and prices were 2.9% higher in November than a year before.",
+   "text": "For 2026 the IMF projects growth of 5%, the central bank 4.3% and the World Bank 4.2%. Growth depends on rain because agriculture is 10.7% of output but employs more than a quarter of workers. In January the government declared the seven-year drought over after heavy winter rain, and floods in February killed 43 people. In July the United States set a 12.5% tariff on Morocco. Unemployment, which the statistics office now counts by a stricter rule, was 10.5% in the third quarter, and prices were 2.9% higher in November than a year before.",
    "refs": [
     2,
     7,
     8,
     9,
-    10
+    10,
+    11
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Morocco and Israel named their first ambassadors in December: King Mohammed VI appointed Zineb Bentahila on 14 December, and Israel appointed Meir Cohen on 21 December. Morocco signed up in July to join the International Stabilization Force in Gaza. Mali withdrew its recognition of the Sahrawi Arab Democratic Republic in April and backed Morocco’s autonomy plan for Western Sahara. On 30 July a mass crossing of about 50,000 people towards Ceuta left at least 72 migrants dead. Spain’s defence minister rejected Moroccan claims to Ceuta and Melilla.",
+   "text": "Morocco and Israel named their first ambassadors in December: King Mohammed VI appointed Zineb Bentahila on 14 December, and Israel appointed Meir Cohen on 21 December. Morocco signed up in July to join the International Stabilization Force in Gaza. Mali withdrew its recognition of the Sahrawi Arab Democratic Republic in April and backed Morocco’s autonomy plan for Western Sahara. On 30 October Russia vetoed a US draft to extend the UN mission there, MINURSO, and its last military observers left in December after 35 years. On 30 July a mass crossing of about 50,000 people towards Ceuta left at least 72 migrants dead. Spain’s defence minister rejected Moroccan claims to Ceuta and Melilla.",
    "refs": [
-    2
+    2,
+    12,
+    13
    ]
   }
  ],
@@ -70,6 +73,14 @@
    "refs": [
     2
    ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Nobody can know whether the fighting in Western Sahara grows after the end of the UN mission. The Polisario Front declared a general mobilisation in November 2026, and the UN Secretary-General warned of an escalation.",
+   "refs": [
+    13,
+    19
+   ]
   }
  ],
  "calendar": [
@@ -78,7 +89,7 @@
    "text": "Latest date for the next parliamentary election",
    "refs": [
     4,
-    16
+    20
    ]
   }
  ],
@@ -96,7 +107,7 @@
   "refs": [
    4,
    5,
-   24
+   28
   ]
  },
  "parties": [
@@ -113,7 +124,7 @@
    ],
    "refs": [
     4,
-    25
+    29
    ]
   },
   {
@@ -128,7 +139,7 @@
    ],
    "refs": [
     4,
-    26
+    30
    ]
   },
   {
@@ -144,7 +155,7 @@
    ],
    "refs": [
     4,
-    27
+    31
    ]
   },
   {
@@ -159,7 +170,7 @@
    ],
    "refs": [
     4,
-    28
+    32
    ]
   },
   {
@@ -175,7 +186,7 @@
    "refs": [
     4,
     5,
-    29
+    33
    ]
   },
   {
@@ -190,7 +201,7 @@
    ],
    "refs": [
     4,
-    24
+    28
    ]
   },
   {
@@ -205,7 +216,7 @@
    ],
    "refs": [
     4,
-    30
+    34
    ]
   },
   {
@@ -220,7 +231,7 @@
    ],
    "refs": [
     4,
-    31
+    35
    ]
   },
   {
@@ -236,18 +247,20 @@
    ],
    "refs": [
     4,
-    32
+    36
    ]
   }
  ],
  "armed": {
-  "text": "The one separate armed conflict is in Western Sahara, where Morocco holds 75 to 80% of the land and the Polisario Front runs the self-declared Sahrawi Arab Democratic Republic. A 1991 ceasefire broke down in November 2020 after Morocco entered a UN-monitored buffer strip at Guerguerat. Morocco has used drones against Polisario areas since. The fighting is limited: 54 deaths were counted in 2025 and 13 in 2026 so far. Morocco offers to negotiate autonomy and will not put independence on a ballot. In the north, a party founded in 2023, the Riffian National Party, campaigns for a Republic of the Rif.",
+  "text": "The one separate armed conflict is in Western Sahara, where Morocco holds 75 to 80% of the land and the Polisario Front runs the self-declared Sahrawi Arab Democratic Republic. A 1991 ceasefire broke down in November 2020 after Morocco entered a UN-monitored buffer strip at Guerguerat. Morocco has used drones against Polisario areas since. The UN mission that watched the ceasefire ended in late 2026. The fighting is limited: 54 deaths were counted in 2025 and 13 in 2026 so far. Morocco offers to negotiate autonomy and will not put independence on a ballot. In the north, a party founded in 2023, the Riffian National Party, campaigns for a Republic of the Rif.",
   "refs": [
-   11,
-   12,
    13,
    14,
-   15
+   15,
+   16,
+   17,
+   18,
+   19
   ],
   "groups": [
    {
@@ -261,11 +274,12 @@
      "Independence for Western Sahara",
      "A referendum on independence, as promised in 1991; it accepts autonomy as another option on the ballot"
     ],
-    "now": "Declared the 1991 ceasefire void in November 2020 and has attacked Morocco since, and says it keeps the right to resume armed struggle. Moroccan drone strikes in its areas had killed at least 120 people by 2024. Its campaigns are otherwise mostly unarmed.",
+    "now": "Declared the 1991 ceasefire void in November 2020 and has attacked Morocco since, and in November 2026 its leader declared a general mobilisation. Moroccan drone strikes in its areas had killed at least 120 people by 2024. Its campaigns are otherwise mostly unarmed.",
     "refs": [
-     12,
-     13,
-     15
+     15,
+     16,
+     18,
+     19
     ]
    }
   ]
@@ -277,18 +291,18 @@
     "title": "Population",
     "text": "Moroccan women have 2.2 children on average now, and the UN expects 1.9 by 2050 and 1.7 by 2100. So the population grows from 38.8 million to a peak of 43.7 million around 2058, and then falls to 37.9 million in 2100. The median age rises from 30 to 37 by 2050 and 48 by 2100, and people aged 65 or more go from 9% to 16% in 2050 and 30% in 2100. The change comes while the economy has not created jobs fast enough for a growing working-age population: only 42% of people take part in the labour force, and 19% of women. Fewer young entrants later will ease the pressure for jobs, but the pensions and health costs of an older country will rise.",
     "refs": [
-     17,
-     18
+     21,
+     22
     ]
    },
    {
     "title": "AI and work",
     "text": "About 12% of people aged 15 to 64 used a generative AI tool in early 2026, well below the world level of 18.8%. The state backs research more than it regulates: the Al-Khwarizmi Program funds 45 projects at 15 universities on health, farming and education, a national roadmap for an AI ecosystem exists, and a 386 MW data centre and AI hub is planned at Tetouan for AI training and startups. Parties in parliament have proposed a national agency for AI. Agriculture still employs almost 30% of workers in one of the most water-stressed countries in the world, so the first gains may come through advice to farmers.",
     "refs": [
-     18,
-     19,
-     20,
-     21
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -296,24 +310,26 @@
     "text": "Morocco is a growing exporter of cars and aircraft parts and a tourism destination, and growth was 4.9% in 2025, helped by public investment for the 2030 World Cup. The World Bank sees the main weakness in jobs: a small number of large firms dominate markets, there are few fast-growing mid-sized firms, and the coastal cities pull ahead of the rural interior. About 280,000 jobs were created between the first and second quarters of 2026. Public debt is about 67% of GDP and the deficit 3.5%. The 2021 New Development Model and a social protection reform, which aims at universal cover within five years, are the state's main long-term plans.",
     "refs": [
      7,
-     18
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Morocco warmed by 1.7 degrees between 1971 and 2017, and a heat wave in spring 2023 broke seasonal averages by 5 to 13 degrees and caused water shortages in dams. Farming and fishing are a main source of work, and 60% of people live on the coast, where sea level rise and erosion of up to a metre a year on the north coast threaten tourism and industry. The state aims to cut emissions by 18.3% by 2030 (45.5% with outside support) and to raise renewables from 45.3% of capacity in 2024 to 52% in 2030. Coal still gave about 60% of power in 2024 and renewables 27%.",
     "refs": [
-     22,
-     23
+     26,
+     27
     ]
    },
    {
     "title": "Power and security",
-    "text": "The Western Sahara conflict will stay open: the territory is disputed, the ceasefire is dead, and Morocco has used drones. Spain rejected Morocco's claims to Ceuta and Melilla in 2026, after about 50,000 people moved toward Ceuta in a mass crossing.",
+    "text": "The Western Sahara conflict is not settled: the territory is disputed, the ceasefire is dead, and Morocco has used drones. The UN mission there, which was to prepare a referendum, ended in 2026 after 35 years. The United States, the United Kingdom and France back Morocco's plan for autonomy, and the Polisario Front wants independence. Spain rejected Morocco's claims to Ceuta and Melilla in 2026, after about 50,000 people moved toward Ceuta in a mass crossing.",
     "refs": [
      2,
-     12,
-     13
+     13,
+     15,
+     16,
+     19
     ]
    }
   ]
@@ -373,6 +389,24 @@
    "publisher": "Haut-Commissariat au Plan"
   },
   {
+   "title": "Bank Al-Maghrib laisse son taux directeur inchangé à 2,25 % et prévoit une croissance de 3 % en 2027",
+   "url": "https://www.financialafrik.com/2026/12/15/bank-al-maghrib-laisse-son-taux-directeur-inchange-a-225-et-prevoit-une-croissance-de-3-en-2027/",
+   "date": "2026-12-15",
+   "publisher": "Financial Afrik"
+  },
+  {
+   "title": "Following Contentious Debate, Security Council Fails to Adopt Resolution to Extend UN Mission for Referendum in Western Sahara",
+   "url": "https://press.un.org/en/2026/sc16498.doc.htm",
+   "date": "2026-10-30",
+   "publisher": "United Nations"
+  },
+  {
+   "title": "UN Pulls Last Military Observers From Western Sahara After 35 Years",
+   "url": "https://thedefensepost.com/2026/12/15/un-military-observers-western-sahara/",
+   "date": "2026-12-15",
+   "publisher": "The Defense Post"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -397,6 +431,12 @@
    "url": "https://en.wikipedia.org/wiki/Polisario_Front",
    "date": "2026-12-07",
    "publisher": "Wikipedia"
+  },
+  {
+   "title": "Africa: Without UN Observers, Western Sahara Risks Military Escalation",
+   "url": "https://allafrica.com/stories/202612040004.html",
+   "date": "2026-12-04",
+   "publisher": "Institute for Security Studies, on allAfrica"
   },
   {
    "title": "List of next general elections",

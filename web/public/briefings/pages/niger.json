@@ -56,10 +56,13 @@
   },
   {
    "title": "Foreign relations",
-   "text": "Under Tiani, Niger has moved away from France and towards Russia. It left the Economic Community of West African States (ECOWAS) and joined the Alliance of Sahel States as a founding member. In April 2026 Russian Africa Corps forces freed two employees of a Russian geology company, held by JNIM since 2024. In June, Niger announced its departure from the International Criminal Court, which it accused of selective justice. A crisis between Niger and Benin is ongoing.",
+   "text": "Under Tiani, Niger has moved away from France and towards Russia. It left the Economic Community of West African States (ECOWAS) and joined the Alliance of Sahel States as a founding member. In April 2026 Russian Africa Corps forces freed two employees of a Russian geology company, held by JNIM since 2024. In June Niger gave formal notice that it leaves the International Criminal Court, which it accused of selective justice. The border with Benin has been closed since 2023. In June 2026 the two countries agreed on steps to reopen it, but Niger wants a defence agreement first. In December Tiani became the rotating head of the Alliance of Sahel States.",
    "refs": [
     1,
-    2
+    2,
+    9,
+    13,
+    14
    ]
   }
  ],
@@ -101,12 +104,13 @@
  "next": null,
  "chamber": null,
  "partiesNote": {
-  "text": "There is no working parliament. After the coup of July 2023 the authorities suspended political parties, and on 26 March 2025 several former parties, among them MODEN/FA-Lumana, the Rally for Democracy and Progress and the Democratic Movement for the Emergence of Niger, were dissolved. The PNDS of the deposed president Bazoum is described as banned. The junta is the only ruling body.",
+  "text": "There is no working parliament. After the coup of July 2023 the authorities suspended political parties, and in March 2025 they dissolved all of them, among them MODEN/FA-Lumana, the Rally for Democracy and Progress and the PNDS of the deposed president Bazoum. The junta is the only ruling body.",
   "refs": [
    5,
-   38,
-   39,
-   40
+   6,
+   40,
+   41,
+   42
   ]
  },
  "parties": [
@@ -131,8 +135,8 @@
   "text": "Niger faces two jihadist insurgencies: in the south-west along the border with Mali and Burkina Faso (Tillabéri), and in the south-east around Lake Chad (Diffa). The Uppsala Conflict Data Program counted 1,111 deaths in 2025 and 850 in the first three quarters of 2026 (provisional). The army, under the transition government of General Tiani since the coup of July 2023, fights beside Mali and Burkina Faso in the Alliance of Sahel States and with Russian help. More than one million people were displaced by August 2026. Armed groups also raid in the south and west of Dosso Region.",
   "refs": [
    9,
-   13,
-   14
+   15,
+   16
   ],
   "groups": [
    {
@@ -148,11 +152,11 @@
     "now": "Took an army post at Makalondi on 4 February 2026 and killed at least 36 soldiers, killed 67 people, some of them civilians, in an ambush at Garbougna on 14 May, and attacked the Niamey airport on 18 June.",
     "refs": [
      2,
-     13,
      15,
-     16,
      17,
-     18
+     18,
+     19,
+     20
     ]
    },
    {
@@ -165,15 +169,15 @@
     "aims": [
      "Rule under strict Sharia governance, in competition with JNIM for land"
     ],
-    "now": "Attacked the Niamey airport on 29 January 2026; 20 attackers died. It is at war with JNIM.",
+    "now": "Attacked the Niamey airport on 29 January 2026; 20 attackers died. Islamic State militants killed at least 13 soldiers at a post in Sanam on 26 November. It is at war with JNIM.",
     "refs": [
      2,
-     13,
-     18,
-     19,
+     15,
      20,
      21,
-     22
+     22,
+     23,
+     24
     ]
    },
    {
@@ -188,10 +192,10 @@
     ],
     "now": "Has taken control of parts of southern Niger. It is a rival of Boko Haram, which is also active in the south-east.",
     "refs": [
-     13,
-     23,
-     24,
-     25
+     15,
+     25,
+     26,
+     27
     ]
    },
    {
@@ -206,11 +210,11 @@
     ],
     "now": "Began as a self-defence group against bandits in Nigeria, became more radical and was named a terrorist group there in 2024. UN experts say that it reportedly pledged allegiance to the Islamic State in the Sahel.",
     "refs": [
-     13,
-     26,
-     27,
+     15,
      28,
-     29
+     29,
+     30,
+     31
     ]
    },
    {
@@ -225,9 +229,9 @@
     ],
     "now": "Active around Lake Chad and in the Diffa region, where its leader was reportedly killed on an island in August 2025. It kidnaps more people for ransom than before, and it fights the Islamic State's West Africa Province.",
     "refs": [
-     24,
-     30,
-     31
+     26,
+     32,
+     33
     ]
    }
   ]
@@ -240,17 +244,17 @@
     "text": "A woman in Niger has 5.6 children on average, down from 7.2 in 2015, and the median age is 16. The UN expects the rate to fall to 3.2 in 2050, and the population to grow from 28.8 million in 2026 to 52.5 million in 2050 and 90.8 million in 2100. That means a very large number of children to school and, later, young adults who need work: the working-age share rises only from 52% to 61% by 2050. Only about one in five people lives in a town. The growth also deepens competition for land and water between farming and herding peoples.",
     "refs": [
      1,
-     32,
-     33
+     34,
+     35
     ]
    },
    {
     "title": "AI and work",
-    "text": "AI is far from most Nigeriens: 10% of people aged 15 to 64 used a generative AI tool in early 2026, up from 9% a year earlier, and most work is farming and herding. One AI project is social: Path for Cohesion, a free, voice-first AI phone service that answers questions on land and shared natural-resource disputes, and works on basic handsets. The World Bank notes that nearly a third of rural schools in Sub-Saharan Africa have no reliable electricity.",
+    "text": "AI is far from most Nigeriens: 10% of people aged 15 to 64 used a generative AI tool in early 2026, up from 9% in mid-2025, and most work is farming and herding. One AI project is social: Path for Cohesion, a free, voice-first AI phone service that answers questions on land and shared natural-resource disputes, and works on basic handsets. The World Bank notes that nearly a third of rural schools in Sub-Saharan Africa have no reliable electricity.",
     "refs": [
-     34,
-     35,
-     36
+     36,
+     37,
+     38
     ]
    },
    {
@@ -266,7 +270,7 @@
     "refs": [
      1,
      9,
-     37
+     39
     ]
    },
    {
@@ -274,9 +278,9 @@
     "text": "The military has governed since the coup of July 2023, and the region has seen a series of coups since 2019. Jihadist groups hold ground in the south-west and south-east, and JNIM's influence is spreading south toward the coast. Niger has joined the Alliance of Sahel States with Mali and Burkina Faso, and in 2025 Hausa replaced French as the official language. Armed groups in Dosso Region sabotage pipelines and carry out kidnappings and extortion, so security bears directly on the oil income that drives growth.",
     "refs": [
      9,
-     13,
-     16,
-     20
+     15,
+     18,
+     22
     ]
    }
   ]
@@ -346,6 +350,18 @@
    "url": "https://www.sikafinance.com/marches/niger-le-budget-2027-en-hausse-de-15-atteignant-un-niveau-record-de-3-429-milliards-fcfa_66087",
    "date": "2026-12",
    "publisher": "Sika Finance"
+  },
+  {
+   "title": "Sahel junta leaders vow to fight attempts to 'destabilize' their alliance as security worsens",
+   "url": "https://www.lmtonline.com/news/world/article/sahel-junta-leaders-vow-to-fight-attempts-to-22595396.php",
+   "date": "2026-12-23",
+   "publisher": "Associated Press (in Laredo Morning Times)"
+  },
+  {
+   "title": "Niger : Frontière Bénin-Niger, les conditions de Tiani pour sa réouverture",
+   "url": "https://www.koaci.com/article/2026/07/31/niger/politique/niger-frontiere-benin-niger-les-conditions-de-tiani-pour-sa-reouverture_199091.html",
+   "date": "2026-07-31",
+   "publisher": "KOACI"
   },
   {
    "title": "Islamist insurgency in Niger",

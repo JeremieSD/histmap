@@ -14,13 +14,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Claudia Sheinbaum won in 2024 by over 33 points. Her coalition, led by Morena with the Green and Labor parties, won about 73% of the Chamber of Deputies and later a supermajority in the Senate. By September 2026 Congress had approved 27 constitutional reforms in her term, including the election of judges and the end of seven autonomous bodies. The coalition showed cracks: on 11 March 2026 her electoral reform failed, 259 votes to 234, after most Labor and Green deputies voted against it. In October the president of the electoral institute, Guadalupe Taddei, resigned over claims, which she denied, that it favoured some suppliers. Blanca Cruz García leads the institute until the Chamber elects a new president.",
+   "text": "Claudia Sheinbaum won in 2024 by over 33 points. Her coalition, led by Morena with the Green and Labor parties, won about 73% of the Chamber of Deputies and later a supermajority in the Senate. By Sheinbaum's own count Congress had approved 27 constitutional reforms by September 2026, including the election of judges and the end of seven autonomous bodies. The coalition showed cracks: on 11 March 2026 her electoral reform failed, 259 votes to 234, after most Labor and Green deputies voted against it. In October the president of the electoral institute, Guadalupe Taddei, resigned over claims, which she denied, that it favoured some suppliers. Blanca Cruz García leads the institute until the Chamber elects a new president, which it has put off to February 2027 or an extra session.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -28,7 +29,7 @@
    "text": "Organised crime remains a main problem, although the government counts 51% fewer murders a day in November 2026 than in September 2024. On 29 April 2026 the US Justice Department charged Sinaloa governor Rubén Rocha Moya and nine other Mexican officials with conspiring with the Sinaloa Cartel, and in June a newspaper reported that it was also investigating the governors of Sonora and Tamaulipas. Mexican forces arrested several cartel leaders in 2026, some together with the US drug agency DEA, and in December federal police arrested 13 officials in a corruption inquiry. On 20–21 November the arrest of the cartel leader known as \"El Chapo Isidro\" left four soldiers and seven suspected gunmen dead.",
    "refs": [
     2,
-    6
+    7
    ]
   },
   {
@@ -36,12 +37,12 @@
    "text": "Mexico has the 13th largest economy by purchasing power, with strong trade ties to the United States and Canada under the USMCA. Growth was 0.9% in 2025 and picked up to 1.9% in the first nine months of 2026, says the statistics office. The OECD expects about 2% a year until 2028, while the World Bank expects 1.4% in 2026. In July 2026 the United States refused to renew the USMCA, which stays in force with a review each year, and put a 10% tariff on Mexico, citing alleged forced labour in supply chains. In December it said that it will propose measures against Mexican industrial policy. Informal work and deep inequality remain: 38.5 million people lived in poverty in 2024.",
    "refs": [
     2,
-    7,
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -58,16 +59,16 @@
    "text": "All 500 deputies are elected on 6 June 2027, together with state elections. The governing coalition holds 366 seats against 134 for the opposition, but its parties no longer vote together on every reform.",
    "refs": [
     4,
-    25
+    26
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays low. The OECD forecasts 2% a year in 2026, 2027 and 2028, after 0.9% in 2025. The first nine months of 2026 brought 1.9%. The World Bank is more careful, with 1.8% in 2027.",
    "refs": [
-    8,
     9,
-    10
+    10,
+    11
    ]
   },
   {
@@ -79,9 +80,10 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether the electoral institute can run the 2027 vote without doubts is open. Its president resigned in October 2026 over contracting allegations, and councilor Blanca Cruz García became provisional president.",
+   "text": "Whether the electoral institute can run the 2027 vote without doubts is open. Its president resigned in October 2026 over contracting allegations, and councilor Blanca Cruz García became provisional president. In December the Chamber of Deputies put off the election of a new one, to February 2027 or an extra session.",
    "refs": [
-    4
+    4,
+    6
    ]
   }
  ],
@@ -91,7 +93,7 @@
    "text": "Election of all 500 members of the Chamber of Deputies, with state elections",
    "refs": [
     4,
-    25
+    26
    ]
   },
   {
@@ -105,7 +107,7 @@
    "date": "2030-06",
    "text": "Presidential election, for the end of Sheinbaum's six-year term",
    "refs": [
-    26
+    27
    ]
   }
  ],
@@ -119,11 +121,12 @@
   "seats": 500
  },
  "partiesNote": {
-  "text": "The governing coalition of Morena, the Green and Labor parties holds 366 of 500 seats. The Green and Labor parties voted against the president's electoral reform in March 2026. The PAN ended its alliance with the PRI in October 2025, and in 2026 the electoral institute approved two new parties, Construyendo Sociedades de Paz and Somos México.",
+  "text": "The governing coalition of Morena, the Green and Labor parties holds 366 of 500 seats. The Green and Labor parties voted against the president's electoral reform in March 2026, but in May the three parties agreed to run together again in 2027. The PAN ended its alliance with the PRI in October 2025, and in 2026 the electoral institute approved two new parties, Construyendo Sociedades de Paz and Somos México.",
   "refs": [
    2,
    4,
-   25
+   26,
+   39
   ]
  },
  "parties": [
@@ -139,8 +142,8 @@
     "State control of strategic industries such as energy, oil and electricity"
    ],
    "refs": [
-    25,
-    38
+    26,
+    40
    ]
   },
   {
@@ -156,9 +159,9 @@
     "In its 2018 manifesto: remote work, special economic zones and a semi-presidential system of government"
    ],
    "refs": [
-    25,
-    39,
-    40
+    26,
+    41,
+    42
    ]
   },
   {
@@ -174,8 +177,8 @@
     "Formal recognition of the State of Palestine"
    ],
    "refs": [
-    25,
-    41
+    26,
+    43
    ]
   },
   {
@@ -190,8 +193,8 @@
    ],
    "refs": [
     4,
-    25,
-    42
+    26,
+    44
    ]
   },
   {
@@ -205,8 +208,8 @@
    ],
    "refs": [
     4,
-    25,
-    43
+    26,
+    45
    ]
   },
   {
@@ -220,19 +223,19 @@
    ],
    "refs": [
     4,
-    25,
-    44
+    26,
+    46
    ]
   }
  ],
  "armed": {
   "text": "The main armed conflict is the drug war that began in 2006, in which cartels fight each other and the state. The Uppsala Conflict Data Program counted 7,833 deaths in 2025 and, provisionally, 1,115 in the first three quarters of 2026. The two factions of the Sinaloa Cartel have been at war since September 2024; the Jalisco, Juárez and Tijuana cartels back one side and the Northeast Cartel the other. The Jalisco New Generation Cartel lost its founder to the army in 2026. Factions also fight each other inside the Gulf Cartel and the former Los Zetas. The Zapatista movement in the south holds ground in Chiapas, but its conflict with the state is described as frozen.",
   "refs": [
-   13,
    14,
    15,
    16,
-   17
+   17,
+   18
   ],
   "groups": [
    {
@@ -248,9 +251,9 @@
     "now": "Lost its founder, Nemesio Oseguera, known as El Mencho, to the army in 2026. Allied with Los Chapitos since May 2025 in the Sinaloa war. It is a designated foreign terrorist organisation. Authorities arrested CJNG leaders in late 2026, and cartel blockades were reported on federal highways on 2 December.",
     "refs": [
      2,
-     14,
      15,
-     18
+     16,
+     19
     ]
    },
    {
@@ -264,8 +267,8 @@
     "now": "Split in September 2024 after the arrest of co-founder Ismael Zambada, known as El Mayo. The Mayo Zambada/Mayo Flaco faction, known as La Mayiza, fights the faction loyal to the sons of Joaquín Guzmán, known as El Chapo (Los Chapitos). A US court sentenced Zambada to life in July 2026.",
     "refs": [
      2,
-     14,
-     19
+     15,
+     20
     ]
    },
    {
@@ -280,10 +283,10 @@
     ],
     "now": "Fights beside Los Chapitos and the Jalisco cartel in the Sinaloa war. La Línea first consisted of heavily armed former and active police officers, and has been allied with the Jalisco cartel in Ciudad Juárez since 2021.",
     "refs": [
-     14,
-     20,
+     15,
      21,
-     22
+     22,
+     23
     ]
    },
    {
@@ -299,9 +302,9 @@
     ],
     "now": "Has been nominally at war with the state since 1994, but the conflict may now be called frozen. It used a strategy of civil resistance and controls a substantial amount of territory in Chiapas.",
     "refs": [
-     16,
-     23,
-     24
+     17,
+     24,
+     25
     ]
    }
   ]
@@ -313,29 +316,29 @@
     "title": "Population",
     "text": "Mexican women now have 1.9 children on average, down from 6.8 in 1960, and the UN expects 1.7 in 2050. The population peaks near 150 million around 2058 and falls to 130 million in 2100, below the 133 million of 2026. The median age rises from 30 to 39 by 2050, and the share of people aged 65 or more nearly doubles to 17%. The number of people of working age stays near two thirds until 2050 and then falls. Migration works in both directions: 1.2 million foreign-born people lived in Mexico in 2020, about 65% of them from the United States, while emigration has risen over the years. Fewer children also means fewer new school places and fewer young people entering the job market each year.",
     "refs": [
-     9,
-     27,
+     10,
      28,
-     29
+     29,
+     30
     ]
    },
    {
     "title": "AI and work",
     "text": "About 20% of Mexicans aged 15 to 64 used a generative AI tool in early 2026, a little above the world level, and 24% of workers are in occupations that AI can change, 3.3% in jobs where most tasks could be automated. More than half of Mexican jobs are informal, so AI is more likely to change formal work such as offices and factories first. Mexico also builds electronics, from screens and circuit boards to semiconductors, much of it driven by foreign firms. The national AI agenda for 2024 to 2030 is a proposal drafted by experts with UNESCO, and programmes in Mexico City and Baja California train legislators and university teachers.",
     "refs": [
-     7,
-     9,
-     30,
+     8,
+     10,
      31,
-     32
+     32,
+     33
     ]
    },
    {
     "title": "Economy",
     "text": "Mexico has averaged growth of close to 2% a year for three decades, too little to catch up with rich economies. The World Bank expects 1.8% in 2027 and 2.2% in 2028, with the yearly review of the USMCA, the trade pact with the United States and Canada, weighing on investment. Poverty under the official measure fell from 43.2% in 2016 to 29.6% in 2024, helped by minimum wage increases and pensions. The public deficit is projected at 4.2% of GDP in 2026, because pensions, interest and support for the state oil firm Pemex take a growing share.",
     "refs": [
-     9,
-     11
+     10,
+     12
     ]
    },
    {
@@ -343,10 +346,10 @@
     "text": "Mexico is warming faster than any other country in Latin America, by 0.3 °C each decade from 1991 to 2023, and droughts and heatwaves have become more frequent. Rain-fed farmers of maize and coffee are the most exposed, the north faces water scarcity, and about 1,000 square kilometres of land are lost to desertification each year. On the coast, sea level rise could cause damage of US$1.4 to 2.3 billion in tourist towns such as Cancun. Mexico has promised to cut emissions by 35% by 2030, or 40% with outside help, and net zero by 2050, but fossil fuels still supply most energy, renewables give 26% of electricity, and Pemex produces 3.7 million barrels of oil a day.",
     "refs": [
      1,
-     33,
      34,
      35,
-     36
+     36,
+     37
     ]
    },
    {
@@ -354,11 +357,11 @@
     "text": "The drug war is the main test for the state. Estimates of the deaths in it since 2006 run from 358,000 to 417,000, and the Uppsala Conflict Data Program counted 7,833 in 2025. Cartels split and recombine, as the Sinaloa war and the fall of El Mencho show, so arrests of leaders do not end the violence. The United States now charges Mexican officials directly and holds a tariff over trade. How far this pressure and Mexico's own security policy reduce the killing depends on the state's hold on the regions where cartels run extortion and fuel theft.",
     "refs": [
      2,
-     13,
      14,
      15,
-     17,
-     37
+     16,
+     18,
+     38
     ]
    }
   ]
@@ -389,6 +392,12 @@
    "url": "https://politica.expansion.mx/mexico/2026/10/27/blanca-cruz-presidencia-provisional-ine",
    "date": "2026-10-27",
    "publisher": "ADNPolítico"
+  },
+  {
+   "title": "Diputados posponen convocatoria del INE hasta febrero o periodo extraordinario",
+   "url": "https://xpectrofm.com/diputados-posponen-convocatoria-del-ine-hasta-febrero-o-periodo-extraordinario/",
+   "date": "2026-12-16",
+   "publisher": "Xpectro"
   },
   {
    "title": "La violencia retrocede en las cifras: homicidios dolosos disminuyen 51% en México desde septiembre de 2024",
@@ -557,6 +566,12 @@
    "title": "Crime in Mexico",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392416419",
    "date": "2026-12-19"
+  },
+  {
+   "title": "Tras diferendo por reforma electoral, Morena, PT y Verde refrendan alianza para 2027",
+   "url": "https://www.excelsior.com.mx/nacional/morena-pt-partido-verde-alianza-para-2027",
+   "date": "2026-05-13",
+   "publisher": "Excélsior"
   },
   {
    "title": "Morena (political party)",

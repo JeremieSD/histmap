@@ -32,7 +32,7 @@
   },
   {
    "title": "Security",
-   "text": "Armed groups held large areas of the country after the civil war began in 2013. Since 2023, 11 groups have dissolved under deals with the government, and the UN counts 1,907 fighters who disarmed from July 2025 to September 2026. Most of the country is calm, but the north-east and south-east got worse in 2026. On 30 June rebels and Sudanese fighters took the border town of Am Dafok; 29 people died, and the army took it back on 5 July. In November the UN extended its peacekeeping mission until 15 November 2027. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
+   "text": "Armed groups held large areas of the country after the civil war began in 2012. Since 2023, 11 groups have dissolved under deals with the government, and the UN counts 1,907 fighters who disarmed from July 2025 to September 2026. Most of the country is calm, but the north-east and south-east got worse in 2026. On 30 June rebels and Sudanese fighters took the border town of Am Dafok; 29 people died, and the army took it back on 5 July. In November the UN extended its peacekeeping mission until 15 November 2027. Courts deal with past crimes: on 16 June the Special Criminal Court in Bangui began the trial in absentia of the former president François Bozizé for crimes against humanity, and on 23 September the International Criminal Court convicted the former Seleka commander Mahamat Said Abdel Kani.",
    "refs": [
     1,
     2,
@@ -107,8 +107,8 @@
    5,
    6,
    7,
-   32,
-   33
+   33,
+   34
   ]
  },
  "parties": [
@@ -130,7 +130,7 @@
     5,
     6,
     7,
-    34
+    35
    ]
   },
   {
@@ -147,10 +147,10 @@
    "refs": [
     3,
     6,
-    33,
-    35,
+    34,
     36,
-    37
+    37,
+    38
    ]
   },
   {
@@ -161,12 +161,12 @@
    "seats": 0,
    "aims": [],
    "refs": [
-    38
+    39
    ]
   }
  ],
  "armed": {
-  "text": "The Central African Republic has been at war since 2012, when the Seleka rebel coalition took several towns and in 2013 the capital, and militias called Anti-balaka rose against it. UN peacekeepers and Rwandan and Russian forces back the state, and the World Bank says security has improved since a peace agreement with 14 armed groups in 2019. Two former rebel groups, the UPC and 3R, are described as defunct since 2025. The UN counts 1,907 fighters who disarmed from July 2025 to September 2026, but the north-east and south-east got worse. The Uppsala Conflict Data Program counted 346 deaths in 2025 and 44 in the first three quarters of 2026.",
+  "text": "The Central African Republic has been at war since 2012, when the Seleka rebel coalition took several towns and in 2013 the capital, and militias called Anti-balaka rose against it. UN peacekeepers and Rwandan and Russian forces back the state, and the World Bank says security has improved since a peace agreement with 14 armed groups in 2019. Two former rebel groups, the UPC and 3R, are described as defunct since 2025, but remaining 3R fighters still threaten civilians. The UN counts 1,907 fighters who disarmed from July 2025 to September 2026, but the north-east and south-east got worse. The Uppsala Conflict Data Program counted 346 deaths in 2025 and 44 in the first three quarters of 2026.",
   "refs": [
    6,
    12,
@@ -196,35 +196,38 @@
    {
     "name": "Central African Patriotic Movement",
     "short": "MPC",
-    "stance": "fights",
+    "stance": "truce",
     "kind": "Rebel group",
     "area": "North-west",
     "strength": null,
     "aims": [
-     "Backs independence for the Republic of Logone, the northern state declared by the FPRC"
+     "Backed independence for the Republic of Logone, the northern state declared by the FPRC, before its agreement of 2025"
     ],
-    "now": "Part of the Coalition of Patriots for Change, an alliance formed in 2020 under the former president François Bozizé to disrupt the election. Its headquarters has been in N'Djamena, Chad, since 2021.",
+    "now": "Signed an agreement with the government in N'Djamena on 19 November 2025: it returned to the 2019 peace agreement, and its leader promised to stop fighting and disarm. It was part of the Coalition of Patriots for Change, an alliance formed in 2020 under the former president François Bozizé.",
     "refs": [
      14,
      16,
      19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
     "name": "Anti-balaka",
     "short": null,
-    "stance": "fights",
+    "stance": "truce",
     "kind": "Militias, mostly Christian",
     "area": "South and west, historically; headquarters in N'Djamena, Chad, since 2021",
     "strength": null,
     "aims": [],
-    "now": "Formed in 2013 against the Seleka. It is also named as part of the Coalition of Patriots for Change. Anti-balaka groups are accused of killing Muslim civilians in reprisal for Seleka attacks.",
+    "now": "Formed in 2013 against the Seleka, and accused of killing Muslim civilians in reprisal. The Ngaïssona faction was officially dissolved on 7 October 2025, and fighters of other factions are disarmed under the peace agreements. Some remaining fighters still threaten civilians.",
     "refs": [
+     6,
      14,
      20,
-     22
+     22,
+     23
     ]
    },
    {
@@ -235,10 +238,11 @@
     "area": "North-west",
     "strength": null,
     "aims": [],
-    "now": "Led by Armel Sayo. Described as one of the armed groups fighting the state since 2024.",
+    "now": "Led by Armel Sayo. Described as one of the armed groups fighting the state since 2024. Another group of Sayo, Revolution and Justice, was officially dissolved on 7 October 2025.",
     "refs": [
      14,
-     23
+     22,
+     24
     ]
    },
    {
@@ -252,7 +256,7 @@
     "now": "A splinter of the Patriotic Rally for the Renewal of the Central African Republic, led by Nourd Gregaza from Tiringoulou. Described as one of the armed groups that fight the state.",
     "refs": [
      14,
-     24
+     25
     ]
    },
    {
@@ -270,7 +274,7 @@
      6,
      14,
      18,
-     25
+     26
     ]
    },
    {
@@ -284,7 +288,7 @@
     "now": "Recruited mostly from former Anti-balaka and UPC fighters by the Russian Wagner Group. The militias are accused of war crimes and crimes against humanity.",
     "refs": [
      14,
-     26
+     27
     ]
    },
    {
@@ -300,31 +304,31 @@
     "now": "Attacks and abducts people in the south-east. Its founder, Joseph Kony, is in hiding.",
     "refs": [
      6,
-     27,
-     28
+     28,
+     29
     ]
    }
   ]
  },
  "longTerm": {
-  "summary": "The Central African Republic will nearly double its population by 2050 in one of the poorest and least connected countries, with few people on the grid. Whether mining income reaches people and the peace holds will decide if they have schools, power and work.",
+  "summary": "The UN expects the population of the Central African Republic to nearly double by 2050, in one of the poorest and least connected countries, with few people on the grid. Whether mining income reaches people and the peace holds will decide if they have schools, power and work.",
   "parts": [
    {
     "title": "Population",
     "text": "A woman in the Central African Republic has 5.7 children on average, and the UN expects 3.4 in 2050. The population grows from 5.7 million now to 10.6 million in 2050, and the working-age share rises from 50% to 60%. The World Bank warns that rapid population growth will push 396,000 more people into poverty by 2028, in a country that has 428,000 displaced people and 719,000 refugees abroad. Schools, clinics and jobs must grow much faster than they do now.",
     "refs": [
      12,
-     29
+     30
     ]
    },
    {
     "title": "AI and work",
-    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The limit here is power, not skills: only 15.6% of the population has electricity, and only 1.5% in the countryside, where most people farm for their own needs. Where there is no grid, AI will change little in daily work. Any gain, such as the medical diagnosis and advice for farmers that the World Bank names for poor countries, depends first on building power and roads.",
+    "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The first limit here is power: only 15.6% of the population has electricity, and only 1.5% in the countryside, where most people farm for their own needs. Where there is no grid, AI will change little in daily work. Any gain, such as the medical diagnosis and advice for farmers that the World Bank names for poor countries, depends first on building power and roads.",
     "refs": [
      1,
      12,
-     30,
-     31
+     31,
+     32
     ]
    },
    {
@@ -455,6 +459,12 @@
    "title": "Central African Patriotic Movement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1364326267",
    "date": "2026-07-15"
+  },
+  {
+   "title": "Central African Republic: Report of the Secretary-General (S/2026/71)",
+   "url": "https://minusca.unmissions.org/sites/default/files/2026-02/S-2026-71-English.PDF",
+   "date": "2026-02",
+   "publisher": "United Nations"
   },
   {
    "title": "Anti-balaka",

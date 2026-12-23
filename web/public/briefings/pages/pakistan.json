@@ -43,9 +43,10 @@
   },
   {
    "title": "Security",
-   "text": "Attacks by militants are frequent. The Pakistani Taliban (TTP) and other groups hit police and soldiers in Khyber Pakhtunkhwa, and a suicide bomb on a military train in Quetta killed at least 30 people in May. The Balochistan Liberation Army claimed that attack. Separatists also attacked the Reko Diq mine in December. Pakistan answered with air strikes in Afghanistan in June, September and October, and fire was exchanged with the Afghan Taliban in October. In June a court sentenced the human rights activist Mahrang Baloch to life in prison on charges of murder and terrorism.",
+   "text": "Attacks by militants are frequent. The Pakistani Taliban (TTP) and other groups hit police and soldiers in Khyber Pakhtunkhwa, and a suicide bomb on a military train in Quetta killed at least 30 people in May. The Balochistan Liberation Army claimed that attack. Separatists also attacked the Reko Diq mine in December. Pakistan answered with air strikes in Afghanistan in June, September, October and December, and fire was exchanged with the Afghan Taliban in October. The UN says that the latest strikes, in the night to 23 December, killed at least eight civilians. In June a court sentenced the human rights activist Mahrang Baloch to life in prison on charges of murder and terrorism.",
    "refs": [
-    1
+    1,
+    12
    ]
   },
   {
@@ -61,7 +62,8 @@
    "likelihood": "likely",
    "text": "Militant attacks and Pakistani strikes across the Afghan border continue. Attacks in Khyber Pakhtunkhwa and Balochistan and Pakistani air strikes in Afghanistan have followed each other from May to December 2026, and fire was exchanged with the Afghan Taliban in October.",
    "refs": [
-    1
+    1,
+    12
    ]
   },
   {
@@ -109,7 +111,7 @@
    "date": "2029-03",
    "text": "Presidential election, due by this time",
    "refs": [
-    35
+    37
    ]
   }
  ],
@@ -144,7 +146,7 @@
    ],
    "refs": [
     2,
-    43
+    45
    ]
   },
   {
@@ -160,7 +162,7 @@
    ],
    "refs": [
     2,
-    44
+    46
    ]
   },
   {
@@ -175,8 +177,8 @@
    ],
    "refs": [
     2,
-    45,
-    46
+    47,
+    48
    ]
   },
   {
@@ -191,7 +193,7 @@
    ],
    "refs": [
     2,
-    47
+    49
    ]
   },
   {
@@ -205,7 +207,7 @@
    ],
    "refs": [
     2,
-    48
+    50
    ]
   },
   {
@@ -222,7 +224,7 @@
    "refs": [
     3,
     6,
-    49
+    51
    ]
   },
   {
@@ -238,14 +240,14 @@
    ],
    "refs": [
     2,
-    50,
-    51,
-    52
+    52,
+    53,
+    54
    ]
   }
  ],
  "armed": {
-  "text": "Insurgencies go on in Khyber Pakhtunkhwa, Balochistan and Sindh. The Khyber Pakhtunkhwa insurgency is fought by Islamist militant groups such as the Pakistani Taliban (TTP); Baloch separatist groups fight in Balochistan. Since February 2026 the state has also been at war with Afghanistan, which began with Pakistani air strikes on alleged Pakistani Taliban and Islamic State camps there; a three-day ceasefire in March and another in May only briefly reduced the fighting, which flared again in September. The Uppsala Conflict Data Program counted 3,308 deaths in armed conflict in 2025 and 3,649 in the first three quarters of 2026. Groups based in Pakistan also fight in the Kashmir insurgency.",
+  "text": "Insurgencies go on in Khyber Pakhtunkhwa, Balochistan and Sindh. The Khyber Pakhtunkhwa insurgency is fought by Islamist militant groups such as the Pakistani Taliban (TTP); Baloch separatist groups fight in Balochistan. Since February 2026 the state has also been at war with Afghanistan, which began with Pakistani air strikes on alleged Pakistani Taliban and Islamic State camps there; a three-day ceasefire in March and another in May only briefly reduced the fighting, which flared again in September. New Pakistani air strikes hit Afghanistan in December. The Uppsala Conflict Data Program counted 3,308 deaths in armed conflict in 2025 and 3,649 in the first three quarters of 2026. Groups based in Pakistan also fight in the Kashmir insurgency.",
   "refs": [
    12,
    13,
@@ -254,7 +256,8 @@
    16,
    17,
    18,
-   19
+   19,
+   20
   ],
   "groups": [
    {
@@ -270,12 +273,12 @@
     ],
     "now": "Attacks the Pakistani armed forces, government targets and civilians, with suicide bombings, mostly in Khyber Pakhtunkhwa. The UN calls it the most active terrorist group based in Afghanistan, with attacks at their highest level since May 2022. Pakistan says its presence there is the reason for the strikes.",
     "refs": [
-     13,
-     20,
+     14,
      21,
      22,
      23,
-     24
+     24,
+     25
     ]
    },
    {
@@ -288,10 +291,11 @@
     "aims": [
      "Removal of Balochistan province from Pakistani sovereignty"
     ],
-    "now": "Claimed the suicide bombing of a train carrying soldiers in Quetta on 24 May 2026, which killed at least 30 people. It attacks soldiers, police, schools and infrastructure projects, and has attacked Chinese civilians. Pakistan, China, Iran, the UK, the US and the EU list it as a terrorist group.",
+    "now": "Rehman Gul, a former army captain, has led it since November 2026. It claimed the bombing of a troop train in Quetta on 24 May 2026 (at least 30 dead), and also attacks police, schools, infrastructure and Chinese civilians. Pakistan, China, the US and the EU list it as terrorist.",
     "refs": [
      1,
-     17
+     18,
+     26
     ]
    },
    {
@@ -305,7 +309,7 @@
     "now": "Fights in the same alliance as the BLA (Baloch Raaji Aajoi Sangar). Its militants attacked the Reko Diq mine on 5 December 2026 and killed eight people, among them two South Africans and an Australian.",
     "refs": [
      1,
-     18
+     19
     ]
    },
    {
@@ -320,11 +324,11 @@
     ],
     "now": "Formed in April 2025 under Hafiz Gul Bahadur. It carried out a suicide car bomb attack on a Federal Constabulary base on 4 September 2025, and is one of the groups in the war of 2026. A UN Security Council report says Al-Qaeda in the Indian Subcontinent trains it.",
     "refs": [
-     13,
-     25,
-     26,
+     14,
      27,
-     28
+     28,
+     29,
+     30
     ]
    },
    {
@@ -338,9 +342,9 @@
     "now": "Claimed the attack on the headquarters of the Sindh Rangers in Karachi on 27 June 2026, which killed three Rangers and six militants. Pakistan answered with air strikes in eastern Afghanistan the next day. It rejoined the TTP in 2020 and is a party to the war of 2026.",
     "refs": [
      1,
-     13,
      14,
-     29
+     15,
+     31
     ]
    },
    {
@@ -355,8 +359,8 @@
     ],
     "now": "Attacks Shia Muslims, politicians and government employees in Afghanistan and Pakistan. Pakistani strikes on its alleged camps in Afghanistan opened the war of 2026.",
     "refs": [
-     13,
-     30
+     14,
+     32
     ]
    },
    {
@@ -371,8 +375,8 @@
     ],
     "now": "Held responsible for attacks on civilians in India, among them Pahalgam in 2025 and Kulgam in 2026. The UN lists it as a terrorist group. It has been supported by Pakistan's intelligence service, the ISI, and is often viewed as a proxy militant organisation used by Pakistan against India.",
     "refs": [
-     15,
-     31
+     16,
+     33
     ]
    },
    {
@@ -387,8 +391,8 @@
     ],
     "now": "Led by Masood Azhar. Pakistan banned it in 2002, but it is alleged that the ban was a formality: its arrested leaders were released and allowed to re-form under new names, and the ISI helped to create it.",
     "refs": [
-     32,
-     33
+     34,
+     35
     ]
    },
    {
@@ -403,8 +407,8 @@
     ],
     "now": "Has fought in Kashmir since 1989 and is seen as the military wing of Jamaat-e-Islami Kashmir. The US, the EU, India and Canada list it as a terrorist group.",
     "refs": [
-     16,
-     34
+     17,
+     36
     ]
    }
   ]
@@ -417,18 +421,18 @@
     "text": "The UN counts about 259 million people in 2026 (the census of 2023 found 247.5 million) and expects 372 million in 2050 and 511 million in 2100, still growing. The fertility rate is 3.4 children per woman and should fall to 2.6 in 2050 and 1.9 only by 2100. The median age is 21 and rises to 26 by 2050. About 3.5 million people enter the workforce each year, and one in six of them finds no work. A population that grows by about 2.1% a year makes it hard to lift poverty even when the economy grows, and over 20 million children were out of school before the 2022 floods.",
     "refs": [
      9,
-     36,
-     37
+     38,
+     39
     ]
    },
    {
     "title": "AI and work",
-    "text": "In early 2026, 11% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026, and the ILO counts 19% of workers in jobs that AI can change. Most of the 17.7 million new jobs since 2018 are informal, low-paid or self-employed, so AI is more likely to change city offices than the work of most people. The state approved a National Artificial Intelligence Policy in July 2025, with six pillars including workforce readiness and infrastructure, and a Pakistan Digital Authority was set up under a 2025 law. Schools are a limit: more than a fifth of children were out of school before 2022.",
+    "text": "In early 2026, 11% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026, and the ILO counts 19% of workers in jobs that AI can change. Most of the 17.7 million new jobs since 2018 are informal, low-paid or self-employed, so AI is more likely to change city offices than the work of most people. The state approved a National Artificial Intelligence Policy in July 2025, with six pillars including workforce readiness and infrastructure, and a Pakistan Digital Authority was set up under a 2025 law. Schools are a limit: over 20 million children were out of school before the floods of 2022.",
     "refs": [
      9,
-     38,
-     39,
-     40
+     40,
+     41,
+     42
     ]
    },
    {
@@ -443,8 +447,8 @@
     "text": "Pakistan ranked fifth among the countries hit by extreme weather from 1999 to 2018. The floods of 2022, to which climate change contributed, affected over 30 million people, and in May 2022 a heatwave reached 51 degrees. Melting Himalayan glaciers affect the rivers that farming depends on. Nearly two thirds of electricity in 2021 came from oil and gas, 30% from hydropower and 6% from nuclear power. Installed renewable capacity reached 17.5 GW in 2025, of which 3.7 GW is solar, and a government aim is 30% renewable power by 2030. The country has committed to cut projected emissions by 50% by 2030 but had set no net-zero year as of 2021.",
     "refs": [
      6,
-     41,
-     42
+     43,
+     44
     ]
    }
   ]
@@ -508,6 +512,12 @@
    "url": "https://en.dailypakistan.com.pk/14-Dec-2026/state-bank-of-pakistan-holds-policy-rate-unchanged-at-12pc-in-last-mpc-of-2026",
    "date": "2026-12-14",
    "publisher": "Daily Pakistan"
+  },
+  {
+   "title": "Pakistan launches deadly air raids on Afghanistan",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+   "date": "2026-12-23",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -576,6 +586,12 @@
    "url": "https://documents.un.org/api/symbol/access?s=S/2026/928&l=en&t=pdf",
    "date": "2026-12-03",
    "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "A Former Captain Takes Command: Who Is the BLA's New Chief?",
+   "url": "https://www.thefridaytimes.com/30-Nov-2026/former-captain-takes-command-bla-s-new-chief",
+   "date": "2026-11-30",
+   "publisher": "The Friday Times"
   },
   {
    "title": "Ittihad-ul-Mujahideen Pakistan",

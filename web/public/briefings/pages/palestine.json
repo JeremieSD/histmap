@@ -24,7 +24,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Abbas was elected in 2005 for four years and has stayed in office since 2009. The last parliamentary election, in 2006, was won by Hamas, and the Palestinian Legislative Council has not functioned since 2007, when Hamas took Gaza from Fatah. Abbas postponed the election planned for 28 November 2026 and set both parliamentary and presidential votes for 11 September 2027. The PLO said that Israel did not let voting material into Gaza; Israel denied that it was the obstacle. In July 2026 Hamas announced the resignation of its civilian administration in Gaza under the Gaza peace plan. On 13 December Israeli Foreign Minister Yair Lapid ruled out Palestinian statehood for the coming years.",
+   "text": "Abbas was elected in 2005 for four years and has stayed in office since that term ended in 2009. The last parliamentary election, in 2006, was won by Hamas, and the Palestinian Legislative Council has not functioned since 2007, when Hamas took Gaza from Fatah. Abbas postponed the election planned for 28 November 2026 and set both parliamentary and presidential votes for 11 September 2027. The PLO said that Israel did not let voting material into Gaza; Israel called this a lie. In July 2026 Hamas announced the resignation of its civilian administration in Gaza under the Gaza peace plan. On 13 December Israeli Foreign Minister Yair Lapid ruled out Palestinian statehood for the coming years.",
    "refs": [
     1,
     2,
@@ -38,10 +38,12 @@
   },
   {
    "title": "Security",
-   "text": "A ceasefire from October 2025 is in place, but on 18 November Israeli forces began a ground operation in central Gaza, west of the Yellow Line that divides the territory, which Hamas called a breach. Israel’s new prime minister, Gadi Eisenkot, said in December that the army will stay in Gaza for a very long time. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
+   "text": "A ceasefire from October 2025 is in place, but Gaza’s health ministry counts 1,783 people killed since. On 18 and 19 November Israeli forces carried out a ground operation in central Gaza, west of the Yellow Line that divides the territory, which Hamas called a breach. Israel’s new prime minister, Gadi Eisenkot, said in December that the army will stay in Gaza for a very long time. His defence minister gave the talks on disarming Hamas 90 days from 20 December. In the West Bank, Israeli settlers attacked farmers during the olive harvest and set fire to churches in December. The Israeli army evacuated or took down outposts in December. On 3 December the army signed orders for 10 new or revised settlement zones, and on 16 December the Israeli government approved over 3,000 settlement homes.",
    "refs": [
     1,
-    9
+    9,
+    10,
+    11
    ]
   },
   {
@@ -54,12 +56,12 @@
   },
   {
    "title": "Economy",
-   "text": "The economy shrank by 22.9% in 2024 and grew by 4.3% in 2025. Inflation was 9.8% in 2025. The economy depends on foreign aid, on money sent home by workers abroad, and on Israeli controls over goods entering Gaza. After October 2023 Israel withdrew the permits of 140,000 Palestinian workers; about 53,000 worked in Israel or its settlements in the second quarter of 2026, when 27.9% of the West Bank’s workers had no job. Palestine has no oil or gas and buys most of its electricity from Israel.",
+   "text": "The economy shrank by 22.9% in 2024 and grew by 4.3% in 2025. Inflation was 9.8% in 2025. The economy depends on foreign aid, on money sent home by workers abroad, and on Israeli controls over goods entering Gaza. After October 2023 Israel withdrew the permits of 140,000 Palestinian workers; about 53,000 worked in Israel or its settlements in the second quarter of 2026, when 27.9% of the West Bank’s workers had no job. Palestine produces no oil or gas and buys most of its electricity from Israel.",
    "refs": [
-    11,
     12,
     13,
-    14
+    14,
+    15
    ]
   }
  ],
@@ -77,8 +79,9 @@
    "text": "Hamas gives up power and weapons in Gaza. In July 2026 it accepted a road map to disarm and said that its civilian administration would resign. But Israel rejected the plan in August, and in December Hamas was reported to be in control again where Israel has no troops.",
    "refs": [
     6,
-    27,
-    28
+    25,
+    28,
+    29
    ]
   },
   {
@@ -86,6 +89,13 @@
    "text": "Settlement growth continues in the West Bank. The new Israeli government approved over 3,000 homes in December, though it also ordered the removal of unauthorised outposts.",
    "refs": [
     1
+   ]
+  },
+  {
+   "likelihood": "open",
+   "text": "It is not known when an international force starts work in Gaza. The UN Security Council authorised it in November 2025, but in late December 2026 it had no troops there. Its commander speaks of up to 500 within 60 days, first in Rafah. Much depends on the disarmament talks.",
+   "refs": [
+    41
    ]
   }
  ],
@@ -111,7 +121,7 @@
    1,
    3,
    6,
-   45
+   47
   ]
  },
  "parties": [
@@ -126,9 +136,9 @@
     "Hold new presidential and parliamentary elections (Abbas set them for 11 September 2027)"
    ],
    "refs": [
-    11,
-    46,
-    47
+    12,
+    48,
+    49
    ]
   },
   {
@@ -143,7 +153,7 @@
    "refs": [
     1,
     6,
-    24
+    25
    ]
   },
   {
@@ -156,7 +166,7 @@
     "A one-state solution; it does not recognise Israel"
    ],
    "refs": [
-    48
+    50
    ]
   },
   {
@@ -171,7 +181,7 @@
     "Peaceful struggle against the occupation"
    ],
    "refs": [
-    49
+    51
    ]
   },
   {
@@ -184,7 +194,7 @@
     "A \"people's democratic Palestine\" where Arabs and Jews live without discrimination"
    ],
    "refs": [
-    50
+    52
    ]
   }
  ],
@@ -193,13 +203,13 @@
   "refs": [
    1,
    6,
-   15,
    16,
    17,
    18,
    19,
    20,
-   21
+   21,
+   22
   ],
   "groups": [
    {
@@ -217,13 +227,13 @@
     "refs": [
      1,
      6,
-     22,
      23,
      24,
      25,
      26,
      27,
-     28
+     28,
+     29
     ]
    },
    {
@@ -238,10 +248,10 @@
     ],
     "now": "It fights the Palestinian Authority in the West Bank; the largest clashes came in December 2024, when the Authority ran a large operation in Jenin. Israel established full military control over the Jenin, Nur Shams and Tulkarm camps. In Gaza it belongs to the Joint Operations Room of armed factions.",
     "refs": [
-     15,
      16,
-     23,
-     29
+     17,
+     24,
+     30
     ]
    },
    {
@@ -256,12 +266,12 @@
     ],
     "now": "Founded in 2023 as the Abu Shabab militia. Its leader Yasser Abu Shabab was shot dead in a dispute in December 2025, and Ghassan Duhine became leader. Reuters reports that Israel gives such militias money and equipment. Hamas calls it a tool of Israel; critics call it a gang.",
     "refs": [
-     18,
-     30,
+     19,
      31,
      32,
      33,
-     34
+     34,
+     35
     ]
    },
    {
@@ -274,10 +284,10 @@
     "aims": [],
     "now": "Appeared in 2025 near Khan Yunis under Hosam al-Astal, a former officer of the Palestinian Authority. Reuters reports that Israel gives such militias money and equipment; al-Astal denied army support in 2025.",
     "refs": [
-     34,
      35,
      36,
-     37
+     37,
+     38
     ]
    },
    {
@@ -292,8 +302,8 @@
     ],
     "now": "Fight Hamas and carry out attacks on civilians and on Israel. Their insurgency has run at a low level since 2001, with direct clashes with Islamic State-linked forces from 2015.",
     "refs": [
-     38,
-     39
+     39,
+     40
     ]
    }
   ]
@@ -303,30 +313,30 @@
   "parts": [
    {
     "title": "Population",
-    "text": "The UN expects the population of 5.7 million to reach 8.5 million in 2050 and 11.5 million in 2100. Fertility is 3.1 children per woman, high for the region, and is expected to fall to 2.3 by 2050 and 1.8 by 2100. The median age is 20 now and rises to 28 in 2050, and the share of people aged 15 to 64 grows from 59% to 65%. That means a large cohort of young people who will look for work and housing in a territory of 6,020 square kilometres with no free movement, and schools and jobs will have to grow with them. The projection ignores the war: more than 74,000 Palestinians have been killed in Gaza since 2023. Of 15.2 million Palestinians in the world, 7.8 million live outside historic Palestine.",
+    "text": "The UN expects the population of 5.7 million to reach 8.5 million in 2050 and 11.5 million in 2100. Fertility is 3.1 children per woman, high for the region, and is expected to fall to 2.3 by 2050 and 1.8 by 2100. The median age is 20 now and rises to 28 in 2050, and the share of people aged 15 to 64 grows from 59% to 65%. That means a large cohort of young people who will look for work and housing in a territory of 6,020 square kilometres with no free movement, and schools and jobs will have to grow with them. The projection dates from 2024; more than 74,000 Palestinians have been killed in Gaza since 2023. Of 15.2 million Palestinians in the world, 7.8 million live outside historic Palestine.",
     "refs": [
-     11,
-     17,
-     40,
-     41
-    ]
-   },
-   {
-    "title": "AI and work",
-    "text": "Basic services are weak, and this limits AI. The territory produces only 4% of its own electricity (2023) and buys most of the rest from the Israel Electric Corporation. The World Bank describes the West Bank economy as held back by Israeli rules on access and movement and Gaza's as nearly closed. Unemployment at the end of 2022 was 13.1% in the West Bank and 45.3% in Gaza. About 100,000 Palestinians work for Israeli firms, where the World Bank says wages are more than twice the West Bank average, and it warns that tighter limits on the movement of workers would hurt the Palestinian economy.",
-    "refs": [
-     11,
      12,
+     18,
      42,
      43
     ]
    },
    {
-    "title": "Climate and energy",
-    "text": "Palestine contributes little to global emissions but is one of the countries most exposed to climate change, because it has few water and financial resources and no sovereignty. It has no oil or gas, and the only domestic source, the Gaza Marine gas field, is undeveloped. Electricity generation grew from 0.5% to 4% of consumption between 2000 and 2023, while consumption rose from 6 to 24 TWh. Solar is the main way out: Palestine is said to have the highest density of rooftop solar systems in the world, and over half of households use solar water heaters. The renewable plans depend on infrastructure and on an Oslo-era legal framework that limits investment.",
+    "title": "AI and work",
+    "text": "Basic services are weak, and this limits AI. The territory produces only 4% of its own electricity (2023) and buys most of the rest from the Israel Electric Corporation. The World Bank describes the West Bank economy as held back by Israeli rules on access and movement and Gaza's as nearly closed. Unemployment in the West Bank was 27.9% in the second quarter of 2026, up from 13.1% at the end of 2022, when Gaza already had 45.3%. Work in Israel, where the World Bank says wages are more than twice the West Bank average, has shrunk since Israel withdrew 140,000 permits after October 2023, so more people need jobs at home.",
     "refs": [
-     11,
-     44
+     12,
+     15,
+     44,
+     45
+    ]
+   },
+   {
+    "title": "Climate and energy",
+    "text": "Palestine contributes little to global emissions but is one of the countries most exposed to climate change, because it has few water and financial resources and no sovereignty. It produces no oil or gas, and the only domestic source, the Gaza Marine gas field, is undeveloped. Electricity generation grew from 0.5% to 4% of consumption between 2000 and 2023, while consumption rose from 6 to 24 TWh. Solar is the main way out: Palestine is said to have the highest density of rooftop solar systems in the world, and over half of households use solar water heaters. The renewable plans depend on infrastructure and on an Oslo-era legal framework that limits investment.",
+    "refs": [
+     12,
+     46
     ]
    },
    {
@@ -335,9 +345,9 @@
     "refs": [
      1,
      6,
-     19,
-     22,
-     30
+     20,
+     23,
+     31
     ]
    }
   ]
@@ -396,6 +406,12 @@
    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
    "date": "2026-12-18",
    "publisher": "UN OCHA"
+  },
+  {
+   "title": "New Israeli PM moves to empower Gaza Board of Peace, IDF reports 33 ceasefire violations Nov. 25 to Dec. 22",
+   "url": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php",
+   "date": "2026-12-22",
+   "publisher": "FDD's Long War Journal"
   },
   {
    "title": "Palestine",
@@ -554,6 +570,12 @@
    "title": "Salafi jihadist militant groups in the Gaza Strip",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1380350119",
    "date": "2026-10-15"
+  },
+  {
+   "title": "A Reader's Guide to the International Stabilization Force in Gaza",
+   "url": "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/",
+   "date": "2026-12-23",
+   "publisher": "The Defense Post"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

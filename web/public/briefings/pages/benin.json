@@ -26,16 +26,19 @@
     3,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
    "title": "Security",
-   "text": "A group of soldiers tried a coup on 7 December 2025 and said on state television that they had removed Talon. Loyal forces stopped it, and Nigeria sent fighter jets and troops at the request of Talon, after ECOWAS asked for its standby troops. In March 2026 the jihadist group JNIM killed 15 soldiers in an attack on a military camp in Kofouno. In late May, two days after Wadagni took office, several soldiers died in two attacks near the border with Burkina Faso, which JNIM also claimed. A crisis with neighbouring Niger is ongoing.",
+   "text": "A group of soldiers tried a coup on 7 December 2025 and said on state television that they had removed Talon. Loyal forces stopped it. At the request of Talon the West African bloc ECOWAS called for its standby troops, and Nigeria sent fighter jets and land forces. In March 2026 the jihadist group JNIM killed 15 soldiers in an attack on a military camp in Kofouno. In late May, two days after Wadagni took office, several soldiers died in two attacks near the border with Burkina Faso, which JNIM also claimed. The border with Niger has been closed since the coup there in 2023. In June 2026 the two countries set up a committee to prepare its reopening, but Niger wants a defence agreement first.",
    "refs": [
     1,
     2,
-    7
+    8,
+    9,
+    10
    ]
   },
   {
@@ -43,10 +46,10 @@
    "text": "Growth is high: the World Bank puts it at 8.1% in 2025 and expects 7% in 2026, and the IMF expects 7.8%. Inflation was 1.1% in 2025 and rose to 2.8% in November 2026, with transport rising most. Cotton is the main export, and the Port of Cotonou, services and telecommunications support growth. The government wants more foreign investment, tourism and food processing.",
    "refs": [
     1,
-    8,
-    9,
-    10,
-    11
+    11,
+    12,
+    13,
+    14
    ]
   }
  ],
@@ -56,15 +59,15 @@
    "text": "The government keeps full control of parliament until the next vote in January 2033, since no opposition party holds a seat and the opposition candidate won under 6% for the presidency.",
    "refs": [
     5,
-    20,
-    21
+    23,
+    24
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays strong: the World Bank forecasts 7% in 2026, 7.2% in 2027 and 7.3% in 2028.",
    "refs": [
-    9
+    12
    ]
   },
   {
@@ -88,15 +91,15 @@
    "date": "2033-01-11",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    20,
-    21
+    23,
+    24
    ]
   },
   {
    "date": "2033-05",
    "text": "Next presidential election",
    "refs": [
-    20
+    23
    ]
   }
  ],
@@ -130,10 +133,10 @@
     "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
    ],
    "refs": [
-    29,
-    30,
     31,
-    32
+    32,
+    33,
+    34
    ]
   },
   {
@@ -148,19 +151,19 @@
     "Develop regional economic hubs with at least one industrial unit in each region, plus a farmers’ support and pension scheme"
    ],
    "refs": [
-    30,
-    31,
     32,
-    33
+    33,
+    34,
+    35
    ]
   }
  ],
  "armed": {
   "text": "An Islamist insurgency has hit Benin since late 2021. It began with low-level attacks near the borders with Niger and Burkina Faso. It is led by JNIM, the al-Qaeda branch in the Sahel, and to a lesser extent by the Islamic State's Sahel Province and a group aligned with the Islamic State called Lakurawa. Benin was the first coastal country of West Africa where JNIM has a permanent presence. The Uppsala Conflict Data Program counted 126 deaths in 2025 and 28 in the first three quarters of 2026 (provisional).",
   "refs": [
-   12,
-   13,
-   14
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -177,11 +180,11 @@
     "now": "Killed dozens of Beninese soldiers in the first months of 2025, and in March 2026 killed 15 soldiers in an attack on a camp in Kofouno.",
     "refs": [
      2,
-     12,
-     13,
      15,
      16,
-     17
+     18,
+     19,
+     20
     ]
    },
    {
@@ -196,9 +199,9 @@
     ],
     "now": "Takes a smaller part in the fighting than JNIM. In the Sahel the two groups also fight each other, in a war that began in 2019.",
     "refs": [
-     13,
-     18,
-     19
+     16,
+     21,
+     22
     ]
    }
   ]
@@ -208,44 +211,44 @@
   "parts": [
    {
     "title": "Population",
-    "text": "A woman in Benin has 4.3 children on average, and the UN expects 3.1 in 2050. The UN expects the population to grow from about 15 million now to 24 million in 2050. The World Bank gives higher national figures: 14.5 million people in 2024 and 5.7 children per woman. The share of working age rises from 56% to 62%, so more than 6 million more people will look for work by 2050. Most work is informal: 90% of workers, and underemployment reaches 72% of the labour force, the World Bank says.",
+    "text": "A woman in Benin has 4.3 children on average, and the UN expects 3.1 in 2050. The UN expects the population to grow from about 15 million now to 24 million in 2050. The World Bank gives a much higher number of children, 5.7 per woman. The share of working age rises from 56% to 62%, so there will be over 6 million more people of that age in 2050. Most work is informal: 90% of workers, and underemployment reaches 72% of the labour force, the World Bank says.",
     "refs": [
-     22,
-     23
+     7,
+     25
     ]
    },
    {
     "title": "AI and work",
     "text": "About 10% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. In 2022, 20% of workers were in jobs that AI can change, and under 1% in jobs where most tasks can be automated. The state has had a National Artificial Intelligence and Big Data Strategy since January 2023, which runs to 2027 and puts education, health, agriculture and public services first. With 90% of workers in informal work, the first effects are more likely to come through public services and farming advice than through factories or call centres.",
     "refs": [
-     23,
-     24,
-     25,
-     26
+     7,
+     26,
+     27,
+     28
     ]
    },
    {
     "title": "Economy",
     "text": "Growth was 8% over the first three quarters of 2025, driven by trade and transport. The country sits where the Abidjan-Lagos and Cotonou-Niamey corridors meet, so the port and trade with Nigeria carry much of the economy. Port activity returned to its level before the closure of the border with Niger. The World Bank sees a moderate risk of debt distress: the deficit reached the regional target of 3% of GDP in 2025. Agriculture also grows, as export crops become more varied.",
     "refs": [
-     23
+     7
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Most people live near the coast in low-lying areas, so a rise of the sea could hurt the economy and the population. In the north more land is expected to turn to desert, and climate change is expected to spread the mosquito that carries malaria, a leading cause of child deaths. About 60% of the energy that Benin uses is biomass, and it imports power from Ghana and Côte d'Ivoire, because plants built in the 1950s and 1960s have decayed for lack of investment. Oil production stopped in 1998, since it did not pay.",
     "refs": [
-     27,
-     28
+     29,
+     30
     ]
    },
    {
     "title": "Power and security",
     "text": "JNIM has spread south from the Sahel and now controls parts of the national parks of the north, and its influence is expanding to Togo as well. How far it goes in Benin depends on whether the army can hold the north: dozens of soldiers died in the first months of 2025. The state runs a programme, Azôli, for young people aged 15 to 30 with little education, with priority for areas open to violent extremism; 49,900 have benefited so far.",
     "refs": [
-     13,
-     15,
-     23
+     7,
+     16,
+     18
     ]
    }
   ]
@@ -283,10 +286,28 @@
    "publisher": "La Nouvelle Tribune"
   },
   {
+   "title": "Benin: overview",
+   "url": "https://www.worldbank.org/en/country/benin/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "Nord du Bénin: plusieurs soldats tués dans deux attaques jihadistes",
    "url": "https://www.seneweb.com/fr/news/Afrique/nord-du-benin-plusieurs-soldats-tues-dans-deux-attaques-jihadistes_n_493709.html",
    "date": "2026-05-27",
    "publisher": "AFP (Seneweb)"
+  },
+  {
+   "title": "Benin and Niger formalise commitment to reopening shared border",
+   "url": "https://www.africanews.com/2026/06/18/benin-and-niger-formalise-commitment-to-reopening-shared-border/",
+   "date": "2026-06-18",
+   "publisher": "Africanews"
+  },
+  {
+   "title": "Niger : Frontière Bénin-Niger, les conditions de Tiani pour sa réouverture",
+   "url": "https://www.koaci.com/article/2026/07/31/niger/politique/niger-frontiere-benin-niger-les-conditions-de-tiani-pour-sa-reouverture_199091.html",
+   "date": "2026-07-31",
+   "publisher": "KOACI"
   },
   {
    "title": "Economy of Benin",
@@ -367,12 +388,6 @@
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Benin: overview",
-   "url": "https://www.worldbank.org/en/country/benin/overview",
-   "date": null,
-   "publisher": "World Bank"
   },
   {
    "title": "Microsoft AI Diffusion, by Our World in Data",

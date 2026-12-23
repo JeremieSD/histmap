@@ -2,7 +2,7 @@
  "id": "cameroon",
  "name": "Cameroon",
  "asOf": "2026-12-23",
- "summary": "Cameroon is ruled by Paul Biya, president since 1982, who won another term in October 2025 with 54% of the vote. A vice president post was created in April 2026 to settle succession, and a parliamentary election is set for 7 February 2027.",
+ "summary": "Cameroon is ruled by Paul Biya, president since 1982, who won another term in October 2025 with 54% of the vote. In April 2026 parliament brought back the post of vice president to settle the succession, but it is still vacant. A parliamentary election is set for 7 February 2027.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -187,15 +187,17 @@
    "name": "Cameroon Democratic Union",
    "short": "UDC",
    "role": "opposition",
-   "position": "Reformist",
+   "position": "Anti-corruption, for decentralisation",
    "seats": 4,
    "aims": [
-    "Fight corruption",
+    "Fight corruption: officials declare their assets, and a Court of Auditors checks the accounts",
+    "Two-round elections, and a presidential term of five years, renewable once",
     "Decentralisation of state power"
    ],
    "refs": [
     29,
-    45
+    45,
+    46
    ]
   },
   {
@@ -212,8 +214,8 @@
    "refs": [
     4,
     29,
-    46,
-    47
+    47,
+    48
    ]
   }
  ],
@@ -273,7 +275,7 @@
     "aims": [
      "An Islamic state in Nigeria and the re-establishment of the Islamic caliphate; some scholars say it seeks rule under its own understanding of Islamic law"
     ],
-    "now": "Based in Nigeria, active also in northern Cameroon. Fights the Islamic State's West Africa Province as well as the states of the region.",
+    "now": "Based in Nigeria, active also in northern Cameroon. Fights the Islamic State's West Africa Province as well as the states of the region. After a truce that Nigeria's government reportedly agreed with it in June 2026, its violence rose in the Far North of Cameroon.",
     "refs": [
      17,
      23,
@@ -302,11 +304,11 @@
   ]
  },
  "longTerm": {
-  "summary": "Cameroon will have about 20 million more people in 2050. Growth that already falls short of what jobs need, and war in two regions, make this harder; the state's 2025 AI strategy aims at a regional hub by 2040.",
+  "summary": "The UN expects about 20 million more people in Cameroon in 2050. Growth that already falls short of what jobs need, and war in two regions, make this harder; the state's 2025 AI strategy aims at a regional hub by 2040.",
   "parts": [
    {
     "title": "Population",
-    "text": "A woman in Cameroon has 4.1 children on average, and the UN expects 3.0 in 2050. The population grows from 31 million now to 51 million in 2050, and the share of working age rises from 56% to 62%, so each year more young people look for work than the economy now makes. The country is almost evenly urban and rural, with the largest cities in Douala, Yaounde and Garoua. It also hosts over 414,000 refugees, mostly from the Central African Republic and Nigeria, while more than a million Cameroonians have been displaced inside the country by the two insurgencies.",
+    "text": "A woman in Cameroon has 4.1 children on average, and the UN expects 3.0 in 2050. The population grows from 31 million now to 51 million in 2050, and the share of working age rises from 56% to 62%, so each year more young people look for work than the economy has jobs for. The country is almost evenly urban and rural, and the largest cities are Douala, Yaoundé and Garoua. It also hosts over 414,000 refugees, mostly from the Central African Republic and Nigeria, while more than a million Cameroonians have been displaced inside the country by the two insurgencies.",
     "refs": [
      1,
      16,
@@ -580,6 +582,12 @@
    "title": "Cameroon Democratic Union",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391522578",
    "date": "2026-12-14"
+  },
+  {
+   "title": "Campaign Pulse 2025: UDC candidate Patricia Tomaino launches campaign with call for inclusive, transparent governance",
+   "url": "https://www.hilltopvoices.com/2025/09/campaign-pulse-2025-udc-candidate.html",
+   "date": "2025-09-29",
+   "publisher": "Hilltopvoices"
   },
   {
    "title": "Cameroon National Salvation Front",

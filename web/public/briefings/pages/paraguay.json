@@ -45,6 +45,14 @@
    ]
   },
   {
+   "title": "Society",
+   "text": "Storms and floods of El Niño have killed 25 people since 8 December. By 21 December they had hit about 160,000 people, says the emergency office, and about 12,000 families in Asunción had left their homes. The whole country is in a state of emergency, and the Paraguay river is expected to rise further at the end of December.",
+   "refs": [
+    15,
+    16
+   ]
+  },
+  {
    "title": "Foreign relations",
    "text": "In May Peña made the first presidential visit to the Philippines, and the two states ended visa requirements. In October Paraguay and New Zealand abstained in a UN General Assembly vote on pandemic prevention.",
    "refs": [
@@ -58,7 +66,7 @@
    "text": "Paraguay votes for president and Congress in April 2028, the latest legal date. The Colorado Party has held the presidency since 1948, except from 2008 to 2013, and is the dominant party.",
    "refs": [
     5,
-    22
+    24
    ]
   },
   {
@@ -86,7 +94,7 @@
    "date": "2028-04",
    "text": "Latest date for the next presidential and congressional elections",
    "refs": [
-    22
+    24
    ]
   }
  ],
@@ -115,9 +123,9 @@
    "refs": [
     3,
     5,
-    32,
-    33,
-    34
+    34,
+    35,
+    36
    ]
   },
   {
@@ -133,9 +141,9 @@
    "refs": [
     3,
     9,
-    35,
-    36,
-    37
+    37,
+    38,
+    39
    ]
   },
   {
@@ -151,20 +159,20 @@
    ],
    "refs": [
     3,
-    38,
-    39,
     40,
-    41
+    41,
+    42,
+    43
    ]
   }
  ],
  "armed": {
   "text": "A small guerrilla conflict has gone on in the north-east since 2005, with 166 or more deaths so far; two deaths in 2025 and one in 2026 are counted. The Paraguayan People's Army (EPP) fights the army, the police and a joint task force. A splinter group, the Armed Peasant Association, was nearly destroyed in 2021 and was believed defunct by mid-2024. Another splinter group, the Army of Marshal López, took part from 2016 to 2026. The Brazilian gangs Primeiro Comando da Capital and Comando Vermelho also stand against the state in this conflict.",
   "refs": [
-   15,
-   16,
    17,
-   18
+   18,
+   19,
+   20
   ],
   "groups": [
    {
@@ -179,10 +187,10 @@
     ],
     "now": "Has fought since 2005 with kidnappings, bombings, arson and shootings; its campaign up to summer 2014 caused at least 145 deaths, mostly ranchers, guards and police. The government suspects ties to the FARC of Colombia, which deny them. Deaths fell to two in 2025 and one in 2026.",
     "refs": [
-     15,
-     16,
-     19,
-     20
+     17,
+     18,
+     21,
+     22
     ]
    },
    {
@@ -197,9 +205,9 @@
     ],
     "now": "Named with Comando Vermelho as an opponent of the state in the Paraguayan conflict. Its allies include the EPP and the Paraguayan Clan Insfran.",
     "refs": [
-     16,
-     17,
-     21
+     18,
+     19,
+     23
     ]
    }
   ]
@@ -211,8 +219,8 @@
     "title": "Population",
     "text": "Paraguay is still growing fast. A woman has 2.4 children, and the UN expects the rate to fall to 2.0 in 2050 and 1.8 in 2100. The population rises from 7.1 million to 8.6 million in 2050, peaks at about 9.3 million in 2078 and falls to 9.05 million in 2100. The median age is 27 and rises to 34 by 2050, so the country has some decades with a young workforce. Most people live in the east, within 160 km of the capital Asunción; the Chaco in the north-west, 60% of the land, has less than 4% of the people.",
     "refs": [
-     23,
-     24
+     25,
+     26
     ]
    },
    {
@@ -220,9 +228,9 @@
     "text": "In early 2026, 12% of people aged 15 to 64 used a generative AI tool, up from 10% a year before and under the world figure of 18.8%. About 62% of the workforce is in informal jobs, which affect women and young people most, so wider use of AI would reach only part of the workforce. Paraguay lives on soybeans, beef and hydropower. The World Bank expects the gain for countries like it to come in help for what workers do, such as advice for farmers, more than in replaced workers. Power is less of a limit than in many developing countries, because Paraguay has a hydropower surplus.",
     "refs": [
      12,
-     25,
-     26,
-     27
+     27,
+     28,
+     29
     ]
    },
    {
@@ -237,18 +245,18 @@
     "text": "Paraguay has some of the cleanest electricity in the world. Most of its power comes from hydropower, and 76% of all energy is renewable (40% hydropower and 36% biomass). In 2016 it made 63 billion kWh and used only 15 billion, selling the rest to Brazil, Argentina and Uruguay. The weak side is the land: more than half of the land in Paraguay is degraded by desertification, deforestation is made worse by the use of firewood, and winds bring sudden swings of temperature and storms. The World Bank calls the country highly vulnerable to extreme weather, which hits a farm-based economy first.",
     "refs": [
      12,
-     27,
-     28,
      29,
-     30
+     30,
+     31,
+     32
     ]
    },
    {
     "title": "Society",
     "text": "Paraguay is unusual in its language: Guaraní, an Indigenous language, is spoken by 90% of the people, and Spanish by about 75%. Both are official. Most people are mestizo, of mixed Spanish and Guaraní descent. The population is spread unevenly, so new demand for schools and services is likely to concentrate around Asunción and the east.",
     "refs": [
-     24,
-     31
+     26,
+     33
     ]
    }
   ]
@@ -330,6 +338,18 @@
    "url": "https://infonegocios.com.py/default/la-carne-y-las-verduras-llevaron-la-inflacion-de-noviembre-al-0-6-la-mas-alta-desde-abril",
    "date": "2026-12",
    "publisher": "InfoNegocios"
+  },
+  {
+   "title": "Aumentan a 160.000 los afectados por las crecidas a causa de El Niño en Paraguay",
+   "url": "https://www.swissinfo.ch/spa/aumentan-a-160%2e000-los-afectados-por-las-crecidas-a-causa-de-el-ni%c3%b1o-en-paraguay/92580768",
+   "date": "2026-12-21",
+   "publisher": "Swissinfo (EFE)"
+  },
+  {
+   "title": "Registran 25 muertos por inundaciones en Paraguay",
+   "url": "https://www.telesurtv.net/registran-25-muertos-por-inundaciones-en-paraguay/",
+   "date": "2026-12-21",
+   "publisher": "teleSUR"
   },
   {
    "title": "List of ongoing armed conflicts",

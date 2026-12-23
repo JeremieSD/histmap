@@ -99,7 +99,7 @@
    "date": "2031-01",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    43
+    45
    ]
   }
  ],
@@ -133,7 +133,7 @@
    ],
    "refs": [
     3,
-    50
+    52
    ]
   },
   {
@@ -150,7 +150,7 @@
    "refs": [
     1,
     3,
-    51
+    53
    ]
   },
   {
@@ -164,7 +164,7 @@
    ],
    "refs": [
     3,
-    52
+    54
    ]
   },
   {
@@ -179,7 +179,7 @@
    ],
    "refs": [
     3,
-    53
+    55
    ]
   },
   {
@@ -193,7 +193,7 @@
    ],
    "refs": [
     3,
-    54
+    56
    ]
   },
   {
@@ -209,7 +209,7 @@
    "refs": [
     3,
     5,
-    55
+    57
    ]
   }
  ],
@@ -357,16 +357,20 @@
    {
     "name": "Ta'ang National Liberation Army",
     "short": "TNLA",
-    "stance": "fights",
+    "stance": "truce",
     "kind": "Ta'ang (Palaung) ethnic army",
-    "area": "Headquarters in Namhsan; has fought over Kutkai Township",
+    "area": "Parts of northern Shan State; headquarters in Namhsan",
     "strength": "About 10,000 (2023)",
-    "aims": [],
-    "now": "A member of the Three Brotherhood Alliance. Since February 2026 it has fought the MNDAA over Kutkai Township and lost the town to it in March.",
+    "aims": [
+     "Official recognition of a Ta'ang State inside Myanmar for the territory that it holds"
+    ],
+    "now": "Signed a ceasefire with the army in October 2025, after talks in China, and agreed to leave Mogok and Momeik. It met the government's peace committee in July 2026. Since February 2026 it has fought the MNDAA over Kutkai Township and lost the town to it in March.",
     "refs": [
      19,
      27,
-     39
+     39,
+     40,
+     41
     ]
    },
    {
@@ -380,8 +384,8 @@
     "now": "Holds ground in eastern Shan State, where its political wing, the Peace and Solidarity Committee, is in effect the sole ruling party. Its leader Sai Leun made a ceasefire with the army in 1989.",
     "refs": [
      21,
-     40,
-     41
+     42,
+     43
     ]
    },
    {
@@ -395,8 +399,8 @@
     "now": "It leads the Federal Political Negotiation and Consultative Committee, to which the MNDAA's political party and the NDAA's political wing belong.",
     "refs": [
      37,
-     41,
-     42
+     43,
+     44
     ]
    }
   ]
@@ -410,7 +414,7 @@
     "refs": [
      1,
      16,
-     44
+     46
     ]
    },
    {
@@ -418,16 +422,18 @@
     "text": "AI will change little in Myanmar for now. About 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. In 2020 about 22% of workers were in jobs that AI can change. The more urgent limit is power: an estimated 65% of people had no access to the national grid in 2019, and in 2025 the World Bank named power shortages among the problems that hit factories. Without electricity and a working economy, the gains for schooling and health that AI might bring to poorer countries stay out of reach.",
     "refs": [
      16,
-     45,
-     46,
      47,
-     48
+     48,
+     49,
+     50
     ]
    },
    {
     "title": "Economy",
-    "text": "From 2011 to 2019 Myanmar grew by about 6% a year. Since the 2021 coup the economy has stayed weak. The March 2025 earthquake did damage worth about 14% of GDP, output fell by about 2% in 2025, and the World Bank forecasts growth of about 2% in 2026. Inflation was 34.1% in April 2025, and the poverty rate was estimated at 31% in 2024. The World Bank says that reversed reforms, lost schooling and health care, and the exit of skilled workers will weigh on incomes for years.",
+    "text": "From 2011 to 2019 Myanmar grew by about 6% a year. Since the 2021 coup the economy has stayed weak. The March 2025 earthquake did damage worth about 14% of GDP, output fell by about 2% in 2025, and the World Bank expects growth of only 1% in the fiscal year from April 2026. Inflation was 34.1% in April 2025 and averaged 21.6% in the first seven months of that fiscal year, and the poverty rate was estimated at 31% in 2024. The World Bank says that reversed reforms, lost schooling and health care, and the exit of skilled workers will weigh on incomes for years.",
     "refs": [
+     9,
+     10,
      16
     ]
    },
@@ -436,8 +442,8 @@
     "text": "More than 70% of people depend on natural resources for their living, and agriculture, fishing and forestry make up about 40% of GDP. In the dry zone of the centre, longer droughts already force villagers to travel far for water. Climate projections show warming of 0.9 to 2.7 °C by the late 21st century, with the strongest increase in central regions. The country is also hit by cyclones, floods and earthquakes. Most rural people burn wood, and hydropower and gas gave most of the electricity in 2020; the government aimed in 2019 for universal electricity by 2030.",
     "refs": [
      16,
-     47,
-     49
+     49,
+     51
     ]
    },
    {
@@ -660,6 +666,18 @@
    "title": "Ta'ang National Liberation Army",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389021722",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Ta'ang National Liberation Army sign ceasefire with military after China-mediated talks",
+   "url": "https://english.dvb.no/taang-national-liberation-army-sign-ceasefire-with-military-after-china-mediated-talks/",
+   "date": "2025-10-30",
+   "publisher": "Democratic Voice of Burma"
+  },
+  {
+   "title": "TNLA's Ta'ang State demand could reshape Myanmar's revolution",
+   "url": "https://mail.dmediag.com/news/ttasd.html",
+   "date": "2026-07",
+   "publisher": "Development Media Group"
   },
   {
    "title": "National Democratic Alliance Army",

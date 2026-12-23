@@ -30,13 +30,14 @@
   },
   {
    "title": "Economy",
-   "text": "The economy rests on diamonds. They bring about half of government revenue, mainly through Debswana, a joint venture with De Beers that the state owns 50%. Lab-grown diamonds have cut demand for mined stones since the early 2020s. The economy shrank by 2.8% in 2024 and 0.7% in 2025, and the World Bank expects a recovery to 2.7% in 2026. But in the third quarter output was 1.3% lower than a year before, mainly because maintenance at the Orapa mine cut diamond production. Boko said in November that the state will double its share of De Beers to 30% when the company is sold. Unemployment was 24.5% in 2025.",
+   "text": "The economy rests on diamonds. They bring about half of government revenue, mainly through Debswana, a joint venture with De Beers that the state owns 50%. Lab-grown diamonds have cut demand for mined stones since the early 2020s. The economy shrank by 2.8% in 2024 and 0.7% in 2025, and the World Bank expects a recovery to 2.7% in 2026. Output swings with the mines: in the second quarter it was 8.7% higher than a year before, but in the third 1.3% lower, mainly because maintenance at the Orapa mine cut diamond production. Boko said in November that the state will double its share of De Beers to 30% when the company is sold. Unemployment was 24.5% in 2025.",
    "refs": [
     1,
     6,
     7,
     8,
-    9
+    9,
+    10
    ]
   }
  ],
@@ -45,8 +46,8 @@
    "likelihood": "likely",
    "text": "The next general election takes place by 7 January 2030. By convention it is held in October, so October 2029 is the likely month, unless the president calls a snap vote.",
    "refs": [
-    12,
-    13
+    13,
+    14
    ]
   },
   {
@@ -62,7 +63,7 @@
    "refs": [
     1,
     2,
-    14
+    15
    ]
   }
  ],
@@ -72,15 +73,15 @@
    "text": "General election, by convention held in October",
    "refs": [
     3,
-    12
+    13
    ]
   },
   {
    "date": "2030-01-07",
    "text": "Latest legal date for the general election",
    "refs": [
-    12,
-    13
+    13,
+    14
    ]
   }
  ],
@@ -98,7 +99,7 @@
   "refs": [
    3,
    4,
-   14
+   15
   ]
  },
  "parties": [
@@ -115,7 +116,7 @@
    ],
    "refs": [
     3,
-    14
+    15
    ]
   },
   {
@@ -131,7 +132,7 @@
    ],
    "refs": [
     3,
-    22
+    23
    ]
   },
   {
@@ -148,8 +149,8 @@
    "refs": [
     3,
     4,
-    23,
-    24
+    24,
+    25
    ]
   },
   {
@@ -163,15 +164,15 @@
    ],
    "refs": [
     3,
-    25
+    26
    ]
   }
  ],
  "armed": {
   "text": "Botswana has no armed conflict on its territory. Some peoples ask for self-rule or a territory of their own: San people in the North-West District want autonomy, Bakgatla in Kgatleng want their reserve restored as an autonomous region or independence, Kalanga in the North-East want a reserve, and river peoples in Ngamiland propose a state called Zambesia. These are political demands, with no armed conflict behind them.",
   "refs": [
-   10,
-   11
+   11,
+   12
   ],
   "groups": []
  },
@@ -182,8 +183,8 @@
     "title": "Population",
     "text": "A woman in Botswana has 2.6 children on average, and the UN expects 2.1 in 2050. The population grows from 2.6 million now to 3.4 million in 2050, peaks at about 3.9 million in 2088 and then falls. The median age rises from 24 to 30 by 2050, and the share of people aged 65 or more doubles to 8%, so the cost of pensions and care will rise in the second half of the century. HIV remains a burden: it infects an estimated 20.7% of adults aged 15 to 49.",
     "refs": [
-     15,
-     16
+     16,
+     17
     ]
    },
    {
@@ -191,9 +192,9 @@
     "text": "About 15% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, not far under the world figure of 18.8%. In 2024, 17% of workers were in jobs that AI can change, and 1.4% in jobs where most tasks can be automated. In 2025 the government was drafting a national AI policy, after a readiness study with UNESCO. The Vice President, Ndaba Gaolathe, says the aim is an ecosystem for AI, fintech, agritech, cleantech and health tech. The state needs this: with unemployment near 25%, jobs outside diamonds are what the country lacks.",
     "refs": [
      7,
-     17,
      18,
-     19
+     19,
+     20
     ]
    },
    {
@@ -209,8 +210,8 @@
     "title": "Climate and energy",
     "text": "Droughts are expected to be more frequent and stronger, with shorter rainy seasons and fewer rainy days, although heavy and destructive rains can still come. This hurts farming and has already added to food insecurity. About 30% of the population is exposed to malaria each year, and in rainy years the risk moves west and south. Electricity comes mostly from coal, from the Morupule power stations, and all oil products are imported, mostly from South Africa. A study by the International Renewable Energy Agency in 2021 found that solar, wind and bioenergy could meet 15% of Botswana's energy needs in 2030.",
     "refs": [
-     20,
-     21
+     21,
+     22
     ]
    }
   ]
@@ -263,6 +264,12 @@
    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/09/diamond-rich-botswana-says-it-will-increase-its-stake-in-de-beers-to-30-under-proposed-sale",
    "date": "2026-11-09",
    "publisher": "AP (Spectrum News NY1)"
+  },
+  {
+   "title": "Who Runs Botswana's Economy, the Key Players in 2026",
+   "url": "https://www.riotimesonline.com/botswana-economy-key-players-2026/",
+   "date": "2026-12",
+   "publisher": "The Rio Times"
   },
   {
    "title": "List of ongoing armed conflicts",

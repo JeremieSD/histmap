@@ -19,13 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Two prime ministers fell in court rulings in 2024 and 2025 before Anutin took office with the support of the People's Party, which asked him to call an election. On 8 February 2026 his Bhumjaithai Party won 192 of 500 seats, and was seen as helped by nationalist feeling after the clash with Cambodia. The People's Party came second with 120. Bhumjaithai formed a coalition with Pheu Thai, and the House re-elected Anutin on 19 March by 293 votes. In a referendum on election day 58.64% of the ballots backed a new constitution. Two more referendums must follow, and by October parliament had held no first vote on it. Thaksin Shinawatra left prison on 11 May. On 15 December a court raised the lese majeste sentence of lawyer Arnon Nampa to 36 years.",
+   "text": "Two prime ministers fell in court rulings in 2024 and 2025 before Anutin took office with the support of the People's Party, which asked him to call an election. On 8 February 2026 his Bhumjaithai Party won 192 of 500 seats, seen as helped by nationalist feeling after the clash with Cambodia, and the People's Party 120. Bhumjaithai formed a coalition with Pheu Thai, and the House re-elected Anutin in March. He survived a no-confidence vote over corruption claims on 11 December by 346 to 148. In a referendum on election day 58.64% of the ballots backed a new constitution. Two more referendums must follow, and by October parliament had held no first vote on it. Thaksin Shinawatra left prison on 11 May. On 15 December a court raised the lese majeste sentence of lawyer Arnon Nampa to 36 years.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -34,11 +35,11 @@
    "refs": [
     1,
     2,
-    6,
     7,
     8,
     9,
-    10
+    10,
+    11
    ]
   },
   {
@@ -55,18 +56,18 @@
    "text": "The next general election is due by 25 March 2030. Until then the Bhumjaithai-Pheu Thai coalition holds 287 seats and the Kla Tham Party adds 57 supporting seats, out of 500.",
    "refs": [
     3,
-    18,
-    19
+    20,
+    21
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays modest. After 2.4% in 2025 the state planning council expects 2.5% in 2026 and 2% to 3% in 2027, and the central bank 2.4% and 2.1%. The World Bank is more careful, with 2.0% for 2026. High household debt and dear oil hold the economy back.",
    "refs": [
-    8,
-    10,
-    20,
-    21
+    9,
+    11,
+    22,
+    23
    ]
   },
   {
@@ -82,7 +83,7 @@
    "likelihood": "possible",
    "text": "The conciliation with Cambodia about the maritime border ends with a report in 2027. Three rounds under the UN law of the sea convention are done, and the fourth starts on 22 January 2027. The advice in the report does not bind the two states.",
    "refs": [
-    22
+    24
    ]
   }
  ],
@@ -92,8 +93,8 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    18,
-    19
+    20,
+    21
    ]
   }
  ],
@@ -107,10 +108,11 @@
   "seats": 500
  },
  "partiesNote": {
-  "text": "The government has 287 seats. The Kla Tham Party, with 57 seats, supports it without holding ministries. Small parties are not listed. The conduct of the February 2026 election was challenged in the Constitutional Court, including whether codes printed on the ballots broke the rules.",
+  "text": "The government has 287 seats. The Kla Tham Party, with 57 seats, supports it without holding ministries. Small parties are not listed. In September 2026 the Constitutional Court rejected a challenge to the February election: the codes printed on the ballots did not break the constitution.",
   "refs": [
    3,
-   4
+   4,
+   32
   ]
  },
  "parties": [
@@ -127,8 +129,8 @@
    ],
    "refs": [
     3,
-    30,
-    31
+    33,
+    34
    ]
   },
   {
@@ -144,7 +146,7 @@
    ],
    "refs": [
     3,
-    32
+    35
    ]
   },
   {
@@ -158,7 +160,7 @@
    ],
    "refs": [
     3,
-    33
+    36
    ]
   },
   {
@@ -173,7 +175,7 @@
    ],
    "refs": [
     3,
-    34
+    37
    ]
   },
   {
@@ -190,7 +192,7 @@
    "refs": [
     3,
     4,
-    35
+    38
    ]
   },
   {
@@ -207,9 +209,9 @@
    "refs": [
     3,
     4,
-    36,
-    37,
-    38
+    39,
+    40,
+    41
    ]
   },
   {
@@ -226,8 +228,8 @@
    ],
    "refs": [
     3,
-    39,
-    40
+    42,
+    43
    ]
   },
   {
@@ -244,19 +246,20 @@
    ],
    "refs": [
     3,
-    41,
-    42,
-    43
+    44,
+    45,
+    46
    ]
   }
  ],
  "armed": {
-  "text": "A separatist insurgency has run in the three southernmost provinces, Pattani, Yala and Narathiwat, since 2004, with roots in 1948. An emergency decree was imposed there in 2005. Violence fell between 2013 and 2020 during peace talks and rose again from 2021. Counts of ongoing conflicts show about 50 deaths a year in the south (2025, 2026). The Uppsala Conflict Data Program counts all armed conflict on Thai soil: 113 deaths in 2025 and 42 in the first three quarters of 2026. Many Karen civilians who fled the Karen conflict in Myanmar live in refugee camps in Thailand.",
+  "text": "A separatist insurgency has run in the three southernmost provinces, Pattani, Yala and Narathiwat, since 2004, with roots in 1948. Violence fell between 2013 and 2020 during peace talks and rose again from 2021. Counts of ongoing conflicts show about 50 deaths a year in the south (2025, 2026). The Uppsala Conflict Data Program counts all armed conflict on Thai soil: 113 deaths in 2025 and 42 in the first three quarters of 2026. On the border, Thailand and Cambodia fought in July and December 2025; a ceasefire has applied since 27 December 2025, and Thai forces hold three disputed temple areas. Many Karen civilians who fled the Karen conflict in Myanmar live in refugee camps in Thailand.",
   "refs": [
-   11,
    12,
    13,
-   14
+   14,
+   15,
+   16
   ],
   "groups": [
    {
@@ -271,8 +274,8 @@
     ],
     "now": "Its wing BRN-C has been the most active part since 2001, and leads the insurgency. As of 2017 it was described as the most powerful rebel organisation in Thailand.",
     "refs": [
-     12,
-     15
+     13,
+     17
     ]
    },
    {
@@ -285,8 +288,8 @@
     "aims": [],
     "now": "Described as one of the most brutal and active groups of the insurgency in recent years.",
     "refs": [
-     15,
-     16
+     17,
+     18
     ]
    },
    {
@@ -301,7 +304,7 @@
     ],
     "now": "Calls the Thai presence in Pattani an illegal occupation. It was founded in 1968 and is one of the groups that fight for independence in the south.",
     "refs": [
-     17
+     19
     ]
    }
   ]
@@ -313,35 +316,35 @@
     "title": "Population",
     "text": "Births fell below 500,000 in 2024 for the first time since 1949, and deaths now exceed births. The national registry counts about 1.0 child per woman and the UN 1.2; the UN calls the registry's counts incomplete, and the two population numbers differ too (66 million in the registry for 2024, 72 million for the UN in 2026). Both rates are far below the 2.1 that keeps a population stable. The UN expects the population to fall to 66 million in 2050 and 46 million in 2100, with the median age rising from 41 to 49 by 2050 and the working-age share falling from 69% to 59%. Migrants, mostly from Myanmar, Cambodia and Laos, are the largest foreign group; whether they fill the gap in the workforce depends on how many the state lets in.",
     "refs": [
-     23,
-     24
+     25,
+     26
     ]
    },
    {
     "title": "AI and work",
     "text": "Thailand uses AI less than the world average: 12% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The ILO counts 22% of workers in jobs that generative AI can change. A joint study by Thai universities and the World Bank suggests that 12 million Thais could lose their jobs to automation in 20 years, one third of the jobs, and one estimate puts as many as 73% of car-industry workers at high risk. The state's AI plan for 2022 to 2027 includes a governance centre, the LANTA supercomputer and a national Thai-language model. Agriculture still employs about 30% of workers.",
     "refs": [
-     6,
-     20,
-     25,
-     26,
-     27
+     7,
+     22,
+     27,
+     28,
+     29
     ]
    },
    {
     "title": "Economy",
     "text": "Thailand's income per head rose from about US$1,765 in 1991 to US$8,056 in 2025, but growth has averaged only 2.4% a year since 2021. The state aims to be a high-income country by 2037, which the World Bank says would need growth of 5.4% a year per person. High household debt, rising public debt and an ageing workforce hold this back. The World Bank names five industries for the future: advanced manufacturing, wellness tourism, digital services, agrifood and creative industries.",
     "refs": [
-     20
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Thailand is highly exposed to heat and rising seas. Bangkok sinks about three centimetres a year, because of soft clay, pumped groundwater and heavy buildings. Thai government bodies expect the sea to rise one metre within 40 to 100 years, which would directly affect 17% of the people. Floods in 2011 caused damage worth 12.6% of GDP. Renewables gave 19.5% of power in 2024, and the state aims for 51% by 2037 and for all new cars sold to be electric by 2035. Its Paris pledge is to cut emissions by 20 to 25% by 2030.",
     "refs": [
-     20,
-     28,
-     29
+     22,
+     30,
+     31
     ]
    }
   ]
@@ -372,6 +375,12 @@
    "url": "https://riseasia.co/thailand-election-2026-results-charter-economy/",
    "date": "2026-11-05",
    "publisher": "RiseAsia"
+  },
+  {
+   "title": "Anutin survives censure vote with 346 votes in favour and 148 against",
+   "url": "https://www.nationthailand.com/news/politics/40074513",
+   "date": "2026-12-11",
+   "publisher": "The Nation Thailand"
   },
   {
    "title": "Economy of Thailand",
@@ -420,6 +429,12 @@
    "title": "Uppsala Conflict Data Program, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
+  },
+  {
+   "title": "2025 Cambodian–Thai border crisis",
+   "url": "https://en.wikipedia.org/wiki/2025_Cambodian–Thai_border_crisis",
+   "date": null,
+   "publisher": "Wikipedia (English)"
   },
   {
    "title": "Barisan Revolusi Nasional",
@@ -497,6 +512,12 @@
    "title": "Renewable energy in Thailand",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1355924172",
    "date": "2026-05-24"
+  },
+  {
+   "title": "Constitutional Court rules that the barcodes on the election ballots do not break the constitution",
+   "url": "https://thaipublica.org/2026/09/constitutional-court-rules-election-ballot-barcode-constitutional/",
+   "date": "2026-09-28",
+   "publisher": "ThaiPublica"
   },
   {
    "title": "Bhumjaithai Party",

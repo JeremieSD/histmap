@@ -19,57 +19,62 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Mahamat Déby took power in 2021 after the death of his father, Idriss Déby, who ruled for decades. He led a transition and then won the disputed presidential election of 6 May 2024 with 61% of the vote. The Patriotic Salvation Movement (MPS) won 124 of 188 seats in the election of 29 December 2024. Observers describe the system as a hereditary dictatorship. In October 2025 parliament approved a change that lengthens the president's term from five to seven years, with no limit on terms. On 14 August 2026 the president pardoned nine jailed opponents: Succès Masra, his main rival in 2024, who had a sentence of 20 years, and eight leaders of the coalition GCAP, which the Supreme Court had dissolved in April. Their convictions stand. On 28 July Chad announced plans to leave the International Criminal Court.",
+   "text": "Mahamat Déby took power in 2021 after the death of his father, Idriss Déby, who ruled for decades. He led a transition and then won the disputed presidential election of 6 May 2024 with 61% of the vote. The Patriotic Salvation Movement (MPS) won 124 of 188 seats in the election of 29 December 2024. Observers describe the system as a hereditary dictatorship. In October 2025 parliament lengthened the president's term from five to seven years, from the next election on and with no limit on terms, and the deputies' term from five to six. On 14 August 2026 the president pardoned nine jailed opponents: Succès Masra, his main rival in 2024, who had a sentence of 20 years, and eight leaders of the coalition GCAP, which the Supreme Court had dissolved in April. Their convictions stand.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Security",
-   "text": "Chad faces attacks on several borders. Forces linked to the Sudanese war attacked its soldiers in January and February, so Chad closed the border with Sudan; in March a drone from Sudan still killed 17 people in Tiné. The Sudanese army is accused of an air strike near the border in August that killed 12 people. In May Boko Haram killed 23 soldiers at a garrison on Barka Tolorom island, and in April 42 people died in clashes over a well in Wadi Fira. Chad takes in refugees from Sudan.",
+   "text": "Chad faces attacks on several borders. Forces linked to the Sudanese war attacked its soldiers in January and February, so Chad closed the border with Sudan; in March a drone from Sudan still killed 17 people in Tiné. The Sudanese army is accused of an air strike near the border in August that killed 12 people, and on 20 October a drone killed three Sudanese refugees and two aid workers in Bamina. In May Boko Haram killed 23 soldiers at a garrison on Barka Tolorom island, and in April 42 people died in clashes over a well in Wadi Fira. Chad takes in refugees from Sudan.",
    "refs": [
     2,
-    6
+    8
    ]
   },
   {
    "title": "Economy",
    "text": "Most people depend on farming and herding. Oil gives about 15% of GDP and most exports, and the state took over the oil fields from ExxonMobil in 2023. The World Bank puts growth at 5.9% in 2025 and expects 5.2% in 2026. Its country overview is more cautious, at about 3.9% a year in 2026 and 2027; the government hopes for 7.3% in 2027. The 2027 budget counts on 52% more oil money, from high prices, although output falls. In August the bank Afreximbank gave a €110 million loan for roads that link Chad to Egypt and Libya.",
    "refs": [
-    7,
-    8,
     9,
     10,
-    11
+    11,
+    12,
+    13
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "In January Déby received the 2026 African Peace Prize for managing the transition and taking in refugees from Sudan. In April he announced that 1,500 Chadian soldiers would join the Gang Suppression Force in Haiti.",
+   "text": "In January Déby received the 2026 African Peace Prize for managing the transition and taking in refugees from Sudan. In April he announced that 1,500 Chadian soldiers would join the Gang Suppression Force in Haiti. In July Chad gave the UN notice that it leaves the International Criminal Court; the withdrawal takes effect on 27 July 2027.",
    "refs": [
-    2
+    2,
+    14
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The next presidential election was due in May 2029, but the seven-year term approved in October 2025 may move it. The MPS-led government keeps its large majority in parliament until the next vote in 2029 or early 2030.",
+   "text": "The MPS keeps its large majority in parliament. The next presidential election is due in May 2029, and the new seven-year term applies only from then on. The vote for the National Assembly, due by early 2030, may come a year later, because the deputies' term grew from five to six years.",
    "refs": [
-    29,
-    30
+    6,
+    7,
+    32,
+    33
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays near 4% to 5%: the World Bank's forecast of June expects 5.2% in 2026 and 5.3% a year in 2027 and 2028, while its country overview expects about 3.9% in 2026 and 2027.",
    "refs": [
-    8,
-    9
+    10,
+    11
    ]
   },
   {
@@ -80,27 +85,37 @@
    ]
   },
   {
-   "likelihood": "open",
-   "text": "Whether Chad leaves the International Criminal Court is not settled. It announced the plan on 28 July, and it is not clear when a withdrawal would take effect.",
+   "likelihood": "likely",
+   "text": "Chad's withdrawal from the International Criminal Court takes effect on 27 July 2027, a year after its notice to the UN. The court can still judge crimes committed in Chad before that day.",
    "refs": [
-    2
+    14,
+    34
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2029-05",
-   "text": "Presidential election; the new seven-year term may move it",
+   "date": "2027-07-27",
+   "text": "Chad's withdrawal from the International Criminal Court takes effect",
    "refs": [
-    29
+    14
    ]
   },
   {
-   "date": "2029",
-   "text": "Parliamentary election, expected in 2029; the latest legal date is February 2030",
+   "date": "2029-05",
+   "text": "Presidential election; the new seven-year term applies from then on",
    "refs": [
-    29,
-    30
+    6,
+    32
+   ]
+  },
+  {
+   "date": "2030-02",
+   "text": "Latest date for the parliamentary election under the old five-year term; the new six-year term may move it to 2031",
+   "refs": [
+    7,
+    32,
+    33
    ]
   }
  ],
@@ -114,13 +129,13 @@
   "seats": 188
  },
  "partiesNote": {
-  "text": "Parliament has two houses; the Senate has 69 members, of whom 23 are appointed by the president. The seats below are in the National Assembly, where 30 more seats belong to other small groups. The National Rally of Chadian Democrats is called a semi-opposition party, because it allied with the MPS under Idriss Déby and took part in governments. The Rally for Democracy and Progress is part of the presidential majority, and the National Union for Democracy and Renewal also wants a formal agreement with the MPS.",
+  "text": "Parliament has two houses; the Senate has 69 members, of whom 23 are appointed by the president. The seats below are in the National Assembly, where 38 more seats belong to small parties. The National Rally of Chadian Democrats is called a semi-opposition party, because it allied with the MPS under Idriss Déby and took part in governments. The Rally for Democracy and Progress is part of the presidential majority, and the National Union for Democracy and Renewal also wants a formal agreement with the MPS.",
   "refs": [
    1,
-   30,
-   36,
-   37,
-   38
+   33,
+   40,
+   41,
+   42
   ]
  },
  "parties": [
@@ -136,9 +151,9 @@
    ],
    "refs": [
     4,
-    30,
-    39,
-    40
+    33,
+    43,
+    44
    ]
   },
   {
@@ -153,10 +168,10 @@
     "A more inclusive government that acts for social justice"
    ],
    "refs": [
-    30,
-    37,
+    33,
     41,
-    42
+    45,
+    46
    ]
   },
   {
@@ -170,11 +185,11 @@
     "Answer the secessionist movements with a new form of state, not with weapons"
    ],
    "refs": [
-    30,
-    36,
-    43,
-    44,
-    45
+    33,
+    40,
+    47,
+    48,
+    49
    ]
   },
   {
@@ -190,9 +205,9 @@
     "More cooperation with other countries, France among them"
    ],
    "refs": [
-    30,
-    38,
-    46
+    33,
+    42,
+    50
    ]
   }
  ],
@@ -200,14 +215,14 @@
   "text": "In the north, Chadian rebel groups have tried since 2016 to overthrow the government. Once based in southern Libya, they have split; some moved to Niger. One of them, FACT, is held responsible for the death of President Idriss Deby in April 2021. Boko Haram and the Islamic State's West Africa Province are active in the Chad Basin; in May 2026 Boko Haram killed 23 soldiers on Barka Tolorom island. The war in Sudan spills over the border: the Rapid Support Forces attacked a garrison in January 2026. In Moyen-Chari, the army clashed with a rebel group in January. The Uppsala Conflict Data Program counted 143 deaths in 2025 and 151 in the first three quarters of 2026 (provisional).",
   "refs": [
    2,
-   12,
-   13,
-   14,
    15,
    16,
    17,
    18,
-   19
+   19,
+   20,
+   21,
+   22
   ],
   "groups": [
    {
@@ -222,9 +237,9 @@
     ],
     "now": "Founded in 2016, led by Mahamat Mahdi Ali. Held responsible for the death of Idriss Deby, killed at the front in April 2021; his son Mahamat Deby took over.",
     "refs": [
-     13,
      16,
-     19
+     19,
+     22
     ]
    },
    {
@@ -239,11 +254,11 @@
     ],
     "now": "Founded in 2016. It took the Kouri Bougoudi area in northern Chad in 2018. It fought in the second Libyan civil war and attacked army bases in Tibesti in August 2023. The group has split since then.",
     "refs": [
-     13,
-     19,
-     20,
-     21,
-     22
+     16,
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -259,8 +274,8 @@
     "now": "Its forces crossed the border and killed seven Chadian soldiers at Birak garrison on 15 January 2026. Chad says that a Sudanese army air strike hit an RSF fuel market near the border on 27 August.",
     "refs": [
      2,
-     18,
-     23
+     21,
+     26
     ]
    },
    {
@@ -274,7 +289,7 @@
     "now": "Fought the army at Korbol on 13 January 2026; three soldiers and three rebels died.",
     "refs": [
      2,
-     13
+     16
     ]
    },
    {
@@ -287,14 +302,14 @@
     "aims": [
      "An Islamic state in Nigeria and the re-establishment of the Islamic caliphate; some scholars say it seeks rule under its own understanding of Islamic law"
     ],
-    "now": "Killed 23 Chadian soldiers at a garrison on Barka Tolorom island on 4 May 2026. It also fights the Islamic State's West Africa Province.",
+    "now": "Killed 23 Chadian soldiers at a garrison on Barka Tolorom island on 4 May 2026. It also fights the Islamic State's West Africa Province. After a truce that Nigeria's government reportedly agreed with it in June 2026, its violence rose in Chad's Lac province.",
     "refs": [
      2,
-     14,
-     24,
-     25,
-     26,
-     27
+     17,
+     27,
+     28,
+     29,
+     30
     ]
    },
    {
@@ -309,23 +324,23 @@
     ],
     "now": "A split-off from Boko Haram that fights an extensive insurgency against Nigeria, Cameroon, Chad and Niger, and has a violent rivalry with Boko Haram.",
     "refs": [
-     14,
      17,
-     28
+     20,
+     31
     ]
    }
   ]
  },
  "longTerm": {
-  "summary": "Chad will have about 17 million more people by 2050 in a country where almost no one has electricity and Lake Chad is drying up. Oil pays for much of the state, so how long it lasts decides what schools and jobs the young get.",
+  "summary": "The UN expects Chad to have about 17 million more people by 2050, in a country where almost no one has electricity and Lake Chad is drying up. Oil pays for much of the state, so how long it lasts decides what schools and jobs the young get.",
   "parts": [
    {
     "title": "Population",
     "text": "A woman in Chad has 5.8 children on average, and the UN expects 3.8 in 2050. The population grows from 21.6 million now to 38.9 million in 2050, so schools and jobs must keep up with a very young country: about 47% of people are under 15. Chad's own statistics office counts about 20 million people in 2026, a little under the UN figure. Chad also hosts about 1.5 million refugees, mostly Sudanese, the most refugees per person of any African country, and the number of Sudanese refugees has doubled since 2023. About half of all Chadians live in the southern fifth of the territory.",
     "refs": [
      1,
-     9,
-     31
+     11,
+     35
     ]
    },
    {
@@ -333,18 +348,18 @@
     "text": "About 9% of people aged 15 to 64 used a generative AI tool in early 2026, Microsoft estimates, against 18.8% worldwide. The limit is power: the grid reaches only about 1.5% of the population, and most Chadians burn wood and manure. Agriculture is about 40% of GDP and supports much of the population, so AI will reach few workers directly. For poor countries the World Bank sees gains in farm advice, medical diagnosis and teaching; in Chad they must reach a country where roads are often unusable for several months a year.",
     "refs": [
      1,
-     9,
-     32,
-     33
+     11,
+     36,
+     37
     ]
    },
    {
     "title": "Economy",
-    "text": "Oil makes up around 15% of GDP, 41% of government revenue and 76% of exports. The World Bank expects growth of 5.2% in 2026, but its country overview puts the gain at only 1.2% per person a year over 2026 and 2027, so progress is slow. Extreme poverty was 36.5% in 2024 and the bank projects 47.6% in 2027. Military spending rose 11.6% in 2025 and reached 23% of domestic revenue, taking money from other uses. Chad has no railway, so exports depend on the Cameroonian rail line to the port of Douala.",
+    "text": "Oil makes up around 15% of GDP, 41% of government revenue and 76% of exports. The World Bank expects growth of 5.2% in 2026, but its country overview puts the gain at only 1.2% per person a year over 2026 and 2027, so progress is slow. The bank put extreme poverty at 45.4% of the people in 2025 and projects 47.6% in 2027. Military spending rose 11.6% in 2025 and reached 23% of domestic revenue, taking money from other uses. Chad has no railway, so exports depend on the Cameroonian rail line to the port of Douala.",
     "refs": [
      1,
-     8,
-     9
+     10,
+     11
     ]
    },
    {
@@ -352,9 +367,9 @@
     "text": "Lake Chad has dried up because of water taken for irrigation and falling rainfall, and the World Bank names the spread of desert and the drying of the lake as main climate risks. Droughts and floods hit the farms that give about 40% of GDP. Installed power capacity is only about 125 MW, and the state power company covers 15% of the capital's people. Chad has the tenth-largest oil reserves in Africa and wind and solar potential, and the government says it is working to expand electricity supply and attract investment.",
     "refs": [
      1,
-     9,
-     34,
-     35
+     11,
+     38,
+     39
     ]
    }
   ]
@@ -385,6 +400,18 @@
    "url": "https://www.hrw.org/news/2026/08/21/chad-political-opponents-freed",
    "date": "2026-08-21",
    "publisher": "Human Rights Watch"
+  },
+  {
+   "title": "Tchad: adoption par le Parlement d'un mandat présidentiel de sept ans renouvelable sans limite",
+   "url": "https://afrique.le360.ma/politique/tchad-adoption-par-le-parlement-dun-mandat-presidentiel-de-sept-ans-renouvelable-sans-limite_2D4WDBEOO5EHPGADK23WR2IUMM/",
+   "date": "2025-10",
+   "publisher": "Le 360 Afrique"
+  },
+  {
+   "title": "A New Constitution for Chad: Sowing the Seeds of a Personalised and Dynastic Political Regime",
+   "url": "https://constitutionnet.org/news/voices/new-constitution-chad-sowing-seeds-personalised-and-dynastic-political-regime",
+   "date": "2025",
+   "publisher": "ConstitutionNet"
   },
   {
    "title": "Attaque de Tiné : 17 morts, le Tchad prêt à exercer un droit de poursuite",
@@ -419,6 +446,12 @@
    "url": "https://www.alwihdainfo.com/projet-de-loi-de-finances-2027-le-tchad-mise-sur-un-budget-record-de-plus-de-3-000-milliards-de-fcfa/",
    "date": "2026-11-24",
    "publisher": "Alwihda Info"
+  },
+  {
+   "title": "Rome Statute of the International Criminal Court. Chad: Withdrawal (C.N.291.2026.TREATIES-XVIII.10)",
+   "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.291.2026-Eng.pdf",
+   "date": "2026-07-31",
+   "publisher": "United Nations"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -520,6 +553,12 @@
    "title": "National Assembly of Chad",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747263",
    "date": "2026-11-29"
+  },
+  {
+   "title": "Retrait du Tchad de la Cour pénale internationale : une décision qui n'honore ni l'état de droit, ni la dignité des victimes",
+   "url": "https://www.fidh.org/fr/regions/afrique/tchad/retrait-du-tchad-de-la-cour-penale-internationale-une-decision-qui-n",
+   "date": "2026",
+   "publisher": "International Federation for Human Rights (FIDH)"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

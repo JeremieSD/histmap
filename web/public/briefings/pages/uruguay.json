@@ -31,7 +31,7 @@
   },
   {
    "title": "Economy",
-   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.6% for 2026; the economy minister expects 1.3% to 1.4%. After a fall in the second quarter, the economy was 1.5% larger in the third quarter than a year before, says the central bank. Inflation rose from 3.6% in 2025, below the central bank's target, to 5.04% in November 2026. Unemployment was 7.5% in 2025. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
+   "text": "Growth is slow: the World Bank estimates 1.8% for 2025 and forecasts 1.2% for 2026; the economy minister expects 1.3% to 1.4%. After a fall in the second quarter, the economy was 1.5% larger in the third quarter than a year before, says the central bank. Inflation rose from 3.6% in 2025, below the central bank's target, to 5.04% in November 2026. Unemployment was 7.5% in 2025. Uruguay is an exporter of farm products, with banking and tourism as other main sectors. In July 2026 the United States put a 12.5% tariff on Uruguay.",
    "refs": [
     7,
     8,
@@ -39,7 +39,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
    ]
   },
   {
@@ -56,16 +57,16 @@
    "text": "Uruguay votes for president and Parliament on 28 October 2029. Orsi cannot run again, because the constitution bars immediate re-election, so the Broad Front must choose a new candidate.",
    "refs": [
     1,
-    15,
-    16
+    16,
+    17
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays low: the World Bank forecasts 1.6% in 2026, 1.9% in 2027 and 2.1% in 2028. The economy minister expects 1.3% to 1.4% in 2026.",
+   "text": "Growth stays low: the World Bank forecasts 1.2% in 2026, 1.8% in 2027 and 2.0% in 2028. The economy minister expects 1.3% to 1.4% in 2026.",
    "refs": [
-    9,
-    12
+    12,
+    14
    ]
   },
   {
@@ -83,7 +84,7 @@
    "date": "2029-10-28",
    "text": "Presidential and parliamentary election",
    "refs": [
-    15
+    16
    ]
   }
  ],
@@ -100,7 +101,7 @@
   "text": "The National Party, the Colorado Party, Open Cabildo and the Independent Party form the Republican Coalition, which has 49 seats in the Chamber and is led by former president Luis Lacalle Pou. The two seats of Sovereign Identity belong to neither bloc.",
   "refs": [
    2,
-   25
+   26
   ]
  },
  "parties": [
@@ -118,7 +119,7 @@
    "refs": [
     2,
     4,
-    26
+    27
    ]
   },
   {
@@ -133,9 +134,9 @@
    ],
    "refs": [
     2,
-    27,
     28,
-    29
+    29,
+    30
    ]
   },
   {
@@ -150,9 +151,9 @@
    ],
    "refs": [
     2,
-    29,
     30,
-    31
+    31,
+    32
    ]
   },
   {
@@ -167,7 +168,7 @@
    ],
    "refs": [
     2,
-    32
+    33
    ]
   },
   {
@@ -184,17 +185,17 @@
    ],
    "refs": [
     2,
-    33,
     34,
     35,
-    36
+    36,
+    37
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Uruguay.",
   "refs": [
-   14
+   15
   ],
   "groups": []
  },
@@ -205,8 +206,8 @@
     "title": "Population",
     "text": "A woman in Uruguay has 1.4 children, far under the 2.1 that keeps a population stable, and the UN expects the rate to stay there until 2050 and to reach only 1.5 in 2100. The population of 3.38 million has stopped growing. The UN expects 3.25 million in 2050 and 2.25 million in 2100. The median age rises from 37 to 45 by 2050, and the share of people over 65 from 16% to 23%, while the share of people of working age falls from 66% to 63%. This means fewer young people to fill schools and jobs and more retired people to support. Emigration adds to this: an estimated 500,000 Uruguayans left over four decades, mostly for Argentina, Brazil and Europe.",
     "refs": [
-     17,
-     18
+     18,
+     19
     ]
    },
    {
@@ -214,19 +215,20 @@
     "text": "Uruguay is above the world average in AI use: 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide by mid-2026. In 2025, 29% of workers were in occupations that AI can change, and 8.3% in occupations where most tasks could be automated. The state has a National AI Strategy for 2024 to 2030, run by the digital government agency AGESIC, and a 2023 law that gave AGESIC the task of building it. In June 2024 AGESIC gave Parliament recommendations for a regulatory framework. In 2026 an agreement was made for a 500 MW data centre complex with 350 MW of solar power, which fits a country whose electricity is almost all renewable.",
     "refs": [
      8,
-     17,
-     19,
+     18,
      20,
      21,
-     22
+     22,
+     23
     ]
    },
    {
     "title": "Economy",
-    "text": "Uruguay is a high-income country with strong institutions and the largest middle class in the region, but growth has been slow since 2015. The World Bank expects 1.6% in 2026 and about 2% in the medium term. It names weak school results for the income level and limited links to the world economy as structural problems. Poverty is twice as high among children and Afro-descendant people. The World Bank says that the slowdown is a challenge for public finances; an older population may add to that, through the cost of pensions and health care.",
+    "text": "Uruguay is a high-income country with strong institutions and the largest middle class in the region, but growth has been slow since 2015. The World Bank expects 1.2% in 2026 and about 2% in the medium term. It names weak school results for the income level and limited links to the world economy as structural problems. Poverty is twice as high among children and Afro-descendant people. The World Bank says that the slowdown is a challenge for public finances; an older population may add to that, through the cost of pensions and health care.",
     "refs": [
      10,
-     17
+     14,
+     18
     ]
    },
    {
@@ -235,8 +237,8 @@
     "refs": [
      1,
      10,
-     23,
-     24
+     24,
+     25
     ]
    }
   ]
@@ -312,6 +314,12 @@
    "url": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones/indice-precios-del-consumo-ipc-noviembre-2026",
    "date": "2026-12",
    "publisher": "Instituto Nacional de Estadística (INE)"
+  },
+  {
+   "title": "Macro Poverty Outlook: Uruguay, October 2026",
+   "url": "https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-ury.pdf",
+   "date": "2026-10",
+   "publisher": "World Bank"
   },
   {
    "title": "List of ongoing armed conflicts",

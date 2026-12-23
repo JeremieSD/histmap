@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Kais Saied suspended parliament and fired the prime minister on 25 July 2021, and a new constitution of 2022 gave him wide powers. Since then his main opponents have been arrested, and he has dismissed judges. He won a second term in October 2024 with 91% of the vote, in an election that observers and rights groups called unfair; most parties boycotted it and the main opponents were barred or jailed. In 2026 courts jailed Ennahda leader Rached Ghannouchi for life and sentenced journalists and activists. Saied had a heart attack in July. Thousands protested against him in October and again on 17 December, when nine organisations, among them the trade union UGTT, called a march in Tunis.",
+   "text": "President Kais Saied suspended parliament and fired the prime minister on 25 July 2021, and a new constitution of 2022 gave him wide powers. Since then his main opponents have been arrested, and he has dismissed judges. He won a second term in October 2024 with 91% of the vote, in an election that observers and rights groups called unfair; most parties boycotted it and the main opponents were barred or jailed. In 2026 a court jailed Ennahda leader Rached Ghannouchi for life, which an appeal court upheld in December, and other courts sentenced journalists and activists. Saied had a heart attack in July. Thousands protested against him in October and again on 17 December, when nine organisations, among them the trade union UGTT, called a march in Tunis.",
    "refs": [
     1,
     2,
@@ -84,10 +84,11 @@
   },
   {
    "date": "2027-12",
-   "text": "Latest date for the parliamentary election",
+   "text": "Parliamentary election, which the election authority plans for November or December 2027",
    "refs": [
     13,
-    14
+    14,
+    17
    ]
   },
   {
@@ -112,9 +113,9 @@
   "refs": [
    5,
    16,
-   24,
    25,
-   26
+   26,
+   27
   ]
  },
  "parties": [
@@ -131,7 +132,7 @@
    ],
    "refs": [
     13,
-    25
+    26
    ]
   },
   {
@@ -146,7 +147,7 @@
    ],
    "refs": [
     1,
-    26
+    27
    ]
   }
  ],
@@ -166,8 +167,8 @@
     "title": "Population",
     "text": "Tunisia has about 12.4 million people by the UN count (the national estimate for 2025 is 11.96 million), and the UN expects a peak of 13.2 million in 2051, then a fall to 10.7 million by 2100. Fertility is 1.8 children per woman and stays near 1.7, after a family planning programme cut growth to just over 1% a year. The median age rises from 33 to 40 by 2050, and people aged 65 or more double from 10% to 20%, while the share of working-age people falls from 67% to 63%: fewer workers will support more pensioners. About 2.5 million Tunisians live abroad, almost half of them in France.",
     "refs": [
-     17,
-     18
+     18,
+     19
     ]
    },
    {
@@ -175,9 +176,9 @@
     "text": "About 14% of people aged 15 to 64 used a generative AI tool in early 2026, up from 12% a year before and below the world level of 18.8%. The ILO counts 22% of workers in jobs that AI can change, but only 0.9% in jobs where most tasks can be automated (2019). Tunisia has an AI roadmap and has gathered AI uses in the public sector, and a draft change to the intellectual property law would allow the protection of algorithms. The World Bank notes a relatively educated labour force and public spending on education of 6.7% of GDP, which can help adoption, but female labour force participation is only 27%, against 63.3% for men, which may limit how many women share in any gains.",
     "refs": [
      7,
-     19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -192,8 +193,8 @@
     "text": "Tunisia is expected to warm by 1.8 degrees by 2050 and 3 degrees by 2100, according to the national meteorological institute. Water is the main risk: farming and drinking water rely on coastal groundwater that is pumped faster than it refills, so seawater creeps into aquifers and makes the water unusable. The state utility STEG produces 83.5% of the electricity, and transport and power together give 64% of CO2 emissions. Tunisia pledged in 2021 to cut emissions by 45% below 2010 levels by 2030, and in 2016 joined a pledge to take all its energy from renewables by 2050.",
     "refs": [
      5,
-     22,
-     23
+     23,
+     24
     ]
    }
   ]
@@ -283,6 +284,12 @@
    "title": "2022–23 Tunisian parliamentary election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1376920237",
    "date": "2026-09-27"
+  },
+  {
+   "title": "Législatives 2027 : l'ISIE fixe la période, les municipales dépendent de l'exécutif",
+   "url": "https://www.lapresse.tn/2026/11/25/legislatives-2027-lisie-fixe-la-periode-les-municipales-dependent-de-lexecutif/",
+   "date": "2026-11-25",
+   "publisher": "La Presse de Tunisie"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

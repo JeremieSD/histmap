@@ -19,13 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Friedrich Merz has been chancellor since May 2025, with a coalition of the CDU/CSU and the SPD that holds 328 of the 630 seats in the Bundestag. The AfD is the largest opposition party. In 2026 it won 43.8% of the vote in the Saxony-Anhalt state election and became the largest party in Mecklenburg-Vorpommern. The Greens won the Baden-Württemberg election in March, and the Left became the largest party in Berlin in September. On 8 December the AfD's Ulrich Siegmund became Minister-President of Saxony-Anhalt, the first far-right state leader since World War II. On 18 December 12 of the 16 states voted in the Bundesrat for a working group that prepares the examination of a ban of the AfD.",
+   "text": "Friedrich Merz has been chancellor since May 2025, with a coalition of the CDU/CSU and the SPD that holds 328 of the 630 seats in the Bundestag. The AfD is the largest opposition party. In 2026 it won 43.8% of the vote in the Saxony-Anhalt state election and became the largest party in Mecklenburg-Vorpommern. The Greens won the Baden-Württemberg election in March, and the Left became the largest party in Berlin in September. On 8 December the AfD's Ulrich Siegmund became Minister-President of Saxony-Anhalt, the first far-right state leader since World War II. On 18 December, 12 of the 16 states voted in the Bundesrat for a working group that prepares the examination of a ban of the AfD. For president, CDU/CSU, SPD and Greens back Ilse Aigner (CSU).",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -33,20 +34,21 @@
    "text": "Germany is the largest economy in Europe, and exports make up about half of its output. Growth was 0% in 2024 and 0.3% in 2025, and the OECD forecasts 1.0% in 2026; output rose by 0.1% in the third quarter. Unemployment was 4.0% by the international measure in October, but 2,936,000 people, 6.2%, were registered as jobless in November. The 2027 budget takes on almost €210 billion of new debt. High living costs caused protests across the country, and riots broke out in Frankfurt on 31 October. Lufthansa pilots held a 48-hour strike in March over pensions.",
    "refs": [
     1,
-    6,
     7,
     8,
     9,
     10,
-    11
+    11,
+    12
    ]
   },
   {
    "title": "Society",
-   "text": "Several violent attacks marked 2026: a car drove into a crowd in Leipzig in May, killing two people, and an attack near a Pride parade in Berlin in July killed one person. In September students held school strikes across the country against the government's plans to bring back conscription. In October SPD co-leader Bärbel Bas resigned.",
+   "text": "Several violent attacks marked 2026: a car drove into a crowd in Leipzig in May, killing two people, and an attack near a Pride parade in Berlin in July killed one person. In September students held school strikes across the country against the government's plans to bring back conscription. In October SPD co-leader Bärbel Bas resigned; Manuela Schwesig and Hubertus Heil are nominated to lead the party, and a congress elects its new leaders in January.",
    "refs": [
     1,
-    3
+    3,
+    13
    ]
   },
   {
@@ -62,14 +64,14 @@
    "likelihood": "likely",
    "text": "A new president is elected by the Federal Convention on 30 January 2027. Frank-Walter Steinmeier has served two terms and cannot stand again.",
    "refs": [
-    16
+    18
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy grows only slowly: the OECD forecasts growth of 1.0% in 2026 and 2027 and 1.1% in 2028.",
    "refs": [
-    8
+    9
    ]
   },
   {
@@ -96,18 +98,26 @@
  ],
  "calendar": [
   {
-   "date": "2027-01-30",
-   "text": "Election of the federal president by the Federal Convention",
+   "date": "2027-01-16",
+   "text": "SPD party congress in Bremen (two days), which elects new party leaders",
    "refs": [
-    16
+    13
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "text": "Election of the federal president by the Federal Convention. Ilse Aigner (CSU) has the support of parties with a clear majority",
+   "refs": [
+    6,
+    18
    ]
   },
   {
    "date": "2029-03",
    "text": "Latest date for the next Bundestag election (25 March)",
    "refs": [
-    17,
-    18
+    19,
+    20
    ]
   }
  ],
@@ -124,8 +134,8 @@
   "text": "The CDU and the CSU, which runs only in Bavaria, sit as one group in the Bundestag; their seats are counted apart. The Sahra Wagenknecht Alliance (BSW) missed the 5% threshold in 2025 by a narrow margin and has no seats. The Free Democratic Party (FDP) also lost all its seats.",
   "refs": [
    2,
-   28,
-   29
+   32,
+   33
   ]
  },
  "parties": [
@@ -138,11 +148,12 @@
    "aims": [
     "Stricter control of immigration, with language courses to integrate immigrants and dual citizenship only in exceptional cases",
     "Stronger punishments for crime and a role for the Bundeswehr in domestic anti-terror operations",
-    "Job creation and business growth"
+    "A legal minimum age of 14 for social networks"
    ],
    "refs": [
     2,
-    30
+    34,
+    35
    ]
   },
   {
@@ -159,7 +170,7 @@
    ],
    "refs": [
     2,
-    31
+    36
    ]
   },
   {
@@ -169,12 +180,15 @@
    "position": "Centre-left, social democratic",
    "seats": 120,
    "aims": [
-    "Rules to limit losses for banks and people",
-    "A common European economic and financial policy for sustainable growth"
+    "Let profits from AI systems help to pay for the welfare state",
+    "Uniform statutory social insurance, above all for health and pensions",
+    "State redistribution where private wealth is extremely concentrated",
+    "Keep land and housing in public hands, or bring part of them back"
    ],
    "refs": [
     2,
-    3
+    3,
+    37
    ]
   },
   {
@@ -191,7 +205,7 @@
    ],
    "refs": [
     2,
-    32
+    38
    ]
   },
   {
@@ -208,7 +222,7 @@
    ],
    "refs": [
     2,
-    33
+    39
    ]
   },
   {
@@ -225,7 +239,7 @@
    ],
    "refs": [
     2,
-    34
+    40
    ]
   }
  ],
@@ -233,9 +247,9 @@
   "text": "No armed conflict takes place in Germany. Authorities see threats from internationally connected jihadist networks, far-right groups and far-left militants, and regularly disrupt planned attacks. On 5 August a court in Hamburg convicted seven members and one supporter of an extremist group, Last Defense Wave, of attempted murder, arson and membership of a terrorist organisation; the group had attacked asylum seeker shelters. Two parties, Freie Sachsen and the Bavaria Party, want separate states of Saxony and Bavaria; neither has a known armed group.",
   "refs": [
    1,
-   12,
-   13,
-   14
+   14,
+   15,
+   16
   ],
   "groups": [
    {
@@ -251,32 +265,32 @@
     "now": "Claimed an arson attack in January 2026 on power cables in southwest Berlin that cut power to nearly 50,000 homes and businesses for days. Police called its claim credible, and Berlin's mayor called the attack terrorism.",
     "refs": [
      1,
-     15
+     17
     ]
    }
   ]
  },
  "longTerm": {
-  "summary": "Germany will lose about 5 million people by 2050 unless migration rises, and almost a third of those left will be 65 or older. Whether its export industry can pay for this depends on energy costs and on productivity gains from AI.",
+  "summary": "The UN expects Germany to lose about 5 million people by 2050, and almost a third of those left will be 65 or older. Whether its export industry can pay for this depends on energy costs and on productivity gains from AI.",
   "parts": [
    {
     "title": "Population",
     "text": "Germany has recorded more deaths than births every year since 1972, so migration alone has kept the population up. More than a million people have moved to Germany each year since 2012, and in 2024 about 21% of residents were first-generation immigrants. A woman has 1.3 children on average (1.32 in 2025). The national count was 83.3 million in June 2026, close to the UN figure. The UN expects the population to fall from 83.6 million to 78.3 million in 2050 and 70.9 million in 2100. People aged 65 or more go from 24% to 30% by 2050, and the working-age share from 62% to 57%. One economic analysis calls the low birth rate the biggest threat to future growth, with fewer workers and more spending on pensions and health.",
     "refs": [
-     6,
-     19,
-     20,
-     21
+     7,
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "A large share of German workers is exposed: 45% are in occupations that generative AI can change, and 7.5% in jobs where most tasks could be automated (2024). About 31% of people aged 15 to 64 used a generative AI tool in early 2026. The state's AI Action Plan has more than 70 measures and over 1.6 billion euros of research money. Much of the new effort goes to administration: the SPARK tools check and prepare planning permits, and an Agentic AI Hub of March 2026 pairs 17 municipalities with start-ups on tasks such as housing benefit. Bavaria's parliament approved 270 million euros for a computing centre at the University of Erlangen-Nuremberg. The 2026 Global Index on Responsible AI ranks Germany sixth of 135 countries.",
     "refs": [
-     22,
-     23,
      24,
-     25
+     25,
+     26,
+     27
     ]
    },
    {
@@ -284,15 +298,17 @@
     "text": "Exports are about half of German output, and energy-intensive industry was hit hard by the energy crisis of 2022. The OECD expects only slow growth. Fewer workers and more pensioners press on a state that is also building up its armed forces, and the government must pay for pensions and health care for a larger old population.",
     "refs": [
      1,
-     6
+     7
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Germany aims for carbon neutrality by 2045, with cuts of at least 65% by 2030 and 88% by 2040 against 1990. Renewables supplied 55.1% of electricity in 2025 but only 23.8% of all final energy, and the law sets 80% of electricity for 2030. The country closed its last nuclear plants in 2023 and plans to retire coal plants by 2030, but it is still Europe's largest importer of coal. Climate change could cost up to 900 billion euros by 2050 through heat, drought and floods. The south and west are expected to warm most.",
+    "text": "Germany aims for carbon neutrality by 2045, with cuts of at least 65% by 2030 and 88% by 2040 against 1990. Renewables supplied 55.1% of electricity in 2025 but only 23.8% of all final energy, and the law sets 80% of electricity for 2030. The country closed its last nuclear plants in 2023 and must end coal power by 2038 at the latest, in the Rhineland by 2030, but it is still Europe's largest importer of coal. Climate change could cost up to 900 billion euros by 2050 through heat, drought and floods. The south and west are expected to warm most.",
     "refs": [
-     26,
-     27
+     28,
+     29,
+     30,
+     31
     ]
    }
   ]
@@ -326,6 +342,12 @@
    "publisher": "ZDFheute"
   },
   {
+   "title": "Wer wird 2027 Bundespräsidentin oder Bundespräsident?",
+   "url": "https://www.lpb-bw.de/themen/bundespraesident-in-wahl-2027",
+   "date": null,
+   "publisher": "Landeszentrale für politische Bildung Baden-Württemberg"
+  },
+  {
    "title": "Economy of Germany",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392703017",
    "date": "2026-12-21"
@@ -357,6 +379,12 @@
    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238868",
    "date": "2026-11-27",
    "publisher": "Deutscher Bundestag"
+  },
+  {
+   "title": "Deutschland: Schwesig tritt mit Heil für SPD-Spitze an",
+   "url": "https://www.cash.ch/news/deutschland-schwesig-tritt-mit-heil-fur-spd-spitze-an-993457",
+   "date": "2026-12",
+   "publisher": "cash.ch"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -440,6 +468,18 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Kohleausstieg",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kohleausstieg/start.html",
+   "date": null,
+   "publisher": "Bundesnetzagentur"
+  },
+  {
+   "title": "Braunkohleausstieg in NRW kommt früher",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/kohleausstieg-2030-2139228",
+   "date": "2022-12-24",
+   "publisher": "Bundesregierung"
+  },
+  {
    "title": "2025 German federal election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391905900",
    "date": "2026-12-16"
@@ -455,9 +495,21 @@
    "date": "2026-12-20"
   },
   {
+   "title": "CDU-Bundesparteitag: Mehrheit für Social-Media-Altersgrenze ab 14",
+   "url": "https://www.zdfheute.de/politik/deutschland/cdu-bundesparteitag-antrag-rente-beschluesse-100.html",
+   "date": "2026-02-21",
+   "publisher": "ZDFheute"
+  },
+  {
    "title": "Christian Social Union in Bavaria",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388965230",
    "date": "2026-12-01"
+  },
+  {
+   "title": "SPD stellt Thesenpapier vor: Von Machtfragen und KI-Klassenkampf",
+   "url": "https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html",
+   "date": "2026-12-01",
+   "publisher": "ZDFheute"
   },
   {
    "title": "Alternative for Germany",

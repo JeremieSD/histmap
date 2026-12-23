@@ -29,7 +29,7 @@
   },
   {
    "title": "Security",
-   "text": "After Israeli and US strikes on Iran in February 2026, Iran fired missiles and drones at the UAE from 28 February. They hit Dubai, Abu Dhabi and Fujairah, and the Ruwais refinery and an aluminium plant were damaged. People died, and Dubai airport and the stock exchanges closed for some time. The UAE says it repelled further attacks in August. In April authorities announced the arrest of 27 members of what they called an Iranian-linked terrorist cell.",
+   "text": "After Israeli and US strikes on Iran in February 2026, Iran fired missiles and drones at the UAE from 28 February. They hit Dubai, Abu Dhabi and Fujairah, and the Ruwais refinery and an aluminium plant were damaged. People died, and Dubai airport and the stock exchanges closed for some time. In May a drone struck near the Barakah nuclear plant, and the UAE says it repelled further attacks in August. In April authorities announced the arrest of 27 members of what they called an Iranian-linked terrorist cell.",
    "refs": [
     2
    ]
@@ -75,10 +75,9 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether Iranian attacks return is not known. The UAE cut trade with Iran in August, and Iran denied firing the missiles that the UAE reported then. The risk to Gulf trade and growth depends on this.",
+   "text": "Whether Iranian attacks return is not known. In early December Iranian officials named US-built data centres in the region and the oil exports of Gulf states as possible targets. It depends on the US blockade of Iran and on the talks, in which the UAE has a channel to the Revolutionary Guards.",
    "refs": [
-    2,
-    6
+    14
    ]
   }
  ],
@@ -110,15 +109,16 @@
   "seats": 40
  },
  "partiesNote": {
-  "text": "Political parties are banned. In the 2023 election of the advisory Federal National Council, all candidates ran as independents, and 20 of the 40 members were elected. The rulers appoint the others. Real power lies with the rulers of the seven emirates.",
+  "text": "Political parties are banned. In the 2023 election of the advisory Federal National Council, all candidates ran as independents, and 20 of the 40 members were elected, by about a third of the citizens, whom the authorities had picked. The rulers appoint the others. Real power lies with the rulers of the seven emirates.",
   "refs": [
    3,
-   4
+   4,
+   23
   ]
  },
  "parties": [],
  "armed": {
-  "text": "The UAE has no rebel or militant group at war with the state. The conflict that touched the country is a war between states: after the US-Israeli strikes on Iran, Iran fired missiles and drones at the UAE from 28 February 2026 (CNN counts about 2,500), and a ceasefire began on 8 April. The UAE said in August that it had repelled new attacks. The Uppsala Conflict Data Program counted 15 deaths on UAE territory in the first three quarters of 2026 and none in 2025.",
+  "text": "The UAE has no rebel or militant group at war with the state. The conflict that touched the country is a war between states: after the US-Israeli strikes on Iran, Iran fired missiles and drones at the UAE from 28 February 2026 (CNN counts about 2,500), and a ceasefire began on 8 April. The Wall Street Journal reported that the UAE struck Iranian infrastructure in return. The UAE said in August that it had repelled new attacks. The Uppsala Conflict Data Program counted 15 deaths on UAE territory in the first three quarters of 2026 and none in 2025.",
   "refs": [
    2,
    10,
@@ -133,8 +133,8 @@
     "title": "Population",
     "text": "A woman in the UAE has 1.2 children on average, far below the 2.1 that keeps a population stable, and the UN expects only 1.3 in 2050. Yet it also expects the population to grow from 11.6 million now to 15.4 million in 2050 and 26 million in 2100. Most residents come from South Asia and the Middle East, so the growth rests on people arriving for work, not on births. Because of this the country stays young: about 82% are of working age and only 2% are 65 or older, a share that stays the same until 2050. Pensions and care for the old become a question only in the second half of the century, when the older share reaches 11%.",
     "refs": [
-     14,
-     15
+     15,
+     16
     ]
    },
    {
@@ -142,10 +142,10 @@
     "text": "Far more people use AI in the UAE than in most of the world. Microsoft estimates that 70% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The state has pushed this since its 2017 National Strategy for Artificial Intelligence, which aims at world leadership by 2031. In 2024 it issued a charter of 12 principles for AI, and in 2026 it merged its AI office into a new Artificial Intelligence and Data Authority. About 30% of workers are in jobs that AI can change, but only 2.8% in jobs where most tasks can be automated. Schools are in focus: a programme launched in 2025 aims to train 5,000 teachers in the use of AI, and the state invests in digital infrastructure to diversify the economy.",
     "refs": [
      5,
-     16,
      17,
      18,
-     19
+     19,
+     20
     ]
    },
    {
@@ -160,8 +160,8 @@
     "text": "The UAE is a hot desert country, with average highs above 45 °C on the coast in July and August. Climate change adds water stress, rising seas, dust storms and extreme heat, and the Gulf waters have warmed by 0.2 to 0.6 °C every ten years for the last 50 years. Rising seas threaten the coastal cities, and heat and drought threaten farming and fishing. The country is also among the top emitters per person: 21.8 tonnes of CO2 in 2021, mostly from oil and gas. It aims at 40% fewer greenhouse gas emissions by 2030. Its answer is nuclear and solar power: four reactors at Barakah have worked fully since March 2024, and solar gave 8.3% of electricity in 2023, up from 0.3% in 2014. Still, fossil fuels, mainly gas, were about 75% of power capacity in 2024.",
     "refs": [
      1,
-     20,
-     21
+     21,
+     22
     ]
    }
   ]
@@ -236,6 +236,12 @@
    "date": "2026-02-17"
   },
   {
+   "title": "Iran threatens to break US blockade as mediators seek to revive talks",
+   "url": "https://www.diplomacy.edu/updates/iran-us-blockade-hormuz/",
+   "date": "2026-12-04",
+   "publisher": "Diplo"
+  },
+  {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
@@ -274,6 +280,12 @@
    "title": "Energy in the United Arab Emirates",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392534735",
    "date": "2026-12-20"
+  },
+  {
+   "title": "Federal National Council",
+   "url": "https://en.wikipedia.org/wiki/Federal_National_Council",
+   "date": null,
+   "publisher": "Wikipedia"
   }
  ]
 }

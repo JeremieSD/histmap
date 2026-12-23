@@ -32,26 +32,28 @@
   },
   {
    "title": "Security",
-   "text": "Fighting returned to Tigray in 2026. Flights stopped in January after clashes between federal forces and the TPLF. The TPLF said in April that it retook the regional government, and clashes began again in September. On 4 October it left the capital, Mekelle. On 20 September seven armed groups, among them Fano, the TPLF and the OLA, formed an alliance that says it aims to overthrow the federal government. The Fano insurgency in Amhara continues, and in October drone strikes on a displacement camp in Amhara killed at least 15 people. Ethnic clashes in Moyale and attacks on Orthodox Christians in Oromia also killed people.",
+   "text": "Fighting returned to Tigray in 2026. Flights stopped in January after clashes between federal forces and the TPLF. The TPLF said in April that it retook the regional government, and clashes began again in September. On 4 October it left the capital, Mekelle, and the army then took Adigrat and Adwa. On 16 October Abiy named an interim government for Tigray, for six months until elections, but fighting near the Eritrean border goes on. On 20 September seven armed groups, among them Fano, the TPLF and the OLA, formed an alliance that says it aims to overthrow the federal government. The Fano insurgency in Amhara continues, and in October drone strikes on a displacement camp in Amhara killed at least 15 people. Ethnic clashes in Moyale and attacks on Orthodox Christians in Oromia also killed people.",
    "refs": [
-    1
+    1,
+    8
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Eritrea cut diplomatic relations on 1 October, after Ethiopia had said in February that Eritrean forces took part in the Tigray war and killed many civilians. Relations with Sudan are tense: Sudan recalled its ambassador in May, accusing Ethiopia of a drone attack on Khartoum airport, and Ethiopia closed the Sudanese consulate in Asosa in November.",
+   "text": "Eritrea cut diplomatic relations on 1 October, after Ethiopia had said in February that Eritrean forces took part in the Tigray war and killed many civilians. In mid-November the two armies reportedly exchanged drone strikes and artillery fire at the border town of Badme. Relations with Sudan are tense: Sudan recalled its ambassador in May, accusing Ethiopia of a drone attack on Khartoum airport, and Ethiopia closed the Sudanese consulate in Asosa in November.",
    "refs": [
-    1
+    1,
+    8
    ]
   },
   {
    "title": "Economy",
    "text": "Growth has been among the fastest in the world: the World Bank puts it at 9.2% in the fiscal year 2024/25. The government is slowly privatising and opening the financial sector, but it keeps telecoms, insurance, transport and retail as strategic sectors. About half of the people are under 18, and job creation does not keep pace with the number of graduates. Inflation was 13.2% in 2025 and 14.7% in November 2026, now driven more by other goods and services than by food, says the statistics office.",
    "refs": [
-    8,
     9,
     10,
-    11
+    11,
+    12
    ]
   }
  ],
@@ -76,7 +78,7 @@
    "likelihood": "likely",
    "text": "Growth stays strong: the World Bank forecasts 8% in 2026 and 6.9% in 2027.",
    "refs": [
-    9
+    10
    ]
   }
  ],
@@ -108,12 +110,13 @@
   "seats": 547
  },
  "partiesNote": {
-  "text": "Many seats in the House are vacant, because voting could not take place in conflict areas, including all of Tigray. The Prosperity Party formed in 2019 from the old ruling coalition and most ethnic regional parties. The armed groups of the alliance EPFAS, also called the Coalition for Survival, sit outside parliament and say they want to overthrow the federal government.",
+  "text": "Many seats in the House are vacant, because voting could not take place in conflict areas, including all of Tigray. The Prosperity Party formed in 2019 from the old ruling coalition and most ethnic regional parties. The armed groups of the alliance EPFAS, also called the Coalition for Survival, sit outside parliament and say they want to overthrow the federal government. Berhanu Nega, who is linked to Ethiopian Citizens for Social Justice, is education minister, but reports do not say whether the party formally joined the government.",
   "refs": [
    1,
    3,
    4,
-   39
+   41,
+   42
   ]
  },
  "parties": [
@@ -129,8 +132,8 @@
    ],
    "refs": [
     3,
-    39,
-    40
+    41,
+    43
    ]
   },
   {
@@ -145,8 +148,8 @@
    ],
    "refs": [
     3,
-    41,
-    42
+    44,
+    45
    ]
   },
   {
@@ -160,7 +163,7 @@
    ],
    "refs": [
     3,
-    43
+    46
    ]
   },
   {
@@ -182,11 +185,11 @@
   "text": "The Uppsala Conflict Data Program counted 5,419 deaths in armed conflict in Ethiopia in 2025 and 3,175 in the first three quarters of 2026 (provisional). Fighting goes on in Tigray, Amhara and Oromia. On 23 September 2026 a coalition of rebel groups attacked the army in Tigray, Afar and Amhara, and the army took the Tigray capital, Mekelle, in early October. Eritrean troops, who had stayed in Tigray after the 2020–2022 war, were reportedly deployed to several places before they pulled back after drone strikes. Ethiopia calls this an invasion and claims 6,000 Eritrean troops took part; Eritrea calls Ethiopian threats against its ports a declaration of war.",
   "refs": [
    1,
-   12,
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "groups": [
    {
@@ -202,8 +205,8 @@
     "now": "Seven groups formed it on 20 September 2026: Fano, the TPLF, the OLA, the ONLF, Ugugumo, the BPLM and the GPDM. The GPDM and one ONLF faction deny being members. It launched an offensive on 23 September, the largest escalation since the Tigray war of 2020–2022.",
     "refs": [
      1,
-     13,
-     17
+     14,
+     18
     ]
    },
    {
@@ -219,10 +222,10 @@
     "now": "Said in April 2026 that it had retaken Tigray's regional government. Calls the offensive a defensive war. Took several border towns, then left Mekelle in early October. The 2022 peace agreement with the government was nullified in 2026.",
     "refs": [
      1,
-     13,
-     17,
+     14,
      18,
-     19
+     19,
+     20
     ]
    },
    {
@@ -237,9 +240,9 @@
     ],
     "now": "Formed on 17 January 2026 from several Fano factions under Zemene Kassie. Has fought the army since the Fano insurgency began in 2023, and has also clashed with the TPLF, the OLA and the Sudanese army.",
     "refs": [
-     16,
-     20,
-     21
+     17,
+     21,
+     22
     ]
    },
    {
@@ -255,10 +258,10 @@
     "now": "Peace talks failed in May 2023. A large faction signed a peace deal with the government on 1 December 2024 and its members moved into camps. The government calls the OLA a terrorist group. It is one of the seven groups of the alliance of September 2026.",
     "refs": [
      1,
-     15,
-     22,
+     16,
      23,
-     24
+     24,
+     25
     ]
    },
    {
@@ -274,9 +277,9 @@
     "now": "Signed a peace agreement in 2018 and became a legal party; tensions came back in 2025. Its Jijiga-based faction denies joining the alliance of September 2026, while the faction of Abdirahman Mahdi says it is a member.",
     "refs": [
      1,
-     17,
      18,
-     25
+     19,
+     26
     ]
    },
    {
@@ -293,10 +296,10 @@
     "now": "Is one of the seven groups of the alliance of September 2026, under the name Ugugumo, which is often used for its militant wing. Reports differ on which Afar group is the member: Al Jazeera names ARDUF, and Addis Standard names ANURF.",
     "refs": [
      1,
-     17,
-     26,
+     18,
      27,
-     28
+     28,
+     29
     ]
    }
   ]
@@ -308,38 +311,39 @@
     "title": "Population",
     "text": "The UN expects Ethiopia to grow from 139 million people now to 225 million in 2050. The country's own statistics service counted 109 million in 2024, about 20 million fewer than the UN, so the base is uncertain. Fertility falls from 3.7 children per woman to 2.6 in 2050, and the median age is 19. About 2 million people reach working age each year, and the World Bank says that the state-led model of the past did not create enough jobs for the 1.8 million new job seekers a year. So the pressure on schools, farmland and the labour market stays high for decades.",
     "refs": [
-     10,
-     29,
-     30
+     11,
+     30,
+     31
     ]
    },
    {
     "title": "AI and work",
     "text": "Ethiopia has a National Artificial Intelligence Policy, issued in June 2024, on skills, data and digital infrastructure, ethics and law. In February 2026 Prime Minister Abiy Ahmed said that the country's first AI university was nearing operation. More than 800 public services are online, and three Tier-3 data centres were built with private investment. Use is still low: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world, and only 8% of workers were in jobs that AI can change in 2021. Most work is in farming, which employs 70% of the workforce, and in 2016 only 26% of rural people had electricity.",
     "refs": [
-     10,
-     31,
+     11,
      32,
      33,
      34,
      35,
-     36
+     36,
+     37
     ]
    },
    {
     "title": "Economy",
     "text": "Growth has been among the fastest in Africa, but the state-led model of the past relied on an overvalued currency, unsustainable debt and rules that limited private investment. Poverty rose from 27% to 32% between 2016 and 2021, and the country defaulted on its debt in 2023. Since July 2024 the government has floated the currency and cut some restrictions, with IMF and World Bank financing and debt relief from the G20. About 15 million people still depend on food aid. The World Bank says that growth must create jobs and that conflict has to end, because displacement and loss of livelihoods make people more open to shocks.",
     "refs": [
-     10
+     11
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Ethiopia's farms depend on rain: around 98% of cropland in the Awash basin is rain-fed, and the World Bank's 2024 climate report expects average losses of 1–1.5% of GDP, rising to 5% by the 2040s. The drought of 2022, with four failed rainy seasons, left 7.2 million people needing food aid. Hydropower gives about 90% of the electricity, so droughts also threaten power. The Grand Ethiopian Renaissance Dam adds 1,550 MW, and the state is building geothermal, wind and solar projects. The high cost of solar panels slows their growth. The same report sees a chance for farm surpluses of 20 to 25% of home demand if farming adapts.",
+    "text": "Ethiopia's farms depend on rain: around 98% of cropland in the Awash basin is rain-fed, and the World Bank's 2024 climate report expects average losses of 1–1.5% of GDP, rising to 5% by the 2040s. The drought of 2022, with four failed rainy seasons, left 7.2 million people needing food aid. Hydropower gives about 90% of the electricity, so droughts also threaten power. The Grand Ethiopian Renaissance Dam, opened in September 2025, has a capacity of 5,150 MW, and the state is building geothermal, wind and solar projects. The high cost of solar panels slows their growth. The same report sees a chance for farm surpluses of 20 to 25% of home demand if farming adapts.",
     "refs": [
-     10,
-     37,
-     38
+     11,
+     38,
+     39,
+     40
     ]
    },
    {
@@ -347,8 +351,8 @@
     "text": "The federal system that gave each region its own ethnic politics is under pressure from several movements: separatist or autonomy movements are active in Amhara, Afar, Ogaden, Oromia, Tigray and Gambela. In December 2026 parliament approved amendments that include abolishing the right of regions to secede. Whether this centralises the state or sets off more war depends on the offensive of the alliance and on the border with Eritrea, which describes Ethiopian threats to invade its ports and coast as a declaration of war.",
     "refs": [
      1,
-     14,
-     27
+     15,
+     28
     ]
    }
   ]
@@ -391,6 +395,12 @@
    "url": "https://english.theafricanists.info/analysis/a-new-constitution-turns-ethiopia-upside-down/",
    "date": "2026-12-06",
    "publisher": "The Africanists (first in The Conversation)"
+  },
+  {
+   "title": "2026 Ethiopian offensive",
+   "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive",
+   "date": "2026-12-23",
+   "publisher": "Wikipedia"
   },
   {
    "title": "Economy of Ethiopia",
@@ -553,9 +563,21 @@
    "date": "2026-07-15"
   },
   {
+   "title": "GERD: How Ethiopia's Blue Nile Vision Became Africa's Largest Hydropower Plant",
+   "url": "https://www.powermag.com/gerd-how-ethiopias-blue-nile-vision-became-africas-largest-hydropower-plant/",
+   "date": "2026-07-01",
+   "publisher": "POWER Magazine"
+  },
+  {
    "title": "Prosperity Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389029110",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Ethiopia Approves 22 Ministers for Abiy's New Cabinet",
+   "url": "https://www.riotimesonline.com/ethiopia-cabinet-22-ministers-approved-2026/",
+   "date": "2026-10-08",
+   "publisher": "The Rio Times"
   },
   {
    "title": "Ethiopia's Constitutional Amendments: Grounds, Key Revisions and National Significance",

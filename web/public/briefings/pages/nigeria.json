@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Tinubu of the All Progressives Congress (APC) took office in May 2023 and says he will run for a second term. After many defections the APC holds more than 280 of 360 seats in the House of Representatives and 88 of 109 in the Senate. The opposition tried to unite behind the African Democratic Congress (ADC), which former vice president Atiku Abubakar joined in 2025. Peter Obi joined it in March 2026 and left in May; he now runs for the Nigeria Democratic Congress (NDC). In December the Supreme Court kept the ADC on the party register, but in November a lower court had declared Atiku's candidacy invalid. The ADC contests this and still campaigns for him. The APC rejects the claim that it wants a one-party state. In December Tinubu signed an amendment that creates state police.",
+   "text": "President Tinubu of the All Progressives Congress (APC) took office in May 2023 and is its candidate for a second term. After many defections the APC holds more than 280 of 360 seats in the House of Representatives and 88 of 109 in the Senate. The opposition tried to unite behind the African Democratic Congress (ADC), which former vice president Atiku Abubakar joined in 2025. Peter Obi joined it in March 2026 and left in May; he now runs for the Nigeria Democratic Congress (NDC). In December the Supreme Court kept the ADC on the party register, but the Court of Appeal then upheld a ruling that Atiku's candidacy is invalid. Only the Supreme Court can still change this. The APC rejects the claim that it wants a one-party state. In December Tinubu signed an amendment that creates state police.",
    "refs": [
     1,
     2,
@@ -30,7 +30,9 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ]
   },
   {
@@ -38,11 +40,11 @@
    "text": "Growth reached 4.99% in the third quarter of 2026, and inflation fell to 13.92% in November, says the statistics office, but food still costs 17.94% more than a year before. Oil brings about two thirds of state revenue, even if it was only 3.53% of output in the third quarter. Ratings agencies raised Nigeria's rating in 2025 and 2026, FTSE Russell upgraded its status to frontier market in April, and the Dangote Refinery had the largest share offering in African history in September. Problems remain: the national power grid collapsed on 16 and 17 December, Uber left the country in September, and the United States put a 12.5% tariff on Nigerian goods in July.",
    "refs": [
     1,
-    11,
-    12,
     13,
     14,
-    15
+    15,
+    16,
+    17
    ]
   },
   {
@@ -72,9 +74,9 @@
    "likelihood": "likely",
    "text": "Growth stays between 4% and 5%. It was 4.99% in the third quarter of 2026. The World Bank forecasts 4.1% in 2026, 4.2% in 2027 and an average of 4.4% over 2026 to 2028.",
    "refs": [
-    13,
-    14,
-    34
+    15,
+    16,
+    36
    ]
   },
   {
@@ -93,11 +95,13 @@
   },
   {
    "likelihood": "open",
-   "text": "The strength of the opposition in the election is open. It is split: Atiku Abubakar runs for the ADC and Peter Obi for the NDC. In November a court declared Atiku's candidacy invalid, and the ADC contests the ruling.",
+   "text": "The strength of the opposition in the election is open. Peter Obi runs for the NDC. On 23 December the Court of Appeal upheld a ruling that the candidacy of Atiku Abubakar of the ADC is invalid. Whether he is on the ballot depends on the Supreme Court.",
    "refs": [
     1,
     7,
-    9
+    9,
+    11,
+    12
    ]
   }
  ],
@@ -134,13 +138,14 @@
   "seats": 360
  },
  "partiesNote": {
-  "text": "The seats below are those of the House of Representatives in May 2026, as the newspaper Leadership counted them. More than 120 members of both houses have changed party since 2023, so the numbers of the small parties are not certain. Peter Obi's NDC and Atiku Abubakar's ADC are the main challengers of President Tinubu in January 2027.",
+  "text": "The seats below are those of the House of Representatives in May 2026, as the newspaper Leadership counted them. More than 120 members of both houses have changed party since 2023, so the numbers of the small parties are not certain. Peter Obi of the NDC is the main challenger of President Tinubu in January 2027, now that the Court of Appeal has voided the candidacy of Atiku Abubakar of the ADC.",
   "refs": [
    2,
    3,
    5,
    6,
-   7
+   7,
+   11
   ]
  },
  "parties": [
@@ -160,7 +165,7 @@
     3,
     4,
     6,
-    53
+    56
    ]
   },
   {
@@ -177,7 +182,7 @@
    "refs": [
     2,
     6,
-    54
+    57
    ]
   },
   {
@@ -196,7 +201,7 @@
     4,
     6,
     7,
-    55
+    58
    ]
   },
   {
@@ -216,7 +221,7 @@
     5,
     6,
     10,
-    56
+    59
    ]
   },
   {
@@ -233,9 +238,9 @@
    ],
    "refs": [
     2,
-    57,
-    58,
-    59
+    60,
+    61,
+    62
    ]
   },
   {
@@ -248,7 +253,7 @@
    "refs": [
     2,
     6,
-    60
+    63
    ]
   },
   {
@@ -260,7 +265,7 @@
    "aims": [],
    "refs": [
     2,
-    61
+    64
    ]
   },
   {
@@ -275,7 +280,7 @@
    ],
    "refs": [
     2,
-    62
+    65
    ]
   },
   {
@@ -290,7 +295,7 @@
    "refs": [
     2,
     6,
-    63
+    66
    ]
   }
  ],
@@ -298,14 +303,14 @@
   "text": "Nigeria has several separate conflicts: jihadists in the north-east, criminal gangs called bandits in the north-west and in Niger State, communal and herder–farmer violence in the Middle Belt, and a low-level separatist fight in the south-east. The Uppsala Conflict Data Program counted 4,021 deaths in 2025 and 3,048 in the first three quarters of 2026 (provisional). The United States withdrew most of its troops in July 2026 after an operation against ISWAP, but still gives intelligence support. Local militias and vigilantes also fight beside the army.",
   "refs": [
    1,
-   16,
-   17,
    18,
    19,
    20,
    21,
    22,
-   23
+   23,
+   24,
+   25
   ],
   "groups": [
    {
@@ -321,15 +326,15 @@
     "now": "In June 2026 the state reportedly agreed a secret truce with it, which the army denies. Its violence then fell in Borno and rose in Cameroon and Chad, but an ambush in Borno killed at least 15 people on 17 October. It is in a violent rivalry with ISWAP.",
     "refs": [
      1,
-     19,
-     22,
+     21,
      24,
-     25,
      26,
      27,
      28,
      29,
-     30
+     30,
+     31,
+     32
     ]
    },
    {
@@ -345,12 +350,12 @@
     "now": "Took the Sambisa Forest from Boko Haram in 2021. Its leader al-Mainuki was killed in May 2026 in a joint operation of Nigeria and the United States. In October its fighters overran a base at Mairari and killed 15 soldiers and five militiamen.",
     "refs": [
      1,
-     19,
-     24,
-     27,
-     31,
-     32,
-     33
+     21,
+     26,
+     29,
+     33,
+     34,
+     35
     ]
    },
    {
@@ -364,8 +369,8 @@
     "now": "Kill and kidnap villagers and loot. The army and vigilantes killed more than 300 bandits in a two-day operation at Gummi in Zamfara State in July 2026.",
     "refs": [
      1,
-     20,
-     34
+     22,
+     36
     ]
    },
    {
@@ -381,11 +386,11 @@
     "now": "Began as a self-defence group against bandits, became more radical and was named a terrorist group in 2024. UN experts say that it reportedly pledged allegiance to the Islamic State in the Sahel. It attacked villages in Niger State in August 2026 and has clashed with the Mahmuda group.",
     "refs": [
      1,
-     22,
-     35,
-     36,
+     24,
      37,
-     38
+     38,
+     39,
+     40
     ]
    },
    {
@@ -400,9 +405,9 @@
     ],
     "now": "Split from Boko Haram in 2012 and pledged loyalty to al-Qaeda. After a pause from 2013 it was revived in 2020 and has been involved in the bandit conflict.",
     "refs": [
-     24,
-     39,
-     40
+     26,
+     41,
+     42
     ]
    },
    {
@@ -415,12 +420,13 @@
     "aims": [
      "Restore an independent Republic of Biafra, which broke away in 1967 and lost the civil war in 1970"
     ],
-    "now": "Has fought a low-level guerrilla war against the state since January 2021, and says it defends communities from armed herders and bandits. Its leader, Nnamdi Kanu, was arrested in 2021. IPOB was declared terrorist in 2017; a court overturned this in 2023, and an appeal court upheld it.",
+    "now": "Has fought a low-level guerrilla war against the state since January 2021, and says it defends communities from armed herders and bandits. IPOB was declared terrorist in 2017, which an appeal court upheld. Its leader, Nnamdi Kanu, was sentenced to life in prison in November 2025 and has appealed.",
     "refs": [
-     21,
-     41,
-     42,
-     43
+     23,
+     43,
+     44,
+     45,
+     46
     ]
    },
    {
@@ -435,8 +441,8 @@
     ],
     "now": "UN experts say that it has spread from Sokoto State into Kebbi and Zamfara states, partly by the recruitment of hundreds of men linked to Lakurawa.",
     "refs": [
-     33,
-     44
+     35,
+     47
     ]
    }
   ]
@@ -448,9 +454,9 @@
     "title": "Population",
     "text": "The UN expects Nigeria to grow from 242 million people in 2026 to 359 million in 2050, and to 477 million in 2100, so it keeps growing to the end of the century (an older UN projection gave 375 million for 2050). A woman has 4.2 children on average, and the UN expects 2.7 in 2050. The median age is 18, and the working-age share rises from 57% to 65%. About 3.5 million people enter the labour force each year, and the World Bank says that weak job creation and rising emigration show the need for more good jobs. More than half of the people already live in towns, so the extra people will mostly need jobs and housing in cities.",
     "refs": [
-     34,
-     45,
-     46
+     36,
+     48,
+     49
     ]
    },
    {
@@ -458,9 +464,9 @@
     "text": "Around 27% of Nigerian workers were in occupations that AI can change in 2025, and 0.3% in those where most tasks can be automated. In early 2026, 10% of people aged 15 to 64 used a generative AI tool. The state published a National AI Strategy in September 2025 for 2025 to 2029, and set up a National AI Trust with ten experts and two ministers to guide investment, and Google supports talent training. The weak power supply remains a limit: the national grid collapsed on 16 and 17 December 2026.",
     "refs": [
      1,
-     47,
-     48,
-     49
+     50,
+     51,
+     52
     ]
    },
    {
@@ -468,17 +474,17 @@
     "text": "Growth was 4.2% in the first half of 2026 and the World Bank expects an average of 4.4% for 2026 to 2028, but this is not enough to create the jobs needed or cut poverty: in 2025 an estimated 50.8%, or 123 million people, lived in extreme poverty. Inflation fell from 27.4% in March 2025 to 15.1% in February 2026. Reforms since 2023 improved stability, and the World Bank says that lasting gains need private investment, productivity and better roads and power. Nigeria is Africa's biggest oil producer, but oil makes up about two thirds of government revenue, which makes the budget depend on one product.",
     "refs": [
      1,
-     34,
-     50
+     36,
+     53
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Nigeria is highly vulnerable to climate change and not well prepared for it. Drought and desertification threaten the north, and floods and sea-level rise the coast, and agriculture is the sector most at risk. Climate change, land degradation and population growth have made the violent herder–farmer conflicts worse. Nigeria has promised to cut emissions by 20% by 2030 on its own and by 47% with outside help, and to reach net zero by 2060, which will be hard for an economy that depends on oil. Most primary energy still comes from biomass, and power reaches only about half of the population in an older estimate.",
     "refs": [
-     50,
-     51,
-     52
+     53,
+     54,
+     55
     ]
    },
    {
@@ -486,8 +492,8 @@
     "text": "The APC government faces an election in January 2027 and armed violence in three regions at once. ACLED counted just under 53,000 deaths in targeted political violence since 2009, as of 2025. The conflicts have different causes: jihadism in the north-east, gangs in the north-west, land and identity in the Middle Belt, and a separatist call in the south-east. In December 2026 the president signed an amendment that creates state police, and how the new forces will work is not yet settled.",
     "refs": [
      1,
-     22,
-     34
+     24,
+     36
     ]
    }
   ]
@@ -547,6 +553,18 @@
    "url": "https://adc.org.ng/news-single/adc-presents-green-book-and-orange-book-defining-a-new-direction-for-nigeria",
    "date": "2026-12-08",
    "publisher": "African Democratic Congress"
+  },
+  {
+   "title": "Appeal Court affirms nullification of Mark-led ADC leadership, Atiku's candidacy",
+   "url": "https://thesun.ng/appeal-court-affirms-nullification-of-mark-led-adc-leadership-atikus-candidacy/",
+   "date": "2026-12-23",
+   "publisher": "The Sun Nigeria"
+  },
+  {
+   "title": "Broken Foundation, Fallen Ticket: Appeal Court Deals Atiku's 2027 Bid Crushing Blow",
+   "url": "https://www.thediggernews.com/2026/12/23/broken-foundation-fallen-ticket-appeal-court-deals-atikus-2027-bid-crushing-blow/",
+   "date": "2026-12-23",
+   "publisher": "TheDiggerNews"
   },
   {
    "title": "Nigeria",
@@ -726,6 +744,12 @@
    "title": "List of active separatist movements in Africa",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Nnamdi Kanu appeals against terrorism conviction, seeks acquittal from all charges",
+   "url": "https://www.premiumtimesng.com/regional/ssouth-east/854363-nnamdi-kanu-appeals-against-terrorism-conviction-seeks-acquittal-from-all-charges.html",
+   "date": "2026-02-04",
+   "publisher": "Premium Times Nigeria"
   },
   {
    "title": "Newly restructured, the Islamic State in the Sahel aims for regional expansion",

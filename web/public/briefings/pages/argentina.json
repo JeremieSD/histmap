@@ -29,14 +29,16 @@
   },
   {
    "title": "Economy",
-   "text": "The economy grew 4.5% in 2025 but is now in recession: GDP fell by 1% in the second quarter of 2026 and by 1.6% in the third, says the statistics office. Unemployment rose to 8.3%, the highest since 2021. Prices rose 31.9% in the year to November. For all of 2026 the World Bank projected growth of 3.0%, while the OECD expects only 0.8%. A general strike on 19 February opposed a labour reform bill, and a march on 15 October opposed Milei’s cuts to education. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
+   "text": "The economy grew 4.5% in 2025 but is now in recession: GDP fell by 1% in the second quarter of 2026 and by 1.6% in the third, says the statistics office. Unemployment rose to 8.3%, the highest since 2021. Prices rose 31.9% in the year to November. The World Bank cut its forecast for 2026 from 3.0% to 2.1%; the OECD expects 0.8%. A general strike on 19 February opposed a labour reform bill, and a march on 15 October opposed Milei’s cuts to education. A trade agreement with the United States, signed in February, lowers tariffs on most goods, yet the US put a 10% tariff on Argentina in July. The EU–Mercosur trade agreement took effect on 1 May. In November YPF, Eni and ADNOC approved a $24 billion project to export gas from the Vaca Muerta field.",
    "refs": [
     1,
     5,
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11
    ]
   },
   {
@@ -52,8 +54,8 @@
    "likelihood": "likely",
    "text": "Argentina votes for president, Congress and most governors on 24 October 2027. Milei is running for a second term.",
    "refs": [
-    14,
-    15
+    16,
+    17
    ]
   },
   {
@@ -86,8 +88,8 @@
    "date": "2027-10-24",
    "text": "General election: president, vice president, Congress and most governors",
    "refs": [
-    14,
-    15
+    16,
+    17
    ]
   }
  ],
@@ -122,7 +124,7 @@
    ],
    "refs": [
     2,
-    27
+    28
    ]
   },
   {
@@ -137,7 +139,7 @@
    ],
    "refs": [
     2,
-    28
+    29
    ]
   },
   {
@@ -152,9 +154,9 @@
    ],
    "refs": [
     2,
-    29,
     30,
-    31
+    31,
+    32
    ]
   },
   {
@@ -170,7 +172,7 @@
    ],
    "refs": [
     2,
-    32
+    33
    ]
   },
   {
@@ -186,8 +188,8 @@
    "refs": [
     2,
     3,
-    33,
-    34
+    34,
+    35
    ]
   },
   {
@@ -203,18 +205,18 @@
    ],
    "refs": [
     2,
-    35,
-    36
+    36,
+    37
    ]
   }
  ],
  "armed": {
   "text": "Argentina has no armed conflict of its own, though the Brazilian drug war reaches it. The Uppsala Conflict Data Program counted 45 deaths in armed conflict in 2025 and none in the first nine months of 2026. Violent crime is low for the region: the murder rate was about 3.8 per 100,000 people in 2024, the third lowest in Latin America. Several movements ask for a state, autonomy or independence, among them groups for Wallmapu, for Patagonia and for Río Negro Province.",
   "refs": [
-   10,
-   11,
    12,
-   13
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -225,18 +227,18 @@
     "title": "Population",
     "text": "Argentina's women have 1.5 children on average, down from 3.3 in 1980, and the UN expects the rate to stay near that level. The population still grows from 46 million to a peak of 48.3 million in 2050, then falls to 38.3 million in 2100. The median age rises from 33 to 42 by 2050, and the share of people aged 65 or more rises from 13% to 20%, while the share of working age falls from 67% to 65%. Argentina has long had the second-largest share of older people in Latin America, after Uruguay. Immigration made it grow fast in the past: 6.2 million Europeans came between 1850 and 1950.",
     "refs": [
-     16,
-     17
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "About 22% of Argentines aged 15 to 64 used a generative AI tool in early 2026, more than the world level of 18.8% (Microsoft's estimate), and the state is writing rules for its own use: guides for civil servants, a guide for AI agents in national offices, and a provincial protocol in Santa Fe (December 2025). An AI National Plan is meant to promote AI in line with ethical and legal principles. The World Bank expects developing countries to gain mostly from advice for farmers and help for teachers and doctors, which fits an economy in which farms and livestock make Argentina a leading food producer.",
     "refs": [
-     18,
-     19,
+     10,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -245,18 +247,18 @@
     "refs": [
      7,
      9,
-     21,
-     22
+     10,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "A 65% rise in the frequency of drought is predicted for Argentina by 2050. In the Andean part of Patagonia nearly all glaciers have retreated, which cuts water for dry regions, and the Cuyo region could face a water crisis. Losses of up to 40% have been seen in hydropower as river flows fall. Buenos Aires faces more storm surges as the sea rises. More than half of the land is degraded by desertification, which could disrupt food supply. Electricity demand grows by over 6% a year and about 53% of power comes from thermal plants, so the country needs about 1,000 MW of new capacity every year. Wind in Patagonia has a very large potential.",
     "refs": [
-     23,
      24,
      25,
-     26
+     26,
+     27
     ]
    }
   ]
@@ -313,6 +315,18 @@
    "publisher": "El Ancasti"
   },
   {
+   "title": "Argentina: overview",
+   "url": "https://www.worldbank.org/en/country/argentina/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
+   "title": "Macro Poverty Outlook: Argentina, October 2026",
+   "url": "https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-arg.pdf",
+   "date": "2026-10",
+   "publisher": "World Bank"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -366,12 +380,6 @@
    "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",
    "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
    "date": "2026-08-04",
-   "publisher": "World Bank"
-  },
-  {
-   "title": "Argentina: overview",
-   "url": "https://www.worldbank.org/en/country/argentina/overview",
-   "date": null,
    "publisher": "World Bank"
   },
   {

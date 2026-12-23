@@ -106,11 +106,13 @@
   "seats": 90
  },
  "partiesNote": {
-  "text": "In the November 2025 election 84 of the 90 seats went to independents and 3 to Yntymak. Candidates loyal to Japarov won a dominant majority, and the OSCE said that media pressure limited the voters' choice. The members now sit in groups: the governing coalition led by Mekenchil, and two other groups, Ala-Too and Adilet Kyrgyzstan (renamed Ishenim in March 2026). Four members are ungrouped and three seats are vacant.",
+  "text": "In the November 2025 election 84 of the 90 seats went to independents and 3 to Yntymak. Candidates loyal to Japarov won a dominant majority, and the OSCE said that media pressure limited the voters' choice. The members now sit in groups: the governing coalition led by Mekenchil, and two other groups, Ala-Too and Adilet Kyrgyzstan (renamed Ishenim in March 2026). All of them together proposed the speaker who was elected in February 2026. Four members are ungrouped and three seats are vacant.",
   "refs": [
    2,
    14,
-   15
+   15,
+   24,
+   25
   ]
  },
  "parties": [
@@ -127,7 +129,7 @@
    "refs": [
     14,
     15,
-    24
+    26
    ]
   },
   {
@@ -139,7 +141,7 @@
    "aims": [],
    "refs": [
     15,
-    25
+    27
    ]
   },
   {
@@ -151,7 +153,7 @@
    "aims": [],
    "refs": [
     15,
-    26
+    28
    ]
   },
   {
@@ -167,30 +169,33 @@
    ],
    "refs": [
     15,
-    27,
-    28
+    29,
+    30
    ]
   },
   {
    "name": "Ala-Too",
    "short": "Ala-Too",
-   "role": "opposition",
+   "role": "support",
    "position": null,
    "seats": 15,
    "aims": [],
    "refs": [
-    15
+    15,
+    25
    ]
   },
   {
    "name": "Adilet Kyrgyzstan",
    "short": "Adilet",
-   "role": "opposition",
+   "role": "support",
    "position": null,
    "seats": 14,
    "aims": [],
    "refs": [
-    15
+    15,
+    24,
+    25
    ]
   }
  ],
@@ -364,6 +369,18 @@
    "title": "Energy in Kyrgyzstan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1364243529",
    "date": "2026-07-15"
+  },
+  {
+   "title": "Adilet Kyrgyzstan deputy group changes its name to Ishenim",
+   "url": "https://24.kg/english/365470_Adilet_Kyrgyzstan_deputy_group_changes_its_name_to_Ishenim/amp",
+   "date": "2026-03-11",
+   "publisher": "24.kg"
+  },
+  {
+   "title": "Kyrgyz Parliament elects new speaker",
+   "url": "https://en.kabar.kg/news/kyrgyz-parliament-elects-new-speaker/",
+   "date": "2026-02-12",
+   "publisher": "Kabar"
   },
   {
    "title": "Mekenchil",

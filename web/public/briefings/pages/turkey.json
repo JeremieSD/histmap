@@ -19,25 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Erdoğan has been president since 2014 and was re-elected in 2023. His AK Party governs with the support of the MHP and two small parties. Observers describe Turkey as a competitive authoritarian system, with jailed opposition politicians and repressed protests. In May 2026 an appeals court annulled the 2023 congress of the Republican People's Party (CHP). That removed its chairman, Özgür Özel, in favour of Kemal Kılıçdaroğlu. Özel then founded the New Party (YENİ) in July, and most CHP deputies joined it; it now has 89 seats and the CHP 43. The Istanbul mayor, Ekrem İmamoğlu, is in jail. Police raided the opposition channels Halk TV in October and Sözcü TV in November.",
+   "text": "Erdoğan has been president since 2014 and was re-elected in 2023. His AK Party governs with the support of the MHP and two small parties. Observers describe Turkey as a competitive authoritarian system, with jailed opposition politicians and repressed protests. In May 2026 an appeals court annulled the 2023 congress of the Republican People's Party (CHP). That removed its chairman, Özgür Özel, in favour of Kemal Kılıçdaroğlu. Özel then founded the New Party (YENİ) in July, and most CHP deputies joined it; it now has 89 seats and the CHP 43. The Istanbul mayor, Ekrem İmamoğlu, is in jail. In December Erdoğan renewed his call for a new constitution. Police raided the opposition channels Halk TV in October and Sözcü TV in November.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Inflation remains the main problem: it was 34.9% in 2025 and still 30.1% in November 2026. The economy grew by 3% in the third quarter, helped by a rebound in farming, but the OECD expects growth to slow to 2.7% in 2026. Slow productivity growth and high inflation are long-standing limits on growth. Foreign pressure also matters: in July the United States put a 12.5% tariff on Turkey, citing alleged forced labour in supply chains, and in the autumn it sanctioned Turkish banks and firms for dealings with Iran.",
+   "text": "Inflation remains the main problem: it was 34.9% in 2025 and still 30.1% in November 2026. The economy grew by 3% in the third quarter, helped by a rebound in farming, but the OECD expects growth to slow to 2.7% in 2026. Slow productivity growth and high inflation are long-standing limits on growth. Foreign pressure also matters: in July the United States put a 12.5% tariff on Turkey, citing alleged forced labour in supply chains, and in the autumn it punished a Turkish investment bank and several firms for dealings with Iran.",
    "refs": [
     1,
     2,
-    6,
     7,
     8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -45,8 +46,8 @@
    "text": "Turkey is in a peace process with the Kurdistan Workers' Party (PKK). In August parliament passed a law that gives thousands of PKK members a conditional amnesty once the group gives up all weapons, and PKK fighters left four sites in northern Iraq in October and 14 more in November. In early December the state had not yet confirmed the disarmament, which the law demands. Other incidents in 2026 include school shootings (12 dead in Kahramanmaraş in April), a gun attack in Afyonkarahisar in November that killed eight, and raids on Islamic State suspects. In September police raided LGBTQ bars and activists' homes in a crackdown that Erdoğan announced.",
    "refs": [
     2,
-    10,
-    11
+    11,
+    12
    ]
   },
   {
@@ -62,16 +63,17 @@
    "likelihood": "likely",
    "text": "Parliamentary and presidential elections are held by May 2028. Vice President Yılmaz said in November that the governing alliance agrees on Erdoğan as candidate, and that the vote could come one or two months earlier.",
    "refs": [
-    28,
     29,
-    30
+    30,
+    31
    ]
   },
   {
    "likelihood": "possible",
    "text": "The governing alliance changes the constitution so that Erdoğan can run again. He is limited to two terms unless a snap election is called, and there is speculation that an amendment could change this.",
    "refs": [
-    30
+    6,
+    31
    ]
   },
   {
@@ -79,8 +81,8 @@
    "text": "The PKK peace process moves on to full disarmament and use of the amnesty law, as the August law and the withdrawals from sites in northern Iraq point to. The state has not confirmed the disarmament yet, and a senior PKK leader wants its founder freed first.",
    "refs": [
     2,
-    10,
-    21
+    11,
+    22
    ]
   },
   {
@@ -98,9 +100,9 @@
    "date": "2028-05",
    "text": "Latest date for the parliamentary and presidential elections, which may come one or two months earlier",
    "refs": [
-    28,
     29,
-    30
+    30,
+    31
    ]
   }
  ],
@@ -119,7 +121,7 @@
    3,
    4,
    5,
-   39
+   40
   ]
  },
  "parties": [
@@ -135,8 +137,8 @@
    ],
    "refs": [
     3,
-    30,
-    40
+    31,
+    41
    ]
   },
   {
@@ -151,7 +153,7 @@
    ],
    "refs": [
     3,
-    18
+    19
    ]
   },
   {
@@ -183,7 +185,7 @@
    ],
    "refs": [
     3,
-    41
+    42
    ]
   },
   {
@@ -199,7 +201,7 @@
    "refs": [
     2,
     3,
-    42
+    43
    ]
   },
   {
@@ -215,7 +217,7 @@
    ],
    "refs": [
     3,
-    43
+    44
    ]
   },
   {
@@ -229,7 +231,7 @@
    ],
    "refs": [
     3,
-    39
+    40
    ]
   }
  ],
@@ -237,14 +239,14 @@
   "text": "The main armed conflict, with the Kurdistan Workers' Party (PKK), is ending. The PKK declared a ceasefire in March 2025 and in May 2025 announced that it would abandon armed struggle and disband. In August 2026 Turkey passed a law that gives thousands of its members a conditional amnesty once it gives up all weapons, and in October and November PKK fighters left 18 sites in northern Iraq. Small Marxist and Maoist groups are described as still carrying out low-level attacks, and the state keeps arresting Islamic State suspects. Turkish forces also hold ground in northern Syria around Jarabulus and al-Bab. The Uppsala Conflict Data Program counted one death in 2025 and none up to the end of September 2026.",
   "refs": [
    2,
-   11,
    12,
    13,
    14,
    15,
    16,
    17,
-   18
+   18,
+   19
   ],
   "groups": [
    {
@@ -261,14 +263,14 @@
     "now": "Declared a ceasefire in March 2025 and announced in May 2025 that it would disband. Its fighters left 18 sites in northern Iraq in October and November 2026. An amnesty law of August 2026 depends on the group giving up all its weapons, which the state has not confirmed.",
     "refs": [
      2,
-     10,
      11,
      12,
-     17,
+     13,
      18,
      19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -281,8 +283,8 @@
     "aims": [],
     "now": "Part of a low-level Maoist insurgency that began in 1972 and has killed more than 700 people in total. Its armed wing is the Liberation Army of the Workers and Peasants of Turkey. The state treats it as a terrorist organisation.",
     "refs": [
-     14,
-     22
+     15,
+     23
     ]
    },
    {
@@ -295,8 +297,8 @@
     "aims": [],
     "now": "The most significant of the Maoist organisations in Turkey. It has two armed wings, the People's Partisan Forces and the People's Liberation Army.",
     "refs": [
-     14,
-     23
+     15,
+     24
     ]
    },
    {
@@ -311,9 +313,9 @@
     ],
     "now": "Has fought the state since 1990, with over 100 deaths, and its attacks have included suicide bombers. Turkey, the US, the UK, the EU and Japan list it as a terrorist group.",
     "refs": [
-     15,
-     24,
-     25
+     16,
+     25,
+     26
     ]
    },
    {
@@ -329,9 +331,9 @@
     "now": "Its Turkey Province, formed in 2019, is far less active than other IS provinces and was reported in 2026 to have lost its status as a province. Authorities still arrest suspects: 324 in one round of raids in 47 provinces.",
     "refs": [
      2,
-     13,
-     26,
-     27
+     14,
+     27,
+     28
     ]
    }
   ]
@@ -343,18 +345,18 @@
     "title": "Population",
     "text": "Turkey has about 88 million people by the UN count; the official Turkish figure of 86.5 million leaves out about 2.2 million Syrian refugees. The UN expects a peak of 91.4 million around 2047, then a fall to 65 million by 2100. Turkish figures show fertility of 1.42 children per woman in 2025, an all-time low; the UN assumes about 1.6. The median age rises from 34 to 44 by 2050, and people aged 65 or more double from 11% to 22%, while working-age people fall from 69% to 63%: fewer workers will pay for pensions and care. The government declared 2025 the Year of the Family and the next ten years the Decade of Family and Population, with parental leave, payments and loans. Parents call the support too small; demographers link the fall to urbanisation, women's education and inflation.",
     "refs": [
-     31,
-     32
+     32,
+     33
     ]
    },
    {
     "title": "AI and work",
     "text": "Turkey's first AI strategy ran from 2021 to 2025, with six priorities, 24 objectives and 119 measures, and an AI Action Plan for 2026 to 2030 has taken its place. In schools, a national system, YAZEK, requires an ethical review before any AI tool is used in a classroom. Use by people is rising but still below the world level: 17% of people aged 15 to 64 used a generative AI tool in early 2026, up from 13% a year earlier, against 18.8% worldwide. The World Bank says that in low- and middle-income countries AI puts about 4.5% of jobs at risk of automation, while it can make 16.2% of jobs clearly more productive; in a country with slow productivity growth, the gain is more likely to come from helping workers than from replacing them.",
     "refs": [
-     33,
      34,
      35,
-     36
+     36,
+     37
     ]
    },
    {
@@ -362,8 +364,8 @@
     "text": "Turkey is one of the 20 largest economies in the world, with growth of 5.4% a year on average from 2002 to 2022. Since the mid-2010s productivity growth has fallen, and since 2016 poverty reduction has slowed. Inflation of 34.9% in 2025 is the central problem. The 2023 earthquakes killed more than 50,000 people and left reconstruction needs of about $81.5 billion, and about 70% of Turks live in the first and second seismic zones. Turkey's growth depends on whether it can bring down prices and raise productivity before the workforce shrinks.",
     "refs": [
      2,
-     6,
-     36
+     7,
+     37
     ]
    },
    {
@@ -371,8 +373,8 @@
     "text": "Heat waves and droughts are the main hazards, with temperatures above 50 degrees in 2025 and a threat to the water supply of some cities. Turkey hosted the UN climate conference in 2026. At home its net zero target is 2053, but the path to it is unclear and there is no plan to phase out coal. Coal, cars and lorries give more than a third of its emissions of about 600 million tonnes. Over half of the installed electricity capacity is renewable, and wind gives a tenth of electricity and hydropower a fifth, though hydropower falls in drought years. More drought would therefore weaken one of its main clean sources.",
     "refs": [
      1,
-     37,
-     38
+     38,
+     39
     ]
    },
    {
@@ -380,8 +382,8 @@
     "text": "The end of the PKK war would close a conflict that began in 1978, and 19% of Turks are Kurds. Whether the amnesty and disarmament hold decides whether that conflict really ends. Elections are due by May 2028. Turkey also sits next to wars in Syria and Iran, and it has to deal with 2.2 million Syrian refugees.",
     "refs": [
      2,
-     12,
-     32
+     13,
+     33
     ]
    }
   ]
@@ -412,6 +414,12 @@
    "url": "https://www.istiklal.com.tr/gundem/mecliste-9-sandalye-bos-kaldi-ak-parti-ve-yeni-partinin-vekil-sayisi-dustu-1113172h",
    "date": "2026-12-12",
    "publisher": "İstiklal"
+  },
+  {
+   "title": "Türkiye needs new constitution to break free from military rule legacy: Erdogan",
+   "url": "https://www.turkiyetoday.com/nation/turkiye-needs-new-constitution-to-break-free-from-military-rule-legacy-erdogan-3235002",
+   "date": "2026-12-21",
+   "publisher": "Türkiye Today"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",

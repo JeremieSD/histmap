@@ -44,9 +44,10 @@
   },
   {
    "title": "Society",
-   "text": "Migrant boat disasters continued in 2026. 15 people died after a collision with a coast guard vessel off Chios in February, 12 died off Lesbos and Samos in October, and twenty were found dead near Crete in November. Wildfires hit Crete and Salamis in the summer. In April the government announced a ban on social media for children under 15, to start in 2027.",
+   "text": "Migrant boat disasters continued in 2026. Fifteen people died after a collision with a coast guard vessel off Chios in February, twelve died off Lesbos and Samos in October, and twenty were found dead near Crete in November. Wildfires hit Crete and Salamis in the summer. In October Parliament passed a ban on social media for children under 15, only with the votes of New Democracy; it starts on 1 January 2027.",
    "refs": [
-    1
+    1,
+    14
    ]
   },
   {
@@ -63,7 +64,7 @@
    "text": "A parliamentary election takes place by 25 July 2027. Mitsotakis has said he intends to call it in the spring, so it may come before the legal deadline.",
    "refs": [
     3,
-    17
+    18
    ]
   },
   {
@@ -77,33 +78,41 @@
    "likelihood": "likely",
    "text": "The ban on social media for children under 15 starts in 2027, as the government has announced.",
    "refs": [
-    1
+    1,
+    14
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether New Democracy keeps its majority is undecided. The election uses a majority bonus system that usually produces one-party governments, but the opposition is split among many parties.",
+   "text": "Whether New Democracy keeps its majority is undecided. The election system gives extra seats to the largest party, but the December polls, with 28% to 29%, leave New Democracy far from a majority of its own.",
    "refs": [
     2,
-    18
+    6
    ]
   }
  ],
  "calendar": [
+  {
+   "date": "2027-01-01",
+   "text": "Ban on social media for children under 15 starts",
+   "refs": [
+    14
+   ]
+  },
   {
    "date": "2027-07-25",
    "text": "Latest date for the parliamentary election. Mitsotakis says he plans to call it in the spring",
    "refs": [
     2,
     3,
-    17
+    18
    ]
   },
   {
    "date": "2030-01",
    "text": "Next presidential election by Parliament, latest expected date",
    "refs": [
-    17
+    18
    ]
   }
  ],
@@ -121,9 +130,9 @@
   "refs": [
    2,
    3,
-   28,
    29,
-   30
+   30,
+   31
   ]
  },
  "parties": [
@@ -135,13 +144,13 @@
    "seats": 156,
    "aims": [
     "Revise the Constitution: one six-year term for the President, evaluation of civil servants instead of permanent tenure, and a fiscal-balance rule",
-    "Ban social media for children under 15 from 2027"
+    "Allow non-state universities, not only branches of foreign ones"
    ],
    "refs": [
     1,
     2,
-    31,
-    32
+    32,
+    33
    ]
   },
   {
@@ -157,8 +166,8 @@
    ],
    "refs": [
     2,
-    33,
-    34
+    34,
+    35
    ]
   },
   {
@@ -174,7 +183,7 @@
    ],
    "refs": [
     2,
-    35
+    36
    ]
   },
   {
@@ -207,7 +216,7 @@
    ],
    "refs": [
     2,
-    36
+    37
    ]
   },
   {
@@ -224,7 +233,7 @@
    ],
    "refs": [
     2,
-    37
+    38
    ]
   },
   {
@@ -241,7 +250,7 @@
    ],
    "refs": [
     2,
-    38
+    39
    ]
   },
   {
@@ -256,8 +265,8 @@
     "Double doctors’ pay and hire to fill 20,000 posts in public health"
    ],
    "refs": [
-    29,
-    39
+    30,
+    40
    ]
   },
   {
@@ -271,8 +280,8 @@
     "Abolish the solidarity levy and restore the Christmas and Easter bonuses"
    ],
    "refs": [
-    30,
-    40
+    31,
+    41
    ]
   },
   {
@@ -289,16 +298,17 @@
    ],
    "refs": [
     5,
-    41
+    42
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict is going on in Greece. Extremist groups emerged after the military dictatorship of 1967 to 1974, most prominently the far-left Revolutionary Organization 17 November, which targeted U.S., British and Greek officials in a campaign of assassinations and bombings. Police arrested members of the group.",
+  "text": "No armed conflict is going on in Greece. Extremist groups emerged after the military dictatorship of 1967 to 1974, most prominently the far-left Revolutionary Organization 17 November, which targeted U.S., British and Greek officials in a campaign of assassinations and bombings. Police arrested members of the group. On 1 July 2026 a firebombing of the homes of New Democracy members in Thessaloniki killed one person and injured three.",
   "refs": [
-   14,
+   1,
    15,
-   16
+   16,
+   17
   ],
   "groups": []
  },
@@ -337,9 +347,9 @@
     "title": "Climate and energy",
     "text": "Greece faces more drought, flooding, wildfires and sea level rise, and its ecosystems are already close to their environmental limits. More heat will raise the demand for air conditioning, which has caused power cuts before, in 2017 and 2020. The country has no nuclear plant but is moving fast to renewables: they supplied 46% of its electricity in 2022, up from 11% in 2011. The plan is a capacity of 28 GW and over 61% of electricity consumption by 2030, and 65 GW by 2050.",
     "refs": [
-     18,
      26,
-     27
+     27,
+     28
     ]
    }
   ]
@@ -417,6 +427,12 @@
    "publisher": "PowerGame"
   },
   {
+   "title": "Greece Passes Social Media Ban for Children Under 15",
+   "url": "https://www.tovima.com/politics/greece-passes-social-media-ban-for-children-under-15/",
+   "date": "2026-10-23",
+   "publisher": "To Vima"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -435,11 +451,6 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Greece",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392638037",
-   "date": "2026-12-21"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -481,6 +492,11 @@
    "title": "Climate change in Greece",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391205365",
    "date": "2026-12-13"
+  },
+  {
+   "title": "Greece",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392638037",
+   "date": "2026-12-21"
   },
   {
    "title": "Renewable energy in Greece",

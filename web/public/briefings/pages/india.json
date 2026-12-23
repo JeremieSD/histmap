@@ -49,9 +49,10 @@
   },
   {
    "title": "Security",
-   "text": "Security forces killed two Lashkar-e-Taiba commanders in Jammu and Kashmir, one of them the planner of the 2025 Pahalgam attack. An attack by militants on a checkpoint in Kulgam in November injured three CRPF (federal paramilitary) personnel. Clashes continue in Manipur, where three people died on 19 October. After an attempted hijacking of a Flydubai flight, the National Investigation Agency, the national anti-terror body, opened a case in October.",
+   "text": "India says that its forces killed two Lashkar-e-Taiba commanders in Jammu and Kashmir, one of them the planner of the 2025 Pahalgam attack; Pakistan's army then presented the alleged planner to journalists, alive. An attack by militants on a checkpoint in Kulgam in November injured three CRPF (federal paramilitary) personnel. Clashes continue in Manipur, where three people died on 19 October. After an attempted hijacking of a Flydubai flight, the National Investigation Agency, the national anti-terror body, opened a case in October.",
    "refs": [
-    1
+    1,
+    13
    ]
   },
   {
@@ -277,7 +278,6 @@
  "armed": {
   "text": "India has several separate armed conflicts. In the north-east, insurgency has declined rapidly since the mid-2010s, but separatist groups remain, and since May 2023 ethnic violence between Meitei and Kuki-Zo people in Manipur has killed 306 people by government count (as of 3 September 2026). In Jammu and Kashmir, Pakistan-based militant groups are engaged in the insurgency; Lashkar-e-Taiba, Jaish-e-Mohammed and Hizbul Mujahideen are linked to Pakistan's intelligence service, the ISI. India declared victory over the Maoist (Naxalite) insurgency on 30 March 2026, after almost 60 years; two of its commanders are still at large and say that they will fight on. The Uppsala Conflict Data Program counted 609 deaths in 2025 and 77 in the first nine months of 2026.",
   "refs": [
-   13,
    14,
    15,
    16,
@@ -285,7 +285,8 @@
    18,
    19,
    20,
-   21
+   21,
+   22
   ],
   "groups": [
    {
@@ -301,8 +302,8 @@
     "now": "The UN lists it as a terrorist group. It is blamed for the 2008 Mumbai attacks, the 2025 Pahalgam attack and the 2026 Kulgam attack, and is often described as a proxy that Pakistan's intelligence service uses against India. India says that it killed two of its commanders in 2026.",
     "refs": [
      1,
-     16,
-     22,
+     13,
+     17,
      23,
      24
     ]
@@ -335,8 +336,8 @@
     ],
     "now": "Has attacked civilian, economic and military targets in India since 2000. Pakistan banned it in 2002, but it has reportedly kept operating, and it is allegedly backed by Pakistan's intelligence service.",
     "refs": [
-     17,
-     19,
+     18,
+     20,
      27
     ]
    },
@@ -352,8 +353,8 @@
     ],
     "now": "Fighting in the Kashmir insurgency since 1989 and claiming armed attacks there. India, the United States, the EU and Canada list it as a terrorist organisation.",
     "refs": [
-     18,
      19,
+     20,
      28
     ]
    },
@@ -370,8 +371,8 @@
     "now": "Banned by the Indian government. It is one of the Meitei groups in a state where ethnic violence has continued since May 2023; three people died in Manipur on 19 October 2026.",
     "refs": [
      1,
-     15,
-     19,
+     16,
+     20,
      29
     ]
    },
@@ -387,7 +388,7 @@
     ],
     "now": "Has been a party to the Suspension of Operations agreement with India and Manipur since 22 August 2008, which confines its fighters to camps in the Manipur hills.",
     "refs": [
-     19,
+     20,
      30
     ]
    },
@@ -403,7 +404,7 @@
     ],
     "now": "Signed a peace accord with the Indian government. Only the K-YA faction is still actively fighting.",
     "refs": [
-     14,
+     15,
      31,
      32
     ]
@@ -420,7 +421,7 @@
     ],
     "now": "A pro-truce faction has surrendered; the ULFA-I faction is still active. India banned it and has designated it a terrorist organisation since 1990.",
     "refs": [
-     14,
+     15,
      33
     ]
    },
@@ -551,6 +552,12 @@
    "publisher": "The Nation (Thailand)"
   },
   {
+   "title": "Pakistan Army Presents SSG Commando Before Media Who India Claimed To Have Killed",
+   "url": "https://wenewsenglish.com/pakistan-army-presents-ssg-commando-before-media-who-india-claimed-to-have-killed/",
+   "date": "2026-10",
+   "publisher": "WE News English"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -606,12 +613,6 @@
    "url": "https://www.ecoi.net/en/document/2145076.html",
    "date": "2026-05-01",
    "publisher": "US Department of State, on ecoi.net"
-  },
-  {
-   "title": "Pakistan Army Presents SSG Commando Before Media Who India Claimed To Have Killed",
-   "url": "https://wenewsenglish.com/pakistan-army-presents-ssg-commando-before-media-who-india-claimed-to-have-killed/",
-   "date": "2026-10",
-   "publisher": "WE News English"
   },
   {
    "title": "The Resistance Front",

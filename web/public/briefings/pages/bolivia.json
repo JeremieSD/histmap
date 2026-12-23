@@ -32,7 +32,7 @@
   },
   {
    "title": "Economy",
-   "text": "The economy is shrinking: GDP was 3.27% lower in the first half of 2026 than a year earlier. The statistics office blames 53 days of road blockades and a lack of fuel. The World Bank estimates minus 3.2% for all of 2026, after minus 1.6% in 2025. Inflation has slowed, from 20.96% in November 2025 to 7.83% in November 2026. The government cut a part of the fuel subsidy and gave up the fixed exchange rate, and in September the Assembly approved an IMF loan of $1.9 billion. On 31 October Paz declared a national state of emergency because of damage from El Niño. The Assembly did not vote on the 2027 budget, so the government puts it into effect by itself on 1 January.",
+   "text": "The economy is shrinking: GDP was 3.27% lower in the first half of 2026 than a year earlier. The statistics office blames 53 days of road blockades and a lack of fuel. The World Bank expects minus 2.8% for all of 2026, after minus 1.6% in 2025, and another fall in 2027. Inflation has slowed, from 20.96% in November 2025 to 7.83% in November 2026. The government cut a part of the fuel subsidy and gave up the fixed exchange rate, and in September the Assembly approved an IMF loan of $1.9 billion. On 31 October Paz declared a national state of emergency because of damage from El Niño. The Assembly did not vote on the 2027 budget, so the government puts it into effect by itself on 1 January.",
    "refs": [
     1,
     3,
@@ -40,7 +40,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
    ]
   },
   {
@@ -61,10 +62,11 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The economy shrinks again in 2026 and then recovers. The World Bank forecasts a fall of 3.2% in 2026 and growth of 4% in 2027 and 3.2% in 2028.",
+   "text": "The economy shrinks in 2026 and again in 2027. The World Bank forecasts a fall of 2.8% in 2026 and of 1.4% in 2027, and growth of only 0.6% in 2028. The IMF expects nearly the same: minus 3% and minus 1.5%.",
    "refs": [
-    8,
-    10
+    10,
+    12,
+    16
    ]
   },
   {
@@ -74,7 +76,7 @@
     2,
     5,
     6,
-    15
+    17
    ]
   },
   {
@@ -99,7 +101,7 @@
    "date": "2030-11",
    "text": "Latest date for the next general election",
    "refs": [
-    15
+    17
    ]
   }
  ],
@@ -135,8 +137,8 @@
    ],
    "refs": [
     2,
-    24,
-    25
+    26,
+    27
    ]
   },
   {
@@ -153,8 +155,8 @@
    ],
    "refs": [
     2,
-    26,
-    27
+    28,
+    29
    ]
   },
   {
@@ -172,8 +174,8 @@
     2,
     6,
     7,
-    28,
-    29
+    30,
+    31
    ]
   },
   {
@@ -190,8 +192,8 @@
     2,
     5,
     6,
-    30,
-    31
+    32,
+    33
    ]
   },
   {
@@ -207,9 +209,9 @@
    ],
    "refs": [
     2,
-    32,
-    33,
-    34
+    34,
+    35,
+    36
    ]
   },
   {
@@ -224,7 +226,7 @@
    ],
    "refs": [
     2,
-    35
+    37
    ]
   }
  ],
@@ -232,9 +234,9 @@
   "text": "Bolivia has no armed conflict of its own, though the Brazilian drug war, which began in 1992, reaches it. Bombings of banks and public places have happened from time to time since the 1960s, causing property damage. Police have also acted against drug trafficking: they arrested the suspected cartel leader Sebastián Marset in March 2026, and on 7 December 2026 they repelled an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, an attempt to free a Brazilian trafficker. Some movements ask for autonomy: Nación Camba wants a state of Santa Cruz, and the Monkoxɨ people of Lomerío want autonomy.",
   "refs": [
    1,
-   12,
    13,
-   14
+   14,
+   15
   ],
   "groups": []
  },
@@ -245,35 +247,35 @@
     "title": "Population",
     "text": "The median age is 25, and women have 2.5 children on average, down from 6.3 in 1960. The UN expects the rate to reach 2.1 in 2050 and 1.8 in 2100. The population still grows, from 12.8 million (the UN estimate; the 2024 census counted about 11 million) to 16.1 million in 2050, and peaks near 17.9 million around 2086. The share of working age rises from 65% to 67% by 2050 and the share of people aged 65 or more from 6% to 10%. The World Bank calls this a demographic dividend, but it pays only if the economy makes jobs for the many young people who enter the labour market each year.",
     "refs": [
-     16,
-     17
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "Only about 13% of Bolivians aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world (Microsoft's estimate). The ILO counts 24% of workers in occupations that AI can change, but only 0.6% in jobs where most tasks could be automated, a very small share. The limits are the ones that the World Bank names for developing countries: electricity, internet and skills. Rural electricity coverage is among the lowest in Latin America, and the state targets universal access by 2030.",
     "refs": [
-     17,
-     18,
      19,
      20,
-     21
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Economy",
     "text": "After the end of the commodity boom in 2014, Bolivia lived on public spending, which raised debt and used up almost all reserves, while gas output fell and mineral exports stayed weak. The economy has shrunk since 2024, and in 2026 the government is carrying out a plan of stabilisation and reform that gives more room to private business. The World Bank warns of risks from commodity prices, climate and social unrest as the state moves away from an economy built on resource income and shrinks its large state sector. The country has deposits of gas, tin, silver, zinc and lithium.",
     "refs": [
-     17
+     19
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Twenty percent of the world's tropical glaciers lie in Bolivia, and they are melting faster than experts predicted: the Chacaltaya glacier lost two thirds of its volume from 1990, and the warming of the Andes has tripled since 1980 to about 0.33 °C per decade. Water shortages already hit farming towns in the mountains, while droughts, floods and forest fires grow worse. Deforestation, mostly for commercial farming, adds to the damage. About 65% of the electricity comes from thermal plants, and hydropower gives 35%, below the Latin American average of 51%.",
     "refs": [
-     21,
-     22,
-     23
+     23,
+     24,
+     25
     ]
    }
   ]
@@ -342,6 +344,12 @@
    "publisher": "eju.tv"
   },
   {
+   "title": "Macro Poverty Outlook: Bolivia, October 2026",
+   "url": "https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-bol.pdf",
+   "date": "2026-10",
+   "publisher": "World Bank"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -355,6 +363,12 @@
    "title": "Terrorism in Bolivia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1317329296",
    "date": "2025-10-17"
+  },
+  {
+   "title": "FMI: Bolivia decrecerá un 3% en 2026 y otro 1,5% en 2027",
+   "url": "https://correodelsur.com/economia/20261014/fmi-bolivia-decrecera-un-3-en-2026-y-otro-1-5-en-2027.html",
+   "date": "2026-10-14",
+   "publisher": "Correo del Sur"
   },
   {
    "title": "List of next general elections",

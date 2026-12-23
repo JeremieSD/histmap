@@ -24,13 +24,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Meloni's coalition of Brothers of Italy, Lega and Forza Italia has governed since October 2022, and in September 2026 it became the longest-serving government in the history of the republic. In March 2026 voters rejected, with 54%, its reform to separate the careers of judges and prosecutors, which was a political setback for Meloni. A new electoral law, passed in October by 227 votes to 164 against the protest of the opposition, gives a bonus of seats to the largest coalition with at least 42% of the vote. The parties are moving into two blocs, with the Democratic Party and the Five Star Movement in an emerging centre-left bloc; Action forms a separate centre list.",
+   "text": "Meloni's coalition of Brothers of Italy, Lega and Forza Italia has governed since October 2022, and in September 2026 it became the longest-serving government in the history of the republic. In March 2026 voters rejected, with 54%, its reform to separate the careers of judges and prosecutors, which was a political setback for Meloni. A new electoral law, passed in October by 227 votes to 164 against the protest of the opposition, gives a bonus of seats to the largest coalition with at least 42% of the vote. On 21 December a court in Turin sent the law to the Constitutional Court. The parties are moving into two blocs, with the Democratic Party and the Five Star Movement in an emerging centre-left bloc; Action forms a separate centre list.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -38,13 +39,13 @@
    "text": "Growth is slow: 0.6% in 2025, and the OECD forecasts 0.8% in 2026; output rose by 0.1% in the third quarter. Inflation jumped from 1.5% in 2025 to 5.4% in November, and unemployment was 6.5% in October. The government won a confidence vote on the 2027 budget in the Chamber on 21 December; Parliament must pass it by the end of the year. Italy relies on export-oriented manufacturing by small and medium-sized firms. The government has kept measures against high energy costs, cut taxes for households and firms, and replaced the Citizens' Income with stricter welfare schemes.",
    "refs": [
     3,
-    6,
     7,
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -69,14 +70,14 @@
    "text": "A general election takes place by 22 December 2027, the first under the 2026 law. Meloni says she will seek a second term.",
    "refs": [
     3,
-    18
+    19
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy stays weak: the OECD forecasts growth of 0.8% in 2026, 0.6% in 2027 and 0.9% in 2028.",
    "refs": [
-    8
+    9
    ]
   },
   {
@@ -88,9 +89,11 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether the Democratic Party and the Five Star Movement form one united centre-left coalition is undecided. The bloc is still emerging, and the seat bonus rewards a single large coalition.",
+   "text": "Whether the Democratic Party and the Five Star Movement form one united centre-left coalition is undecided. In December the two blocs were close in the polls, but Elly Schlein and Giuseppe Conte disagreed about arms for Ukraine and about who leads.",
    "refs": [
-    3
+    3,
+    20,
+    21
    ]
   }
  ],
@@ -101,14 +104,14 @@
    "refs": [
     2,
     3,
-    18
+    19
    ]
   },
   {
    "date": "2029-01",
    "text": "Presidential election, expected date",
    "refs": [
-    18
+    19
    ]
   }
  ],
@@ -125,9 +128,9 @@
   "text": "Seats are those of the parliamentary groups. Us Moderates, a small centrist party, and Italia Viva sit in groups with other small parties; Us Moderates votes with the government but has no group in it. National Future, formed in February 2026 by Roberto Vannacci, has 9 deputies who sit in the Mixed group.",
   "refs": [
    2,
-   29,
-   30,
-   31
+   32,
+   33,
+   34
   ]
  },
  "parties": [
@@ -144,7 +147,7 @@
    ],
    "refs": [
     2,
-    32
+    35
    ]
   },
   {
@@ -159,7 +162,7 @@
    ],
    "refs": [
     2,
-    33
+    36
    ]
   },
   {
@@ -174,7 +177,7 @@
    ],
    "refs": [
     2,
-    34
+    37
    ]
   },
   {
@@ -191,9 +194,9 @@
    ],
    "refs": [
     2,
-    29,
-    35,
-    36
+    32,
+    38,
+    39
    ]
   },
   {
@@ -203,14 +206,17 @@
    "position": "Centre-left, social democratic",
    "seats": 68,
    "aims": [
-    "Progressive taxation, green policy and a pro-European line",
-    "Action on social and economic inequality and workers' rights",
-    "A broad centre-left coalition against the government"
+    "A legal minimum wage of €9 an hour",
+    "Equal parental leave for both parents, and shorter working hours at the same pay",
+    "Three billion euros more a year for public health, to hire doctors and nurses",
+    "Lower energy costs through faster growth of renewables"
    ],
    "refs": [
     2,
     3,
-    37
+    40,
+    41,
+    42
    ]
   },
   {
@@ -226,7 +232,7 @@
    ],
    "refs": [
     2,
-    38
+    43
    ]
   },
   {
@@ -243,9 +249,9 @@
    "refs": [
     2,
     5,
-    39,
-    40,
-    41
+    44,
+    45,
+    46
    ]
   },
   {
@@ -261,7 +267,7 @@
    ],
    "refs": [
     2,
-    42
+    47
    ]
   },
   {
@@ -276,7 +282,7 @@
     "Monetary sovereignty and criticism of the EU Stability and Growth Pact"
    ],
    "refs": [
-    31
+    34
    ]
   },
   {
@@ -291,18 +297,18 @@
    ],
    "refs": [
     2,
-    30
+    33
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Italy, and violent crime is rare: the homicide rate was 0.51 per 100,000 in 2021, among the lowest in Europe. Three large mafia-like organisations are active: the Camorra from Campania, the 'Ndrangheta from Calabria and Cosa Nostra from Sicily. Several regional movements, for example in Veneto, Sardinia, Sicily and South Tyrol, ask for more autonomy or independence. The \"Years of Lead\" of political terrorism ended at the close of the 1980s; a new wave of sporadic episodes began at the end of the 1990s and lasted until the early 2000s.",
   "refs": [
-   13,
    14,
    15,
    16,
-   17
+   17,
+   18
   ],
   "groups": []
  },
@@ -313,28 +319,28 @@
     "title": "Population",
     "text": "Italy has 1.2 children per woman, and the national figure for 2024 was 1.18, down again after a short rise to 1.46 in 2010. Tentative explanations include a lack of affordable childcare and norms about family and women's work. The UN expects the population to fall from 58.9 million now to 51.9 million in 2050 and 35.4 million in 2100. People aged 65 or more go from 26% to 37% by 2050, while those aged 15 to 64 fall from 63% to 52%: fewer workers will pay for more pensions. Italy has had large-scale immigration since the late 1980s, with 5.4 million foreign-born residents (9.2%) in 2024, but the UN projection still shows a fall.",
     "refs": [
-     19,
-     20
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
-    "text": "In early 2026, 30% of Italians aged 15 to 64 used a generative AI tool. The International Labour Organization (ILO) counts 37% of workers in occupations that generative AI can change, and 10.6% in jobs where most tasks could be automated. The AI industry reached a record €1.2 billion in 2024, 58% more than in 2023, and its use in industry grew faster again in 2025; manufacturing, banking and health care are the main users. Italy's national AI strategy for 2024 to 2026 has a pillar on modernising public services, and cities such as Messina and Milan run their own AI projects for city planning. One economic analysis says that AI and robotics could soften the loss of workers to ageing.",
+    "text": "In early 2026, 30% of Italians aged 15 to 64 used a generative AI tool. The International Labour Organization (ILO) counts 37% of workers in occupations that generative AI can change, and 10.6% in jobs where most tasks could be automated (2024). The AI industry reached a record €1.2 billion in 2024, 58% more than in 2023, and its use in industry grew faster again in 2025; manufacturing, banking and health care are the main users. Italy's national AI strategy for 2024 to 2026 has a pillar on modernising public services, and cities such as Messina and Milan run their own AI projects for city planning. One economic analysis says that AI and robotics could soften the loss of workers to ageing.",
     "refs": [
-     21,
-     22,
-     23,
      24,
-     25
+     25,
+     26,
+     27,
+     28
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Italy already feels heatwaves, drought and floods: a record 48.8 degrees in Sicily in August 2021 followed heavy rains in July, and Venice faces rising seas. In one survey 73% of Italian firms said weather events affected their work. The country depends on imported gas and some imported electricity, and transport is the sector with the most emissions. Renewables gave over 41% of electricity in 2025, with 40 GW of solar power installed by July 2025. A hotter, drier country that still buys much of its energy abroad is exposed to both supply shocks and heat.",
     "refs": [
-     26,
-     27,
-     28
+     29,
+     30,
+     31
     ]
    }
   ]
@@ -366,6 +372,12 @@
    "url": "https://www.ilfoglio.it/en/politics/2026/11/05/news/the-leader-of-azione-announces-the-launch-of-the-il-centro-list-and-is-already-looking-ahead-to-the-post-election-period--412740",
    "date": "2026-11-05",
    "publisher": "Il Foglio"
+  },
+  {
+   "title": "Il Melonellum finisce davanti alla Corte costituzionale",
+   "url": "https://lespresso.it/c/politica/2026/12/21/legge-elettorale-ricorso-tribunale-torino-consulta/66568",
+   "date": "2026-12-21",
+   "publisher": "L'Espresso"
   },
   {
    "title": "Italy",
@@ -435,6 +447,18 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "L'infinito braccio di ferro e l'allarme dei sondaggi: i calcoli di Pd e M5s",
+   "url": "https://www.avvenire.it/politica/linfinito-braccio-di-ferro-e-lallarme-dei-sondaggi-i-calcoli-di-pd-e-m5s_117432",
+   "date": "2026-12-20",
+   "publisher": "Avvenire"
+  },
+  {
+   "title": "Sondaggi, calano entrambe le coalizioni: chi sono gli outsider in crescita",
+   "url": "https://quifinanza.it/politica/sondaggi-politici-16-dicembre-2026/1028195/",
+   "date": "2026-12-16",
+   "publisher": "QuiFinanza"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -532,6 +556,18 @@
    "title": "Democratic Party (Italy)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390516122",
    "date": "2026-12-09"
+  },
+  {
+   "title": "Tre proposte sul welfare: salario minimo, congedo paritario e riduzione dell’orario di lavoro",
+   "url": "https://www.deputatipd.it/files/documenti/Tre%20proposte%20PD%20sul%20welfare_0.pdf",
+   "date": "2026-03",
+   "publisher": "Deputati PD"
+  },
+  {
+   "title": "Non faremo alla destra il favore di dividerci - L'intervista a Elly Schlein",
+   "url": "https://lespresso.it/c/politica/2026/09/04/elly-schlein-intervista-centrosinistra-campo-largo-dichiarazioni/64425",
+   "date": "2026-09-04",
+   "publisher": "L'Espresso"
   },
   {
    "title": "Five Star Movement",

@@ -30,30 +30,36 @@
   },
   {
    "title": "Economy",
-   "text": "Ukraine is among the poorest countries in Europe. Growth was 1.8% in 2025, and the World Bank expects 1.2% in 2026 and a faster recovery after that. Inflation was 12.7% in 2025 and 12.0% in November 2026. Much of the growth comes from the war industry. Foreign money keeps the state running: its own revenue covers only a third of the 2027 budget, which gives most to defence, and in April the EU approved a loan package of 90 billion euros. Russian attacks on energy led Zelenskyy to declare an energy emergency in January, and corruption remains an obstacle to joining the EU.",
+   "text": "Ukraine is among the poorest countries in Europe. Growth was 1.8% in 2025. For 2026 the World Bank expects 1.2%, but in October the National Bank of Ukraine forecast a fall of 0.4%, because of blocked sea ports and Russian attacks. Inflation was 12.7% in 2025 and 12.0% in November 2026. Foreign money keeps the state running: its own revenue covers only a third of the 2027 budget, which gives most to defence, and in April the EU approved a loan package of 90 billion euros. Russian attacks on energy led Zelenskyy to declare an energy emergency in January, and corruption remains an obstacle to joining the EU.",
    "refs": [
     1,
     2,
     5,
     6,
     7,
-    8
-   ]
-  },
-  {
-   "title": "Security",
-   "text": "Russian air attacks continue; one destroyed the National Chernobyl Museum in Kyiv in May. In December a car bomb in Kyiv killed four people, among them Brigadier General Serhiy Sirchenko. On 11 December US President Donald Trump announced a ceasefire for the New Year (31 December to 2 January) and Orthodox Christmas (6 to 8 January), and both sides confirmed it. An exchange of 3,404 prisoners agreed in Abu Dhabi began on 15 December, when 500 Ukrainian soldiers came home. In September Russia held legislative elections in the occupied areas it seized in 2022 for the first time.",
-   "refs": [
-    2,
+    8,
     9,
     10
    ]
   },
   {
-   "title": "Foreign relations",
-   "text": "Ukraine depends on Western money and arms. The US approved a $2.68 billion air defence sale in September, and 36 countries and the EU joined the Special Tribunal for the Crime of Aggression in May. Ties with neighbours are strained: Hungary and Slovakia stopped diesel exports in February, and Slovakia stopped emergency electricity, citing attacks on the Druzhba pipeline, Bulgaria said in June it would stop weapons supplies, and Poland's president stripped Zelenskyy of a state honour. South Korea recalled its ambassador in October after Ukraine revealed the transfer of North Korean prisoners of war to Seoul.",
+   "title": "Security",
+   "text": "Russian attacks on the ground largely stalled in 2026: the Institute for the Study of War puts the net gain at 83 square kilometres, after 4,866 in 2025. Air attacks continue; one destroyed the National Chernobyl Museum in Kyiv in May. In December a car bomb in Kyiv killed four people, among them Brigadier General Serhiy Sirchenko. In October a local ceasefire was agreed for the occupied city of Oleshky. With US mediation both sides agreed to three truces: 24 to 26 December, 31 December to 2 January and 6 to 8 January. An exchange of 3,404 prisoners agreed in Abu Dhabi began on 15 December, when 500 Ukrainian soldiers came home. In September Russia held legislative elections in the occupied areas it seized in 2022 for the first time.",
    "refs": [
-    2
+    2,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "title": "Foreign relations",
+   "text": "Ukraine depends on Western money and arms. The US approved a $2.68 billion air defence sale in September, and 36 countries and the EU joined the Special Tribunal for the Crime of Aggression in May. Ties with neighbours are strained: Hungary and Slovakia stopped diesel exports in February, citing attacks on the Druzhba pipeline, a dispute that ended when oil flowed again in April; Bulgaria said in June it would stop weapons supplies, and Poland's president stripped Zelenskyy of a state honour. South Korea recalled its ambassador in October after Ukraine revealed the transfer of North Korean prisoners of war to Seoul.",
+   "refs": [
+    2,
+    16
    ]
   }
  ],
@@ -68,33 +74,44 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth recovers only after 2026. The World Bank forecasts 1.2% for 2026, 4% for 2027 and 4.5% for 2028.",
+   "text": "The economy grows little or not at all in 2027. The World Bank cut its forecast for 2027 from 4% to 1.5% in October 2026, as it now expects the war to go on, and the National Bank of Ukraine forecasts 0.4%.",
    "refs": [
-    7
+    9,
+    10
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether the war ends or the fighting is paused for long is not known. Short truces were announced for the New Year and Orthodox Christmas. In October Zelenskyy proposed a ceasefire so that an election could be held, and Russia refused; later that month the White House announced a ceasefire agreed by Zelenskyy and Putin.",
+   "text": "Whether the war ends or the fighting is paused for long is not known. Only short truces are agreed, for Christmas, the New Year and Orthodox Christmas. In October Russia refused a ceasefire for an election in Ukraine. In December Zelenskyy said that he is ready to freeze the war on the present front line.",
    "refs": [
-    2,
-    4
+    4,
+    13,
+    27
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Zelenskyy stands again is undecided. In December 2025 he said he would run if the next election were held during the war, and he was unsure about peacetime.",
+   "text": "Whether Zelenskyy stands again is undecided. In December 2025 he said he would run if the next election were held during the war. In December 2026 he said that he is ready to step down and never run again if this ends the war.",
    "refs": [
-    4
+    4,
+    27
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2026-12-31",
-   "text": "New Year truce announced by Trump, until 2 January; an Orthodox Christmas truce follows from 6 to 8 January",
+   "date": "2026-12-24",
+   "text": "Truce for Christmas, until 26 December",
    "refs": [
-    2
+    13
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Truce for the New Year, until 2 January; a truce for Orthodox Christmas follows from 6 to 8 January",
+   "refs": [
+    2,
+    13
    ]
   },
   {
@@ -111,14 +128,14 @@
   "seats": 450
  },
  "partiesNote": {
-  "text": "No election has been held since 2019, and 60 of 450 seats are vacant. Several groups are parliamentary groups, not parties with a programme: Dovira, For the Future and Restoration of Ukraine back the government. The Opposition Platform – For Life, the pro-Russian party that held 43 seats after 2019, was banned after the invasion of 2022, and its former deputies sit in the Platform for Life and Peace. Smaller blocs of independents and others hold 38 seats.",
+  "text": "No election has been held since 2019, and 60 of 450 seats are vacant. Several groups are parliamentary groups, not parties with a programme: Dovira, For the Future and Restoration of Ukraine back the government. The Opposition Platform – For Life, the pro-Russian party that held 43 seats after 2019, was banned after the invasion of 2022, and its former deputies sit in the Platform for Life and Peace. Another 19 deputies sit as independents.",
   "refs": [
-   27,
-   28,
-   29,
-   30,
-   31,
-   32
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
   ]
  },
  "parties": [
@@ -134,8 +151,8 @@
    ],
    "refs": [
     1,
-    27,
-    33
+    34,
+    40
    ]
   },
   {
@@ -149,8 +166,8 @@
     "Protect the Russian language and oppose the ban on the Ukrainian Orthodox Church (Moscow Patriarchate)"
    ],
    "refs": [
-    27,
-    28
+    34,
+    35
    ]
   },
   {
@@ -161,8 +178,8 @@
    "seats": 19,
    "aims": [],
    "refs": [
-    27,
-    29
+    34,
+    36
    ]
   },
   {
@@ -173,8 +190,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    27,
-    30
+    34,
+    37
    ]
   },
   {
@@ -185,8 +202,8 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    27,
-    31
+    34,
+    38
    ]
   },
   {
@@ -200,8 +217,8 @@
     "Privatise Ukrainian coal mines, with social support for the workers"
    ],
    "refs": [
-    27,
-    34
+    34,
+    41
    ]
   },
   {
@@ -216,8 +233,8 @@
     "Stronger anti-corruption bodies and an independent judiciary"
    ],
    "refs": [
-    27,
-    35
+    34,
+    42
    ]
   },
   {
@@ -232,21 +249,21 @@
     "Replace constituency seats with open-list proportional representation"
    ],
    "refs": [
-    27,
-    36
+    34,
+    43
    ]
   }
  ],
  "armed": {
   "text": "Ukraine is at war with Russia, which holds Crimea, parts of Donetsk and Luhansk, and large other areas that it took in the full invasion of February 2022. The war began in 2014. The Uppsala Conflict Data Program counts 90,345 deaths on Ukrainian ground in 2025 and 64,006 in the first three quarters of 2026. In the east, Russian-backed separatists proclaimed the Donetsk and Luhansk People's Republics in 2014. Besides the two armies, partisans act in the occupied areas, and units of Russian citizens that serve with Ukraine raid across the border into Russia.",
   "refs": [
-   11,
-   12,
-   13,
-   14,
-   15,
-   16,
-   17
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
   ],
   "groups": [
    {
@@ -261,9 +278,9 @@
     ],
     "now": "Groups formed from mid-2022, among them Atesh, the Berdiansk Partisan Army and Zla Mavka. They gather intelligence and carry out sabotage and assassinations. Atesh reported sabotage of railway lines near the border between Kherson region and Crimea. They fight on Ukraine's side against Russia.",
     "refs": [
-     11,
-     14,
-     15
+     17,
+     20,
+     21
     ]
    },
    {
@@ -279,10 +296,10 @@
     ],
     "now": "A unit of Russian citizens under Ukraine's military intelligence, formed in August 2022. It made its first raid into Russia in March 2023, in the Bryansk region. Its commander Denis Kapustin has been called far-right or neo-Nazi; the group says it is right-wing conservative.",
     "refs": [
-     16,
-     17,
-     18,
-     19
+     22,
+     23,
+     24,
+     25
     ]
    },
    {
@@ -298,8 +315,8 @@
     ],
     "now": "Formed in March 2022 from defectors from the Russian army and other volunteers. It has made border raids since May 2023, some with the Russian Volunteer Corps. Ukraine's military intelligence calls it one of its special units and reports on its operations.",
     "refs": [
-     17,
-     20
+     23,
+     26
     ]
    }
   ]
@@ -312,9 +329,9 @@
     "text": "Ukraine's fertility rate was under 1.0 children per woman by 2024, one of the lowest in the world, and the UN uses 1.0 for 2026. The country had about 52 million people in 1993 and over 41 million before the invasion. The UN projection gives 39.5 million now, falling to 32.0 million in 2050 and 15.2 million in 2100. Counts differ widely because of the war: in 2023 Reuters said that the areas under Ukrainian control may have only 28 million people, after many left as refugees. How many come back is the main unknown. The median age rises from 42 to 51 by 2050, and the share over 65 from 19% to 29%. The World Bank already names severe labour shortages and the need to retrain returning soldiers.",
     "refs": [
      1,
-     21,
-     22,
-     23
+     28,
+     29,
+     30
     ]
    },
    {
@@ -322,16 +339,16 @@
     "text": "AI use is low: 9% of people aged 15 to 64 used a generative AI tool in early 2026, the same as a year before and half the world figure. The government has a Concept for the Development of AI to 2030, with an action plan for 2025 to 2026 that covers universities, cyber security, administration, regulation and defence. The Ministry of Digital Transformation is preparing a national AI strategy. Before 2022 Ukraine supplied about half of the world's neon gas and 40% of its krypton, which are needed to make chips. Defence is one of the fields in the state plan.",
     "refs": [
      6,
-     23,
-     24,
-     25
+     30,
+     31,
+     32
     ]
    },
    {
     "title": "Economy",
     "text": "The World Bank puts the cost of rebuilding at almost 588 billion dollars over ten years, about three times Ukraine's 2025 GDP. Housing, transport and energy suffered most, and 14% of homes were damaged or destroyed. Growth is expected to slow to 1.2% in 2026, and money for 2027 is not yet secure. Private companies could pay about 40% of the costs, and EU accession is the declared goal of reform.",
     "refs": [
-     23
+     30
     ]
    },
    {
@@ -339,7 +356,7 @@
     "text": "The World Bank calls Ukraine highly vulnerable to climate change. River water is expected to fall in summer, which is a risk for farming, mainly in the dry south, while crops in the north might gain from a longer growing season. About half of the electricity comes from nuclear power, including Europe's largest plant at Zaporizhzhia, and a quarter from coal. Under 10% of energy is renewable, and war has destroyed energy infrastructure. In 2022 the grid was cut from Russia and Belarus and joined to continental Europe. A renewable energy plan runs to 2030, and small solar systems improve security of supply.",
     "refs": [
      1,
-     26
+     33
     ]
    }
   ]
@@ -388,6 +405,18 @@
    "publisher": "Ekonomichna Pravda"
   },
   {
+   "title": "The World Bank has revised down its forecast for Ukraine’s GDP growth in 2027",
+   "url": "https://gmk.center/en/news/the-world-bank-has-revised-down-its-forecast-for-ukraine-s-gdp-growth-in-2027/",
+   "date": "2026-10-07",
+   "publisher": "GMK Center"
+  },
+  {
+   "title": "NBU worsens forecast for the economy of Ukraine",
+   "url": "https://en.interfax.com.ua/news/economic/1228123.html",
+   "date": "2026-10-29",
+   "publisher": "Interfax-Ukraine"
+  },
+  {
    "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
    "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
    "date": "2026-12-12",
@@ -398,6 +427,30 @@
    "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-v-ukrayinu-z-rosiyskoho-polonu-povernulysya-500-osib-usi-podrobytsi-foto-i-video-15-12-2026.html",
    "date": "2026-12-15",
    "publisher": "OBOZ.UA"
+  },
+  {
+   "title": "Ukraine and Russia agree to three holiday ceasefires: Dates and times explained",
+   "url": "https://newsukraine.rbc.ua/news/ukraine-and-russia-agree-to-three-holiday-1797935531.html",
+   "date": "2026-12-22",
+   "publisher": "RBC-Ukraine"
+  },
+  {
+   "title": "Putin inflated territorial gains in Ukraine in 2026 nearly 100-fold – ISW",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067343/",
+   "date": "2026-12-11",
+   "publisher": "Ukrainska Pravda"
+  },
+  {
+   "title": "White House Says Melania Trump Brokers Localized Cease-Fire For Occupied Ukrainian City",
+   "url": "https://www.ecoi.net/en/document/2146399.html",
+   "date": "2026-10-23",
+   "publisher": "RFE/RL, by ecoi.net"
+  },
+  {
+   "title": "2026 Druzhba pipeline dispute",
+   "url": "https://en.wikipedia.org/wiki/2026_Slovak%E2%80%93Ukraine_oil_dispute",
+   "date": "2026-12",
+   "publisher": "Wikipedia"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -454,6 +507,12 @@
    "url": "https://www.ukrinform.net/rubric-ato/4086600-freedom-of-russia-legion-reveals-operation-details-in-kharkiv-region.html",
    "date": "2026-02-01",
    "publisher": "Ukrinform"
+  },
+  {
+   "title": "Zelenskyy says he is ready to step down if Russia stops the war",
+   "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war",
+   "date": "2026-12-15",
+   "publisher": "The Korea Times / Reuters"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

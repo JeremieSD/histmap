@@ -33,7 +33,7 @@
   },
   {
    "title": "Economy",
-   "text": "The economy uses the US dollar and relies on services, exports and money sent home by Salvadorans abroad. Growth stayed in the low single digits for almost two decades. It reached 3.9% in 2025, and the central bank expects 4.5% to 5% in 2026, the fastest rate in three decades. Prices rose only 0.3% in 2025. Poverty counts differ: one count shows a fall from 37.8% in 2015 to 22.5% in 2026, while official figures cited by the World Bank show a rise from 26.8% in 2019 to 30.3% in 2023. In July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in supply chains.",
+   "text": "The economy uses the US dollar and relies on services, exports and money sent home by Salvadorans abroad. Growth stayed in the low single digits for almost two decades. It reached 3.9% in 2025, and the central bank expects 4.5% to 5% in 2026, the fastest rate in three decades apart from the rebound of 2021. Prices rose only 0.3% in 2025. Poverty counts differ: one count shows a fall from 37.8% in 2015 to 22.5% in 2026, while official figures cited by the World Bank show a rise from 26.8% in 2019 to 30.3% in 2023. In July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in supply chains.",
    "refs": [
     2,
     9,
@@ -54,10 +54,12 @@
   },
   {
    "title": "Foreign relations",
-   "text": "On 21 October 2026 El Salvador launched a military intervention in Haiti after gangs abducted four Salvadoran citizens. In March 2026 it signed an agreement with the United States on cooperation to open a nuclear power plant. In 2025 the Assembly voted to leave the Central American Parliament, which it called an inefficient waste.",
+   "text": "On 21 October 2026 El Salvador launched a military intervention in Haiti after gangs abducted four Salvadoran soldiers of the UN-backed force there. It sent more than 2,000 soldiers, and six had died by mid-December. In March 2026 it signed an agreement with the United States on cooperation to open a nuclear power plant. In 2025 the Assembly voted to leave the Central American Parliament, which it called an inefficient waste.",
    "refs": [
     2,
-    4
+    4,
+    15,
+    16
    ]
   }
  ],
@@ -68,7 +70,7 @@
    "refs": [
     5,
     6,
-    21
+    23
    ]
   },
   {
@@ -80,7 +82,7 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth is the fastest in three decades in 2026: the central bank expects 4.5% to 5%, thanks to construction, tourism and money sent home. Then it slows. The World Bank forecast about 3% a year for 2027 and 2028.",
+   "text": "Growth in 2026 is the fastest in three decades apart from the rebound of 2021: the central bank expects 4.5% to 5%, thanks to construction, tourism and money sent home. Then it slows. The World Bank forecast about 3% a year for 2027 and 2028.",
    "refs": [
     10,
     12
@@ -88,9 +90,10 @@
   },
   {
    "likelihood": "open",
-   "text": "How the intervention in Haiti ends is undecided. It began in October 2026 after gangs took four Salvadorans, and its aim and length are not public.",
+   "text": "How the intervention in Haiti ends is undecided. Bukele says that the troops leave when the four soldiers taken by gangs are free, but the mission has become a wider war against the gangs. Its agreement of November with Haiti is secret.",
    "refs": [
-    2
+    2,
+    15
    ]
   }
  ],
@@ -114,12 +117,12 @@
   "seats": 60
  },
  "partiesNote": {
-  "text": "Nuevas Ideas has near-total control of the Assembly. For the 2027 vote, 11 parties may take part and five have presented a candidate for president. Vamos says it will not take part, because it views the election as unconstitutional.",
+  "text": "Nuevas Ideas has near-total control of the Assembly. For the 2027 vote, 11 parties may take part and five have presented a candidate for president. Vamos has no candidate for president, because it views that vote as unconstitutional.",
   "refs": [
    6,
    8,
-   21,
-   27
+   23,
+   29
   ]
  },
  "parties": [
@@ -136,7 +139,7 @@
    ],
    "refs": [
     6,
-    27
+    29
    ]
   },
   {
@@ -153,10 +156,10 @@
    ],
    "refs": [
     6,
-    21,
-    28,
-    29,
-    30
+    23,
+    30,
+    31,
+    32
    ]
   },
   {
@@ -167,8 +170,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    21,
-    31
+    23,
+    33
    ]
   },
   {
@@ -182,8 +185,8 @@
    ],
    "refs": [
     6,
-    21,
-    32
+    23,
+    34
    ]
   },
   {
@@ -197,8 +200,8 @@
    ],
    "refs": [
     6,
-    21,
-    33
+    23,
+    35
    ]
   },
   {
@@ -215,7 +218,7 @@
     1,
     4,
     6,
-    34
+    36
    ]
   }
  ],
@@ -223,8 +226,8 @@
   "text": "The state has been fighting the street gangs since 27 March 2022, when gang killings left 87 dead in three days and the government declared a state of exception that suspended some constitutional rights. It has been extended 57 times. By 2026 more than 93,000 people accused of gang links were arrested, and El Salvador had the highest rate of imprisonment in the world by 2023. The government counted 496 homicides in 2022, down from 1,147 in 2021. The crackdown is popular at home, while international human rights groups have raised concerns that arrests were arbitrary.",
   "refs": [
    13,
-   15,
-   16
+   17,
+   18
   ],
   "groups": [
    {
@@ -239,10 +242,10 @@
     "refs": [
      9,
      13,
-     16,
-     17,
      18,
-     19
+     19,
+     20,
+     21
     ]
    },
    {
@@ -257,9 +260,9 @@
     "refs": [
      9,
      13,
-     16,
-     17,
-     20
+     18,
+     19,
+     22
     ]
    }
   ]
@@ -272,8 +275,8 @@
     "text": "A woman has 1.7 children on average, below the 2.1 that keep a population stable. The UN expects the number of people to rise from 6.4 million now to a peak of 6.67 million in 2047, and then to fall to 5.1 million in 2100. The median age rises from 28 to 39 in 2050, and the share of people over 65 from 8% to 15%. The country has a long history of emigration: more than a million Salvadorans went to the United States, and the 2010 US census counted about 1.65 million. Whether it slows now that crime has fallen depends on jobs at home.",
     "refs": [
      11,
-     22,
-     23
+     24,
+     25
     ]
    },
    {
@@ -281,9 +284,9 @@
     "text": "About 26% of workers have an occupation that generative AI can change, and 1.5% one in which most tasks can be automated (ILO, 2025). Use is at about the world level: 18% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world, up from 15% a year earlier. A law of 2025 promotes the development of AI and creates a National Artificial Intelligence Agency, with supervision and a register of developers.",
     "refs": [
      11,
-     24,
-     25,
-     26
+     26,
+     27,
+     28
     ]
    },
    {
@@ -378,6 +381,18 @@
    "url": "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados",
    "date": "2026-11-24",
    "publisher": "Diario El Mundo"
+  },
+  {
+   "title": "A casi un mes del envío de tropas a Haití, esto se sabe de la operación",
+   "url": "https://www.eldiariodehoy.com/noticias/nacionales/a-casi-un-mes-del-envio-de-tropas-a-haiti-esto-se-sabe-de-la-operacion/101144/2026/",
+   "date": "2026-11-19",
+   "publisher": "El Diario de Hoy"
+  },
+  {
+   "title": "Más de 300 militares y policías de Bangladés llegan a Haití para reforzar la misión contra las pandillas en la que apoya El Salvador",
+   "url": "https://www.infobae.com/el-salvador/2026/12/22/mas-de-300-militares-y-policias-de-banglades-llegan-a-haiti-para-reforzar-la-mision-internacional-contra-las-pandillas/",
+   "date": "2026-12-22",
+   "publisher": "Infobae"
   },
   {
    "title": "List of ongoing armed conflicts",

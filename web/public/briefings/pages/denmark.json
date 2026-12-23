@@ -38,7 +38,7 @@
   },
   {
    "title": "Economy",
-   "text": "Denmark is a rich economy with high taxes and generous public services. Growth was 3.5% in 2025, and the OECD expects 4.2% in 2026. Output rose by 0.9% in the third quarter of 2026, mainly thanks to the medicine industry, says the statistics office. Inflation was 2.3% in November. Defence costs are a new strain: in November students protested against a government proposal to cut student subsidies to free money for defence.",
+   "text": "Denmark is a rich economy with high taxes and generous public services. Growth was 3.5% in 2025, and the OECD expects 4.2% in 2026. Output rose by 0.9% in the third quarter of 2026 compared with the second, mainly thanks to the medicine industry, says the statistics office. Inflation was 2.3% in November. Defence costs are a new strain: in November students protested against a government proposal to cut student subsidies to free money for defence.",
    "refs": [
     5,
     7,
@@ -67,9 +67,10 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open how stable the four-party government is. It has 82 of 179 seats and needs the Red–Green Alliance and other supporting parties to pass laws, and it must pay for higher defence costs, which already led to student protests over cuts to subsidies.",
+   "text": "It is open how stable the four-party government is. It has 82 of 179 seats and needs votes from other parties to pass laws, though almost any one of them is enough. It must also pay for higher defence costs, which already led to student protests over cuts to subsidies.",
    "refs": [
     1,
+    4,
     5
    ]
   },
@@ -110,10 +111,11 @@
   "seats": 179
  },
  "partiesNote": {
-  "text": "The Folketing has 179 seats: 175 for Denmark itself and two each for Greenland and the Faroe Islands. Parties from those two territories hold four seats, and they also support the government. Five members sit as independents.",
+  "text": "The Folketing has 179 seats: 175 for Denmark itself and two each for Greenland and the Faroe Islands. Parties from those two territories hold four seats, and most of these members support the government. Five members sit as independents.",
   "refs": [
    1,
-   2
+   2,
+   4
   ]
  },
  "parties": [
@@ -295,7 +297,7 @@
   }
  ],
  "armed": {
-  "text": "No armed conflict takes place in Denmark. On 3 February 2026 a Copenhagen court convicted two Swedish nationals of a grenade attack near the Israeli embassy in 2024 and sentenced them to up to 14 years. Independence movements exist in two parts of the Danish realm, and both work through political parties. In Greenland, Inuit Ataqatigiit, Siumut, Naleraq and Nunatta Qitornai back independence. In the Faroe Islands, five parties, including the Republican Party and the People's Party, back independence or more self-government. The United States wanted to take control of Greenland; a defence agreement of September 2026 ended the dispute.",
+  "text": "No armed conflict takes place in Denmark. On 3 February 2026 a Copenhagen court convicted two Swedish nationals of a grenade attack near the Israeli embassy in 2024 and sentenced them to up to 14 years. Independence movements exist in two parts of the Danish realm, and both work through political parties. In Greenland, Inuit Ataqatigiit, Siumut, Naleraq and Nunatta Qitornai back independence. In the Faroe Islands, five parties, including the Republican Party and the People's Party, back independence or more self-government. The United States wanted to take control of Greenland; a defence agreement of September 2026 ended the standoff.",
   "refs": [
    5,
    6,
@@ -339,9 +341,10 @@
    },
    {
     "title": "Power and security",
-    "text": "Greenland is a self-ruling part of the realm, and its main parties back independence. In 2026 the United States raised the idea of taking Greenland and did not rule out force in January, and in September the two states agreed on security guarantees. Denmark also agreed with France on nuclear deterrence, without French weapons on Danish soil. These steps point to higher defence spending in the years ahead, which the government must weigh against its welfare budget.",
+    "text": "Greenland is a self-ruling part of the realm, and its main parties back independence. In 2026 the United States raised the idea of taking Greenland and did not rule out force in January, and in September the two states signed a defence agreement that gives US forces more access to the island. Denmark also agreed with France on nuclear deterrence, without French weapons on Danish soil. These steps point to higher defence spending in the years ahead, which the government must weigh against its welfare budget.",
     "refs": [
      5,
+     6,
      14
     ]
    }

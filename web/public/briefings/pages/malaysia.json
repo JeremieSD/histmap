@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "No bloc won a majority in 2022, so Anwar Ibrahim formed a unity government of Pakatan Harapan, Barisan Nasional and parties from Sarawak and Sabah. The two main partners drifted apart in 2026: Barisan Nasional ran alone in Johor and won by a landslide on 11 July, and joined the opposition Perikatan Nasional to win Negeri Sembilan on 1 August. On 21 December Anwar replaced UMNO president Ahmad Zahid Hamidi as deputy prime minister with another UMNO politician, Mohamed Khaled Nordin. UMNO, the main party of Barisan Nasional, then refused all cabinet posts, and the bloc withdrew its support. Khaled then obeyed his party and gives up his post as defence minister. Some other ministers had offered to stay, so Anwar has put off a new cabinet. In the opposition, PAS broke with Bersatu in June.",
+   "text": "No bloc won a majority in 2022, so Anwar Ibrahim formed a unity government of Pakatan Harapan, Barisan Nasional and parties from Sarawak and Sabah. The two main partners drifted apart in 2026: Barisan Nasional ran alone in Johor and won by a landslide on 11 July, and joined the opposition Perikatan Nasional to win Negeri Sembilan on 1 August. On 21 December Anwar replaced UMNO president Ahmad Zahid Hamidi as deputy prime minister with another UMNO politician, Mohamed Khaled Nordin. UMNO, the main party of Barisan Nasional, then refused all cabinet posts, and the bloc withdrew its support. Khaled obeyed his party and gave up his post as defence minister, and UMNO says that all its ministers have sent their resignations. Anwar has put off a new cabinet. In the opposition, PAS broke with Bersatu in June.",
    "refs": [
     1,
     2,
@@ -28,18 +28,19 @@
     5,
     6,
     7,
-    8
+    8,
+    9
    ]
   },
   {
    "title": "Economy",
-   "text": "Malaysia lives on trade and manufacturing, with exports from semiconductors to palm oil and liquefied natural gas. On 24 July 2026 the United States imposed a 10% tariff, citing alleged forced labour in supply chains. In April the government agreed with Australia that Petronas supplies fuel to Australia, while Australia gives Malaysia priority for its gas exports. Growth was 5.2% in 2025 and 5.5% in the third quarter of 2026, and the World Bank expects 4.4% for the year. Inflation is low: 1.4% in 2025 and 1.9% in November 2026, says the statistics department.",
+   "text": "Malaysia lives on trade and manufacturing, with exports from semiconductors to palm oil and liquefied natural gas. On 24 July 2026 the United States imposed a 10% tariff, citing alleged forced labour in supply chains. In April the government agreed with Australia that Petronas supplies fuel to Australia, while Australia gives Malaysia priority for its gas exports. Growth was 5.2% in 2025 and 5.6% in the first nine months of 2026, and the central bank expects more than 5% for the year. Inflation is low: 1.4% in 2025 and 1.9% in November 2026, says the statistics department.",
    "refs": [
     1,
-    9,
     10,
     11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -69,12 +70,13 @@
   },
   {
    "likelihood": "likely",
-   "text": "A general election takes place by 17 February 2028. The World Bank expects growth of 4.4% in 2026 and 2027, and 4.1% in 2028.",
+   "text": "A general election takes place by 17 February 2028. The central bank expects growth of more than 5% for 2026, and the World Bank 4.4% in 2027 and 4.1% in 2028.",
    "refs": [
     2,
     3,
-    10,
-    17
+    11,
+    13,
+    18
    ]
   },
   {
@@ -106,13 +108,14 @@
   "seats": 222
  },
  "partiesNote": {
-  "text": "Parties sit in coalitions, and the balance is changing now. UMNO leads Barisan Nasional, which withdrew its support on 21 December 2026, but some of its ministers want to stay. Bersatu has split: 6 members loyal to Muhyiddin Yassin support the government, and 13 follow Hamzah Zainudin. Seven People's Justice Party members of the Rafizi group have unclear status.",
+  "text": "Parties sit in coalitions, and the balance is changing now. UMNO leads Barisan Nasional, which withdrew its support on 21 December 2026, and all its ministers have resigned, the party says. Bersatu has split: 6 members loyal to Muhyiddin Yassin support the government, and 13 follow Hamzah Zainudin. Seven People's Justice Party members of the Rafizi group have unclear status.",
   "refs": [
    2,
    3,
    5,
    6,
-   27
+   9,
+   28
   ]
  },
  "parties": [
@@ -129,8 +132,8 @@
    ],
    "refs": [
     2,
-    28,
-    29
+    29,
+    30
    ]
   },
   {
@@ -145,7 +148,7 @@
    ],
    "refs": [
     2,
-    27
+    28
    ]
   },
   {
@@ -161,9 +164,9 @@
    "refs": [
     2,
     5,
-    30,
     31,
-    32
+    32,
+    33
    ]
   },
   {
@@ -178,7 +181,7 @@
    ],
    "refs": [
     4,
-    33
+    34
    ]
   },
   {
@@ -189,12 +192,11 @@
    "seats": 8,
    "aims": [
     "Contest the next general election as Pakatan Harapan, without Barisan Nasional",
-    "End the cooperation with Barisan Nasional in the government",
     "Discuss a wider \"big tent\" alliance with Malay-based parties such as Bersatu, an idea at an early stage"
    ],
    "refs": [
     2,
-    34
+    35
    ]
   },
   {
@@ -211,9 +213,9 @@
    ],
    "refs": [
     2,
-    35,
     36,
-    37
+    37,
+    38
    ]
   },
   {
@@ -230,7 +232,7 @@
    "refs": [
     2,
     4,
-    38
+    39
    ]
   },
   {
@@ -245,8 +247,8 @@
    ],
    "refs": [
     3,
-    39,
-    40
+    40,
+    41
    ]
   },
   {
@@ -276,18 +278,18 @@
    "refs": [
     2,
     3,
-    41,
-    42
+    42,
+    43
    ]
   }
  ],
  "armed": {
   "text": "Malaysia has one ongoing conflict: a long series of cross-border attacks in Sabah by Moro pirates and armed groups from the southern Philippines, including Abu Sayyaf, a jihadist group based in and around the islands of Jolo and Basilan. Deaths were counted at 3 to 6 in 2025 and at least 3 in 2026. The AFP, the Philippine armed forces, put Abu Sayyaf at 50 members in December 2025; an earlier estimate said about 20 in 2023, down from 1,250 in 2000. Movements for separate states exist in Johor, Sabah and Sarawak; Sabah and Sarawak have advocacy groups and a political party, the Parti Bumi Kenyalang.",
   "refs": [
-   13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "groups": []
  },
@@ -298,35 +300,35 @@
     "title": "Population",
     "text": "A woman in Malaysia has 1.5 children on average, and the UN expects the same in 2050, well below the 2.1 that keeps a population stable. The population still grows from 36 million now to 44 million in 2050 and peaks at 46 million around 2072, then falls slowly to 44 million in 2100. The median age rises from 31 to 40, and people aged 65 or more from 8% to 17%. Fertility differs between groups: projections from the 2010 census gave 2.4 children for Malays and other Bumiputeras, but 1.8 for Indians and 1.4 for Chinese. Bumiputeras were 69.9% of the population in 2023, and the Chinese share has fallen since independence, when it was about 45% of Malaya.",
     "refs": [
-     18,
-     19
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Malaysia's main role in AI is hardware. The IMF counts it among the four largest net exporters of AI-related hardware, and Google, Microsoft and ByteDance have each invested about US$2 billion in data centres there. The state wants over US$100 billion of investment in semiconductors and has a National AI Action Plan for 2026–2030. About 22% of people aged 15 to 64 used a generative AI tool in early 2026. Around 40% of jobs link to exports, and about 35% of workers are in jobs below their skills, so the question is whether the boom brings jobs that use them. Congestion between data centres in Malaysia and Singapore shows that the network is still a limit.",
     "refs": [
-     9,
-     20,
+     10,
      21,
      22,
-     23
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Malaysia wants to become a high-income country by deepening skills and innovation. The World Bank points to weak points: 42% of late-primary students cannot read an age-appropriate text, female labour force participation is about 57% against a target of 60%, and many older workers have little retirement saving. With the population ageing, this last point matters more each year. Income inequality is above that of high-income countries, with a Gini index of 39, and rural poverty is nearly three times the urban level. The Shared Prosperity Vision 2030 aims to raise the incomes of all ethnic groups, especially Bumiputeras.",
     "refs": [
-     22,
-     24
+     23,
+     25
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Floods already cause about US$1.3 billion of damage a year. Heat is the growing danger: a three-day spell of extreme heat has a 2% chance now and could have 93% under high emissions, and deaths of older people from heat could rise from under 1 to 45 per 100,000 a year. Kuala Lumpur can be 4–6 °C hotter than the land around it. Power is still mostly fossil: in 2017 coal gave over 44% of electricity and gas 38%, and hydropower nearly all of the 17% from renewables. The government has ratified the Paris Agreement and is exploring solar and biomass. Older people and city dwellers are the most exposed.",
     "refs": [
-     25,
-     26
+     26,
+     27
     ]
    }
   ]
@@ -377,6 +379,12 @@
    "publisher": "The Sun (Newswav)"
   },
   {
+   "title": "All Umno ministers, deputy ministers have tendered resignations — Asyraf Wajdi",
+   "url": "https://theedgemalaysia.com/node/830891",
+   "date": "2026-12-23",
+   "publisher": "The Edge Malaysia"
+  },
+  {
    "title": "Economy of Malaysia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392357790",
    "date": "2026-12-19"
@@ -393,10 +401,10 @@
    "publisher": "The Star"
   },
   {
-   "title": "Investment surge propels Malaysia's Q3 growth beyond forecasts: analysts",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/11/1581109/investment-surge-propels-malaysias-q3-growth-beyond-forecasts",
-   "date": "2026-11-19",
-   "publisher": "New Straits Times"
+   "title": "2026: Malaysia Holds Its Ground As Global Shocks Test Economic Resilience",
+   "url": "https://www.bernama.com/en/news.php?id=2644705",
+   "date": "2026-12-07",
+   "publisher": "Bernama"
   },
   {
    "title": "List of ongoing armed conflicts",

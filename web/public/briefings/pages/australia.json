@@ -2,7 +2,7 @@
  "id": "australia",
  "name": "Australia",
  "asOf": "2026-12-23",
- "summary": "Australia has a strong Labor majority under Anthony Albanese, while the Liberal–National Coalition has a new leader and One Nation has gained House seats. Cyberattacks, a 12.5% US tariff and the fall of Victoria's Labor government marked late 2026.",
+ "summary": "Australia has a strong Labor majority under Anthony Albanese, while the Liberal–National Coalition has a new leader and One Nation has gained House seats. Cyberattacks, a 12.5% US tariff and the fall of Victoria's Labor government marked the second half of 2026.",
  "system": "Federal parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,14 +19,15 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Labor won the May 2025 election in a landslide, with 94 of 150 seats, which ties the most that any party has won, set by the Coalition in 1996. The opposition changed its leader: Angus Taylor replaced Sussan Ley as Liberal leader on 13 February 2026, and Matt Canavan became leader of the Nationals on 11 March. One Nation now holds two House seats and five Senate seats, and in August it won a state by-election in Western Australia. On 28 November the Liberal–National Coalition beat the Labor government of Victoria. Jess Wilson became premier, and the Greens now lead the opposition there, for the first time in Australian history. On 21 December about 17,500 people protested against the new Victorian government's plan to repeal the Statewide Treaty Act 2025.",
+   "text": "Labor won the May 2025 election in a landslide, with 94 of 150 seats. In a poll of December 2026 it fell to 25%, its lowest ever, one point behind both the Coalition and One Nation. The opposition changed its leader: Angus Taylor replaced Sussan Ley as Liberal leader on 13 February 2026, and Matt Canavan became leader of the Nationals on 11 March. One Nation now holds two House seats and five Senate seats, and in August it won a state by-election in Western Australia. On 28 November the Liberal–National Coalition beat the Labor government of Victoria. Jess Wilson became premier, and the Greens now lead the opposition there, for the first time in Australian history. On 21 December about 17,500 people protested against the new Victorian government's plan to repeal the Statewide Treaty Act 2025.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7
    ]
   },
   {
@@ -34,12 +35,12 @@
    "text": "Growth was 2% in 2025, and the OECD expects it to slow to 1.3% in 2027. Since the pandemic the cost of living has risen faster relative to wages than in almost all OECD countries, and house prices are among the highest in the world. On 24 July the United States imposed a 12.5% tariff on Australian goods, citing alleged forced labour in supply chains. China is the largest trading partner. The retailer David Jones went into administration in November, and Qantas plans to cut 850 corporate jobs from 2027. The central bank keeps its rate at 4.85%, as inflation rose to 4.9%. Unemployment was 4.8% in November. The budget update of December has A$13.2 billion of savings, but larger deficits until 2030.",
    "refs": [
     1,
-    7,
     8,
     9,
     10,
     11,
-    12
+    12,
+    13
    ]
   },
   {
@@ -63,14 +64,14 @@
    "text": "The next federal election takes place by 23 September 2028. Labor seeks a third term and the Coalition under Angus Taylor challenges it, with the Greens, One Nation and others also running.",
    "refs": [
     3,
-    17
+    18
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays modest: the OECD forecasts 2.0% in 2026, 1.3% in 2027 and 1.9% in 2028.",
    "refs": [
-    9
+    10
    ]
   },
   {
@@ -78,7 +79,7 @@
    "text": "Smaller parties keep challenging the two big blocs. One Nation went from no House seats at the 2025 election to two, and Community Strong, formed in June 2026 by Zali Steggall and Allegra Spender, already holds two.",
    "refs": [
     3,
-    18
+    19
    ]
   }
  ],
@@ -87,7 +88,7 @@
    "date": "2028-09-23",
    "text": "Latest date for the next federal election",
    "refs": [
-    17
+    18
    ]
   }
  ],
@@ -104,8 +105,8 @@
   "text": "The Liberal and National parties form the Coalition, which holds 41 House seats. Seats shown are those of each party in the House as of 26 November 2026. The other 15 seats are held by One Nation 2, Community Strong 2, the Greens 1, Katter's Australian Party 1, Centre Alliance 1 and eight independents.",
   "refs": [
    3,
-   17,
-   29
+   18,
+   30
   ]
  },
  "parties": [
@@ -124,7 +125,7 @@
    "refs": [
     1,
     2,
-    30
+    31
    ]
   },
   {
@@ -141,7 +142,7 @@
    "refs": [
     2,
     4,
-    29
+    30
    ]
   },
   {
@@ -172,7 +173,7 @@
    ],
    "refs": [
     3,
-    31
+    32
    ]
   },
   {
@@ -184,7 +185,7 @@
    "aims": [],
    "refs": [
     3,
-    18
+    19
    ]
   },
   {
@@ -201,17 +202,17 @@
    ],
    "refs": [
     3,
-    32
+    33
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Australia. The national terrorism threat level is set at \"probable\". On 14 December 2025 two gunmen motivated by the Islamic State killed 15 people at a Hanukkah celebration at Bondi Beach. In 2024 the government accused Iran of state-sponsored terrorism, for allegedly organising two arson attacks in Melbourne, on a kosher restaurant and a synagogue. Organised crime syndicates deal in drugs and racketeering. Aboriginal, Norfolk Island and some state-based movements propose self-rule or new states, and they work through political parties and advocacy groups.",
   "refs": [
-   13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "groups": []
  },
@@ -222,9 +223,9 @@
     "title": "Population",
     "text": "At 1.6 children per woman, Australia is below the 2.1 that keeps a population stable, and it stays there in the UN projection. Even so, the UN expects the population to grow from 27 million now to 33 million in 2050 and 43 million in 2100, because of migration: natural increase was only 107,400 in the year to March 2025, while net overseas migration set a record of 536,000 in 2022-23. 30% of residents were born overseas, a larger share than in any other country over 10 million people. The share aged 65 or more rises from 18% to 24% by 2050. With fewer working-age people for each retiree, tax revenue will come under pressure while pension and care costs grow.",
     "refs": [
-     19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -232,20 +233,20 @@
     "text": "Australia is among the heaviest users of AI: 40% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world level. In high-income countries 34% of workers are in jobs that generative AI can change, with office work the most exposed. The state's National AI Plan (2025) aims to raise productivity and skilled jobs and to share the gains widely. Australia had no AI-specific law as of 2025 and relies on laws such as the Privacy Act. It set a voluntary AI safety standard in 2024 and proposed that guardrails for high-risk AI could become mandatory. In July 2026 Albanese announced an Office of AI to set standards and to regulate data centres.",
     "refs": [
      1,
-     22,
      23,
      24,
-     25
+     25,
+     26
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Australia is the driest inhabited continent, and heat, bushfires, drought and floods are all growing. Annual temperatures have risen by more than 1.5 degrees since the early 20th century, and rain in the south-west has fallen by 10 to 20% since the 1970s. Up to 247,600 houses are at risk from flooding if the sea rises by 1.1 metres. Over a third of electricity now comes from renewables, but black coal still gave 37% in 2021-22, and the grid operator AEMO says that coal power could end before 2040. Climate also ties Australia to its neighbours: under the Falepili Union, up to 280 people a year from Tuvalu may move to Australia.",
     "refs": [
-     7,
-     26,
+     8,
      27,
-     28
+     28,
+     29
     ]
    }
   ]
@@ -281,6 +282,12 @@
    "url": "https://thenightly.com.au/politics/greens-assume-opposition-role-in-victoria-compounding-labors-humiliation-c-23241625",
    "date": "2026-12-02",
    "publisher": "The Nightly"
+  },
+  {
+   "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
+   "url": "https://theconversation.com/newspoll-has-labor-at-lowest-ever-primary-vote-as-coalition-surges-299068",
+   "date": "2026-12-15",
+   "publisher": "The Conversation"
   },
   {
    "title": "Australia",

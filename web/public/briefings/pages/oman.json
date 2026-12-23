@@ -30,10 +30,11 @@
   },
   {
    "title": "Security",
-   "text": "Oman held indirect talks between Iran and the United States in Muscat on 6 February. After the Israeli-US strikes on Iran, Iran hit the port of Duqm on 1 March and an oil tanker near Khasab. A drone strike killed two people in Sohar on 13 March. In September a projectile hit a Saudi tanker off Musandam and killed two of its crew. On 30 October another tanker burned there after an attack, and Oman's navy rescued 25 crew. On 11 November Iranian forces attacked ship navigation systems on Didamar Island.",
+   "text": "Oman held indirect talks between Iran and the United States in Muscat on 6 February. After the Israeli-US strikes on Iran, Iran hit the port of Duqm on 1 March and an oil tanker near Khasab. A drone strike killed two people in Sohar on 13 March. In September a projectile hit a Saudi tanker off Musandam and killed two of its crew. On 30 October another tanker burned there after an attack, and Oman's navy rescued 25 crew. Reuters counted 21 attacks on ships off Musandam in the 50 days from 11 October; Iran's Revolutionary Guards say that the tankers hit sea mines. On 11 November Iranian forces attacked ship navigation systems on Didamar Island.",
    "refs": [
     2,
-    6
+    6,
+    7
    ]
   },
   {
@@ -42,10 +43,10 @@
    "refs": [
     1,
     2,
-    7,
     8,
     9,
-    10
+    10,
+    11
    ]
   }
  ],
@@ -55,22 +56,23 @@
    "text": "An election to the advisory Consultative Assembly takes place by October 2027. Parties are banned, so all candidates will run as independents.",
    "refs": [
     4,
-    14
+    15
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy keeps growing. The World Bank forecasts 2.4% in 2026, 3% in 2027 and 3.4% in 2028, and the International Monetary Fund expects 4.5% in 2026.",
    "refs": [
-    8,
-    9
+    9,
+    10
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is not clear whether Iranian attacks near Oman’s coast continue. Strikes in March, ship attacks in October and an incident in November show the risk, while Oman hosted indirect US-Iran talks in Muscat in February.",
+   "text": "It is not clear whether the attacks near Oman’s coast continue. Ships off Musandam were hit nearly every second day in October and November. It depends on the war between the United States and Iran, whose ceasefire collapsed in July.",
    "refs": [
-    2
+    2,
+    7
    ]
   }
  ],
@@ -80,7 +82,7 @@
    "text": "Latest date for the next Consultative Assembly election",
    "refs": [
     4,
-    14
+    15
    ]
   }
  ],
@@ -99,17 +101,18 @@
    3,
    4,
    5,
-   21
+   22
   ]
  },
  "parties": [],
  "armed": {
-  "text": "No armed group fights the state in Oman. Since 1 March 2026, in the Iran war, Iranian drones and missiles have hit ports and industrial zones in Duqm, Salalah, Sohar and elsewhere, and Omani waters in the Strait of Hormuz. Counts of the dead differ: one account gives 14 civilians killed and 35 injured, while the Uppsala Conflict Data Program counted two deaths in the first three quarters of 2026. Oman, which hosted indirect US-Iran talks in February, takes part in defence only. Crime is low.",
+  "text": "No armed group fights the state in Oman. Since 1 March 2026, in the Iran war, Iranian drones and missiles have hit ports and industrial zones in Duqm, Salalah, Sohar and elsewhere, and Omani waters in the Strait of Hormuz. Counts of the dead differ: one account gives 14 civilians killed and 35 injured, while the Uppsala Conflict Data Program counted two deaths in the first three quarters of 2026. Off Musandam, Reuters counted 21 attacks on ships in the 50 days from 11 October. Oman, which hosted indirect US-Iran talks in February, takes part in defence only. Crime is low.",
   "refs": [
    2,
-   11,
+   7,
    12,
-   13
+   13,
+   14
   ],
   "groups": []
  },
@@ -120,8 +123,8 @@
     "title": "Population",
     "text": "Oman has 5.7 million people now, and the UN expects 7.8 million in 2050 and 12.1 million in 2100, with no peak in sight. Fertility is 2.4 children per woman and is expected to fall to 1.9 by 2050, so growth rests on the young age structure and on migration. The median age is 30 and only 3% are 65 or older, a share that is expected to reach 7% in 2050 and 16% in 2100, so pensions are not a pressure soon. The pressure is jobs: many young Omanis will look for work in a state that already employs most working Omanis, and migrants, 43.7% of residents at the 2014 census and mostly men from India, Bangladesh and Pakistan, fill much of the private sector.",
     "refs": [
-     15,
-     16
+     16,
+     17
     ]
    },
    {
@@ -129,9 +132,9 @@
     "text": "Oman already uses generative AI more than the world average: 27% of people aged 15 to 64 used a tool in early 2026, up from 23% a year before, against 18.8% worldwide. The ILO reports that office work is the most exposed kind of work, and in high-income countries 34% of workers are in jobs that AI can change. Most employed Omanis work in the public sector, so clerical posts in government offices are where the first changes are likely. The state has put education first since 1970 to build a national workforce, and these skills decide who gains from AI.",
     "refs": [
      1,
-     16,
      17,
-     18
+     18,
+     19
     ]
    },
    {
@@ -139,16 +142,16 @@
     "text": "Oman Vision 2040, announced in 2020 under Sultan Qaboos and carried on by Sultan Haitham, aims to diversify the economy, society and culture in the years 2021 to 2040. Oil still gives about half of output and 64% of exports, and 45% of state income. The state has long tried to diversify through privatisation and \"Omanisation\" (more jobs for Omanis). Whether the plan works depends on whether firms outside the oil and public sectors create jobs for the growing number of young Omanis.",
     "refs": [
      1,
-     7,
-     19
+     8,
+     20
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Oman has one of the hottest climates in the world, with peaks of about 54 degrees in the hot season from May to September. Muscat gets about 100 mm of rain a year and some coastal places none, while the Dhofar region gets monsoon rains. Energy use almost doubled between 2010 and 2020, and the UN sustainability index rates the emissions per person from energy and fossil exports as very high. On the supply side, a 588 MW solar plant opened in 2024, the largest in the country.",
+    "text": "Oman has one of the hottest climates in the world, with peaks of about 54 degrees in the hot season from May to September. Muscat gets about 100 mm of rain a year and some coastal places none, while the Dhofar region gets monsoon rains. Energy use almost doubled between 2010 and 2020, and the UN sustainability index of 2019 rated the emissions per person from energy and fossil exports as very high. On the supply side, a 588 MW solar plant opened in 2024, the largest in the country.",
     "refs": [
      1,
-     20
+     21
     ]
    }
   ]
@@ -184,6 +187,12 @@
    "url": "https://timesofoman.com/article/176601-rno-vessel-evacuates-16-crew-members-following-strike-on-saudi-oil-tanker-off-musandam",
    "date": "2026-09-07",
    "publisher": "Times of Oman"
+  },
+  {
+   "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
+   "date": "2026-12-06",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "Economy of Oman",

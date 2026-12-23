@@ -135,8 +135,8 @@
    ],
    "refs": [
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   {
@@ -148,7 +148,7 @@
    "aims": [],
    "refs": [
     2,
-    24
+    26
    ]
   },
   {
@@ -164,8 +164,8 @@
    ],
    "refs": [
     2,
-    25,
-    26
+    27,
+    28
    ]
   },
   {
@@ -181,7 +181,7 @@
    ],
    "refs": [
     2,
-    27
+    29
    ]
   },
   {
@@ -193,7 +193,7 @@
    "aims": [],
    "refs": [
     2,
-    28
+    30
    ]
   },
   {
@@ -207,7 +207,7 @@
    ],
    "refs": [
     2,
-    29
+    31
    ]
   },
   {
@@ -219,7 +219,7 @@
    "aims": [],
    "refs": [
     2,
-    30
+    32
    ]
   }
  ],
@@ -264,11 +264,13 @@
    },
    {
     "title": "Climate and energy",
-    "text": "The WorldRiskIndex 2021 ranked Vanuatu first among the countries with the highest disaster risk. The wettest and hottest months, from December to April, are also the cyclone season, and in 2026 an earthquake of magnitude 7.3 and an eruption of the Manaro Voui volcano on Ambae struck the islands. Vanuatu faces serious risks from sea level rise. It led the push for an opinion of the International Court of Justice on climate change, which the UN General Assembly requested in March 2023. In mid-2026 UN members were also negotiating a declaration on sea level rise, to protect statehood and sea rights for states that face submersion, with adoption planned for September 2026.",
+    "text": "The WorldRiskIndex 2021 ranked Vanuatu first among the countries with the highest disaster risk. The wettest and hottest months, from December to April, are also the cyclone season, and in 2026 an earthquake of magnitude 7.3 and an eruption of the Manaro Voui volcano on Ambae struck the islands. Vanuatu faces serious risks from sea level rise. It led the push for an opinion of the International Court of Justice on climate change. In July 2025 the court said that states must protect the environment from greenhouse gas emissions and may have to repair the damage if they do not. In September 2026 the UN approved a declaration that a state which loses land to the sea should keep its statehood and its rights at sea.",
     "refs": [
      6,
      14,
-     21
+     21,
+     22,
+     23
     ]
    }
   ]
@@ -386,6 +388,18 @@
    "title": "Effects of climate change on small island countries",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387219119",
    "date": "2026-11-23"
+  },
+  {
+   "title": "World Court says countries are legally obligated to curb emissions, protect climate",
+   "url": "https://news.un.org/en/story/2025/07/1165475",
+   "date": "2025-07-23",
+   "publisher": "UN News"
+  },
+  {
+   "title": "'Rising seas are sinking futures'",
+   "url": "https://news.un.org/en/story/2026/09/1168430",
+   "date": "2026-09-24",
+   "publisher": "UN News"
   },
   {
    "title": "Leaders Party of Vanuatu",

@@ -40,11 +40,12 @@
   },
   {
    "title": "Security",
-   "text": "The Awami League is banned, but its supporters hold protests. One person died in clashes with police on 10 November, and on 19 December at least nine people died in clashes with the security forces in Gopalganj and Madaripur, the police say; the party speaks of at least 13. It then called a five-day lockdown, and an aide says that Hasina plans to return before the end of the year. Hasina and relatives were sentenced to prison in February over illegal property deals. On 4 December the Kuki-Chin National Front, an armed group, killed four border guards.",
+   "text": "The Awami League is banned, but its supporters hold protests. One person died in clashes with police on 10 November, and on 19 December at least nine people died in clashes with the security forces in Gopalganj and Madaripur, the police say; the party speaks of at least 13. It then called a five-day lockdown. Hasina, who has been in India since 2024, says that she will return between 25 and 27 December; the government calls this a bluff. A tribunal sentenced her to death in absentia in November 2025 for the crackdown on the protests of 2024, and in February 2026 she and relatives got prison terms over illegal property deals. On 4 December the Kuki-Chin National Front, an armed group, killed four border guards.",
    "refs": [
     1,
     9,
-    10
+    10,
+    11
    ]
   },
   {
@@ -53,7 +54,7 @@
    "refs": [
     1,
     4,
-    11
+    12
    ]
   }
  ],
@@ -63,8 +64,8 @@
    "text": "The BNP governs with a large majority until the next election, due by 2031. Jamaat-e-Islami leads an opposition of 87 seats.",
    "refs": [
     2,
-    27,
-    28
+    28,
+    29
    ]
   },
   {
@@ -72,7 +73,7 @@
    "text": "Growth stays weak and recovers slowly: after 3.7% in the fiscal year to June 2026 the World Bank projects 3.4% in the year to June 2027, and then a modest recovery.",
    "refs": [
     7,
-    29
+    30
    ]
   },
   {
@@ -88,6 +89,13 @@
    "refs": [
     1
    ]
+  },
+  {
+   "likelihood": "open",
+   "text": "Whether Sheikh Hasina comes back, and what happens then, is open. She announced her return for 25 to 27 December, but she faces a death sentence at home. The government wants India to extradite her, and it depends on India whether she can leave or is handed over.",
+   "refs": [
+    11
+   ]
   }
  ],
  "calendar": [
@@ -102,8 +110,8 @@
    "date": "2031-03",
    "text": "Latest date for the next general election",
    "refs": [
-    27,
-    28
+    28,
+    29
    ]
   }
  ],
@@ -117,11 +125,11 @@
   "seats": 350
  },
  "partiesNote": {
-  "text": "The Awami League is banned and has no seats. Jamaat-e-Islami won 68 of the 300 elected seats and holds 75 in total; its 11 Party Alliance has 87. The BNP's government group includes three small allied parties, and seven independents support it. Four members sit on the crossbenches.",
+  "text": "The Awami League is banned and has no seats. Jamaat-e-Islami won 68 of the 300 elected seats and holds 75 in total; its 11 Party Alliance has 87. The BNP's government group includes three small allied parties, and seven independents support it. A few members sit on the crossbenches.",
   "refs": [
    2,
-   28,
-   37
+   29,
+   39
   ]
  },
  "parties": [
@@ -138,9 +146,9 @@
     "Opposes writing secularism and pluralism into the constitution; it says that it is not secular"
    ],
    "refs": [
-    28,
-    38,
-    39
+    29,
+    40,
+    41
    ]
   },
   {
@@ -156,8 +164,8 @@
    ],
    "refs": [
     2,
-    28,
-    40
+    29,
+    42
    ]
   },
   {
@@ -171,8 +179,8 @@
     "Opposes extremism, pro-Pakistan views and extreme Awami League or pro-India views"
    ],
    "refs": [
-    28,
-    41
+    29,
+    43
    ]
   },
   {
@@ -184,7 +192,7 @@
    "aims": [],
    "refs": [
     2,
-    38
+    40
    ]
   }
  ],
@@ -193,11 +201,11 @@
   "refs": [
    1,
    9,
-   12,
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "groups": [
    {
@@ -213,8 +221,8 @@
     "now": "Killed four members of the Border Guard on 4 December 2026. Bangladeshi security agencies say it gets weapons from Kachin State in Myanmar and has ties with the Arakan Army. The government banned it, and raids and operations under Operation Uttaran had somewhat weakened the militant groups of the area.",
     "refs": [
      1,
-     17,
-     18
+     18,
+     19
     ]
    },
    {
@@ -229,9 +237,9 @@
     ],
     "now": "Active, but in violent rivalry with its own splinter groups and with other factions.",
     "refs": [
-     19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -244,8 +252,8 @@
     "aims": [],
     "now": "Down from about 300 in 2015. Neo-JMB, an offshoot of Jamaat-ul-Mujahideen Bangladesh, is in effect its main branch. After Sheikh Hasina fell in 2024, convicted militants were released, and the risk of an Islamist revival has grown.",
     "refs": [
-     13,
-     22
+     14,
+     23
     ]
    },
    {
@@ -261,10 +269,10 @@
     "now": "On 12 January 2026 Bangladeshi border guards detained 53 of its members who crossed the border during fighting with the Arakan Army in Rakhine. Its leader Ataullah has been in custody in Bangladesh since March 2025. Myanmar and Malaysia list it as a terrorist group.",
     "refs": [
      1,
-     15,
-     23,
+     16,
      24,
-     25
+     25,
+     26
     ]
    },
    {
@@ -277,8 +285,8 @@
     "aims": [],
     "now": "Gave up armed struggle in 1998 and took up arms again after the 2021 coup in Myanmar. It now fights in the Myanmar civil war and works with the Myanmar army.",
     "refs": [
-     16,
-     26
+     17,
+     27
     ]
    }
   ]
@@ -290,19 +298,19 @@
     "title": "Population",
     "text": "Fertility has fallen fast, from over 6 children per woman in the 1970s to about 2.1 now, and the UN expects 1.8 in 2050. The population still grows, from 178 million now to 215 million in 2050, peaks at 226 million in 2071 and falls to 209 million by 2100 (the 2022 census counted 170 million). The median age goes from 26 to 36 by 2050, and the share of people over 65 doubles to 14%, so pensions and care will matter more. For now the workforce is large: about two million young people enter the labour market each year, and the World Bank says reforms must create quality jobs for them. Many go abroad: the diaspora is about 8.7 million, and remittances are a main source of foreign money.",
     "refs": [
-     29,
      30,
-     31
+     31,
+     32
     ]
    },
    {
     "title": "AI and work",
     "text": "Only 8% of people aged 15 to 64 used a generative AI tool in early 2026, and the ILO counts 20% of workers (2024) in jobs that AI can change. The exposure is greatest in garments, the main export, where thousands of rural women work. The draft National AI Policy 2026 to 2030 is not yet final, and the Daily Star reports that it warns automation may threaten up to 60.8% of garment jobs, about 2.7 million workers, by 2041. The draft plans AI lessons from grades 8 and 9, risk-based rules for AI and a permanent AI law in 2030. Energy shortages also hold the shift back.",
     "refs": [
-     29,
-     32,
+     30,
      33,
-     34
+     34,
+     35
     ]
    },
    {
@@ -310,17 +318,18 @@
     "text": "Bangladesh moved from one of the poorest countries in 1971 to lower-middle income, and aims at upper-middle income. Growth has now slowed: the World Bank projects 3.4% in FY27, and poverty has risen for four years in a row. It names energy shortages and weak banks as the main limits, and says the economy must diversify beyond garments. The country leaves the UN list of least developed countries on 24 November 2029.",
     "refs": [
      4,
-     29
+     30
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Bangladesh is a flat river delta and one of the countries most hit by climate disasters. Projections say sea level may rise up to 0.30 metres by 2050, displacing 0.9 million people, and up to 0.74 metres by 2100, displacing 2.1 million; 62% of coastal land is less than 3 metres above the sea. Salt water is already entering the coastal rice fields. The Bangladesh Delta Plan 2100, launched in 2018, is the state's long-term answer, and cyclone deaths have fallen 100-fold since 1970. On power, nearly all homes have electricity, the country has the world's largest off-grid solar programme, and the Rooppur nuclear plant is under construction.",
+    "text": "Bangladesh is a flat river delta and one of the countries most hit by climate disasters. Projections say sea level may rise up to 0.30 metres by 2050, displacing 0.9 million people, and up to 0.74 metres by 2100, displacing 2.1 million; 62% of coastal land is less than 3 metres above the sea. Salt water is already entering the coastal rice fields. The Bangladesh Delta Plan 2100, launched in 2018, is the state's long-term answer, and cyclone deaths have fallen 100-fold since 1970. On power, nearly all homes have electricity, the country has the world's largest off-grid solar programme, and the first unit of the Rooppur nuclear plant sent its first power to the grid in November 2026, in a trial.",
     "refs": [
      4,
-     29,
-     35,
-     36
+     30,
+     36,
+     37,
+     38
     ]
    }
   ]
@@ -379,6 +388,12 @@
    "url": "https://www.latintimes.com/bangladesh-lockdown-protests-death-toll-dispute-603143",
    "date": "2026-12-20",
    "publisher": "Latin Times"
+  },
+  {
+   "title": "Ex-Bangladesh PM Sheikh Hasina plans Dec 25-27 return; Dhaka terms it 'bluff', India urges calm",
+   "url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/",
+   "date": "2026-12-23",
+   "publisher": "The Tribune"
   },
   {
    "title": "BD-India ties in fresh tension as Ganges treaty expires today",
@@ -517,6 +532,12 @@
    "title": "Climate change in Asia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391372911",
    "date": "2026-12-13"
+  },
+  {
+   "title": "Bangladesh's Rooppur 1 supplies country's first nuclear energy",
+   "url": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
+   "date": "2026-11-17",
+   "publisher": "World Nuclear News"
   },
   {
    "title": "11 Party Alliance",

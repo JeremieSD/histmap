@@ -69,9 +69,11 @@
   },
   {
    "likelihood": "possible",
-   "text": "The Trump Route moves from declaration to building. It was only agreed in December 2026 and is still a planned corridor, so progress depends on later agreements.",
+   "text": "The Trump Route moves from declaration to building. Preparatory work began in Armenia in November 2026, and Uzbekistan joined the project in December, but the main building work has not started, so progress depends on later agreements.",
    "refs": [
-    11
+    11,
+    12,
+    17
    ]
   }
  ],
@@ -107,8 +109,8 @@
    2,
    4,
    16,
-   23,
-   24
+   24,
+   25
   ]
  },
  "parties": [
@@ -140,7 +142,7 @@
    ],
    "refs": [
     16,
-    23
+    24
    ]
   },
   {
@@ -155,7 +157,7 @@
    ],
    "refs": [
     16,
-    24
+    25
    ]
   },
   {
@@ -170,7 +172,7 @@
    ],
    "refs": [
     16,
-    25
+    26
    ]
   },
   {
@@ -186,8 +188,8 @@
    ],
    "refs": [
     16,
-    26,
-    27
+    27,
+    28
    ]
   }
  ],
@@ -207,17 +209,17 @@
     "text": "The UN expects the population to grow from 37.7 million in 2026 to 52.2 million in 2050 and 74.4 million in 2100 (the World Bank gives 38.5 million for July 2026). The fertility rate of 3.4 children per woman is expected to fall to 2.6 in 2050. The median age stays near 27 to 28 until 2050, and the working-age share is about 62%, so a large group of young people looks for work every year. The country held its first census since independence in February 2026, and until then most figures were estimates, because the last census was in 1989. At least 10% of the labour force works abroad, mostly in Russia.",
     "refs": [
      8,
-     17,
-     18
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 7% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The state has moved on rules and plans: it adopted its first decree on AI to build a domestic AI sector, set up a research institute in Tashkent, and has a strategy for AI until 2030 that names health, education, farming, banking, energy, tax and customs. In April 2025 the Legislative Chamber approved in a first reading a bill on AI that would require labels on AI-made content; reported cases of fake AI content grew from 1,129 in 2023 to 3,553 in 2024. As the strategy aims at practical uses in public services, the first effects are likely to show there before they show in jobs.",
     "refs": [
-     19,
      20,
-     21
+     21,
+     22
     ]
    },
    {
@@ -232,7 +234,7 @@
     "text": "Uzbekistan is highly exposed to water stress. Farming uses about 84% of the water, much of it for cotton, and the Aral Sea has shrunk to about 10% of its former area; salt and heavy elements in the soil are worst in Karakalpakstan. The World Bank expects that more than a fifth of the population of 2030, about 8 million people, will live in areas of very high climate risk, and cotton and fruit crops are expected to suffer. The country has no overarching national climate policy. In 2012 gas gave 73.8% of electricity and hydropower 21.4%.",
     "refs": [
      1,
-     22
+     23
     ]
    }
   ]
@@ -322,6 +324,12 @@
    "title": "Legislative Chamber of Uzbekistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388747711",
    "date": "2026-11-29"
+  },
+  {
+   "title": "US and Armenia launch key regional transit route with Azerbaijan",
+   "url": "https://euronews.com/2026/11/24/us-and-armenia-launch-trump-backed-regional-transit-route-as-baku-welcomes-move",
+   "date": "2026-11-24",
+   "publisher": "Euronews"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

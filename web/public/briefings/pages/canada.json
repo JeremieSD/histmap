@@ -43,10 +43,13 @@
   },
   {
    "title": "Foreign relations",
-   "text": "The United States put a 10% tariff on Canada on 24 July 2026, citing alleged forced labour in supply chains, after a trade war since 2025 that included US talk of annexing Canada. In November Carney met Xi Jinping at the APEC summit and pledged to raise exports to China by 50% by 2030. In June Canada and Australia signed a $1.75 billion export deal for a radar system. Canada also sanctioned goods from Israeli settlements in September.",
+   "text": "The trade war with the United States, which began in 2025 together with US talk of annexing Canada, grew in 2026. In July the United States put a 10% tariff on Canada, citing alleged forced labour in supply chains. In August talks failed, and a 50% tariff on a wide range of Canadian goods followed. Since September Canada takes 15% to 50% on US goods worth nearly $20 billion. In December Carney said that a deal was \"almost there\". In November Carney met Xi Jinping at the APEC summit and pledged to raise exports to China by 50% by 2030. In June Canada and Australia signed a $1.75 billion export deal for a radar system. Canada also sanctioned goods from Israeli settlements in September.",
    "refs": [
     1,
-    12
+    12,
+    13,
+    14,
+    15
    ]
   },
   {
@@ -64,7 +67,7 @@
    "refs": [
     2,
     3,
-    16
+    19
    ]
   },
   {
@@ -85,13 +88,21 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open whether trade with China can offset the US tariffs. Carney has set a target of 50% more exports to China by 2030, and whether it is met depends on Chinese demand and on how long the US tariffs stay.",
+   "text": "It is open whether Canada and the United States end their trade war. Carney said on 18 December that a deal was almost there, but Trump threatens a tariff of 50% on Canadian cars from 1 January 2027. Carney also wants to raise exports to China by 50% by 2030, which depends on Chinese demand.",
    "refs": [
-    1
+    1,
+    15
    ]
   }
  ],
  "calendar": [
+  {
+   "date": "2027-01-01",
+   "text": "Day from which Donald Trump threatens a tariff of 50% on Canadian cars and car parts",
+   "refs": [
+    15
+   ]
+  },
   {
    "date": "2027-06",
    "text": "Tiff Macklem ends his term as governor of the Bank of Canada",
@@ -111,7 +122,7 @@
    "text": "Federal election, latest date",
    "refs": [
     3,
-    16
+    19
    ]
   }
  ],
@@ -129,8 +140,8 @@
   "refs": [
    2,
    6,
-   26,
-   27
+   29,
+   30
   ]
  },
  "parties": [
@@ -147,7 +158,7 @@
    ],
    "refs": [
     2,
-    28
+    31
    ]
   },
   {
@@ -163,7 +174,7 @@
    ],
    "refs": [
     2,
-    29
+    32
    ]
   },
   {
@@ -179,7 +190,7 @@
    ],
    "refs": [
     2,
-    26
+    29
    ]
   },
   {
@@ -195,7 +206,7 @@
    ],
    "refs": [
     2,
-    30
+    33
    ]
   }
  ],
@@ -204,9 +215,9 @@
   "refs": [
    1,
    4,
-   13,
-   14,
-   15
+   16,
+   17,
+   18
   ],
   "groups": []
  },
@@ -217,9 +228,9 @@
     "title": "Population",
     "text": "Canadian women had about 1.25 children on average in 2024, the lowest rate on record, and the UN expects only 1.4 in 2050. Immigration is the main driver of growth. The UN expects 40.5 million people now (Statistics Canada estimates 41.8 million in July 2026), 45.6 million in 2050 and 53.6 million in 2100. Canada admitted 435,421 immigrants in 2024–2025, and 23% of people are immigrants. The median age rises from 41 to 45, and the share of people over 65 from 21% to 26% in 2050, so the balance between workers and retirees depends on how many newcomers arrive.",
     "refs": [
-     17,
-     18,
-     19
+     20,
+     21,
+     22
     ]
    },
    {
@@ -227,10 +238,10 @@
     "text": "Many Canadians use AI: 37% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world share (a Microsoft estimate from its own products). Firms are slower: the share of firms using AI doubled to 12.2% between mid-2024 and mid-2025. Oil and gas, a main industry, already uses AI: Suncor runs a fleet of autonomous trucks at its Mildred Lake oil sands mine. The state is pushing: it launched the national strategy \"AI for All\" in June 2026, put more than C$1 billion into AI and quantum computing in its 2025 budget, and in October 2026 announced C$1.6 billion for the Toronto company Cohere to expand computing capacity. Productivity is the second-lowest in the G7, so AI may matter most as a way to raise it.",
     "refs": [
      1,
-     20,
-     21,
-     22,
-     23
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
@@ -239,7 +250,7 @@
     "refs": [
      1,
      8,
-     21
+     24
     ]
    },
    {
@@ -247,8 +258,8 @@
     "text": "Canada warmed by about 1.7 °C over land between 1948 and 2016, and by 2.3 °C in the north, about twice the global rate. Wildfires have grown from a seasonal event to a year-round danger, and in 2026 one fire forced 20,000 people in British Columbia to leave. Canada is also a large emitter: emissions from oil sands production rose by 467% from 1990 to 2022. The country has pledged to cut emissions by 40% to 45% below 2005 levels by 2030. Its electricity is already clean: renewables gave 64.1% in 2025.",
     "refs": [
      1,
-     24,
-     25
+     27,
+     28
     ]
    },
    {
@@ -257,7 +268,7 @@
     "refs": [
      1,
      4,
-     14
+     17
     ]
    }
   ]
@@ -327,6 +338,24 @@
    "title": "2025 Canadian federal election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392443822",
    "date": "2026-12-19"
+  },
+  {
+   "title": "Section 338 Tariffs on Canada Take Effect as Canada Announces Retaliatory Response",
+   "url": "https://www.cov.com/news-and-insights/insights/2026/08/section-338-tariffs-on-canada-take-effect-as-canada-announces-retaliatory-response",
+   "date": "2026-08-31",
+   "publisher": "Covington & Burling"
+  },
+  {
+   "title": "As Canada’s retaliatory tariffs on US goods take effect, tensions soar",
+   "url": "https://www.aljazeera.com/economy/2026/9/8/canadas-retaliatory-tariffs-on-20bn-of-us-goods-take-effect",
+   "date": "2026-09-08",
+   "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Carney Says a Tariff Deal Is Near Despite Trump’s “$90 Billion a Year” Complaint. That Would Spare GM and Ford",
+   "url": "https://finance.yahoo.com/economy/policy/articles/carney-says-tariff-deal-near-063919524.html",
+   "date": "2026-12-22",
+   "publisher": "Yahoo Finance"
   },
   {
    "title": "List of ongoing armed conflicts",

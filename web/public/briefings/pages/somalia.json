@@ -19,22 +19,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026. He stays in office because parliament had lengthened the terms by a year in a new constitution, in a vote that the opposition boycotted. On 5 November the Supreme Court ruled that the longer terms do not apply to him or to this parliament; the government rejected the ruling and replaced the chief justice. The electoral commission has set a parliamentary election for 15 April 2027, with a direct vote of the citizens instead of a choice by clan elders, and the election of the president for 15 May. The opposition Somali Future Council, which includes two former presidents and the leaders of Puntland and Jubaland, rejects this plan. It boycotted talks in November and wants foreign mediation.",
+   "text": "The four-year term of President Hassan Sheikh Mohamud ended on 15 May 2026. He stays in office because parliament had lengthened the terms by a year, in a vote that the opposition boycotted. On 5 November the Supreme Court ruled that the longer terms do not apply to him or to this parliament; the government rejected the ruling and replaced the chief justice. The electoral commission has set a parliamentary election for 15 April 2027, with a direct vote instead of a choice by clan elders, and the election of the president for 15 May. The opposition, with two former presidents and the leaders of Puntland and Jubaland, rejects this plan. On 12 December Puntland and Jubaland told him to announce a handover of power before the end of the month; otherwise they will hold a national conference in January.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
    "title": "Security",
-   "text": "The Somali Civil War continues. The Al-Shabaab group controls much of the rural south. In April the defence ministry said security forces killed 27 al-Shabaab fighters in Jubaland. Pirates hijacked several ships off Puntland from April to October. In the south-west, the army took Baidoa on 30 March, and the regional president Abdiaziz Laftagareen, who had cut ties with the federal government, had to leave. His fighters attacked on 6 December and took most of the city within days; dozens of people died, and the federal troops retreated to the airport base. In August Puntland forces seized a federal military camp near Galkayo.",
+   "text": "The Somali Civil War continues. The jihadist group al-Shabaab controls much of the rural south. In mid-December it reportedly took three towns in Lower Shabelle, one of them about 50 kilometres from Mogadishu, after government forces withdrew. Pirates hijacked several ships off Puntland from April to October. In the south-west, the army took Baidoa on 30 March, and the regional president Abdiaziz Laftagareen, who had cut ties with the federal government, had to leave. His fighters attacked on 6 December and took most of the city within days; dozens of people died, and the federal troops retreated to the airport base. In August Puntland forces seized a federal military camp near Galkayo.",
    "refs": [
     2,
-    6,
-    7
+    7,
+    8,
+    9
    ]
   },
   {
@@ -43,31 +45,30 @@
    "refs": [
     1,
     2,
-    8,
-    9,
     10,
     11,
-    12
+    12,
+    13,
+    14
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Relations with the United Arab Emirates have broken down: Somalia cancelled all bilateral agreements in January and expelled the Emirati ambassador in November, accusing the UAE of backing armed forces outside federal control. In February it signed a military cooperation agreement with Saudi Arabia. In January Israel recognised Somaliland, which declared itself a country and has been effectively independent since the early 1990s, and its foreign minister visited the territory.",
+   "text": "Relations with the United Arab Emirates have broken down: Somalia cancelled all bilateral agreements in January and expelled the Emirati ambassador in November, accusing the UAE of backing armed forces outside federal control. In February it signed a military cooperation agreement with Saudi Arabia. Israel has recognised Somaliland, which declared itself a country and has been effectively independent since the early 1990s, and the Israeli foreign minister visited it in January.",
    "refs": [
     2,
-    6
+    7
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "open",
-   "text": "How the crisis over the mandate ends is undecided. In November the Supreme Court ruled that the longer terms do not apply to the president, and the government rejected this. The opposition rejects the elections set for April and May 2027. It depends on an agreement about the vote.",
+   "text": "How the crisis over the mandate ends is undecided. The opposition rejects the elections set for April and May 2027, and Puntland and Jubaland plan a national conference of their own in January if the president does not step down. A way out depends on an agreement about the vote.",
    "refs": [
     2,
     3,
-    4,
-    5
+    6
    ]
   },
   {
@@ -81,8 +82,8 @@
    "likelihood": "likely",
    "text": "Growth stays low: the World Bank expects 2.5% in 2026 and a slow recovery after that, while aid cuts, drought and the Middle East conflict add risk.",
    "refs": [
-    9,
-    10
+    11,
+    12
    ]
   }
  ],
@@ -115,8 +116,8 @@
   "text": "Somalia has had no direct multi-party election since 1969: the parliament is chosen indirectly and then elects the president. The mandate of the federal institutions is disputed. Al-Shabaab, which is not a party, controls much of the rural south.",
   "refs": [
    2,
-   6,
-   36
+   7,
+   39
   ]
  },
  "parties": [
@@ -129,7 +130,7 @@
    "aims": [],
    "refs": [
     2,
-    37
+    40
    ]
   },
   {
@@ -142,7 +143,7 @@
     "Opposed the electoral changes of President Hassan Sheikh Mohamud in 2023, among them a longer term limit from four to five years"
    ],
    "refs": [
-    38
+    41
    ]
   },
   {
@@ -153,7 +154,7 @@
    "seats": null,
    "aims": [],
    "refs": [
-    39
+    42
    ]
   }
  ],
@@ -162,16 +163,17 @@
   "refs": [
    1,
    2,
-   6,
    7,
-   13,
-   14,
+   8,
    15,
    16,
    17,
    18,
    19,
-   20
+   20,
+   21,
+   22,
+   23
   ],
   "groups": [
    {
@@ -184,17 +186,18 @@
     "aims": [
      "Overthrow of the central government, the exit of foreign forces and an Islamic state under its own reading of sharia"
     ],
-    "now": "An al-Qaeda affiliate since 2012, it holds a patchwork of mostly rural areas and takes taxes there. It fights the government and African Union troops. Government advances in early 2026 slowed in May, and the group has gained ground since then, helped by the political crisis.",
+    "now": "An al-Qaeda affiliate since 2012, it holds a patchwork of mostly rural areas and takes taxes there. It fights the government and African Union troops. Government advances in early 2026 slowed in May; the group has gained ground since then and reportedly took three towns in Lower Shabelle in December.",
     "refs": [
      2,
-     17,
-     18,
-     21,
-     22,
-     23,
+     9,
+     19,
+     20,
      24,
      25,
-     26
+     26,
+     27,
+     28,
+     29
     ]
    },
    {
@@ -207,9 +210,24 @@
     "aims": [],
     "now": "Fights al-Shabaab; it began in 2015 when pro-Islamic State fighters left al-Shabaab. Its fighters come mainly from one subclan, the Majeerteen. The United States has carried out military operations against it in Puntland.",
     "refs": [
-     17,
-     23,
-     27
+     19,
+     26,
+     30
+    ]
+   },
+   {
+    "name": "Fighters loyal to Laftagareen",
+    "short": null,
+    "stance": "fights",
+    "kind": "Militia of the former president of South West State",
+    "area": "Most of the city of Baidoa, in the south-west",
+    "strength": null,
+    "aims": [],
+    "now": "Took most of Baidoa in an offensive that began on 6 December 2026; the federal troops retreated to the airport base. Laftagareen led South West State until federal troops took the city in March. The federal government accuses his fighters of working with al-Shabaab, which he denies.",
+    "refs": [
+     2,
+     8,
+     23
     ]
    },
    {
@@ -224,9 +242,9 @@
     ],
     "now": "In conflict with the federal government since December 2024, in a dispute that followed the re-election of President Ahmed Madobe for a third term. Jubaland forces captured districts in the south and kept Ras Kamboni; about 600 federal soldiers went into Kenya.",
     "refs": [
-     14,
-     28,
-     29
+     16,
+     31,
+     32
     ]
    },
    {
@@ -241,9 +259,9 @@
     "refs": [
      1,
      2,
-     6,
-     20,
-     30
+     7,
+     22,
+     33
     ]
    },
    {
@@ -257,8 +275,8 @@
     "now": "Hijacked an oil tanker and a cargo vessel off Puntland in April 2026, another oil tanker in August, and a fishing boat in October. An EU naval operation, Atalanta, has fought piracy since 2008.",
     "refs": [
      2,
-     19,
-     31
+     21,
+     34
     ]
    }
   ]
@@ -270,40 +288,40 @@
     "title": "Population",
     "text": "A woman in Somalia has 5.8 children on average, one of the highest rates in the world, and the median age is 16. The UN expects the rate to fall only slowly, to 3.6 in 2050 and 2.2 in 2100. The population then grows from about 20 million now to 37 million in 2050 and 67 million in 2100. The World Bank counts that nearly 500,000 young people enter the labour force each year, but only about 80,000 jobs are created. This gap, and not the total number, is the main fact for the next decades.",
     "refs": [
-     10,
-     32
+     12,
+     35
     ]
    },
    {
     "title": "AI and work",
     "text": "About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 19% in the world. A company, Dalkom Somalia, is building a data centre in Mogadishu. The World Bank sees the gain for poorer countries in help for farmers, medical diagnosis and teaching, but warns that without reliable electricity, internet and skills AI widens gaps. With a fragile state and weak power supply, these basics come first.",
     "refs": [
-     33,
-     34,
-     35
+     36,
+     37,
+     38
     ]
    },
    {
     "title": "Economy",
     "text": "Growth slowed to 3.1% in 2025 as foreign aid fell and drought hit farms, and the World Bank sees 2.5% in 2026. The country depends on imports and aid and has a narrow base of exports. Debt relief and membership of the East African Community since 2024 give it more room, and the World Bank points to fast urban growth, mobile connections and investment in ports, fisheries and farming as openings. Weak institutions and an unfinished federal system limit investment and jobs.",
     "refs": [
-     10
+     12
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Somalia is the second most climate-vulnerable country in the world. It has had three major droughts since 2010, recurring floods and locust swarms. Temperatures rose 1 to 1.5°C since 1991, and droughts and floods are likely to become more intense. Because the population grows, the water available for each person could fall by half by 2080, although the estimates are very uncertain. Rising seas threaten coastal communities in the south, including Mogadishu. These pressures come on top of conflict and are expected to strain water and farmland, which could add to instability.",
     "refs": [
-     22
+     25
     ]
    },
    {
     "title": "Power and security",
     "text": "The question that will shape Somalia is whether the federal state can agree with its regions. A constitutional crisis since 2024 has split the federal government from Puntland, Jubaland and South West State, and the terms of the president and parliament have been extended without an election. Al-Shabaab holds large rural areas and the African Union mission has money problems. Whether Somalia holds a direct vote, as a new constitution foresees, and whether the regions accept the result, will decide if the state can face the armed groups.",
     "refs": [
-     14,
-     15,
-     18
+     16,
+     17,
+     20
     ]
    }
   ]
@@ -338,6 +356,12 @@
    "publisher": "Garowe Online"
   },
   {
+   "title": "Puntland, Jubaland Set December Deadline for Hassan Sheikh",
+   "url": "https://www.garoweonline.com/en/news/puntland/puntland-and-jubaland-give-hassan-sheikh-until-end-of-december-to-hand-over-power",
+   "date": "2026-12-12",
+   "publisher": "Garowe Online"
+  },
+  {
    "title": "Politics of Somalia",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388360700",
    "date": "2026-11-27"
@@ -347,6 +371,12 @@
    "url": "https://www.wral.com/news/ap/e8202-fighters-loyal-to-former-state-president-take-control-of-the-somali-city-of-baidoa/",
    "date": "2026-12-13",
    "publisher": "Associated Press (WRAL)"
+  },
+  {
+   "title": "Al-Shabaab Seizes Third Town in Lower Shabelle in Less Than 18 Hours",
+   "url": "https://www.garoweonline.com/en/news/somalia/security/al-shabaab-seizes-third-town-in-lower-shabelle-in-less-than-18-hours",
+   "date": "2026-12-15",
+   "publisher": "Garowe Online"
   },
   {
    "title": "Economy of Somalia",
@@ -415,6 +445,12 @@
    "title": "List of active separatist movements in Africa",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Somalia Leader Meets Ethiopia's Premier",
+   "url": "https://www.riotimesonline.com/somalia-leader-meets-ethiopia-over-baidoa/",
+   "date": "2026-12-22",
+   "publisher": "The Rio Times"
   },
   {
    "title": "List of rebel groups that control territory",

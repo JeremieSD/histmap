@@ -19,12 +19,13 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Socialist Party of Prime Minister Edi Rama won a fourth term in the election of 11 May 2025. The OSCE found the vote competitive and well run, but said the ruling party misused state resources and that there was no level playing field. Opposition leader Sali Berisha accused the party of fraud and vote buying. In 2026 anti-government protests followed. In February, clashes in Tirana injured 16 police officers. In May a movement began against a luxury coastal project linked to the family of US President Trump, and it now demands that Rama resign. On 28 and 29 November, student-led protesters and police clashed, and more than 70 people were injured.",
+   "text": "The Socialist Party of Prime Minister Edi Rama won a fourth term in the election of 11 May 2025. The OSCE found the vote competitive and well run, but said the ruling party misused state resources and that there was no level playing field. Opposition leader Sali Berisha accused the party of fraud and vote buying. In 2026 anti-government protests followed. In February, clashes in Tirana injured 16 police officers. In May a movement began against a luxury coastal project linked to the family of US President Trump, and it now demands that Rama resign. On 28 and 29 November, student-led protesters and police clashed, and more than 70 people were injured. On 19 December protesters threw petrol bombs at the headquarters of the Socialist Party.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
@@ -32,11 +33,11 @@
    "text": "The economy is an open market with a large service sector. Tourism is a large sector: more than 12 million tourists came in 2025. The World Bank expects growth of 3.4% in 2026. In the second quarter it was 3.6%, says the statistics institute, and inflation was 3.5% in November, up from 2.1% a year before. Corruption and distorted competition are named as main weak points. In June 2026, thousands of people protested in Tirana against a coastal development that would intrude on protected areas near the Vjosa and Narta rivers.",
    "refs": [
     1,
-    5,
     6,
     7,
     8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -45,7 +46,7 @@
    "refs": [
     1,
     3,
-    10
+    11
    ]
   }
  ],
@@ -54,8 +55,8 @@
    "likelihood": "likely",
    "text": "Parliament chooses a president between April and June 2027, because the term of Bajram Begaj ends on 24 July 2027. He may seek one more term.",
    "refs": [
-    13,
-    14
+    14,
+    15
    ]
   },
   {
@@ -68,10 +69,11 @@
   },
   {
    "likelihood": "open",
-   "text": "Whether Albania joins the EU by 2030, as Rama promised, is undecided. It depends on progress in the courts, media freedom and the fight against corruption, which the EU process asks for.",
+   "text": "Whether Albania joins the EU by 2030, as Rama promised, is undecided. All 33 chapters of the talks are open, and 7 were closed for now by December 2026. The rest depends on progress in the courts, media freedom and the fight against corruption, which the EU process asks for.",
    "refs": [
     3,
-    5
+    6,
+    16
    ]
   }
  ],
@@ -80,22 +82,29 @@
    "date": "2027-04",
    "text": "Presidential election by parliament, planned between April and June 2027",
    "refs": [
-    13
+    14
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "text": "Local elections in Albania",
+   "refs": [
+    17
    ]
   },
   {
    "date": "2027-07-24",
    "text": "End of the five-year term of President Bajram Begaj",
    "refs": [
-    13
+    14
    ]
   },
   {
    "date": "2029",
    "text": "Parliamentary election due no later than mid-2029",
    "refs": [
-    15,
-    16
+    18,
+    19
    ]
   }
  ],
@@ -111,8 +120,8 @@
  "partiesNote": {
   "text": "The seats of the Democratic Party are those of the opposition group Democratic Party – Alliance for a Magnificent Albania, a coalition that Sali Berisha leads. The Social Democratic Party votes with the government but has no ministers. Two members of parliament are independents.",
   "refs": [
-   15,
-   26
+   18,
+   29
   ]
  },
  "parties": [
@@ -124,13 +133,14 @@
    "seats": 81,
    "aims": [
     "Bring Albania into the European Union by 2030",
-    "Support NATO membership and treat Kosovo as Albania's main strategic partner",
-    "Replace the flat tax with a progressive tax and support universal health care (platform of 2013)"
+    "Double the minimum pension to 200 euros and raise the average wage to 1,000 euros by 2030",
+    "Cut unemployment to 6% by 2030, and keep small firms free of VAT and profit tax"
    ],
    "refs": [
     3,
-    10,
-    15
+    11,
+    18,
+    30
    ]
   },
   {
@@ -145,9 +155,9 @@
     "Raise the VAT compensation for farmers from 6% to 8%, and guarantee a minimum price for milk and meat"
    ],
    "refs": [
-    15,
-    27,
-    28
+    18,
+    31,
+    32
    ]
   },
   {
@@ -158,14 +168,15 @@
    "seats": 49,
    "aims": [
     "Bring Albania into the European Union",
-    "Support NATO",
-    "Says the 2025 election was marked by fraud and vote buying"
+    "A flat income tax of 10%, and a VAT cut from 20% to 15% (2025 programme)",
+    "No tax for freelancers and small businesses (2025 programme)"
    ],
    "refs": [
     3,
-    15,
-    26,
-    29
+    18,
+    29,
+    33,
+    34
    ]
   },
   {
@@ -180,8 +191,8 @@
     "Remove state control checks on new businesses in their first 3 years"
    ],
    "refs": [
-    15,
-    30
+    18,
+    35
    ]
   },
   {
@@ -196,8 +207,8 @@
     "Take party politics out of the public administration"
    ],
    "refs": [
-    15,
-    31
+    18,
+    36
    ]
   },
   {
@@ -212,8 +223,8 @@
     "More state role in strategic sectors such as agriculture and oil"
    ],
    "refs": [
-    15,
-    32
+    18,
+    37
    ]
   },
   {
@@ -227,16 +238,16 @@
     "Draw attention to Albanians in North Macedonia, Montenegro and the Presevo Valley"
    ],
    "refs": [
-    15,
-    33
+    18,
+    38
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Albania. Crime is described as moderate.",
   "refs": [
-   11,
-   12
+   12,
+   13
   ],
   "groups": []
  },
@@ -247,37 +258,37 @@
     "title": "Population",
     "text": "Albania grew fast before 1990, then began to shrink. The 2023 census counted 2.4 million residents; the UN gives a higher figure of 2.75 million for 2026 because it is a model estimate, not a count. The UN expects 2.24 million in 2050 and 1.18 million in 2100. A woman has 1.3 children on average, and the UN expects only a small rise to 1.4 by 2050. The median age goes from 38 to 51 in 2050, and people aged 65 or more from 18% to 28% of the population, while the working-age share (15 to 64) falls from 65% to 61%. Emigration took more than a million Albanians abroad after 1990, and the World Bank says it still weighs on growth. With fewer children, fewer pupils and young workers will come forward, while more pensioners will depend on them.",
     "refs": [
-     17,
-     18,
-     19
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "AI and work",
     "text": "AI use in Albania is close to the world level: 19% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% for the world. About 16% of workers hold jobs that it can change (2024), fewer than the 25% of the world, which fits an economy that rests on tourism, construction and other services. The state uses AI in its own work: it has a system that finds overlaps and contradictions in the national registry of laws. Digitisation is one of the government's three focus areas, with tourism and agriculture. As the workforce shrinks, AI is more likely to matter here as a way to raise productivity than as a cause of job losses.",
     "refs": [
-     19,
-     20,
-     21,
      22,
-     23
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
     "title": "Economy",
     "text": "Albania became an upper-middle-income country in 2011. The state aims for EU membership, and accession talks opened in October 2024. Growth was 3.7% in the first half of 2026 and rests on tourism, services and construction, with a narrow export base; remittances from workers abroad help the balance of payments. The World Bank expects growth to moderate in 2026 and says emigration and ageing limit long-term growth. Whether Albania reaches EU living standards depends on a wider range of exports and on skills that match jobs. Money laundering in construction, real estate and tourism is a risk that international assessments point out.",
     "refs": [
-     6,
-     19
+     7,
+     22
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Projections show the average temperature in Albania rising by 1.3 to 2.2 degrees Celsius by 2050, with more extreme heat. Total rain should fall by 2 to 4%, but heavy downpours should become more frequent. The country relies mostly on hydropower, so it already has shortages when water levels are low. More drought and river floods put the power supply at risk. Sunshine of 2,100 to 2,700 hours a year gives solar power a large potential, and mountains offer sites for wind farms. These can reduce the dependence on rivers.",
     "refs": [
-     5,
-     24,
-     25
+     6,
+     27,
+     28
     ]
    }
   ]
@@ -303,6 +314,12 @@
    "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
    "date": "2026-11-28",
    "publisher": "Al Jazeera"
+  },
+  {
+   "title": "Albanien: Demonstranten greifen Regierungszentrale an",
+   "url": "https://de.euronews.com/2026/12/20/proteste-albanien-demonstranten-regierung-edi-rama",
+   "date": "2026-12-20",
+   "publisher": "euronews (German)"
   },
   {
    "title": "Albania",
@@ -355,6 +372,18 @@
    "title": "2022 Albanian presidential election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392582784",
    "date": "2026-12-20"
+  },
+  {
+   "title": "Albania provisionally closes Chapter on trans-European networks in EU accession talks",
+   "url": "https://europeanwesternbalkans.com/2026/12/18/albania-provisionally-closes-chapter-on-trans-european-networks-in-eu-accession-talks/",
+   "date": "2026-12-18",
+   "publisher": "European Western Balkans"
+  },
+  {
+   "title": "President Sets May 9, 2027, as Date for Local Elections Amid Opposition Boycott of Presidential Consultations",
+   "url": "https://albaniandailynews.com/news/president-sets-may-9-2027-as-date-for-local-elections-amid-opposition-boycott-of-presidential-consultations",
+   "date": "2026-10-30",
+   "publisher": "Albanian Daily News"
   },
   {
    "title": "Parliament of Albania",
@@ -419,6 +448,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "PS me ofertë ekonomike për mandatin 4: Dyfishim pensionit minimal, 1000 € paga mesatare",
+   "url": "https://shqiptarja.com/lajm/ps-me-oferte-ekonomike-per-mandatin-4-dyfishim-pensionit-minimal-paga-mesatare-1000-te-ardhurat-per-fryme-mbi-15-mije-plani-per-taksat-dhe-investimet",
+   "date": "2025-03-21",
+   "publisher": "Shqiptarja.com"
+  },
+  {
    "title": "Social Democratic Party of Albania",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388968346",
    "date": "2026-12-01"
@@ -433,6 +468,12 @@
    "title": "Democratic Party of Albania",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390102897",
    "date": "2026-12-07"
+  },
+  {
+   "title": "Berisha promises a flat 10% tax on income: VAT will drop to 15%",
+   "url": "https://alfapress.al/english/politike/berisha-premton-taksen-e-sheshte-10-per-te-ardhurat-tvsh-do-te-zbrese-n-i152439",
+   "date": "2025-03-31",
+   "publisher": "Alfa Press"
   },
   {
    "title": "Opportunity Party (Albania)",

@@ -68,7 +68,7 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open who becomes president in May 2027, when the new Congress first meets. Congress picks the president from its four state-wide senators, and loyalties rest on family and island ties more than on parties.",
+   "text": "It is open who becomes president in May 2027, when the new Congress first meets. Congress picks the president from its four state-wide senators. Simina stands again, but first he must win the seat of Chuuk against three others. Loyalties rest on family and island ties more than on parties.",
    "refs": [
     1,
     3,
@@ -120,16 +120,15 @@
   "groups": []
  },
  "longTerm": {
-  "summary": "Micronesia's young population will keep growing slowly, to about 126,000 in 2050 and a peak near 133,000 around 2075, as the UN expects the birth rate to fall to the replacement level. Rising seas and salt in the soil threaten food and land.",
+  "summary": "The number of people in Micronesia is in doubt: the 2023 census counted a quarter fewer than in 2010, while the UN expects slow growth until 2075. How many leave for the United States decides it. Rising seas and salt in the soil threaten food and land.",
   "parts": [
    {
     "title": "Population",
-    "text": "A woman has 2.7 children on average, and the UN expects 2.1 by 2050 and 1.8 by 2100. The population therefore grows only slowly, from 114,000 now to 126,000 in 2050, and peaks at 133,000 in 2075 before it falls to 128,000 in 2100. The median age rises from 23 to 29 by 2050, and only 8% of people are 65 or older then, so many young people will look for work for decades. Net emigration already holds growth back, and citizens may live and work in the United States under the Compact of Free Association.",
+    "text": "The census counted 75,817 people in 2023, 26% fewer than in 2010, because many people left for work, school and health care. Citizens may live and work in the United States under the Compact of Free Association. The UN projection does not show this fall: it puts the population at 114,000 now and expects 126,000 in 2050 and a peak of 133,000 in 2075. The real numbers may therefore stay far lower. A woman has 2.7 children on average, and the UN expects 2.1 by 2050 and 1.8 by 2100. The median age rises from 23 to 29 by 2050, and only 8% of people are 65 or older then.",
     "refs": [
      1,
-     12,
-     16,
-     17
+     7,
+     16
     ]
    },
    {
@@ -138,14 +137,14 @@
     "refs": [
      1,
      5,
-     18
+     17
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Micronesia is a group of small islands, and rising seas threaten small island states and their cultures. Salt in the soil makes crops such as breadfruit hard to grow, and warmer and more acid seas will change the fish that people and the economy depend on. Heavier rain and storm surges are expected to increase. Whether people can stay on the most exposed islands depends on how much the sea rises and on how well coasts and water supplies are protected.",
     "refs": [
-     19
+     18
     ]
    }
   ]
@@ -234,11 +233,6 @@
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/population-with-un-projections",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Demographics of the Federated States of Micronesia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389934868",
-   "date": "2026-12-06"
   },
   {
    "title": "AI Offers Lifeline to Developing Economies in an Era of Weak Growth",

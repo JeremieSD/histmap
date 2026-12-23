@@ -97,10 +97,11 @@
   "seats": 63
  },
  "partiesNote": {
-  "text": "The ruling People's Democratic Party has dominated parliament since 2000, and the other 14 seats belong to four small parties. The Socialist Party and the Democratic Party have one seat each. The Socialist Party group that holds legal registration supports the government. Opposition parties were banned from 1993 to 1999, and political opponents are repressed today.",
+  "text": "The ruling People's Democratic Party has dominated parliament since 2000, and the other 14 seats belong to four small parties, all of them pro-government, says Human Rights Watch. The Socialist Party and the Democratic Party have one seat each. The Socialist Party group that holds legal registration supports the government. Opposition parties were banned from 1993 to 1999, and political opponents are repressed today.",
   "refs": [
    3,
    4,
+   6,
    26,
    27,
    28
@@ -125,7 +126,7 @@
   {
    "name": "Agrarian Party of Tajikistan",
    "short": "APT",
-   "role": "opposition",
+   "role": "support",
    "position": "Agrarian",
    "seats": 7,
    "aims": [
@@ -133,13 +134,14 @@
    ],
    "refs": [
     4,
+    6,
     29
    ]
   },
   {
    "name": "Party of Economic Reforms",
    "short": "PERT",
-   "role": "opposition",
+   "role": "support",
    "position": "Centrist",
    "seats": 5,
    "aims": [
@@ -147,6 +149,7 @@
    ],
    "refs": [
     4,
+    6,
     30
    ]
   }
@@ -170,7 +173,7 @@
     "aims": [
      "Overthrow the government of President Rahmon and set up an Islamic emirate in Tajikistan"
     ],
-    "now": "Operates from northern Afghanistan, where it patrols parts of the border for the Taliban, says the UN. It took part in attacks in Gorno-Badakhshan since 2025. It first showed itself in 2010, when it claimed the bombing of a police station in Khujand.",
+    "now": "Operates from northern Afghanistan, where it patrols parts of the border for the Taliban, says the UN. It has taken part in attacks in Gorno-Badakhshan since 2025. It first showed itself in 2010, when it claimed the bombing of a police station in Khujand.",
     "refs": [
      14,
      16,

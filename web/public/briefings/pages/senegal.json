@@ -67,21 +67,23 @@
   },
   {
    "likelihood": "open",
-   "text": "The conflict between President Faye and Sonko is unresolved. PASTEF, which has 130 deputies, expelled Faye in November. The Assembly rejected his budget for 2027, and he put it into force by decree in December. It is not clear how he can pass other laws.",
+   "text": "The conflict between President Faye and Sonko is unresolved. PASTEF, which has 130 deputies, expelled Faye in November. The Assembly rejected his budget for 2027, and he put it into force by decree. Since 2 December he may dissolve the Assembly, as Sonko demands, but he has not decided this.",
    "refs": [
     1,
     2,
     5,
     6,
-    7
+    7,
+    20
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The next presidential election is due around April 2029 and the next parliamentary election around the end of 2029. Faye now has his own party, and Sonko leads PASTEF.",
+   "text": "The next presidential election is due around April 2029. The next parliamentary election is due by the end of 2029, or earlier if Faye dissolves the Assembly. Faye now has his own party, and Sonko leads PASTEF.",
    "refs": [
     1,
-    20
+    20,
+    21
    ]
   }
  ],
@@ -90,14 +92,14 @@
    "date": "2029-04",
    "text": "Latest date for the presidential election",
    "refs": [
-    20
+    21
    ]
   },
   {
    "date": "2029-12",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    20
+    21
    ]
   }
  ],
@@ -111,7 +113,7 @@
   "seats": 165
  },
  "partiesNote": {
-  "text": "PASTEF, the party of Assembly president Ousmane Sonko, declined to join the new government in June 2026 and is listed here as opposition. President Faye launched his own party in July 2026; officially it has no seats in the Assembly. Prime Minister Lo is an independent.",
+  "text": "PASTEF, the party of Assembly president Ousmane Sonko, declined to join the new government in June 2026 and is now in opposition to it. President Faye launched his own party in July 2026; officially it has no seats in the Assembly. Prime Minister Lo is an independent.",
   "refs": [
    1,
    2,
@@ -133,7 +135,7 @@
    "refs": [
     1,
     5,
-    29
+    30
    ]
   },
   {
@@ -148,8 +150,8 @@
    "refs": [
     1,
     2,
-    30,
-    31
+    31,
+    32
    ]
   },
   {
@@ -164,7 +166,7 @@
    ],
    "refs": [
     2,
-    32
+    33
    ]
   },
   {
@@ -178,7 +180,7 @@
    ],
    "refs": [
     2,
-    33
+    34
    ]
   },
   {
@@ -193,7 +195,7 @@
    ],
    "refs": [
     2,
-    34
+    35
    ]
   }
  ],
@@ -233,35 +235,36 @@
     "text": "Senegal's people are young: a woman has 3.7 children on average, and the median age is 20. The UN expects the rate to fall to 2.8 in 2050 and 2.0 in 2100, so the population grows from about 19 million now (the UN figure; the national count is 18 million) to 30 million in 2050 and 47 million in 2100. A quarter of the people live around Dakar on 0.3% of the land. Emigration is a main outlet for young people who cannot find work: many Senegalese already live in France, Italy and Spain, and Senegal is a stop for migrants from other countries on their way to Europe.",
     "refs": [
      11,
-     21,
-     22
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 14% of people aged 15 to 64 used a generative AI tool, a little below the world figure of 19%. Only 3% of workers hold jobs that AI can change, and 0.2% hold jobs in which most tasks could be automated. This is low in a country where more than 70% of people work in farming. The state published a National AI Strategy and Road Map in 2023, which runs to 2028 and aims to make AI serve the national development plan, the Plan Sénégal Émergent, and to make Senegal a regional leader. For a country like this, the World Bank sees the main gain in advice for farmers, medical diagnosis, teaching and tax collection, but says that weak electricity, internet and skills limit this.",
     "refs": [
-     23,
      24,
      25,
      26,
-     27
+     27,
+     28
     ]
    },
    {
     "title": "Economy",
-    "text": "Oil and gas have lifted growth: the economy grew 6.7% in 2025, but the World Bank expects a sharp slowdown to 2.7% in 2026 as oil output reaches a plateau and the state cuts spending. The fiscal deficit was 6.4% of GDP in 2025 and is projected to rise to 7.6% in 2026. A review of the accounts for 2019 to 2023 found hidden spending and debt, and a report by Barclays puts public debt at 119% of GDP in 2024. The World Bank says that turning the oil, gas and farm gains into broad prosperity will need reform of the business climate, more investment in schools and health, and private money in diversified sectors.",
+    "text": "Oil and gas have lifted growth: the economy grew 6.7% in 2025, but the World Bank expects a sharp slowdown to 2.7% in 2026 as oil output reaches a plateau and the state cuts spending. The fiscal deficit was 6.4% of GDP in 2025 and is projected to rise to 7.6% in 2026. A review of the accounts for 2019 to 2023 found hidden spending and debt, and public debt was about 132% of GDP at the end of 2024. The World Bank says that turning the oil, gas and farm gains into broad prosperity will need reform of the business climate, more investment in schools and health, and private money in diversified sectors.",
     "refs": [
      9,
-     11
+     11,
+     13
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Senegal adds little to global warming, but is among the most vulnerable countries. Average temperatures in West Africa are projected to rise by 1.5 to 4°C by the middle of the century, rain to decrease, and the sea to rise faster than the world average. More than 70% of people work in farming, and falling yields of millet and sorghum threaten their income. Rising seas and erosion are expected to damage coastal buildings and force many people from the coast. Salt water already enters the water under the main population centres, which also threatens fish stocks. The country's power came mostly from diesel and gas in 2020, and shortages often held back the economy. The state aims for cheaper power, and gas discoveries have raised production.",
     "refs": [
-     27,
-     28
+     28,
+     29
     ]
    }
   ]
@@ -367,6 +370,12 @@
    "title": "Movement of Democratic Forces of Casamance",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1377200208",
    "date": "2026-09-28"
+  },
+  {
+   "title": "Dissolution de l'Assemblée nationale : Diomaye Faye temporise",
+   "url": "https://oeildafrique.com/2026/12/02/dissolution-assemblee-nationale-senegal/",
+   "date": "2026-12-02",
+   "publisher": "Oeil d'Afrique"
   },
   {
    "title": "List of next general elections",

@@ -2,7 +2,7 @@
  "id": "yemen",
  "name": "Yemen",
  "asOf": "2026-12-23",
- "summary": "Yemen is split between an internationally recognised government in Aden and the Houthis in Sanaa, and fighting resumed in July 2026. Saudi air strikes and a government offensive have led to heavy civilian losses and a growing hunger crisis.",
+ "summary": "Yemen is split between an internationally recognised government in Aden and the Houthis in Sanaa, and fighting resumed in July 2026. A Houthi offensive, Saudi air strikes and a government counteroffensive have led to heavy civilian losses and a growing hunger crisis.",
  "system": "Republic split by civil war",
  "leaders": [
   {
@@ -36,10 +36,11 @@
   },
   {
    "title": "Security",
-   "text": "Fighting resumed in July 2026. The Houthis began an offensive on 3 September and took Mokha and Dhubab on the west coast. In early October the Saudi-led coalition struck Sanaa, and al-Alimi announced a full offensive on 4 October. In the autumn government forces said they had retaken Dhubab and Mokha, but on 15 November they withdrew from Dhubab, beside the Bab al-Mandab Strait, and by 24 November they said Houthi forces were within 60 km of Aden. The Houthis hit Aden, a camp in Shabwa where 73 recruits died, and Saudi targets. Houthi health authorities report many civilian deaths from Saudi strikes; local authorities dispute some of these claims. Taiz is under siege again; in late December both sides fought there without a gain of ground.",
+   "text": "Fighting resumed in July 2026. The Houthis began an offensive on 3 September and took Mokha and Dhubab on the west coast. The Saudi-led coalition bombs Houthi areas, and al-Alimi announced a full offensive on 4 October. In the autumn government forces said they had retaken Dhubab and Mokha, but on 15 November they withdrew from Dhubab, beside the Bab al-Mandab Strait, and by 24 November they said Houthi forces were within 60 km of Aden. Houthi health authorities report many civilian deaths from Saudi strikes; local authorities dispute some of these claims. Taiz is under siege again; in late December both sides fought there without a gain of ground. On 29 November the Houthis proposed a ceasefire through Oman, but the coalition wants them to accept a UN peace plan with the government.",
    "refs": [
     2,
-    7
+    7,
+    8
    ]
   },
   {
@@ -47,8 +48,8 @@
    "text": "The war has caused a hunger crisis: 18.3 million people did not have enough food in October, says the World Food Programme. The FAO and the World Food Programme put Yemen among five countries at highest risk of worse hunger through May 2027. They say 1.8 million people in government-held areas face emergency levels of food insecurity, and more than 300,000 have been displaced since July. Unemployment was 17.3% in 2025. The UN Security Council extended sanctions on Yemen for a year in November.",
    "refs": [
     2,
-    8,
-    9
+    9,
+    10
    ]
   }
  ],
@@ -69,11 +70,18 @@
   },
   {
    "likelihood": "open",
+   "text": "It is not clear whether talks end the war. In November the Houthis proposed a ceasefire to Saudi Arabia through Oman, while the Saudi-led coalition wants them to accept the UN peace plan and to talk with the government, which says that it fights on until they are defeated.",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "likelihood": "open",
    "text": "No election is planned. Parliament and president have not been elected for years, and dates are postponed with no fixed term, so rule stays with the two competing authorities.",
    "refs": [
     3,
     4,
-    30
+    32
    ]
   }
  ],
@@ -88,8 +96,8 @@
   "refs": [
    1,
    4,
-   37,
-   38
+   39,
+   40
   ]
  },
  "parties": [
@@ -104,13 +112,13 @@
    ],
    "refs": [
     4,
-    37
+    39
    ]
   },
   {
    "name": "Yemeni Congregation for Reform",
    "short": "Al-Islah",
-   "role": "opposition",
+   "role": "government",
    "position": "Sunni Islamist",
    "seats": 44,
    "aims": [
@@ -121,15 +129,16 @@
    ],
    "refs": [
     4,
-    38,
-    39,
-    40
+    40,
+    41,
+    42,
+    43
    ]
   },
   {
    "name": "Yemeni Socialist Party",
    "short": "YSP",
-   "role": "opposition",
+   "role": "government",
    "position": "Social democratic",
    "seats": 8,
    "aims": [
@@ -138,20 +147,22 @@
    ],
    "refs": [
     4,
-    41
+    43,
+    44
    ]
   }
  ],
  "armed": {
   "text": "Yemen has been in civil war since the Houthis took the capital, Sanaa, in 2014. The Houthis hold most of the former north and, after their offensive of September 2026, most of the west coast; the internationally recognised government, backed by Saudi Arabia, holds most of the south. A ceasefire of 2022 collapsed in 2026: the Houthis fired missiles at Israel from 28 March, blockaded Saudi Arabia from 20 July and began an offensive on 3 September. The Uppsala Conflict Data Program counted 1,717 deaths in 2025 and 4,882 in the first three quarters of 2026. In the south, the Southern Transitional Council, which wants a separate southern state, held ground until January 2026.",
   "refs": [
-   10,
    11,
    12,
    13,
    14,
    15,
-   16
+   16,
+   17,
+   18
   ],
   "groups": [
    {
@@ -168,14 +179,14 @@
     "now": "Took Mokha, Dhubab and Hays on the west coast in the offensive that began on 3 September 2026, and besieges Taiz again. Government forces retook Dhubab but withdrew from it on 15 November, so the coast beside the Bab al-Mandab Strait is again in Houthi hands.",
     "refs": [
      2,
-     10,
      11,
-     14,
-     17,
-     18,
+     12,
+     15,
      19,
      20,
-     21
+     21,
+     22,
+     23
     ]
    },
    {
@@ -190,9 +201,9 @@
     ],
     "now": "Led by Sa'ad bin Atef al-Awlaki since 2024. It fights the government and its allies as an insurgency, and the location of its headquarters has been unknown since 2016.",
     "refs": [
-     22,
-     23,
-     24
+     24,
+     25,
+     26
     ]
    },
    {
@@ -203,9 +214,9 @@
     "area": "South-west Yemen, mainly Lahej, Abyan and Dhale",
     "strength": null,
     "aims": [],
-    "now": "The largest part of the Yemeni Joint Forces. It has a reputation as Yemen's best-equipped ground force, with extensive UAE money and arms.",
+    "now": "The largest part of the Yemeni Joint Forces. It earned a reputation as Yemen's best-equipped ground force after extensive support with money and arms from the UAE.",
     "refs": [
-     25
+     27
     ]
    },
    {
@@ -218,8 +229,8 @@
     "aims": [],
     "now": "Led by Tareq Saleh, a nephew of the former president Ali Abdullah Saleh. Fights the Houthis on the side of the government.",
     "refs": [
-     26,
-     27
+     28,
+     29
     ]
    },
    {
@@ -234,8 +245,8 @@
     ],
     "now": "Fights on the side of the government and Saudi Arabia in the offensives of 2026, under the commander Muhammad al-Malishi.",
     "refs": [
-     11,
-     28
+     12,
+     30
     ]
    },
    {
@@ -248,8 +259,8 @@
     "aims": [],
     "now": "Has shrunk from about 500 fighters in 2018 to about 100 in 2025. It was a party to the al-Qaeda insurgency conflict until 2022.",
     "refs": [
-     22,
-     29
+     24,
+     31
     ]
    }
   ]
@@ -262,9 +273,9 @@
     "text": "The UN expects the population to grow from 43 million now to 71 million in 2050. A woman has 4.3 children on average, and the UN expects 2.8 in 2050. The median age, 18 now, rises to 24, and the share of people of working age grows from 57% to 64%. So many more young people will look for work in a country where income per person has fallen by 58% since 2015. Yemen has had no census since 2004, so all of these numbers are estimates: another one gives about 60 million for 2050. During the war many Yemenis have gone to Djibouti and Somalia.",
     "refs": [
      1,
-     31,
-     32,
-     33
+     33,
+     34,
+     35
     ]
    },
    {
@@ -273,24 +284,25 @@
     "refs": [
      1,
      2,
-     33,
-     34,
-     35
+     35,
+     36,
+     37
     ]
    },
    {
     "title": "Economy",
-    "text": "The war has split the economy into two zones with competing institutions. Around 17 million people face food insecurity and 18 million lack safe water, the World Bank says. Before the war oil was about 25% of GDP and 63% of government revenue, and GDP then fell by over 50% because of the Saudi-led blockade and the Houthi embargo on oil exports. Recovery depends on peace, on Red Sea shipping and on aid, which has been reduced.",
+    "text": "The war has split the economy into two zones with competing institutions. About 18.3 million people did not have enough food in October 2026, says the World Food Programme, and 18 million lack safe water, says the World Bank. Before the war oil was about 25% of GDP and 63% of government revenue, and GDP then fell by over 50% because of the Saudi-led blockade and the Houthi embargo on oil exports. Recovery depends on peace, on Red Sea shipping and on aid, which has been reduced.",
     "refs": [
      1,
-     33
+     10,
+     35
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Yemen adds about 0.09% of the world's emissions but is very exposed to their effects. It is one of the most water-scarce countries in the world and uses groundwater faster than rain refills it. Satellite images show levels falling across the country. Temperatures have risen by 1.8 °C in 50 years, and researchers say water per person could fall by 40%. This could affect sorghum, millet, wheat and maize, and it drives people from their homes. A 2025 vision document for the country's next climate pledge puts adaptation first and looks to 2035. Emissions fell as the economy shrank.",
     "refs": [
-     36
+     38
     ]
    }
   ]
@@ -333,6 +345,12 @@
    "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D8%AA%D8%B9%D8%B2-%D9%88%D9%85%D8%A3%D8%B1%D8%A8-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AF%D9%8A%D9%86-%D9%81%D8%B8%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A/4166626",
    "date": "2026-12-22",
    "publisher": "Anadolu Agency"
+  },
+  {
+   "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes",
+   "date": "2026-11-30",
+   "publisher": "Al Jazeera"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
@@ -379,6 +397,12 @@
    "title": "Uppsala Conflict Data Program, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
+  },
+  {
+   "title": "2026 Yemen offensives",
+   "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives",
+   "date": "2026-12-22",
+   "publisher": "Wikipedia"
   },
   {
    "title": "Red Sea crisis",
@@ -507,6 +531,12 @@
    "url": "https://ar.wikipedia.org/w/index.php?oldid=78680805",
    "date": "2026-12-21",
    "publisher": "Wikipedia (Arabic)"
+  },
+  {
+   "title": "The New Yemeni Government: Composition and Prospects",
+   "url": "https://south24.net/news/news.php?nid=5348",
+   "date": "2026-03-01",
+   "publisher": "South24 Center"
   },
   {
    "title": "Yemeni Socialist Party",

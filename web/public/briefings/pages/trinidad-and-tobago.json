@@ -28,7 +28,7 @@
   },
   {
    "title": "Society",
-   "text": "A rise in violent crime led the government to declare a state of emergency on 3 March 2026. It extended the emergency in March and ended it on 17 September. Police counted 306 murders from January to November, fewer than the 336 of a year earlier and far below the 563 of 2024. In April the bodies of 56 people, 50 of them infants, were found dumped at a cemetery in Cumuto. The newspaper Trinidad and Tobago Newsday stopped publishing in January 2026.",
+   "text": "A rise in violent crime led the government to declare a state of emergency on 3 March 2026. It extended the emergency in March and ended it on 17 September. Police counted 306 murders from January to November, fewer than the 336 in the same months of 2025 and far below the 563 in 2024. In April the bodies of 56 people, 50 of them infants, were found dumped at a cemetery in Cumuto. The newspaper Trinidad and Tobago Newsday stopped publishing in January 2026.",
    "refs": [
     2,
     4
@@ -36,7 +36,7 @@
   },
   {
    "title": "Economy",
-   "text": "Oil and gas make up about 40% of GDP and 80% of exports, but only 5% of jobs. Income per person has stagnated and then fallen over the last ten years. The economy shrank by 0.5% in 2025, and in the first quarter of 2026 it was 1.8% smaller than a year earlier, says the finance ministry. The World Bank expects growth of only 0.7% in 2026, with a faster recovery after that. Unemployment was 5.4% in the first quarter. Since 24 July 2026 the United States has a new 10% tariff on the country, citing alleged forced labour in a supply chain. It takes the place of an earlier one, and oil, gas, methanol and ammonia, the main exports, are exempt.",
+   "text": "Oil and gas make up about 40% of GDP and 80% of exports, but only 5% of jobs. Income per person has stagnated and then fallen over the last ten years. The economy shrank by 0.5% in 2025, and in the first quarter of 2026 it was 1.8% smaller than a year earlier, says the finance ministry. The World Bank expects a fall of 0.2% for all of 2026, with a recovery after that. Unemployment was 5.4% in the first quarter. Since 24 July 2026 the United States has a new 10% tariff on the country, citing alleged forced labour in a supply chain. It takes the place of an earlier one, and oil, gas, methanol and ammonia, the main exports, are exempt.",
    "refs": [
     2,
     5,
@@ -44,7 +44,8 @@
     7,
     8,
     9,
-    10
+    10,
+    11
    ]
   },
   {
@@ -61,25 +62,25 @@
    "likelihood": "likely",
    "text": "The UNC keeps its majority in the House of Representatives for now. The next general election is due by April 2030, and the government holds 26 of 41 seats.",
    "refs": [
-    14,
-    15
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth returns slowly. The World Bank forecasts 0.7% in 2026, 3.2% in 2027 and 3.5% in 2028. But the economy still depends on oil and gas, and in the first quarter of 2026 it was 1.8% smaller than a year before.",
+   "text": "Growth returns only in 2027, when new gas fields start. The World Bank forecasts a fall of 0.2% in 2026, then growth of 2.5% in 2027 and 4.0% in 2028. But the economy still depends on oil and gas, and in the first quarter of 2026 it was 1.8% smaller than a year before.",
    "refs": [
     5,
-    6,
-    7
+    7,
+    11
    ]
   },
   {
    "likelihood": "likely",
    "text": "The members of both houses of Parliament elect a president by January 2028, five years after the last vote.",
    "refs": [
-    14,
-    16
+    15,
+    17
    ]
   },
   {
@@ -96,14 +97,14 @@
    "date": "2028-01",
    "text": "Latest date for the next presidential election, by both houses of Parliament",
    "refs": [
-    14
+    15
    ]
   },
   {
    "date": "2030-04",
    "text": "Latest date for the next general election",
    "refs": [
-    14
+    15
    ]
   }
  ],
@@ -120,8 +121,8 @@
   "text": "The UNC won through an electoral alliance, the Coalition of Interests, with three small parties and four trade unions; only the UNC won seats. Party support has long followed ethnic lines: most Afro-Trinidadians back the PNM and most Indo-Trinidadians back the UNC.",
   "refs": [
    3,
-   22,
-   23
+   23,
+   24
   ]
  },
  "parties": [
@@ -139,8 +140,8 @@
    ],
    "refs": [
     7,
-    23,
-    24
+    24,
+    25
    ]
   },
   {
@@ -154,9 +155,9 @@
     "Set up a Ministry of Implementation and Efficiency to make sure government plans are carried out (2025 manifesto)"
    ],
    "refs": [
-    25,
     26,
-    27
+    27,
+    28
    ]
   },
   {
@@ -171,7 +172,7 @@
     "Share power with the national Parliament on immigration, foreign relations and security"
    ],
    "refs": [
-    28
+    29
    ]
   }
  ],
@@ -180,9 +181,9 @@
   "refs": [
    2,
    4,
-   11,
    12,
-   13
+   13,
+   14
   ],
   "groups": []
  },
@@ -193,8 +194,8 @@
     "title": "Population",
     "text": "The UN expects the population to peak at 1.51 million around 2028 and then fall to 1.40 million in 2050 and 0.90 million in 2100. A woman has 1.5 children on average, against 5.4 in 1960. The median age rises from 38 to 46 by 2050, and the share of people aged 65 or more nearly doubles from 13% to 24%, while the share of working age falls from 69% to 63%. Emigration to the United States, Canada and the United Kingdom has long been high, so the fall depends partly on whether young people leave or return.",
     "refs": [
-     17,
-     18
+     18,
+     19
     ]
    },
    {
@@ -202,8 +203,8 @@
     "text": "Oil and gas give about 40% of GDP and 80% of exports but only 5% of jobs, so most workers are in other sectors, where office and service tasks are the ones that AI changes most. The country has a well developed communications sector, which helps, but the World Bank says that in developing countries AI helps most with medical diagnosis and teaching, and that missing skills slow the change.",
     "refs": [
      1,
-     19,
-     20
+     20,
+     21
     ]
    },
    {
@@ -219,7 +220,7 @@
     "text": "The two islands lie outside the main hurricane belt, though Hurricane Flora hit Tobago in 1963. The larger danger is the sea: the Bahamas and Trinidad and Tobago are named as the Caribbean states expected to be most affected by sea level rise, which could reach about 1.4 metres in the Caribbean by 2100. The economy is built on fossil fuels, so a world that burns less oil and gas is a risk of its own kind.",
     "refs": [
      1,
-     21
+     22
     ]
    }
   ]
@@ -279,6 +280,12 @@
    "url": "https://energynow.tt/blog/energy-chamber-of-trinidad-and-tobago-responds-to-us-tariff-rates",
    "date": "2026-07-27",
    "publisher": "Energy Chamber of Trinidad and Tobago"
+  },
+  {
+   "title": "Macro Poverty Outlook: Trinidad and Tobago, October 2026",
+   "url": "https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-tto.pdf",
+   "date": "2026-10",
+   "publisher": "World Bank"
   },
   {
    "title": "List of ongoing armed conflicts",

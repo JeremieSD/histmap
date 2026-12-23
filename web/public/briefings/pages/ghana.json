@@ -30,14 +30,16 @@
   },
   {
    "title": "Economy",
-   "text": "Growth has come from services, a recovery in oil and gas, and strong gold exports, and Ghana is Africa's leading gold producer. Gold helped the cedi to rise and the current account to move into surplus. After a debt crisis in the early 2020s, Ghana finished its IMF credit programme: staff and the IMF agreed on 15 May 2026, and the IMF board completed the final review on 27 July. Inflation was 14.2% in 2025 and fell to 5.4% in November 2026, and the economy grew by 6.9% in the third quarter, says the statistics office. A nationwide power cut hit the country on 29 July after a grid fault.",
+   "text": "Growth has come from services, a recovery in oil and gas, and strong gold exports, and Ghana is Africa's leading gold producer. Gold helped the cedi to rise and the current account to move into surplus. After a debt crisis in the early 2020s, Ghana finished its IMF credit programme: Ghana and the staff of the IMF agreed on the last review in May 2026, and the board of the IMF completed it in July. Inflation was 14.2% in 2025 and fell to 5.4% in November 2026, and the economy grew by 6.9% in the third quarter, says the statistics office. A nationwide power cut hit the country on 29 July after a grid fault.",
    "refs": [
     1,
     6,
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12
    ]
   },
   {
@@ -54,7 +56,7 @@
    "text": "The next presidential and parliamentary elections take place in December 2028. The NDC has a large majority until then.",
    "refs": [
     2,
-    16
+    18
    ]
   },
   {
@@ -109,14 +111,15 @@
    "seats": 185,
    "aims": [
     "Run factories, farms and services around the clock under the 24-hour economy policy, to create jobs and exports",
-    "Spend GH¢30 billion in 2026 on the Big Push programme to build roads and bridges",
+    "Spend GH¢29.8 billion in 2027 on the Big Push programme to build roads and bridges",
     "Reform energy supply with gas-to-power, renewables and rural electrification"
    ],
    "refs": [
     2,
-    24,
-    25,
-    26
+    26,
+    27,
+    28,
+    29
    ]
   },
   {
@@ -132,19 +135,19 @@
    ],
    "refs": [
     2,
-    27,
-    28,
-    29,
-    30
+    30,
+    31,
+    32,
+    33
    ]
   }
  ],
  "armed": {
   "text": "The Uppsala Conflict Data Program counted 98 deaths in armed conflict in Ghana in 2025 and 20 in the first three quarters of 2026 (provisional). The main violence is the Bawku conflict, a dispute between the Kusasi and Mamprusi communities over the paramount chieftaincy and the land of Bawku in the Upper East Region. In July 2025 the government sent more soldiers and tightened curfews after renewed violence, including attacks on schools. A separatist revolt for an independent Western Togoland has gone on since 2020.",
   "refs": [
-   11,
-   12,
-   13
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -159,9 +162,9 @@
     ],
     "now": "Began its revolt on 1 September 2020. At least 6 civilians have been killed in the rebellion. Support for independence is much smaller in the centre and north of the territory.",
     "refs": [
-     13,
-     14,
-     15
+     15,
+     16,
+     17
     ]
    }
   ]
@@ -173,17 +176,17 @@
     "title": "Population",
     "text": "The UN expects Ghana to grow from 35.7 million people now to 50.6 million in 2050. Fertility falls from 3.3 children per woman to 2.5, and the median age rises from 22 to 27. The working-age share changes little, from 61% to 64%, so each year many young people look for work, and schools and jobs must grow with them for decades. The government has reviewed its immigration policy to attract more skilled labour.",
     "refs": [
-     17,
-     18
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Ghana has a written AI plan. Its National AI Strategy 2023–2033 has eight pillars, among them skills, youth employment, digital infrastructure and data. The One Million Coders Programme, launched in April 2025, plans to train a million Ghanaians in coding, AI and cybersecurity at 130 centres in all 16 regions, with a national rollout from April 2026. Use is still modest: 10% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world. About 20% of workers had jobs that AI can change in 2025, and 0.4% jobs where most tasks could be automated. Whether the people trained find jobs will show if the plans work.",
     "refs": [
-     19,
-     20,
-     21
+     21,
+     22,
+     23
     ]
    },
    {
@@ -198,8 +201,8 @@
     "title": "Climate and energy",
     "text": "Temperature has risen by about 1.0 °C since 1960, and the drier north has warmed faster than the south. The north is expected to get hotter and wetter, with a more variable rainfall that cuts crop yields and could raise poverty and migration. The south is expected to get less rain, and parts of the coast could move from savannah to arid steppe climate by 2100. Hydropower is 54% of capacity, so drought threatens electricity too. Ghana aims to avoid 64 million tonnes of greenhouse gas emissions by 2030. Gas flaring at the Jubilee oil field is linked to missing storage and processing infrastructure.",
     "refs": [
-     22,
-     23
+     24,
+     25
     ]
    }
   ]
@@ -259,6 +262,18 @@
    "url": "https://gna.org.gh/2026/12/ghanas-economy-expands-by-6-9-per-cent-in-q3-2026/",
    "date": "2026-12-10",
    "publisher": "Ghana News Agency"
+  },
+  {
+   "title": "International Monetary Fund (IMF) Staff Completes the 2026 Article IV Consultation and Reaches Staff-Level Agreement with Ghana on the Sixth Review under the Extended Credit Facility",
+   "url": "https://africa.com/apo/international-monetary-fund-imf-staff-completes-the-2026-article-iv-consultation-and-reaches-staff-level-agreement-with-ghana-on-the-sixth-review-under-the-extended-credit-facility-arrangement-and-o",
+   "date": "2026-05-15",
+   "publisher": "IMF (press release on africa.com)"
+  },
+  {
+   "title": "IMF Completes Ghana Review, Approves New Policy Tool",
+   "url": "https://www.miragenews.com/imf-completes-ghana-review-approves-new-policy-1717177/",
+   "date": "2026-07",
+   "publisher": "IMF (press release on Mirage News)"
   },
   {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
@@ -341,6 +356,12 @@
    "url": "https://www.myjoyonline.com/govt-unveils-gh%C2%A2302-5bn-2026-budget-prioritising-big-push-infrastructure-and-energy-reforms/",
    "date": "2025-11-13",
    "publisher": "MyJoyOnline"
+  },
+  {
+   "title": "Government allocates GHS29.8bn to Big Push, GHS30bn to New Economy Programme",
+   "url": "https://gna.org.gh/2026/11/government-allocates-ghs29-8bn-to-big-push-ghs30bn-to-new-economy-programme/",
+   "date": "2026-11-13",
+   "publisher": "Ghana News Agency"
   },
   {
    "title": "New Patriotic Party",

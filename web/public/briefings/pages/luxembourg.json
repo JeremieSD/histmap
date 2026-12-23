@@ -35,13 +35,15 @@
   },
   {
    "title": "Economy",
-   "text": "Luxembourg has one of the highest incomes per person in the world, about $147,000 in 2025. Finance drives it: it is the world's second-largest investment fund centre and a leading centre for private banking and reinsurance in Europe. Growth was 1.4% in 2025, and the OECD expects 1.0% in 2026. Inflation was 2% in November 2026, says the statistics office STATEC, and public debt is about 28% of output. Unemployment was 6.3% in 2025, which is high for a country where it has traditionally been low.",
+   "text": "Luxembourg has one of the highest incomes per person in the world, about $147,000 in 2025. Finance drives it: it is the world's second-largest investment fund centre and a leading centre for private banking and reinsurance in Europe. Growth was 1.4% in 2025, and the OECD expects 1.0% in 2026; output rose by 0.5% in the third quarter after a fall in the second. Inflation was 2% in November 2026, says the statistics office STATEC, and public debt is about 28% of output. In October parliament voted for a single income tax class from 2028. Unemployment was 6.3% in 2025, which is high for a country where it has traditionally been low.",
    "refs": [
     1,
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
@@ -58,8 +60,8 @@
    "text": "A general election takes place on or before 8 October 2028. The CSV and DP government can stay in place until then.",
    "refs": [
     3,
-    10,
-    11
+    12,
+    13
    ]
   },
   {
@@ -83,8 +85,8 @@
    "text": "Latest date for the general election",
    "refs": [
     3,
-    10,
-    11
+    12,
+    13
    ]
   }
  ],
@@ -118,8 +120,8 @@
    ],
    "refs": [
     3,
-    18,
-    19
+    20,
+    21
    ]
   },
   {
@@ -136,7 +138,7 @@
    ],
    "refs": [
     3,
-    20
+    22
    ]
   },
   {
@@ -152,8 +154,8 @@
    ],
    "refs": [
     3,
-    21,
-    22
+    23,
+    24
    ]
   },
   {
@@ -170,7 +172,7 @@
    ],
    "refs": [
     3,
-    23
+    25
    ]
   },
   {
@@ -186,7 +188,7 @@
    ],
    "refs": [
     3,
-    24
+    26
    ]
   },
   {
@@ -202,7 +204,7 @@
    ],
    "refs": [
     3,
-    25
+    27
    ]
   },
   {
@@ -216,14 +218,14 @@
    ],
    "refs": [
     3,
-    26
+    28
    ]
   }
  ],
  "armed": {
   "text": "There is no armed conflict on the territory of Luxembourg.",
   "refs": [
-   9
+   11
   ],
   "groups": []
  },
@@ -234,8 +236,8 @@
     "title": "Population",
     "text": "A woman in Luxembourg has 1.4 children on average, below the 2.1 that keeps a population stable, but the UN expects the population to grow from 687,000 now to 791,000 in 2050 and a peak near 800,000 in 2061. It falls only slowly after that, to 748,000 in 2100. With so few births, this growth depends on newcomers: 46.6% of residents on 1 January 2026 had foreign nationality, and in 2020 64% of children were born to mothers of foreign origin. People aged 65 or more rise from 16% to 26% of the population by 2050, so pensions and care will depend on a steady arrival of new workers.",
     "refs": [
-     12,
-     13
+     14,
+     15
     ]
    },
    {
@@ -243,8 +245,8 @@
     "text": "Luxembourg has a dense digital infrastructure: about 20 data centres operate in the country, six of them certified at the top design level, Tier IV, and it is linked to the main internet exchanges of Amsterdam, Frankfurt and London. The state has a strategic vision for AI and a national AI2030 strategy that is about to be reviewed. Its data protection authority runs a regulatory sandbox, Sandkëscht, where firms test AI projects for 9 to 18 months under supervision. In high-income countries about a third of workers are in jobs that generative AI can change, and office work is the most exposed. Since finance, the main employer sector here, is largely office work, the change in tasks is likely to be felt first in banks and funds.",
     "refs": [
      1,
-     14,
-     15
+     16,
+     17
     ]
    },
    {
@@ -252,8 +254,8 @@
     "text": "Luxembourg imports 81.5% of the electricity it uses (2021), so its climate goals depend on what its neighbours generate. Its climate law sets a goal to cut emissions by 55% by 2030 and to have 49% of cars electric by then, with zero emissions by 2050. Demand for transport fuels and fossil fuels is high. Trees and farmland cover most of the land, and the large share of forest makes the country sensitive to changes in temperature and rainfall.",
     "refs": [
      1,
-     16,
-     17
+     18,
+     19
     ]
    }
   ]
@@ -300,6 +302,18 @@
    "url": "https://paperjam.lu/article/linflation-annuelle-recule-a-2-en-novembre",
    "date": "2026-12",
    "publisher": "Paperjam"
+  },
+  {
+   "title": "Le PIB rebondit au troisième trimestre",
+   "url": "https://www.lequotidien.lu/economie/le-pib-rebondit-au-troisieme-trimestre/1688000",
+   "date": "2026-12-15",
+   "publisher": "Le Quotidien"
+  },
+  {
+   "title": "La Chambre des députés donne son feu vert à une classe d'impôt unique à partir de 2028",
+   "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html",
+   "date": "2026-10-28",
+   "publisher": "Le gouvernement luxembourgeois"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -2,7 +2,7 @@
  "id": "uganda",
  "name": "Uganda",
  "asOf": "2026-12-23",
- "summary": "President Yoweri Museveni won a seventh term in a disputed election in January 2026 and was inaugurated in May. Since then opposition figures have been arrested, two media groups were shut down, and the next election is due in 2031.",
+ "summary": "President Yoweri Museveni won a seventh term in a disputed election in January 2026 and was inaugurated in May. Since then opposition figures have been arrested, two news outlets were shut for a month, and the next election is due in 2031.",
  "system": "Presidential republic, dominant-party system",
  "leaders": [
   {
@@ -19,13 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Museveni has ruled since 1986. The election of 15 January 2026 gave him 71.65% of the vote and his party, the National Resistance Movement (NRM), 359 of 529 seats. The US Senate called the vote a \"hollow exercise\", and Human Rights Watch said it was marred by abuses. The government shut down the internet and held thousands of opposition supporters, and no full tally was published. Opposition leader Bobi Wine left the country in March. In June, army chief Muhoozi Kainerugaba ordered the closure of the Daily Monitor and NTV Uganda, and the opposition politician Erias Lukwago was arrested. In December the opposition leader Mugisha Muntu was arrested on Kainerugaba's orders for \"subversive activities\". Kainerugaba, a son of Museveni, wants to run for president in 2031, and the NRM leadership reportedly backed him on 22 December.",
+   "text": "Museveni has ruled since 1986. The election of 15 January 2026 gave him 71.65% of the vote and his party, the National Resistance Movement (NRM), 359 of 529 seats. The US Senate called the vote a \"hollow exercise\", and Human Rights Watch said it was marred by abuses. The government shut down the internet and held thousands of opposition supporters, and no full tally was published. Opposition leader Bobi Wine left the country in March. In June, army chief Muhoozi Kainerugaba had the Daily Monitor and NTV Uganda closed for a month, and the opposition politician Erias Lukwago was arrested. In December the opposition leader Mugisha Muntu was arrested on Kainerugaba's orders for \"subversive activities\". Kainerugaba, a son of Museveni, wants to run for president in 2031, and the NRM leadership reportedly backed him on 22 December.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -33,10 +34,10 @@
    "text": "Uganda is a low-income country. Services now make up the largest share of output and agriculture a smaller share. Inflation was 7.2% in November 2026, the highest in more than three years, because of food and fuel. Large oil reserves have been found in the west, but the central bank expects no oil exports in the fiscal year 2026–27. In July farmers filed a case in the United Kingdom against the East African Crude Oil Pipeline project. In July 2026 at least 16 people died of hunger in Karamoja after a long drought. Uber closed its service in September.",
    "refs": [
     1,
-    6,
     7,
     8,
-    9
+    9,
+    10
    ]
   },
   {
@@ -44,7 +45,7 @@
    "text": "Uganda has taken a role in regional conflicts. In November 2026 it announced that its forces would leave Lubero in eastern Congo, and in August it approved sending soldiers to the stabilisation force in Gaza. In August 2025 it agreed to take asylum seekers deported from the United States, and critics compare this to human trafficking. In May 2026 Museveni signed a law that forbids foreign interference in the country. An Ebola outbreak with 20 cases and two deaths ended in August.",
    "refs": [
     1,
-    6
+    7
    ]
   }
  ],
@@ -54,24 +55,25 @@
    "text": "The NRM keeps firm control. It holds 359 of 529 seats, the opposition is split among several parties, and the next general election is due in January 2031.",
    "refs": [
     2,
-    17
+    18
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Pressure on opponents and the press continues. Opposition figures were arrested in June and December 2026, a former deputy army commander in November, and two media groups were closed in June.",
+   "text": "Pressure on opponents and the press continues. Opposition figures were arrested in June and December 2026, a former deputy army commander in November, and two news outlets were closed for a month from June.",
    "refs": [
     1,
-    18
+    6,
+    19
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth speeds up when oil production starts, but this comes later than planned. The central bank says that first oil is unlikely before July 2027. The World Bank forecast 7.4% for the fiscal year 2026–27 and 9.2% for 2027–28, with an earlier start in mind.",
    "refs": [
-    9,
-    19,
-    20
+    10,
+    20,
+    21
    ]
   }
  ],
@@ -81,7 +83,7 @@
    "text": "General election for president and Parliament; the legal latest date is May 2031",
    "refs": [
     2,
-    17
+    18
    ]
   }
  ],
@@ -98,8 +100,8 @@
   "text": "Parliament also has 63 independents, 20 ex officio members and 10 military representatives. Reports differ on the seat counts of some opposition parties; the figures here are the newest.",
   "refs": [
    2,
-   28,
-   29
+   29,
+   30
   ]
  },
  "parties": [
@@ -114,8 +116,8 @@
    ],
    "refs": [
     2,
-    30,
-    31
+    31,
+    32
    ]
   },
   {
@@ -131,8 +133,8 @@
    "refs": [
     1,
     2,
-    28,
-    32
+    29,
+    33
    ]
   },
   {
@@ -147,8 +149,8 @@
    ],
    "refs": [
     2,
-    33,
-    34
+    34,
+    35
    ]
   },
   {
@@ -164,8 +166,8 @@
    ],
    "refs": [
     2,
-    29,
-    35
+    30,
+    36
    ]
   },
   {
@@ -182,18 +184,18 @@
    ],
    "refs": [
     2,
-    36,
-    37
+    37,
+    38
    ]
   }
  ],
  "armed": {
   "text": "Almost nobody died in armed conflict on Ugandan soil in 2025 (the Uppsala Conflict Data Program counted 2 deaths), and none in the first three quarters of 2026. The fighting involving Uganda happens in eastern Congo, where the Ugandan army hunts the Allied Democratic Forces, a Ugandan rebel group that moved there. The Lord's Resistance Army, which fought the Ugandan government from 1987, now has only small-scale activity in Congo and the Central African Republic.",
   "refs": [
-   10,
    11,
    12,
-   13
+   13,
+   14
   ],
   "groups": [
    {
@@ -208,11 +210,11 @@
     ],
     "now": "Became the second-deadliest armed group against civilians in 2025, almost all of it in Congo. Uganda and the United States list it as a terrorist organisation. The Ugandan army has fought it in Congo since November 2021.",
     "refs": [
-     12,
      13,
      14,
      15,
-     16
+     16,
+     17
     ]
    }
   ]
@@ -224,36 +226,36 @@
     "title": "Population",
     "text": "Uganda is one of the youngest countries in the world: half of the people are under 18 and the median age is 17. A woman has about 4 children now. The UN expects this to fall to 2.6 in 2050 and 1.9 in 2100, below the level that keeps a population stable. Even so, the number of people grows from about 53 million now to 85 million in 2050 and 121 million in 2100, and it is still rising then. (The national count, 45.9 million in 2024, is lower than the UN number.) The share of people aged 15 to 64 rises from 55% to 65% by 2050. That means more young people each year who need schools, then work, while most existing jobs are on farms. Uganda also hosts more than 1.9 million refugees (2026), the most in Africa.",
     "refs": [
-     20,
-     21
+     21,
+     22
     ]
    },
    {
     "title": "AI and work",
     "text": "AI touches few Ugandan jobs so far. About 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. Only 10% of workers (2021) are in jobs that AI can change, and 0.2% in jobs where most tasks can be automated, because about 72% of the workforce farms. The state has a national task force on the Fourth Industrial Revolution, and has worked with Huawei on an AI facial recognition system that identifies people in public places. The fourth development plan (from July 2025) names information technology as a growth area, and the World Bank's guarantee agency backs data centres in the country. The first changes are likely in office and service work, not on farms.",
     "refs": [
-     20,
-     22,
+     21,
      23,
-     24
+     24,
+     25
     ]
    },
    {
     "title": "Economy",
     "text": "Oil is the main change that the World Bank expects: Uganda wants to export crude oil, with partners TotalEnergies and China National Offshore Oil Corporation. The start was planned for early 2027 but is late. The World Bank forecast growth of 7.4% in the year to mid-2027 and 9.2% a year later. The government aims for an economy ten times today's size by 2040, and the World Bank says oil alone will not be enough. Interest payments now take nearly one third of tax revenue, and tax income is low compared with needs, so the state has little money for schools and roads just when the young population grows.",
     "refs": [
-     9,
-     20
+     10,
+     21
     ]
    },
    {
     "title": "Climate and energy",
-    "text": "Uganda adds very little to world emissions, but the climate is already changing: average temperatures have risen by 1.3 °C since the 1960s, rainy seasons are less regular, and droughts are more common in the east and north. In the west, the ice fields of the Rwenzori Mountains have shrunk to under 1 square kilometre by 2003 and may soon be gone, and melt water has caused floods. Landslides on Mount Elgon have killed people in 2010 and 2018. Farming, which employs most people, is exposed. More than 90% of the electricity comes from hydropower (2022), so drought in the river basins is also a risk to power, and many rural homes still burn wood for cooking. Uganda aims to cut its emissions by 22% by 2030.",
+    "text": "Uganda adds very little to world emissions, but the climate is already changing: average temperatures have risen by 1.3 °C since the 1960s, rainy seasons are less regular, and droughts are more common in the east and north. In the west, the ice fields of the Rwenzori Mountains had shrunk to under 1 square kilometre by 2003 and may soon be gone, and melt water has caused floods. Landslides on Mount Elgon killed people in 2010 and 2018. Farming, which employs most people, is exposed. More than 90% of the electricity comes from hydropower (2022), so drought in the river basins is also a risk to power, and many rural homes still burn wood for cooking. Uganda aims to cut its emissions by 22% by 2030.",
     "refs": [
-     20,
-     25,
+     21,
      26,
-     27
+     27,
+     28
     ]
    }
   ]
@@ -285,6 +287,12 @@
    "url": "https://softpower.ug/nrm-cec-endorses-gen-muhoozi-kainerugaba-for-2031-presidential-race/",
    "date": "2026-12-23",
    "publisher": "SoftPower News"
+  },
+  {
+   "title": "East Africa: Museveni Authorises Resumption of Nation Media Group Operations in Uganda",
+   "url": "https://allafrica.com/stories/202607290087.html",
+   "date": "2026-07-29",
+   "publisher": "allAfrica"
   },
   {
    "title": "Uganda",

@@ -31,7 +31,7 @@
   },
   {
    "title": "Economy",
-   "text": "Oil is the mainstay of the economy: it gives about half of GDP and 80% of exports. The state has budget problems and too many staff. Growth was 3.1% in 2025, and the World Bank projects 4.4% in 2026 because higher oil production and prices linked to the Middle East conflict help, then about 3.7% a year in 2027–2028. The national economic committee expects 5.6% in 2026, with inflation of 4.3%, after 2.7% in 2025. Public debt was 98% of GDP at the end of May 2026. Unemployment was 19.9% in 2025, and about 42% of young people have no job. In January two executives of Hemla Africa Holding, a subsidiary of the Norwegian firm PetroNor, were charged with paying $25 million in bribes to the president and his family.",
+   "text": "Oil is the mainstay of the economy: it gives about half of GDP and 80% of exports. The state has budget problems and too many staff. Growth was 3.1% in 2025, and the World Bank projects 4.4% in 2026 because higher oil production and prices linked to the Middle East conflict help, then about 3.7% a year in 2027–2028. The national economic committee expects 5.6% in 2026, with inflation of 4.3%, after 2.7% in 2025. Public debt was 98% of GDP at the end of May 2026. Unemployment was 19.9% in 2025, and youth unemployment was about 42%. In January two executives of Hemla Africa Holding, a subsidiary of the Norwegian firm PetroNor, were charged with paying $25 million in bribes to the president and his family.",
    "refs": [
     1,
     7,
@@ -43,10 +43,12 @@
   },
   {
    "title": "Society",
-   "text": "In December the prime minister, Anatole Collinet Makosso, said that a university strike over unpaid salaries was suspended, and that the fuel supply in Brazzaville was still fragile after a stop at the refinery. In August the charity African Parks admitted human rights abuses by its rangers against the Baka community in Odzala-Kokoua National Park, and Prince Harry left its board. In May the government announced visa-free entry for citizens of all African states from 2027. In March a court sentenced the head of the football federation, in absentia, to life for embezzling FIFA funds.",
+   "text": "Since September 2025 the presidential guard has hunted street gangs in the cities in Operation Zero Kuluna. Rights groups report killings without trial, and the Congolese observatory OCDH counted 561 young people who disappeared in its first year. In December the prime minister, Anatole Collinet Makosso, said that a university strike over unpaid salaries was suspended, and that the fuel supply in Brazzaville was still fragile after a stop at the refinery. In August the charity African Parks admitted human rights abuses by its rangers against the Baka community in Odzala-Kokoua National Park, and Prince Harry left its board. In May the government announced visa-free entry for citizens of all African states from 2027. In March a court sentenced the head of the football federation, in absentia, to life for embezzling FIFA funds.",
    "refs": [
     1,
-    12
+    12,
+    13,
+    14
    ]
   }
  ],
@@ -56,9 +58,9 @@
    "text": "A parliamentary election is held by July 2027. The ruling party holds 112 of 151 seats, and its dominance of politics makes a large change unlikely.",
    "refs": [
     2,
-    15,
-    16,
-    17
+    18,
+    19,
+    20
    ]
   },
   {
@@ -84,8 +86,8 @@
    "date": "2027-07",
    "text": "Latest date for the parliamentary election",
    "refs": [
-    15,
-    17
+    18,
+    20
    ]
   },
   {
@@ -99,7 +101,7 @@
    "date": "2031-03",
    "text": "Next presidential election",
    "refs": [
-    15
+    18
    ]
   }
  ],
@@ -115,10 +117,10 @@
  "partiesNote": {
   "text": "The ruling Congolese Party of Labour governs with several small allied parties. The seats shown are those won in the 2022 election. Six members of the Assembly are independents. The upper house, the Senate, has 72 seats, and 52 of them belong to the ruling party. In October 2026 the former secretary-general of Club 2002 founded a new party that supports the president, the Rally of Reforming Republicans (3R).",
   "refs": [
-   16,
-   21,
-   22,
-   23
+   19,
+   24,
+   25,
+   26
   ]
  },
  "parties": [
@@ -134,9 +136,9 @@
     "Give everyone access to drinking water and electricity, including solar mini-grids"
    ],
    "refs": [
-    16,
-    22,
-    24
+    19,
+    25,
+    27
    ]
   },
   {
@@ -149,8 +151,8 @@
     "Back the presidency of Denis Sassou Nguesso"
    ],
    "refs": [
-    16,
-    25
+    19,
+    28
    ]
   },
   {
@@ -164,10 +166,10 @@
     "Rebuild its local bodies and hold its first ordinary congress, planned for 2027"
    ],
    "refs": [
-    16,
-    26,
-    27,
-    28
+    19,
+    29,
+    30,
+    31
    ]
   },
   {
@@ -181,9 +183,9 @@
     "A comfortable majority for the presidential alliance in the coming local, parliamentary and Senate elections"
    ],
    "refs": [
-    16,
-    27,
-    29
+    19,
+    30,
+    32
    ]
   },
   {
@@ -200,9 +202,9 @@
    ],
    "refs": [
     5,
-    16,
-    30,
-    31
+    19,
+    33,
+    34
    ]
   },
   {
@@ -217,16 +219,17 @@
    ],
    "refs": [
     4,
-    16,
-    32
+    19,
+    35
    ]
   }
  ],
  "armed": {
-  "text": "The Uppsala Conflict Data Program counts 301 deaths in armed conflict on Congo's territory in 2025 and 6 in the first three quarters of 2026 (provisional). Some Kongo people in the south, in Kouilou, Niari, Bouenza, Lekoumou and Pool, have a separatist movement that proposes a state of South Congo.",
+  "text": "The Uppsala Conflict Data Program counts 301 deaths in armed conflict on Congo's territory in 2025 and 6 in the first three quarters of 2026 (provisional). Some Kongo people in the south, in Kouilou, Niari, Bouenza, Lekoumou and Pool, have a separatist movement that proposes a state of South Congo. On 11 January 2026 a convoy of the presidential guard and \"demobilised\" Ninja militiamen close to Frédéric Bintsamou, known as Pastor Ntumi, exchanged fire at Mindouli in Pool, and people died. The military operation against them ended on 27 January.",
   "refs": [
-   13,
-   14
+   15,
+   16,
+   17
   ],
   "groups": []
  },
@@ -238,8 +241,8 @@
     "text": "The 2023 census counted 6.1 million people, and the UN expects 11 million in 2050 and 20 million in 2100. Fertility is falling: the 2025 health survey found 3.5 children per woman, down from 5.1 in 2011–12, with 3.0 in towns and 5.3 in villages. About 70% of the people live in cities, mostly Brazzaville and Pointe-Noire, along the railway between them, and the large forest of the north is almost empty. The median age is 19, and 47% of the people are under 18. So schools and jobs in the two cities face a large young generation, and youth unemployment is already around 42%.",
     "refs": [
      9,
-     18,
-     19
+     21,
+     22
     ]
    },
    {
@@ -247,7 +250,7 @@
     "text": "In early 2026, 9% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world, according to Microsoft. The reach of AI follows the reach of power and schools. Only 12.4% of rural people have electricity, against 67% in cities, and by the end of primary school only 30% of pupils read well. The World Bank has a $100 million digital project for Congo that supports the rules and base for digital change. With this much youth unemployment, the question is less which jobs AI takes than whether it opens any new ones outside the two cities.",
     "refs": [
      9,
-     20
+     23
     ]
    },
    {
@@ -335,6 +338,18 @@
    "publisher": "Les Dépêches de Brazzaville (allAfrica)"
   },
   {
+   "title": "Congo-Brazzaville: Plus de 560 jeunes portés disparus dans le cadre de l'opération «Zéro kuluna», selon l'OCDH",
+   "url": "https://fr.allafrica.com/stories/202609220015.html",
+   "date": "2026-09-22",
+   "publisher": "RFI (allAfrica)"
+  },
+  {
+   "title": "Congo - September 2025: Suspected gang members extrajudicially killed in controversial security operation",
+   "url": "https://www.idea.int/democracytracker/report/congo/september-2025",
+   "date": "2025-10",
+   "publisher": "International IDEA, The Global State of Democracy"
+  },
+  {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
    "url": "https://ourworldindata.org/grapher/deaths-in-armed-conflicts-by-country",
    "date": "2026-12-22"
@@ -343,6 +358,12 @@
    "title": "List of active separatist movements in Africa",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392118498",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Congo-Brazzaville: Sécurité - La DGSP lève son dispositif dans le Pool",
+   "url": "https://fr.allafrica.com/stories/202601280163.html",
+   "date": "2026-01-28",
+   "publisher": "Les Dépêches de Brazzaville (allAfrica)"
   },
   {
    "title": "List of next general elections",

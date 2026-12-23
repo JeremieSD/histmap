@@ -69,9 +69,10 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open whether the conflict with Pakistan ends. Ceasefires were short in 2026, and Pakistan answers militant attacks, such as the Karachi attack of June claimed by Jamaat-ul-Ahrar, with air strikes in Afghanistan. Much depends on whether such attacks stop.",
+   "text": "It is open whether the conflict with Pakistan ends. Ceasefires were short in 2026, and Pakistan answers militant attacks with air strikes in Afghanistan. After those of December its defence minister saw no possibility of talks for now. Much depends on whether the attacks inside Pakistan stop.",
    "refs": [
-    2
+    2,
+    31
    ]
   }
  ],
@@ -84,7 +85,7 @@
    2,
    4,
    5,
-   38
+   39
   ]
  },
  "parties": [
@@ -101,13 +102,13 @@
    "refs": [
     1,
     4,
-    39,
-    40
+    40,
+    41
    ]
   }
  ],
  "armed": {
-  "text": "The Taliban govern the whole country and face several armed enemies. Since February 2026 they have also been at war with Pakistan, which began with Pakistani air strikes on alleged camps of the Pakistani Taliban and of Islamic State in eastern Afghanistan. A three-day ceasefire in March and another in May did not last; fighting flared again in September, and new Pakistani strikes came in December. UNAMA counted 358 Afghan civilians killed in this war; the Afghan government says 779. The Uppsala Conflict Data Program counted 743 conflict deaths in Afghanistan in the first nine months of 2026, against 330 in all of 2025.",
+  "text": "The Taliban govern the whole country and face several armed enemies. Since February 2026 they have also been at war with Pakistan, which began with Pakistani air strikes on alleged camps of the Pakistani Taliban and of Islamic State in eastern Afghanistan. Short ceasefires in March and May did not last; fighting flared again in September, and new Pakistani strikes came in December. UNAMA counted 358 Afghan civilians killed in this war; the Afghan government says 779. The Uppsala Conflict Data Program counted 743 conflict deaths in Afghanistan in the first nine months of 2026, against 330 in all of 2025.",
   "refs": [
    6,
    7,
@@ -235,35 +236,36 @@
     "title": "Population",
     "text": "A woman in Afghanistan has 4.6 children on average, and the median age is 17. The UN expects the rate to fall to 3.1 in 2050 and 2.1 in 2100. Even so, the population grows from 45 million now to 77 million in 2050 and 130 million in 2100 (another estimate for 2025 is higher, about 49.5 million). By 2050 63% of people are of working age, up from 55%. This is a large group of young people in a country where income per head has stagnated and where women face limits on work, so a large part of this growth is not in the labour market. Record return migration in 2025 also added to the pressure on jobs.",
     "refs": [
-     31,
      32,
-     33
+     33,
+     34
     ]
    },
    {
     "title": "AI and work",
     "text": "Afghanistan is far from the AI economy: 6% of people aged 15 to 64 used a generative AI tool in early 2026, a third of the world average of 18.8%. About 14% of workers (2021) are in jobs that AI can change. The things that decide the pace are elsewhere. Most electricity is imported from neighbouring countries, the banking sector is fragile, and tens of thousands of skilled Afghans left after 2021. Restrictions on the work of women also keep many possible workers out of the jobs that AI changes or creates.",
     "refs": [
-     32,
-     34,
+     33,
      35,
-     36
+     36,
+     37
     ]
    },
    {
     "title": "Economy",
-    "text": "The economy has been reshaped since 2021, when aid fell and the central bank's assets were frozen. Growth recovered to 2.5% in 2024 and 4.3% in 2025, led by farming, mining, construction and services, and by demand from returnees. The World Bank forecasts about 4% a year after that. It warns of falling aid, a weak banking sector and a widening trade deficit. With rapid population growth, income per head has not risen. Whether the economy can grow faster depends on aid, on banking reform and on trade routes, such as the planned CASA-1000 power line from Tajikistan and Kyrgyzstan to Pakistan across Afghan land.",
+    "text": "The economy has been reshaped since 2021, when aid fell and the central bank's assets were frozen. Growth recovered to 2.5% in 2024 and 4.8% in 2025, led by farming, mining, construction and services, and by demand from returnees. The World Bank expects only 3% in 2026. It warns of falling aid, a weak banking sector and a widening trade deficit. With rapid population growth, income per head has not risen. Whether the economy can grow faster depends on aid, on banking reform and on trade routes, such as the planned CASA-1000 power line from Tajikistan and Kyrgyzstan to Pakistan across Afghan land.",
     "refs": [
      10,
-     32
+     11,
+     33
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Afghanistan emits very little but is among the countries least prepared for climate change. Temperatures have risen by 1.8 °C since 1950, severe drought now covers 25 of 34 provinces and affects over half of the people, and the World Bank expects more warming than the global average, up to 2.0 to 6.2 °C by 2090 depending on the scenario. More drought means more food insecurity, and this could lead to more opium poppy, which resists drought. The country has large potential in solar and hydropower, although it imports most of its power now.",
     "refs": [
-     36,
-     37
+     37,
+     38
     ]
    }
   ]
@@ -426,6 +428,12 @@
    "title": "Tajikistan Jamaat Ansarullah",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1377985816",
    "date": "2026-10-02"
+  },
+  {
+   "title": "Pakistan vows further strikes against militants, sees no prospect of talks with Kabul",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-vows-further-strikes-against-militants-sees-no-prospect-of-talks-with-kabul-3010852",
+   "date": "2026-12-23",
+   "publisher": "Arab News"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

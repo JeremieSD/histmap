@@ -24,13 +24,15 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The head of state is shared by two co-princes: the president of France and the Bishop of Urgell. Andorran voters do not choose either of them. Real power sits with the head of government, Xavier Espot, who has led the country since 2019. His party, Democrats for Andorra, and its partner Committed Citizens won an absolute majority in the election of April 2023. Concord, a new party, became the main opposition. Espot cannot stand again because the office has a limit of two terms. In October 2026 he signed an association agreement with the European Union. It needs a referendum, which he expects only after the 2027 election, while opposition parties want it before.",
+   "text": "The head of state is shared by two co-princes: the president of France and the Bishop of Urgell. Andorran voters do not choose either of them. Real power sits with the head of government, Xavier Espot, who has led the country since 2019. His party, Democrats for Andorra, and its partner Committed Citizens won an absolute majority in the election of April 2023. Concord, a new party, became the main opposition. Espot cannot stand again because the office has a limit of two terms. In December 2026 his party still had no candidate, and in a poll of spring 2026 Concord was ahead of it, with 36% to 27%. In October 2026 he signed an association agreement with the European Union. It needs a referendum, which he expects only after the 2027 election, while opposition parties want it before.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
@@ -39,10 +41,10 @@
    "refs": [
     1,
     4,
-    6,
-    7,
     8,
-    9
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -52,18 +54,19 @@
    "text": "A parliamentary election takes place by 5 June 2027. Espot cannot run again, so the governing parties need a new candidate for head of government.",
    "refs": [
     3,
-    11
+    13
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open if the association agreement with the European Union takes effect. The government signed it in October 2026, but the voters must still approve it, and the referendum may come only after the election of 2027. Concord criticises the agreement, and Andorra Forward is eurosceptic.",
+   "text": "It is open if the association agreement with the EU takes effect. The government signed it in October 2026, but the voters must still approve it, and the referendum may come only after the election of 2027. In a poll of spring 2026, 46% were against it and 34% for it. Concord criticises the agreement, and Andorra Forward is eurosceptic.",
    "refs": [
     3,
     4,
     5,
-    12,
-    13
+    6,
+    14,
+    15
    ]
   }
  ],
@@ -86,10 +89,11 @@
   "seats": 28
  },
  "partiesNote": {
-  "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest count of the General Council, where one independent member sits in the government group. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
+  "text": "Counts of the seats differ a little, because members have changed groups since the 2023 election. The seats below follow the latest count of the General Council, where the one member of Action for Andorra sits in the group of the Democrats. Concord, the Social Democratic Party and Andorra Forward are in opposition.",
   "refs": [
-   18,
-   19
+   20,
+   21,
+   22
   ]
  },
  "parties": [
@@ -106,10 +110,10 @@
    ],
    "refs": [
     1,
-    7,
-    18,
-    19,
-    20
+    9,
+    20,
+    21,
+    23
    ]
   },
   {
@@ -124,11 +128,24 @@
     "End the state control of rents step by step, with aid for tenants"
    ],
    "refs": [
-    18,
-    21,
+    20,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "name": "Action for Andorra",
+   "short": "Acció",
+   "role": "support",
+   "position": "Social liberal",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    2,
     22,
-    23,
-    24
+    28
    ]
   },
   {
@@ -144,10 +161,10 @@
     "A new approach to the European single market for micro-states, instead of the present association agreement"
    ],
    "refs": [
-    13,
-    18,
-    25,
-    26
+    15,
+    20,
+    29,
+    30
    ]
   },
   {
@@ -162,9 +179,9 @@
     "Create a register of rental contracts and support a tenants' union"
    ],
    "refs": [
-    18,
-    27,
-    28
+    20,
+    31,
+    32
    ]
   },
   {
@@ -179,28 +196,16 @@
     "Curb shell companies of foreign investors and put empty flats on the rental market for 10 years at a government-set price (2023 programme)"
    ],
    "refs": [
-    12,
-    18,
-    29
-   ]
-  },
-  {
-   "name": "Action for Andorra",
-   "short": "Acció",
-   "role": "opposition",
-   "position": "Social liberal",
-   "seats": 1,
-   "aims": [],
-   "refs": [
-    2,
-    30
+    14,
+    20,
+    33
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Andorra.",
   "refs": [
-   10
+   12
   ],
   "groups": []
  },
@@ -209,10 +214,10 @@
   "parts": [
    {
     "title": "Population",
-    "text": "Andorra grew from 5,000 people in 1900 to about 84,000 now (UN estimate for 2026; the national count for 2025 is 82,900). Most of the growth came from young workers who arrived for jobs in tourism, hotels and services, with recent waves from Colombia and Peru. The UN expects the number to peak at 86,200 in 2035, fall to 82,200 in 2050 and reach 47,200 in 2100. A woman has 1.1 children on average, and the UN expects only 1.2 by 2050, so growth depends on migration. The share of people aged 65 or more goes from 17% to 37% by 2050, and the working-age share from 71% to 54%. Fewer workers will have to pay for many more pensioners, unless migrants keep coming.",
+    "text": "Andorra grew from 5,000 people in 1900 to about 84,000 now (UN estimate for 2026; the count of the seven parishes for 2025 is higher, 89,100). Most of the growth came from young workers who arrived for jobs in tourism, hotels and services, with recent waves from Colombia and Peru. The UN expects the number to peak at 86,200 in 2035, fall to 82,200 in 2050 and reach 47,200 in 2100. A woman has 1.1 children on average, and the UN expects only 1.2 by 2050, so growth depends on migration. The share of people aged 65 or more goes from 17% to 37% by 2050, and the working-age share from 71% to 54%. Fewer workers will have to pay for many more pensioners, unless migrants keep coming.",
     "refs": [
      1,
-     14
+     16
     ]
    },
    {
@@ -220,8 +225,8 @@
     "text": "The International Labour Organization (ILO) finds that office work is the most exposed to generative AI, and that in high-income countries about 34% of workers are in jobs it can change, mostly by changing tasks, not by removing the job. In Andorra the most exposed work is probably in banking and insurance, which make up about 19% of the economy. Tourism, the mainstay of the economy, relies on hands-on work in hotels, shops and ski resorts, where such tools matter less.",
     "refs": [
      1,
-     15,
-     16
+     17,
+     18
     ]
    },
    {
@@ -236,7 +241,7 @@
     "text": "Between 55% and two-thirds of the residents, depending on the count, do not hold Andorran nationality. By national group, Spaniards are the largest (34%), followed by Andorrans (32%), Portuguese (10%) and French (6%). Residents without Andorran nationality cannot vote in communal elections, cannot be head of government and cannot own more than a third of the capital of a private company. Because the population relies on new arrivals to keep its size, the share of residents without these rights will probably stay large. Catalan is the only official language. A language law of 2024 calls it a fundamental element of the national identity and requires the media to use it. Most residents also speak the language of their home country.",
     "refs": [
      1,
-     17
+     19
     ]
    }
   ]
@@ -268,6 +273,18 @@
    "url": "https://www.vilaweb.cat/noticies/espot-referendum-acord-ue/",
    "date": "2026-10-21",
    "publisher": "VilaWeb"
+  },
+  {
+   "title": "Concòrdia guanyaria les eleccions i el no a l'acord amb la UE s'imposaria, segons l'enquesta de l'AR+I",
+   "url": "https://www.vilaweb.cat/noticies/concordia-eleccions-ue-enquesta-ari/",
+   "date": "2026-06-01",
+   "publisher": "VilaWeb"
+  },
+  {
+   "title": "Ciutadans Compromesos i Virtus no volen saber res de candidat demòcrata: primer les línies vermelles",
+   "url": "https://www.altaveu.com/actualitat/politica/ciutadans-compromesos-virtus-no-volen-saber-res-candidat-democrata-primer-linies-vermelles_82464_102.html",
+   "date": "2026-12",
+   "publisher": "Altaveu"
   },
   {
    "title": "2026 in Andorra",
@@ -343,6 +360,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Acció i Liberals segellen l'acord i volen completar el bloc liberal amb Ciutadans Compromesos",
+   "url": "https://www.diariandorra.ad/nacional/251119/plataforma-liberal-materialitza_184304.html",
+   "date": "2025-11-19",
+   "publisher": "Diari d'Andorra"
+  },
+  {
    "title": "Programa (Demòcrates per Andorra)",
    "url": "https://democrates.ad/wp-content/uploads/2024/01/Programa.pdf",
    "date": "2024-01",
@@ -372,6 +395,11 @@
    "publisher": "Diari d'Andorra"
   },
   {
+   "title": "Action for Andorra",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
+   "date": "2026-12-01"
+  },
+  {
    "title": "Programa electoral (annex) – Concòrdia, 2023 general election",
    "url": "https://concordia.ad/wp-content/uploads/2023/03/Programa-electoral-Annex-DL.pdf",
    "date": "2023-03-19",
@@ -399,11 +427,6 @@
    "url": "https://www.programaelectoralandorraendavant.info/",
    "date": "2023-03",
    "publisher": "Andorra Endavant"
-  },
-  {
-   "title": "Action for Andorra",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389035283",
-   "date": "2026-12-01"
   }
  ]
 }

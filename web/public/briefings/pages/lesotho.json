@@ -2,7 +2,7 @@
  "id": "lesotho",
  "name": "Lesotho",
  "asOf": "2026-12-23",
- "summary": "Lesotho is a monarchy with a parliament, led by Prime Minister Sam Matekane and a coalition around his Revolution for Prosperity party. A general election is due by October 2027, and the economy is forecast to slow sharply.",
+ "summary": "Lesotho is a monarchy with a parliament, led by Prime Minister Sam Matekane and a coalition around his Revolution for Prosperity party. The next general election is planned for February 2028, and the economy is forecast to slow sharply.",
  "system": "Parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,13 +19,14 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Matekane, a businessman, founded the Revolution for Prosperity in March 2022 and became prime minister after the election of October 2022, in which it won the most seats. It leads a coalition of seven parties that holds 76 seats in the National Assembly. The Democratic Congress, with 26 seats, leads an opposition of 44 seats. King Letsie III is head of state, but his role is largely ceremonial. In October Matekane called for urgent action to finish the electoral reforms before the vote of 2027: some laws are still pending in parliament, and it is not settled how citizens abroad can vote.",
+   "text": "Matekane, a businessman, founded the Revolution for Prosperity in March 2022 and became prime minister after the election of October 2022, in which it won the most seats. It leads a coalition of seven parties that holds 76 seats in the National Assembly. The Democratic Congress, with 26 seats, leads an opposition of 44 seats. King Letsie III is head of state, but his role is largely ceremonial. In October Matekane called for urgent action to finish the electoral reforms before the next vote, which the electoral commission plans for February 2028: some laws are still pending in parliament, and it is not settled how citizens abroad can vote.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -33,36 +34,37 @@
    "text": "Lesotho is surrounded by South Africa and closely tied to it: it is in the Southern African Customs Union, and its currency, the loti, is at par with the South African rand. Most people farm for their own needs, and the economy relies on garments, mining, water and money sent home by workers abroad. The World Bank forecasts that growth falls to 1.2% in 2026 and 2027, from 3.9% in 2025; the central bank expects only 0.8% in 2026 and the IMF 1.1%, although factories, building and transport recovered in the third quarter. Inflation was low, at 2.6% in September 2026. Unemployment was 16.3% in 2025.",
    "refs": [
     1,
-    6,
     7,
     8,
-    9
+    9,
+    10,
+    11
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A general election takes place by October 2027. The Revolution for Prosperity enters it as the largest party, with 57 seats, and has a coalition of 76 seats.",
+   "text": "The electoral commission plans the next general election for February 2028, after the term of parliament ends in November 2027. The Revolution for Prosperity enters it as the largest party, with 57 seats, and leads a coalition of 76 seats.",
    "refs": [
     3,
-    12,
-    13
+    6,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy stays weak: the World Bank forecasts growth of only 1.2% in 2026 and 2027 and 1.4% in 2028. For 2026 the IMF expects 1.1% and the central bank 0.8%.",
    "refs": [
-    7,
     8,
     9,
-    14
+    10,
+    11
    ]
   },
   {
    "likelihood": "open",
-   "text": "Whether Matekane's coalition keeps its majority is undecided. The coalition has seven partners, most of them small, and the result depends on how voters judge the government at the 2027 vote.",
+   "text": "Whether Matekane's coalition keeps its majority is undecided. The coalition has seven partners, most of them small, and the result depends on how voters judge the government at the next election.",
    "refs": [
     3
    ]
@@ -70,18 +72,25 @@
  ],
  "calendar": [
   {
-   "date": "2027-10",
-   "text": "Latest date for the general election of the National Assembly",
+   "date": "2027-11",
+   "text": "Planned dissolution of the National Assembly at the end of its term",
    "refs": [
-    12,
-    13
+    6,
+    14
+   ]
+  },
+  {
+   "date": "2028-02",
+   "text": "General election of the National Assembly, as planned by the electoral commission",
+   "refs": [
+    6
    ]
   }
  ],
  "next": {
-  "date": "2027-10",
+  "date": "2028-02",
   "what": "General election",
-  "by": true
+  "by": false
  },
  "chamber": {
   "name": "National Assembly",
@@ -197,7 +206,7 @@
    "position": "Liberal",
    "seats": 8,
    "aims": [
-    "Create jobs for members of the famo gangs instead of treating them as criminals",
+    "Create jobs for members of the famo gangs, armed groups around rival accordion musicians, instead of treating them as criminals",
     "Set up a tender bureau for open and fair public contracts",
     "Give more power to local, district and community councils",
     "Negotiate with South Africa about the treatment of Basotho who work there"
@@ -206,15 +215,16 @@
     3,
     32,
     33,
-    34
+    34,
+    35
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict takes place in Lesotho. Crime rates are high, and most incidents are opportunistic; the highest rates are in urban areas, above all in the capital, Maseru, five times those of other districts.",
   "refs": [
-   10,
-   11
+   12,
+   13
   ],
   "groups": []
  },
@@ -233,7 +243,7 @@
     "title": "AI and work",
     "text": "AI will touch few jobs in Lesotho for now. In 2024 about 9% of workers were in occupations that AI can change, and 0.3% in jobs where most tasks could be automated. In early 2026, 10% of people aged 15 to 64 had used a generative AI tool, about half the world figure. The state has an AI policy and implementation plan, led by the ministry for communications and technology, with priorities such as digital infrastructure, skills and rules for responsible use. The larger risk comes from outside: the textile and garment sector, the largest private employer, depends on exports to the United States and faces uncertainty from US tariffs. A drop in that trade would hit the main source of private jobs.",
     "refs": [
-     14,
+     11,
      16,
      17,
      18
@@ -241,9 +251,10 @@
    },
    {
     "title": "Economy",
-    "text": "Growth has averaged only 0.5% over ten years, and the World Bank expects 1.2% in 2026 and 2027, too little to reduce poverty. The country depends on revenue from the Southern African Customs Union, which is falling, and on water royalties from the Lesotho Highlands Water Project. Textiles and diamonds are weak. The loti is tied to the South African rand, and the central bank raised its rate to 6.75% in May 2026 to protect that peg. The US trade law AGOA, which gives duty-free access to the US market, is extended to December 2028, and the government's development plan runs until 2028.",
+    "text": "Growth has averaged only 0.5% over ten years, and the World Bank expects 1.2% in 2026 and 2027, too little to reduce poverty. The country depends on revenue from the Southern African Customs Union, which is falling, and on water royalties from the Lesotho Highlands Water Project. Textiles and diamonds are weak. The loti is tied to the South African rand, and the central bank has raised its rate, to 7% by November 2026, to protect that peg. The US trade law AGOA, which gives duty-free access to the US market, is extended to December 2028, and the government's development plan runs until 2028.",
     "refs": [
-     14
+     9,
+     11
     ]
    },
    {
@@ -283,6 +294,12 @@
    "publisher": "Lesotho News Agency"
   },
   {
+   "title": "IEC orders three-tier audit of voters' roll",
+   "url": "https://lestimes.com/?p=91669",
+   "date": "2026-09-25",
+   "publisher": "Lesotho Times"
+  },
+  {
    "title": "Economy of Lesotho",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391180638",
    "date": "2026-12-12"
@@ -305,6 +322,12 @@
    "publisher": "Newsday (Lesotho)"
   },
   {
+   "title": "Lesotho: overview",
+   "url": "https://www.worldbank.org/en/country/lesotho/overview",
+   "date": null,
+   "publisher": "World Bank"
+  },
+  {
    "title": "List of ongoing armed conflicts",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
    "date": "2026-12-19"
@@ -315,20 +338,10 @@
    "date": "2026-06-09"
   },
   {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Next Lesotho general election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1372853422",
-   "date": "2026-09-02"
-  },
-  {
-   "title": "Lesotho: overview",
-   "url": "https://www.worldbank.org/en/country/lesotho/overview",
-   "date": null,
-   "publisher": "World Bank"
+   "title": "New sheriff in town ahead of 2028 polls",
+   "url": "https://newsdayonline.co.ls/new-sheriff-in-town-ahead-of-2028-polls/",
+   "date": "2026-08-31",
+   "publisher": "Newsday (Lesotho)"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -437,6 +450,12 @@
    "url": "https://lestimes.com/?p=89691",
    "date": "2026-02-13",
    "publisher": "Lesotho Times"
+  },
+  {
+   "title": "How South Africa's Famo music gave birth to Lesotho's 'terrorist' gangs",
+   "url": "https://www.aljazeera.com/features/2024/11/28/how-south-africas-famo-music-gave-birth-to-lesothos-terrorist-gangs",
+   "date": "2024-11-28",
+   "publisher": "Al Jazeera"
   }
  ]
 }

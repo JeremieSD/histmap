@@ -2,7 +2,7 @@
  "id": "brazil",
  "name": "Brazil",
  "asOf": "2026-12-23",
- "summary": "President Lula won a new term in the runoff of 25 October 2026 against Flávio Bolsonaro, whose political camp is led by the jailed former president Jair Bolsonaro. He faces a Congress where the right-wing Liberal Party grows, slowing growth and tariffs from the United States.",
+ "summary": "President Lula won a new term in the runoff of 25 October 2026 against Flávio Bolsonaro, from the camp of former president Jair Bolsonaro, who serves a long sentence at home. He faces a Congress where the right-wing Liberal Party grows, slowing growth and tariffs from the United States.",
  "system": "Federal presidential republic",
  "leaders": [
   {
@@ -13,18 +13,20 @@
   {
    "role": "Vice President",
    "name": "Geraldo Alckmin",
-   "party": null
+   "party": "Brazilian Socialist Party"
   }
  ],
  "situation": [
   {
    "title": "Politics",
-   "text": "Lula was re-elected on 25 October 2026 with 51.8% of the vote against Flávio Bolsonaro. In the first round on 4 October Flávio Bolsonaro had led with 47% to Lula's 45%. The vote also chose a new Congress, where the Liberal Party (PL) gets 121 of 513 seats, the most of any party. Former president Jair Bolsonaro is in prison for the 2022–2023 coup plot. In April Congress overrode Lula's veto of a bill that would cut his sentence from 27 years to two. The Senate also rejected Lula's nominee for the Supreme Federal Court, the first such rejection since 1894.",
+   "text": "Lula was re-elected on 25 October 2026 with 51.8% of the vote against Flávio Bolsonaro, who had led the first round with 47% to Lula’s 45%. The vote also chose a new Congress, where the Liberal Party (PL) gets 121 of 513 seats, the most of any party. Former president Jair Bolsonaro serves a sentence of 27 years for the 2022–2023 coup plot, since March 2026 at home for health reasons. In April Congress overrode Lula’s veto of a law that allows shorter sentences for such crimes. The Supreme Federal Court upheld this law on 15 December, so his sentence can now fall to about 22 years. The Senate rejected Lula’s nominee for this court in April, the first such rejection since 1894.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
@@ -32,13 +34,13 @@
    "text": "Growth is slowing. GDP fell by 0.4% in the third quarter of 2026, the first fall since 2021, says the statistics office. For all of 2026 the World Bank expects growth of 2.1% and the OECD 1.8%. Prices rose 4.82% in the year to November, and the central bank keeps its interest rate high, at 13.75%. In July the United States put extra tariffs of 25% and 12.5% on a part of Brazil’s goods; the government says that they hit 23.1% of its exports there. In September Lula raised Bolsa Familia benefits, the state cash transfer for poor families, by 15%, and banned online gambling by provisional order. The EU–Mercosur trade agreement took effect on 1 May. A scandal around Banco Master, which may be worth 12 billion reais, led to the arrest of its former president in March.",
    "refs": [
     1,
-    5,
-    6,
     7,
     8,
     9,
     10,
-    11
+    11,
+    12,
+    13
    ]
   },
   {
@@ -68,8 +70,8 @@
    "likelihood": "likely",
    "text": "Growth stays weak: the World Bank expects 1.7% in 2027 and the OECD 1.6%, with a recovery to about 2.3% in the medium term only if the tax reform and other changes raise productivity.",
    "refs": [
-    6,
-    7
+    8,
+    9
    ]
   },
   {
@@ -84,9 +86,9 @@
    "text": "It is open whether centre parties such as the PSD, the MDB and Republicanos back Lula in the new Congress. The PSD and Republicanos have each served in governments of both the left and the right. In October 2026 Republicanos supported Lula's rival Flávio Bolsonaro in the runoff.",
    "refs": [
     2,
-    25,
-    26,
-    27
+    27,
+    28,
+    29
    ]
   }
  ],
@@ -95,7 +97,9 @@
    "date": "2030-10-06",
    "text": "General election: president, governors and Congress",
    "refs": [
-    28
+    2,
+    30,
+    31
    ]
   }
  ],
@@ -109,12 +113,12 @@
   "seats": 513
  },
  "partiesNote": {
-  "text": "Seats are those of the outgoing Chamber, with roles taken from its blocs. The incoming Chamber, elected on 4 October 2026, has PL 121, Brazil of Hope 92, Progressive Union 87, PSD 43 and Republicanos 41. The Chamber lists Republicanos and PDT as independent blocs, tied to neither the government nor the opposition. In the election of 2026 PDT supported Lula, and Republicanos supported Flávio Bolsonaro in the runoff. Brazil of Hope is a federation of the Workers' Party and two smaller parties.",
+  "text": "Seats are those of the outgoing Chamber, with roles taken from its blocs. The incoming Chamber, elected on 4 October 2026, has PL 121, Brazil of Hope 92, Progressive Union 87, PSD 43 and Republicanos 41. The Chamber lists Republicanos and PDT as independent blocs. PDT supported Lula in the election of 2026, so it appears below as a supporter; Republicanos supported Flávio Bolsonaro in the runoff. Brazil of Hope is a federation of the Workers’ Party and two smaller parties.",
   "refs": [
    2,
-   27,
-   40,
-   41
+   29,
+   43,
+   44
   ]
  },
  "parties": [
@@ -130,9 +134,9 @@
    ],
    "refs": [
     2,
-    40,
-    42,
-    43
+    43,
+    45,
+    46
    ]
   },
   {
@@ -148,8 +152,8 @@
    ],
    "refs": [
     2,
-    25,
-    44
+    27,
+    47
    ]
   },
   {
@@ -163,7 +167,7 @@
    ],
    "refs": [
     2,
-    45
+    48
    ]
   },
   {
@@ -178,8 +182,8 @@
    ],
    "refs": [
     2,
-    46,
-    47
+    49,
+    50
    ]
   },
   {
@@ -194,8 +198,8 @@
    ],
    "refs": [
     2,
-    48,
-    49
+    51,
+    52
    ]
   },
   {
@@ -211,7 +215,7 @@
    ],
    "refs": [
     2,
-    50
+    53
    ]
   },
   {
@@ -226,8 +230,8 @@
    ],
    "refs": [
     2,
-    51,
-    52
+    54,
+    55
    ]
   },
   {
@@ -243,7 +247,7 @@
    ],
    "refs": [
     2,
-    53
+    56
    ]
   },
   {
@@ -257,7 +261,7 @@
    ],
    "refs": [
     2,
-    54
+    57
    ]
   },
   {
@@ -274,21 +278,21 @@
    ],
    "refs": [
     2,
-    26,
-    27
+    28,
+    29
    ]
   },
   {
    "name": "Democratic Labour Party",
    "short": "PDT",
-   "role": "opposition",
+   "role": "support",
    "position": "Centre-left, labourist and nationalist",
    "seats": 10,
    "aims": [],
    "refs": [
     2,
-    41,
-    55
+    44,
+    58
    ]
   }
  ],
@@ -296,13 +300,13 @@
   "text": "Brazil has no civil war, but its drug war, which began in 1992, has killed more than 50,000 people. Large gangs control drug routes and favelas, some are run from prisons, they fight each other and sometimes the state, and police militias run extortion; one of them kills for hire in Rio de Janeiro. Homicides are falling: 34,086 in 2025, down from 38,374 in 2024, a rate of 16 per 100,000 people, the lowest in over a decade. The Uppsala Conflict Data Program counted 592 conflict deaths in 2025 and 113 up to September 2026 (provisional). On 28 May 2026 the United States named the PCC and Comando Vermelho terrorist organisations.",
   "refs": [
    1,
-   12,
-   13,
    14,
    15,
    16,
    17,
-   18
+   18,
+   19,
+   20
   ],
   "groups": [
    {
@@ -318,8 +322,8 @@
     "now": "Runs over half of Brazil's drug exports to Europe (2023). Rival of Comando Vermelho and several other gangs. The United States designated it a terrorist organisation on 28 May 2026.",
     "refs": [
      1,
-     19,
-     20
+     21,
+     22
     ]
    },
    {
@@ -335,8 +339,8 @@
     "now": "Controls parts of Rio and fights the police and rival gangs. Police operations against it killed four people in the Salgueiro favela on 14 January 2026 and eight, among them its commander Claudio Augusto dos Santos, on 18 March. The United States designated it a terrorist organisation in May 2026.",
     "refs": [
      1,
-     14,
-     21
+     16,
+     23
     ]
    },
    {
@@ -351,8 +355,8 @@
     ],
     "now": "Made up mostly of current and former police officers, soldiers and firefighters. They claim to fight crime in their area but run extortion, control public services and carry out killings. One of them, Escritório do Crime, is known for contract killing.",
     "refs": [
-     15,
-     16
+     17,
+     18
     ]
    },
    {
@@ -365,7 +369,7 @@
     "aims": [],
     "now": "Allied with Comando Vermelho until July 2020, and a rival of it since. Also rival of the PCC and of Guardiões do Estado.",
     "refs": [
-     22
+     24
     ]
    },
    {
@@ -378,7 +382,7 @@
     "aims": [],
     "now": "Made up mostly of teenagers and young adults, with no single leader. Known for burning buses and for massacres. Allied with the PCC.",
     "refs": [
-     23
+     25
     ]
    },
    {
@@ -391,10 +395,10 @@
     "aims": [],
     "now": "One of the gangs that control drug and extortion networks in favelas. A rival of Comando Vermelho, and allied with the Guardiões do Estado.",
     "refs": [
-     14,
-     15,
      16,
-     23
+     17,
+     18,
+     25
     ]
    },
    {
@@ -409,7 +413,7 @@
     ],
     "now": "Allied with Comando Vermelho and in constant conflict with the PCC, which escalated in 2016 and 2017. Known for prison riots and for attacks on officials in 2012 and 2013.",
     "refs": [
-     24
+     26
     ]
    }
   ]
@@ -421,46 +425,46 @@
     "title": "Population",
     "text": "Brazil has 1.6 children per woman, below the 2.1 that keeps a population stable, and the rate is lowest in São Paulo (1.26 in 2021). The UN expects the population of 213.6 million in 2026 to peak at 219.3 million in 2042 and fall to 163.4 million by 2100 (the 2022 census counted 203 million; the UN figure is for a later year). By 2050 the median age rises from 35 to 44 and the working-age share falls from 69% to 63%. This will mean fewer pupils and more retired people to support, which will make pension costs harder to carry.",
     "refs": [
-     29,
-     30
+     32,
+     33
     ]
    },
    {
     "title": "AI and work",
     "text": "About 19% of people aged 15 to 64 used a generative AI tool in early 2026, close to the world figure of 18.8%. In 2025, 29% of workers were in occupations that AI can change, and 5.3% in occupations where most tasks could be automated. Brazil has an AI strategy (EBIA) and a GOV.BR chatbot for public services. The state also puts money into software and chip industries, and CEITEC, founded in 2008, is the only semiconductor company in Latin America. The World Bank says AI can raise productivity if firms build their skills and training grows, and sees promise in small AI tools for schools, telemedicine, small firms and farmers. The gaps between regions weigh here: scores on the Human Capital Index run from about 40% in the North and Northeast to 70% in the Southeast.",
     "refs": [
-     7,
-     31,
-     32,
-     33,
+     9,
      34,
      35,
-     36
+     36,
+     37,
+     38,
+     39
     ]
    },
    {
     "title": "Economy",
     "text": "Brazil has grown by about 3% a year since 2022, but low productivity and a fiscal imbalance limit growth. The World Bank expects 2.1% in 2026 and 1.7% in 2027. Public debt is high and financed at high interest rates, which leaves little space to spend. The 'Custo Brasil', a heavy and complex tax and regulatory burden, discourages investment, and a tax reform of 2023 simplified part of it. Inequality is very high: the richest 10% earn 55% of income and the poorest 10% earn 4%. Poverty reduction is expected to stall in 2026, with a poverty rate of 19%.",
     "refs": [
-     7
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Brazil's electricity is about 88% renewable, with hydropower supplying roughly 60%, and wind and solar growing. But its emissions come from land use and farming: three quarters of them, and in 2019 deforestation alone made up 44%. The World Bank says that the Amazon is approaching an ecological tipping point, which threatens rain, farming, hydropower and water supply. Brazil revised its pledge in 2024 to cut emissions by 59% to 67% from the 2005 level by 2035. It has a goal of zero illegal deforestation by 2030 and net zero by 2050, although critics say that action is slow. Extreme weather already costs about R$13 billion a year.",
     "refs": [
-     7,
-     37,
-     38
+     9,
+     40,
+     41
     ]
    },
    {
     "title": "Power and security",
     "text": "Armed crime is a long-term pressure on the state. The PCC runs over half of the drug exports from Brazil to Europe and is active in West Africa and Europe, so it reaches beyond police work into foreign policy. At home the homicide rate fell from 31 per 100,000 in 2017 to 19 in 2023 (UN figures), and to 16 in 2025 by the national count. Several advocacy groups ask for independence of regions or states, such as the South, São Paulo, the Northeast and Rio de Janeiro, and one asks for a new state of Tapajós in western Pará.",
     "refs": [
-     17,
      19,
-     39
+     21,
+     42
     ]
    }
   ]
@@ -486,6 +490,18 @@
    "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026",
    "date": "2026-10-25",
    "publisher": "Tribunal Superior Eleitoral"
+  },
+  {
+   "title": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
+   "url": "https://www.acessa.com/noticias/2026/12/346379-ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena.html",
+   "date": "2026-12-16",
+   "publisher": "Acessa.com (Agência Brasil)"
+  },
+  {
+   "title": "Alexandre de Moraes decide manter Bolsonaro em prisão domiciliar",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-07/alexandre-de-moraes-decide-manter-bolsonaro-em-prisao-domiciliar",
+   "date": "2026-07-03",
+   "publisher": "Agência Brasil"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
@@ -614,6 +630,12 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Eleições 2026: outubro tem datas do 1º e do 2º turnos definidas pela Constituição",
+   "url": "https://www.tre-sp.jus.br/comunicacao/noticias/2026/Maio/eleicoes-2026-outubro-tem-datas-do-1o-e-do-2o-turnos-definidas-pela-constituicao",
+   "date": "2026-05",
+   "publisher": "Tribunal Regional Eleitoral de São Paulo"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",

@@ -2,7 +2,7 @@
  "id": "cuba",
  "name": "Cuba",
  "asOf": "2026-12-23",
- "summary": "Cuba is a one-party state in a deep energy and economic crisis. A US oil blockade since January 2026 has caused fuel shortages and island-wide blackouts, and the government has started new market reforms.",
+ "summary": "Cuba is a one-party state in a deep energy and economic crisis. A US oil blockade since January 2026 has caused fuel shortages and island-wide blackouts, and the government has started new market reforms. In December the Pentagon reviewed plans for an attack, but Donald Trump says talks go on.",
  "system": "One-party socialist republic",
  "leaders": [
   {
@@ -39,11 +39,15 @@
   },
   {
    "title": "Foreign relations",
-   "text": "Relations with the United States are tense. It put sanctions on Díaz-Canel in June and filed charges against the former party leader Raúl Castro in May over the 1996 shootdown of Brothers to the Rescue aircraft. Díaz-Canel said in March that Cuba was in talks with the Trump administration on the oil problem, but on 16 December a deputy foreign minister said there was no dialogue and rejected US oversight of the economy. New US sanctions on 11 companies followed two days later. Costa Rica broke relations in March, Ecuador expelled the Cuban ambassador, and Honduras and Jamaica ended agreements on Cuban medical staff. A Russian tanker brought oil in March.",
+   "text": "Relations with the United States are tense. It put sanctions on Díaz-Canel in June and filed charges against the former party leader Raúl Castro in May over the 1996 shootdown of Brothers to the Rescue aircraft. On 16 December a deputy foreign minister said there was no dialogue and rejected US oversight of the economy. New US sanctions on 11 companies followed two days later. The Pentagon also reviewed plans for an attack, and US forces trained near Guantánamo Bay, but Trump said on 22 December that there was no immediate need for one and that talks go on. Costa Rica and Colombia broke relations in 2026, Ecuador expelled the Cuban ambassador, and Honduras and Jamaica ended agreements on Cuban medical staff. A Russian tanker brought oil in March.",
    "refs": [
     2,
     6,
-    8
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   }
  ],
@@ -60,16 +64,17 @@
    "text": "The next National Assembly election is due by March 2028, with one candidate per seat. The Assembly then chooses the president.",
    "refs": [
     3,
-    12,
-    13
+    16,
+    17
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is undecided whether Cuba and the United States return to talks on the oil blockade. In December 2026 Cuba said that there is no dialogue now, and that it does not accept US oversight of its economy as a condition.",
+   "text": "It is undecided whether talks or force settle the dispute with the United States. Trump said on 22 December that talks go on and that there was no immediate need for military action. Six days earlier Cuba had said that there was no dialogue, and that it does not accept US oversight of its economy.",
    "refs": [
     2,
-    8
+    8,
+    11
    ]
   },
   {
@@ -85,7 +90,7 @@
    "date": "2028-03",
    "text": "Latest date for the National Assembly election",
    "refs": [
-    12
+    16
    ]
   }
  ],
@@ -103,9 +108,9 @@
   "refs": [
    1,
    4,
-   21,
-   22,
-   23
+   25,
+   26,
+   27
   ]
  },
  "parties": [
@@ -138,16 +143,16 @@
     "National reconciliation through dialogue among Cubans"
    ],
    "refs": [
-    22
+    26
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Cuba, and gun crime is described as virtually nonexistent. The government does not publish official crime statistics, and it keeps a strong police presence and strict surveillance of citizens. On the Isla de la Juventud, a movement proposes independence or more autonomy.",
   "refs": [
-   9,
-   10,
-   11
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -159,8 +164,8 @@
     "text": "Cuba's population has been falling since 2006, because few children are born (about 1.5 per woman) and many people leave. The national statistics office counted 9.4 million people in 2025, well below the UN estimate of 10.9 million for 2026; the two counts differ in method. The UN expects 9.4 million in 2050 and 5.6 million in 2100. The median age rises from 42 to 50 in 2050, and the share of people over 65 from 18% to 30%. The share of working age falls from 68% to 58%. Cuba will have to support a large old population with a shrinking number of workers.",
     "refs": [
      1,
-     14,
-     15
+     18,
+     19
     ]
    },
    {
@@ -168,9 +173,9 @@
     "text": "In early 2026 only about 7% of Cubans aged 15 to 64 used a generative AI tool, against 18.8% in the world (a Microsoft estimate). The state adopted a Strategy for the Development of Artificial Intelligence in 2024, led by the Ministry of Communications, with priorities in ethics, skills, public administration and science. The World Bank says that missing reliable electricity, internet, data and skills can make AI widen the gap between countries. Cuba had island-wide blackouts in July, August and September 2026, so the grid is the first limit.",
     "refs": [
      2,
-     16,
-     17,
-     18
+     20,
+     21,
+     22
     ]
    },
    {
@@ -179,7 +184,7 @@
     "refs": [
      2,
      7,
-     19
+     23
     ]
    },
    {
@@ -187,7 +192,7 @@
     "text": "Hurricanes are the main climate danger. The Caribbean is expected to see stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100. A warming of 2 °C above pre-industrial levels would make extreme hurricane rainfall about three times as likely in Cuba. During Hurricane Irma the rain reached 10.8 inches an hour. Cuba is also hit by fuel supply problems: the country relies on imported oil, and the 2026 blackouts show how little room the grid has when a storm adds to the crisis.",
     "refs": [
      2,
-     20
+     24
     ]
    }
   ]
@@ -236,6 +241,30 @@
    "url": "https://www.wcax.com/2026/12/16/cuba-rejects-us-tutelage-condition-talks-washingtons-energy-blockade/",
    "date": "2026-12-16",
    "publisher": "Associated Press, WCAX"
+  },
+  {
+   "title": "US holds military drills near Cuba as Trump heaps pressure on Havana",
+   "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+   "date": "2026-12-22",
+   "publisher": "Euronews"
+  },
+  {
+   "title": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+   "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+   "date": "2026-12",
+   "publisher": "ABC News"
+  },
+  {
+   "title": "Trump Downplays Imminent Cuba Strike, With One Exception",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-downplays-imminent-cuba-strike-010144436.html",
+   "date": "2026-12-23",
+   "publisher": "Yahoo News"
+  },
+  {
+   "title": "Colombia officially severs ties with Nicaragua and Cuba",
+   "url": "https://latinamericareports.com/colombia-officially-severs-ties-with-nicaragua-and-cuba/15834/",
+   "date": "2026-12-15",
+   "publisher": "Latin America Reports"
   },
   {
    "title": "List of ongoing armed conflicts",
