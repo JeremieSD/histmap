@@ -65,6 +65,7 @@ find.addEventListener('keydown', async (e) => {
   await search();
   list.querySelector('a')?.click();
 });
+if (find.value.trim()) search(); // a reader can type before this script is there
 
 try {
   const view = sessionStorage.getItem(VIEW_KEY);

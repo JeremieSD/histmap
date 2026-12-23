@@ -64,11 +64,12 @@ test('a turning point opens the map at its place, with the borders before and af
   await expect(page.locator('main h1')).toContainText('Poland');
 });
 
-test('the search finds a country, a party and an armed group, on each page', async ({ page }) => {
+test('the search finds a country, a party, an armed group and an old state, on each page', async ({ page }) => {
   await page.goto('/country/mali');
   const find = page.locator('#find');
   await find.fill('germ');
-  await expect(page.locator('#list a')).toHaveText(['Germany']);
+  await expect(page.locator('#list a').first()).toHaveText('Germany'); // the country of today first, then the old states
+  await expect(page.locator('#list li', { hasText: '1871–1918' }).getByRole('link')).toHaveAttribute('href', '../state/german-empire');
   await find.fill('national rally');
   await expect(page.locator('#list li', { hasText: 'France' })).toContainText('National Rally (RN)');
   await find.fill('boko');
