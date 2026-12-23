@@ -9,8 +9,11 @@ import { checkAgainstSources, checkHistory, yearsOf } from '../../scripts/briefi
 import { labelOf } from '../../scripts/briefings/history/names.mjs';
 import { boxOf, contains, mainPart, outlineOf, smallMap, smallView } from '../../scripts/briefings/history/small-map.mjs';
 import { withHistory, yearName } from '../../src/countries/model.js';
-import { countryView } from '../../src/countries/view.js';
+import { linksFrom } from '../../src/countries/links.js';
+import * as views from '../../src/countries/view.js';
+import { dom } from './helpers/dom.js';
 
+const countryView = (data) => dom(views.countryView({ links: linksFrom('../'), ...data }, '2026-12-22'));
 const dir = resolve('public/briefings');
 const read = (path) => JSON.parse(readFileSync(join(dir, path), 'utf8'));
 const words = (n) => `${'word '.repeat(n - 1)}word.`;
@@ -137,21 +140,21 @@ describe('the view', () => {
   });
 
   it('shows the points with a map, or with a link to the map', () => {
-    const el = countryView({ page, history: own, mapAt: (from, to) => `./#y=${from},${to}` }, '2026-12-22');
+    const el = countryView({ page, history: own, at: [52, 20, 5] });
     const part = el.querySelector('[aria-labelledby=history]');
-    expect(el.querySelector('a[data-part=history]').textContent).toBe('How it got here');
+    expect(el.querySelector('.parts a[href="#history"]').textContent).toBe('How it got here');
     expect([...part.querySelectorAll('.when')].map((x) => x.textContent)).toEqual(['1795', 'Late 19th century']);
-    expect([...part.querySelectorAll('.turns a:not([data-source])')].map((a) => a.getAttribute('href'))).toEqual(['./#y=1783,1799', './#y=1867,1900']);
+    expect([...part.querySelectorAll('.then a, .see a')].map((a) => a.getAttribute('href'))).toEqual(['1783,1799', '1867,1900'].map((y) => `../#globe=earth&lat=52&lon=20&z=5&y=${y}&u=0`));
     expect(part.querySelector('svg[role=img]').getAttribute('aria-label')).toBe('The land of Poland in 1799: Prussia');
     expect(part.querySelector('figcaption').textContent).toBe('Borders of 1799Prussia');
     expect(part.querySelector('b')).toBeNull();
-    expect([...part.querySelectorAll('a[data-source]')].map((a) => a.dataset.source)).toEqual(['1', '2', '1']);
+    expect([...part.querySelectorAll('.refs a')].map((a) => a.getAttribute('href'))).toEqual(['#source-1', '#source-2', '#source-1']);
   });
 
   it('has no such part when the file did not load', () => {
     const el = countryView({ page, history: null });
     expect(el.querySelector('#history')).toBeNull();
-    expect(el.querySelector('a[data-part=history]')).toBeNull();
+    expect(el.querySelector('.parts a[href="#history"]')).toBeNull();
   });
 });
 

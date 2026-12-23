@@ -1,7 +1,7 @@
 // The link from a country name of the "today" map to its page in the Countries tab.
 import { COUNTRIES, countryOf } from '../era-styles/countries.js';
 
-/** The id of a country: its file name and its link (`countries.html#dr-congo`). */
+/** The id of a country: its file name and its link (`country/dr-congo`). */
 export const slugOf = (name) => name.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^the-/, '');
 
 /** Names on the maps since 2000 with no page: a former state, and areas that the pages of other countries describe. */

@@ -81,8 +81,10 @@ const NUMBER = /\d+(?:\.\d+)?/g;
 /** Words with a capital letter that no source must have: the start of a sentence is not tested. */
 const COMMON = new Set(['BCE', 'CE', 'I', 'European', 'Europeans', 'Europe', 'Africa', 'African', 'Africans', 'Asia', 'Asian', 'Christian', 'Christians', 'Christianity', 'Muslim', 'Muslims', 'Islam', 'Islamic', 'Jewish', 'Jews', 'Catholic', 'Catholics', 'Protestant', 'Protestants', 'Orthodox', 'Communist', 'Communists', 'Nazi', 'Nazis', 'Cold', 'War', 'World', 'First', 'Second', 'Soviet', 'Union', 'United', 'States', 'Nations', 'UN', 'EU', 'NATO', 'US', 'UK', 'Britain', 'British', 'Western', 'Eastern', 'Northern', 'Southern', 'West', 'East', 'North', 'South', 'Middle', 'Ages', 'American', 'Americans', 'America', 'Indigenous', 'Black', 'Great', 'Buddhist', 'Buddhism', 'Hindu', 'Hindus', 'Hinduism', 'Sunni', 'Shia', 'Latin', 'Americas', 'Atlantic', 'Pacific', 'Roman', 'Romans', 'Rome', 'Greek', 'Arab', 'Arabs', 'Arabic', 'French', 'France', 'German', 'Germany', 'Germans', 'Spanish', 'Spain', 'Dutch', 'Portuguese', 'Portugal', 'Italian', 'Italy', 'Russian', 'Russia', 'Japanese', 'Japan', 'Chinese', 'China', 'Parliament', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']);
 
-/** `texts` = the text of source 1, 2, ...; `countryName` can always stand in a text. */
-export function checkAgainstSources(draft, texts, countryName = '') {
+/** Pieces of a draft [{ where, text, refs?, proof?, years? }] against `texts` (source 1, 2, ...): each number and name must be
+ *  in the sources, and each ref needs a quote that is in its source. `names` can always stand in a text.
+ *  `years`: the text is a date, so its numbers must be there as they are. */
+export function checkTexts(items, texts, names = []) {
   const bad = [];
   const all = texts.join('\n');
   const source = simple(all);
@@ -90,8 +92,8 @@ export function checkAgainstSources(draft, texts, countryName = '') {
   const known = new Set(digits(all).match(NUMBER) ?? []);
   const values = [...known].map(Number);
   const near = (n) => values.some((v) => [1, 1e3, 1e6].some((unit) => v && Math.abs(n * unit - v) <= Math.abs(v) * 0.03));
-  const own = new Set(simple(countryName).split(/[^\p{L}]+/u));
-  const test = (where, t, years = false) => {
+  const own = new Set(names.flatMap((n) => simple(n).split(/[^\p{L}]+/u)));
+  for (const { where, text: t, refs, proof, years } of items) {
     for (const n of digits(t).match(NUMBER) ?? []) {
       // A year must be there as it is; another number can be rounded.
       const good = known.has(n) || Number(n) <= 12 || (!years && !/^1\d{3}$|^20\d\d$/.test(n) && near(Number(n)));
@@ -104,20 +106,25 @@ export function checkAgainstSources(draft, texts, countryName = '') {
         if (!COMMON.has(name) && !own.has(simple(name)) && !source.includes(simple(name)) && !(stem.length > 3 && source.includes(stem))) bad.push(`${where}: "${name}" is not in the sources`);
       }
     }
-  };
-  test('lead', draft.lead ?? '');
-  (draft.points ?? []).forEach((p, i) => {
-    const where = `point ${i + 1} (${p.when})`;
-    test(`${where}, text`, p.text ?? '');
-    test(`${where}, title`, `x ${p.title ?? ''}`);
-    if (!/century|centuries|s$|c\. /.test(p.when ?? '')) test(`${where}, when`, String(p.when).replace('today', ''), true);
-    const proof = Array.isArray(p.proof) ? p.proof : [];
-    for (const r of p.refs ?? []) if (!proof.some((q) => q.ref === r)) bad.push(`${where}: source ${r} has no quote in "proof"`);
-    for (const { ref, quote } of proof) {
-      if (!(p.refs ?? []).includes(ref)) bad.push(`${where}: a quote from source ${ref}, which is not in refs`);
+    if (!refs) continue;
+    const quotes = Array.isArray(proof) ? proof : [];
+    for (const r of refs) if (!quotes.some((q) => q.ref === r)) bad.push(`${where}: source ${r} has no quote in "proof"`);
+    for (const { ref, quote } of quotes) {
+      if (!refs.includes(ref)) bad.push(`${where}: a quote from source ${ref}, which is not in refs`);
       const parts = quoteParts(quote ?? '').map(flat).filter(Boolean);
       if (!parts.length || parts.some((x) => !(flatTexts[ref - 1] ?? '').includes(x))) bad.push(`${where}: this quote is not in source ${ref}: "${String(quote).slice(0, 90)}"`);
     }
-  });
+  }
   return bad;
+}
+
+/** A history against its sources; `countryName` can always stand in a text. */
+export function checkAgainstSources(draft, texts, countryName = '') {
+  const items = [{ where: 'lead', text: draft.lead ?? '' }];
+  (draft.points ?? []).forEach((p, i) => {
+    const where = `point ${i + 1} (${p.when})`;
+    items.push({ where: `${where}, title`, text: `x ${p.title ?? ''}` }, { where, text: p.text ?? '', refs: p.refs ?? [], proof: p.proof });
+    if (!/century|centuries|s$|c\. /.test(p.when ?? '')) items.push({ where: `${where}, when`, text: String(p.when).replace('today', ''), years: true });
+  });
+  return checkTexts(items, texts, [countryName]);
 }

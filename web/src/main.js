@@ -1320,7 +1320,7 @@ async function start() {
     const { items, more } = pickWheelItems(markersNear(e.point));
     if (items.length === 0) {
       const id = countryPageAt(e.point);
-      if (id) location.assign(`./countries.html#${id}`);
+      if (id) location.assign(`./country/${id}`);
       return;
     }
     if (items.length === 1) {

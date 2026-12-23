@@ -75,7 +75,7 @@ body[data-era='pictorial'] #map {
 h2 { font-family: var(--display); font-weight: 600; color: var(--parchment); letter-spacing: 0.02em; }
 
 #top { top: 12px; left: 12px; z-index: 5; display: flex; gap: 10px; align-items: center; font-variant: small-caps; letter-spacing: 0.06em; }
-/* The two views of the site, on the map and on countries.html. */
+/* The views of the site, on the map and on the pages of the Countries tab. */
 .tabs { display: flex; gap: 14px; font-variant: normal; letter-spacing: 0; font-size: 17px; line-height: 1.5; }
 .tabs a, .countries-page .tabs a { color: var(--ink); text-decoration: none; border-bottom: 2px solid transparent; }
 .tabs a:hover { color: var(--parchment); }

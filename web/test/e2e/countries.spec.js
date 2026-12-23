@@ -1,4 +1,4 @@
-// The Countries tab (countries.html). No map: the pages are static files.
+// The pages of the Countries tab. No map: each page is a static HTML file.
 import { expect, test } from '@playwright/test';
 
 test('the tabs go from the map to the countries and back to the same view', async ({ page }) => {
@@ -11,41 +11,47 @@ test('the tabs go from the map to the countries and back to the same view', asyn
   await page.getByRole('link', { name: 'Countries' }).click();
   await expect(page.locator('h1')).toHaveText('Countries today');
   await expect(page.locator('#tab-map')).toHaveAttribute('href', `./${await saved()}`);
+  await page.locator('#list').getByRole('link', { name: 'France', exact: true }).click();
+  await expect(page.locator('#tab-map')).toHaveAttribute('href', `../${await saved()}`);
 });
 
-test('a country opens from the list, with its parts, and the link is the country', async ({ page }) => {
+test('a country opens from the list at its own address, with its parts', async ({ page }) => {
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  await page.goto('/countries.html');
+  await page.goto('/countries');
   await page.locator('#list').getByRole('link', { name: 'France', exact: true }).click();
-  await expect(page).toHaveURL(/#france$/);
-  await expect(page).toHaveTitle('France – histmap');
+  await expect(page).toHaveURL(/\/country\/france$/);
+  await expect(page).toHaveTitle('France: situation, history, outlook and parties – histmap');
   await expect(page.locator('main h1')).toContainText('France');
-  await expect(page.locator('main h1')).toBeFocused();
   for (const name of ['The situation now', 'How it got here', 'Armed groups', 'What comes next', 'The long term', 'Parties and what they want', 'Sources']) {
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible();
   }
   await expect(page.locator('#list [aria-current]')).toHaveText('France');
-  // A source number goes to its source; the link stays the country.
-  await page.locator('a[data-source]').first().click();
-  await expect(page.locator('#source-1')).toBeFocused();
-  await expect(page).toHaveURL(/#france$/);
-  // The names of the parts go to the parts; a pointer on a line shows the value of a year.
+  await expect(page.locator('#list [aria-current]')).toBeInViewport();
+  // A source number goes to its source, a part name to its part.
+  await page.locator('.refs a').first().click();
+  await expect(page.locator('#source-1')).toBeInViewport();
+  await expect(page).toHaveURL(/\/country\/france#source-1$/);
   await page.getByRole('navigation', { name: 'Parts of this page' }).getByRole('link', { name: 'The long term' }).click();
-  await expect(page.locator('#long-term')).toBeFocused();
-  await expect(page).toHaveURL(/#france$/);
+  await expect(page.locator('#long-term')).toBeInViewport();
+  // A pointer on a line shows the value of a year.
   const chart = page.getByRole('img', { name: /^Children per woman/ });
+  await chart.scrollIntoViewIfNeeded();
   const box = await chart.boundingBox();
+  const reading = page.locator('figure', { has: chart }).locator('.reading');
   await page.mouse.move(box.x + box.width - 2, box.y + box.height / 2);
-  await expect(page.locator('figure', { has: chart }).locator('.reading')).toHaveText(/^2100: \d\.\d \(projection\)$/);
-  await expect(page.getByRole('link', { name: 'Show on the map', exact: true })).toHaveAttribute('href', /^\.\/#globe=earth&lat=[\d.]+&lon=/);
-  await page.goBack();
-  await expect(page.locator('h1')).toHaveText('Countries today');
+  await expect(reading).toHaveText(/^2100: \d\.\d \(projection\)$/);
+  await page.mouse.move(box.x + box.width / 2, box.y - 120);
+  await expect(reading).toHaveText(/^Fertility rate/);
+  await expect(page.getByRole('link', { name: 'Show on the map', exact: true })).toHaveAttribute('href', /^\.\.\/#globe=earth&lat=[\d.]+&lon=/);
+  // The sentences that we test later.
+  await page.getByText('How we will check these forecasts').click();
+  await expect(page.locator('.checks dd').first()).toBeVisible();
   expect(errors).toEqual([]);
 });
 
 test('a turning point opens the map at its place, with the borders before and after it', async ({ page }) => {
-  await page.goto('/countries.html#poland');
+  await page.goto('/country/poland');
   const part = page.locator('section[aria-labelledby=history]');
   await expect(part.locator('.turns > li')).toHaveCount(8);
   const link = part.getByRole('link', { name: 'Open the map at the borders of 1800' });
@@ -58,32 +64,113 @@ test('a turning point opens the map at its place, with the borders before and af
   await expect(page.locator('main h1')).toContainText('Poland');
 });
 
-test('the search finds a country by its name and by a party', async ({ page }) => {
-  await page.goto('/countries.html');
-  await page.locator('#find').fill('germ');
+test('the search finds a country, a party and an armed group, on each page', async ({ page }) => {
+  await page.goto('/country/mali');
+  const find = page.locator('#find');
+  await find.fill('germ');
   await expect(page.locator('#list a')).toHaveText(['Germany']);
-  await page.locator('#find').fill('national rally');
+  await find.fill('national rally');
   await expect(page.locator('#list li', { hasText: 'France' })).toContainText('National Rally (RN)');
-  await page.locator('#find').fill('germ');
-  await page.locator('#find').press('Enter');
-  await expect(page.locator('main h1')).toContainText('Germany');
+  await find.fill('boko');
+  await expect(page.locator('#list li', { hasText: 'Armed group' }).getByRole('link')).toHaveAttribute('href', '../group/boko-haram');
+  await find.fill('');
+  await expect(page.locator('#list [aria-current]')).toHaveText('Mali');
+  await find.fill('germ');
+  await find.press('Enter');
+  await expect(page).toHaveURL(/\/country\/germany$/);
 });
 
-test('a wrong link shows the start page; a file that does not load gives a message', async ({ page }) => {
+test('old links go to the new address; a wrong address is an error', async ({ page }) => {
+  await page.goto('/countries.html#poland');
+  await expect(page).toHaveURL(/\/country\/poland$/);
   await page.goto('/countries.html#atlantis');
   await expect(page.locator('h1')).toHaveText('Countries today');
-  await page.route('**/briefings/pages/spain.json', (route) => route.abort());
-  await page.goto('/countries.html#spain');
-  await expect(page.locator('h1')).toHaveText('This page did not load');
+  expect((await page.goto('/country/atlantis')).status()).toBe(404);
 });
 
-test('on a phone nothing is wider than the screen, and the list hides behind a country', async ({ page }) => {
+test('compare: the map, the table and the chosen countries work together', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/compare');
+  await expect(page.locator('body[data-ready=yes]')).toHaveCount(1);
+  const land = (id) => page.locator(`.world path[data-id=${id}]:not(.dot)`);
+  await expect(land('niger')).toHaveClass('s4');
+
+  // Another number colours the map, sorts the table and stays in the address.
+  await page.getByLabel('Colour by').selectOption('gdp');
+  await expect(land('niger')).toHaveClass('s0');
+  await expect(page).toHaveURL(/\/compare\?by=gdp$/);
+  await expect(page.locator('#rows th[aria-sort=descending]')).toHaveText('GDP per person');
+  const first = page.locator('#rows tbody tr').first();
+  await expect(first).toContainText('Monaco');
+  await page.getByRole('button', { name: 'GDP per person' }).click();
+  await expect(first).not.toContainText('Monaco');
+
+  // A region moves the map and makes the table shorter.
+  await page.getByLabel('Region').selectOption('South America');
+  await expect(page.locator('#rows tbody tr')).toHaveCount(12);
+  await expect.poll(() => page.locator('svg.world').getAttribute('viewBox')).not.toMatch(/^0 0 /);
+
+  // The tip says the number and the place; a click puts the country side by side.
+  await land('brazil').hover();
+  await expect(page.locator('#tip')).toHaveText(/^Brazil \$[\d,]+\d+ of \d+$/);
+  await land('brazil').click();
+  await page.getByRole('checkbox', { name: 'Chile side by side' }).check();
+  await page.getByLabel('Add a country side by side').fill('Poland');
+  await expect(page.locator('.picked li')).toHaveText([/Brazil/, /Chile/, /Poland/]);
+  await expect(page).toHaveURL(/with=brazil,chile,poland$/);
+  await expect(page.locator('.side .words').first()).not.toContainText('…');
+  await expect(page.getByRole('img', { name: /^Population, 2025 = 100: Brazil .*; Chile .*; Poland/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Remove Chile' }).click();
+  await expect(page.locator('.picked li')).toHaveCount(2);
+
+  // The address opens the same state.
+  await page.reload();
+  await expect(page.locator('.picked li')).toHaveText([/Brazil/, /Poland/]);
+  await expect(page.getByLabel('Region')).toHaveValue('South America');
+  await expect(page.locator('#rows th[aria-sort=ascending]')).toHaveText('GDP per person');
+  await expect(page.getByRole('checkbox', { name: 'Brazil side by side' })).toBeChecked();
+  expect(errors).toEqual([]);
+});
+
+test('armed groups: the list, a group in more than one country, and its places', async ({ page }) => {
+  await page.goto('/groups');
+  await page.getByRole('link', { name: 'Boko Haram', exact: true }).click();
+  await expect(page).toHaveURL(/\/group\/boko-haram$/);
+  await expect(page.getByRole('img', { name: /^Map: Boko Haram is active in Cameroon, Chad, Nigeria$/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Where it stands now' })).toBeVisible();
+  await page.locator('section[aria-labelledby=countries]').getByRole('link', { name: 'Nigeria' }).click();
+  await expect(page).toHaveURL(/\/country\/nigeria#group-boko-haram$/);
+  await expect(page.locator('#group-boko-haram')).toBeInViewport();
+  await page.locator('#group-boko-haram').getByRole('link', { name: /in all countries$/ }).click();
+  await expect(page).toHaveURL(/\/group\/boko-haram$/);
+});
+
+test('forecasts: the score and the next dates', async ({ page }) => {
+  await page.goto('/forecasts');
+  await expect(page.locator('#score')).toHaveText('How good are they?');
+  await expect(page.locator('.claims li:visible').first()).toBeVisible();
+  const closed = page.locator('details:not([open])').first();
+  await closed.locator('summary').click();
+  await expect(page.locator('details[open] .claims li').last()).toBeVisible();
+});
+
+test('a page reads its own day: past votes go away', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2028-02-01T12:00:00Z'));
+  await page.goto('/country/poland');
+  await expect(page.locator('.notice:visible')).toContainText('was due by 11 November 2027');
+  await expect(page.locator('.facts').first()).toContainText('Last known vote');
+});
+
+test('on a phone nothing is wider than the screen, and the list hides behind a page', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 });
-  for (const hash of ['', '#united-states', '#bosnia-and-herzegovina', '#iraq', '#malaysia']) {
-    await page.goto(`/countries.html${hash}`);
+  for (const path of ['countries', 'country/united-states', 'country/bosnia-and-herzegovina', 'country/iraq', 'country/malaysia', 'compare?with=bosnia-and-herzegovina,saint-vincent,poland', 'groups', 'group/jnim', 'forecasts']) {
+    await page.goto(`/${path}`);
     await expect(page.locator('main h1')).toBeVisible();
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
-    await expect(page.locator('#find')).toBeVisible({ visible: hash === '' });
-    await page.goto('about:blank');
+    if (path.startsWith('compare')) await expect(page.locator('.picked li')).toHaveCount(3);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(360);
+    // The tabs fit too.
+    expect(await page.evaluate(() => { const t = document.querySelector('#bar .tabs'); return t.scrollWidth - t.clientWidth; }), path).toBeLessThanOrEqual(0);
+    await expect(page.locator('#find')).toBeVisible({ visible: path === 'countries' });
   }
 });

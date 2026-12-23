@@ -23,6 +23,9 @@ export const TOPICS = ['Population', 'AI and work', 'Economy', 'Climate and ener
 
 export const LIKELIHOOD = { likely: 'Likely', possible: 'Possible', open: 'Open question' };
 
+/** How a forecast ended. */
+export const OUTCOMES = { right: 'Right', wrong: 'Wrong', unclear: 'Not clear' };
+
 /** A page older than this says so. */
 export const OLD_AFTER_DAYS = 180;
 const DAY = 86_400_000;
@@ -45,16 +48,24 @@ export function lastDay(text) {
 /** Day of today as "YYYY-MM-DD". */
 export const isoDay = (date = new Date()) => date.toISOString().slice(0, 10);
 
-/** What a reader must know about the age of a page: null while it is current. */
-export function ageNotice(page, today = isoDay()) {
-  const { next } = page;
-  if (next && lastDay(next.date) < today) {
-    return `The ${lowerFirst(next.what)} ${/elections$/.test(next.what) ? 'were' : 'was'} due ${next.by ? 'by' : 'in'} ${formatDate(next.date)}`.replace(/ in (\d+ \w+ \d+)$/, ' on $1')
-      + ', after this page was written. The government and the parties below can be out of date.';
+/** Is this day in the time of a part: until a day (with it), after a day (without it)? */
+export const inTime = ({ until, after }, today) => (!until || today <= until) && (!after || today > after);
+
+/** What a reader must know about the age of a page, each with the day after which it is true: the next vote is over, or the
+ *  page is old. Only one of them is true on a day. @returns {{ after: string, until?: string, text: string }[]} */
+export function notices({ next, asOf }) {
+  const old = isoDay(new Date(Date.parse(asOf) + OLD_AFTER_DAYS * DAY));
+  const voted = next && lastDay(next.date);
+  const list = [];
+  if (!voted || voted > old) list.push({ after: old, until: voted ?? undefined, text: 'This page is more than six months old. Leaders, seats and plans can be out of date.' });
+  if (voted) {
+    list.push({
+      after: voted,
+      text: `The ${lowerFirst(next.what)} ${/elections$/.test(next.what) ? 'were' : 'was'} due ${next.by ? 'by' : 'in'} ${formatDate(next.date)}`.replace(/ in (\d+ \w+ \d+)$/, ' on $1')
+        + ', after this page was written. The government and the parties below can be out of date.',
+    });
   }
-  const days = Math.round((Date.parse(today) - Date.parse(page.asOf)) / DAY);
-  if (days > OLD_AFTER_DAYS) return `This page is ${Math.round(days / 30.4)} months old. Leaders, seats and plans can be out of date.`;
-  return null;
+  return list;
 }
 
 // "Presidential election" -> "presidential election"; a name in capitals ("EU referendum") stays.

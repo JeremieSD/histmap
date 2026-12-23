@@ -1,4 +1,4 @@
-// The Countries tab: its pure functions, its DOM, and all pages in public/briefings/.
+// The pages of the countries: the pure functions, the views, and all pages in public/briefings/.
 // @vitest-environment jsdom
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -8,9 +8,15 @@ import { COUNTRY_LIST } from '../../scripts/briefings/countries.mjs';
 import { indexEntry } from '../../scripts/briefings/index-entry.mjs';
 import { infobox, lead, links, plain, sections } from '../../scripts/briefings/wikitext.mjs';
 import { NO_PAGE, countryPageId } from '../../src/countries/ids.js';
-import { ageNotice, axisEnd, chamberSegments, findCountries, formatDate, isDate, lastDay, linePoints, nextVotes } from '../../src/countries/model.js';
-import { countryView, homeView, listView } from '../../src/countries/view.js';
+import { linksFrom } from '../../src/countries/links.js';
+import { axisEnd, chamberSegments, findCountries, formatDate, inTime, isDate, lastDay, linePoints, nextVotes, notices } from '../../src/countries/model.js';
+import * as views from '../../src/countries/view.js';
 import { COUNTRIES } from '../../src/era-styles/countries.js';
+import { dom } from './helpers/dom.js';
+
+const site = linksFrom('../');
+/** The page as a reader sees it on a day. */
+const countryView = (data, today = '2026-12-22') => dom(views.countryView({ links: site, ...data }, today), { seen: true });
 
 const dir = resolve('public/briefings'); // the tests run in web/; in jsdom import.meta.url is no file URL
 const read = (path) => JSON.parse(readFileSync(join(dir, path), 'utf8'));
@@ -55,12 +61,18 @@ describe('dates', () => {
 
   it('says when a page is out of date', () => {
     const page = samplePage();
+    // The text that a reader sees on a day.
+    const ageNotice = (p, today) => notices(p).filter((n) => inTime(n, today)).map((n) => n.text).join(' | ') || null;
     expect(ageNotice(page, '2027-04-18')).toBeNull();
     expect(ageNotice(page, '2027-04-19')).toBe('The parliamentary election was due on 18 April 2027, after this page was written. The government and the parties below can be out of date.');
     expect(ageNotice({ ...page, next: { ...page.next, date: '2027-04', by: true } }, '2027-05-01')).toContain('was due by April 2027');
     expect(ageNotice({ ...page, next: { ...page.next, what: 'Presidential and legislative elections' } }, '2027-04-19')).toContain('The presidential and legislative elections were due on');
     expect(ageNotice({ ...page, next: null }, '2027-06-01')).toBeNull();
-    expect(ageNotice({ ...page, next: null }, '2027-07-22')).toContain('7 months old');
+    expect(ageNotice({ ...page, next: null }, '2027-07-22')).toContain('more than six months old');
+    // The two notices never come together.
+    const later = { ...page, next: { ...page.next, date: '2028' } };
+    expect(ageNotice(later, '2028-12-31')).toContain('six months old');
+    expect(ageNotice(later, '2029-01-01')).toMatch(/^The parliamentary election was due in 2028, [^|]*$/);
   });
 });
 
@@ -132,15 +144,16 @@ describe('view', () => {
   const figureSources = { oecd: { title: 'OECD', url: 'https://example.org/', licence: 'CC BY 4.0' } };
 
   it('shows the situation, the outlook, the parties by role and the sources', () => {
-    const el = countryView({ page: samplePage(), figures, figureSources, local: 'Iks', mapLink: './#lat=1' }, '2026-12-22');
+    const el = countryView({ page: samplePage(), figures, figureSources, local: 'Iks', at: [52, 20, 5] }, '2026-12-22');
     expect([...el.querySelectorAll('h2')].map((x) => x.textContent)).toEqual(['The situation now', 'Armed groups', 'What comes next', 'The long term', 'Parties and what they want', 'Sources']);
-    for (const a of el.querySelectorAll('a[data-part]')) expect(el.querySelector(`h2#${a.dataset.part}`)).not.toBeNull();
+    for (const a of el.querySelectorAll('.parts a')) expect(el.querySelector(`h2${a.getAttribute('href')}`)).not.toBeNull();
+    expect(el.querySelector('.written a').getAttribute('href')).toBe('../#globe=earth&lat=52&lon=20&z=5');
     expect([...el.querySelectorAll('.role > h3')].map((x) => x.textContent)).toEqual(['Fighting the state', 'On the side of the state', 'In government', 'Supports the government', 'In opposition']);
     expect(el.querySelector('.notice')).toBeNull();
     expect(el.querySelectorAll('.columns li')).toHaveLength(3);
     expect(el.querySelector('.columns .forecast').textContent).toContain('forecast');
     expect(el.querySelector('.facts').textContent).toContain('5.4 million');
-    for (const a of el.querySelectorAll('a[data-source]')) expect(el.querySelector(`#source-${a.dataset.source}`)).not.toBeNull();
+    for (const a of el.querySelectorAll('.refs a')) expect(el.querySelector(a.getAttribute('href'))).not.toBeNull();
   });
   const long = {
     now: 2026, years: [1950, 2000, 2025, 2050, 2100],
@@ -200,9 +213,11 @@ describe('view', () => {
   });
   it('makes a list by region, or the hits with their reason', () => {
     const e = { id: 'a', name: 'A', region: 'Europe', next: null, find: ['B'] };
-    expect(listView([{ entry: e, via: null }], 'a', true).querySelector('h2').textContent).toBe('Europe');
-    expect(listView([{ entry: e, via: 'B' }], '', false).querySelector('.via').textContent).toBe('B');
-    expect(homeView([e], '2026-12-22').querySelector('.calendar')).toBeNull();
+    const list = dom(views.listView([{ entry: e, via: null }], 'a', true, site));
+    expect(list.querySelector('h2').textContent).toBe('Europe');
+    expect(list.querySelector('a[aria-current=page]').getAttribute('href')).toBe('../country/a');
+    expect(dom(views.listView([{ entry: e, via: 'B' }], '', false, site)).querySelector('.via').textContent).toBe('B');
+    expect(dom(views.homeView({ entries: [e], links: site }, '2026-12-22')).querySelector('.calendar')).toBeNull();
   });
 });
 
