@@ -14,29 +14,34 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Nasry Asfura of the National Party was sworn in on 27 January 2026, for a term until 2030. He won the November 2025 election over Salvador Nasralla by a narrow margin after a long and disputed count, and Nasralla rejected the result. Outgoing president Xiomara Castro accepted it. The National Party holds a plurality in Congress, 49 of 128 seats, ahead of the Liberal Party with 41 and the left-wing Libre party with 35. Tomás Zambrano of the National Party leads Congress.",
+   "text": "Nasry Asfura of the National Party was sworn in on 27 January 2026, for a term until 2030. He won the November 2025 election over Salvador Nasralla by a narrow margin after a long and disputed count, and Nasralla rejected the result. Outgoing president Xiomara Castro accepted it. The National Party holds a plurality in Congress, 49 of 128 seats, ahead of the Liberal Party with 41 and the left-wing Libre party with 35. It needs the votes of others: in December 2026 deputies of all parties passed the 2027 budget, but a plan for a second round in presidential elections failed, because the National Party was against it. Tomás Zambrano of the National Party leads Congress.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Security",
-   "text": "Violence is frequent: 19 people died in a shooting at a plantation in May 2026, six police officers were killed in an attack on their convoy the same day, and 12 civilians died in four attacks in Yorito in November, blamed on suspected organised crime groups. In September the government named MS-13, Barrio 18 and the Cártel del Diablo as terrorist organisations. On 10 November Asfura declared a 36-month environmental emergency in the Río Plátano Biosphere Reserve, citing deforestation, organised crime and cattle ranching.",
+   "text": "A state of exception, in force since December 2022, ended on 26 January 2026. Violence is frequent: 19 people died in a shooting at a plantation in May 2026, six police officers were killed in an attack on their convoy the same day, and 12 civilians died in four attacks in Yorito in November, blamed on suspected organised crime groups. In September the government named MS-13, Barrio 18 and the Cártel del Diablo as terrorist organisations. On 10 November Asfura declared a 36-month environmental emergency in the Río Plátano Biosphere Reserve, citing deforestation, organised crime and cattle ranching.",
    "refs": [
-    2
+    2,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Honduras is a low middle-income country with income around US$3,600 per person. Money sent by Hondurans abroad, mostly in the United States, is about 30% of GDP, which links the economy to the US. Growth was 3.8% in 2025 and inflation 4.6%; the World Bank expects inflation of 5.2% in 2026, driven by higher energy prices. In July 2026 the United States put a 10% tariff on Honduras, citing alleged forced labour in supply chains.",
+   "text": "Honduras is a low middle-income country with income around US$3,600 per person. Money sent by Hondurans abroad, mostly in the United States, is about 30% of GDP, which links the economy to the US. Growth was 3.8% in 2025, and the central bank expects 3% to 4% in 2026. It put inflation at 6.61% in November 2026, above its target range, after 4.6% on average in 2025. In July 2026 the United States put a 10% tariff on Honduras, citing alleged forced labour in supply chains.",
    "refs": [
     2,
-    5,
-    6,
-    7
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -57,9 +62,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays solid. The World Bank forecasts 3.4% in 2026, 3.7% in 2027 and 3.8% in 2028.",
+   "text": "Growth stays solid. The World Bank forecasts 3.4% in 2026, 3.7% in 2027 and 3.8% in 2028, and the central bank expects between 3% and 4% in both 2026 and 2027.",
    "refs": [
-    6
+    9,
+    12
    ]
   },
   {
@@ -76,7 +82,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    11
+    16
    ]
   }
  ],
@@ -102,8 +108,8 @@
     "Reach two million students enrolled in school and clear the backlog of 10,754 surgery patients"
    ],
    "refs": [
-    18,
-    19
+    23,
+    24
    ]
   },
   {
@@ -117,7 +123,7 @@
    ],
    "refs": [
     3,
-    20
+    25
    ]
   },
   {
@@ -132,8 +138,8 @@
    ],
    "refs": [
     3,
-    21,
-    22
+    26,
+    27
    ]
   },
   {
@@ -148,17 +154,18 @@
    ],
    "refs": [
     3,
-    23
+    28
    ]
   }
  ],
  "armed": {
-  "text": "No rebel army fights the state in Honduras. The state fights criminal gangs. Since December 2022 a state of exception has suspended parts of the constitution, and soldiers help the police in the streets. In September 2026 the government named MS-13, Barrio 18 and the Cártel del Diablo as terrorist organisations. Counts of the dead in the crackdown give 562 deaths in 2025 and 682 in 2026. The homicide rate fell from 38 per 100,000 people in 2022 to 31 in 2023, but some specialists say the fall in crime is not directly linked to the state of exception. The Garifuna, an ethnic group of the coastal departments, have a party that proposes autonomy for them.",
+  "text": "No rebel army fights the state in Honduras. The state fights criminal gangs. From December 2022 to January 2026 a state of exception suspended parts of the constitution, and soldiers helped the police in the streets. In September 2026 the government named MS-13, Barrio 18 and the Cártel del Diablo as terrorist organisations. Counts of the dead in the crackdown give 562 deaths in 2025 and 682 in 2026. The homicide rate fell to 23 per 100,000 people in 2025, says the last government, but some specialists doubt that the state of exception is the reason. The Garifuna, an ethnic group of the coastal departments, have a party that proposes autonomy for them.",
   "refs": [
    2,
-   8,
-   9,
-   10
+   7,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -170,9 +177,9 @@
     "text": "The number of children per woman fell from 6.4 in 1980 to 2.4 now, and the UN expects it to reach 2.0 in 2050 and 1.8 in 2100. The population still grows, from about 11 million to 14.9 million in 2050, and peaks near 17.1 million around 2090. The median age rises from 25 to 32 in 2050, and the share of people aged 65 or more doubles to 10%. Many already emigrate, mostly to the United States, and drought and violence are named as reasons.",
     "refs": [
      1,
-     7,
-     12,
-     13
+     10,
+     17,
+     18
     ]
    },
    {
@@ -180,17 +187,17 @@
     "text": "About 14% of Hondurans aged 15 to 64 used a generative AI tool in early 2026, below the world level of 18.8% (Microsoft's estimate). About 23% of workers are in occupations that AI can change, and 2% in jobs where most tasks could be automated. Real limits matter more here: low schooling and an electricity company, ENEE, that struggles with losses and theft. Office work is the most exposed kind of job worldwide, while farming and light manufacturing, especially textiles, are important sources of jobs in Honduras.",
     "refs": [
      1,
-     7,
-     14,
-     15,
-     16
+     10,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Remittances, money sent home by migrants, make up about 30% of GDP, so the economy is tied to the United States, where most emigrants live. Growth was 3.8% in 2025, and the World Bank expects it to slow to 3.4% in 2026 as remittances moderate and drought hurts farms and hydropower. Poverty fell from 54.5% in 2019 to 43.1% in 2025 under the US$8.30 line. The World Bank says weak institutions, low education and little diversification keep growth moderate and push people to leave. A plan for 2026 to 2030 targets food-sector jobs.",
     "refs": [
-     7
+     10
     ]
    },
    {
@@ -198,9 +205,9 @@
     "text": "Honduras produces only 0.1% of the world's greenhouse gases, but it is among the countries most at risk from floods, mudslides, storms and hurricanes. More than 40% of Hondurans work in farming, which heat and less rain damage. Drought has pushed poor farmers to emigrate, and in 2014 to 2016 migrants from the centre and west most often said they left for lack of food. About half of the power sector is private, and the state-owned part has to cut losses without social unrest. The country uses hydropower, solar and biomass on a large scale, and in 2015 solar covered about 12% of power demand, but an El Niño drought in 2026 weighs on hydropower.",
     "refs": [
      1,
-     7,
-     13,
-     17
+     10,
+     18,
+     22
     ]
    }
   ]
@@ -227,6 +234,24 @@
    "date": "2026-10-27"
   },
   {
+   "title": "Congreso aprueba reformas electorales y procesales, pero frena segunda vuelta por falta de votos",
+   "url": "https://www.elheraldo.hn/honduras/congreso-aprueba-reformas-electorales-procesales-frena-segunda-vuelta-falta-votos-AM32944105",
+   "date": "2026-12-15",
+   "publisher": "El Heraldo (Honduras)"
+  },
+  {
+   "title": "Presupuesto 2027 de Honduras: las 10 claves del gasto público",
+   "url": "https://www.laprensa.hn/portada/presupuesto-2027-de-honduras-las-10-claves-del-gasto-publico-CP32972033",
+   "date": "2026-12-19",
+   "publisher": "La Prensa (Honduras)"
+  },
+  {
+   "title": "Honduras pone fin a estado de excepción con menos homicidios, pero sin frenar la extorsión",
+   "url": "https://diario.elmundo.sv/el-mundo/honduras-pone-fin-a-estado-de-excepcion-con-menos-homicidios-pero-sin-frenar-la-extorsion",
+   "date": "2026-01-26",
+   "publisher": "Diario El Mundo, EFE"
+  },
+  {
    "title": "Economy of Honduras",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391330512",
    "date": "2026-12-13"
@@ -241,6 +266,18 @@
    "url": "https://www.worldbank.org/en/country/honduras/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Inflación hondureña se desacelera al 6,61% en noviembre por menores precios de carburantes",
+   "url": "https://www.elheraldo.hn/economia/inflacion-honduras-desacelera-noviembre-menores-precios-combustibles-LA32896580",
+   "date": "2026-12-10",
+   "publisher": "El Heraldo (Honduras), on the central bank"
+  },
+  {
+   "title": "Honduras prevé crecimiento económico de entre 3% y 4% para 2026 y 2027",
+   "url": "https://www.revistaeyn.com/centroamericaymundo/honduras-preve-crecimiento-economico-de-entre-3-y-4-para-2026-y-2027-FM32941499",
+   "date": "2026-12",
+   "publisher": "Estrategia & Negocios"
   },
   {
    "title": "List of ongoing armed conflicts",

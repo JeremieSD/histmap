@@ -19,22 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Barbados Labour Party won every seat in the House of Assembly on 11 February 2026, and Mottley began a third term the next day. The Democratic Labour Party, the only other major party, won 28,000 votes against 71,000 for Labour, and its leader Ralph Thorne lost his own seat. The party split into factions in 2024, and its leadership has been unsettled since. Jeffrey Bostic became president in November 2025 after he was the only candidate. The House has no opposition members, though one Democratic Labour senator and one from the small Friends of Democracy sit in the Senate.",
+   "text": "The Barbados Labour Party won every seat in the House of Assembly on 11 February 2026, and Mottley began a third term the next day. The Democratic Labour Party, the only other major party, won 28,000 votes against 71,000 for Labour, and its leader Ralph Thorne lost his own seat. In August the party elected the former minister David Estwick as its president. Jeffrey Bostic became president in November 2025 after he was the only candidate. Since a change of the constitution in February 2026, a member who leaves their party loses the seat, and a by-election follows. The House has no opposition members, though one Democratic Labour senator and one from the small Friends of Democracy sit in the Senate.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism, the international business sector and foreign investment drive the economy. The World Bank expects growth of 2.7% in 2026 and 3% in 2027. Inflation was low at 0.8% in 2025, while unemployment was 6.5%. The government defaulted on its bonds in 2018, when its debt was among the highest in the world compared with output.",
+   "text": "Tourism, the international business sector and foreign investment drive the economy. It grew by only 1.4% in the first nine months of 2026, because tourists stayed for a shorter time and factories and farms produced less. The central bank now expects 1.7% for the whole year; the forecast of the World Bank is 2.7%. Unemployment rose to 6.6% in the second quarter, and inflation was low at 1.5% in July. The government defaulted on its bonds in 2018, when its debt was among the highest in the world compared with output.",
    "refs": [
-    7,
-    8
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -42,7 +46,7 @@
    "text": "On 27 April 2026 Venezuela's acting president, Delcy Rodríguez, made an official visit to Barbados. The country keeps close ties with Trinidad and Tobago and Guyana.",
    "refs": [
     1,
-    9
+    13
    ]
   }
  ],
@@ -53,23 +57,25 @@
    "refs": [
     2,
     3,
-    11
+    15
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays steady, with World Bank forecasts of 2.7% in 2026, 3% in 2027 and 3.1% in 2028.",
+   "text": "Growth slows in 2026 before it recovers. The central bank expects only 1.7% in 2026, less than the World Bank with 2.7%. For 2027 the World Bank forecasts 3%, and for 2028 3.1%.",
    "refs": [
-    8
+    10,
+    12
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open whether the opposition can recover. The Democratic Labour Party lost every seat in 2026 after a leadership struggle, and no other party has won a seat; a comeback depends on whether it can unite.",
+   "text": "It is open whether the opposition can recover. The Democratic Labour Party lost every seat in 2026 after a leadership struggle, and no other party has won a seat. In August it chose a new president, David Estwick.",
    "refs": [
     3,
     5,
-    6
+    6,
+    8
    ]
   }
  ],
@@ -78,14 +84,14 @@
    "date": "2029-10",
    "text": "Parliament is due to elect the next president",
    "refs": [
-    11
+    15
    ]
   },
   {
    "date": "2031-05-21",
    "text": "General election, latest date",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -121,8 +127,8 @@
    "refs": [
     2,
     6,
-    18,
-    19
+    22,
+    23
    ]
   },
   {
@@ -131,17 +137,24 @@
    "role": "outside",
    "position": "Centre-left",
    "seats": 0,
-   "aims": [],
+   "aims": [
+    "Reduce the value-added tax, now 17.5% (2026 campaign)",
+    "Change the bus routes, so that workers reach centres such as Warrens directly and pay fewer fares (2026 campaign)",
+    "Give local people priority over foreign hires in institutions such as the main hospital (2026 campaign)"
+   ],
    "refs": [
     3,
-    5
+    5,
+    8,
+    24,
+    25
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Barbados.",
   "refs": [
-   10
+   14
   ],
   "groups": []
  },
@@ -152,26 +165,26 @@
     "title": "Population",
     "text": "Barbados has about 283,000 people and the UN expects this to be the peak, in 2028. A woman has 1.7 children on average, and the UN expects this to stay so all century, so the population falls to 264,000 in 2050 and 195,000 in 2100. The median age rises from 40 to 44 and the share of people over 65 from 18% to 24% in 2050, while the working-age share falls from 65% to 61%, so fewer workers will support more pensioners. Migration can fill part of the gap: the minister of immigration said that an estimated 30,000 people from other Caribbean countries came between 2001 and 2009 and stayed.",
     "refs": [
-     12,
-     13
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 17% of workers in Barbados have an occupation that generative AI can change, and 3% one in which most tasks can be automated (ILO, 2024). The economy rests on tourism, the international business sector and foreign investment, and offshore finance and information services are important earners. Office work is the most exposed to AI, and offshore finance and information services rely on it. The ILO expects changed tasks more often than lost jobs. With fewer people of working age to come, how AI changes these tasks will matter for how well the services cope.",
     "refs": [
-     7,
-     14,
-     15
+     9,
+     18,
+     19
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Forecasts for the Caribbean are stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100, and these hit a tourism economy first, because beaches and hotels are on the coast. Barbados also has problems of its own. It is one of the world's most densely populated islands, and it is a coral-limestone island through which surface water seeps easily, so the government has made great efforts to protect its underground water. It has been successful with solar water heaters, and a report suggested that other small islands that import fossil fuels could copy this.",
     "refs": [
-     9,
-     16,
-     17
+     13,
+     20,
+     21
     ]
    }
   ]
@@ -208,6 +221,18 @@
    "date": "2026-10-06"
   },
   {
+   "title": "Senate passes constitutional amendment to bar floor crossing by MPs",
+   "url": "https://www.cbc.bb/main-stories/senate-passes-constitutional-amendment-to-bar-floor-crossing-by-mps/",
+   "date": "2026-02-28",
+   "publisher": "Caribbean Broadcasting Corporation"
+  },
+  {
+   "title": "Estwick elected DLP president",
+   "url": "https://barbadostoday.bb/2026/08/30/estwick-elected-dlp-president/",
+   "date": "2026-08-30",
+   "publisher": "Barbados Today"
+  },
+  {
    "title": "Economy of Barbados",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1385473380",
    "date": "2026-11-13"
@@ -216,6 +241,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Central Bank of Barbados' Review of Barbados' Economy: January-September 2026",
+   "url": "https://www.centralbank.org.bb/news/economic-reviews/economic-review-january-september-2026",
+   "date": null,
+   "publisher": "Central Bank of Barbados"
+  },
+  {
+   "title": "Outlook for Barbados' Economy (Updated October 2026)",
+   "url": "https://www.centralbank.org.bb/news/general-press-release/outlook-for-barbados-economy-updated-october-2026",
+   "date": "2026-10",
+   "publisher": "Central Bank of Barbados"
   },
   {
    "title": "Barbados",
@@ -273,6 +310,18 @@
    "url": "https://www.blp.org.bb/wp-content/uploads/2026/01/BLP-Manifesto-2026.pdf",
    "date": "2026-01",
    "publisher": "Barbados Labour Party"
+  },
+  {
+   "title": "Decentralise public transport to cut costs for commuters, says Thorne",
+   "url": "https://barbadostoday.bb/2026/02/04/decentralise-public-transport-to-cut-costs-for-commuters-says-thorne/",
+   "date": "2026-02-04",
+   "publisher": "Barbados Today"
+  },
+  {
+   "title": "Thorne calls on Barbadians to end BLP's colonial-style governance",
+   "url": "https://barbadostoday.bb/2026/01/26/thorne-calls-on-barbadians-to-end-blps-colonial-style-governance/",
+   "date": "2026-01-26",
+   "publisher": "Barbados Today"
   }
  ]
 }

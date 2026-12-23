@@ -19,14 +19,16 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Bernardo Arévalo took office in January 2024 after he won the 2023 runoff with nearly 61%, even though prosecutors had tried to suspend his party, Movimiento Semilla. The party was cancelled in March 2026, but a Semilla bloc of 24 deputies still sits in Congress. The 160-seat Congress is split among many parties, and the largest, Vamos, holds 40 seats. Arévalo named Gabriel Estuardo García Luna as attorney-general in May 2026. Democracy has weakened since 2017.",
+   "text": "Bernardo Arévalo took office in January 2024 after he won the 2023 runoff with nearly 61%, even though prosecutors had tried to suspend his party, Movimiento Semilla. The party was cancelled in March 2026, but a Semilla bloc of 24 deputies still sits in Congress. The 160-seat Congress is split among many parties, and the largest, Vamos, holds 40 seats. Arévalo named Gabriel Estuardo García Luna as attorney-general in May 2026. In November 2026 Congress passed a 2027 budget at least Q20 billion smaller than the government had asked for. Arévalo vetoed it, and Congress takes up the veto in January. Democracy has weakened since 2017.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
@@ -38,12 +40,13 @@
   },
   {
    "title": "Economy",
-   "text": "Guatemala has the largest economy in Central America, with growth of 4.3% in 2025. Still, poverty is wide (56% by the national line in 2024; the World Bank counts 45% on less than US$8.30 a day), most jobs are informal, and money sent home from the United States is the largest source of foreign income. In July 2026 the United States put a 10% tariff on Guatemala, citing alleged forced labour in supply chains.",
+   "text": "Guatemala has the largest economy in Central America, with growth of 4.3% in 2025. The central bank expects 4.3% again in 2026, and inflation was 4.38% in October. Still, poverty is wide (56% by the national line in 2024; the World Bank counts 45% on less than US$8.30 a day), most jobs are informal, and money sent home from the United States is the largest source of foreign income. In July 2026 the United States put a 10% tariff on Guatemala, citing alleged forced labour in supply chains.",
    "refs": [
     1,
     2,
-    7,
-    8
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -52,22 +55,23 @@
    "likelihood": "likely",
    "text": "A new president will be chosen in 2027, as Arévalo is barred from a second term. The election is in June 2027, with a runoff in August if nobody wins a majority.",
    "refs": [
-    12,
-    13
+    17,
+    18
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 4%, as the World Bank forecasts 3.7% in 2026, 3.8% in 2027 and 3.8% in 2028.",
+   "text": "Growth stays near 4%. The World Bank forecasts 3.7% in 2026 and 3.8% in 2027 and 2028; the central bank expects 4.3% in 2026 and 4% in 2027.",
    "refs": [
-    7
+    9,
+    11
    ]
   },
   {
    "likelihood": "possible",
    "text": "The legislative coalition of President Arévalo is expected to seek a reform of the Electoral Law before the 2027 vote.",
    "refs": [
-    12
+    17
    ]
   },
   {
@@ -76,28 +80,44 @@
    "refs": [
     4,
     6,
-    12
+    17
    ]
   }
  ],
  "calendar": [
   {
-   "date": "2027-06",
-   "text": "General election: president, vice president, all 160 members of Congress and all mayors",
+   "date": "2027-01-14",
+   "text": "Congress meets again and can discuss the president's veto of the 2027 budget",
    "refs": [
-    12
+    7
    ]
   },
   {
-   "date": "2027-08",
-   "text": "Presidential runoff, if no candidate wins a majority in June",
+   "date": "2027-01-22",
+   "text": "Official call of the general election (preliminary schedule)",
    "refs": [
-    12
+    19
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "text": "General election: president, vice president, all 160 members of Congress and all mayors (preliminary schedule)",
+   "refs": [
+    17,
+    19
+   ]
+  },
+  {
+   "date": "2027-08-22",
+   "text": "Presidential runoff, if no candidate wins a majority in June (preliminary schedule)",
+   "refs": [
+    17,
+    19
    ]
   }
  ],
  "next": {
-  "date": "2027-06",
+  "date": "2027-06-27",
   "what": "General election",
   "by": false
  },
@@ -128,8 +148,8 @@
    "refs": [
     4,
     6,
-    19,
-    20
+    25,
+    26
    ]
   },
   {
@@ -138,10 +158,16 @@
    "role": "opposition",
    "position": "Conservative, economic liberal",
    "seats": 40,
-   "aims": [],
+   "aims": [
+    "Lower or abolish the property tax IUSI, with other blocs in Congress (2026)",
+    "A National Council for Citizen Security that plans the fight against extortion (2023 plan)",
+    "A social security institute for the national police (2023 plan)"
+   ],
    "refs": [
     4,
-    21
+    27,
+    28,
+    29
    ]
   },
   {
@@ -156,7 +182,7 @@
    ],
    "refs": [
     4,
-    22
+    30
    ]
   },
   {
@@ -171,8 +197,8 @@
    ],
    "refs": [
     4,
-    23,
-    24
+    31,
+    32
    ]
   },
   {
@@ -181,10 +207,16 @@
    "role": "opposition",
    "position": "National conservative, right-wing populist",
    "seats": 11,
-   "aims": [],
+   "aims": [
+    "A security strategy on the model of El Salvador and Colombia (2023 plan)",
+    "Loss of civil rights (\"civil death\") for people convicted of corruption (2023 plan)",
+    "Security in schools, to stop gangs from recruiting pupils (2023 plan)"
+   ],
    "refs": [
     4,
-    25
+    28,
+    33,
+    34
    ]
   },
   {
@@ -193,10 +225,16 @@
    "role": "opposition",
    "position": "Christian right",
    "seats": 9,
-   "aims": [],
+   "aims": [
+    "Lower or abolish the property tax IUSI, with other blocs in Congress (2026)",
+    "No taxes on medicines (2023 plan)",
+    "One health centre for each 20,000 inhabitants, and seven large hospitals (2023 plan)"
+   ],
    "refs": [
     4,
-    26
+    29,
+    35,
+    36
    ]
   },
   {
@@ -205,21 +243,31 @@
    "role": "opposition",
    "position": "Social conservative, Christian humanist",
    "seats": 6,
-   "aims": [],
+   "aims": [
+    "Abolish the property tax IUSI and forbid municipalities to replace it (2026 bill)",
+    "Take the 12% value added tax off medicines, with deputies of other blocs (2025 bill)"
+   ],
    "refs": [
     4,
-    27
+    29,
+    37,
+    38
    ]
   },
   {
-   "name": "PPN",
-   "short": null,
+   "name": "Nosotros",
+   "short": "PPN",
    "role": "opposition",
-   "position": null,
+   "position": "Populist",
    "seats": 5,
-   "aims": [],
+   "aims": [
+    "End corruption and invest the whole budget in the country (2023 campaign)",
+    "Create at least 25,000 jobs a year (2023 campaign)"
+   ],
    "refs": [
-    4
+    4,
+    39,
+    40
    ]
   },
   {
@@ -228,10 +276,14 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "One hospital in each department, clinics in schools and family doctors (2023 plan)",
+    "Pay for them with the money saved by the fight against corruption (2023 plan)"
+   ],
    "refs": [
     4,
-    28
+    36,
+    41
    ]
   },
   {
@@ -240,10 +292,14 @@
    "role": "opposition",
    "position": "Liberal, populist",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "A state of emergency in the 60 municipalities with severe child malnutrition (2023 plan)",
+    "Reform the health system and improve the hospitals (2023 plan)"
+   ],
    "refs": [
     4,
-    29
+    36,
+    42
    ]
   },
   {
@@ -252,10 +308,16 @@
    "role": "opposition",
    "position": "Economic liberal, socially conservative",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Restore the health posts and health centres instead of building new hospitals (2023 plan)",
+    "Drinking water and drains for towns, and new ports, roads and airports (2023 campaign)",
+    "Schools rather than prisons, but heavier penalties for now (2023 campaign)"
+   ],
    "refs": [
     4,
-    30
+    36,
+    43,
+    44
    ]
   },
   {
@@ -264,19 +326,24 @@
    "role": "opposition",
    "position": "Christian",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Maximum-security prisons run by the army (2023 campaign)",
+    "Tablets for pupils instead of printed books (2023 campaign)",
+    "No new taxes (2023 campaign)"
+   ],
    "refs": [
     4,
-    31
+    45,
+    46
    ]
   }
  ],
  "armed": {
   "text": "No civil war is going on in Guatemala, but violent crime and street gangs are a major security problem. Gang-affiliated inmates took 46 guards and staff hostage in three prisons in January 2026, and retaliatory attacks then killed at least seven police officers, according to the authorities; the president declared a 30-day state of emergency. Guatemala has one of the highest rates of violent crime and homicide in Latin America, and prison overcrowding has been linked to extortion and gang activity. The Mexican drug war also reaches into the country.",
   "refs": [
-   9,
-   10,
-   11
+   12,
+   13,
+   14
   ],
   "groups": [
    {
@@ -289,7 +356,7 @@
     "aims": [],
     "now": "Its leader Aldo Duppie is jailed. In January 2026 gang-affiliated inmates held 46 guards and staff hostage after administrators moved to limit the privileges of gang leaders, among them his. Retaliatory attacks followed.",
     "refs": [
-     11
+     14
     ]
    },
    {
@@ -300,9 +367,11 @@
     "area": "Guatemala",
     "strength": null,
     "aims": [],
-    "now": "The rival of Barrio 18. The United States named both gangs foreign terrorist organisations in September 2025, and Guatemala's Congress followed a month later.",
+    "now": "The rival of Barrio 18. The United States lists both gangs as foreign terrorist organisations, and Guatemala's Congress followed in October 2025. In December 2026 the US embassy warned of plans by the gang to attack places of leisure in Guatemala City.",
     "refs": [
-     11
+     14,
+     15,
+     16
     ]
    }
   ]
@@ -314,33 +383,33 @@
     "title": "Population",
     "text": "Guatemala is young: the median age is 24, and the UN expects the 2.2 children per woman to fall to 1.9 in 2050. The population still grows from 19.0 million now to 24.7 million in 2050 and peaks at 27.2 million in 2077. The share of working age rises from 64% to 69% by 2050, so many young people will look for work each year. The World Bank says that high informality (64.9% in early 2026) and low productivity limit good jobs, and that women take part in the labour force far less than men.",
     "refs": [
-     8,
-     14,
-     15
+     10,
+     20,
+     21
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 16% of people aged 15 to 64 used a generative AI tool, against 18.8% in the world, up from 14% a year earlier (Microsoft estimate). Most jobs are informal, low in productivity and, for about half of the workforce, in farming, so little of the work is of the office kind that AI changes first. Chronic malnutrition affects 46% of children under five, and the World Bank puts education and health first. Without reliable electricity, internet and skills, it warns, AI can widen the gap between countries.",
     "refs": [
-     8,
-     16,
-     17,
-     18
+     10,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Guatemala has the largest economy in Central America, with growth that averaged 3.6% a year in 2015 to 2025, supported by remittances and a young workforce, and public debt of only about 27% of GDP. Even so, the World Bank estimates that 45.4% of people will live on less than US$8.30 a day in 2026 (the national poverty line gives a higher share). It says that closing these gaps will need better education, health, infrastructure and institutions. The World Bank expects growth of about 3.8% a year in 2027 and 2028 as remittance growth moderates.",
     "refs": [
-     8
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Guatemala is one of the 10 nations most vulnerable to climate change, and it ranked second on the Global Climate Risk Index in 2010. About half of the workforce is in farming. Hard frosts in the western highlands have become more frequent since 2013, and food shortages have grown in the dry corridor in the east and south. About 300,000 subsistence farmers reported crop loss from drought in 2018. Poor harvests have been named as one reason for migration to the United States. Guatemala emitted 40 million tonnes of greenhouse gases in 2011, 40% from land-use change and forestry.",
     "refs": [
-     18
+     24
     ]
    }
   ]
@@ -377,6 +446,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "CC no otorga amparos contra el presupuesto nacional del 2027 y mantiene lo aprobado por diputados",
+   "url": "https://www.prensalibre.com/guatemala/politica/cc-no-otorga-amparos-contra-el-presupuesto-nacional-del-2027-y-mantiene-lo-aprobado-por-diputados/",
+   "date": "2026-12-21",
+   "publisher": "Prensa Libre"
+  },
+  {
+   "title": "Congreso aprueba el Presupuesto General 2027",
+   "url": "https://emisorasunidas.com/nacional/2026/11/25/congreso-guatemala-aprueba-presupuesto-general-2027/",
+   "date": "2026-11-25",
+   "publisher": "Emisoras Unidas"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
@@ -386,6 +467,12 @@
    "url": "https://www.worldbank.org/en/country/guatemala/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "La Junta Monetaria mantiene en 3.50% la tasa de interés líder de política monetaria",
+   "url": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/prensa/boletin_tasa_int251126.pdf",
+   "date": "2026-11-25",
+   "publisher": "Banco de Guatemala"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -404,6 +491,18 @@
    "publisher": "Al Jazeera"
   },
   {
+   "title": "Gobiernos de Canadá, Reino Unido y Francia se suman con alertas de viaje por posibles ataques de la MS-13 en Guatemala",
+   "url": "https://www.infobae.com/guatemala/2026/12/07/gobiernos-de-canada-reino-unido-y-francia-se-suman-con-alertas-de-viaje-por-posibles-ataques-de-la-ms-13-en-guatemala/",
+   "date": "2026-12-07",
+   "publisher": "Infobae"
+  },
+  {
+   "title": "MS13",
+   "url": "https://insightcrime.org/el-salvador-organized-crime-news/mara-salvatrucha-ms-13-profile/",
+   "date": "2026-06-24",
+   "publisher": "InSight Crime"
+  },
+  {
    "title": "2027 Guatemalan general election",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391335170",
    "date": "2026-12-13"
@@ -412,6 +511,12 @@
    "title": "List of next general elections",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
    "date": "2026-12-22"
+  },
+  {
+   "title": "TSE establece fecha para elecciones generales de 2027",
+   "url": "https://emisorasunidas.com/nacional/2026/06/25/tse-fecha-elecciones-generales-2027/",
+   "date": "2026-06-25",
+   "publisher": "Emisoras Unidas"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -457,6 +562,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Candidatos y seguridad: Qué proponen Torres, Mulet, Ríos y Conde para combatir las extorsiones y dignificar a las fuerzas públicas",
+   "url": "https://www.prensalibre.com/?p=15423310",
+   "date": "2023-05-29",
+   "publisher": "Prensa Libre"
+  },
+  {
+   "title": "UNE y Todos van por el IUSI; se desconoce cómo se cubrirá el déficit de la municipalidades",
+   "url": "https://lahora.gt/nacionales/kgutierrez/2026/04/21/une-y-todos-van-por-el-iusi-se-desconoce-como-se-cubrira-el-defici-de-la-municipalidades/",
+   "date": "2026-04-21",
+   "publisher": "La Hora"
+  },
+  {
    "title": "National Unity of Hope",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389803776",
    "date": "2026-12-05"
@@ -478,14 +595,43 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Elecciones Generales 2023: Zury Ríos propone estrategia de Bukele para Guatemala como parte del plan de la Coalición Valor-Unionista",
+   "url": "https://www.prensalibre.com/guatemala/elecciones-generales-guatemala-2023/elecciones-generales-2023-zury-rios-propone-estrategia-de-bukele-para-guatemala-como-parte-del-plan-de-la-coalicion-valor-unionista/",
+   "date": "2023-03-28",
+   "publisher": "Prensa Libre"
+  },
+  {
    "title": "Vision with Values",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391161609",
    "date": "2026-12-12"
   },
   {
+   "title": "Construcción de hospitales con dinero obtenido en el combate a la corrupción, el principal ofrecimiento de los candidatos presidenciales en Salud",
+   "url": "https://www.prensalibre.com/?p=15564426",
+   "date": "2023-06-12",
+   "publisher": "Prensa Libre"
+  },
+  {
    "title": "Todos (Guatemala)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389021351",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Presentan iniciativa para retirar el IVA a las medicinas",
+   "url": "https://emisorasunidas.com/nacional/2025/03/22/presentan-iniciativa-para-retirar-el-iva-a-las-medicinas/",
+   "date": "2025-03-22",
+   "publisher": "Emisoras Unidas"
+  },
+  {
+   "title": "Nosotros (political party)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389034563",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Guzmán, presidenciable de Nosotros: \"Los guatemaltecos han elegido funcionarios que son solo de papel\"",
+   "url": "https://emisorasunidas.com/2023/04/18/entrevista-rudy-guzman-candidato-presidente-nosotros/",
+   "date": "2023-04-18",
+   "publisher": "Emisoras Unidas"
   },
   {
    "title": "Will, Opportunity and Solidarity",
@@ -503,9 +649,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Arredondo, presidenciable de Creo: \"La corrupción es el cáncer más grande que tiene Guatemala\"",
+   "url": "https://emisorasunidas.com/2023/04/11/entrevista-francisco-arredondo-candidato-presidente-creo/",
+   "date": "2023-04-11",
+   "publisher": "Emisoras Unidas"
+  },
+  {
    "title": "Victory (political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389021327",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Amílcar Rivera: “No voy a ser títere de ninguna élite del país”",
+   "url": "https://www.prensalibre.com/?p=15441556",
+   "date": "2023-06-01",
+   "publisher": "Prensa Libre"
   }
  ]
 }

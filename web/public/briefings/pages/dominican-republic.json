@@ -19,31 +19,35 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Luis Abinader of the Modern Revolutionary Party won a second term in the first round on 19 May 2024. His party and its allies hold 146 of 190 seats in the Chamber of Deputies and 26 of 32 Senate seats. After the vote he announced a constitutional reform. The main opposition is the People's Force of former president Leonel Fernández, with 28 deputies, and the Dominican Liberation Party, which ruled from 2004 to 2020, with 13.",
+   "text": "Luis Abinader of the Modern Revolutionary Party won a second term in the first round on 19 May 2024. His party and its allies hold 146 of 190 seats in the Chamber of Deputies and 26 of 32 Senate seats. After the vote he announced a constitutional reform. The main opposition is the People's Force of former president Leonel Fernández, with 28 deputies, and the Dominican Liberation Party, which ruled from 2004 to 2020, with 13. In December 2026 the Senate passed the 2027 budget by 24 votes to two, against the People's Force.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth slowed to 2.1% in 2025 after 5% in 2024, and the World Bank expects 4.7% in 2026. Tourism, free-trade zones, mining and remittances from the large diaspora support the economy. Informal work and unequal income are long-term problems. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "text": "Growth slowed to 2.1% in 2025 after 5% in 2024. Activity grew 4.7% in the first ten months of 2026, says the central bank, and the World Bank expects the same for the year. Inflation was 4.91% in November 2026, back inside the bank's target range. Tourism, free-trade zones, mining and remittances from the large diaspora support the economy. Informal work and unequal income are long-term problems. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
    "refs": [
     1,
-    5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
    "title": "Security",
-   "text": "Migration from Haiti is a major issue. On 24 October 2026 the country sent 10,000 soldiers to the border with Haiti, amid a Salvadoran military intervention in Haiti. In May 2026 it agreed with the United States to host migrants that the United States deports. In February a nationwide blackout followed a fault in a transmission line.",
+   "text": "Migration from Haiti is a major issue. In October 2026, amid a Salvadoran military intervention in Haiti, the government sent two more battalions with heavy equipment and artillery to the border, where it already had about 11,000 men. In May 2026 it agreed with the United States to host migrants that the United States deports. In February a nationwide blackout followed a fault in a transmission line.",
    "refs": [
     1,
-    5
+    6,
+    12
    ]
   }
  ],
@@ -52,23 +56,23 @@
    "likelihood": "likely",
    "text": "Growth recovers, according to the World Bank forecast: 4.7% in 2026 and 4.4% in 2027, driven by investment, construction, tourism and remittances.",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The president and Congress are elected together on 21 May 2028. The ruling party starts with a large majority, but no candidate for the presidency has been named yet.",
+   "text": "The president and Congress are elected together on 21 May 2028. The ruling party starts with a large majority, but the main parties have not yet named their candidates for the presidency.",
    "refs": [
     2,
-    12
+    16
    ]
   },
   {
    "likelihood": "open",
    "text": "It is open how far the 12.5% US tariff and the Haiti border situation affect the economy and security. That depends on US trade policy and on events in Haiti.",
    "refs": [
-    5
+    6
    ]
   }
  ],
@@ -123,7 +127,7 @@
    ],
    "refs": [
     2,
-    19
+    23
    ]
   },
   {
@@ -139,7 +143,7 @@
    ],
    "refs": [
     2,
-    20
+    24
    ]
   },
   {
@@ -156,9 +160,9 @@
    "refs": [
     2,
     3,
-    21,
-    22,
-    23
+    25,
+    26,
+    27
    ]
   },
   {
@@ -167,20 +171,27 @@
    "role": "opposition",
    "position": "Social democratic",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Carry out the Electricity Pact of 2021 and cut the losses of the power grid in steps to 15%",
+    "Bring the pay of public workers up to date",
+    "A serious plan for public investment, and less administrative spending"
+   ],
    "refs": [
     2,
-    24
+    28,
+    29,
+    30
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict is going on in the Dominican Republic. On 24 October 2026 it sent 10,000 soldiers to its border with Haiti, amid the Salvadoran military intervention in Haiti. There were 1,237 recorded homicides in 2023, or 11.5 per 100,000 people, a drop of about 152 from the year before. An advocacy group in Cibao, called MiCibao, argues for autonomy or a separate state, the República del Cibao.",
+  "text": "No armed conflict is going on in the Dominican Republic. In October 2026 it sent two more battalions with heavy equipment and artillery to its border with Haiti, amid the Salvadoran military intervention there. About 11,000 men already guarded the border. There were 1,237 recorded homicides in 2023, or 11.5 per 100,000 people, a drop of about 152 from the year before. An advocacy group in Cibao, called MiCibao, argues for autonomy or a separate state, the República del Cibao.",
   "refs": [
-   5,
-   9,
-   10,
-   11
+   6,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -191,24 +202,24 @@
     "title": "Population",
     "text": "A woman has 2.2 children on average, close to the 2.1 that keep a population stable, and the UN expects the rate to fall to 1.9 in 2050 and 1.7 in 2100. The number of people still grows from 11.6 million now (the World Bank says nearly 11 million) to 13.0 million in 2050 and peaks near 13.2 million in 2061, then falls to 11.7 million in 2100. The country is young, with a median age of 29, but the share of people over 65 almost doubles, from 8% in 2026 to 15% in 2050. The share of working age stays at 66%. Fast ageing starts to matter after 2050.",
     "refs": [
-     13
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 26% of workers in the Dominican Republic have an occupation that generative AI can change, and 1.1% one in which most tasks can be automated (ILO, 2025). Use is above the world average: 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world. The state launched its National AI Strategy (ENIA) in October 2023, under the National Innovation Policy 2030, with a focus on talent, infrastructure and ethics. It also runs Taína, a public-service agent that answers citizens' questions about procedures. The World Bank says that the country must raise productivity and match education to labour market needs.",
     "refs": [
-     8,
-     14,
-     15,
-     16
+     9,
+     18,
+     19,
+     20
     ]
    },
    {
     "title": "Economy",
     "text": "The country is pursuing a goal of becoming a high-income nation by 2036. Its economy has grown rapidly compared with the Latin American average over twenty years, which lifted nearly 3 million people out of poverty, and the middle class is now larger than the poor population. The World Bank expects growth of 4.7% in 2026 after 2.1% in 2025, driven by investment, construction, remittances, tourism and gold mining. To keep this up, it says, the country must raise productivity, improve education and manage its growing public debt.",
     "refs": [
-     8
+     9
     ]
    },
    {
@@ -216,9 +227,9 @@
     "text": "Tropical cyclones strike the country every couple of years, with 65% of the impacts along the southern coast. A warming of 2 °C would make extreme hurricane rainfall about three times as likely in the Dominican Republic. The power sector is a long-standing bottleneck: regular blackouts, losses from electricity theft and costly subsidies, so that many people rely on expensive alternative self-generation. The World Bank says that reform of the sector is central to the economy. The government is adding cleaner energy; the Montecristi solar park of 58 MW, started in 2018, was then the largest in the Caribbean.",
     "refs": [
      1,
-     8,
-     17,
-     18
+     9,
+     21,
+     22
     ]
    }
   ]
@@ -245,6 +256,12 @@
    "date": "2026-12-14"
   },
   {
+   "title": "Senado aprueba el Presupuesto 2027 de RD$2.08 billones",
+   "url": "https://cdn.com.do/economicas/senado-aprueba-el-presupuesto-2027-de-rd2-08-billones/?amp=1",
+   "date": "2026-12-10",
+   "publisher": "CDN"
+  },
+  {
    "title": "2026 in the Dominican Republic",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1385479572",
    "date": "2026-11-13"
@@ -264,6 +281,24 @@
    "url": "https://www.worldbank.org/en/country/dominicanrepublic/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Banco Central mantiene su tasa de política monetaria en 5.50% anual",
+   "url": "https://eldinero.com.do/390448/banco-central-mantiene-su-tasa-de-politica-monetaria-en-5-50-anual-9/",
+   "date": "2026-11-30",
+   "publisher": "elDinero, on the Central Bank"
+  },
+  {
+   "title": "BCRD informa que la variación del IPC de noviembre 2026 fue de 0.49%",
+   "url": "https://eldinero.com.do/391015/bcrd-informa-que-la-variacion-del-ipc-de-noviembre-2026-fue-de-0-49/",
+   "date": "2026-12-06",
+   "publisher": "elDinero, on the Central Bank"
+  },
+  {
+   "title": "Presidente Luis Abinader: “El Gobierno está en sesión permanente para garantizar la seguridad del pueblo dominicano ante situación en Haití”",
+   "url": "https://presidencia.gob.do/noticias/presidente-luis-abinader-el-gobierno-esta-en-sesion-permanente-para-garantizar-la",
+   "date": "2026-10-25",
+   "publisher": "Presidency of the Dominican Republic"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -346,6 +381,18 @@
    "title": "Dominican Liberation Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391483652",
    "date": "2026-12-14"
+  },
+  {
+   "title": "PLD: “Pérdidas eléctricas RD pasaron del 27 % en 2019 al 42.9 % en 2025”",
+   "url": "https://elnuevodiario.com.do/pld-perdidas-electricas-rd-pasaron-del-27-en-2019-al-42-9-en-2025/",
+   "date": "2026-02-16",
+   "publisher": "El Nuevo Diario"
+  },
+  {
+   "title": "PLD afirma presupuesto reduce la inversión en capital y aumenta el gasto corriente",
+   "url": "https://elnuevodiario.com.do/pld-afirma-presupuesto-reduce-la-inversion-en-capital-y-aumenta-el-gasto-corriente/",
+   "date": "2025-12-12",
+   "publisher": "El Nuevo Diario"
   }
  ]
 }

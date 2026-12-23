@@ -2,7 +2,7 @@
  "id": "canada",
  "name": "Canada",
  "asOf": "2026-12-22",
- "summary": "Canada has a Liberal majority government under Prime Minister Mark Carney since April 2026. It faces US tariffs and a weak economy. Quebec's new government wants independence, though not before 2029.",
+ "summary": "Canada has a Liberal majority government under Prime Minister Mark Carney since April 2026. It faces new US tariffs and rising interest rates. Quebec's new government wants independence, though not before 2029.",
  "system": "Federal parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,21 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Carney led the Liberals to a minority government in the April 2025 election, and the party gained a majority in April 2026 through by-election wins and floor-crossings. The Conservatives under Pierre Poilievre are the official opposition. In October 2026 the separatist Parti Québécois won a minority government in Quebec. Its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, 76% of voters rejected moves to hold a referendum on leaving Canada. On 16 December the ethics commissioner fined Carney C$100 for not disclosing a friendship with the head of the company Telesat.",
+   "text": "Carney led the Liberals to a minority government in the April 2025 election, and the party gained a majority in April 2026 through by-election wins and floor-crossings; it has 176 of the 343 seats. The Conservatives under Pierre Poilievre are the official opposition. In October 2026 the separatist Parti Québécois won a minority government in Quebec. Its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, about 75% of voters rejected moves to hold a referendum on leaving Canada, and the premier says that she will not ask again. On 16 December the ethics commissioner fined Carney C$100 for not disclosing a friendship with the head of the company Telesat.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is closely tied to the United States, which supplies most of its imported goods. The OECD expects growth of only 0.9% in 2026. Inflation is given as 3.2% for 2026, unemployment was 6.6% in May, and youth unemployment 13.4%. Housing affordability and income growth are weak. In October Carney announced C$1.6 billion for the AI company Cohere to build computing capacity. The Bank of Canada governor Tiff Macklem will step down in June.",
+   "text": "The economy is closely tied to the United States, which supplies most of its imported goods. It did better in 2026 than expected: the Bank of Canada puts growth in the first three quarters at a yearly pace of 2.4%, but expects new US tariffs to slow it. For the whole year the OECD expects only 0.9%. The bank raised its interest rate to 2.75% in December. Inflation fell to 2.4% in November because of cheaper petrol. Unemployment was 6.4%, and 13.4% among young people. Housing affordability and income growth are weak. In October Carney announced C$1.6 billion for the AI company Cohere to build computing capacity. The Bank of Canada governor Tiff Macklem will step down in June 2027.",
    "refs": [
     1,
-    4,
-    5,
-    6
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -41,7 +46,7 @@
    "text": "The United States put a 10% tariff on Canada on 24 July 2026, citing alleged forced labour in supply chains, after a trade war since 2025 that included US talk of annexing Canada. In November Carney met Xi Jinping at the APEC summit and pledged to raise exports to China by 50% by 2030. In June Canada and Australia signed a $1.75 billion export deal for a radar system. Canada also sanctioned goods from Israeli settlements in September.",
    "refs": [
     1,
-    7
+    12
    ]
   },
   {
@@ -59,15 +64,16 @@
    "refs": [
     2,
     3,
-    11
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays weak, with OECD forecasts of 0.9% in 2026, 1.5% in 2027 and 1.9% in 2028, as US tariffs weigh on trade.",
+   "text": "Growth stays modest, with OECD forecasts of 0.9% in 2026, 1.5% in 2027 and 1.9% in 2028, as US tariffs weigh on trade. But the first nine months of 2026 were better than expected, says the Bank of Canada.",
    "refs": [
     1,
-    6
+    8,
+    9
    ]
   },
   {
@@ -105,7 +111,7 @@
    "text": "Federal election, latest date",
    "refs": [
     3,
-    11
+    16
    ]
   }
  ],
@@ -122,9 +128,9 @@
   "text": "The Bloc Québécois runs candidates only in Quebec. The Green Party has one seat, and one seat in the House is vacant.",
   "refs": [
    2,
-   4,
-   21,
-   22
+   6,
+   26,
+   27
   ]
  },
  "parties": [
@@ -141,7 +147,7 @@
    ],
    "refs": [
     2,
-    23
+    28
    ]
   },
   {
@@ -157,7 +163,7 @@
    ],
    "refs": [
     2,
-    24
+    29
    ]
   },
   {
@@ -173,7 +179,7 @@
    ],
    "refs": [
     2,
-    21
+    26
    ]
   },
   {
@@ -189,17 +195,18 @@
    ],
    "refs": [
     2,
-    25
+    30
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict is going on in Canada. Separatist movements in Quebec and Alberta, and smaller ones elsewhere, work through political parties and advocacy groups. In October 2026 the Parti Québécois won a minority government in Quebec, and 76% of Alberta voters rejected moves to hold a secession referendum. The FLQ crisis of 1970 is an example of terrorism that grew out of tensions within the country. Canada has also had terrorist attacks and mass shootings, which the law does not always class as terrorism.",
+  "text": "No armed conflict is going on in Canada. Separatist movements in Quebec and Alberta, and smaller ones elsewhere, work through political parties and advocacy groups. In October 2026 the Parti Québécois won a minority government in Quebec, and about 75% of Alberta voters rejected moves to hold a secession referendum. The FLQ crisis of 1970 is an example of terrorism that grew out of tensions within the country. Canada has also had terrorist attacks and mass shootings, which the law does not always class as terrorism.",
   "refs": [
    1,
-   8,
-   9,
-   10
+   4,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -210,9 +217,9 @@
     "title": "Population",
     "text": "Canadian women had about 1.25 children on average in 2024, the lowest rate on record, and the UN expects only 1.4 in 2050. Immigration is the main driver of growth. The UN expects 40.5 million people now (Statistics Canada estimates 41.8 million in July 2026), 45.6 million in 2050 and 53.6 million in 2100. Canada admitted 435,421 immigrants in 2024–2025, and 23% of people are immigrants. The median age rises from 41 to 45, and the share of people over 65 from 21% to 26% in 2050, so the balance between workers and retirees depends on how many newcomers arrive.",
     "refs": [
-     12,
-     13,
-     14
+     17,
+     18,
+     19
     ]
    },
    {
@@ -220,10 +227,10 @@
     "text": "Many Canadians use AI: 37% of people aged 15 to 64 used a generative AI tool in early 2026, about twice the world share (a Microsoft estimate from its own products). Firms are slower: the share of firms using AI doubled to 12.2% between mid-2024 and mid-2025. Oil and gas, a main industry, already uses AI: Suncor runs a fleet of autonomous trucks at its Mildred Lake oil sands mine. The state is pushing: it launched the national strategy \"AI for All\" in June 2026, put more than C$1 billion into AI and quantum computing in its 2025 budget, and in October 2026 announced C$1.6 billion for the Toronto company Cohere to expand computing capacity. Productivity is the second-lowest in the G7, so AI may matter most as a way to raise it.",
     "refs": [
      1,
-     15,
-     16,
-     17,
-     18
+     20,
+     21,
+     22,
+     23
     ]
    },
    {
@@ -231,8 +238,8 @@
     "text": "Canada has the highest share of workers with higher education in the G7, yet its productivity is lower than in every other G7 country except Japan. The Bank of Canada says young people often find that their school skills do not match what employers need. The economy is closely tied to the United States, which put a new 10% tariff on Canada in July 2026, and the OECD expects growth of only 0.9% this year. Carney has set a goal of raising exports to China by 50% by 2030. The retirement of the baby boomers can lead to labour shortages and strain pensions.",
     "refs": [
      1,
-     6,
-     16
+     8,
+     21
     ]
    },
    {
@@ -240,16 +247,17 @@
     "text": "Canada warmed by about 1.7 °C over land between 1948 and 2016, and by 2.3 °C in the north, about twice the global rate. Wildfires have grown from a seasonal event to a year-round danger, and in 2026 one fire forced 20,000 people in British Columbia to leave. Canada is also a large emitter: emissions from oil sands production rose by 467% from 1990 to 2022. The country has pledged to cut emissions by 40% to 45% below 2005 levels by 2030. Its electricity is already clean: renewables gave 64.1% in 2025.",
     "refs": [
      1,
-     19,
-     20
+     24,
+     25
     ]
    },
    {
     "title": "Power and security",
-    "text": "The Parti Québécois won a minority government in Quebec in October 2026, and its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, 76% of voters rejected holding a referendum on leaving Canada, though parties there still campaign for independence or for union with the United States. Whether the country stays together therefore depends mostly on the Quebec vote, which is not yet called.",
+    "text": "The Parti Québécois won a minority government in Quebec in October 2026, and its leader says he will hold an independence referendum in a first term but not before 20 January 2029. In Alberta, about 75% of voters rejected holding a referendum on leaving Canada, though parties there still campaign for independence or for union with the United States. Whether the country stays together therefore depends mostly on the Quebec vote, which is not yet called.",
     "refs": [
      1,
-     9
+     4,
+     14
     ]
    }
   ]
@@ -271,6 +279,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "‘I will honour this mandate’: Smith vows not to hold another referendum on separation",
+   "url": "https://www.cp24.com/news/canada/2026/10/21/i-will-honour-this-mandate-smith-vows-not-to-hold-another-referendum-on-separation/",
+   "date": "2026-10-21",
+   "publisher": "CP24"
+  },
+  {
+   "title": "Party Standings in the House of Commons",
+   "url": "https://www.ourcommons.ca/members/en/party-standings",
+   "date": null,
+   "publisher": "House of Commons of Canada"
+  },
+  {
    "title": "Canada",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392815775",
    "date": "2026-12-22"
@@ -284,6 +304,24 @@
    "title": "OECD Economic Outlook",
    "url": "https://data-explorer.oecd.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "date": "2026-12-09",
+   "publisher": "Bank of Canada"
+  },
+  {
+   "title": "The Daily — Consumer Price Index, November 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+   "date": "2026-12-14",
+   "publisher": "Statistics Canada"
+  },
+  {
+   "title": "The Daily — Labour Force Survey, November 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+   "date": "2026-12-04",
+   "publisher": "Statistics Canada"
   },
   {
    "title": "2025 Canadian federal election",

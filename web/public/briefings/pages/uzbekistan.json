@@ -19,29 +19,33 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Shavkat Mirziyoyev has led the country since 2016. A referendum in April 2023 reset the term limits, so he can serve two more seven-year terms, and he won the July 2023 election as an independent. The ruling party is the New Uzbekistan Party, earlier the Uzbekistan Liberal Democratic Party. It holds 64 of 150 seats in the Legislative Chamber, and in the 2026 congress it called itself centrist. The OSCE said that the 2024 parliamentary election gave voters no genuine choice, since all parliamentary parties are loyal to the president and opposition is suppressed.",
+   "text": "Shavkat Mirziyoyev has led the country since 2016. A referendum in April 2023 reset the term limits, so he can serve two more seven-year terms, and he won the July 2023 election as an independent. His daughter Saida heads the presidential administration and has been deputy chair of the Security Council since August 2026. The ruling party is the New Uzbekistan Party, earlier the Uzbekistan Liberal Democratic Party. It holds 64 of 150 seats in the Legislative Chamber, and in the 2026 congress it called itself centrist. The OSCE said that the 2024 parliamentary election gave voters no genuine choice, since all parliamentary parties are loyal to the president and opposition is suppressed.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Economic reforms since 2016 made the currency fully exchangeable and brought record foreign investment, with partners such as China, Russia, Turkey, Saudi Arabia and the UAE. Growth was about 7.7% in 2025, and the World Bank now expects 7.9% for 2026. Inflation was 8.8% in 2025 and is expected to fall to about 7% in 2026. The country is a large producer of gold, gas and cotton, and its economy is the second largest in Central Asia after Kazakhstan.",
+   "text": "Economic reforms since 2016 made the currency fully exchangeable and brought record foreign investment, with partners such as China, Russia, Turkey, Saudi Arabia and the UAE. Growth was about 7.7% in 2025 and 8.3% in the first nine months of 2026, says the statistics office; the World Bank expects 7.9% for the year. Inflation fell from 8.8% in 2025 to 7% in November 2026, and the central bank keeps its key rate at 14%. The country is a large producer of gold, gas and cotton, and its economy is the second largest in Central Asia after Kazakhstan.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Foreign relations",
    "text": "On 15 December 2026 Mirziyoyev and the leaders of the United States, Armenia, Azerbaijan, Kazakhstan and Turkey signed a declaration in Florida to expand the Trump Route, a planned trade and transit corridor that links Central Asia to Europe through the South Caucasus and bypasses Russia and Iran. In March the president of Tajikistan made a state visit to Tashkent, where a Tajik embassy was opened.",
    "refs": [
-    8
+    11,
+    12
    ]
   }
  ],
@@ -50,8 +54,8 @@
    "likelihood": "likely",
    "text": "Fast growth continues: the World Bank expects 7.9% in 2026, driven by domestic demand, while slower growth in Russia and China and the conflict in the Middle East are the main risks.",
    "refs": [
-    6,
-    7
+    7,
+    8
    ]
   },
   {
@@ -59,15 +63,15 @@
    "text": "The ruling party and its allies keep control of the parliament in the next election, due in October 2029. All parliamentary parties are loyal to the president and the OSCE saw no genuine choice in 2024.",
    "refs": [
     2,
-    11,
-    12
+    15,
+    16
    ]
   },
   {
    "likelihood": "possible",
    "text": "The Trump Route moves from declaration to building. It was only agreed in December 2026 and is still a planned corridor, so progress depends on later agreements.",
    "refs": [
-    8
+    11
    ]
   }
  ],
@@ -76,15 +80,15 @@
    "date": "2029-10",
    "text": "Parliamentary election",
    "refs": [
-    11,
-    12
+    15,
+    16
    ]
   },
   {
    "date": "2030-07",
    "text": "Latest date for the next presidential election",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -102,9 +106,9 @@
   "refs": [
    2,
    4,
-   12,
-   19,
-   20
+   16,
+   23,
+   24
   ]
  },
  "parties": [
@@ -120,7 +124,7 @@
    ],
    "refs": [
     4,
-    12
+    16
    ]
   },
   {
@@ -135,8 +139,8 @@
     "A society built on a liberal market economy and growth of scientific and technical skills"
    ],
    "refs": [
-    12,
-    19
+    16,
+    23
    ]
   },
   {
@@ -150,8 +154,8 @@
     "A social market economy and a universal welfare state"
    ],
    "refs": [
-    12,
-    20
+    16,
+    24
    ]
   },
   {
@@ -165,8 +169,8 @@
     "Non-intervention in foreign policy"
    ],
    "refs": [
-    12,
-    21
+    16,
+    25
    ]
   },
   {
@@ -181,17 +185,17 @@
     "Limit transplanting of trees older than 10 years, and strip land rights from entrepreneurs who cut trees illegally for building"
    ],
    "refs": [
-    12,
-    22,
-    23
+    16,
+    26,
+    27
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Uzbekistan. The Islamic Movement of Uzbekistan, once the greatest threat to the Karimov government, has been greatly weakened since 2001. The largest attacks were the Tashkent bombings of 1999, the IMU invasions of 2000 to 2001 and the Tashkent attacks of 2004.",
   "refs": [
-   9,
-   10
+   13,
+   14
   ],
   "groups": []
  },
@@ -202,25 +206,25 @@
     "title": "Population",
     "text": "The UN expects the population to grow from 37.7 million in 2026 to 52.2 million in 2050 and 74.4 million in 2100 (the World Bank gives 38.5 million for July 2026). The fertility rate of 3.4 children per woman is expected to fall to 2.6 in 2050. The median age stays near 27 to 28 until 2050, and the working-age share is about 62%, so a large group of young people looks for work every year. The country held its first census since independence in February 2026, and until then most figures were estimates, because the last census was in 1989. At least 10% of the labour force works abroad, mostly in Russia.",
     "refs": [
-     7,
-     13,
-     14
+     8,
+     17,
+     18
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 7% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The state has moved on rules and plans: it adopted its first decree on AI to build a domestic AI sector, set up a research institute in Tashkent, and has a strategy for AI until 2030 that names health, education, farming, banking, energy, tax and customs. In April 2025 the Legislative Chamber approved in a first reading a bill on AI that would require labels on AI-made content; reported cases of fake AI content grew from 1,129 in 2023 to 3,553 in 2024. As the strategy aims at practical uses in public services, the first effects are likely to show there before they show in jobs.",
     "refs": [
-     15,
-     16,
-     17
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "Growth averaged 6% a year from 2017 to 2025 after market reforms, poverty fell from 17.0% to 5.8% between 2021 and 2025, and the middle class grew from 37% to over 72%. The World Bank says that 22% of people could still fall back into poverty, and that the economy must create more and better jobs by reducing state dominance and opening sectors. It expects that joining the WTO could add up to 17% to GDP. Remittances reached a record 9.2 billion dollars in the first half of 2026, so a weaker Russia is a risk. Public debt is about 28% of GDP.",
     "refs": [
-     7
+     8
     ]
    },
    {
@@ -228,7 +232,7 @@
     "text": "Uzbekistan is highly exposed to water stress. Farming uses about 84% of the water, much of it for cotton, and the Aral Sea has shrunk to about 10% of its former area; salt and heavy elements in the soil are worst in Karakalpakstan. The World Bank expects that more than a fifth of the population of 2030, about 8 million people, will live in areas of very high climate risk, and cotton and fruit crops are expected to suffer. The country has no overarching national climate policy. In 2012 gas gave 73.8% of electricity and hydropower 21.4%.",
     "refs": [
      1,
-     18
+     22
     ]
    }
   ]
@@ -255,6 +259,12 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Ten years after Karimov's death, how much has Uzbekistan really changed?",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/09/uzbekistan-after-karimov-era",
+   "date": "2026-09-10",
+   "publisher": "Carnegie Endowment for International Peace"
+  },
+  {
    "title": "Economy of Uzbekistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390497585",
    "date": "2026-12-09"
@@ -271,9 +281,27 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Uzbekistan's GDP grows 8.3% in January–September 2026",
+   "url": "https://kun.uz/en/news/2026/10/29/uzbekistans-gdp-grows-83-in-january-september-2026-58461",
+   "date": "2026-10-29",
+   "publisher": "Kun.uz"
+  },
+  {
+   "title": "Central Bank keeps key rate unchanged at 14% as inflation risks persist",
+   "url": "https://kun.uz/en/news/2026/12/16/central-bank-keeps-key-rate-unchanged-at-14-as-inflation-risks-persist-65093",
+   "date": "2026-12-16",
+   "publisher": "Kun.uz"
+  },
+  {
    "title": "2026 in Uzbekistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392006140",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Trump expands US-backed trade corridor across Caucasus and Central Asia",
+   "url": "https://www.rferl.org/a/trump-tripp-caucasus-central-asia-corridor-trade/33920475.html",
+   "date": "2026-12-15",
+   "publisher": "Radio Free Europe/Radio Liberty"
   },
   {
    "title": "List of ongoing armed conflicts",

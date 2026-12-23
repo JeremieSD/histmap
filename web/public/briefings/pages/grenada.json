@@ -19,22 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Dickon Mitchell took office in 2022, as a newcomer who had never held elected office. In October 2026 he dissolved the House of Representatives and called an election for 5 November, after an August poll gave the New National Party a slight lead and its leader, Emmalin Pierre, said she would be the first female prime minister. His party won 14 of 15 seats and the New National Party won one. Two new parties, founded by former ministers, together took about 2% of the vote and no seats.",
+   "text": "Dickon Mitchell took office in 2022, as a newcomer who had never held elected office. In October 2026 he dissolved the House of Representatives and called an election for 5 November, after an August poll gave the New National Party a slight lead and its leader, Emmalin Pierre, said she would be the first female prime minister. His party won 14 of 15 seats with 60.8% of the vote. The New National Party won one seat, and Pierre lost her own. Two new parties, founded by former ministers, together took about 2% of the vote and no seats.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is small, open and based on tourism, with nutmeg and mace as main exports. Growth reached 5.8% in 2025 and prices rose only 0.6%. The World Bank expects growth of about 3% a year until 2028. Debt is a long-term concern, and the island is exposed to hurricanes, which hurt the economy in the past.",
+   "text": "The economy is small, open and based on tourism, with nutmeg and mace as main exports. Growth reached 5.8% in 2025 and prices rose only 0.6%. In August 2026 the government cut its growth forecast for the year to 3.3%, because of trade disruption and higher import costs; the World Bank expects about 3% a year until 2028. Debt is a long-term concern, and the island is exposed to hurricanes, which hurt the economy in the past.",
    "refs": [
     1,
-    6,
-    7
+    8,
+    9,
+    10
    ]
   },
   {
@@ -52,15 +55,16 @@
    "text": "Mitchell governs with a very large majority. His party holds 14 of 15 elected seats, and the next election is due in November 2031.",
    "refs": [
     3,
-    10,
-    11
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Moderate growth continues, as the World Bank forecasts 3.1% in 2026, 3% in 2027 and 2.9% in 2028.",
+   "text": "Moderate growth continues, as the World Bank forecasts 3.1% in 2026, 3% in 2027 and 2.9% in 2028. The government cut its own forecast for 2026 to 3.3%.",
    "refs": [
-    7
+    9,
+    10
    ]
   },
   {
@@ -68,7 +72,7 @@
    "text": "Whether the New National Party recovers from its one-seat result is undecided. It has a new leader, Emmalin Pierre, and an August poll had it slightly ahead before the vote, but it lost badly in November.",
    "refs": [
     3,
-    12
+    15
    ]
   }
  ],
@@ -77,7 +81,7 @@
    "date": "2031-11",
    "text": "Latest date for the next general election",
    "refs": [
-    10
+    13
    ]
   }
  ],
@@ -94,8 +98,8 @@
   "text": "The House has 15 elected members and a Speaker who is not elected. The Senate has 13 members, who are appointed on the advice of the government and the opposition. The next election is due by November 2031.",
   "refs": [
    1,
-   10,
-   11
+   13,
+   14
   ]
  },
  "parties": [
@@ -111,9 +115,9 @@
     "Return to full compliance with the Fiscal Resilience Act, which caps the wage bill at 13% of GDP, when conditions permit"
    ],
    "refs": [
-    11,
-    17,
-    18
+    14,
+    20,
+    21
    ]
   },
   {
@@ -122,11 +126,16 @@
    "role": "opposition",
    "position": "Conservative",
    "seats": 1,
-   "aims": [],
+   "aims": [
+    "Remove the taxes on electricity and sugar and abolish the water levy (2026 campaign)",
+    "No income tax on monthly incomes of EC$6,000 or less (2026 campaign)",
+    "National Health Insurance and rent-to-own housing (2026 campaign)"
+   ],
    "refs": [
     3,
-    11,
-    12
+    14,
+    15,
+    22
    ]
   },
   {
@@ -148,8 +157,8 @@
  "armed": {
   "text": "No armed conflict is going on in Grenada. On the islands of Carriacou and Petite Martinique, a movement asks for greater autonomy.",
   "refs": [
-   8,
-   9
+   11,
+   12
   ],
   "groups": []
  },
@@ -161,7 +170,7 @@
     "text": "A woman in Grenada has 1.4 children on average, far below the 2.1 that keep a population stable. The UN expects the population to peak at about 117,500 around 2031, then to fall to 113,300 in 2050 and 73,900 in 2100. The median age rises from 35 to 44 in 2050, the share of people over 65 from 13% to 20%, and the share of working age falls from 68% to 66%. Grenada also loses people to emigration, as many Caribbean islands do. A smaller and older population will leave fewer workers for tourism and for the care of the old.",
     "refs": [
      1,
-     13
+     16
     ]
    },
    {
@@ -169,9 +178,9 @@
     "text": "About 14% of Grenada's workers have an occupation that generative AI can change, and 1.5% one in which most tasks can be automated (ILO, 2023). The economy is small, with tourism as its mainstay. The World Bank warns that countries without reliable electricity, internet and skills can fall behind with AI.",
     "refs": [
      2,
-     14,
-     15,
-     16
+     17,
+     18,
+     19
     ]
    },
    {
@@ -179,7 +188,7 @@
     "text": "Grenada lies at the southern edge of the main hurricane region and has had only four landfalling hurricanes in several decades, but they are severe. Hurricane Beryl hit on 1 July 2024 as a Category 4 storm. Hurricanes, saltwater intrusion, falling water tables and rising seas make a steady water supply for farming and tourism hard to keep. The government has set a goal of 50% of energy from solar and wind by 2030 and has also planned to abolish the state-run electric utility, Grenlec. Today most electricity comes from fossil fuel.",
     "refs": [
      1,
-     16
+     19
     ]
    }
   ]
@@ -211,6 +220,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Mitchell's National Democratic Congress sweeps Grenada polls",
+   "url": "https://www.jamaicaobserver.com/2026/11/06/mitchells-national-democratic-congress-sweeps-grenada-polls/",
+   "date": "2026-11-06",
+   "publisher": "Jamaica Observer, CMC"
+  },
+  {
+   "title": "PM Mitchell leads NDC to historic victory in Grenada",
+   "url": "https://jamaica-gleaner.com/article/world-news/20261106/pm-mitchell-leads-ndc-historic-victory-grenada",
+   "date": "2026-11-06",
+   "publisher": "The Gleaner, CMC"
+  },
+  {
    "title": "Economy of Grenada",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1387238384",
    "date": "2026-11-23"
@@ -219,6 +240,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Mid-Year Economic Review 2026",
+   "url": "https://grenadaparliament.gd/wp-content/uploads/2026/08/Mid-Year-Review-Report-2026-Final.pdf",
+   "date": "2026-08-30",
+   "publisher": "Government of Grenada, Ministry of Finance"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -276,6 +303,12 @@
    "url": "https://caribbeantoday.com/sections/politics/grenada-s-government-presents-ec-1-9-billion-budget-to-parliament",
    "date": "2025-12-03",
    "publisher": "Caribbean Today"
+  },
+  {
+   "title": "Grenadians voting to elect new government",
+   "url": "https://jamaica-gleaner.com/article/world-news/20261105/grenadians-voting-elect-new-government",
+   "date": "2026-11-05",
+   "publisher": "The Gleaner, CMC"
   }
  ]
 }

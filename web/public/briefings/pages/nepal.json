@@ -19,22 +19,27 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Youth protests in September 2025, sparked by a ban on 26 social media platforms and by anger at corruption and the children of politicians, forced Prime Minister K. P. Sharma Oli to resign. An interim government under Sushila Karki called an early election. On 5 March 2026 the Rastriya Swatantra Party (RSP) won 182 of 275 seats, the first one-party majority since 1999. Balendra Shah, known as Balen Shah, became prime minister on 27 March. The next day Oli was arrested over the crackdown on the 2025 protests.",
-   "refs": [
-    1,
-    2,
-    3
-   ]
-  },
-  {
-   "title": "Economy",
-   "text": "Growth slowed to 3.9% in the fiscal year 2025-26 from 4.4% the year before, as drought and heavy rain cut the rice harvest. The flood of late August damaged hydropower, power lines and transport, and the World Bank expects growth of 3.7% in 2026-27. Unemployment is 10.5%. Many workers leave to find jobs abroad, and money they send home has been a large part of the economy: 28% of output in 2018. In April 2026 the government moved to a two-day weekend in public offices and schools to save fuel.",
+   "text": "Youth protests in September 2025, sparked by a ban on 26 social media platforms and by anger at corruption and the children of politicians, forced Prime Minister K. P. Sharma Oli to resign. An interim government under Sushila Karki called an early election. On 5 March 2026 the Rastriya Swatantra Party (RSP) won 182 of 275 seats, the first one-party majority since 1999. Balendra Shah, known as Balen Shah, became prime minister on 27 March. The next day Oli was arrested over the crackdown on the 2025 protests; he was released on 9 April, but the case is still open. Inside the RSP a power struggle between Shah and the party president, Rabi Lamichhane, has grown since July.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "title": "Economy",
+   "text": "Growth slowed to 3.9% in the fiscal year 2025-26 from 4.4% the year before, as drought and heavy rain cut the rice harvest. The flood of late August damaged hydropower, power lines and transport, and the World Bank expects growth of 3.7% in 2026-27. Unemployment is 10.5%, and inflation was 6.08% in mid-November, says the central bank. Many workers leave to find jobs abroad, and the money they send home, a large part of the economy, grew by 23.3% in rupees in the four months to mid-November. In April 2026 the government moved to a two-day weekend in public offices and schools to save fuel.",
+   "refs": [
+    1,
+    2,
+    3,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -48,19 +53,21 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The RSP governs alone until the next election, due by March 2031. It has a clear majority and does not need coalition partners, and the opposition is split among five parties.",
+   "text": "The RSP governs alone until the next election, due by March 2031. It has a clear majority, and the opposition is split among five parties. The danger comes from inside: party leader Rabi Lamichhane and Prime Minister Balendra Shah fight for power.",
    "refs": [
     3,
+    6,
     7,
-    8
+    12,
+    13
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth recovers slowly: the World Bank expects 3.7% in 2026-27 after the August flood, and 5.2% in 2027-28 as reconstruction gains momentum.",
    "refs": [
-    4,
-    5
+    8,
+    9
    ]
   },
   {
@@ -68,15 +75,17 @@
    "text": "The government pushes for changes to the political system that the RSP has long supported, such as a directly elected prime minister and recall elections. With 182 of 275 seats it has a strong position in the House.",
    "refs": [
     3,
-    8,
-    9
+    13,
+    14
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how the case against former prime minister Oli ends. He was arrested in March over the crackdown on the 2025 protests, and it depends on what the courts decide.",
+   "text": "It is open how the case against former prime minister Oli ends. He was arrested in March 2026 over the crackdown on the 2025 protests and freed after about two weeks. The investigation goes on, and there is no decision on charges.",
    "refs": [
-    2
+    2,
+    4,
+    5
    ]
   }
  ],
@@ -85,15 +94,15 @@
    "date": "2028-03",
    "text": "Latest date for the next presidential election, held by an electoral college of national and provincial lawmakers",
    "refs": [
-    7,
-    10
+    12,
+    15
    ]
   },
   {
    "date": "2031-03",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    7
+    12
    ]
   }
  ],
@@ -109,8 +118,8 @@
  "partiesNote": {
   "text": "The speaker and the prime minister both come from the RSP. The governing group has 183 members, 182 of them from the RSP and one independent. The Nepali Communist Party was formed in November 2025 by a merger of ten leftist parties and groups, including the Maoist Centre; its coordinator is former prime minister Pushpa Kamal Dahal.",
   "refs": [
-   8,
-   19
+   13,
+   24
   ]
  },
  "parties": [
@@ -128,7 +137,7 @@
    ],
    "refs": [
     1,
-    9
+    14
    ]
   },
   {
@@ -145,8 +154,8 @@
    ],
    "refs": [
     1,
-    20,
-    21
+    25,
+    26
    ]
   },
   {
@@ -160,7 +169,7 @@
     "A welfare system that gives social security to all citizens"
    ],
    "refs": [
-    22
+    27
    ]
   },
   {
@@ -169,10 +178,16 @@
    "role": "opposition",
    "position": "Communist, Marxist–Leninist",
    "seats": 17,
-   "aims": [],
+   "aims": [
+    "Investigate the assets of all who have held public office since 1990",
+    "Jobs for 500,000 people a year and health insurance for everybody by 2031",
+    "Cut multidimensional poverty from 20.15% to 5%",
+    "Change the electoral system and the form of government, with 60% of the budget for provinces and local governments"
+   ],
    "refs": [
-    8,
-    19
+    13,
+    24,
+    28
    ]
   },
   {
@@ -188,8 +203,8 @@
     "A three-day school week with more practical knowledge"
    ],
    "refs": [
-    8,
-    23
+    13,
+    29
    ]
   },
   {
@@ -204,15 +219,15 @@
     "Scrap the provincial governments and strengthen local governments"
    ],
    "refs": [
-    24
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Nepal. The civil conflict ended with a peace agreement, and ten years later the 2015 constitution made the country a federal republic.",
   "refs": [
-   5,
-   6
+   9,
+   11
   ],
   "groups": []
  },
@@ -223,27 +238,27 @@
     "title": "Population",
     "text": "The UN expects Nepal to grow from 29.6 million people in 2026 to a peak of 35.8 million in 2067 and then to fall. The fertility rate is already 1.9, below the 2.1 that keeps a population stable, and falls to 1.7. The median age rises from 26 to 35 by 2050. Until about 2050 the share of working age grows from 66% to 69%, but at home there is little work for it, and 82% of workers have informal jobs, so many young people go abroad. Inside the country, people have long moved from the hills and mountains to the fertile Terai along the Indian border.",
     "refs": [
-     5,
-     11,
-     12
+     9,
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 14% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The ILO counted 28% of workers in occupations that AI can change in 2022, and only 1.6% in jobs where most tasks can be automated. With 82% of workers in informal jobs, the AI question in Nepal is less about offices than about whether the country can create good jobs at all. For developing countries the World Bank sees the gains in help for farmers, health care and schools more than in replacing workers. Missing skills and weak infrastructure slow the change.",
     "refs": [
-     5,
-     13,
-     14,
-     15,
-     16
+     9,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
     "title": "Economy",
     "text": "The World Bank says that Nepal cut its poverty rate from over 55% in 1995 to 0.37% in 2022 (at 2.15 dollars a day), without much domestic growth, investment or job creation. Remittances were an important part of this, but they have not made good jobs at home, so many Nepalis keep leaving. The flood of August 2026 damaged hydropower, solar power, power lines and transport, and the World Bank expects growth of 3.7% in 2026-27 and 5.2% in 2027-28 as reconstruction starts.",
     "refs": [
-     5
+     9
     ]
    },
    {
@@ -251,9 +266,9 @@
     "text": "Nepal ranks fourth in the world for vulnerability to climate change. The Himalayan glaciers shrank by about 14% from 1970 to 2010, and the area of glacial lakes grew by about 25% from 1987 to 2017. Of these lakes, 21 could burst and cause a flood, and one did in August 2024 near Mount Everest. Floods also destroy houses, crops and roads: over 80% of the losses from disasters come from climate hazards. Hydropower is growing, with 21% more electricity generated in 2025-26, but floods damage it. About 80% of all energy still comes from burning biomass.",
     "refs": [
      1,
-     5,
-     17,
-     18
+     9,
+     22,
+     23
     ]
    }
   ]
@@ -275,6 +290,30 @@
    "date": "2026-11-26"
   },
   {
+   "title": "Nepal's ex-prime minister released from custody",
+   "url": "https://aa.com.tr/en/asia-pacific/nepal-s-ex-prime-minister-released-from-custody/3899190",
+   "date": "2026-04-09",
+   "publisher": "Anadolu"
+  },
+  {
+   "title": "A year after Gen Z movement, investigation reports remain unimplemented",
+   "url": "https://english.onlinekhabar.com/a-year-after-gen-z-movement-investigation-reports-remain-unimplemented.html",
+   "date": "2026-09-08",
+   "publisher": "OnlineKhabar"
+  },
+  {
+   "title": "RSP's feud deepens as Lamichhane-Balen tensions spill into party's central committee",
+   "url": "https://myrepublica.nagariknetwork.com/news/rsp-dispute-reaches-central-committee-33-76.html",
+   "date": "2026-07-30",
+   "publisher": "myRepublica"
+  },
+  {
+   "title": "What happens to PM Shah if he loses parliamentary party leadership?",
+   "url": "https://myrepublica.nagariknetwork.com/amp/news/what-happens-to-pm-shah-if-he-loses-parliamentary-party-leadership-91-31.html",
+   "date": "2026-11-03",
+   "publisher": "myRepublica"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
@@ -284,6 +323,12 @@
    "url": "https://www.worldbank.org/en/country/nepal/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Current macroeconomic and financial situation of Nepal, based on four months data of 2026/27",
+   "url": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf",
+   "date": "2026-12-15",
+   "publisher": "Nepal Rastra Bank"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -372,6 +417,12 @@
    "title": "Communist Party of Nepal (Unified Marxist–Leninist)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391484883",
    "date": "2026-12-14"
+  },
+  {
+   "title": "NCP sets ambitious goals in its letter of commitment for House of Representatives polls",
+   "url": "https://thehimalayantimes.com/nepal-votes/ncp-sets-ambitious-goals-in-its-letter-of-commitment-for-house-of-representatives-polls",
+   "date": "2026-02-11",
+   "publisher": "The Himalayan Times"
   },
   {
    "title": "Shram Sanskriti Party",

@@ -19,22 +19,28 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Jamaica Labour Party won a third term on 3 September 2025 with 35 of 63 seats. It lost 14 seats to the People's National Party, which now has 28 and leads the opposition under Mark Golding. The vote was close: the two parties had about 412,700 and 401,400 votes. The Economist rated Jamaica a flawed democracy in 2023. In May 2026 the police killing of a woman who helped organise protests against police killings caused protests in Granville.",
+   "text": "The Jamaica Labour Party won a third term on 3 September 2025 with 35 of 63 seats. It lost 14 seats to the People's National Party, which now has 28 and leads the opposition under Mark Golding. The vote was close: the two parties had about 412,700 and 401,400 votes. The Economist rated Jamaica a flawed democracy in 2023. In May 2026 Parliament set up an authority for the rebuilding after Hurricane Melissa, against the votes of the opposition, which calls its oversight weak. In the same month the police killing of a woman who helped organise protests against police killings caused protests in Granville; security forces shot dead 215 people in 2026 up to mid-September.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Tourism, mining and services drive the economy, and the island is exposed to hurricanes and floods. Growth was only 0.2% in 2025, the year Hurricane Melissa hit, and the World Bank expects a fall of 0.8% in 2026. In December 2026 the Fund for Responding to Loss and Damage gave $20 million for recovery. Inflation was 3.9% in 2025 but has risen to 7.9%, as storm damage and drought cut food supplies. Unemployment rose from 3.3% to 3.7% in the year to mid-2026. All of Jamaica lost power on 5 June 2026.",
+   "text": "Tourism, mining and services drive the economy, and the island is exposed to hurricanes and floods. Growth was only 0.2% in 2025, the year Hurricane Melissa hit. The state planning institute estimates that the economy shrank 3.2% in the first nine months of 2026 and expects growth again from October; the World Bank expects a fall of 0.8% for the year. In December 2026 the Fund for Responding to Loss and Damage gave $20 million for recovery. Storm damage and drought cut food supplies and pushed inflation to 8.6% in September 2026, but it fell to 5.2% in November. Unemployment rose from 3.3% to 3.7% in the year to mid-2026. All of Jamaica lost power on 5 June 2026.",
    "refs": [
     1,
-    5,
-    6,
-    7
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -42,17 +48,18 @@
    "text": "Jamaica cancelled in March 2026 an agreement that let Cuban medical staff work in the country. In 2018 it spoke for the Caribbean Community at the G20 and G7 meetings. The final court of appeal is still the Privy Council in London, and a proposal would replace it with the Caribbean Court of Justice.",
    "refs": [
     1,
-    5
+    8
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The economy shrinks in 2026 and recovers in 2027, as the World Bank forecasts: a fall of 0.8% in 2026, then growth of 3.0% in 2027 and 1.6% in 2028, driven by rebuilding.",
+   "text": "The economy shrinks in 2026 and recovers in 2027. It was 3.2% smaller in the first nine months, but the last quarter should bring strong growth. The World Bank forecasts a fall of 0.8% in 2026, then growth of 3.0% in 2027, driven by rebuilding.",
    "refs": [
-    6,
-    7
+    9,
+    10,
+    12
    ]
   },
   {
@@ -60,7 +67,7 @@
    "text": "Jamaica moves towards becoming a republic. Both main parties support it, and a bill was tabled in December 2024. A referendum comes only after Parliament votes, and none was held before the 2025 election.",
    "refs": [
     4,
-    5
+    8
    ]
   },
   {
@@ -68,7 +75,7 @@
    "text": "The Labour Party governs until the next general election, due on 3 September 2030, with a majority of 35 of 63 seats.",
    "refs": [
     3,
-    12
+    18
    ]
   }
  ],
@@ -78,7 +85,7 @@
    "text": "Latest date for the next general election",
    "refs": [
     3,
-    12
+    18
    ]
   }
  ],
@@ -110,8 +117,8 @@
     "Reach its development goals as an independent, developed country, as Holness says"
    ],
    "refs": [
-    5,
-    20
+    8,
+    26
    ]
   },
   {
@@ -127,19 +134,19 @@
     "Remove tax on overtime pay for people earning up to J$6 million a year"
    ],
    "refs": [
-    5,
-    21,
-    22
+    8,
+    27,
+    28
    ]
   }
  ],
  "armed": {
   "text": "No rebel army fights the state in Jamaica. The armed violence comes from a long political feud between the two big parties, in which gangs such as the Shower Posse take part, and violence is falling: Jamaica recorded fewer than 700 murders in 2025, the first time in more than 30 years. Counts that treat this violence as one long conflict, which began as a feud between the two big parties in 1943, give 297 deaths in 2025 and 259 in 2026. The Shower Posse, a gang founded in 1981 that is an ally of the Labour Party, has its home in Tivoli Gardens, smuggles drugs and weapons, and has branches in North America.",
   "refs": [
-   8,
-   9,
-   10,
-   11
+   14,
+   15,
+   16,
+   17
   ],
   "groups": []
  },
@@ -150,36 +157,36 @@
     "title": "Population",
     "text": "Jamaica has 1.3 children per woman, against 5.5 in 1960. The UN expects the population to start falling now, from 2.83 million to 2.45 million in 2050 and 1.07 million in 2100. The median age rises from 33 to 46 by 2050, and the share of people aged 65 or more doubles from 9% to 19%, while the share of working age falls from 73% to 68%. Emigration was also greater than immigration in the late 2010s. Fewer workers will have to support more old people.",
     "refs": [
-     13,
-     14
+     19,
+     20
     ]
    },
    {
     "title": "AI and work",
     "text": "Jamaicans are early users: about 24% of those aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide (Microsoft's estimate). Tourism and agriculture give over a third of jobs, and office work is the kind of job that AI changes most. The country opened its first AI Lab, and the government has said that it wants to spend more on research now that the state finances are healthier. Past efforts to turn research into products were held back mainly by tight budgets. Free trade zones host garment assembly, light manufacturing and data entry by foreign firms, so factory and data jobs are part of the picture.",
     "refs": [
-     5,
-     7,
-     15,
-     16,
-     17,
-     18
+     8,
+     10,
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Jamaica cut public debt from 140% of GDP in 2012 to 64.9% in 2024. Hurricane Melissa then caused damage of $12.2 billion, 56.7% of GDP, and debt rose to 68.2% in 2025. The World Bank expects debt to fall to 63.6% by 2028. The economy rests on tourism and farming, with low productivity and many informal jobs. The country insures itself with catastrophe bonds: the first paid out $150 million after Melissa, and a new one of $200 million covers hurricanes until 2030. Jamaica is among the Caribbean islands where tourism is expected to fall most because of climate change.",
     "refs": [
-     7,
-     19
+     10,
+     25
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Jamaica lies in the main belt of Atlantic hurricanes. Melissa in October 2025 was a Category 5 storm, the strongest ever to hit the island, one year after Beryl. Activity fell sharply after Melissa, and the World Bank expects the economy to shrink by 0.8% in 2026. The country imports its oil and makes its power mostly in diesel and bunker oil generators, with some liquefied natural gas, hydro and wind. In 2024 the government signed an agreement with Canadian nuclear bodies to look at small modular reactors.",
     "refs": [
-     5,
-     7
+     8,
+     10
     ]
    }
   ]
@@ -206,6 +213,24 @@
    "date": "2026-10-04"
   },
   {
+   "title": "NaRRA bill clears House despite pushback from Opposition",
+   "url": "https://jamaica-gleaner.com/article/news/20260429/narra-bill-clears-house-despite-pushback-opposition",
+   "date": "2026-04-29",
+   "publisher": "The Gleaner"
+  },
+  {
+   "title": "Senate Passes National Reconstruction and Resilience Authority Act",
+   "url": "https://jis.gov.jm/senate-passes-national-reconstruction-and-resilience-authority-act/",
+   "date": "2026-05-08",
+   "publisher": "Jamaica Information Service"
+  },
+  {
+   "title": "INDECOM flags rise in multiple-fatality police shootings",
+   "url": "https://jamaica-gleaner.com/article/news/20260915/indecom-flags-rise-multiple-fatality-police-shootings",
+   "date": "2026-09-15",
+   "publisher": "The Gleaner"
+  },
+  {
    "title": "Jamaica",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392616610",
    "date": "2026-12-21"
@@ -220,6 +245,24 @@
    "url": "https://www.worldbank.org/en/country/jamaica/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Annual inflation falls 3.0 per cent in November, says STATIN",
+   "url": "https://jamaicaobserver.com/2026/12/16/annual-inflation-falls-3-0-per-cent-november-says-statin",
+   "date": "2026-12-16",
+   "publisher": "Jamaica Observer, on the statistics office"
+  },
+  {
+   "title": "Hurricane, drought weigh on growth as GDP falls 2.7 per cent",
+   "url": "https://jamaica-gleaner.com/article/business/20261124/hurricane-drought-weigh-growth-gdp-falls-27-cent",
+   "date": "2026-11-24",
+   "publisher": "The Gleaner"
+  },
+  {
+   "title": "Policy Rate Increase is to Cool Prices and Protect Savings – Dr. Langrin",
+   "url": "https://jis.gov.jm/policy-rate-increase-is-to-cool-prices-and-protect-savings-dr-langrin/",
+   "date": "2026-11-24",
+   "publisher": "Jamaica Information Service"
   },
   {
    "title": "List of ongoing armed conflicts",

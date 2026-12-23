@@ -2,7 +2,7 @@
  "id": "tonga",
  "name": "Tonga",
  "asOf": "2026-12-22",
- "summary": "Tonga has had a noble as prime minister, Fatafehi Fakafānua, since December 2025. Pro-democracy campaigners see this as a setback. The country has no parties, depends on money from relatives abroad, and faced a drought in November 2026.",
+ "summary": "Tonga has had a noble as prime minister, Fatafehi Fakafānua, since December 2025. Pro-democracy campaigners see this as a setback. The country has no parties, depends on money from relatives abroad, and faces a drought and fast-rising prices at the end of 2026.",
  "system": "Constitutional monarchy",
  "leaders": [
   {
@@ -19,27 +19,32 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Fakafānua, a relative of the king, won the vote of parliament on 15 December 2025 against the previous prime minister, ʻAisake Eke. He is only the second noble to lead a government since democratic reform. Many pro-democracy advocates saw his win as a setback. The pro-democracy Democratic Party of the Friendly Islands (PTOA) won no seats for the first time in the November 2025 election, and turnout fell to 49%. In April 2026 the finance minister resigned after a conviction for indirect bribery during the 2025 election. Two by-elections followed on 8 October. In August 2025 parliament passed a bill that placed a new diplomatic service under the monarch's authority; royalists backed it and pro-democracy advocates criticised it.",
+   "text": "Fakafānua, a relative of the king, won the vote of parliament on 15 December 2025 by 16 to 10 against the previous prime minister, ʻAisake Eke. He is only the second noble to lead a government since democratic reform. Many pro-democracy advocates saw his win as a setback. The pro-democracy Democratic Party of the Friendly Islands (PTOA) won no seats for the first time in the November 2025 election, and turnout fell to 49%. In April 2026 the finance minister resigned after a conviction for indirect bribery during the 2025 election. Two by-elections followed on 8 October. In August 2025 parliament passed a bill that placed a new diplomatic service under the monarch's authority; royalists backed it and pro-democracy advocates criticised it.",
    "refs": [
     1,
-    2
+    2,
+    3
    ]
   },
   {
    "title": "Economy",
-   "text": "A large part of the economy is outside the money system. The country depends heavily on money sent home by Tongans abroad, who number more than double the 106,000 at home by the national count (the UN puts the population at 103,000 now). The royal family and nobles own much of the money economy. The World Bank reports growth of 4.4% in 2025 and expects 2% in 2026, with inflation of 5.6% in 2025.",
+   "text": "A large part of the economy is outside the money system. The country depends heavily on money sent home by Tongans abroad, who number more than double the 106,000 at home by the national count (the UN puts the population at 103,000 now). The royal family and nobles own much of the money economy. After growth of 4.4% in 2025, the Asian Development Bank estimates 2.3% for the year to June 2026. Prices were 15.5% higher in November 2026 than a year before, says the statistics office: electricity, transport and food rose most. In 2025 inflation was 5.6%.",
    "refs": [
-    3,
     4,
-    5
+    5,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Society",
-   "text": "Cost of living and the influence of the monarchy on government were the main issues in the 2025 election. On 19 November 2026 the government declared a 21-day state of emergency because of a drought caused by El Niño.",
+   "text": "Cost of living and the influence of the monarchy on government were the main issues in the 2025 election. On 19 November 2026 the government declared a state of emergency because of a drought caused by El Niño, and on 17 December it extended it by four weeks. The use of water is limited in the whole country, and an Australian ship brought 400,000 litres.",
    "refs": [
     1,
-    2
+    2,
+    9,
+    10
    ]
   }
  ],
@@ -48,16 +53,16 @@
    "likelihood": "likely",
    "text": "The next general election is due in November 2029. Until then Fakafānua can govern as long as he keeps the support of a majority of members.",
    "refs": [
-    8,
-    9,
-    10
+    13,
+    14,
+    15
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth slows, with World Bank forecasts of 2% in 2026, 1.8% in 2027 and 1.5% in 2028.",
    "refs": [
-    5
+    6
    ]
   },
   {
@@ -65,7 +70,7 @@
    "text": "The balance between the monarchy and elected members remains disputed. Pro-democracy advocates want more accountability and more say for commoners, and whether that changes depends on the next elections and on parliament.",
    "refs": [
     2,
-    3
+    4
    ]
   }
  ],
@@ -74,8 +79,8 @@
    "date": "2029-11",
    "text": "General election, latest date",
    "refs": [
-    8,
-    9
+    13,
+    14
    ]
   }
  ],
@@ -92,16 +97,16 @@
   "text": "Tonga has no party system. All members are independents: 17 people's representatives, 9 nobles' representatives and 3 ex officio members. Members who are not ministers form an informal opposition. The Democratic Party of the Friendly Islands holds no seats.",
   "refs": [
    2,
-   9,
-   10
+   14,
+   15
   ]
  },
  "parties": [],
  "armed": {
   "text": "No armed conflict is going on in Tonga. A separatist movement in Vavaʻu proposes a state of its own.",
   "refs": [
-   6,
-   7
+   11,
+   12
   ],
   "groups": []
  },
@@ -112,19 +117,19 @@
     "title": "Population",
     "text": "A woman in Tonga has 3.0 children on average, and the UN expects 2.5 in 2050 and 1.9 in 2100. Even so, the UN expects the population to shrink slightly from 103,000 now to about 102,000 in the mid-2030s, and then to reach only 105,000 in 2050 and 118,000 in 2100. Emigration probably explains much of this: more than 150,000 people of Tongan descent live abroad, mostly in New Zealand, the United States and Australia, more than the number at home. At home the median age is 21 now and will be 27 in 2050, and the share of people over 65 grows from 7% to 11%. Most people live on the main island, Tongatapu, so schools and jobs on the outer islands serve few people.",
     "refs": [
-     3,
-     11,
-     12
+     4,
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "About 17% of Tongan workers have an occupation that generative AI can change, and 1.9% one in which most tasks can be automated (ILO, 2025). That points to changed tasks more often than lost jobs. Much of the economy lies outside the money system, and power comes mostly from imported diesel. The World Bank warns that without reliable electricity, internet and skills AI can widen the gap with richer countries. For small economies it sees the gain in help with medical diagnosis, farming advice and teaching.",
     "refs": [
-     12,
-     13,
-     14,
-     15
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
@@ -133,7 +138,7 @@
     "refs": [
      1,
      2,
-     3
+     4
     ]
    }
   ]
@@ -150,6 +155,12 @@
    "date": "2026-12-06"
   },
   {
+   "title": "Periscope Vol. 20 2026: The Limits of Democracy in Tonga Exposed in the Aftermath of the 2025 Election",
+   "url": "https://www.kas.de/en/web/australien/periscope-occasional-analysis-brief-series/detail/-/content/periscope-occasional-analysis-brief-vol-20-2026-the-limits-of-democracy-in-tonga-exposed-in-the-afte",
+   "date": "2026-07-20",
+   "publisher": "Konrad Adenauer Foundation, Australia and the Pacific"
+  },
+  {
    "title": "Tonga",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392424158",
    "date": "2026-12-19"
@@ -163,6 +174,30 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Statistical Bulletin: Consumer Price Index, November 2026",
+   "url": "https://tongastats.gov.to/download/498/2026/13931/cpi-november-report-2026",
+   "date": "2026-12",
+   "publisher": "Tonga Statistics Department"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
+  },
+  {
+   "title": "Australia sends emergency water to drought-hit Tonga",
+   "url": "https://au.news.yahoo.com/australia-sends-emergency-water-drought-005239073.html",
+   "date": "2026-12-21",
+   "publisher": "Yahoo News Australia (AAP)"
+  },
+  {
+   "title": "Tonga govt imposes nationwide water-use restrictions, kava drinking gatherings as drought worsens",
+   "url": "https://pina.com.fj/2026/12/01/tonga-govt-imposes-nationwide-water-use-restrictions-kava-drinking-gatherings-as-drought-worsens/",
+   "date": "2026-12-01",
+   "publisher": "Pacific Islands News Association"
   },
   {
    "title": "List of ongoing armed conflicts",

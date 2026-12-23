@@ -19,33 +19,37 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Nuevas Ideas won 54 of 60 seats in 2024, and its allies hold three more, so the opposition has three seats. Bukele won re-election in 2024 with 84.65% of the vote, a run that critics called unconstitutional. In July 2025 the Assembly voted to end presidential term limits, extend terms to six years and move the presidential election from 2029 to 2027. Journalists and the V-Dem index describe democratic backsliding under Bukele. In 2026 the Assembly also approved life imprisonment for murder, rape and terrorism, and gave expatriates six seats.",
+   "text": "Nuevas Ideas won 54 of 60 seats in 2024, and its allies hold three more, so the opposition has three seats. Bukele won re-election in 2024 with 84.65% of the vote, a run that critics called unconstitutional. In July 2025 the Assembly voted to end presidential term limits, extend terms to six years and move the presidential election from 2029 to 2027. Journalists and the V-Dem index describe democratic backsliding under Bukele. In 2026 the Assembly also approved life imprisonment for murder, rape and terrorism, and gave expatriates six seats. The electoral tribunal registered Bukele as a candidate in November 2026; four other parties also presented one.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy uses the US dollar and relies on services, exports and money sent home by Salvadorans abroad. Growth has stayed in the low single digits for almost two decades. It reached 3.9% in 2025, and prices rose only 0.3%. Poverty counts differ: one count shows a fall from 37.8% in 2015 to 22.5% in 2026, while official figures cited by the World Bank show a rise from 26.8% in 2019 to 30.3% in 2023. In July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in supply chains.",
+   "text": "The economy uses the US dollar and relies on services, exports and money sent home by Salvadorans abroad. Growth stayed in the low single digits for almost two decades. It reached 3.9% in 2025, and the central bank expects 4.5% to 5% in 2026, the fastest rate in three decades. Prices rose only 0.3% in 2025. Poverty counts differ: one count shows a fall from 37.8% in 2015 to 22.5% in 2026, while official figures cited by the World Bank show a rise from 26.8% in 2019 to 30.3% in 2023. In July 2026 the United States put a 10% tariff on the country, citing alleged forced labour in supply chains.",
    "refs": [
     2,
-    7,
-    8,
-    9
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
    "title": "Security",
-   "text": "Since 2022 Bukele has run a nationwide crackdown on gangs, with more than 93,000 arrests by 2026, and has opened a prison with room for 40,000 inmates. The crackdown has been accused of human rights violations. Bukele keeps approval ratings in the 80s and 90s. In February 2026 the navy seized 6.6 tonnes of cocaine, the largest seizure in the country's history.",
+   "text": "Since 2022 Bukele has run a nationwide crackdown on gangs under a state of exception, which the Assembly extended for the 57th time in November 2026. The government counts 93,694 arrests, and it has opened a prison with room for 40,000 inmates. The crackdown has been accused of human rights violations. Bukele keeps approval ratings in the 80s and 90s. In February 2026 the navy seized 6.6 tonnes of cocaine, the largest seizure in the country's history.",
    "refs": [
     2,
     6,
-    10
+    13,
+    14
    ]
   },
   {
@@ -64,7 +68,7 @@
    "refs": [
     5,
     6,
-    15
+    21
    ]
   },
   {
@@ -76,9 +80,10 @@
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 3%, as the World Bank forecasts 3.2% in 2026, 3% in 2027 and 3.1% in 2028.",
+   "text": "Growth is the fastest in three decades in 2026: the central bank expects 4.5% to 5%, thanks to construction, tourism and money sent home. Then it slows. The World Bank forecast about 3% a year for 2027 and 2028.",
    "refs": [
-    8
+    10,
+    12
    ]
   },
   {
@@ -109,11 +114,12 @@
   "seats": 60
  },
  "partiesNote": {
-  "text": "Nuevas Ideas has near-total control of the Assembly. For the 2027 vote, 11 parties may take part and several have named a presidential candidate. Vamos says it will not take part, because it views the election as unconstitutional.",
+  "text": "Nuevas Ideas has near-total control of the Assembly. For the 2027 vote, 11 parties may take part and five have presented a candidate for president. Vamos says it will not take part, because it views the election as unconstitutional.",
   "refs": [
    6,
-   15,
-   21
+   8,
+   21,
+   27
   ]
  },
  "parties": [
@@ -130,7 +136,7 @@
    ],
    "refs": [
     6,
-    21
+    27
    ]
   },
   {
@@ -139,11 +145,18 @@
    "role": "support",
    "position": "Nationalist, conservative",
    "seats": 2,
-   "aims": [],
+   "aims": [
+    "A law that protects freedom of opinion and of the press",
+    "Evaluate the state of exception, and consider to limit it to certain areas",
+    "Oppose the pension reform that the International Monetary Fund suggested",
+    "Oppose re-election of the president without limit"
+   ],
    "refs": [
     6,
-    15,
-    22
+    21,
+    28,
+    29,
+    30
    ]
   },
   {
@@ -154,8 +167,8 @@
    "seats": 1,
    "aims": [],
    "refs": [
-    15,
-    23
+    21,
+    31
    ]
   },
   {
@@ -169,8 +182,8 @@
    ],
    "refs": [
     6,
-    15,
-    24
+    21,
+    32
    ]
   },
   {
@@ -184,8 +197,8 @@
    ],
    "refs": [
     6,
-    15,
-    25
+    21,
+    33
    ]
   },
   {
@@ -202,16 +215,16 @@
     1,
     4,
     6,
-    26
+    34
    ]
   }
  ],
  "armed": {
   "text": "The state has been fighting the street gangs since 27 March 2022, when gang killings left 87 dead in three days and the government declared a state of exception that suspended some constitutional rights. It has been extended 57 times. By 2026 more than 93,000 people accused of gang links were arrested, and El Salvador had the highest rate of imprisonment in the world by 2023. The government counted 496 homicides in 2022, down from 1,147 in 2021. The crackdown is popular at home, while international human rights groups have raised concerns that arrests were arbitrary.",
   "refs": [
-   10,
-   11,
-   12
+   13,
+   15,
+   16
   ],
   "groups": [
    {
@@ -222,12 +235,14 @@
     "area": "El Salvador; also Guatemala, Honduras, Mexico, the United States, Canada and Spain",
     "strength": null,
     "aims": [],
-    "now": "The state crackdown since March 2022, with mass arrests of suspected gang members, is aimed at gangs like it. It has a long rivalry with the 18th Street gang. With 18th Street it ran a large extortion racket against the transport sector, small businesses and households.",
+    "now": "The state crackdown since March 2022 has put nearly two-thirds of its members and helpers in prison. A mass trial of 485 people ended its hearings in July 2026. With its long-time rival, the 18th Street gang, it ran a large extortion racket against firms and households.",
     "refs": [
-     7,
-     10,
-     12,
-     13
+     9,
+     13,
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -240,11 +255,11 @@
     "aims": [],
     "now": "A longtime rival of MS-13, and one of the best-known gangs in El Salvador. The state crackdown since March 2022 is aimed at gangs like it. With MS-13 it ran a large extortion racket against the transport sector, small businesses and households.",
     "refs": [
-     7,
-     10,
-     12,
+     9,
      13,
-     14
+     16,
+     17,
+     20
     ]
    }
   ]
@@ -256,26 +271,26 @@
     "title": "Population",
     "text": "A woman has 1.7 children on average, below the 2.1 that keep a population stable. The UN expects the number of people to rise from 6.4 million now to a peak of 6.67 million in 2047, and then to fall to 5.1 million in 2100. The median age rises from 28 to 39 in 2050, and the share of people over 65 from 8% to 15%. The country has a long history of emigration: more than a million Salvadorans went to the United States, and the 2010 US census counted about 1.65 million. Whether it slows now that crime has fallen depends on jobs at home.",
     "refs": [
-     9,
-     16,
-     17
+     11,
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "About 26% of workers have an occupation that generative AI can change, and 1.5% one in which most tasks can be automated (ILO, 2025). Use is at about the world level: 18% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world, up from 15% a year earlier. A law of 2025 promotes the development of AI and creates a National Artificial Intelligence Agency, with supervision and a register of developers.",
     "refs": [
-     9,
-     18,
-     19,
-     20
+     11,
+     24,
+     25,
+     26
     ]
    },
    {
     "title": "Economy",
     "text": "The economy has used the US dollar for years, and it grew by only 2.1% a year on average from 2000 to 2024, which the World Bank links to high crime and structural limits. The security effort since 2022 removed a key constraint on jobs, in its view. Public debt peaked at 88.9% of GDP in 2024, and an IMF programme of February 2025 aims at fiscal consolidation. Poverty rose from 26.8% in 2019 to 30.3% in 2023 by the official count. The World Bank expects growth of about 3% by 2027.",
     "refs": [
-     9
+     11
     ]
    },
    {
@@ -283,7 +298,7 @@
     "text": "Most of the rain falls between May and October, and severe floods in the first half of 2024 slowed construction and public investment. Hurricanes seldom reach the country, with Mitch in 1998 and Emily in 1973 as exceptions. El Salvador's electricity is largely renewable: one estimate puts the renewable share at 84%, with geothermal (from the volcanoes) at 27% and hydro at 30%, making it the largest geothermal producer in Central America. Water resources are seriously polluted, and much wastewater is released untreated.",
     "refs": [
      1,
-     9
+     11
     ]
    }
   ]
@@ -320,6 +335,18 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Tribunal electoral salvadoreño oficializa candidatura de Bukele para buscar tercer mandato",
+   "url": "https://lapatilla.com/2026/11/24/tribunal-electoral-salvadoreno-oficializa-candidatura-de-bukele-para-buscar-tercer-mandato/",
+   "date": "2026-11-24",
+   "publisher": "EFE, La Patilla"
+  },
+  {
+   "title": "¿Quiénes son los cinco candidatos a presidente de El Salvador que participarán en las elecciones 2027?",
+   "url": "https://diario.elmundo.sv/politica/quienes-son-los-cinco-candidatos-a-presidente-de-el-salvador-que-participaran-en-las-elecciones-2027",
+   "date": "2026-11-20",
+   "publisher": "Diario El Mundo"
+  },
+  {
    "title": "Economy of El Salvador",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390626666",
    "date": "2026-12-10"
@@ -336,9 +363,21 @@
    "publisher": "World Bank"
   },
   {
+   "title": "BCR dice que la economía salvadoreña crecería en 2026 a su mayor tasa en tres décadas",
+   "url": "https://diario.elmundo.sv/economia/bcr-dice-que-la-economia-salvadorena-creceria-en-2026-a-su-mayor-tasa-en-tres-decadas",
+   "date": "2026-11-20",
+   "publisher": "Diario El Mundo"
+  },
+  {
    "title": "Salvadoran gang crackdown",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391733622",
    "date": "2026-12-15"
+  },
+  {
+   "title": "Asamblea prorroga por 57 vez el régimen de excepción que suma 93,694 capturados",
+   "url": "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados",
+   "date": "2026-11-24",
+   "publisher": "Diario El Mundo"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -354,6 +393,18 @@
    "title": "MS-13",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388152794",
    "date": "2026-11-26"
+  },
+  {
+   "title": "MS13",
+   "url": "https://insightcrime.org/el-salvador-organized-crime-news/mara-salvatrucha-ms-13-profile/",
+   "date": "2026-06-24",
+   "publisher": "InSight Crime"
+  },
+  {
+   "title": "A mass trial of alleged MS-13 gang members wraps up in El Salvador",
+   "url": "https://wtop.com/world/2026/07/a-mass-trial-of-ms-13-gang-members-in-el-salvador-wraps-up-in-el-salvador/",
+   "date": "2026-07-15",
+   "publisher": "Associated Press (WTOP News)"
   },
   {
    "title": "18th Street gang",
@@ -400,6 +451,18 @@
    "title": "National Coalition Party (El Salvador)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388982048",
    "date": "2026-12-01"
+  },
+  {
+   "title": "PCN pide inscripción de Alirio García y Mauricio Vilanova como fórmula presidencial para elecciones 2027",
+   "url": "https://diario.elmundo.sv/politica/pcn-pide-inscripcion-de-alirio-garcia-y-mauricio-vilanova-como-formula-presidencial-para-elecciones-2027",
+   "date": "2026-11-19",
+   "publisher": "Diario El Mundo"
+  },
+  {
+   "title": "Candidato presidencial del PCN: \"No todos los salvadoreños tenemos que vivir bajo el régimen\"",
+   "url": "https://diario.elmundo.sv/politica/candidato-presidencial-del-pcn-no-todos-los-salvadorenos-tenemos-que-vivir-bajo-el-regimen",
+   "date": "2026-11-23",
+   "publisher": "Diario El Mundo"
   },
   {
    "title": "Christian Democratic Party (El Salvador)",

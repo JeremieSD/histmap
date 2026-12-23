@@ -19,21 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Serdar Berdimuhamedow became president in 2022, after his father Gurbanguly, who had ruled since 2007, stepped down. He won 73% of the vote in an election that many international observers called neither free nor fair. Since January 2023 the father, now called the \"national leader\", has chaired the People's Council, which can amend the constitution and holds the highest political authority. No real opposition party is allowed, and every registered party supports the president. Opposition groups, such as the Republican Party, operate in exile, because all opposition inside the country is banned.",
+   "text": "Serdar Berdimuhamedow became president in 2022, after his father Gurbanguly, who had ruled since 2007, stepped down. He won 73% of the vote in an election that many international observers called neither free nor fair. Since January 2023 the father, now called the \"national leader\", has chaired the People's Council, which can amend the constitution and holds the highest political authority. In 2026 Serdar replaced many officials from his father's time, and analysts see a hidden rivalry between the two. There are no independent media. No real opposition party is allowed, and every registered party supports the president. Opposition groups, such as the Republican Party, operate in exile, because all opposition inside the country is banned.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The state dominates the economy, which relies on natural gas, oil and cotton. China has replaced Russia as the main buyer of gas, and the government has tried to find other export routes and to build up its own petrochemical industry. Growth has stayed around 6% a year, but changes in the prices of oil and gas and in export markets strongly affect results. In January 2026 the country legalised cryptocurrency mining and exchanges.",
+   "text": "The state dominates the economy, which relies on natural gas, oil and cotton. China has replaced Russia as the main buyer of gas, and the government has tried to find other export routes and to build up its own petrochemical industry. The government reports growth of 6.3% for 2025 and for the first nine months of 2026, but changes in the prices of oil and gas and in export markets strongly affect results. In January 2026 the country legalised cryptocurrency mining and exchanges.",
    "refs": [
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -43,23 +47,24 @@
    "text": "The next votes bring no change of power. A parliamentary election is due around April 2028 and a presidential election by March 2029, and all registered parties back the president.",
    "refs": [
     2,
-    9,
-    10
+    13,
+    14
    ]
   },
   {
    "likelihood": "likely",
    "text": "The economy stays tied to gas exports, mostly to China, so energy prices and Chinese demand decide its path.",
    "refs": [
-    6
+    8
    ]
   },
   {
    "likelihood": "open",
-   "text": "How power is shared between the president and his father is unsettled for the long term. The father chairs the council that holds supreme authority, and nothing shows how the two roles will develop.",
+   "text": "How power is shared between the president and his father is unsettled for the long term. The father chairs the council that holds supreme authority. But in 2026 the president replaced many of his father's officials, and researchers see a hidden rivalry.",
    "refs": [
     1,
-    2
+    2,
+    5
    ]
   }
  ],
@@ -68,15 +73,15 @@
    "date": "2028-04",
    "text": "Latest date for the next parliamentary election",
    "refs": [
-    9,
-    10
+    13,
+    14
    ]
   },
   {
    "date": "2029-03",
    "text": "Latest date for the next presidential election",
    "refs": [
-    9
+    13
    ]
   }
  ],
@@ -94,10 +99,10 @@
   "refs": [
    1,
    2,
-   10,
-   18,
-   19,
-   20
+   14,
+   22,
+   23,
+   24
   ]
  },
  "parties": [
@@ -111,7 +116,7 @@
     "Central planning of the economy, the basis of government services"
    ],
    "refs": [
-    21
+    25
    ]
   },
   {
@@ -124,9 +129,9 @@
     "Develop the agro-industrial sector, strengthen food security and carry out agricultural reforms"
    ],
    "refs": [
-    10,
-    19,
-    22
+    14,
+    23,
+    26
    ]
   },
   {
@@ -140,16 +145,16 @@
     "Secure the inviolability of property and protect the rights of industrialists and entrepreneurs"
    ],
    "refs": [
-    10,
-    20,
-    23
+    14,
+    24,
+    27
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Turkmenistan.",
   "refs": [
-   8
+   12
   ],
   "groups": []
  },
@@ -160,33 +165,33 @@
     "title": "Population",
     "text": "The UN expects the population to grow from 7.7 million in 2026 to 9.6 million in 2050 and to peak at 10.3 million in 2079. The fertility rate falls from 2.6 children per woman to 2.1 in 2050, and the median age rises from 27 to 33. The working-age share stays near two thirds, so the workforce keeps growing for decades, while the share of people aged 65 or more more than doubles, from 5% to 11% by 2050. These are estimates with a weak base: the statistics office has published no birth and death figures since 1994.",
     "refs": [
-     11,
-     12
+     15,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, a third of the world's 18.8% in mid-2026. The state dominates the economy (state companies had 59% of business turnover in 2023), so it sets the pace of any change. In a country where 42.5% of workers farm and the main income is gas, the direct effect of AI on jobs is likely to be small for now. The World Bank notes that missing electricity, internet and skills slow AI in poorer countries.",
     "refs": [
-     13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "Economy",
     "text": "Turkmenistan has some of the largest proven natural gas reserves in the world, the fourth or fifth largest by different counts. The World Bank says that gas and oil exports give much of the population a basic standard of living, while diversification, public resource management and transparency of the state remain weak. From 1993 to 2018 the state gave people free gas and electricity. The World Bank wants a stronger private sector and better transport links for a landlocked country, and is helping the country prepare for WTO membership.",
     "refs": [
-     15,
-     16
+     19,
+     20
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Turkmenistan is a desert country, and water decides its future. The Karakum Desert grows by hundreds of thousands of acres every year, because of inefficient irrigation and grazing. The Aral Sea is drying, and in Daşoguz province drinking water quality has fallen. Afghanistan is building a canal to take water from the Amu Darya, the river that Turkmen farms rely on. The World Bank points to sharp rises in temperature and more salt in the soil, and has started a feasibility study to modernise the Karakum Main Canal. Over 4 million tonnes of methane leaked or was vented in 2022, and the World Bank will help the country to reduce it.",
     "refs": [
-     15,
-     17
+     19,
+     21
     ]
    }
   ]
@@ -213,6 +218,18 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Turkmenistan's ruling duo is having a family feud. Will their regime survive it?",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/turkmenistan-father-son-power",
+   "date": "2026-10-07",
+   "publisher": "Carnegie Endowment for International Peace"
+  },
+  {
+   "title": "World Report 2026: Rights trends in Turkmenistan",
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan",
+   "date": "2026-01-09",
+   "publisher": "Human Rights Watch"
+  },
+  {
    "title": "2026 in Turkmenistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1367000697",
    "date": "2026-07-31"
@@ -226,6 +243,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Turkmenistan's GDP grows 6.3% in 9M - dep PM",
+   "url": "https://interfax.com/newsroom/top-stories/119405/",
+   "date": "2026-10-05",
+   "publisher": "Interfax"
+  },
+  {
+   "title": "Asian Development Outlook April 2026: Turkmenistan",
+   "url": "https://www.adb.org/sites/default/files/publication/1135881/tkm-ado-april-2026.pdf",
+   "date": "2026-04-09",
+   "publisher": "Asian Development Bank"
   },
   {
    "title": "List of ongoing armed conflicts",

@@ -19,20 +19,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Marape has led the government since 2019. His coalition has 102 of the 118 seats, and only the People's National Congress, with 13 seats, sits in opposition. Parties in the country have few ideological differences, and governments are unstable because members change parties. On 2 December 2026 parliament voted 81 to 25 not to ratify the result of the 2019 Bougainville referendum, in which the island voted for independence. In April soldiers blocked roads in Port Moresby to protest army recruitment practices linked to the former defence minister Billy Joseph, who is under investigation.",
+   "text": "Marape has led the government since 2019. His coalition has 102 of the 118 seats, and the People's National Congress, with 13 seats, is the main opposition party. James Nomane has led the opposition since the Supreme Court confirmed him in December 2025. Parties in the country have few ideological differences, and governments are unstable because members change parties. On 2 December 2026 parliament voted 81 to 25 not to ratify the result of the 2019 Bougainville referendum, in which the island voted for independence. Marape proposes 15 years of wider self-government first; then parliament could look at the question again. In April soldiers blocked roads in Port Moresby to protest army recruitment practices linked to the former defence minister Billy Joseph, who is under investigation.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Mining, oil and gas earn most export income, while farming and forestry employ most people. The World Bank reports growth of 6.2% in 2025 and expects 3.8% in 2026. Inflation was 4.4% in 2025. In August the cabinet approved money for provinces for a drought forecast by the weather service.",
+   "text": "Mining, oil and gas earn most export income, while farming and forestry employ most people. Growth was 6.2% in 2025. For 2026 the Treasury expects only 2.8%, because an El Niño drought and the war in the Middle East weigh on farms and mines; the World Bank expects 3.8%. Prices were 7% higher in September 2026 than a year before, and in December the central bank raised its interest rate to 5.5%. The budget for 2027, an election year, plans the first surplus since 2010. In August the cabinet approved money for provinces for the drought.",
    "refs": [
     2,
-    4,
-    5
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
@@ -53,18 +57,19 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A general election is due in or before 2027, as the five-year term of parliament ends. No party won a majority in 2022, which is common, so another coalition is the usual result.",
+   "text": "A general election is due by the middle of 2027, as the five-year term of parliament ends. No party won a majority in 2022, which is common, so another coalition is the usual result.",
    "refs": [
     1,
-    11,
-    12
+    15,
+    16
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays steady, with World Bank forecasts of 3.8% in 2026 and 2027 and 3.1% in 2028.",
+   "text": "Growth slows in 2026: the treasury expects 2.8%, because of El Niño and the conflict in the Middle East, and then 5.8% in 2027, when work on a gas project starts. The World Bank forecasts 3.8% in both years.",
    "refs": [
-    5
+    7,
+    8
    ]
   },
   {
@@ -78,9 +83,9 @@
  "calendar": [
   {
    "date": "2027-07",
-   "text": "General election due in or before 2027",
+   "text": "Latest date for the general election",
    "refs": [
-    11
+    15
    ]
   }
  ],
@@ -114,10 +119,10 @@
    ],
    "refs": [
     3,
-    20,
-    21,
-    22,
-    23
+    24,
+    25,
+    26,
+    27
    ]
   },
   {
@@ -129,7 +134,7 @@
    "aims": [],
    "refs": [
     3,
-    24
+    28
    ]
   },
   {
@@ -141,7 +146,7 @@
    "aims": [],
    "refs": [
     3,
-    25
+    29
    ]
   },
   {
@@ -150,10 +155,16 @@
    "role": "government",
    "position": null,
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Give free or subsidised health care and education, with Australian standards in the schools",
+    "Pass laws against the sale of customary land and against foreign ownership of land",
+    "Set up village courts in all 3,000 wards, and train the police for longer",
+    "Repair run-down plantations and process farm products in the country"
+   ],
    "refs": [
     3,
-    26
+    30,
+    31
    ]
   },
   {
@@ -162,10 +173,16 @@
    "role": "government",
    "position": null,
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Never borrow again for mining and petroleum projects, and get the shares of the state and the landowners free",
+    "End imports of food such as rice, dairy products and beef",
+    "Process the products of the country at home, for example cocoa in its own chocolate factories"
+   ],
    "refs": [
     3,
-    27
+    32,
+    33,
+    34
    ]
   },
   {
@@ -174,10 +191,15 @@
    "role": "government",
    "position": "Social democratic",
    "seats": 4,
-   "aims": [],
+   "aims": [
+    "Consider new rules for no-confidence votes, so that a prime minister can serve a full five-year term",
+    "Widen economic cooperation with Asian countries",
+    "Make the administration of the capital district professional, with staff hired on merit"
+   ],
    "refs": [
     3,
-    28
+    35,
+    36
    ]
   },
   {
@@ -186,10 +208,15 @@
    "role": "government",
    "position": null,
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Privatise all state-owned enterprises (2022 campaign)",
+    "Stop state participation in resource projects, and let landowners and local businesses take part instead (2022 campaign)",
+    "Create large plantation estates for cash crops, with small farmers as suppliers (2022 campaign)"
+   ],
    "refs": [
     3,
-    29
+    37,
+    38
    ]
   },
   {
@@ -203,7 +230,7 @@
    ],
    "refs": [
     3,
-    30
+    39
    ]
   },
   {
@@ -215,7 +242,7 @@
    "aims": [],
    "refs": [
     3,
-    31
+    40
    ]
   },
   {
@@ -224,21 +251,27 @@
    "role": "opposition",
    "position": "Populist",
    "seats": 13,
-   "aims": [],
+   "aims": [
+    "Reduce personal income tax and company tax (2022 programme)",
+    "Invest 1 billion kina a year in hospitals, health centres and schools (2022 programme)",
+    "Set up a state bank for small businesses, farmers and homeowners (2022 programme)",
+    "Cut public debt to 35% of economic output (2022 programme)"
+   ],
    "refs": [
     3,
-    32
+    41,
+    42
    ]
   }
  ],
  "armed": {
   "text": "Ethnic violence, often inter-tribal warfare, has killed between 15,400 and 20,000 people since 1988. The conflict between the Yalingin and Yambalekin tribes, which began in 2021, has left 284 dead and 119,000 displaced. Counts of recent deaths differ widely: one conflict count gives 142 deaths from ethnic violence in 2025 and 235 in 2026, while the Uppsala Conflict Data Program counted 31 in 2025 and none in the first three quarters of 2026. Movements propose separate states for Bougainville, New Ireland and Morobe, and autonomy for Milne Bay, East New Britain, Hela and East Sepik. Crime rates are among the highest in the world.",
   "refs": [
-   6,
-   7,
-   8,
-   9,
-   10
+   10,
+   11,
+   12,
+   13,
+   14
   ],
   "groups": []
  },
@@ -250,34 +283,35 @@
     "text": "A woman in Papua New Guinea has 3.0 children on average, and the UN expects 2.4 in 2050 and 1.9 in 2100. The UN expects the population to grow from 11 million now to 15 million in 2050 and 19 million in 2100, and the median age to rise only from 23 to 29. The count itself is unsure: the national census was put off in 2020 and 2021, so estimates differ widely (8.95 million for 2020 by the UN, 11.8 million for 2021 by the government). The country has several thousand separate communities, most with only a few hundred people, and a growing young population will press on land and on services.",
     "refs": [
      1,
-     13,
-     14,
-     15
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "AI and work",
     "text": "Few people use AI here: 8% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% worldwide. The ILO counts 22% of workers in jobs that generative AI can change (2022), but only 2.1% in jobs where most tasks can be automated. Most workers farm, fish or work the forests informally, and minerals and energy bring the export income, so direct effects on jobs may be small. What matters more is access: the World Bank says that better electricity, telecommunications and transport are needed here, and without them AI can widen the gaps between countries.",
     "refs": [
-     15,
-     16,
-     17,
-     18
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
-    "text": "Growth has been modest for 40 years and has not raised incomes per person much, according to the World Bank. It names the reasons: unstable macroeconomics, low productivity, dependence on natural resources and human capital that is not used well. Growth was 6.2% in 2025, with 3.8% expected in 2026. With a population that is still growing fast, income per person will rise only if growth outpaces it.",
+    "text": "Growth has been modest for 40 years and has not raised incomes per person much, according to the World Bank. It names the reasons: unstable macroeconomics, low productivity, dependence on natural resources and human capital that is not used well. Growth was 6.2% in 2025, with 2.8% to 3.8% expected in 2026. With a population that is still growing fast, income per person will rise only if growth outpaces it.",
     "refs": [
-     5,
-     15
+     7,
+     8,
+     19
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Papua New Guinea is highly exposed to floods, heat waves and landslides, and the climate is expected to cut crop yields: sweet potato yields could fall by 10% by 2050. Most people depend on subsistence farming, and food is grown for immediate use, so droughts and frost hit food security directly. Malaria may spread in the densely populated Highlands. Rough estimates say 40,000 people could be displaced by rising seas, and the Carteret Islands in Bougainville are among the best-known places at risk. The country has committed under the Paris Agreement to be carbon neutral by 2050, although its capacity to respond is limited.",
     "refs": [
-     19
+     23
     ]
    },
    {
@@ -285,9 +319,9 @@
     "text": "Papua New Guinea has over 850 languages, several thousand separate communities, and identities based on kinship and place. The tribal fighting of the Yalingin and Yambalekin is one example. Parliament voted on 2 December 2026 not to ratify the 2019 Bougainville referendum, in which the island voted for independence, so the future of Bougainville's status is open.",
     "refs": [
      1,
-     7,
-     14,
-     15
+     11,
+     18,
+     19
     ]
    }
   ]
@@ -309,6 +343,18 @@
    "date": "2026-12-09"
   },
   {
+   "title": "Bougainville independence: PNG parliament says no, Marape says not yet",
+   "url": "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet",
+   "date": "2026-12-11",
+   "publisher": "The Lowy Institute"
+  },
+  {
+   "title": "Supreme Court confirms James Nomane as new leader of the Opposition",
+   "url": "https://www.nbc.com.pg/post/29969/supreme-court-confirms-james-nomane-as-new-leader-of-the-opposition",
+   "date": "2025-12-01",
+   "publisher": "NBC PNG"
+  },
+  {
    "title": "Economy of Papua New Guinea",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1384437538",
    "date": "2026-11-08"
@@ -317,6 +363,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "PNG Budget 2027 Commentary",
+   "url": "https://www.pwc.com/pg/en/budget-commentary/assets/PNG%20Budget%202027%20Commentary%20.pdf",
+   "date": "2026-12",
+   "publisher": "PwC Papua New Guinea"
+  },
+  {
+   "title": "Westpac Wailis - PNG Quarterly Economic Update",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/png-westpac-wailis-december-2026/",
+   "date": "2026-12",
+   "publisher": "Westpac"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -429,9 +487,27 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Policy",
+   "url": "https://www.peoplespartypng.com/policy",
+   "date": null,
+   "publisher": "People's Party (Papua New Guinea)"
+  },
+  {
    "title": "People's First Party (Papua New Guinea)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979990",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Maru: No need for country to borrow",
+   "url": "https://www.thenational.com.pg/maru-no-need-for-country-to-borrow/",
+   "date": null,
+   "publisher": "The National"
+  },
+  {
+   "title": "Maru's party declares war on food imports",
+   "url": "https://www.thenational.com.pg/?p=394005",
+   "date": null,
+   "publisher": "The National"
   },
   {
    "title": "Social Democratic Party (Papua New Guinea)",
@@ -439,9 +515,21 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Social Democratic Party Reaffirms Reform Agenda-enhanced Economic Growth-backs Stability",
+   "url": "https://www.ncdc.gov.pg/media/city_sivarai/social-democratic-party-reaffirms-reform-agenda-enhanced-economic-economic-growth-backs-stability.html",
+   "date": null,
+   "publisher": "National Capital District Commission"
+  },
+  {
    "title": "Papua New Guinea Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389000889",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Namah eyes privatisation of govt firms",
+   "url": "https://www.thenational.com.pg/?p=396538",
+   "date": "2022-06",
+   "publisher": "The National"
   },
   {
    "title": "United Labour Party (Papua New Guinea)",
@@ -457,6 +545,12 @@
    "title": "People's National Congress (Papua New Guinea)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388979985",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Party planning for economy recovery, says O'Neill",
+   "url": "https://thenational.com.pg/?p=387811",
+   "date": "2022",
+   "publisher": "The National"
   }
  ]
 }

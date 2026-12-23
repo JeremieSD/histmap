@@ -19,23 +19,28 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Emomali Rahmon has headed an authoritarian regime, with elements of a cult of personality, since 1994. Political opponents are repressed, and elections are not free or fair. The 2025 parliamentary election took place without independent observers, and Rahmon's People's Democratic Party won 49 of 63 seats. Family members hold important posts: his son Rustam Emomali is chairman of the country's parliament and mayor of Dushanbe. Independent media are restricted, and so is some web content.",
+   "text": "President Emomali Rahmon has headed an authoritarian regime, with elements of a cult of personality, since 1994. Political opponents are repressed, and elections are not free or fair. The 2025 parliamentary election took place without independent observers, and Rahmon's People's Democratic Party won 49 of 63 seats. Family members hold important posts: his son Rustam Emomali is chairman of the upper house of parliament and mayor of Dushanbe. Independent media are restricted, and so is some web content; since 2022 nine journalists have been sentenced to long prison terms.",
    "refs": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8
    ]
   },
   {
    "title": "Economy",
-   "text": "Growth has been above 8% a year since 2023 and was 8.2% in the first half of 2026; the World Bank now expects 7.5% for the year. The economy relies on money that migrant workers in Russia send home, about 46% of output in 2025, and on exports of aluminium and cotton. For this reason it is open to shocks from abroad. Hydropower is another focus, because the rivers Vakhsh and Panj give the country large potential.",
+   "text": "Growth has been above 8% a year since 2023 and was 8.3% in the first nine months of 2026, says the statistics agency; the World Bank now expects 7.5% for the year. Inflation was 3.9% in November. The economy relies on money that migrant workers in Russia send home, about 46% of output in 2025, and on exports of aluminium and cotton. For this reason it is open to shocks from abroad. Hydropower is another focus, because the rivers Vakhsh and Panj give the country large potential.",
    "refs": [
     1,
-    6,
-    7,
-    8
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   }
  ],
@@ -45,21 +50,22 @@
    "text": "A presidential election takes place by October 2027. The last one in 2020 gave Rahmon more than 90% of the vote and elections are not free, so a continuation of his rule is the clear trend.",
    "refs": [
     2,
-    12,
-    13
+    19,
+    20
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows but stays high: the World Bank expects 7.5% in 2026 and about 5.9% over the medium term, as weaker conditions in Russia and tighter migration rules are expected to cut the money that workers send home.",
+   "text": "Growth slows but stays high: the World Bank expects 7.5% in 2026 and about 5.9% over the medium term (the first nine months of 2026 still brought 8.3%), as weaker conditions in Russia and tighter migration rules are expected to cut the money that workers send home.",
    "refs": [
-    7,
-    8
+    10,
+    11,
+    12
    ]
   },
   {
    "likelihood": "open",
-   "text": "Who rules after Rahmon is undecided. His son Rustam Emomali is chairman of the country's parliament and mayor of the capital, but no succession plan has been announced.",
+   "text": "Who rules after Rahmon is undecided. His son Rustam Emomali is chairman of the upper house of parliament and mayor of the capital, but no succession plan has been announced.",
    "refs": [
     3
    ]
@@ -70,7 +76,7 @@
    "date": "2027-10",
    "text": "Latest date for the presidential election",
    "refs": [
-    12
+    19
    ]
   },
   {
@@ -95,9 +101,9 @@
   "refs": [
    3,
    4,
-   19,
-   20,
-   21
+   26,
+   27,
+   28
   ]
  },
  "parties": [
@@ -113,7 +119,7 @@
    ],
    "refs": [
     4,
-    19
+    26
    ]
   },
   {
@@ -127,7 +133,7 @@
    ],
    "refs": [
     4,
-    22
+    29
    ]
   },
   {
@@ -141,15 +147,17 @@
    ],
    "refs": [
     4,
-    23
+    30
    ]
   }
  ],
  "armed": {
-  "text": "No armed group fights inside Tajikistan now. The latest attack was in November 2019, when Islamic State militants killed a policeman and a border guard in Qabodiyon district and 15 attackers were killed. Skirmishes have taken place on the border with Afghanistan between Tajik border troops and the Taliban-led Afghan forces since 2022, and nine Chinese civilians were killed in Tajikistan between 2024 and 2026. Tajikistan has established at least 172 border posts and support bases along the Afghan border. It accuses the Taliban of sheltering anti-Tajik militants, and the Taliban accuse Tajikistan of training anti-Taliban groups.",
+  "text": "Militants attack Tajikistan from Afghan soil. Two attacks in November 2025 killed five Chinese citizens, and two border guards died in a clash in December 2025. The UN says that Jamaat Ansarullah has helped to plan and carry out attacks in Gorno-Badakhshan since 2025. Skirmishes have taken place on the border with Afghanistan between Tajik border troops and the Taliban-led Afghan forces since 2022, and nine Chinese civilians were killed in Tajikistan between 2024 and 2026. Tajikistan has established at least 172 border posts and support bases along the Afghan border. It accuses the Taliban of sheltering anti-Tajik militants, and the Taliban accuse Tajikistan of training anti-Taliban groups.",
   "refs": [
-   9,
-   10
+   14,
+   15,
+   16,
+   17
   ],
   "groups": [
    {
@@ -158,14 +166,16 @@
     "stance": "fights",
     "kind": "Tajik jihadists, \"Tajikistani Taliban\"",
     "area": "Badakhshan in Afghanistan, and the border between Afghanistan and Tajikistan",
-    "strength": "About 100 fighters",
+    "strength": "100 to 500 by recent estimates; under 100 in 2017",
     "aims": [
      "Overthrow the government of President Rahmon and set up an Islamic emirate in Tajikistan"
     ],
-    "now": "Operates from northern Afghanistan; it publicised its presence in 2010 by claiming a police station bombing in Khujand. As of July 2021, members have served in the Taliban government's border security. A UN report of 2025 says it has set up training camps there.",
+    "now": "Operates from northern Afghanistan, where it patrols parts of the border for the Taliban, says the UN. It took part in attacks in Gorno-Badakhshan since 2025. It first showed itself in 2010, when it claimed the bombing of a police station in Khujand.",
     "refs": [
-     9,
-     11
+     14,
+     16,
+     17,
+     18
     ]
    }
   ]
@@ -177,33 +187,33 @@
     "title": "Population",
     "text": "The UN expects the population to rise from 11 million in 2026 to 15.6 million in 2050, and to keep growing after that. The fertility rate is 3.0 children per woman, and should fall to 2.4 in 2050. The median age is 22, and the share of working age grows from 60% to 65% by 2050. Only 36% of the working-age population has a job, a low ratio for the region, so the number of young people who look for work will keep rising faster than jobs at home. Many go to Russia, and the World Bank expects Russian migration rules to become tighter.",
     "refs": [
-     8,
-     14
+     11,
+     21
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 6% of people aged 15 to 64 used a generative AI tool, about a third of the world level of 18.8%. The ILO counted 17% of workers in jobs that AI can change in 2016, below the world's 25%, and 0.5% in jobs where most tasks can be automated. The effect at home is likely to be small. What may matter more is what AI does to the jobs of Tajik migrants abroad, which pay for much of the economy. Weak infrastructure and missing skills slow the change.",
     "refs": [
-     8,
-     15,
-     16,
-     17
+     11,
+     22,
+     23,
+     24
     ]
    },
    {
     "title": "Economy",
     "text": "Remittances were about 46% of GDP in 2025, and the economy grew by 8.2% in the first half of 2026. Poverty fell from 55% in 2010 to about 14.8% in 2025. The World Bank warns of high risk of debt distress and says that weaker conditions in Russia and tighter migration rules could cut transfers and lower medium-term growth to about 5.9%. The state targets two or three times higher incomes by 2030 compared with 2016, and the World Bank says this needs a private sector that creates jobs, as well as investment in hydropower, minerals and farming.",
     "refs": [
-     8
+     11
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Water is the main problem. Agriculture uses 90% of the water, and a third of the irrigated land grows cotton. Much of the irrigation equipment has not been updated since the Soviet era and loses most of the water it carries, and the agencies that apply the limits on water use lack the means to do so. In 2010 only 54% of the rural population had safe drinking water. The World Bank wants the country to move to a more climate-resilient growth model, and sees water and hydropower as a source of growth.",
     "refs": [
-     8,
-     18
+     11,
+     25
     ]
    }
   ]
@@ -235,6 +245,24 @@
    "date": "2026-12-16"
   },
   {
+   "title": "World Report 2026: Rights trends in Tajikistan",
+   "url": "https://www.hrw.org/world-report/2026/country-chapters/tajikistan",
+   "date": "2026-01-09",
+   "publisher": "Human Rights Watch"
+  },
+  {
+   "title": "CPJ submission to UN documents series of journalist jailings, secretive trials, torture claims in Tajikistan",
+   "url": "https://cpj.org/2026/04/cpj-submission-to-un-documents-series-of-journalist-jailings-secretive-trials-torture-claims-in-tajikistan/",
+   "date": "2026-04-17",
+   "publisher": "Committee to Protect Journalists"
+  },
+  {
+   "title": "Tajik president's son becomes chairman of parliament's upper chamber",
+   "url": "https://www.ecoi.net/en/document/2029327.html",
+   "date": "2020-04-17",
+   "publisher": "Radio Free Europe/Radio Liberty, on ecoi.net"
+  },
+  {
    "title": "Economy of Tajikistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1390258019",
    "date": "2026-12-08"
@@ -251,6 +279,18 @@
    "publisher": "World Bank"
   },
   {
+   "title": "Tajikistan's GDP grows 8.3% in 9M",
+   "url": "https://interfax.com/newsroom/top-stories/119673/",
+   "date": "2026-10-26",
+   "publisher": "Interfax"
+  },
+  {
+   "title": "Инфляция в Таджикистане снизилась до 3,9% в ноябре 2026 года (Inflation in Tajikistan fell to 3.9% in November 2026)",
+   "url": "https://investfuture.ru/articles/inflyaciya-v-tadzhikistane-snizilas-do-3-9-v-noyabre-2026-goda-f4a930b67960a321",
+   "date": "2026-12-21",
+   "publisher": "InvestFuture"
+  },
+  {
    "title": "Afghanistan–Tajikistan border skirmishes",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1379323724",
    "date": "2026-10-09"
@@ -259,6 +299,18 @@
    "title": "Terrorism in Tajikistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1366695956",
    "date": "2026-07-29"
+  },
+  {
+   "title": "Seventeenth report of the Analytical Support and Sanctions Monitoring Team (Taliban sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/928&l=en&t=pdf",
+   "date": "2026-12-03",
+   "publisher": "United Nations Security Council"
+  },
+  {
+   "title": "Tajikistan’s security service reports elimination of four militants on the Afghan border",
+   "url": "https://asiaplustj.info/en/news/tajikistan/security/20260119/tajikistans-security-service-reports-elimination-of-four-militants-on-the-afghan-border",
+   "date": "2026-01-19",
+   "publisher": "Asia-Plus"
   },
   {
    "title": "Tajikistan Jamaat Ansarullah",

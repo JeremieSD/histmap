@@ -19,33 +19,38 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "No party won a majority in the snap election of 16 January 2025, and a coalition government formed on 27 January. Jotham Napat has been prime minister since 11 February 2025. His coalition now holds 40 of 52 seats, and the opposition, led by Ishmael Kalsakau, is made up of the Union of Moderate Parties and the Rural Development Party, six seats each. Governments here are usually coalitions of many small parties, and prime ministers are often ousted in no-confidence votes. The main issues include land rights, the sale of citizenship to foreigners, corruption, and climate change.",
+   "text": "No party won a majority in the snap election of 16 January 2025, and a coalition government formed on 27 January. Jotham Napat has been prime minister since 11 February 2025. His coalition now holds 40 of 52 seats, and the opposition, led by Ishmael Kalsakau, is made up of the Union of Moderate Parties and the Rural Development Party, six seats each. Governments here are usually coalitions of many small parties, and prime ministers are often ousted in no-confidence votes. Napat survived one in December 2025 by 36 votes to 12, and on 9 November 2026 the opposition withdrew a second motion before the vote. The main issues include land rights, the sale of citizenship to foreigners, corruption, and climate change.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Society",
    "text": "Disasters marked 2026. A magnitude 7.3 earthquake hit Penama on 29 March, and the Manaro Voui volcano on Ambae erupted on 25 August. On 11 September the ferry MV Matui sank between Espiritu Santo and Ambae, with one person dead and 30 missing. On 16 December the Fund for Responding to Loss and Damage granted Vanuatu $18.2 million.",
    "refs": [
-    4
+    6
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "On 29 June 2026 Australia and Vanuatu signed the Nakamal Agreement in Canberra, on security, economic development, climate resilience and the protection of infrastructure. Australia stays Vanuatu's main security and policing partner.",
+   "text": "On 29 June 2026 Australia and Vanuatu signed the Nakamal Agreement in Canberra, on security, economic development, climate resilience and the protection of infrastructure. Vanuatu allows no foreign military base and will consult Australia before others take part in its critical infrastructure. Australia stays Vanuatu's main security and policing partner.",
    "refs": [
-    4
+    6,
+    7
    ]
   },
   {
    "title": "Economy",
-   "text": "Most people live from farming, and copra, timber, beef, cocoa and kava are the main exports. The World Bank expects growth to slow to 2.3% in 2026 from 3.7% in 2025. Inflation was only 0.7% in 2025.",
+   "text": "Most people live from farming, and copra, timber, beef, cocoa and kava are the main exports. The World Bank expects growth to slow to 2.3% in 2026 from 3.7% in 2025. Tourism and rebuilding after the earthquake of December 2024 support it: 60% more visitors came in the first quarter of 2026 than a year before. Inflation was only 0.7% in 2025, but in the second quarter of 2026 alone prices rose by 1.4%, mainly because of fuel.",
    "refs": [
-    5,
-    6
+    8,
+    9,
+    10,
+    11
    ]
   }
  ],
@@ -54,8 +59,8 @@
    "likelihood": "likely",
    "text": "Vanuatu has to choose a president by electoral college around July 2027, as the president's five-year term runs out.",
    "refs": [
-    9,
-    10
+    14,
+    15
    ]
   },
   {
@@ -64,21 +69,21 @@
    "refs": [
     1,
     2,
-    10
+    15
    ]
   },
   {
    "likelihood": "likely",
    "text": "Growth stays modest, with World Bank forecasts of 2.3% in 2026, 2.7% in 2027 and 2.3% in 2028.",
    "refs": [
-    6
+    9
    ]
   },
   {
    "likelihood": "open",
    "text": "Natural disasters and their cost are the main risk to the economy. Vanuatu had an earthquake, a volcanic eruption and a ferry sinking in 2026, and the outcome depends on how many more strike and on how much climate aid arrives.",
    "refs": [
-    4
+    6
    ]
   }
  ],
@@ -87,15 +92,15 @@
    "date": "2027-07",
    "text": "Election of the president by an electoral college of members of parliament and regional council presidents",
    "refs": [
-    9,
-    10
+    14,
+    15
    ]
   },
   {
    "date": "2029-01",
    "text": "Parliamentary election, latest date",
    "refs": [
-    10
+    15
    ]
   }
  ],
@@ -130,8 +135,8 @@
    ],
    "refs": [
     2,
-    17,
-    18
+    22,
+    23
    ]
   },
   {
@@ -143,7 +148,7 @@
    "aims": [],
    "refs": [
     2,
-    19
+    24
    ]
   },
   {
@@ -159,8 +164,8 @@
    ],
    "refs": [
     2,
-    20,
-    21
+    25,
+    26
    ]
   },
   {
@@ -176,7 +181,7 @@
    ],
    "refs": [
     2,
-    22
+    27
    ]
   },
   {
@@ -188,7 +193,7 @@
    "aims": [],
    "refs": [
     2,
-    23
+    28
    ]
   },
   {
@@ -202,7 +207,7 @@
    ],
    "refs": [
     2,
-    24
+    29
    ]
   },
   {
@@ -214,15 +219,15 @@
    "aims": [],
    "refs": [
     2,
-    25
+    30
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Vanuatu. A separatist movement among the Tannese people of Tafea Province proposes a state of its own.",
   "refs": [
-   7,
-   8
+   12,
+   13
   ],
   "groups": []
  },
@@ -233,37 +238,37 @@
     "title": "Population",
     "text": "Vanuatu is young and growing fast. A woman has 3.5 children on average, and the median age is 20. The UN expects the rate to fall to 2.8 in 2050 and 2.1 in 2100, but the population still grows from about 343,000 now (the 2020 census counted 300,000) to 534,000 in 2050 and 876,000 in 2100. The share of people of working age rises from 58% to 63% by 2050. The population is mostly rural, and only Port Vila and Luganville have tens of thousands of residents, so the jobs for these new workers will have to come on farms or in these two towns.",
     "refs": [
-     9,
-     11
+     14,
+     16
     ]
    },
    {
     "title": "AI and work",
     "text": "Only 11% of Vanuatu's workers have an occupation that generative AI can change, and 0.5% one in which most tasks can be automated (ILO, 2025). Most people live from farming. The World Bank sees the gain for such countries in help with medical diagnosis, advice for farmers and teaching, and it warns that missing electricity, internet and skills can make the gap with richer countries wider. For Vanuatu, with many islands and a young population, the first need is therefore the basic services that AI tools run on.",
     "refs": [
-     5,
-     12,
-     13,
-     14
+     8,
+     17,
+     18,
+     19
     ]
    },
    {
     "title": "Economy",
     "text": "Copra, timber, beef, cocoa and kava are the main exports. The state also earns more and more from the sale of what it calls honorary citizenship, under the Capital Investment Immigration Plan and the Development Support Plan, and most buyers come from mainland China. The World Bank expects growth of 2.3% in 2026. For all Pacific island countries it expects about 2% a year in the medium term, one point below the level before the pandemic.",
     "refs": [
-     5,
-     6,
+     8,
      9,
-     15
+     14,
+     20
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The WorldRiskIndex 2021 ranked Vanuatu first among the countries with the highest disaster risk. The wettest and hottest months, from December to April, are also the cyclone season, and in 2026 an earthquake of magnitude 7.3 and an eruption of the Manaro Voui volcano on Ambae struck the islands. Vanuatu faces serious risks from sea level rise. It led the push for an opinion of the International Court of Justice on climate change, which the UN General Assembly requested in March 2023. In mid-2026 UN members were also negotiating a declaration on sea level rise, to protect statehood and sea rights for states that face submersion, with adoption planned for September 2026.",
     "refs": [
-     4,
-     9,
-     16
+     6,
+     14,
+     21
     ]
    }
   ]
@@ -285,9 +290,27 @@
    "date": "2026-10-24"
   },
   {
+   "title": "Vanuatu Opposition withdraws no-confidence motion",
+   "url": "https://islandsbusiness.com/news-break/vanuatu-opposition-withdraws-no-confidence-motion/",
+   "date": null,
+   "publisher": "Islands Business"
+  },
+  {
+   "title": "'Coalition united': No-confidence motion against Vanuatu PM Napat withdrawn before vote",
+   "url": "https://www.rnz.co.nz/news/pacific/2460411/coalition-united-no-confidence-motion-against-vanuatu-pm-napat-withdrawn-before-vote",
+   "date": "2026-11-09",
+   "publisher": "RNZ"
+  },
+  {
    "title": "2026 in Vanuatu",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392219605",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Vanuatu and Australia sign Nakamal Agreement",
+   "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/vanuatu-and-australia-sign-nakamal-agreement",
+   "date": null,
+   "publisher": "Minister for Foreign Affairs of Australia"
   },
   {
    "title": "Economy of Vanuatu",
@@ -298,6 +321,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Asian Development Outlook September 2026: The Pacific",
+   "url": "https://www.adb.org/sites/default/files/publication/1174871/pacific-ado-september-2026.pdf",
+   "date": "2026-09",
+   "publisher": "Asian Development Bank"
+  },
+  {
+   "title": "Consumer Price Index (CPI)",
+   "url": "https://vnso.gov.vu/index.php/en/statistics/economic-statistics/consumer-price-index",
+   "date": null,
+   "publisher": "Vanuatu Bureau of Statistics"
   },
   {
    "title": "List of ongoing armed conflicts",

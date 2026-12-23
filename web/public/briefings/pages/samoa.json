@@ -19,22 +19,25 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Schmidt became prime minister on 16 September 2025 after FAST won the snap election of 29 August 2025. Prime Minister Fiamē Naomi Mataʻafa had called it after parliament rejected her budget. FAST had split in 2025, and Mataʻafa then founded the Samoa Uniting Party with her ministers. The party won three seats. In 2026 voters returned to the polls in six by-elections. In October Schmidt apologised for making a Nazi salute in 2007.",
+   "text": "Schmidt became prime minister on 16 September 2025 after FAST won the snap election of 29 August 2025. Prime Minister Fiamē Naomi Mataʻafa had called it after parliament rejected her budget. FAST had split in 2025, and Mataʻafa then founded the Samoa Uniting Party with her ministers. The party won three seats. In 2026 voters returned to the polls in six by-elections. In October Schmidt apologised for making a Nazi salute in 2007. On 23 November the Supreme Court set aside the appointment of the heads of 20 district councils, because the process favoured FAST members; Schmidt appeals.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy depends on aid, money sent home by Samoans abroad, and farm exports such as coconut products. Tourism makes up about 20% of output. The islands are exposed to storms, earthquakes and tsunamis. The World Bank expects growth of 4% in 2026, and inflation was 2.2% in 2025. In July the government and the UN development programme held a dialogue on climate resilience and economic pressure.",
+   "text": "The economy depends on aid, money sent home by Samoans abroad, and farm exports such as coconut products. Tourism makes up about 20% of output. The islands are exposed to storms, earthquakes and tsunamis. Prices were 7.7% higher in November 2026 than a year before, mainly because of food, fuel and transport; inflation was 2.2% in 2025. The World Bank expects growth of 4% in 2026, the central bank 2.7% in the year to June 2027. In July the government and the UN development programme held a dialogue on climate resilience and economic pressure.",
    "refs": [
     1,
-    5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
@@ -52,14 +55,15 @@
    "refs": [
     2,
     3,
-    9
+    12
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth slows slowly, with World Bank forecasts of 4% in 2026, 3.3% in 2027 and 2.4% in 2028.",
+   "text": "Growth slows slowly, with World Bank forecasts of 4% in 2026, 3.3% in 2027 and 2.4% in 2028. The central bank expects 2.7% in the year to June 2027.",
    "refs": [
-    7
+    8,
+    10
    ]
   },
   {
@@ -67,7 +71,7 @@
    "text": "FAST split once in 2025, when Mataʻafa and her ministers left. Whether the party stays united under Schmidt is undecided and depends on its members and on how the government handles its large majority.",
    "refs": [
     3,
-    10
+    13
    ]
   }
  ],
@@ -76,7 +80,7 @@
    "date": "2027-08",
    "text": "Parliament is due to elect the head of state, whose last election was in August 2022",
    "refs": [
-    9
+    12
    ]
   },
   {
@@ -84,7 +88,7 @@
    "text": "General election, latest date",
    "refs": [
     2,
-    9
+    12
    ]
   }
  ],
@@ -102,8 +106,8 @@
   "refs": [
    2,
    3,
-   5,
-   15
+   6,
+   18
   ]
  },
  "parties": [
@@ -121,8 +125,8 @@
    "refs": [
     2,
     3,
-    10,
-    16
+    13,
+    19
    ]
   },
   {
@@ -138,8 +142,8 @@
    ],
    "refs": [
     2,
-    16,
-    17
+    19,
+    20
    ]
   },
   {
@@ -148,17 +152,24 @@
    "role": "opposition",
    "position": "Christian democratic",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "Make education free (2025 manifesto)",
+    "Cut the VAGST sales tax from 15% to 12%, and remove it from frozen food (2025 manifesto)",
+    "Pay a pension of 500 tala a month from the age of 60 (2025 manifesto)",
+    "End the tax on electricity (2025 manifesto)"
+   ],
    "refs": [
     2,
-    4
+    4,
+    21,
+    22
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Samoa.",
   "refs": [
-   8
+   11
   ],
   "groups": []
  },
@@ -169,17 +180,17 @@
     "title": "Population",
     "text": "A woman in Samoa has 3.7 children on average, far above the 2.1 that keeps a population stable, and the UN expects 2.9 in 2050 and 2.1 in 2100. The population grows from 220,500 now to 272,700 in 2050 and 383,600 in 2100, and the median age is 20 now and 24 in 2050. Only 8% of people are 65 or older in 2050, so the issue is jobs for the young more than care for the old. About three quarters of the people live on the main island, Upolu, so growth falls mostly on one island.",
     "refs": [
-     5,
-     11
+     6,
+     14
     ]
    },
    {
     "title": "AI and work",
     "text": "According to the ILO, 21% of workers in Samoa are in jobs that generative AI can change (2022), and 2.4% in jobs where most tasks can be automated. The economy rests on aid, money sent home by Samoans abroad, farm exports and tourism, so the jobs most open to change are probably office and public-service work. The World Bank sees the gain for developing economies in help with medical diagnosis, advice for farmers and teaching, but notes that many lack reliable electricity, internet and skills, and without them AI can widen the gaps between countries.",
     "refs": [
-     5,
-     12,
-     13
+     6,
+     15,
+     16
     ]
    },
    {
@@ -187,8 +198,8 @@
     "text": "Samoa has an equatorial climate with a main rainy season from November to April, although heavy rain may fall in any month, and its islands are exposed to storms, earthquakes and tsunamis. The World Bank calls small Pacific island countries extremely vulnerable to climate change and natural disasters. In July 2026 the government and the UN development programme held a dialogue on climate resilience and economic pressure. About three quarters of the people live on one island, so a storm or flood there affects most of the country.",
     "refs": [
      1,
-     5,
-     14
+     6,
+     17
     ]
    }
   ]
@@ -215,6 +226,12 @@
    "date": "2026-12-04"
   },
   {
+   "title": "PM: Fono Fa'avae chairs sign $2m after court grants stay",
+   "url": "https://www.samoaobserver.ws/category/samoa/123740",
+   "date": "2026-12-23",
+   "publisher": "Samoa Observer"
+  },
+  {
    "title": "Samoa",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391515792",
    "date": "2026-12-14"
@@ -228,6 +245,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Consumer Price Index, November 2026",
+   "url": "https://www.sbs.gov.ws/documents/economics/CPI/2026/11_CPI_November.pdf",
+   "date": "2026-12",
+   "publisher": "Samoa Bureau of Statistics"
+  },
+  {
+   "title": "Central Bank of Samoa Keeps Monetary Policy Unchanged",
+   "url": "https://cbs.gov.ws/news/central-bank-of-samoa-keeps-monetary-policy-unchanged",
+   "date": "2026-06-29",
+   "publisher": "Central Bank of Samoa"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -281,6 +310,18 @@
    "title": "Human Rights Protection Party",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388974355",
    "date": "2026-12-01"
+  },
+  {
+   "title": "SUP manifesto: Free education and 45 per cent ACC to be returned",
+   "url": "https://samoaobserver.ws/category/samoa/115238",
+   "date": null,
+   "publisher": "Samoa Observer"
+  },
+  {
+   "title": "Sāmoa 2025 general elections: A key vote for FAST, HRPP and the rise of Fiamē's SUP",
+   "url": "https://pina.com.fj/2025/08/22/samoa-2025-general-elections-a-key-vote-for-fast-hrpp-and-the-rise-of-fiames-sup/",
+   "date": "2025-08-22",
+   "publisher": "Pacific Islands News Association"
   }
  ]
 }

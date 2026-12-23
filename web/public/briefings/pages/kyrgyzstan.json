@@ -2,7 +2,7 @@
  "id": "kyrgyzstan",
  "name": "Kyrgyzstan",
  "asOf": "2026-12-22",
- "summary": "President Sadyr Japarov dismissed his long-time ally Kamchybek Tashiev, who was later arrested on charges of planning a coup. Parliament is dominated by loyalists, and Japarov seeks a second term in the presidential election on 27 January 2027.",
+ "summary": "President Sadyr Japarov dismissed his long-time ally Kamchybek Tashiev, who was later convicted of obstructing electoral rights and is on probation. Parliament is dominated by loyalists, and Japarov seeks a second term in the presidential election on 27 January 2027.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -19,21 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Power is concentrated in the presidency under Japarov, and human rights and democracy groups describe backsliding, with limits on the opposition, civil society and free speech. For years Japarov shared power with Kamchybek Tashiev, the head of the security service. In February 2026 Japarov dismissed him, and on 12 May Tashiev and seven others were arrested on charges of planning a coup. The snap parliamentary election of November 2025 gave loyal candidates a dominant majority; the Social Democrats were disqualified, and the OSCE found the vote efficiently run but said a crackdown on independent media and a lack of transparency limited the choice. On 17 February 2026 the Constitutional Court ruled that Japarov's current term counts as his first, which lets him run again.",
+   "text": "Power is concentrated in the presidency under Japarov, and human rights and democracy groups describe backsliding, with limits on the opposition, civil society and free speech. For years Japarov shared power with Kamchybek Tashiev, the head of the security service. In February 2026 Japarov dismissed him. In July a court convicted Tashiev of a plot to seize power; in September the appeal court changed this to obstruction of electoral rights, and he is on probation. The snap parliamentary election of November 2025 gave loyal candidates a dominant majority; the Social Democrats were disqualified, and the OSCE found the vote efficiently run but said a crackdown on independent media and a lack of transparency limited the choice. In February the Constitutional Court ruled that Japarov's current term counts as his first, and he is one of nine candidates for January 2027.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy grew by about 11% a year in 2024 and 2025 and by 11.1% in the first seven months of 2026, helped by consumer spending, investment and a building boom. The World Bank now expects 9.6% growth for 2026. Inflation rose from 8.2% in December 2025 to 10.7% in July 2026, after fuel shortages caused by supply disruptions from Russia. Farming, gold and other minerals, and money sent home by workers abroad, mainly in Russia, support the economy. Corruption, low foreign investment and regional instability hold it back. Kyrgyzstan belongs to the Eurasian Economic Union.",
+   "text": "The economy grew by about 11% a year in 2024 and 2025 and by 10.2% in the first 11 months of 2026, helped by consumer spending, investment and a building boom. The World Bank now expects 9.6% growth for 2026. Inflation rose from 8.2% in December 2025 to 10.9% in November 2026, says the statistics office, after fuel shortages caused by supply disruptions from Russia. Farming, gold and other minerals, and money sent home by workers abroad, mainly in Russia, support the economy. Corruption, low foreign investment and regional instability hold it back. Kyrgyzstan belongs to the Eurasian Economic Union.",
    "refs": [
-    4,
-    5,
-    6,
-    7
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -47,19 +52,22 @@
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The presidential election takes place on 27 January 2027, and Japarov has said that he will seek a second term. His former partner Tashiev is under arrest, and the parliament is dominated by loyal members.",
+   "text": "The presidential election takes place on 27 January 2027, and Japarov has said that he will seek a second term. His former partner Tashiev was convicted in 2026 and is on probation, nine candidates are registered, and the parliament is dominated by loyal members.",
    "refs": [
     1,
     2,
-    3
+    3,
+    5,
+    6
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays strong but slows: the World Bank expects 9.6% in 2026, down from over 11% in 2025, with inflation near 12% on average and fuel prices high. Slower growth in Russia or China could reduce trade and the money that workers send home.",
+   "text": "Growth stays strong but slows: the World Bank expects 9.6% in 2026, down from over 11% in 2025, and the first eleven months brought 10.2%. Prices also rise fast, and fuel is dear. Slower growth in Russia or China could reduce trade and the money that workers send home.",
    "refs": [
-    6,
-    7
+    9,
+    10,
+    12
    ]
   },
   {
@@ -77,14 +85,14 @@
    "text": "Presidential election",
    "refs": [
     3,
-    9
+    14
    ]
   },
   {
    "date": "2030",
    "text": "Latest date for the next Supreme Council election",
    "refs": [
-    10
+    15
    ]
   }
  ],
@@ -101,8 +109,8 @@
   "text": "In the November 2025 election 84 of the 90 seats went to independents and 3 to Yntymak. Candidates loyal to Japarov won a dominant majority, and the OSCE said that media pressure limited the voters' choice. The members now sit in groups: the governing coalition led by Mekenchil, and two other groups, Ala-Too and Adilet Kyrgyzstan (renamed Ishenim in March 2026). Four members are ungrouped and three seats are vacant.",
   "refs": [
    2,
-   9,
-   10
+   14,
+   15
   ]
  },
  "parties": [
@@ -117,9 +125,9 @@
     "Bring back the death penalty, which was abolished in 2007"
    ],
    "refs": [
-    9,
-    10,
-    19
+    14,
+    15,
+    24
    ]
   },
   {
@@ -130,8 +138,8 @@
    "seats": 18,
    "aims": [],
    "refs": [
-    10,
-    20
+    15,
+    25
    ]
   },
   {
@@ -142,8 +150,8 @@
    "seats": 17,
    "aims": [],
    "refs": [
-    10,
-    21
+    15,
+    26
    ]
   },
   {
@@ -152,10 +160,15 @@
    "role": "government",
    "position": "Socially conservative, pro-Japarov",
    "seats": 3,
-   "aims": [],
+   "aims": [
+    "A digital breakthrough as the base of an independent economy (2021 programme for the Bishkek council)",
+    "Free competition, free speech, free media and a free internet (2021)",
+    "No place for corrupt people in politics (2021)"
+   ],
    "refs": [
-    10,
-    22
+    15,
+    27,
+    28
    ]
   },
   {
@@ -166,7 +179,7 @@
    "seats": 15,
    "aims": [],
    "refs": [
-    10
+    15
    ]
   },
   {
@@ -177,14 +190,14 @@
    "seats": 14,
    "aims": [],
    "refs": [
-    10
+    15
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Kyrgyzstan.",
   "refs": [
-   8
+   13
   ],
   "groups": []
  },
@@ -195,35 +208,35 @@
     "title": "Population",
     "text": "The UN expects the population to grow from 7.4 million in 2026 to 9.6 million in 2050 and 11.7 million in 2100. The fertility rate is 2.7 children per woman and should fall to 2.2 by 2050. Families differ: Kyrgyz, Uzbek and Tajik women have about 3 children, Russian women 1.7. The median age rises from 25 to 30 by 2050, and the share of people aged 15 to 64 grows from 62% to 65%. So the number of young people who look for work keeps growing for 25 years, in a country where 58% of people still live in villages and only 44% of women are in the labour force.",
     "refs": [
-     7,
-     11,
-     12
+     10,
+     16,
+     17
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 10% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026. The ILO counts 24% of workers in occupations that AI can change, close to the world's 25%, but only 0.7% in jobs where most tasks can be automated. More than 40% of the labour force works in farming, so the first effect is more likely to be advice for farmers and help in schools than lost jobs. The World Bank notes that missing electricity, internet and skills can widen the gap with richer countries.",
     "refs": [
-     13,
-     14,
-     15,
-     16,
-     17
+     18,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
     "title": "Economy",
     "text": "The economy grew by 10.2% a year on average from 2022 to 2025, and poverty fell from 12.5% in 2024 to 11.0% in 2025. The National Development Plan of 2025 aims at upper-middle-income status by 2030, with a focus on connectivity, farming, renewable energy and green tourism. The World Bank warns that the economy is small, open and exposed to price changes, and that slower growth in Russia or China could reduce trade and the money that workers send home. Its main challenge is private-sector jobs for women and young people.",
     "refs": [
-     7
+     10
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Kyrgyzstan is the third most exposed country to climate change among those of Eastern Europe and Central Asia. Average temperature has risen from 4.8 to 6 degrees in 20 years, its glaciers have shrunk, and the World Bank estimated in 2013 that it would likely be 2 degrees warmer by 2060. This matters most for power: hydropower gave 92% of electricity in 2019, and river flow is expected to fall from 2030, so winter peaks will be harder to meet. The government plans 4.6 GW of new hydropower, and net zero emissions in 2050 is a goal. Summer rain is expected to fall, which also affects crops and pasture; farming employs over 40% of workers.",
     "refs": [
-     17,
-     18
+     22,
+     23
     ]
    }
   ]
@@ -245,6 +258,24 @@
    "date": "2026-12-21"
   },
   {
+   "title": "Former Kyrgyz security chief sentenced for trying to violently seize power",
+   "url": "https://www.occrp.org/en/news/former-kyrgyz-security-chief-sentenced-for-trying-to-violently-seize-power",
+   "date": "2026-07",
+   "publisher": "OCCRP"
+  },
+  {
+   "title": "\"Дело 75-ти\" в Кыргызстане: с экс-главы ГКНБ Ташиева сняли обвинения в захвате власти (Charge of seizing power dropped against former security chief Tashiev)",
+   "url": "https://www.nur.kz/world/2425854-delo-75-ti-v-kyrgyzstane-s-eks-glavy-gknb-tashieva-snyali-obvineniya-v-zahvate-vlasti/",
+   "date": "2026-09-10",
+   "publisher": "NUR.KZ"
+  },
+  {
+   "title": "Kyrgyzstan's election commission registers 9 presidential candidates",
+   "url": "https://news.cgtn.com/news/2026-12-21/Kyrgyzstan-s-election-commission-registers-9-presidential-candidates-1T30m7aPQ7m/p.html",
+   "date": "2026-12-21",
+   "publisher": "CGTN"
+  },
+  {
    "title": "Kyrgyzstan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392679150",
    "date": "2026-12-21"
@@ -264,6 +295,18 @@
    "url": "https://www.worldbank.org/en/country/kyrgyzrepublic/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Цены в Кыргызстане с начала года выросли почти на 10 процентов (Prices in Kyrgyzstan rose by almost 10 percent since the start of the year)",
+   "url": "https://24.kg/a/1037938",
+   "date": "2026-12-16",
+   "publisher": "24.KG"
+  },
+  {
+   "title": "ВВП Кыргызстана превысил 2,1 триллиона сомов (GDP of Kyrgyzstan is over 2.1 trillion soms)",
+   "url": "https://24.kg/a/1037730",
+   "date": "2026-12-15",
+   "publisher": "24.KG"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -341,6 +384,12 @@
    "title": "Yntymak (political party)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389032821",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Цели, принципы, проекты: с чем партия \"Ынтымак\" идет в горкенеш (Aims, principles, projects of the Yntymak party for the city council)",
+   "url": "https://kaktus.media/doc/441975_celi_principy_proekty:_s_chem_partiia_yntymak_idet_v_gorkenesh.html",
+   "date": "2021-07-07",
+   "publisher": "kaktus.media"
   }
  ]
 }

@@ -14,27 +14,31 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "No elected official has held office in Haiti since January 2023, and the presidency is vacant. The Transitional Presidential Council dismissed Prime Minister Alix Didier Fils-Aimé on 22 January 2026, but when its mandate ended on 7 February it left him in sole charge. Several parties and civil groups signed a \"National Pact for Stability and the Organization of Elections\" to back him until a vote. The electoral council had planned a first round on 30 August 2026; the vote is now set for July 2027.",
+   "text": "No elected official has held office in Haiti since January 2023, and the presidency is vacant. The Transitional Presidential Council dismissed Prime Minister Alix Didier Fils-Aimé on 22 January 2026, but when its mandate ended on 7 February it left him in sole charge. Several parties and civil groups signed a \"National Pact for Stability and the Organization of Elections\" to back him until a vote. The electoral council moved the first round from 30 August to 13 December 2026, then dropped that date too. The vote is now set for 18 July 2027, with a second round on 4 October.",
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   {
    "title": "Security",
-   "text": "Gangs control much of Port-au-Prince and attack other areas. Gangs killed at least 47 people in Kenscoff in August 2026, and at least 16 (rights activists say over 30) in Petite-Rivière-de-l'Artibonite in March. Kenya's police finished its withdrawal in April. In October El Salvador launched a military intervention after gangs abducted four Salvadorans who worked for the Gang Suppression Force. At least 297 people were killed in a security operation against gangs in Carrefour from 2 to 10 December.",
+   "text": "Gangs control much of Port-au-Prince and attack other areas. Gangs killed at least 47 people in Kenscoff in August 2026, and at least 16 (rights activists say over 30) in Petite-Rivière-de-l'Artibonite in March. Kenya's police finished its withdrawal in April. In October El Salvador launched a military intervention after gangs abducted four Salvadorans who worked for the Gang Suppression Force. The UN counted 297 people killed in a security operation against gangs in Carrefour from 2 to 10 December, and its rights chief questioned how the operation was run.",
    "refs": [
     2,
-    3
+    3,
+    6
    ]
   },
   {
    "title": "Economy",
-   "text": "Haiti is the poorest country in the Western Hemisphere, and about 90% of employment is informal. The economy has shrunk every year since 2019. It fell 2.7% in 2025 after 4.2% in 2024. Prices rose 28.6% in 2025 and unemployment stood at 14.9%. Corruption, political instability and poor infrastructure are named as main causes of the poverty.",
+   "text": "Haiti is the poorest country in the Western Hemisphere, and about 90% of employment is informal. The economy has shrunk every year since 2019. It fell 2.7% in 2025 after 4.2% in 2024, and the International Monetary Fund expects another fall in 2026. Prices rose 28.6% in 2025, but inflation eased to 16.4% in the fiscal year 2026. Unemployment stood at 14.9% in 2025. Corruption, political instability and poor infrastructure are named as main causes of the poverty.",
    "refs": [
     1,
-    4
+    7,
+    8
    ]
   },
   {
@@ -43,7 +47,7 @@
    "refs": [
     1,
     2,
-    5
+    9
    ]
   }
  ],
@@ -66,8 +70,8 @@
    "likelihood": "likely",
    "text": "The economy stays weak. The World Bank estimates that real GDP fell 1.5% in 2026, the eighth year of decline in a row, and expects population growth to outpace economic growth.",
    "refs": [
-    4,
-    10
+    7,
+    14
    ]
   }
  ],
@@ -77,7 +81,14 @@
    "text": "Planned general election: president, all of the Senate and the Chamber of Deputies, and local offices",
    "refs": [
     3,
-    17
+    21
+   ]
+  },
+  {
+   "date": "2027-10-04",
+   "text": "Planned second round of the election",
+   "refs": [
+    4
    ]
   }
  ],
@@ -92,8 +103,8 @@
   "refs": [
    1,
    3,
-   24,
-   25
+   28,
+   29
   ]
  },
  "parties": [
@@ -105,8 +116,8 @@
    "seats": null,
    "aims": [],
    "refs": [
-    24,
-    26
+    28,
+    30
    ]
   },
   {
@@ -117,19 +128,19 @@
    "seats": null,
    "aims": [],
    "refs": [
-    25
+    29
    ]
   }
  ],
  "armed": {
   "text": "Haiti has been in an armed conflict between gangs and the state since 2020. The gang coalition Viv Ansanm (G9 and G-Pèp) holds about 90% of the capital, Port-au-Prince, and parts of the Artibonite and Centre regions. Gangs have an estimated 12,000 to 20,000 members (2026). The state has about 13,500 police officers and 1,500 soldiers, supported by the UN-backed Gang Suppression Force. Since 21 October 2026 El Salvador has run a military intervention, with 2,000 to 2,500 soldiers deployed since November, after gangs kidnapped four Salvadoran technicians of that force. The UN human rights office counted 5,700 people killed or injured by gangs or in operations against them from January to September 2026, and 1.5 million people are displaced.",
   "refs": [
-   6,
-   7,
-   8,
-   9,
    10,
-   11
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "groups": [
    {
@@ -144,11 +155,11 @@
     ],
     "now": "Led by Jimmy Chérizier, a former police officer known as Barbecue, whom the UN Security Council has sanctioned. It first formed in September 2023, and again in February 2024, and has since spread to other communes beyond Port-au-Prince.",
     "refs": [
-     7,
-     9,
      11,
-     12,
-     13
+     13,
+     15,
+     16,
+     17
     ]
    },
    {
@@ -161,7 +172,7 @@
     "aims": [],
     "now": "The most powerful criminal organisation in Artibonite and an ally of Viv Ansanm. It was responsible for 80% of the reported civilian deaths in Artibonite in 2022. Its leader is Prophane Victor.",
     "refs": [
-     14
+     18
     ]
    },
    {
@@ -174,9 +185,9 @@
     "aims": [],
     "now": "Part of G-Pèp, and so of Viv Ansanm. It kidnapped US missionaries in 2021. On 8 November 2026 a joint operation with Salvadoran forces destroyed a house of its leader, Wilson Joseph, said to be the gang headquarters.",
     "refs": [
-     8,
-     15,
-     16
+     12,
+     19,
+     20
     ]
    },
    {
@@ -191,8 +202,8 @@
     ],
     "now": "Armed vigilantes who emerged in response to the gang war and fight the gangs outside the state forces. The number of members is unknown.",
     "refs": [
-     9,
-     15
+     13,
+     19
     ]
    }
   ]
@@ -204,26 +215,27 @@
     "title": "Population",
     "text": "A woman in Haiti has 2.6 children on average, and the UN expects the rate to fall to 2.1 in 2050 and 1.8 in 2100. The population still rises from 12.0 million now (Haiti has not held a census since 2003, so all counts are estimates) to 14.7 million in 2050 and peaks near 15.7 million in 2076. The median age is 24 now and 31 in 2050, and only 5% of people are over 65. Each year many young people will look for work in an economy that is shrinking. The World Bank expects population growth to outpace economic growth. About one in six Haitians already lives abroad, mainly in the Dominican Republic, the United States and Canada.",
     "refs": [
-     10,
-     18,
-     19
+     14,
+     22,
+     23
     ]
    },
    {
     "title": "AI and work",
     "text": "Haiti is far from the use of AI: about 9% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world (Microsoft estimate). Basic needs come first: only about 13% of people have access to the electricity grid, and over 5.8 million people had acute food insecurity from March to June 2026. The World Bank says that without reliable electricity, internet and skills AI can widen the gap between countries.",
     "refs": [
-     10,
-     20,
-     21,
-     22
+     14,
+     24,
+     25,
+     26
     ]
    },
    {
     "title": "Economy",
-    "text": "Haiti is the poorest country in Latin America and the Caribbean. Real GDP fell for the eighth year in a row in 2026, by an estimated 1.5%, after 2.7% in 2025, and inflation is 21.5% in 2026. About 51% of people live on less than US$3 a day, and the World Bank expects this share to rise to 51.2% by 2028. A child born today will grow up to be only 45% as productive as with full schooling and health care (2020 index). The World Bank says that a lasting improvement in security must come first, together with better tax collection and social protection.",
+    "text": "Haiti is the poorest country in Latin America and the Caribbean. Real GDP fell for the eighth year in a row in 2026, by an estimated 1.5%, after 2.7% in 2025, and inflation was 16.4% in the 2026 fiscal year. About 51% of people live on less than US$3 a day, and the World Bank expects this share to rise to 51.2% by 2028. A child born today will grow up to be only 45% as productive as with full schooling and health care (2020 index). The World Bank says that a lasting improvement in security must come first, together with better tax collection and social protection.",
     "refs": [
-     10
+     8,
+     14
     ]
    },
    {
@@ -231,9 +243,9 @@
     "text": "More than 96% of Haitians are exposed to hurricanes, floods and earthquakes. Since 1960 the rainfall has fallen by about 5 mm a month per decade, and temperatures have risen by 0.45 °C. According to IPCC projections cited for 2050, more than half of Haiti may be in danger of desertification, and the sea may rise by 0.13 to 0.56 metres by 2090. Forests, which covered 60% of the country 50 years ago, now cover about 30%, and the loss makes floods worse. The grid reaches few homes, so distributed solar power is described as the only source that can reach everybody for now.",
     "refs": [
      1,
-     10,
-     22,
-     23
+     14,
+     26,
+     27
     ]
    },
    {
@@ -241,8 +253,8 @@
     "text": "The country has had no elected official in office since January 2023, and its gangs hold most of the capital. The World Bank names two main risks for the outlook: whether the elections, now set for 18 July 2027, can be held, and how fast the Gang Suppression Force is deployed. El Salvador's troops add a new force, and at least 297 people were killed in an operation in Carrefour in December 2026. Whether the gangs lose ground for good depends on the force's size, on the Haitian police, and on whether a government with a mandate takes office.",
     "refs": [
      1,
-     8,
-     10
+     12,
+     14
     ]
    }
   ]
@@ -264,9 +276,33 @@
    "date": "2026-12-17"
   },
   {
+   "title": "Haïti: le conseil électoral annonce la tenue d’élections le 18 juillet 2027",
+   "url": "https://www.noovo.info/nouvelles/international/article/haiti-le-conseil-electoral-annonce-la-tenue-delections-le-18-juillet-2027/",
+   "date": "2026-10-29",
+   "publisher": "Noovo Info, AFP"
+  },
+  {
+   "title": "CEP Proposes December 13, 2026, for the First Round and February 21, 2027, for the Runoff",
+   "url": "https://lenouvelliste.com/en/article/270258/cep-proposes-december-13-2026-for-the-first-round-and-february-21-2027-for-the-runoff",
+   "date": "2026-07-23",
+   "publisher": "Le Nouvelliste"
+  },
+  {
+   "title": "Haïti : près de 300 morts en 9 jours dans une opération des autorités contre les gangs, selon l’ONU",
+   "url": "https://www.noovo.info/nouvelles/international/article/haiti-pres-de-300-morts-en-9-jours-dans-une-operation-des-autorites-contre-les-gangs-selon-lonu/",
+   "date": "2026-12-15",
+   "publisher": "Noovo Info, AFP"
+  },
+  {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Haiti faces eighth straight year of economic decline despite IMF reform progress",
+   "url": "https://www.jamaicaobserver.com/2026/12/03/haiti-faces-eighth-straight-year-economic-decline-despite-imf-reform-progress/",
+   "date": "2026-12-03",
+   "publisher": "Jamaica Observer"
   },
   {
    "title": "Economy of Haiti",

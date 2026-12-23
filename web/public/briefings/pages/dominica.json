@@ -2,7 +2,7 @@
  "id": "dominica",
  "name": "Dominica",
  "asOf": "2026-12-22",
- "summary": "Dominica held an election on 16 December 2026, and the Dominica Labour Party won again, which gives Prime Minister Roosevelt Skerrit a seventh term. The opposition United Workers' Party returned to the House with four seats.",
+ "summary": "Dominica held an election on 16 December 2026, and the Dominica Labour Party won again, which gives Prime Minister Roosevelt Skerrit a seventh term. The opposition United Workers' Party returned to the House with four seats. The sale of citizenship, the main state income, ends in 2030.",
  "system": "Parliamentary republic",
  "leaders": [
   {
@@ -24,24 +24,28 @@
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy is small and depends on tourism, farming and financial services, including a scheme that sells citizenship to investors. Farming, especially bananas, is open to weather and price shocks. The World Bank counts growth of 3.7% in 2025 and forecasts about 2.8% a year for 2026 to 2028.",
+   "text": "The economy is small and depends on tourism, farming and financial services, and on a scheme that sells citizenship to investors and brings 58% of state revenue. In November 2026 Skerrit said that the scheme ends on 1 January 2030, as agreed with the European Union. Farming, especially bananas, is open to weather and price shocks. The World Bank counts growth of 3.7% in 2025, the International Monetary Fund 4.5%; both expect about 3% a year after that.",
    "refs": [
     5,
     6,
-    7
+    7,
+    8,
+    9,
+    10
    ]
   },
   {
    "title": "Foreign relations",
    "text": "In January 2026 Dominica agreed with the United States to accept migrants that the United States deports. In 2025 it signed a free movement agreement with Barbados, Belize and Saint Vincent and the Grenadines. It is a member of CARICOM and of the Organisation of Eastern Caribbean States.",
    "refs": [
-    5,
-    8
+    6,
+    11
    ]
   }
  ],
@@ -58,7 +62,7 @@
    "likelihood": "likely",
    "text": "Moderate growth continues: the World Bank forecasts 2.8% in 2026, 2.9% in 2027 and 2.8% in 2028.",
    "refs": [
-    7
+    8
    ]
   },
   {
@@ -66,7 +70,7 @@
    "text": "It is open whether the United Workers' Party can build on its better than expected result. It has four seats and gained a one-point swing; the next general election is due by December 2031.",
    "refs": [
     2,
-    10
+    13
    ]
   }
  ],
@@ -75,14 +79,21 @@
    "date": "2028-09",
    "text": "Latest date for the next presidential election, by Parliament",
    "refs": [
-    10
+    13
+   ]
+  },
+  {
+   "date": "2030-01-01",
+   "text": "The sale of citizenship to investors ends, as the prime minister announced in November 2026",
+   "refs": [
+    9
    ]
   },
   {
    "date": "2031-12",
    "text": "Latest date for the next general election",
    "refs": [
-    10
+    13
    ]
   }
  ],
@@ -116,9 +127,9 @@
    ],
    "refs": [
     2,
-    8,
-    15,
-    16
+    11,
+    18,
+    19
    ]
   },
   {
@@ -135,14 +146,14 @@
    "refs": [
     2,
     4,
-    16
+    19
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Dominica.",
   "refs": [
-   9
+   12
   ],
   "groups": []
  },
@@ -153,25 +164,25 @@
     "title": "Population",
     "text": "Dominica's population has stopped growing, mostly because of emigration: the 2011 census counted 69,325 people, and the UN estimates 65,500 now. A woman has 1.5 children on average, far below the 2.1 that keep a population stable. The UN expects the number of people to fall from there to 63,200 in 2050 and 49,100 in 2100. The median age rises from 37 to 42 in 2050, and the share of people over 65 from 13% to 19%. The share of working age falls from 69% to 66%.",
     "refs": [
-     5,
-     11
+     6,
+     14
     ]
    },
    {
     "title": "AI and work",
     "text": "The economy rests on tourism, farming and financial services, including the sale of citizenship to investors. Office work, such as in finance, is the kind of work that generative AI can change most, though the ILO expects changed tasks more often than lost jobs. Farming, especially bananas, is open to weather and price shocks. The World Bank warns that countries without reliable electricity, internet and skills can fall further behind with AI, so basic services come first on a small island.",
     "refs": [
-     8,
-     12,
-     13
+     11,
+     15,
+     16
     ]
    },
    {
     "title": "Climate and energy",
     "text": "The Caribbean is expected to see stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100. Dominica's economy has already shown how storms hit: Hurricane Dean in 2007 did significant damage to farming and to the roads. Bananas, once the main crop, are very open to weather and price shocks, and tourism, another main earner, is exposed to storm damage too.",
     "refs": [
-     8,
-     14
+     11,
+     17
     ]
    }
   ]
@@ -198,6 +209,12 @@
    "date": "2026-12-18"
   },
   {
+   "title": "Dominica's Skerrit wins re-election, extending 22-year rule",
+   "url": "https://www.devdiscourse.com/article/international/4022477-dominicas-skerrit-wins-re-election-extending-22-year-rule",
+   "date": "2026-12-17",
+   "publisher": "Reuters, Devdiscourse"
+  },
+  {
    "title": "Dominica",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392715411",
    "date": "2026-12-21"
@@ -211,6 +228,18 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Dominica to Close CBI Program, Sets Application Deadline",
+   "url": "https://www.imidaily.com/program-updates/dominica-eu-agree-cbi-wind-down-2030/",
+   "date": "2026-11-30",
+   "publisher": "IMI Daily"
+  },
+  {
+   "title": "Dominica's Economy Continued to Expand as Growth Accelerated to 4.5% in 2025-IMF",
+   "url": "https://pressroomopm.gov.dm/dominicas-economy-continued-to-expand-as-growth-accelerated-to-4-5-in-2025-imf/",
+   "date": "2026-03-29",
+   "publisher": "Office of the Prime Minister of Dominica"
   },
   {
    "title": "2026 in Dominica",

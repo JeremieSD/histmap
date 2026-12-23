@@ -2,7 +2,7 @@
  "id": "solomon-islands",
  "name": "Solomon Islands",
  "asOf": "2026-12-22",
- "summary": "Matthew Wale became prime minister in May 2026 after parliament ousted Jeremiah Manele. In November his government decided not to renew the security pact with China and signed a security agreement with Australia.",
+ "summary": "Matthew Wale became prime minister in May 2026 after parliament ousted Jeremiah Manele. In November his government signed a security treaty with Australia, and Australian media report that it lets the security pact with China end in 2027.",
  "system": "Parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,48 +19,55 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Parliament voted out Prime Minister Jeremiah Manele in a no-confidence vote on 7 May 2026, and on 15 May it elected Matthew Wale, leader of the Democratic Party. His party holds 11 of the 50 seats, and 11 more members are independents, so his government depends on support from other groups. Parties are small and often change sides, and no party won a majority in the 2019 or 2024 elections. The Ownership, Unity and Responsibility Party, the largest in parliament with 15 seats, led the government under Manele and now leads the opposition under Manasseh Sogavare.",
+   "text": "Parliament voted out Prime Minister Jeremiah Manele in a no-confidence vote on 7 May 2026, and on 15 May it elected Matthew Wale, leader of the Democratic Party. His party holds only 11 of the 50 seats, so he leads a coalition of six parties. Parties are small, and members often change sides: in September a minister filed a no-confidence motion against Wale and withdrew it before the vote. The government now wants to change the constitution, so that members who leave their party lose their seat. The Ownership, Unity and Responsibility Party, the largest at the 2024 election with 15 seats, led the government under Manele and now leads the opposition under Manasseh Sogavare.",
    "refs": [
     1,
     2,
     3,
     4,
     5,
-    6
+    6,
+    7,
+    8,
+    9
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Ties with China were a main issue in the 2024 campaign. On 24 November 2026 the government confirmed it will not renew its 2022 security pact with China, which ends in April 2027. The next day it signed a security agreement with Australia. In July it had signed a shiprider agreement with the United States, under which Solomon Islands police can use US Coast Guard ships.",
+   "text": "Ties with China were a main issue in the 2024 campaign. On 25 November 2026 the government signed a security treaty with Australia, which allows no foreign military base in the country. Australian media report that it will not renew its 2022 security pact with China, which ends in April 2027. Wale does not confirm this and speaks of talks with China that continue. In July it had signed a shiprider agreement with the United States, under which Solomon Islands police can use US Coast Guard ships.",
    "refs": [
     2,
-    4
+    4,
+    10
    ]
   },
   {
    "title": "Economy",
-   "text": "More than three-quarters of workers live from subsistence farming and fishing, and the country is among the poorest in the region. Rough timber is two-thirds of exports. The main aid donors are Australia, New Zealand, the EU, Japan and Taiwan. The World Bank forecasts growth of 2.9% in 2026. Cyclone Maila hit the islands on 1 April 2026.",
+   "text": "More than three-quarters of workers live from subsistence farming and fishing, and the country is among the poorest in the region. Rough timber is two-thirds of exports. Cyclone Maila hit the islands on 1 April 2026. The central bank cut its growth forecast for 2026 from 3.8% to 3%, because fishing and mining produced less and energy is expensive; the World Bank expects 2.9%. The central bank expects prices to rise by 5% to 6% at the end of the year.",
    "refs": [
     1,
     2,
-    7,
-    8
+    11,
+    12,
+    13
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "The security pact with China ends in April 2027, and the government has said it will not renew it. A security agreement with Australia was signed the day after that announcement.",
+   "text": "The security pact with China ends in April 2027. Australian media report that the government will not renew it, but Prime Minister Wale has not confirmed this. On 25 November 2026 he signed a treaty with Australia that rules out foreign military bases.",
    "refs": [
-    2
+    2,
+    10
    ]
   },
   {
    "likelihood": "likely",
-   "text": "Growth stays near 3%, with World Bank forecasts of 2.9% in 2026 and 3.2% in 2027 and 2028.",
+   "text": "Growth stays near 3%, with World Bank forecasts of 2.9% in 2026 and 3.2% in 2027 and 2028. The central bank expects 3% in 2026.",
    "refs": [
-    8
+    12,
+    13
    ]
   },
   {
@@ -76,16 +83,17 @@
  "calendar": [
   {
    "date": "2027-04",
-   "text": "The 2022 security pact with China expires; the government will not renew it",
+   "text": "The 2022 security pact with China ends; Australian media report that the government will not renew it",
    "refs": [
-    2
+    2,
+    10
    ]
   },
   {
    "date": "2028-04",
    "text": "General election, latest date",
    "refs": [
-    11
+    16
    ]
   }
  ],
@@ -99,10 +107,12 @@
   "seats": 50
  },
  "partiesNote": {
-  "text": "Eleven members are independents. Parties are small and often change sides, so who backs Wale's government is not always clear. Parties with one seat are listed too.",
+  "text": "The seats are those of the election in 2024; the members who are missing in this list were independents. Many members have joined another party since: the People First Party, for example, had grown to 11 members a year later. The six parties of Wale's coalition are shown as the government, also those with one seat.",
   "refs": [
    3,
-   4
+   4,
+   8,
+   23
   ]
  },
  "parties": [
@@ -121,7 +131,83 @@
    "refs": [
     3,
     6,
-    18
+    24
+   ]
+  },
+  {
+   "name": "Solomon Islands United Party",
+   "short": "UP",
+   "role": "government",
+   "position": null,
+   "seats": 6,
+   "aims": [
+    "Re-establish ties with Taiwan while keeping relations with China (2024 manifesto)",
+    "Make the economy less dependent on logging exports (2024 manifesto)",
+    "Repair the poor roads and bridges (2024 manifesto)"
+   ],
+   "refs": [
+    3,
+    8,
+    25
+   ]
+  },
+  {
+   "name": "People First Party",
+   "short": "PFP",
+   "role": "government",
+   "position": null,
+   "seats": 3,
+   "aims": [],
+   "refs": [
+    3,
+    8,
+    26
+   ]
+  },
+  {
+   "name": "Democratic Alliance Party",
+   "short": "DAP",
+   "role": "government",
+   "position": "Technocratic",
+   "seats": 1,
+   "aims": [],
+   "refs": [
+    3,
+    8,
+    27
+   ]
+  },
+  {
+   "name": "Umi for Change Party",
+   "short": "U4C",
+   "role": "government",
+   "position": "Economic liberal",
+   "seats": 1,
+   "aims": [
+    "Support the private sector",
+    "Remove the immunity of public officers"
+   ],
+   "refs": [
+    3,
+    8,
+    28
+   ]
+  },
+  {
+   "name": "Solomon Islands Party for Rural Advancement",
+   "short": "SIPRA",
+   "role": "government",
+   "position": null,
+   "seats": 1,
+   "aims": [
+    "Support small and medium businesses in tourism, farming and fishing with money and training (2024 manifesto)",
+    "Build fish canneries in Guadalcanal and Malaita, to export to Asia and Europe (2024 campaign)"
+   ],
+   "refs": [
+    3,
+    8,
+    29,
+    30
    ]
   },
   {
@@ -141,34 +227,6 @@
    ]
   },
   {
-   "name": "Solomon Islands United Party",
-   "short": "UP",
-   "role": "opposition",
-   "position": null,
-   "seats": 6,
-   "aims": [
-    "Re-establish ties with Taiwan while keeping relations with China (2024 manifesto)",
-    "Make the economy less dependent on logging exports (2024 manifesto)",
-    "Repair the poor roads and bridges (2024 manifesto)"
-   ],
-   "refs": [
-    3,
-    19
-   ]
-  },
-  {
-   "name": "People First Party",
-   "short": "PFP",
-   "role": "opposition",
-   "position": null,
-   "seats": 3,
-   "aims": [],
-   "refs": [
-    3,
-    20
-   ]
-  },
-  {
    "name": "Kadere Party",
    "short": "Kadere",
    "role": "opposition",
@@ -177,54 +235,15 @@
    "aims": [],
    "refs": [
     3,
-    21
-   ]
-  },
-  {
-   "name": "Democratic Alliance Party",
-   "short": "DAP",
-   "role": "opposition",
-   "position": "Technocratic",
-   "seats": 1,
-   "aims": [],
-   "refs": [
-    3,
-    22
-   ]
-  },
-  {
-   "name": "Umi for Change Party",
-   "short": "U4C",
-   "role": "opposition",
-   "position": "Economic liberal",
-   "seats": 1,
-   "aims": [
-    "Support the private sector",
-    "Remove the immunity of public officers"
-   ],
-   "refs": [
-    3,
-    23
-   ]
-  },
-  {
-   "name": "Solomon Islands Party for Rural Advancement",
-   "short": "SIPRA",
-   "role": "opposition",
-   "position": null,
-   "seats": 1,
-   "aims": [],
-   "refs": [
-    3,
-    24
+    31
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Solomon Islands. Some movements want more self-rule: one in Malaita Province wants a state of its own, one in Western Province wants autonomy, and one in Choiseul Province proposes a state of Choiseul within Bougainville.",
   "refs": [
-   9,
-   10
+   14,
+   15
   ],
   "groups": []
  },
@@ -235,8 +254,8 @@
     "title": "Population",
     "text": "A woman in Solomon Islands has 3.4 children on average. The UN expects the rate to fall to 2.6 in 2050 and to 2.0 in 2100, so the population keeps rising for the whole century: from about 858,000 now to 1.3 million in 2050 and 1.85 million in 2100. The median age is 21 and the UN expects 26 in 2050. Only 4% of people are 65 or older, so pensions are not yet the main question. The question is how to reach the new people. Sixty per cent live in places with fewer than 200 inhabitants and only 10% live in towns, so every new school or clinic serves very few people. About 120 languages are spoken across these small communities.",
     "refs": [
-     12,
-     13
+     17,
+     18
     ]
    },
    {
@@ -244,9 +263,9 @@
     "text": "Artificial intelligence is likely to touch the work of few people here, because more than three-quarters of workers live from subsistence farming and fishing, not from office work, which the ILO names as the work most exposed to AI. The World Bank sees the main gain for poorer countries in help such as medical diagnosis, advice for farmers and teaching. In Solomon Islands this depends on basic services: the road system is insufficient, there are no railways, and the settlements are small and far apart. Without reliable electricity and internet, the World Bank warns, AI can make the gap with richer countries wider.",
     "refs": [
      1,
-     13,
-     14,
-     15
+     18,
+     19,
+     20
     ]
    },
    {
@@ -254,9 +273,9 @@
     "text": "Sea level rise is already taking land. Between 1947 and 2014 six islands of the country disappeared and six more shrank by 20 to 62 per cent, and other reports count five islands lost. The WorldRiskReport 2021 ranked the country second in the world for disaster risk, and cyclones and squalls come with the northwesterly winds from November to April. Most people live in small settlements along the coast, so rising water and storms reach them directly. In 2023 the government and other Pacific island states called for an end to fossil fuels and a fast, fair move to renewable energy. One scheme for local communities lets islanders who cannot pay cash for solar lanterns pay in crops instead.",
     "refs": [
      1,
-     13,
-     16,
-     17
+     18,
+     21,
+     22
     ]
    }
   ]
@@ -293,6 +312,30 @@
    "date": "2026-12-20"
   },
   {
+   "title": "Trajectory of Constitutional Reform Efforts in Solomon Islands",
+   "url": "https://constitutionnet.org/news/voices/trajectory-constitutional-reform-efforts-solomon-islands",
+   "date": "2026-12-16",
+   "publisher": "ConstitutionNet"
+  },
+  {
+   "title": "Policy Statement of the Government for Reform, Empowerment, Accountability and Transformation (GREAT)",
+   "url": "https://immigration.gov.sb/wp-content/uploads/2026/07/GREAT-POLICY-1.pdf",
+   "date": "2026-07",
+   "publisher": "Government of Solomon Islands"
+  },
+  {
+   "title": "Solomon Islands domestic political squabbles could frustrate diplomatic engagement",
+   "url": "https://rfa.org/english/pacific/2026/09/08/no-confidence-withdrawn-solomon-islands/",
+   "date": "2026-09-08",
+   "publisher": "Radio Free Asia"
+  },
+  {
+   "title": "Australia makes new deal in Pacific after revelations over China treaty",
+   "url": "https://www.abc.net.au/news/2026-11-25/australia-signs-pact-with-solomon-islands-in-blow-to-china/107424550",
+   "date": "2026-11-25",
+   "publisher": "ABC News (Australia)"
+  },
+  {
    "title": "Economy of Solomon Islands",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1378398842",
    "date": "2026-10-04"
@@ -301,6 +344,12 @@
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
    "url": "https://data.worldbank.org/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "Monetary Policy Report, September 2026",
+   "url": "https://www.cbsi.com.sb/sites/default/files/2026-09/MONETARY%20POLICY%20REPORT%20-%20SEPT%202026%20PUBLICATION.pdf",
+   "date": "2026-09",
+   "publisher": "Central Bank of Solomon Islands"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -350,6 +399,12 @@
    "date": "2026-12-21"
   },
   {
+   "title": "SIPFP rallies behind unity to push national agenda",
+   "url": "https://theislandsun.com.sb/sipfp-rallies-behind-unity-to-push-national-agenda/",
+   "date": null,
+   "publisher": "The Island Sun"
+  },
+  {
    "title": "Statement of National Direction: The GREAT Coalition Government Policy Launch",
    "url": "https://solomons.gov.sb/wp-content/uploads/2026/07/PMS-POLICY-LAUNCH-REMARKS.pdf",
    "date": "2026-07-06",
@@ -366,11 +421,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Kadere Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032761",
-   "date": "2026-12-01"
-  },
-  {
    "title": "Democratic Alliance Party (Solomon Islands)",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389613667",
    "date": "2026-12-04"
@@ -383,6 +433,17 @@
   {
    "title": "Solomon Islands Party for Rural Advancement",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388990898",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "SIPRA Vows to Help Small and Medium Businesses",
+   "url": "https://sundayisles.islesmedia.net/sipra-vows-to-help-small-and-medium-businesses/",
+   "date": "2024-03-04",
+   "publisher": "Sunday Isles"
+  },
+  {
+   "title": "Kadere Party",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389032761",
    "date": "2026-12-01"
   }
  ]

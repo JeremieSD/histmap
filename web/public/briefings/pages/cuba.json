@@ -19,26 +19,31 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "The Communist Party of Cuba is the only legal party, and the constitution calls it the leading force of society and state. Each seat in the National Assembly has one candidate, and observers do not consider the elections democratic. Opposition and dissent are banned and repressed, and censorship is wide. Miguel Díaz-Canel is both president and first secretary. In March 2026 protesters set fire to a party office in Morón during demonstrations over blackouts, and five people were arrested.",
+   "text": "The Communist Party of Cuba is the only legal party, and the constitution calls it the leading force of society and state. Each seat in the National Assembly has one candidate, and observers do not consider the elections democratic. Opposition and dissent are banned and repressed, and censorship is wide. Miguel Díaz-Canel is both president and first secretary. In March 2026 protesters set fire to a party office in Morón during demonstrations over blackouts, and five people were arrested. In December the government pardoned 709 prisoners, the third round of the year; a rights group counted 14 people held for political reasons among those released.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "In January 2026 the United States put sanctions on oil sent to Cuba, after its strikes in Venezuela, and US president Donald Trump ordered tariffs on countries that export oil to the island. Mexico stopped its shipments. The energy minister said in May that diesel and fuel oil stocks were exhausted. Island-wide blackouts followed in July, August and September. Airlines stopped flights and Meliá closed 15 hotels. In June the party approved reforms with more private business, more autonomy for state firms and municipalities, and efforts to attract foreign investment.",
+   "text": "In January 2026 the United States put sanctions on oil sent to Cuba, after its strikes in Venezuela, and US president Donald Trump ordered tariffs on countries that export oil to the island. Mexico stopped its shipments. The energy minister said in May that diesel and fuel oil stocks were exhausted, and island-wide blackouts followed in July, August and September. The economy will shrink by about 12% in 2026, its fourth year of decline, and the economy minister put inflation above 34% in December. Most hotels closed. In June the National Assembly approved the reforms of the party, with more private business, more autonomy for state firms and municipalities, and efforts to attract foreign investment.",
    "refs": [
-    2
+    2,
+    6,
+    7
    ]
   },
   {
    "title": "Foreign relations",
-   "text": "Relations with the United States are tense. It put sanctions on Díaz-Canel in June and filed charges against the former party leader Raúl Castro in May over the 1996 shootdown of Brothers to the Rescue aircraft. Díaz-Canel said in March that Cuba was in talks with the Trump administration on the oil problem. Costa Rica broke relations in March, Ecuador expelled the Cuban ambassador, and Honduras and Jamaica ended agreements on Cuban medical staff. A Russian tanker brought oil in March.",
+   "text": "Relations with the United States are tense. It put sanctions on Díaz-Canel in June and filed charges against the former party leader Raúl Castro in May over the 1996 shootdown of Brothers to the Rescue aircraft. Díaz-Canel said in March that Cuba was in talks with the Trump administration on the oil problem, but on 16 December a deputy foreign minister said there was no dialogue and rejected US oversight of the economy. New US sanctions on 11 companies followed two days later. Costa Rica broke relations in March, Ecuador expelled the Cuban ambassador, and Honduras and Jamaica ended agreements on Cuban medical staff. A Russian tanker brought oil in March.",
    "refs": [
-    2
+    2,
+    6,
+    8
    ]
   }
  ],
@@ -55,15 +60,16 @@
    "text": "The next National Assembly election is due by March 2028, with one candidate per seat. The Assembly then chooses the president.",
    "refs": [
     3,
-    8,
-    9
+    12,
+    13
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is undecided whether the talks between Cuba and the United States bring any easing of the oil blockade. That depends on both governments.",
+   "text": "It is undecided whether Cuba and the United States return to talks on the oil blockade. In December 2026 Cuba said that there is no dialogue now, and that it does not accept US oversight of its economy as a condition.",
    "refs": [
-    2
+    2,
+    8
    ]
   },
   {
@@ -79,7 +85,7 @@
    "date": "2028-03",
    "text": "Latest date for the National Assembly election",
    "refs": [
-    8
+    12
    ]
   }
  ],
@@ -97,9 +103,9 @@
   "refs": [
    1,
    4,
-   17,
-   18,
-   19
+   21,
+   22,
+   23
   ]
  },
  "parties": [
@@ -132,16 +138,16 @@
     "National reconciliation through dialogue among Cubans"
    ],
    "refs": [
-    18
+    22
    ]
   }
  ],
  "armed": {
   "text": "No armed conflict is going on in Cuba, and gun crime is described as virtually nonexistent. The government does not publish official crime statistics, and it keeps a strong police presence and strict surveillance of citizens. On the Isla de la Juventud, a movement proposes independence or more autonomy.",
   "refs": [
-   5,
-   6,
-   7
+   9,
+   10,
+   11
   ],
   "groups": []
  },
@@ -153,8 +159,8 @@
     "text": "Cuba's population has been falling since 2006, because few children are born (about 1.5 per woman) and many people leave. The national statistics office counted 9.4 million people in 2025, well below the UN estimate of 10.9 million for 2026; the two counts differ in method. The UN expects 9.4 million in 2050 and 5.6 million in 2100. The median age rises from 42 to 50 in 2050, and the share of people over 65 from 18% to 30%. The share of working age falls from 68% to 58%. Cuba will have to support a large old population with a shrinking number of workers.",
     "refs": [
      1,
-     10,
-     11
+     14,
+     15
     ]
    },
    {
@@ -162,17 +168,18 @@
     "text": "In early 2026 only about 7% of Cubans aged 15 to 64 used a generative AI tool, against 18.8% in the world (a Microsoft estimate). The state adopted a Strategy for the Development of Artificial Intelligence in 2024, led by the Ministry of Communications, with priorities in ethics, skills, public administration and science. The World Bank says that missing reliable electricity, internet, data and skills can make AI widen the gap between countries. Cuba had island-wide blackouts in July, August and September 2026, so the grid is the first limit.",
     "refs": [
      2,
-     12,
-     13,
-     14
+     16,
+     17,
+     18
     ]
    },
    {
     "title": "Economy",
-    "text": "Cuba has been heavily in debt since the 1970s and 1980s and has defaulted on a large part of its sovereign debt since the 2010s, while creditors such as China (2011) and Russia (2014) forgave large sums. In 2026 the economy took a new blow: a US oil blockade from January led to exhausted fuel stocks and blackouts. In June the party approved reforms with more private business, more autonomy for state firms and efforts to attract foreign investment. Whether these reforms can work depends on whether fuel and power return.",
+    "text": "Cuba has been heavily in debt since the 1970s and 1980s and has defaulted on a large part of its sovereign debt since the 2010s, while creditors such as China (2011) and Russia (2014) forgave large sums. In 2026 the economy took a new blow: a US oil blockade from January led to exhausted fuel stocks and blackouts. In June the National Assembly approved reforms with more private business, more autonomy for state firms and efforts to attract foreign investment. Whether these reforms can work depends on whether fuel and power return.",
     "refs": [
      2,
-     15
+     7,
+     19
     ]
    },
    {
@@ -180,7 +187,7 @@
     "text": "Hurricanes are the main climate danger. The Caribbean is expected to see stronger hurricanes, longer dry seasons and a sea level 1.4 metres higher by 2100. A warming of 2 °C above pre-industrial levels would make extreme hurricane rainfall about three times as likely in Cuba. During Hurricane Irma the rain reached 10.8 inches an hour. Cuba is also hit by fuel supply problems: the country relies on imported oil, and the 2026 blackouts show how little room the grid has when a storm adds to the crisis.",
     "refs": [
      2,
-     16
+     20
     ]
    }
   ]
@@ -205,6 +212,30 @@
    "title": "Communist Party of Cuba",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392213724",
    "date": "2026-12-18"
+  },
+  {
+   "title": "Cuba pardons over 700 prisoners, including political detainees",
+   "url": "https://www.cp24.com/news/world/2026/12/16/cuba-pardons-over-700-prisoners-including-political-detainees/",
+   "date": "2026-12-16",
+   "publisher": "CP24, AFP"
+  },
+  {
+   "title": "Cuba sufrirá una caída económica peor que durante la pandemia, tras endurecimiento de sanciones de Estados Unidos",
+   "url": "https://www.nacion.com/el-mundo/cuba-sufrira-una-caida-economica-peor-que-durante/4FFJU4G6QZERDELEAFFOYGWUCY/story/",
+   "date": "2026-12-19",
+   "publisher": "La Nación (Costa Rica), AFP"
+  },
+  {
+   "title": "Cuba en datos: ¿Cómo van las Transformaciones Económicas y Sociales?",
+   "url": "http://www.cubadebate.cu/especiales/2026/12/11/cuba-en-datos-como-van-las-transformaciones-economicas-y-sociales/",
+   "date": "2026-12-11",
+   "publisher": "Cubadebate (state media)"
+  },
+  {
+   "title": "Cuba rejects US ‘tutelage’ as a condition for talks on Washington's energy blockade",
+   "url": "https://www.wcax.com/2026/12/16/cuba-rejects-us-tutelage-condition-talks-washingtons-energy-blockade/",
+   "date": "2026-12-16",
+   "publisher": "Associated Press, WCAX"
   },
   {
    "title": "List of ongoing armed conflicts",

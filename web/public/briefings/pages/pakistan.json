@@ -19,23 +19,26 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Shehbaz Sharif has led a coalition of his Pakistan Muslim League (N) and the Pakistan People's Party since March 2024. The 2024 election was widely doubted: the military was accused of rigging it, and the party of former prime minister Imran Khan, who was in jail at the time, lost its symbol and ran its candidates as independents. The leader of the opposition in the National Assembly is Mahmood Khan Achakzai, since January 2026. On 11 October 2026 the federal government declared an emergency in Khyber Pakhtunkhwa and replaced the provincial government of Khan's party with rule by the governor, accusing it of failing to combat the insurgency. In September Khan's sister Aleema Khanum was arrested on suspicion of plotting to mobilise his supporters.",
+   "text": "Shehbaz Sharif has led a coalition of his Pakistan Muslim League (N) and the Pakistan People's Party since March 2024. The 2024 election was widely doubted: the military was accused of rigging it, and the party of former prime minister Imran Khan, who was in jail at the time, lost its symbol and ran its candidates as independents. The leader of the opposition in the National Assembly is Mahmood Khan Achakzai, since January 2026. On 11 October 2026 the federal government declared an emergency in Khyber Pakhtunkhwa and replaced the provincial government of Khan's party with rule by the governor, accusing it of failing to combat the insurgency; parliament has extended this until 11 February 2027. In September Khan's sister Aleema Khanum was arrested on suspicion of plotting to mobilise his supporters.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "The economy has been recovering since 2025 from a long period of crisis. The World Bank says growth was 3.7% in the fiscal year 2025-26, led by services, and expects 3.8% in 2026-27 while energy prices stay high; inflation rose to 7.1% over that year. Public finances were strained by a sustained fall in the value of the rupee, and about 44.7% of people live below the poverty line of 4.20 US dollars a day. In July the United States put a 10% tariff on Pakistani exports and cited alleged forced labour in supply chains.",
+   "text": "The economy has been recovering since 2025 from a long period of crisis. The World Bank says growth was 3.7% in the fiscal year 2025-26, led by services, and expects 3.8% in 2026-27 while energy prices stay high; inflation rose to 7.1% over that year and to 9.7% in November 2026, and the central bank keeps its policy rate at 12%. Public finances were strained by a sustained fall in the value of the rupee, and about 44.7% of people live below the poverty line of 4.20 US dollars a day. In July the United States put a 10% tariff on Pakistani exports and cited alleged forced labour in supply chains.",
    "refs": [
     1,
-    5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11
    ]
   },
   {
@@ -65,8 +68,8 @@
    "likelihood": "likely",
    "text": "Growth stays modest: the World Bank expects 3.8% in 2026-27 and around 4.5% over the medium term if reforms stay limited, too little to cut poverty fast.",
    "refs": [
-    7,
-    8
+    8,
+    9
    ]
   },
   {
@@ -78,14 +81,22 @@
   },
   {
    "likelihood": "open",
-   "text": "It is open how long governor's rule in Khyber Pakhtunkhwa lasts. The federal government gave failure against insurgents as its reason, while the party that lost power is the main force in the province, and no end date has been announced.",
+   "text": "It is open how long governor's rule in Khyber Pakhtunkhwa lasts. Parliament extended it until 11 February 2027, and a minister expects two more months. He says that the provincial assembly then returns with limited powers, but not the old government.",
    "refs": [
     1,
-    4
+    4,
+    5
    ]
   }
  ],
  "calendar": [
+  {
+   "date": "2027-02-11",
+   "text": "Governor's rule in Khyber Pakhtunkhwa ends, unless parliament extends it again",
+   "refs": [
+    5
+   ]
+  },
   {
    "date": "2029-02-28",
    "text": "Latest date for the next parliamentary election",
@@ -98,7 +109,7 @@
    "date": "2029-03",
    "text": "Presidential election, due by this time",
    "refs": [
-    28
+    35
    ]
   }
  ],
@@ -133,7 +144,7 @@
    ],
    "refs": [
     2,
-    36
+    43
    ]
   },
   {
@@ -149,7 +160,7 @@
    ],
    "refs": [
     2,
-    37
+    44
    ]
   },
   {
@@ -164,8 +175,8 @@
    ],
    "refs": [
     2,
-    38,
-    39
+    45,
+    46
    ]
   },
   {
@@ -180,7 +191,7 @@
    ],
    "refs": [
     2,
-    40
+    47
    ]
   },
   {
@@ -194,7 +205,7 @@
    ],
    "refs": [
     2,
-    41
+    48
    ]
   },
   {
@@ -210,8 +221,8 @@
    ],
    "refs": [
     3,
-    5,
-    42
+    6,
+    49
    ]
   },
   {
@@ -220,24 +231,30 @@
    "role": "opposition",
    "position": "Islamist",
    "seats": 10,
-   "aims": [],
+   "aims": [
+    "A new Charter of Democracy between the government and the opposition",
+    "Changes of power only by constitutional means: it rejects governor's rule in Khyber Pakhtunkhwa",
+    "Settle political disputes by dialogue, with a closed session of parliament on security"
+   ],
    "refs": [
     2,
-    43
+    50,
+    51,
+    52
    ]
   }
  ],
  "armed": {
-  "text": "Insurgencies go on in Khyber Pakhtunkhwa, Balochistan and Sindh. The Khyber Pakhtunkhwa insurgency is fought by Islamist militant groups such as the Pakistani Taliban (TTP); Baloch separatist groups fight in Balochistan. Since February 2026 the state has also been at war with Afghanistan, which began with Pakistani air strikes on alleged Pakistani Taliban and Islamic State camps there; ceasefires in March and May only briefly reduced the fighting, which flared again in September. The Uppsala Conflict Data Program counted 3,308 deaths in armed conflict in 2025 and 3,649 in the first three quarters of 2026. Groups based in Pakistan also fight in the Kashmir insurgency.",
+  "text": "Insurgencies go on in Khyber Pakhtunkhwa, Balochistan and Sindh. The Khyber Pakhtunkhwa insurgency is fought by Islamist militant groups such as the Pakistani Taliban (TTP); Baloch separatist groups fight in Balochistan. Since February 2026 the state has also been at war with Afghanistan, which began with Pakistani air strikes on alleged Pakistani Taliban and Islamic State camps there; a three-day ceasefire in March and another in May only briefly reduced the fighting, which flared again in September. The Uppsala Conflict Data Program counted 3,308 deaths in armed conflict in 2025 and 3,649 in the first three quarters of 2026. Groups based in Pakistan also fight in the Kashmir insurgency.",
   "refs": [
-   9,
-   10,
-   11,
    12,
    13,
    14,
    15,
-   16
+   16,
+   17,
+   18,
+   19
   ],
   "groups": [
    {
@@ -246,18 +263,19 @@
     "stance": "fights",
     "kind": "Pakistani Taliban, Deobandi jihadists",
     "area": "Khyber Pakhtunkhwa; also Balochistan; leaders in eastern Afghanistan",
-    "strength": null,
+    "strength": "6,000 to 7,000 fighters in Afghanistan (2026, UN)",
     "aims": [
      "A legal system based on sharia in Pakistan, or at least in the tribal belt",
      "Semi-autonomy again for the former tribal areas, which were merged into Khyber Pakhtunkhwa in 2018"
     ],
-    "now": "Attacks the Pakistani armed forces, government targets and civilians, with suicide bombings, and stepped up attacks in Khyber Pakhtunkhwa and Balochistan in 2026. Pakistan says its presence in Afghanistan is the reason for strikes there. A UN report of July 2024 called it the largest terrorist group in Afghanistan.",
+    "now": "Attacks the Pakistani armed forces, government targets and civilians, with suicide bombings, mostly in Khyber Pakhtunkhwa. The UN calls it the most active terrorist group based in Afghanistan, with attacks at their highest level since May 2022. Pakistan says its presence there is the reason for the strikes.",
     "refs": [
-     10,
-     17,
-     18,
-     19,
-     20
+     13,
+     20,
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
@@ -273,7 +291,7 @@
     "now": "Claimed the suicide bombing of a train carrying soldiers in Quetta on 24 May 2026, which killed at least 30 people. It attacks soldiers, police, schools and infrastructure projects, and has attacked Chinese civilians. Pakistan, China, Iran, the UK, the US and the EU list it as a terrorist group.",
     "refs": [
      1,
-     14
+     17
     ]
    },
    {
@@ -287,7 +305,7 @@
     "now": "Fights in the same alliance as the BLA (Baloch Raaji Aajoi Sangar). Its militants attacked the Reko Diq mine on 5 December 2026 and killed eight people, among them two South Africans and an Australian.",
     "refs": [
      1,
-     15
+     18
     ]
    },
    {
@@ -302,11 +320,11 @@
     ],
     "now": "Formed in April 2025 under Hafiz Gul Bahadur. It carried out a suicide car bomb attack on a Federal Constabulary base on 4 September 2025, and is one of the groups in the war of 2026. A UN Security Council report says Al-Qaeda in the Indian Subcontinent trains it.",
     "refs": [
-     10,
-     21,
-     22,
-     23,
-     24
+     13,
+     25,
+     26,
+     27,
+     28
     ]
    },
    {
@@ -320,9 +338,9 @@
     "now": "Claimed the attack on the headquarters of the Sindh Rangers in Karachi on 27 June 2026, which killed three Rangers and six militants. Pakistan answered with air strikes in eastern Afghanistan the next day. It rejoined the TTP in 2020 and is a party to the war of 2026.",
     "refs": [
      1,
-     10,
-     11,
-     25
+     13,
+     14,
+     29
     ]
    },
    {
@@ -337,8 +355,8 @@
     ],
     "now": "Attacks Shia Muslims, politicians and government employees in Afghanistan and Pakistan. Pakistani strikes on its alleged camps in Afghanistan opened the war of 2026.",
     "refs": [
-     10,
-     26
+     13,
+     30
     ]
    },
    {
@@ -347,13 +365,14 @@
     "stance": "other",
     "kind": "Kashmir jihadist group",
     "area": "Based in Muridke, Punjab; attacks in Indian-administered Kashmir and India",
-    "strength": null,
+    "strength": "Up to 5,000 members (2024, US State Department)",
     "aims": [
      "Merge the whole of Kashmir with Pakistan"
     ],
     "now": "Held responsible for attacks on civilians in India, among them Pahalgam in 2025 and Kulgam in 2026. The UN lists it as a terrorist group. It has been supported by Pakistan's intelligence service, the ISI, and is often viewed as a proxy militant organisation used by Pakistan against India.",
     "refs": [
-     12
+     15,
+     31
     ]
    },
    {
@@ -362,13 +381,14 @@
     "stance": "other",
     "kind": "Kashmir jihadist group",
     "area": "Based in Bahawalpur, Pakistan; attacks in Kashmir and the rest of India",
-    "strength": null,
+    "strength": "About 500 members (2024, US State Department)",
     "aims": [
      "Separate Jammu and Kashmir from India and join it to Pakistan"
     ],
     "now": "Led by Masood Azhar. Pakistan banned it in 2002, but it is alleged that the ban was a formality: its arrested leaders were released and allowed to re-form under new names, and the ISI helped to create it.",
     "refs": [
-     27
+     32,
+     33
     ]
    },
    {
@@ -377,13 +397,14 @@
     "stance": "other",
     "kind": "Kashmir Islamist group",
     "area": "Based in Muzaffarabad, in Pakistani-administered Kashmir; fights in the Kashmir insurgency",
-    "strength": null,
+    "strength": "Up to 1,500 members (2024, US State Department)",
     "aims": [
      "Separate Kashmir from India and merge it with Pakistan"
     ],
     "now": "Has fought in Kashmir since 1989 and is seen as the military wing of Jamaat-e-Islami Kashmir. The US, the EU, India and Canada list it as a terrorist group.",
     "refs": [
-     13
+     16,
+     34
     ]
    }
   ]
@@ -395,35 +416,35 @@
     "title": "Population",
     "text": "The UN counts about 259 million people in 2026 (the census of 2023 found 247.5 million) and expects 372 million in 2050 and 511 million in 2100, still growing. The fertility rate is 3.4 children per woman and should fall to 2.6 in 2050 and 1.9 only by 2100. The median age is 21 and rises to 26 by 2050. About 3.5 million people enter the workforce each year, and one in six of them finds no work. A population that grows by about 2.1% a year makes it hard to lift poverty even when the economy grows, and over 20 million children were out of school before the 2022 floods.",
     "refs": [
-     8,
-     29,
-     30
+     9,
+     36,
+     37
     ]
    },
    {
     "title": "AI and work",
     "text": "In early 2026, 11% of people aged 15 to 64 used a generative AI tool, against 18.8% worldwide in mid-2026, and the ILO counts 19% of workers in jobs that AI can change. Most of the 17.7 million new jobs since 2018 are informal, low-paid or self-employed, so AI is more likely to change city offices than the work of most people. The state approved a National Artificial Intelligence Policy in July 2025, with six pillars including workforce readiness and infrastructure, and a Pakistan Digital Authority was set up under a 2025 law. Schools are a limit: more than a fifth of children were out of school before 2022.",
     "refs": [
-     8,
-     31,
-     32,
-     33
+     9,
+     38,
+     39,
+     40
     ]
    },
    {
     "title": "Economy",
     "text": "The World Bank says that growth of 3.7% in 2025-26 is too slow for the number of new workers: productivity grew just 0.4% a year from 2014 to 2024, and real wages fell by 3.4% a year from 2018-19 to 2024-25. On the national line the poverty rate rose from 22% to 29%, about 70 million people. The World Bank expects growth of around 4.5% over the medium term if reforms stay limited, so poverty is likely to fall only slowly. S&P and Moody's raised the credit rating in 2026, as the deficit narrowed to 2.6% of GDP.",
     "refs": [
-     8
+     9
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Pakistan ranked fifth among the countries hit by extreme weather from 1999 to 2018. The floods of 2022, to which climate change contributed, affected over 30 million people, and in May 2022 a heatwave reached 51 degrees. Melting Himalayan glaciers affect the rivers that farming depends on. Nearly two thirds of electricity in 2021 came from oil and gas, 30% from hydropower and 6% from nuclear power. Installed renewable capacity reached 17.5 GW in 2025, of which 3.7 GW is solar, and a government aim is 30% renewable power by 2030. The country has committed to cut projected emissions by 50% by 2030 but had set no net-zero year as of 2021.",
     "refs": [
-     5,
-     34,
-     35
+     6,
+     41,
+     42
     ]
    }
   ]
@@ -450,6 +471,12 @@
    "date": "2026-12-01"
   },
   {
+   "title": "K-P Assembly to be restored with limited powers after six months of governor's rule: Tariq Fazal",
+   "url": "https://tribune.com.pk/story/2646205/1",
+   "date": "2026-12-18",
+   "publisher": "The Express Tribune"
+  },
+  {
    "title": "Pakistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392801877",
    "date": "2026-12-22"
@@ -469,6 +496,18 @@
    "url": "https://www.worldbank.org/en/country/pakistan/overview",
    "date": null,
    "publisher": "World Bank"
+  },
+  {
+   "title": "Inflation Monitor November 2026",
+   "url": "https://www.sbp.org.pk/assets/document/publications/Inflation_Monitor_-_November_2026.pdf",
+   "date": "2026-12-04",
+   "publisher": "State Bank of Pakistan"
+  },
+  {
+   "title": "State Bank of Pakistan holds policy rate unchanged at 12pc in last MPC of 2026",
+   "url": "https://en.dailypakistan.com.pk/14-Dec-2026/state-bank-of-pakistan-holds-policy-rate-unchanged-at-12pc-in-last-mpc-of-2026",
+   "date": "2026-12-14",
+   "publisher": "Daily Pakistan"
   },
   {
    "title": "List of ongoing armed conflicts",
@@ -533,6 +572,12 @@
    "publisher": "ACLED"
   },
   {
+   "title": "Seventeenth report of the Analytical Support and Sanctions Monitoring Team (Taliban sanctions)",
+   "url": "https://documents.un.org/api/symbol/access?s=S/2026/928&l=en&t=pdf",
+   "date": "2026-12-03",
+   "publisher": "United Nations Security Council"
+  },
+  {
    "title": "Ittihad-ul-Mujahideen Pakistan",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1392557524",
    "date": "2026-12-20"
@@ -564,9 +609,27 @@
    "date": "2026-11-26"
   },
   {
+   "title": "Country Report on Terrorism 2024: Lashkar-e-Tayyiba (LeT)",
+   "url": "https://www.ecoi.net/en/document/2145076.html",
+   "date": "2026-05-01",
+   "publisher": "US Department of State, on ecoi.net"
+  },
+  {
    "title": "Jaish-e-Mohammed",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388123727",
    "date": "2026-11-26"
+  },
+  {
+   "title": "Country Report on Terrorism 2024: Jaish-e-Mohammed (JeM)",
+   "url": "https://www.ecoi.net/en/document/2145073.html",
+   "date": "2026-05-01",
+   "publisher": "US Department of State, on ecoi.net"
+  },
+  {
+   "title": "Country Report on Terrorism 2024: Hizbul Mujahideen (HM)",
+   "url": "https://www.ecoi.net/en/document/2145067.html",
+   "date": "2026-05-01",
+   "publisher": "US Department of State, on ecoi.net"
   },
   {
    "title": "List of next general elections",
@@ -649,6 +712,18 @@
    "title": "Jamiat Ulema-e-Islam – F",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1389009175",
    "date": "2026-12-01"
+  },
+  {
+   "title": "Fazl rejects rationale for K-P governor's rule",
+   "url": "https://tribune.com.pk/story/2636019/fazl-rejects-rationale-for-k-p-governors-rule",
+   "date": "2026-10-21",
+   "publisher": "The Express Tribune"
+  },
+  {
+   "title": "Fazl calls for new Charter of Democracy",
+   "url": "https://tribune.com.pk/story/2637500/fazl-calls-for-new-charter-of-democracy",
+   "date": "2026-10-29",
+   "publisher": "The Express Tribune"
   }
  ]
 }
