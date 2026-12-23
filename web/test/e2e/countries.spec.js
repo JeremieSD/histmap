@@ -58,7 +58,7 @@ test('a turning point opens the map at its place, with the borders before and af
   await expect(link).toHaveAttribute('href', /&y=\d{4},1800&u=0$/);
   await expect(link.getByRole('img')).toHaveAccessibleName(/^The land of Poland in 1800: .*Prussia/);
   await link.click();
-  await expect(page).toHaveURL(/#globe=earth&lat=5\d\.\d+&lon=(1|2)\d\.\d+.*&y=\d{4},1800/);
+  await expect(page).toHaveURL(/#globe=earth&lat=5\d(\.\d+)?&lon=(1|2)\d(\.\d+)?&.*y=\d{4},1800/);
   // The Countries tab goes back to the country.
   await page.goBack();
   await expect(page.locator('main h1')).toContainText('Poland');

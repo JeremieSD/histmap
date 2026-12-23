@@ -1142,7 +1142,7 @@ test('a click on a country name of the today map opens its page in the Countries
   const at = await topPoint(page, 'country-names', { name: 'Kingdom of Spain' });
   const box = await page.locator('#map canvas').first().boundingBox();
   await page.mouse.click(box.x + at.x, box.y + at.y);
-  await expect(page).toHaveURL(/countries\.html#spain$/);
+  await expect(page).toHaveURL(/\/country\/spain$/);
   await expect(page.locator('main h1')).toContainText('Spain');
 });
 
