@@ -1,8 +1,8 @@
 {
  "id": "dominican-republic",
  "name": "Dominican Republic",
- "asOf": "2026-12-23",
- "summary": "The Dominican Republic is stable under President Luis Abinader, whose party holds a large majority in both houses. Growth is expected to pick up after a weak 2025, and the border with Haiti is a main concern.",
+ "asOf": "2026-12-30",
+ "summary": "The Dominican Republic is governed by President Luis Abinader, whose Modern Revolutionary Party holds a large majority in both houses. Growth is expected to pick up after a weak 2025, and the border with Haiti is a main concern.",
  "system": "Presidential republic",
  "leaders": [
   {
@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Luis Abinader of the Modern Revolutionary Party won a second term in the first round on 19 May 2024. His party and its allies hold 146 of 190 seats in the Chamber of Deputies and 26 of 32 Senate seats. After the vote he announced a constitutional reform. The main opposition is the People's Force of former president Leonel Fernández, with 28 deputies, and the Dominican Liberation Party, which ruled from 2004 to 2020, with 13. In December 2026 the Senate passed the 2027 budget by 24 votes to two, against the People's Force.",
+   "text": "Luis Abinader of the Modern Revolutionary Party won a second term in the first round on 19 May 2024. His party and its allies hold 146 of 190 seats in the Chamber of Deputies, and his party alone holds 26 of 32 Senate seats. After the vote he announced a constitutional reform. The main opposition is the People's Force of former president Leonel Fernández, with 28 deputies, and the Dominican Liberation Party, which ruled from 2004 to 2020, with 13. In December 2026 the Senate passed the 2027 budget by 24 votes to two, against the People's Force.",
    "refs": [
     1,
     2,
@@ -30,7 +30,7 @@
   },
   {
    "title": "Economy",
-   "text": "Growth slowed to 2.1% in 2025 after 5% in 2024. Activity grew 4.7% in the first ten months of 2026, says the central bank, and the World Bank expects the same for the year. Inflation was 4.91% in November 2026, back inside the bank's target range. Tourism, free-trade zones, mining and remittances from the large diaspora support the economy. Informal work and unequal income are long-term problems. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
+   "text": "Growth slowed to 2.1% in 2025 after 5% in 2024. Activity grew 4.7% in the first ten months of 2026, says the central bank, and the World Bank expects the same for the year. Inflation was 4.91% in November 2026, back inside the bank's target range. Tourism, free-trade zones, mining and remittances support the economy. Informal work and unequal income are long-term problems. In July 2026 the United States put a 12.5% tariff on the country, citing alleged forced labour in supply chains.",
    "refs": [
     1,
     6,
@@ -43,11 +43,12 @@
   },
   {
    "title": "Security",
-   "text": "Migration from Haiti is a major issue. In October 2026, amid a Salvadoran military intervention in Haiti, the government sent two more battalions with heavy equipment and artillery to the border, where it already had about 11,000 men. In May 2026 it agreed with the United States to host migrants that the United States deports. In February a nationwide blackout followed a fault in a transmission line.",
+   "text": "Migration from Haiti is a major issue. In October 2026, amid a Salvadoran military intervention in Haiti, the government sent two more battalions with heavy equipment and artillery to the border, where it already had about 11,000 men. In May 2026 it agreed with the United States to host migrants that the United States deports. On 26 December authorities in Bajos de Haina seized 70,000 gallons of diesel from the Comoros-flagged ship Grace, on suspicion that it was bound for Cuba, which the United States has put under a fuel blockade. In February a nationwide blackout followed a fault in a transmission line.",
    "refs": [
     1,
     6,
-    12
+    12,
+    13
    ]
   }
  ],
@@ -56,23 +57,23 @@
    "likelihood": "likely",
    "text": "Growth recovers, according to the World Bank forecast: 4.7% in 2026 and 4.4% in 2027, driven by investment, construction, tourism and remittances.",
    "refs": [
-    8,
     9
    ]
   },
   {
    "likelihood": "likely",
-   "text": "The president and Congress are elected together on 21 May 2028. The ruling party starts with a large majority, but the main parties have not yet named their candidates for the presidency.",
+   "text": "The president, vice president and Congress are to be elected together on 21 May 2028. The ruling party goes into the vote with a large majority.",
    "refs": [
     2,
-    16
+    3
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open how far the 12.5% US tariff and the Haiti border situation affect the economy and security. That depends on US trade policy and on events in Haiti.",
+   "text": "It is open how far the 12.5% US tariff and the Haiti border situation affect the economy and security. That depends on US trade policy, which can lift or keep the tariff, and on events in Haiti, where a Salvadoran military force has intervened.",
    "refs": [
-    6
+    6,
+    12
    ]
   }
  ],
@@ -127,7 +128,7 @@
    ],
    "refs": [
     2,
-    23
+    24
    ]
   },
   {
@@ -143,7 +144,7 @@
    ],
    "refs": [
     2,
-    24
+    25
    ]
   },
   {
@@ -160,9 +161,9 @@
    "refs": [
     2,
     3,
-    25,
     26,
-    27
+    27,
+    28
    ]
   },
   {
@@ -178,20 +179,20 @@
    ],
    "refs": [
     2,
-    28,
     29,
-    30
+    30,
+    31
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict is going on in the Dominican Republic. In October 2026 it sent two more battalions with heavy equipment and artillery to its border with Haiti, amid the Salvadoran military intervention there. About 11,000 men already guarded the border. There were 1,237 recorded homicides in 2023, or 11.5 per 100,000 people, a drop of about 152 from the year before. An advocacy group in Cibao, called MiCibao, argues for autonomy or a separate state, the República del Cibao.",
+  "text": "No armed conflict is going on in the Dominican Republic. In October 2026 it sent two more battalions with heavy equipment and artillery to its border with Haiti, amid the Salvadoran military intervention there. About 11,000 men already guarded the border. There were 1,237 recorded homicides in 2023, or 11.5 per 100,000 people, a drop of about 152 from the year before. An advocacy group called MiCibao argues for autonomy of the Cibao region or a separate state, the República del Cibao.",
   "refs": [
    6,
    12,
-   13,
    14,
-   15
+   15,
+   16
   ],
   "groups": []
  },
@@ -200,19 +201,20 @@
   "parts": [
    {
     "title": "Population",
-    "text": "A woman has 2.2 children on average, close to the 2.1 that keep a population stable, and the UN expects the rate to fall to 1.9 in 2050 and 1.7 in 2100. The number of people still grows from 11.6 million now (the World Bank says nearly 11 million) to 13.0 million in 2050 and peaks near 13.2 million in 2061, then falls to 11.7 million in 2100. The country is young, with a median age of 29, but the share of people over 65 almost doubles, from 8% in 2026 to 15% in 2050. The share of working age stays at 66%. Fast ageing starts to matter after 2050.",
+    "text": "A woman has 2.2 children on average, close to the 2.1 that keep a population stable, and the UN expects the rate to fall to 1.9 in 2050 and 1.7 in 2100. The number of people still grows from 11.6 million now to 13.0 million in 2050 and peaks near 13.2 million in 2061, then falls to 11.7 million in 2100. The country is young, with a median age of 29, but the share of people over 65 almost doubles, from 8% in 2026 to 15% in 2050. The share of working age stays at 66%. Fast ageing starts to matter after 2050.",
     "refs": [
      17
     ]
    },
    {
     "title": "AI and work",
-    "text": "About 26% of workers in the Dominican Republic have an occupation that generative AI can change, and 1.1% one in which most tasks can be automated (ILO, 2025). Use is above the world average: 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world. The state launched its National AI Strategy (ENIA) in October 2023, under the National Innovation Policy 2030, with a focus on talent, infrastructure and ethics. It also runs Taína, a public-service agent that answers citizens' questions about procedures. The World Bank says that the country must raise productivity and match education to labour market needs.",
+    "text": "About 26% of workers in the Dominican Republic have an occupation that generative AI can change, and 1.1% one in which most tasks can be automated (ILO, 2025). Use is above the world average: by a Microsoft estimate, 25% of people aged 15 to 64 used a generative AI tool in early 2026, against 18.8% in the world. The ILO says that changed tasks are more likely than lost jobs. The state launched its National AI Strategy (ENIA) in October 2023, under the National Innovation Policy 2030, with a focus on talent, infrastructure and ethics. It also runs Taína, a public-service agent that answers citizens' questions about procedures. The World Bank says that the country must raise productivity and match education to labour market needs.",
     "refs": [
      9,
      18,
      19,
-     20
+     20,
+     21
     ]
    },
    {
@@ -228,8 +230,8 @@
     "refs": [
      1,
      9,
-     21,
-     22
+     22,
+     23
     ]
    }
   ]
@@ -237,13 +239,13 @@
  "sources": [
   {
    "title": "Dominican Republic",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392111392",
-   "date": "2026-12-17"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393515587",
+   "date": "2026-12-27"
   },
   {
    "title": "Chamber of Deputies of the Dominican Republic",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391923979",
-   "date": "2026-12-16"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393579905",
+   "date": "2026-12-27"
   },
   {
    "title": "2024 Dominican Republic general election",
@@ -252,8 +254,8 @@
   },
   {
    "title": "Modern Revolutionary Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391483274",
-   "date": "2026-12-14"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393753742",
+   "date": "2026-12-28"
   },
   {
    "title": "Senado aprueba el Presupuesto 2027 de RD$2.08 billones",
@@ -263,13 +265,13 @@
   },
   {
    "title": "2026 in the Dominican Republic",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1385479572",
-   "date": "2026-11-13"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393663426",
+   "date": "2026-12-28"
   },
   {
    "title": "Economy of the Dominican Republic",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391195281",
-   "date": "2026-12-12"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393275264",
+   "date": "2026-12-25"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
@@ -301,24 +303,24 @@
    "publisher": "Presidency of the Dominican Republic"
   },
   {
+   "title": "Portal:Current events/2026 December 26",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393723244",
+   "date": "2026-12-28"
+  },
+  {
    "title": "List of ongoing armed conflicts",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
-   "date": "2026-12-19"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393951897",
+   "date": "2026-12-30"
   },
   {
    "title": "List of active separatist movements in North America",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390412986",
-   "date": "2026-12-09"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393209424",
+   "date": "2026-12-25"
   },
   {
    "title": "Crime in the Dominican Republic",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1373376598",
    "date": "2026-09-05"
-  },
-  {
-   "title": "List of next general elections",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392804757",
-   "date": "2026-12-22"
   },
   {
    "title": "UN World Population Prospects 2024, medium projection, by Our World in Data",
@@ -338,7 +340,13 @@
   {
    "title": "OECD.AI: national AI policies of the Dominican Republic",
    "url": "https://oecd.ai/en/dashboards/national/dominican-republic",
-   "date": "2026-12-22"
+   "date": "2026-12-30"
+  },
+  {
+   "title": "One in four jobs at risk of being transformed by GenAI",
+   "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+   "date": "2025-05-20",
+   "publisher": "International Labour Organization"
   },
   {
    "title": "Climate change in the Caribbean",
@@ -357,8 +365,8 @@
   },
   {
    "title": "Country Alliance (Dominican Republic)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391483900",
-   "date": "2026-12-14"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393755371",
+   "date": "2026-12-28"
   },
   {
    "title": "People's Force",

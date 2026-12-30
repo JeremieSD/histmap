@@ -1,8 +1,8 @@
 {
  "id": "malaysia",
  "name": "Malaysia",
- "asOf": "2026-12-23",
- "summary": "Anwar Ibrahim's unity government lost a main partner on 21 December 2026, when Barisan Nasional withdrew its support. Anwar says that 126 of 218 members of parliament still back him. A general election is due by February 2028.",
+ "asOf": "2026-12-30",
+ "summary": "Anwar Ibrahim's unity government lost a main partner on 21 December 2026, when Barisan Nasional withdrew its support. On 27 December its leader said that its ministers stay in the cabinet, at the King's direction. A general election is due by February 2028.",
  "system": "Federal parliamentary constitutional monarchy",
  "leaders": [
   {
@@ -19,7 +19,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "No bloc won a majority in 2022, so Anwar Ibrahim formed a unity government of Pakatan Harapan, Barisan Nasional and parties from Sarawak and Sabah. The two main partners drifted apart in 2026: Barisan Nasional ran alone in Johor and won by a landslide on 11 July, and joined the opposition Perikatan Nasional to win Negeri Sembilan on 1 August. On 21 December Anwar replaced UMNO president Ahmad Zahid Hamidi as deputy prime minister with another UMNO politician, Mohamed Khaled Nordin. UMNO, the main party of Barisan Nasional, then refused all cabinet posts, and the bloc withdrew its support. Khaled obeyed his party and gave up his post as defence minister, and UMNO says that all its ministers have sent their resignations. Anwar has put off a new cabinet. In the opposition, PAS broke with Bersatu in June.",
+   "text": "No bloc won a majority in 2022, so Anwar Ibrahim formed a unity government of Pakatan Harapan, Barisan Nasional and Sarawak and Sabah parties. The two main partners drifted apart in 2026: Barisan Nasional ran alone in Johor and won by a landslide on 11 July, and allied with the opposition Perikatan Nasional to win Negeri Sembilan on 1 August. On 21 December Anwar replaced UMNO president Ahmad Zahid Hamidi as deputy prime minister with another UMNO politician, Mohamed Khaled Nordin. Barisan Nasional then withdrew its support. On 27 December Zahid said that its ministers and deputy ministers will stay in the cabinet, in line with a directive of King Ibrahim Iskandar. Of its 30 members of parliament, 26 sit with the opposition. On 12 December the Sarawak coalition GPS won 77 of 82 seats in the state election.",
    "refs": [
     1,
     2,
@@ -29,7 +29,9 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11
    ]
   },
   {
@@ -37,15 +39,15 @@
    "text": "Malaysia lives on trade and manufacturing, with exports from semiconductors to palm oil and liquefied natural gas. On 24 July 2026 the United States imposed a 10% tariff, citing alleged forced labour in supply chains. In April the government agreed with Australia that Petronas supplies fuel to Australia, while Australia gives Malaysia priority for its gas exports. Growth was 5.2% in 2025 and 5.6% in the first nine months of 2026, and the central bank expects more than 5% for the year. Inflation is low: 1.4% in 2025 and 1.9% in November 2026, says the statistics department.",
    "refs": [
     1,
-    10,
-    11,
     12,
-    13
+    13,
+    14,
+    15
    ]
   },
   {
    "title": "Society",
-   "text": "Smoke from Indonesian fires brought heavy haze in August to October 2026. Schools closed in several states, and a state of emergency began in Serian, Sarawak. The government blocked the apps Grindr and Blued in February in a move against LGBTQ activities. In September it began to send about 5,000 Rohingya refugees back to Myanmar, which had agreed to take them. From December the Online Safety Act requires age checks for users of social media under 16.",
+   "text": "Smoke from Indonesian fires brought heavy haze in August to October 2026. Schools closed in several states, and a state of emergency began in Serian, Sarawak. In September it began to send about 5,000 Rohingya refugees back to Myanmar, which had agreed to take them. From December the Online Safety Act requires age checks for users of social media under 16.",
    "refs": [
     1
    ]
@@ -61,11 +63,12 @@
  "expected": [
   {
    "likelihood": "open",
-   "text": "It is open whether Anwar's government lasts until the end of its term. It depends on the parties from Sarawak and Sabah, independents and some Bersatu members, and on how many Barisan Nasional members stay with him. An early election is possible.",
+   "text": "It is open whether Anwar's government lasts until the end of its term. Anwar says that 126 of 218 members of parliament support him, among them the Sarawak and Sabah parties and some Bersatu members. It depends on whether they hold, and on whether Barisan Nasional keeps its ministers in the cabinet. An early election is possible.",
    "refs": [
     5,
     6,
-    7
+    7,
+    11
    ]
   },
   {
@@ -74,9 +77,9 @@
    "refs": [
     2,
     3,
-    11,
     13,
-    18
+    15,
+    20
    ]
   },
   {
@@ -108,14 +111,15 @@
   "seats": 222
  },
  "partiesNote": {
-  "text": "Parties sit in coalitions, and the balance is changing now. UMNO leads Barisan Nasional, which withdrew its support on 21 December 2026, and all its ministers have resigned, the party says. Bersatu has split: 6 members loyal to Muhyiddin Yassin support the government, and 13 follow Hamzah Zainudin. Seven People's Justice Party members of the Rafizi group have unclear status.",
+  "text": "Parties sit in coalitions, and the balance is changing now. UMNO leads Barisan Nasional, which withdrew its support on 21 December 2026. On 27 December it said that its ministers stay in the cabinet, at the King's direction. Bersatu has split: 6 members loyal to Muhyiddin Yassin support the government, and 13 follow Hamzah Zainudin. Seven People's Justice Party members of the Rafizi group have unclear status.",
   "refs": [
    2,
    3,
    5,
    6,
    9,
-   28
+   11,
+   30
   ]
  },
  "parties": [
@@ -132,8 +136,8 @@
    ],
    "refs": [
     2,
-    29,
-    30
+    31,
+    32
    ]
   },
   {
@@ -148,7 +152,7 @@
    ],
    "refs": [
     2,
-    28
+    30
    ]
   },
   {
@@ -164,9 +168,9 @@
    "refs": [
     2,
     5,
-    31,
-    32,
-    33
+    33,
+    34,
+    35
    ]
   },
   {
@@ -181,7 +185,7 @@
    ],
    "refs": [
     4,
-    34
+    36
    ]
   },
   {
@@ -196,7 +200,7 @@
    ],
    "refs": [
     2,
-    35
+    37
    ]
   },
   {
@@ -206,16 +210,16 @@
    "position": "Sabah regionalist",
    "seats": 7,
    "aims": [
-    "Raise Sabah's revenue to RM10 billion by 2030 and start the first wealth fund of the state",
+    "Raise Sabah's revenue to RM10 billion by 2030 and start the first wealth fund of the state (2025 state election manifesto)",
     "Assert Sabah's rights under the Malaysia Agreement of 1963, with the special allocation of 40%",
     "Better water and electricity supply, digital connections and rural infrastructure",
     "Expand the monthly aid of RM300"
    ],
    "refs": [
     2,
-    36,
-    37,
-    38
+    38,
+    39,
+    40
    ]
   },
   {
@@ -232,7 +236,7 @@
    "refs": [
     2,
     4,
-    39
+    41
    ]
   },
   {
@@ -247,8 +251,8 @@
    ],
    "refs": [
     3,
-    40,
-    41
+    42,
+    43
    ]
   },
   {
@@ -270,7 +274,7 @@
    "short": "BERSATU",
    "role": "opposition",
    "position": "Nationalist, socially conservative",
-   "seats": null,
+   "seats": 19,
    "aims": [
     "Give cash aid to many groups, such as RM250 for new mothers and RM300 a year for people aged 60 and over, in its 2026 Negeri Sembilan state manifesto",
     "Give equal allocations to all state assemblymen"
@@ -278,18 +282,19 @@
    "refs": [
     2,
     3,
-    42,
-    43
+    44,
+    45
    ]
   }
  ],
  "armed": {
-  "text": "Malaysia has one ongoing conflict: a long series of cross-border attacks in Sabah by Moro pirates and armed groups from the southern Philippines, including Abu Sayyaf, a jihadist group based in and around the islands of Jolo and Basilan. Deaths were counted at 3 to 6 in 2025 and at least 3 in 2026. The AFP, the Philippine armed forces, put Abu Sayyaf at 50 members in December 2025; an earlier estimate said about 20 in 2023, down from 1,250 in 2000. Movements for separate states exist in Johor, Sabah and Sarawak; Sabah and Sarawak have advocacy groups and a political party, the Parti Bumi Kenyalang.",
+  "text": "One conflict is ongoing: a long series of cross-border attacks in Sabah by Moro pirates and armed groups from the southern Philippines, including Abu Sayyaf, a jihadist group from Jolo and Basilan islands. Deaths: 3 to 6 in 2025, at least 3 in 2026. The Philippine armed forces put Abu Sayyaf at about 20 members in 2024, down from 1,250 in 2000. On 8 December 2026 the Malaysian army arrested seven Filipinos with rifles and pistols in Lahad Datu, Sabah; a court jailed them on 17 December. On 23 December nine Rohingya men were charged with supporting ARSA, a group Malaysia lists as terrorist. Movements for separate states exist in Johor, Sabah and Sarawak.",
   "refs": [
-   14,
-   15,
+   1,
    16,
-   17
+   17,
+   18,
+   19
   ],
   "groups": []
  },
@@ -300,35 +305,35 @@
     "title": "Population",
     "text": "A woman in Malaysia has 1.5 children on average, and the UN expects the same in 2050, well below the 2.1 that keeps a population stable. The population still grows from 36 million now to 44 million in 2050 and peaks at 46 million around 2072, then falls slowly to 44 million in 2100. The median age rises from 31 to 40, and people aged 65 or more from 8% to 17%. Fertility differs between groups: projections from the 2010 census gave 2.4 children for Malays and other Bumiputeras, but 1.8 for Indians and 1.4 for Chinese. Bumiputeras were 69.9% of the population in 2023, and the Chinese share has fallen since independence, when it was about 45% of Malaya.",
     "refs": [
-     19,
-     20
+     21,
+     22
     ]
    },
    {
     "title": "AI and work",
     "text": "Malaysia's main role in AI is hardware. The IMF counts it among the four largest net exporters of AI-related hardware, and Google, Microsoft and ByteDance have each invested about US$2 billion in data centres there. The state wants over US$100 billion of investment in semiconductors and has a National AI Action Plan for 2026–2030. About 22% of people aged 15 to 64 used a generative AI tool in early 2026. Around 40% of jobs link to exports, and about 35% of workers are in jobs below their skills, so the question is whether the boom brings jobs that use them. Congestion between data centres in Malaysia and Singapore shows that the network is still a limit.",
     "refs": [
-     10,
-     21,
-     22,
+     12,
      23,
-     24
+     24,
+     25,
+     26
     ]
    },
    {
     "title": "Economy",
     "text": "Malaysia wants to become a high-income country by deepening skills and innovation. The World Bank points to weak points: 42% of late-primary students cannot read an age-appropriate text, female labour force participation is about 57% against a target of 60%, and many older workers have little retirement saving. With the population ageing, this last point matters more each year. Income inequality is above that of high-income countries, with a Gini index of 39, and rural poverty is nearly three times the urban level. The Shared Prosperity Vision 2030 aims to raise the incomes of all ethnic groups, especially Bumiputeras.",
     "refs": [
-     23,
-     25
+     25,
+     27
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Floods already cause about US$1.3 billion of damage a year. Heat is the growing danger: a three-day spell of extreme heat has a 2% chance now and could have 93% under high emissions, and deaths of older people from heat could rise from under 1 to 45 per 100,000 a year. Kuala Lumpur can be 4–6 °C hotter than the land around it. Power is still mostly fossil: in 2017 coal gave over 44% of electricity and gas 38%, and hydropower nearly all of the 17% from renewables. The government has ratified the Paris Agreement and is exploring solar and biomass. Older people and city dwellers are the most exposed.",
     "refs": [
-     26,
-     27
+     28,
+     29
     ]
    }
   ]
@@ -336,23 +341,23 @@
  "sources": [
   {
    "title": "2026 in Malaysia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392684329",
-   "date": "2026-12-21"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393877897",
+   "date": "2026-12-29"
   },
   {
    "title": "Dewan Rakyat",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392836674",
-   "date": "2026-12-22"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393573782",
+   "date": "2026-12-27"
   },
   {
    "title": "Next Malaysian general election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392721954",
-   "date": "2026-12-21"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393807134",
+   "date": "2026-12-29"
   },
   {
    "title": "Gabungan Parti Sarawak",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392807140",
-   "date": "2026-12-22"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393845713",
+   "date": "2026-12-29"
   },
   {
    "title": "DAP To Continue Backing Anwar, MADANI Gov't Until End Of Term – Loke",
@@ -385,9 +390,19 @@
    "publisher": "The Edge Malaysia"
   },
   {
+   "title": "Portal:Current events/2026 December 21",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393192148",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Portal:Current events/2026 December 27",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393854031",
+   "date": "2026-12-29"
+  },
+  {
    "title": "Economy of Malaysia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392357790",
-   "date": "2026-12-19"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393659923",
+   "date": "2026-12-28"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
@@ -408,23 +423,23 @@
   },
   {
    "title": "List of ongoing armed conflicts",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
-   "date": "2026-12-19"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393951897",
+   "date": "2026-12-30"
   },
   {
    "title": "Cross border attacks in Sabah",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386217914",
-   "date": "2026-11-17"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393717140",
+   "date": "2026-12-28"
   },
   {
    "title": "Abu Sayyaf",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392780267",
-   "date": "2026-12-22"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393920490",
+   "date": "2026-12-29"
   },
   {
    "title": "List of active separatist movements in Asia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390409772",
-   "date": "2026-12-09"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393371584",
+   "date": "2026-12-26"
   },
   {
    "title": "List of next general elections",
@@ -438,13 +453,13 @@
   },
   {
    "title": "Demographics of Malaysia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392123338",
-   "date": "2026-12-17"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393616600",
+   "date": "2026-12-28"
   },
   {
    "title": "OECD.AI: national AI policies of Malaysia",
    "url": "https://oecd.ai/en/dashboards/national/malaysia",
-   "date": "2026-12-22"
+   "date": "2026-12-30"
   },
   {
    "title": "Microsoft AI Diffusion, by Our World in Data",
@@ -479,8 +494,8 @@
   },
   {
    "title": "People's Justice Party (Malaysia)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392688321",
-   "date": "2026-12-21"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393629300",
+   "date": "2026-12-28"
   },
   {
    "title": "Democratic Action Party",
@@ -495,8 +510,8 @@
   },
   {
    "title": "Barisan Nasional",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392817996",
-   "date": "2026-12-22"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393815585",
+   "date": "2026-12-29"
   },
   {
    "title": "Umno to restore GST if returns to power, says Ahmad Zahid",
@@ -524,8 +539,8 @@
   },
   {
    "title": "Gabungan Rakyat Sabah",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390666222",
-   "date": "2026-12-10"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393895556",
+   "date": "2026-12-29"
   },
   {
    "title": "Water, electricity, digital infrastructure given priority in GRS manifesto",
@@ -547,8 +562,8 @@
   },
   {
    "title": "Malaysian Islamic Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392840141",
-   "date": "2026-12-22"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393336811",
+   "date": "2026-12-26"
   },
   {
    "title": "Pas outlines seven strategic agendas ahead of GE16",
@@ -558,8 +573,8 @@
   },
   {
    "title": "Malaysian United Indigenous Party",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392689234",
-   "date": "2026-12-21"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392997056",
+   "date": "2026-12-23"
   },
   {
    "title": "Negri polls: Bersatu unveils 76-pledge manifesto",
