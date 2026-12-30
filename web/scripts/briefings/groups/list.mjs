@@ -18,7 +18,7 @@ arakan-rohingya-salvation-army|Arakan Rohingya Salvation Army|ARSA|Arakan Rohing
 rohingya-solidarity-organisation|Rohingya Solidarity Organisation|RSO|Rohingya Solidarity Organisation|Conflict in Rakhine State (2016–present);Rohingya conflict|bangladesh myanmar
 primeiro-comando-da-capital|Primeiro Comando da Capital|PCC|Primeiro Comando da Capital|Insurgency in Paraguay;Organized crime in Brazil|brazil paraguay
 ccmsr|Military Command Council for the Salvation of the Republic|CCMSR|Military Command Council for the Salvation of the Republic|Insurgency in Chad (2016–present)|chad libya
-rapid-support-forces|Rapid Support Forces|RSF|Rapid Support Forces|Sudanese civil war (2023–present);Sudan Founding Alliance;Hemedti|chad sudan
+rapid-support-forces|Rapid Support Forces|RSF|Rapid Support Forces|Sudanese civil war (2023–present);Sudan Founding Alliance;Hemedti|chad ethiopia sudan
 eln|National Liberation Army|ELN|National Liberation Army (Colombia)|Catatumbo campaign;Colombian conflict|colombia venezuela
 comandos-de-la-frontera|Comandos de la Frontera|CDF|Comandos de la Frontera|Colombian conflict;FARC dissidents|colombia ecuador
 ms-13|Mara Salvatrucha|MS-13|MS-13|Salvadoran gang crackdown;Crime in El Salvador;18th Street gang|el-salvador guatemala

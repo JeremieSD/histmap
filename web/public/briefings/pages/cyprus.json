@@ -1,7 +1,7 @@
 {
  "id": "cyprus",
  "name": "Cyprus",
- "asOf": "2026-12-23",
+ "asOf": "2026-12-30",
  "summary": "Cyprus is run by President Nikos Christodoulides, an independent whose supporters lost seats in the May 2026 election. The island is still divided, and the country faced a missile and drone scare in March after strikes on Iran. The next presidential election is due in 2028.",
  "system": "Presidential republic",
  "leaders": [
@@ -14,22 +14,24 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "President Nikos Christodoulides is an independent who has held office since 2023. In the parliamentary election of 24 May 2026 the Democratic Rally and the left-wing AKEL kept their seats, but the centrist parties that back the president lost ground: EDEK and DIPA lost all their seats. The far-right ELAM gained four seats and became joint third. Two new parties entered: ALMA, which stands on anti-corruption, and Direct Democracy, founded by a social media personality. In January the head of the president's office resigned amid allegations that he used his position to win favours for would-be investors in return for cash. On 16 December the House passed the 2027 budget by 35 votes to 18, with the votes of the Democratic Rally, DIKO, ELAM and ALMA.",
+   "text": "President Nikos Christodoulides is an independent who has held office since 2023. In the parliamentary election of 24 May 2026 the Democratic Rally and the left-wing AKEL kept their seats, but the centrist parties that back the president lost ground: EDEK and DIPA lost all their seats. The far-right ELAM gained four seats and became joint third. DIKO, the only party in the government group, has 8 of 56 seats. Two new parties entered: ALMA, which stands on anti-corruption, and Direct Democracy, founded by a social media personality. In January the head of the president's office resigned amid allegations that he used his position to win favours for would-be investors in return for cash. On 16 December the House passed the 2027 budget by 35 votes to 18, with the votes of the Democratic Rally, DIKO, ELAM and ALMA.",
    "refs": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   {
    "title": "Economy",
-   "text": "Services employ about 82% of workers, and tourism is the largest single sector, with 14% of output. Growth was 4.8% in 2025, while prices rose by only 0.1% and unemployment was 4.9%. Inflation then climbed to 4.8% in November 2026, says the statistical service, because of fuel, electricity and food. Financial services and shipping also matter, and large offshore natural gas finds are a factor for the future.",
+   "text": "Services employ about 82% of workers, and tourism is the largest single sector, with 14% of output. Growth was 4.8% in 2025, while prices rose by only 0.1% and unemployment was 4.9%. Inflation then climbed to 4.8% in November 2026, says the statistical service, because of fuel, electricity and food. Financial services and shipping also matter, and large offshore natural gas finds are a factor for the future: DIKO says that the first gas revenues are expected around 2030 to 2031.",
    "refs": [
-    5,
     6,
     7,
-    8
+    8,
+    9,
+    10
    ]
   },
   {
@@ -41,57 +43,68 @@
   },
   {
    "title": "Foreign relations",
-   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared the Turkish Republic of Northern Cyprus, which only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. In December 2026 the president and the Turkish Cypriot leader, Tufan Erhurman, agreed at the UN to open two new crossing points, but not to start new talks on a settlement. Cyprus took over the presidency of the Council of the EU on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
+   "text": "The island has been split since 1974. The Turkish army holds the northern third, where Turkish Cypriots declared a republic that only Turkey recognises. The UN recognises the Republic of Cyprus as sovereign over the whole island. In December 2026 the president and the Turkish Cypriot leader, Tufan Erhurman, agreed at the UN to open two new crossing points, but not to start new talks on a settlement. In Northern Cyprus, after the election of 6 December, the Republican Turkish Party and the Communal Democracy Party formed a coalition government, and Sıla Usar İncirli became prime minister on 29 December. It is the first government there since 2019 that supports reunification of the island. Cyprus took over the EU Council presidency on 1 January 2026, and in October Israel agreed to give it an offshore patrol vessel.",
    "refs": [
     1,
-    5,
-    9,
-    10
+    3,
+    6,
+    11,
+    12
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "likely",
-   "text": "A presidential election takes place in 2028, probably in February. Christodoulides is allowed to run for a second term.",
+   "text": "A presidential election takes place in 2028, due by February 2028. Christodoulides is allowed to run for a second term.",
    "refs": [
-    14,
-    15
+    16,
+    17
    ]
   },
   {
    "likelihood": "open",
-   "text": "It is open who wins in 2028. The president's centrist backers lost all their seats in 2026, and new parties and the far right gained votes.",
+   "text": "It is open who wins in 2028. It depends on whether Christodoulides runs again and on how the new parties and the far right do: EDEK and DIPA, which backed him in 2023, lost all their seats in 2026, while ELAM, ALMA and Direct Democracy gained.",
    "refs": [
     2,
-    15
+    4,
+    17
    ]
   },
   {
    "likelihood": "open",
-   "text": "The division of the island remains unsettled. The Cyprus dispute is still ongoing, the Turkish army still holds the north, and AKEL supports a federal solution.",
+   "text": "The division of the island remains unsettled. In December the two leaders agreed to open two crossing points but not to start talks, and the north now has a government that supports reunification. Whether this leads to talks depends on both sides; the Turkish army still holds the north, and AKEL supports a federal solution.",
    "refs": [
     1,
-    5,
-    16
+    6,
+    11,
+    12,
+    18
    ]
   }
  ],
  "calendar": [
   {
+   "date": "2027-03",
+   "text": "The two leaders are to report to the UN on progress with the new crossing points (within three months of December 2026)",
+   "refs": [
+    11
+   ]
+  },
+  {
    "date": "2028-02",
    "text": "Presidential election",
    "refs": [
-    14,
-    15
+    16,
+    17
    ]
   },
   {
    "date": "2031-05",
    "text": "Next parliamentary election",
    "refs": [
-    9,
-    14
+    3,
+    16
    ]
   }
  ],
@@ -109,9 +122,9 @@
   "refs": [
    2,
    3,
-   9,
-   14,
-   24
+   4,
+   16,
+   26
   ]
  },
  "parties": [
@@ -122,13 +135,12 @@
    "position": "Centrist, Greek Cypriot nationalist",
    "seats": 8,
    "aims": [
-    "Invest future natural gas revenues through a link with the Social Insurance Fund, to strengthen pensions",
-    "Press in parliament on the government's pension reform"
+    "Invest future natural gas revenues through a link with the Social Insurance Fund, to strengthen pensions"
    ],
    "refs": [
-    9,
-    25,
-    26
+    3,
+    10,
+    27
    ]
   },
   {
@@ -144,10 +156,10 @@
    ],
    "refs": [
     2,
-    9,
-    26,
-    27,
-    28
+    3,
+    10,
+    28,
+    29
    ]
   },
   {
@@ -161,8 +173,8 @@
     "Strong welfare benefits and nationalisation"
    ],
    "refs": [
-    9,
-    16
+    3,
+    18
    ]
   },
   {
@@ -176,8 +188,8 @@
     "Ask the EU to back Cyprus against Turkey as it backs Ukraine against Russia"
    ],
    "refs": [
-    9,
-    29
+    3,
+    30
    ]
   },
   {
@@ -192,7 +204,7 @@
    ],
    "refs": [
     2,
-    30
+    31
    ]
   },
   {
@@ -209,20 +221,20 @@
    ],
    "refs": [
     2,
-    31,
     32,
-    33
+    33,
+    34
    ]
   }
  ],
  "armed": {
-  "text": "No armed conflict takes place in Cyprus. The Uppsala Conflict Data Program counted no deaths in armed conflicts on the island in 2025 and one (provisional) in the first three quarters of 2026. The island has been divided since 1974, when the Turkish army occupied the northern third. On 1 March 2026 Iran fired two ballistic missiles towards the island after Israeli and US strikes on Iran, and both were intercepted. By 10 March a drone strike had hit the British base at Akrotiri.",
+  "text": "No armed conflict takes place in Cyprus. The Uppsala Conflict Data Program counted no deaths in armed conflicts on the island in 2025 and one (provisional) in the first three quarters of 2026. The island has been divided since 1974, when the Turkish army occupied the northern third of the island. On 1 March 2026 Iran fired two ballistic missiles towards the island after Israeli and US strikes on Iran, and both were intercepted. By 10 March a drone strike had hit the British base at Akrotiri.",
   "refs": [
    1,
-   5,
-   11,
-   12,
-   13
+   6,
+   13,
+   14,
+   15
   ],
   "groups": []
  },
@@ -233,29 +245,29 @@
     "title": "Population",
     "text": "Cyprus grew from about 0.5 million people in 1950 to 1.38 million now, and migration drives it: net migration was 9.4 per 1,000 people, and in 2020 39% of children were born to mothers of foreign origin. A woman has 1.4 children on average. The UN expects a peak of 1.51 million around 2052 and a fall to 1.28 million in 2100. The ageing is faster than the total: people aged 65 or more go from 15% to 26% by 2050 in the UN numbers (the national figure was already 17.7% in 2023), and the working-age share from 69% to 61%. This will weigh on the labour supply, pensions and health care.",
     "refs": [
-     13,
-     17
+     15,
+     19
     ]
    },
    {
     "title": "AI and work",
-    "text": "About 38% of workers are in occupations that generative AI can change, and 10% in jobs where most tasks could be automated (2024). This is above the 34% in high-income countries. Services employ about 82% of workers and include tourism, finance and shipping. The state updated its national AI strategy in 2020 and runs a Digital Assistant on the government portal, the first generative AI tool in its public service. The Human Resource Development Authority offers AI courses to workers. A planned cable project, Quantum Cable, is meant to make Cyprus a telecom hub and to support data centres.",
+    "text": "About 38% of workers are in occupations that generative AI can change, and 10% in jobs where most tasks could be automated (2024). This is above the 34% in high-income countries. Changed tasks are more likely than lost jobs, according to the ILO. Services employ about 82% of workers and include tourism, finance and shipping. The state updated its national AI strategy in 2020 and runs a Digital Assistant on the government portal, the first generative AI tool in its public service. The Human Resource Development Authority offers AI courses to workers. A planned cable project, Quantum Cable, is meant to make Cyprus a telecom hub and to support data centres.",
     "refs": [
      1,
-     5,
-     18,
-     19,
+     6,
      20,
-     21
+     21,
+     22,
+     23
     ]
    },
    {
     "title": "Climate and energy",
     "text": "Cyprus is among the places most vulnerable to climate change, in a dry subtropical climate. Projections give a rise of 3.6 to 5 °C by the end of the century, more than two extra weeks of very hot days a year and nine more days without rain. Warming has helped the spread of mosquitoes that carry dengue and malaria, and air quality is worse. Most power comes from three oil-burning stations, and the island is the last EU country with no electricity link to others. The EuroAsia Interconnector, a 2,000 MW undersea cable to Greece and Israel, is meant to end this. Solar heating per person was the highest in Europe in 2010.",
     "refs": [
-     5,
-     22,
-     23
+     6,
+     24,
+     25
     ]
    },
    {
@@ -263,8 +275,8 @@
     "text": "The island has been divided since 1974, with Greek Cypriots in the south and Turkish Cypriots in the north, where the Turkish army stays. The UN recognises the Republic of Cyprus as sovereign over the whole island, and only Turkey recognises the northern republic. AKEL, the left-wing party, backs a federal solution. The missile and drone attacks of March 2026 show that the island is also exposed to wars in the wider Middle East. Several European states sent warships and aircraft to protect it.",
     "refs": [
      1,
-     13,
-     16
+     15,
+     18
     ]
    }
   ]
@@ -272,13 +284,18 @@
  "sources": [
   {
    "title": "2026 in Cyprus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389887666",
-   "date": "2026-12-06"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393923232",
+   "date": "2026-12-29"
   },
   {
    "title": "2026 Cypriot legislative election",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391173177",
-   "date": "2026-12-12"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393741177",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "House of Representatives (Cyprus)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391994592",
+   "date": "2026-12-17"
   },
   {
    "title": "2023 Cypriot presidential election",
@@ -293,8 +310,8 @@
   },
   {
    "title": "Cyprus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392563872",
-   "date": "2026-12-20"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393496494",
+   "date": "2026-12-27"
   },
   {
    "title": "Economy of Cyprus",
@@ -313,9 +330,10 @@
    "publisher": "Cyprus Mail"
   },
   {
-   "title": "House of Representatives (Cyprus)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391994592",
-   "date": "2026-12-17"
+   "title": "The Big Issues for the Next Parliament",
+   "url": "https://en.politis.com.cy/news/politics/1009187/the-big-issues-for-the-next-parliament",
+   "date": "2026-05-31",
+   "publisher": "Politis (English edition)"
   },
   {
    "title": "NY Trilateral: Two New Crossings, No Deal on Talks",
@@ -324,9 +342,14 @@
    "publisher": "Politis"
   },
   {
+   "title": "Portal:Current events/2026 December 29",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1394004033",
+   "date": "2026-12-30"
+  },
+  {
    "title": "List of ongoing armed conflicts",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
-   "date": "2026-12-19"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393951897",
+   "date": "2026-12-30"
   },
   {
    "title": "Uppsala Conflict Data Program, by Our World in Data",
@@ -335,8 +358,8 @@
   },
   {
    "title": "Demographics of Cyprus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391452656",
-   "date": "2026-12-14"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393108411",
+   "date": "2026-12-24"
   },
   {
    "title": "List of next general elections",
@@ -366,7 +389,7 @@
   {
    "title": "OECD.AI: national AI policies of Cyprus",
    "url": "https://oecd.ai/en/dashboards/national/cyprus",
-   "date": "2026-12-22"
+   "date": "2026-12-30"
   },
   {
    "title": "Telecommunications in Cyprus",
@@ -401,12 +424,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "The Big Issues for the Next Parliament",
-   "url": "https://en.politis.com.cy/news/politics/1009187/the-big-issues-for-the-next-parliament",
-   "date": "2026-05-31",
-   "publisher": "Politis (English edition)"
-  },
-  {
    "title": "Democratic Rally",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1391930307",
    "date": "2026-12-16"
@@ -419,8 +436,8 @@
   },
   {
    "title": "ELAM (Cyprus)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389011329",
-   "date": "2026-12-01"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393653340",
+   "date": "2026-12-28"
   },
   {
    "title": "ALMA – Citizens for Cyprus",

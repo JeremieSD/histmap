@@ -1,7 +1,7 @@
 {
  "id": "libya",
  "name": "Libya",
- "asOf": "2026-12-23",
+ "asOf": "2026-12-30",
  "summary": "Libya is still split between a government in Tripoli and a rival one in the east. The two sides agreed in 2026 on a budget and on national elections, but the date is open: one plan says by 17 February 2027, a later UN plan allows two years.",
  "system": "Transitional republic, split between two governments",
  "leaders": [
@@ -24,7 +24,7 @@
  "situation": [
   {
    "title": "Politics",
-   "text": "Libya has had rival authorities since 2014, and since March 2022 two governments. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability, backed by the House of Representatives and the Libyan Arab Armed Forces of Khalifa Haftar, holds the east. In April they agreed a shared budget of 190 billion dinars, the first since 2013. In June the heads of the House, the High Council of State and the Presidential Council agreed to hold elections by 17 February 2027. On 30 August delegates signed another, UN-led plan that allows up to 24 months; the High Council has not approved it. In October the House dismissed its speaker, Aguila Saleh Issa. On 21 December it named Saddam Haftar commander of the eastern army, in place of his father.",
+   "text": "Libya has had rival authorities since 2014 and two governments since 2022. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability, backed by the House of Representatives and the Libyan Arab Armed Forces under the Haftar family, holds the east. In April they agreed a shared budget of 190 billion dinars, the first since 2013. In June the heads of the House, the High Council of State and the Presidential Council agreed to hold elections by 17 February 2027. On 30 August delegates signed a UN-led plan that allows up to 24 months. The UN envoy said in December that the High Council has not formally endorsed it, but most of its members now support it. On 21 December it named Saddam Haftar commander of the eastern army, in place of his father.",
    "refs": [
     1,
     2,
@@ -36,10 +36,10 @@
   },
   {
    "title": "Economy",
-   "text": "Oil and gas provide over 60% of output and nearly all export earnings. In January Libya signed a $20 billion, 25-year oil deal with TotalEnergies and ConocoPhillips, and in February it granted new exploration licences for the first time since 2009. Unemployment was 18.8% in 2025. This autumn the US central bank stopped its dollar business with the central bank of Libya over the way in which the parliament in the east replaced its governor, Reuters reports. The dinar fell on the street from nine to almost 12 for a dollar, and inflation was 20.3% in October, says the UN. Protests broke out in Tripoli in July over power cuts and falling living standards. In August a drone attack hit the Zawiya refinery and an attack on a substation cut electricity over a wide area south of Zawiya.",
+   "text": "Oil and gas provide over 60% of output and nearly all export earnings. In January Libya signed a $20 billion, 25-year oil deal with TotalEnergies and ConocoPhillips, and in February it granted new exploration licences for the first time since 2009. Unemployment was 18.8% in 2025. This autumn the US central bank stopped its dollar business with the central bank of Libya over the way in which the parliament in the east replaced its governor, Reuters reports. The dinar fell on the street from nine to almost 12 for a dollar, and inflation was 20.3% in October, says the UN. In August a drone attack hit the Zawiya refinery and an attack on a substation cut electricity over a wide area south of Zawiya. Tripoli International Airport reopened for commercial flights on 25 December, after twelve years.",
    "refs": [
-    1,
-    4,
+    3,
+    6,
     7,
     8,
     9
@@ -47,9 +47,9 @@
   },
   {
    "title": "Society",
-   "text": "Libya is a main departure point for migrants who cross the Mediterranean. Several boats sank in 2026 off Zuwara and Tobruk, with dozens of people dead or missing each time, and in January a mass grave of at least 21 migrants was found near Ajdabiya. In June the eastern government banned entry for people from Sudan, Eritrea, Ethiopia and Somalia, and in October for people from Iran and Afghanistan.",
+   "text": "Libya is a main departure point for migrants who cross the Mediterranean. Several boats sank in 2026 off Zuwara and Tobruk, with 26 to 53 people dead or missing each time, and in January a mass grave of at least 21 migrants was found near Ajdabiya. In June the eastern government banned entry for people from Sudan, Eritrea, Ethiopia and Somalia, and in October for people from Iran and Afghanistan.",
    "refs": [
-    1
+    6
    ]
   },
   {
@@ -57,19 +57,19 @@
    "text": "Egypt, Russia, Turkey and the United Arab Emirates back rival sides, which makes the conflict harder to end. In October the House approved a 2019 maritime border agreement with Turkey, and the International Civil Aviation Organization lifted airspace restrictions on Libya that dated from 2015. Egypt reopened its embassy in Tripoli on 7 November. On 22 November Ukrainian naval drones destroyed the Russian corvette Merkury at Benghazi port and killed two Libyan officers. The US put a 12.5% tariff on Libya in July.",
    "refs": [
     1,
-    2
+    6
    ]
   }
  ],
  "expected": [
   {
    "likelihood": "open",
-   "text": "It is not certain that national elections take place by 17 February 2027, as the plan of June 2026 says. A second plan, signed on 30 August 2026 in talks led by the UN, allows up to 24 months. The elections were first planned for December 2021 and postponed several times, and earlier UN efforts gave no concrete result.",
+   "text": "It is not certain that national elections take place by 17 February 2027, as the plan of June 2026 says. A second plan, signed on 30 August 2026 in talks led by the UN, allows up to 24 months and still lacks formal endorsement by the High Council of State. Elections were first planned for 2021 and postponed several times.",
    "refs": [
+    1,
     2,
     3,
     4,
-    5,
     21
    ]
   },
@@ -78,7 +78,7 @@
    "text": "The two governments move closer. They agreed a joint budget in April, and in August they reached an initial deal to overhaul the electoral system.",
    "refs": [
     1,
-    2
+    6
    ]
   },
   {
@@ -96,8 +96,8 @@
    "date": "2027-02-17",
    "text": "Latest date for elections in the plan of June 2026; the plan of 30 August allows up to 24 months",
    "refs": [
-    3,
-    5,
+    2,
+    4,
     21
    ]
   }
@@ -178,9 +178,9 @@
   }
  ],
  "armed": {
-  "text": "Libya has had no full-scale war since the ceasefire of 23 October 2020, but is split between two rival governments. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability nominally governs the east and centre under the de facto rule of the Haftar family's army. Violence goes on at a lower level: about 282 conflict deaths were counted in 2025 and 213 so far in 2026. Dozens of soldiers died in clashes near the borders with Niger and Chad in February 2026, and a mortar shell killed eight people in Zawiya in October. Saif al-Islam Gaddafi, whom a Gaddafi loyalist movement wanted as prime minister, was shot dead in Zintan in February 2026.",
+  "text": "Libya has had no full-scale war since the ceasefire of 23 October 2020, but is split between two rival governments. The UN-recognised Government of National Unity holds Tripoli and the west. The Government of National Stability nominally governs the east and centre under the de facto rule of the Haftar family's army. Violence goes on at a lower level: about 282 conflict deaths were counted in 2025 and 217 so far in 2026. Dozens of soldiers died in clashes near the borders with Niger and Chad in February 2026, and a mortar shell killed eight people in Zawiya in October. Saif al-Islam Gaddafi, whom a Gaddafi loyalist movement wanted as prime minister, was shot dead in Zintan in February 2026.",
   "refs": [
-   1,
+   6,
    10,
    11,
    12,
@@ -200,7 +200,7 @@
     ],
     "now": "Nominally the army of the House of Representatives, also called the Libyan National Army. It began a campaign in 2014 against the General National Congress, armed militias and Islamist militant groups. On 21 December 2026 the House named Haftar's son Saddam commander-in-chief, succeeding his father.",
     "refs": [
-     1,
+     6,
      12,
      15
     ]
@@ -209,7 +209,7 @@
     "name": "Military Command Council for the Salvation of the Republic",
     "short": "CCMSR",
     "stance": "other",
-    "kind": "Chadian rebels, active in southern Libya until 2025",
+    "kind": "Chadian rebels, formerly based in southern Libya",
     "area": "Border areas of Libya, Niger and Chad; reports of 2026 put its bases in north-east Niger",
     "strength": "Several hundred members (2026, Belgian report); the group claimed 4,500 fighters",
     "aims": [
@@ -239,7 +239,7 @@
    },
    {
     "title": "AI and work",
-    "text": "Libya adopted a National Artificial Intelligence Strategy for 2025 to 2030, with six pillars from governance and law to infrastructure, skills and priority sectors, and aims at better public services and security. About 15% of people aged 15 to 64 used a generative AI tool in early 2026, below the world level of 18.8%. Office work is the work that AI changes first, and in Libya much of it is in a large public sector. The World Bank names that public sector and weak private job creation as the problem for young Libyans. A total blackout that cut water supply too shows how weak the base for any digital plan is.",
+    "text": "Libya adopted a National Artificial Intelligence Strategy for 2025 to 2030, with six pillars from governance and law to infrastructure, skills and priority sectors, and aims at better public services and security. About 15% of people aged 15 to 64 used a generative AI tool in early 2026, below the world level of 18.8%. Office work is the most exposed to AI, and Libya has a large public sector. The World Bank names that public sector and weak private job creation as the problem for young Libyans. A total blackout that cut water supply too shows how weak the base for any digital plan is.",
     "refs": [
      22,
      25,
@@ -266,8 +266,8 @@
     "title": "Power and security",
     "text": "The country has been divided since 2014, and the two governments agreed on a shared budget only in 2026. One plan puts elections by 17 February 2027 and a later one allows up to 24 months; they have been put off since 2021. Egypt, Russia, Turkey and the United Arab Emirates back different sides, and Chadian rebels have used bases in the south. The World Bank names the return of conflict, oil disruption and climate shocks as the main risks, and sees upside in oil stability, reconstruction and reform. Whether the two administrations really merge, as they agreed in principle, is still contested.",
     "refs": [
-     1,
-     5,
+     4,
+     6,
      11,
      16,
      22
@@ -276,11 +276,6 @@
   ]
  },
  "sources": [
-  {
-   "title": "2026 in Libya",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392745982",
-   "date": "2026-12-21"
-  },
   {
    "title": "Politics of Libya",
    "url": "https://en.wikipedia.org/w/index.php?oldid=1388481004",
@@ -310,9 +305,14 @@
    "publisher": "Anadolu"
   },
   {
+   "title": "2026 in Libya",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393269231",
+   "date": "2026-12-25"
+  },
+  {
    "title": "Economy of Libya",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389642907",
-   "date": "2026-12-04"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393749933",
+   "date": "2026-12-28"
   },
   {
    "title": "World Bank: World Development Indicators and Global Economic Prospects",
@@ -327,33 +327,33 @@
   },
   {
    "title": "Turkish intervention in Libya (2020–present)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390693196",
-   "date": "2026-12-10"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393252452",
+   "date": "2026-12-25"
   },
   {
    "title": "Libyan crisis",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391017101",
-   "date": "2026-12-11"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393906550",
+   "date": "2026-12-29"
   },
   {
    "title": "Libyan Arab Armed Forces",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390245947",
-   "date": "2026-12-08"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393878812",
+   "date": "2026-12-29"
   },
   {
    "title": "Popular Front for the Liberation of Libya",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1391000065",
-   "date": "2026-12-11"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393844104",
+   "date": "2026-12-29"
   },
   {
    "title": "List of ongoing armed conflicts",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392322885",
-   "date": "2026-12-19"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393951897",
+   "date": "2026-12-30"
   },
   {
    "title": "List of rebel groups that control territory",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392739705",
-   "date": "2026-12-21"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393951902",
+   "date": "2026-12-30"
   },
   {
    "title": "Insurgency in Chad (2016–present)",
@@ -401,8 +401,8 @@
   },
   {
    "title": "Libya",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1392544054",
-   "date": "2026-12-20"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393669207",
+   "date": "2026-12-28"
   },
   {
    "title": "Microsoft AI Diffusion, by Our World in Data",
@@ -412,7 +412,7 @@
   {
    "title": "OECD.AI: national AI policies of Libya",
    "url": "https://oecd.ai/en/dashboards/national/libya",
-   "date": "2026-12-22"
+   "date": "2026-12-30"
   },
   {
    "title": "Energy in Libya",
@@ -426,8 +426,8 @@
   },
   {
    "title": "Climate change in the Middle East and North Africa",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390582030",
-   "date": "2026-12-10"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393636733",
+   "date": "2026-12-28"
   },
   {
    "title": "High Council of State (Libya)",
@@ -451,8 +451,8 @@
   },
   {
    "title": "National Front Party (Libya)",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389013730",
-   "date": "2026-12-01"
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1393221264",
+   "date": "2026-12-25"
   }
  ]
 }
