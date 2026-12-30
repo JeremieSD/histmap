@@ -1,12 +1,12 @@
 # Vietnam (vietnam): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 The list of armed conflicts that go on now has no conflict on the territory of this country.
 
-## SOURCE L2: List of active separatist movements in Asia (2026-12-09)
+## SOURCE L2: List of active separatist movements in Asia (2026-12-26)
 Central Highlands (Vietnam)
 *Ethnic group: Montagnard
 **Proposed: autonomy or independence of the Montagnard
@@ -39,7 +39,7 @@ People aged 15 to 64 who used a generative AI tool: 27% (quarter that ended on 2
 ## SOURCE L6: ILOSTAT: employment by exposure to generative AI (2026-12-22)
 Workers in occupations that generative AI can change (all four levels of exposure): 21% (2024); in the highest level, where most tasks can be automated: 1.8%.
 
-## SOURCE L7: Demographics of Vietnam (2026-12-18)
+## SOURCE L7: Demographics of Vietnam (2026-12-29)
 Demographic features of the population of Vietnam include population density, ethnicity, education level, health of the populace, economic status, religious affiliations and other aspects of the population.
 The majority Viet people (officially designated as Kinh) mostly live in the lowlands and speak Vietnamese, while other ethnic groups also speak a variety of languages; together, these communities contribute to the country's demographic composition. Originated from northern Vietnam, the Viets gradually settled southward, displacing ethnic groups including Chams and Khmer Krom.
 Vietnam's population reached over 100 million in 2023, making it the 16th largest country by population in the world. It is predicted that by 2035, Vietnam will become an aged society.
@@ -48,11 +48,11 @@ Vietnam's population reached over 100 million in 2023, making it the 16th larges
 ## SOURCE L8: Immigration to Vietnam (2026-01-05)
 Immigration to Vietnam is the process by which people migrate to become Vietnamese residents. After the declaration of independence in 1945, immigration laws were modified to give the central government some control over immigrant workers arriving from nearby South Asian countries such as China (including Hong Kong), Cambodia, Laos, the Philippines, and Thailand. The Vietnam Immigration Department recently relaxed the strict controls on immigrant workers under Decree 21/2001/ND-CP, 34/2008/NĐ-CP and 46/2011/NĐ-CP.
 
-## SOURCE L9: OECD.AI: national AI policies of Vietnam (2026-12-22)
+## SOURCE L9: OECD.AI: national AI policies of Vietnam (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 df542f5247 9a767cb17e 8f99da1cbd d037bfd052 9cfc2bffde
 
-## SOURCE L10: Regulation of artificial intelligence (2026-12-18)
+## SOURCE L10: Regulation of artificial intelligence (2026-12-28)
 [Vietnam] Vietnam adopted its Law on Artificial Intelligence in 2025, which entered into force in March 2026. The law establishes a human-centered, risk-based framework, classifying AI systems as high, medium or low risk. High-risk applications, particularly in healthcare, education, banking, employment and biometric identification, face stricter requirements, including risk assessments, transparency and human oversight. The Ministry of Science and Technology oversees enforcement of the law.
 
 ## SOURCE L11: 2026 in Vietnam (2026-12-18)
@@ -65,7 +65,7 @@ The law, which applies to domestic and foreign developers, providers, and deploy
 By reducing reliance on foreign-owned transit hubs and increasing direct capacity, Vietnam aims to secure the physical foundation necessary for a sovereign digital economy and future AI development, mitigating the risks of global network fragmentation.
 In general, Southeast Asian nations are executing a "structural recalibration" of the internet architecture to reclaim digital sovereignty from Western hyperscalers who currently control 68% of global data centers.
 
-## SOURCE L13: Economy of Vietnam (2026-12-11)
+## SOURCE L13: Economy of Vietnam (2026-12-29)
 [Sentences about AI, chips and data centres]
 Vietnam is also rapidly emerging as a global semiconductor hub.
 
@@ -97,7 +97,7 @@ This is a particularly acute issue for river deltas such as Nile Delta in Egypt 
 Bangladesh, China, India, Indonesia, Japan, Pakistan, the Philippines, Thailand and Vietnam alone account for 70% of people exposed to sea level rise during the 21st century.
 Nations with extensive rice production in coastal areas, such as Bangladesh, Vietnam and China, are already seeing adverse impacts from saltwater intrusion.
 
-## SOURCE L19: Vietnam (2026-12-22)
+## SOURCE L19: Vietnam (2026-12-27)
 [Climate] Due to differences in latitude and the marked variety in topographical relief, Vietnam's climate tends to vary considerably for each region. During the winter or dry season, extending roughly from November to April, the monsoon winds usually blow from the northeast along the Chinese coast and across the Gulf of Tonkin, picking up considerable moisture. The average annual temperature is generally higher in the plains than in the mountains, especially in southern Vietnam compared to the north. The northern region experiences a monsoonal and humid subtropical climate with four distinct seasons […]
 [Science and technology] In 2010, Vietnam's total state spending on science and technology amounted to roughly 0.45% of its GDP. Vietnamese scientists have made many significant contributions in various fields of study, most notably in mathematics. Hoàng Tụy pioneered the applied mathematics field of global optimisation in the 20th century, while Ngô Bảo Châu won the 2010 Fields Medal for his proof of fundamental lemma in the theory of automorphic forms. Since the establishment of the Vietnam Academy of Science and Technology (VAST) by the government in 1975, the country is working to develop its first national […]
 
@@ -114,7 +114,7 @@ Generous FITs and supporting policies such as tax exemptions are found to be the
 [Not a free text: only a hash of each sentence]
 8b9337df50 32d0a86aa2 e2444d06b0 bca7b5d6e8 edc79b7758 718477d962 d45b4f469c 76e7e8d2a7 5fc836756a ac1c0a0867 efa423c7b4 0dd194445c 0f3ee44da8 df4a87249a b3ab9c5e12 4bd42d70e7 2f9c72fb8c 3921c62ea6 ff9079a07a 65828c9c35 7d54d25afd 1890590bf3 50834af488 fb391038e5 e020fcd46f 7819172e16 d6c9ef79c9 5f76a3126e c1d0752770 b04db910cd 18053716b5 a926fc2b6c 8f106e3f9e
 
-## SOURCE L22: Economy of Vietnam (2026-12-11)
+## SOURCE L22: Economy of Vietnam (2026-12-29)
 [External debt, foreign aid and foreign investment] In 2004, external debt amounted to US$16.6 billion, or 37% of GDP.
 From 1988 to December 2004, cumulative foreign direct investment (FDI) commitments totaled US$46 billion. By December 2004, about 58% had been dispersed. About half of FDI has been directed at the two major cities (and environs) of Ho Chi Minh City and Hanoi. In 2003, new foreign direct investment commitments were US$1.5 billion. The largest sector by far for licensed FDI is industry and construction. Other sectors attracting FDI are oil and gas, fisheries, construction, agriculture and forestry, transportation and communications, and hotels and tourism. From 2006 to 2010, Vietnam hoped to receive US$18 billion of FDI to support a targeted growth rate in excess of 7%. Despite rising investments, foreign investors still regard Vietnam as a risky destination, as confirmed by recent survey by the Japan External Trade Organization of Japanese companies operating in Vietnam. Many of the respondents complained about high costs of utilities, office rentals and skilled labor. Corruption, bureaucracy, lack of transparent regulations and the failure to enforce investor rights are additional obstacles to investment, according […]
 [Economic development strategy] Over the past 30 years, Vietnam has signed numerous trade agreements with different partners, promoting the country as one of the main manufacturing hubs in the world. In 1995, Vietnam joined the ASEAN community. In 2000, it signed a free trade agreement with the United States, to be followed by admission to the World Trade Organisation in 2007. Since then, the country has further integrated itself into the world economy with bilateral agreements with other ASEAN countries, China, India, Japan, and Korea, to name a few. Vietnam has actively working with other partners on ratifying the Trans-Pacific Partnership to form CP TPP, or TPP-11, after the withdrawal of the US, in order to promote economic cooperation, regional connectivity and promote economic growth between member countries. The World Bank estimates that the CP TPP would help the country's GDP to grow by 1.1% by 2030 with a boost to productivity. The overall impact of these efforts was the lowering of tariffs on both imports and exports to and from Viet Nam, and an improved trade balance with a surplus of $2.8 billion during the first eight months of 2018 (Vietnam Custom Department). Most recently, on 30 June 2019, […]

@@ -1,5 +1,5 @@
 # Sudan (sudan)
-Region: Sub-Saharan Africa. Collected on 2026-12-22.
+Region: Sub-Saharan Africa. Collected on 2026-12-30.
 
 ## SOURCE 1: Sudan (revision of 2026-12-12)
 capital: Khartoum
@@ -25,7 +25,7 @@ To export oil, South Sudan relies on a pipeline to Port Sudan on Sudan's Red Sea
 The People's Republic of China is one of Sudan's major trading partners, China owns a 40 percent share in the Greater Nile Petroleum Operating Company. The country also sells Sudan small arms, which have been used in military operations such as the conflicts in Darfur and South Kordofan.
 While historically agriculture remains the main source of income and employment hiring of over 80 percent of Sudanese, and […]
 
-## SOURCE 2: 2026 in Sudan (revision of 2026-12-22)
+## SOURCE 2: 2026 in Sudan (revision of 2026-12-29)
 [Incumbents]
 * Chairman of the Transitional Sovereignty Council: Abdel Fattah al-Burhan
 * Deputy Chairman of the Sovereignty Council: Malik Agar
@@ -105,8 +105,8 @@ While historically agriculture remains the main source of income and employment 
 === December ===
 * 2 December – The UAE withdraws from the diplomatic group involving Egypt, Saudi Arabia, and the United States seeking to end the civil war, citing disagreements over peace priorities and negotiations.
 * 9 December – Amid widespread child malnutrition placing over 800,000 children at severe risk, authorities approve a national school feeding programme covering 2,100 schools in Khartoum State and aiming to reach five million pupils nationwide.
-* 19 December – At least 43 people are killed after drone strikes hit both a crowded market serving the Dereig displacement camp, and a football pitch in Nyala, South Darfur.
 * 21 December – A gold mine collapse in Nahr Atbara District, Kassala State kills more than 30 people.
+* 27 December – Sudan recalls its ambassador to Ethiopia for consultations, closes the Gallabat–Metemma border crossing, and declares Ethiopia an "aggressor state" over its alleged backing for the RSF; Ethiopia denies the claims.
 
 ## SOURCE 3: List of next general elections (revision of 2026-12-22)
 Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):
@@ -223,7 +223,7 @@ seats1_title: National Assembly
 seats1: 0/426
 Sudanese Ba'ath Party (حزب البعث السوداني, Ḥizb al-Ba‘th al-Sūdānī) is a political party in Sudan. It is said to be neutral to the Syria-Iraq split within Ba'athist politics.
 
-## SOURCE 17: Sudanese Communist Party (revision of 2026-12-21)
+## SOURCE 17: Sudanese Communist Party (revision of 2026-12-26)
 general_secretary: Muhammad Mukhtar al-Khatib
 founded: 1946
 ideology: Communism; Marxism–Leninism
@@ -252,7 +252,16 @@ The party describes itself as "a Sudanese national movement that seeks to change
 Journalist Nicholas Casey describes SPLM–N (al-Hilu) as "among the few rebel groups to claim it is fighting for a Western-style democracy: It has a Constitution and calls for a secular state in Sudan".
 Since the resumption of conflict, the party has called for negotiations and a ceasefire; however, some leaders of the SPLA-N have warned of a potential second partition of Sudan.
 
-## SOURCE 19: World Bank: World Development Indicators and Global Economic Prospects
+## SOURCE 19: Portal:Current events/2026 December 21 (revision of 2026-12-24)
+Sudanese civil war > Darfur campaign > The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.
+
+## SOURCE 20: Portal:Current events/2026 December 25 (revision of 2026-12-29)
+Sudanese civil war > The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.
+
+## SOURCE 21: Portal:Current events/2026 December 27 (revision of 2026-12-29)
+Sudanese civil war > 2026 Blue Nile campaign > Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.
+
+## SOURCE 22: World Bank: World Development Indicators and Global Economic Prospects
 Growth of real GDP in % a year (F = forecast): 2019: -2.2; 2020: -3.6; 2021: -1.9; 2022: -1; 2023: -29.4; 2024: -14; 2025: 3.1; 2026 F: 5.5; 2027 F: 4.4; 2028 F: 2.6
 Population 2025: 51662147
 GDP per person 2025: 1165 US dollars

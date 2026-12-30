@@ -1,7 +1,7 @@
 # Malaysia (malaysia)
-Region: East and South-East Asia. Collected on 2026-12-22.
+Region: East and South-East Asia. Collected on 2026-12-30.
 
-## SOURCE 1: Malaysia (revision of 2026-12-21)
+## SOURCE 1: Malaysia (revision of 2026-12-29)
 capital: Kuala Lumpur
 government_type: Federal parliamentary constitutional elective monarchy
 leader_title1: Monarch
@@ -21,15 +21,8 @@ International trade, facilitated by the shipping route in adjacent Strait of Mal
 Tourism is the third-largest contributor to Malaysia's GDP, after the manufacturing and commodities sectors. In 2019, the sector contributed about 15.9% to the total GDP. According to the World Tourism Organization, Malaysia was the fourteenth-most visited country in the world, and the fourth-most visited country in Asia in 2019, with over 26.1 million visits. Malaysia was ranked 38th in the Travel and Tourism Competitiveness Report 2019. Its international tourism receipts in 2019 amounted to $19.8 billion.
 The country has developed into a centre of Islamic banking and has the highest number of female workers in that industry. Knowledge-based services are also expanding. In 2020, Malaysia exported high-tech products worth $92.1 billion, the second-highest in ASEAN, after Singapore. Malaysia was […]
 
-## SOURCE 2: 2026 in Malaysia (revision of 2026-12-21)
+## SOURCE 2: 2026 in Malaysia (revision of 2026-12-29)
 [Events, the latest]
-* 29 January – The Malaysian Maritime Enforcement Agency seizes 512 million ringgit ($129.9 million) in crude oil from two tankers conducting an illegal ship-to-ship transfer off the coast of Penang.
-===February===
-* 4 February – The Malaysian Anti-Corruption Commission issues a ban on the importation of electronic waste.
-* 6–22 February – Malaysia at the 2026 Winter Olympics in Milan and Cortina d'Ampezzo, Italy.
-* 16 February – The Malaysian Communications and Multimedia Commission (MCMC) formally withdraws a defamation case it filed in a Thai court against Australian journalist and Thai resident Murray Hunter over articles published on his Substack newsletter after reaching a settlement.
-* 23 February – A magnitude 7.1 earthquake hits off the coast of Sabah.
-* 25 February – The MCMC blocks the social media apps Grindr and Blued as part of a government crackdown on LGBTQ activities.
 ===March===
 * 27 March – Prime Minister Anwar Ibrahim confirms that Iran has allowed Malaysian oil tankers to pass through the Strait of Hormuz during the ongoing Iran war.
 ===April===
@@ -93,24 +86,27 @@ The country has developed into a centre of Islamic banking and has the highest n
 **Kelantanese shadow puppetry is declared as Intangible Cultural Heritage by UNESCO.
 * 3 December – Chief of Kelantan's security force, Captain Kamal Mohamad, announces an increase of border security at the Malaysia–Thailand border following allegations by prime minister Anwar of Israeli intelligence operatives in southern Thailand.
 * 6 December – The government announces the resumption of search operations for Malaysia Airlines Flight 370.
+* 8 December – 2026 arrest of Filipinos in Sabah: Seven Filipino nationals are arrested by the Malaysian Army in Tanjung Batu, Lahad Datu District, Sabah and several weapons including an M16 rifle, IWI Galil ACE-N 22 rifle and pistols are confiscated by authorities.
 * 12 December
 ** 2026 Sarawak state election.
 ** The MRL East Coast Rail Link officially begins its first phase of operations.
 * 12–19 December – 2026 ASEAN University Games in Kuala Lumpur.
 * 13 December – 2026 Penang Bridge International Marathon at Sultan Abdul Halim Muadzam Shah Bridge.
-* 21 December – Prime Minister Anwar Ibrahim appointed controversial figure Mohamed Khaled Nordin as Deputy Prime Minister replacing Ahmad Zahid Hamidi, who is also from UMNO and serves as its president.
+* 17 December – 2026 arrest of Filipinos in Sabah: All seven Filipinos who were detained in Tanjung Batu are sentenced to 12 months in prison for entering the country illegally, with five of them receiving one stroke of the cane each. They are also sentenced to 15 years in prison and 24 strokes of the cane to the aforementioned five nationals for weapons possession.
+* 21 December – Prime Minister Anwar Ibrahim appoints Mohamed Khaled Nordin as Deputy Prime Minister replacing Ahmad Zahid Hamidi, who is also from UMNO and serves as its president.
+* 23 December – Seven Rohingya men from Myanmar are charged at a Sessions Court in Kota Bharu for supporting the Arakan Rohingya Salvation Army (ARSA), which is designated as a terrorist organisation by the Malaysian government. Two Rohingya men in Pasir Mas are also charged for supporting the group.
 
 ## SOURCE 3: List of next general elections (revision of 2026-12-22)
 Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):
 Malaysia | 5 | 19 Nov 2022 | 17 Feb 2028 | colspan=3 | PH-led coalition
 
-## SOURCE 4: Politics of Malaysia (revision of 2026-12-09)
+## SOURCE 4: Politics of Malaysia (revision of 2026-12-29)
 Politics of Malaysia takes place in the framework of a federal representative democratic constitutional monarchy, in which the Yang di-Pertuan Agong is head of state and the Prime Minister of Malaysia is the head of government. Executive power is exercised by the federal government and the 13 state governments. Legislative power is vested in the federal parliament and the 13 state assemblies. The judiciary is independent of the executive and the legislature, though the executive maintains a certain level of influence in the appointment of judges to the courts.
 The Constitution of Malaysia is codified and the system of government is based on the Westminster system. The hierarchy of authority in Malaysia, in accordance to the Federal Constitution, stipulates the three branches (administrative components) of the Malaysian government as consisting of the Executive, Judiciary and Legislative branch. Whereas, the Parliament consists of the Dewan Negara (Upper House/Senate) and Dewan Rakyat (Lower House/House of Representatives).
 Malaysia has had a multi-party system since the first direct election of the Federal Legislative Council of Malaya in 1955 on a first-past-the-post basis. The ruling party was the Alliance Party (Parti Perikatan) coalition and from 1973 onwards, its successor, the Barisan Nasional (BN) coalition. Together with its predecessor the Alliance Party, BN had governed for 63 years since 1955 and was one of the world's longest serving governments until it lost power to the Pakatan Harapan (PH) coalition in the 2018 Malaysian general election. Following the 2020–22 Malaysian political crisis, the Perikatan Nasional (PN) government served from 1 March 2020 to 17 August 2021 when BN withdrew support and left the coalition.
 As a result of the 2022 Malaysian general election, a hung parliament was elected. Anwar Ibrahim of the Pakatan Harapan (PH) coalition was appointed as the new Prime Minister to lead the grand coalition government known as the Unity Government, consisting of other political coalitions of BN, Gabungan Parti Sarawak (GPS), Gabungan Rakyat Sabah (GRS) and several other political parties and independents. Perikatan Nasional (PN), as the […]
 
-## SOURCE 5: Dewan Rakyat (revision of 2026-12-22)
+## SOURCE 5: Dewan Rakyat (revision of 2026-12-27)
 House of Representatives
 Dewan Rakyat
 ديوان رعية
@@ -129,16 +125,14 @@ Prime Minister: Anwar Ibrahim, PH–PKR
 since 24 November 2022
 Deputy Prime Minister: Fadillah Yusof, GPS–PBB
 since 3 December 2022
-Deputy Prime Minister: Mohamed Khaled Nordin, BN–UMNO
-since 21 December 2026
 Leader of the Opposition: Hamzah Zainudin, PN–WAWASAN
 since 13 June 2026
 Structure
 Seats: 222
 Coalitions only
 Parties and coalitions
-Political groups: As of 21 December 2026
-Government (114)
+Political groups: As of 27 December 2026
+Government (117)
 PH (75)
 DAP (40)
 PKR (27)
@@ -152,24 +146,25 @@ GRS (7)
 Direct member (4)
 UPKO (2)
 PBS (1)
+BN (4)
+UMNO (3)
+PBRS (1)
 WARISAN (3)
 KDM (2)
 STAR (1)
 PBM (1)
-BN (1)
-PBRS (1)
 Independent (1)
 Confidence and supply (13)
 BERSATU (pro-Muhyiddin faction) (6)
 Independent (6)
 MUDA (1)
-Opposition (91)
+Opposition (88)
 PN (62)
 PAS (43)
 BERSATU (pro-Hamzah faction) (13)
 WAWASAN (6)
-BN (29)
-UMNO (26)
+BN (26)
+UMNO (23)
 MCA (2)
 MIC (1)
 Vacant (4)
@@ -188,7 +183,7 @@ The Dewan Rakyat (Dewan Ra'ayat before 1972; en; ) is the lower house of the bic
 The Dewan Rakyat is a directly elected body consisting of 222 members known as Members of Parliament (MPs). Members are elected by first-past-the-post voting with one member from each federal constituency. Members hold their seats until the Dewan Rakyat is dissolved, the term of which is constitutionally limited to five years after an election. The number of seats each state or territory is entitled to is fixed by Article 46 of the Constitution.
 While the concurrence of both chambers of Parliament is normally necessary for legislation to be enacted, the Dewan Rakyat holds significantly more power in practice; the Dewan Negara very rarely rejects bills that have been passed by the Dewan Rakyat and the Dewan Rakyat can bypass the Dewan Negara if it refuses to pass a specific law twice, with at least one year in between. The Cabinet is solely responsible to the Dewan Rakyat, and the […]
 
-## SOURCE 6: 2022 Malaysian general election (revision of 2026-11-18)
+## SOURCE 6: 2022 Malaysian general election (revision of 2026-12-26)
 General elections were held in Malaysia on Saturday, 19 November 2022. The prospect of snap elections had been considered high due to the political crisis that had been ongoing since 2020; political instability caused by coalition or party switching among members of Parliament, combined with the fallout of the COVID-19 pandemic, contributed to the resignation of two prime ministers and the collapse of each of their respective coalition governments since the 2018 general elections.
 The term of the 14th Parliament was due to expire on 16 July 2023, five years after its first meeting on 16 July 2018. However, the Yang di-Pertuan Agong (King of Malaysia), Abdullah of Pahang, dissolved parliament at the request of Prime Minister Ismail Sabri Yaakob on 10 October 2022 thus his first election for him since appointed in 2021. Constitutionally, the elections were required to be held within 60 days of the dissolution, making 9 December the last possible polling day.
 Historically, general elections for all state legislative assemblies of Malaysia except Sarawak had been held concurrently as a cost-saving measure. However, the states could dissolve their own legislatures independently from Parliament, and several states (Sabah, Malacca and Johor) had held early elections due to the political instability, disrupting their usual electoral cycle. The governments of these states and Sarawak indicated that they would not be holding state elections concurrently. The governments of several other states, primarily those under a Pakatan Harapan or Perikatan Nasional government, stated that they would prefer to complete a full term. By 19 October, all Pakatan-led states, Penang, Selangor and Negeri Sembilan, as well as Perikatan-led states, Kedah, Kelantan and Terengganu, already confirmed not to be dissolving their state legislatures.
@@ -201,9 +196,9 @@ The 2018 federal election resulted in a change in government for the first time 
 In July 2019, the Constitution (Amendment) Act 2019, which contained provisions to lower the voting age to 18 and allow for the automatic registration of voters, was enacted by Parliament. The Election Commission announced in June 2020 that preparations for these changes would be ready by July 2021. The 2022 election marked the first in which the 18–20 age group is entitled to vote.
 Since losing re-election in 2018, former prime minister Najib Razak was put on trial, convicted and imprisoned in relation to the 1MDB scandal. The scandal severely impacted UMNO in the previous election and has a continuing legacy in Malaysian […]
 
-## SOURCE 7: Next Malaysian general election (revision of 2026-12-21)
+## SOURCE 7: Next Malaysian general election (revision of 2026-12-29)
 The next general election in Malaysia is scheduled to be held by February 2028. It will determine the composition of the Dewan Rakyat, which determines the government of Malaysia. Redistribution and boundary changes for the constituencies are expected to take place by 2026, with the last taking place before the 2018 general election.
-Prime Minister Anwar Ibrahim, leader of Pakatan Harapan (PH), currently leads a coalition government consisting of PH, BN, GPS, GRS, WARISAN and other minor parties. Perikatan Nasional (PN) and the Malaysian United Democratic Alliance (MUDA) sit as the opposition.
+Prime Minister Anwar Ibrahim, leader of Pakatan Harapan (PH), currently leads a coalition government consisting of PH, GPS, GRS, WARISAN and other minor parties. Perikatan Nasional (PN) and Barisan Nasional (BN) sit as the opposition.
 The 2022 general elections saw PN make gains primarily in the northern peninsular states of Perlis, Kedah, Kelantan, and Terengganu in what was dubbed as the Green Wave. It resulted in a hung parliament for the first time in Malaysian electoral history.
 
 [Background] The party commanding a majority support in the Dewan Rakyat is called upon by the Yang di-Pertuan Agong to form a government and present its nominee as Prime Minister of Malaysia, whereas the largest party in the opposition bench nominates a candidate for Leader of the Opposition.
@@ -211,12 +206,12 @@ The incumbent ruling Pakatan Harapan (PH) coalition had previously won the 2018 
 Further rupture of ties were seen in first half of 2026, both in government and opposition. On the government side, two Barisan Nasional state chapters in Negeri Sembilan and Johor triggered uncertainties of PH and BN cooperation. 14 state assemblymen of BN in Negeri Sembilan, citing mistrust with Menteri Besar Aminuddin Harun's response on the royal affair in the state, retracted their support for state government in April 2026. BN Johor, who never formed a Unity Government pact with PH Johor, decided in May 2026 to continue contesting alone in 2026 Johor state election. As result, these two states faced earlier state election where PH and BN compete against each other. On 17 May 2026, former Minister of Economy Rafizi Ramli took over BERSAMA party and together with his followers announced joint resignation as MP and defection from PKR. On the opposition side, due to strained party-to-party relations, PAS decided to break political cooperation with BERSATU on 8 June 2026. Both parties however confirmed separately they would remain members of PN. Leader of Opposition Hamzah Zainudin and his faction were either suspended or expelled by their party BERSATU on 13 February 2026 (with some decisions made separately before and after that). While remaining as independent MPs and assemblymen, the group announced formation of WAWASAN party friendly to PAS.
 In addition to the […]
 
-## SOURCE 8: Economy of Malaysia (revision of 2026-12-19)
+## SOURCE 8: Economy of Malaysia (revision of 2026-12-28)
 Malaysia has an upper-middle income, newly industrialised, developing economy, which is relatively open and state oriented. It ranks as the 34th largest in the world in terms of nominal GDP and 28th largest by purchasing power parity (PPP). It has a labour workforce of 17.51 million with the labour productivity of Malaysian workers being the 62nd highest in the world and significantly higher than China, Indonesia, Vietnam, and the Philippines. Using GDP per hour worked (GDP constant 2021 international $ at PPP) in 2025 from International Labour Organisation statistic, when compared to its regional peers, a Malaysian worker is nearly 100% more productive than an average South East Asian worker, generating GDP output per hour at US$30.41 per Malaysian worker compared to US$15.57 per hour for an average South East Asian worker.
 The Malaysian economy has developed vertical and horizontal integration across several export linked industries while capturing a significant global market share for manufactured products and commodities ranging from integrated circuit, semiconductor, and palm oil to liquefied natural gas.
 Malaysia is the 35th most trade intensive economy globally; higher than countries such as Denmark, Norway, Germany, and Sweden with total trade activities at 132% of its GDP, while recording consistent trade surpluses since 1998. Its economy being highly robust and diversified, has achieved improved export value especially for high-tech products which made up around […]
 
-## SOURCE 9: Pakatan Harapan (revision of 2026-12-21)
+## SOURCE 9: Pakatan Harapan (revision of 2026-12-27)
 president: Wan Azizah Wan Ismail
 chairperson: Anwar Ibrahim
 leader1_name: Anthony Loke Siew Fook; Mohamad Sabu
@@ -224,15 +219,15 @@ secretary_general: Saifuddin Nasution Ismail
 founded: 2015-9-22
 ideology: Progressivism; Multiracialism
 seats1_title: Dewan Negara
-seats1: 19/70
+seats1: 20/70
 seats2_title: Dewan Rakyat
 seats2: 75/222
 Pakatan Harapan (PH; stylised as HARAPAN; Alliance of Hope) is a Malaysian political coalition consisting of centrist and centre-left political parties which was formed in 2015 to succeed the Pakatan Rakyat coalition. It has led a grand coalition government since November 2022, having previously led a single-coalition government from May 2018 to February 2020.
-It is currently the largest coalition in the Dewan Rakyat with 77 seats and is part of the state governments of 5 of 13 states in the country, comprising Penang, Selangor, Perak, Pahang, and Sabah.
+It is currently the largest coalition in the Dewan Rakyat with 75 seats and is part of the state governments of 5 of 13 states in the country, comprising Penang, Selangor, Perak, Pahang, and Sabah.
 The coalition consists of the Democratic Action Party (DAP), People's Justice Party (PKR) and Parti Amanah Negara (AMANAH).
 The coalition deposed the Barisan Nasional coalition government during the 2018 Malaysian general election, ending its 60-year-long reign (counted together with its predecessor, Alliance) since independence. Pakatan Harapan fell from power as a result of the 2020 Malaysian political crisis, when its chairman and […]
 
-## SOURCE 10: Gabungan Parti Sarawak (revision of 2026-12-22)
+## SOURCE 10: Gabungan Parti Sarawak (revision of 2026-12-29)
 chairperson: Abang Johari
 leader1_name: Sim Kui Hian; Tiong King Sing; John Sikie Tayai
 secretary_general: Alexander Nanta Linggi
@@ -242,23 +237,11 @@ seats1_title: Dewan Negara
 seats1: 7/70
 seats2_title: Dewan Rakyat
 seats2: 23/31 (Sarawak seats)
-Gabungan Parti Sarawak (GPS; English: Sarawak Parties Alliance) is a Sarawak-based political alliance in Malaysia. It was established in June 2018 by four former Barisan Nasional (BN) component parties operating solely in Sarawak—namely the Parti Pesaka Bumiputera Bersatu (PBB), Sarawak United Peoples' Party (SUPP), Parti Rakyat Sarawak (PRS), and Progressive Democratic Party (PDP)—following the federal coalition's defeat in the 2018 Malaysian general election.
-Led by Abang Johari, the coalition forms the ruling state government of Sarawak, holding a two-thirds supermajority with 77 out of 82 seats in the Sarawak State Legislative Assembly following the 2026 state election. At the federal level, GPS is the fourth-largest political coalition with 23 seats in the Dewan Rakyat and is a key partner in the ruling National Unity Government.
+Gabungan Parti Sarawak (GPS; English: Sarawak Parties Alliance) is a Sarawak-based political alliance in Malaysia. It was established in June 2018 by four former Barisan Nasional (BN) component parties operating solely in Sarawak, namely the Parti Pesaka Bumiputera Bersatu (PBB), Sarawak United Peoples' Party (SUPP), Parti Rakyat Sarawak (PRS), and Progressive Democratic Party (PDP), following the federal coalition's defeat in the 2018 Malaysian general election.
+Operating under the slogan Utamakan Sarawak (Sarawak First), the coalition advocates for greater state autonomy, the restoration of Sarawak's rights under the Malaysia Agreement 1963 (MA63), and sustainable economic development through the Post COVID-19 Development Strategy 2030. Since its formation, GPS has maintained electoral dominance in the state, winning landslide victories in the 2021 state election (76 seats) and the 2026 state election (77 seats).
+Led by Premier Abang Johari, the coalition forms the ruling state […]
 
-## SOURCE 11: Barisan Nasional (revision of 2026-12-22)
-chairperson: Ahmad Zahid Hamidi
-leader1_name: Mohamad Hasan
-secretary_general: Zambry Abdul Kadir
-founded: 1974-6-1
-ideology: Majority:; Conservatism (Malaysian); Social conservatism; National conservatism; Economic liberalism; Factions:; Ketuanan Melayu; Malaysian Chinese interests; Malaysian Indian interests; Dravidian movement; Historical:; […]
-seats1_title: Dewan Negara
-seats1: 11/70
-seats2_title: Dewan Rakyat
-seats2: 30/222
-Barisan Nasional (BN; National Front) is a political coalition in Malaysia. It was founded in 1974 as a coalition of centre-right and right-wing ethnic political parties to succeed the Alliance Party, and had first competed in the general election that year. It is currently the third largest political coalition with 30 seats in the Dewan Rakyat, the lower house of the Parliament of Malaysia, after Pakatan Harapan (PH) with 82 seats. The coalition is dominated by the United Malays National Organisation (UMNO), the Malaysian Chinese Association (MCA) and the Malaysian Indian Congress (MIC), as well as more minor parties such as the United Sabah People's Party (PBRS) and the People's Progressive Party (PPP), the latter of which has no representation in the Dewan Rakyat.
-BN employs the same inter-communal governing model as its predecessor but on a significantly larger scale. In the aftermath of the 13 May incident, the coalition expanded its reach to absorb former opposition parties, […]
-
-## SOURCE 12: Perikatan Nasional (revision of 2026-12-18)
+## SOURCE 11: Perikatan Nasional (revision of 2026-12-23)
 chairperson: Ahmad Samsuri Mokhtar
 leader1_name: Dominic Lau Hoe Chai; Punithan Paramsiven; Tuan Ibrahim Tuan Man; Mukhriz Mahathir; Hamzah Zainudin
 secretary_general: Takiyuddin Hassan
@@ -271,18 +254,31 @@ seats2: 49/222
 Perikatan Nasional (PN; National Alliance) is a Malaysian political coalition. It is the second largest political coalition in Dewan Rakyat with 49 seats after Pakatan Harapan (PH) with 76 seats. The coalition consists of the Malaysian Islamic Party (PAS), National Vision Party (WAWASAN NEGARA), Malaysian People's Movement Party (GERAKAN), Malaysian Indian People's Party (MIPP), and Homeland Fighter's Party (PEJUANG).
 Perikatan Nasional was formed early in the 2020–2022 Malaysian political crisis with the intention of replacing the Pakatan Harapan (PH) government. Muhyiddin Yassin, then the de facto leader of PN, was appointed the 8th Prime Minister of Malaysia, bringing the informal political coalition into government. It formed a coalition government with Barisan Nasional (BN), Gabungan Parti Sarawak (GPS), Gabungan Rakyat Sabah (GRS) and other political parties which ruled from 2020 to 2022. Following Muhyiddin's resignation as prime minister in 2021, the coalition continued to […]
 
-## SOURCE 13: Gabungan Rakyat Sabah (revision of 2026-12-10)
+## SOURCE 12: Gabungan Rakyat Sabah (revision of 2026-12-29)
 president: GRS Presidential Council (MPGRS)
 chairperson: Hajiji Noor
-leader1_name: Masidi Manjun; Joachim Gunsalam; Anifah Aman; Liew Yun Fah; Chin Su Phin; Ewon Benedick
+leader1_name: Masidi Manjun; Joachim Gunsalam; Anifah Aman; Arthur Joseph Kurup; Liew Yun Fah; Chin Su Phin; Ewon Benedick
 secretary_general: Armizan Mohd Ali
 founded: 2020-9-13
 ideology: Sabahan regionalism; Sabahan nationalism; Borneo multiracialism; 20-point agreement; Bumiputera interests; Sabah & Sarawak unity
 seats1_title: Dewan Negara
 seats1: 3/70
 seats2_title: Dewan Rakyat; (Sabah and Labuan seats)
-seats2: 7/26
+seats2: 8/26
 Gabungan Rakyat Sabah (GRS; Sabah People's Coalition) is a Malaysian coalition of Sabah-based parties. It was established in 2020 and then registered in 2022 by former United Alliance of Sabah (GBS) and United Borneo Alliance (UBA) component parties operating solely in Sabah inspired by the formula of Sarawak-based coalition, Gabungan Parti Sarawak (GPS). Gabungan Rakyat Sabah gained significant popularity among Sabahans with a regionalist political outlook.
+
+## SOURCE 13: Barisan Nasional (revision of 2026-12-29)
+chairperson: Ahmad Zahid Hamidi
+leader1_name: Mohamad Hasan
+secretary_general: Zambry Abdul Kadir
+founded: 1974-6-1
+ideology: Majority:; Conservatism (Malaysian); Social conservatism; National conservatism; Economic liberalism; Factions:; Ketuanan Melayu; Malaysian Chinese interests; Malaysian Indian interests; Dravidian movement; Historical:; […]
+seats1_title: Dewan Negara
+seats1: 11/70
+seats2_title: Dewan Rakyat
+seats2: 30/222
+Barisan Nasional (BN; National Front) is a political coalition in Malaysia. It was founded in 1974 as a coalition of centre-right and right-wing ethnic political parties to succeed the Alliance Party, and had first competed in the general election that year. It is currently the third largest political coalition with 30 seats in the Dewan Rakyat, the lower house of the Parliament of Malaysia, after Pakatan Harapan (PH) with 82 seats. The coalition is dominated by the United Malays National Organisation (UMNO), the Malaysian Chinese Association (MCA) and the Malaysian Indian Congress (MIC), as well as more minor parties such as the United Sabah People's Party (PBRS) and the People's Progressive Party (PPP), the latter of which has no representation in the Dewan Rakyat.
+BN employs the same inter-communal governing model as its predecessor but on a significantly larger scale. In the aftermath of the 13 May incident, the coalition expanded its reach to absorb former opposition parties, […]
 
 ## SOURCE 14: Heritage Party (Malaysia) (revision of 2026-12-21)
 president: Shafie Apdal
@@ -305,7 +301,7 @@ seats2_title: Dewan Rakyat:
 seats2: 2/26 (Sabah and Labuan seats)
 The Social Democratic Harmony Party (Malay: Parti Kesejahteraan Demokratik Masyarakat; abbrev: KDM) is a regional political party based in Sabah, Malaysia founded by Peter Anthony and Juil Nuatim. It aims to represent the interests of the Kadazan-Dusun and Murut people. The KDM is currently aligned to the government as a partner, providing confidence and supply to the Gabungan Rakyat Sabah (GRS) state ruling coalition led by Chief Minister Hajiji Noor. The party's acronym, KDM, is also used to refer to the native Kadazan-Dusun and Murut communities.
 
-## SOURCE 16: Homeland Solidarity Party (revision of 2026-12-21)
+## SOURCE 16: Homeland Solidarity Party (revision of 2026-12-22)
 leader1_name: Jeffrey Kitingan
 ideology: Sabah regionalism
 seats1_title: Dewan Negara:
@@ -328,7 +324,7 @@ seats2: 1/222
 Parti Bangsa Malaysia (Malay for Malaysian Nation Party abbrev: PBM) is a political party in Malaysia. The party was known as the Sarawak Workers Party until 2021, and as the Sabah People's Front until 2012.
 It has one Member of Parliament (MP), party president Larry Sng.
 
-## SOURCE 18: Malaysian United Indigenous Party (revision of 2026-12-21)
+## SOURCE 18: Malaysian United Indigenous Party (revision of 2026-12-23)
 president: Muhyiddin Yassin
 chairperson: Mohd Suhaimi Abdullah
 leader1_name: Radzi Jidin; Ahmad Faizal Azumu
@@ -349,7 +345,7 @@ seats2_title: Dewan Rakyat
 seats2: 1/222
 The Malaysian United Democratic Alliance (Malay: Ikatan Demokratik Malaysia), abbreviated as MUDA (meaning "young" in Malay), is a multi-racial, youth-centric political party in Malaysia. Founded in September 2020 by Syed Saddiq Syed Abdul Rahman, MUDA advocates for social democracy. The party is known for its focus on inclusivity, innovation, and reform.
 
-## SOURCE 20: Malaysian Islamic Party (revision of 2026-12-22)
+## SOURCE 20: Malaysian Islamic Party (revision of 2026-12-26)
 president: Abdul Hadi Awang
 leader1_name: Ahmad Yakob
 secretary_general: Takiyuddin Hassan
@@ -378,7 +374,7 @@ seats2: 40/222
 The Democratic Action Party (DAP; Parti Tindakan Demokratik) is a social democratic political party in Malaysia, sitting on the centre-left of the political spectrum. As one of three component parties of the Pakatan Harapan (PH) coalition, it formed the federal government after defeating Barisan Nasional (BN) in the 2018 Malaysian general election, ending the party's 53 year-long stay in the opposition. However, before the coalition finished its first term, defections from partnering parties caused it to lose power after 22 months, culminating in the 2020 Malaysian political crisis. At the 2022 Malaysian general election, the PH coalition which the DAP was part of was returned to power again, albeit without a majority, leading it to form a unity coalition government with its traditional political rivals.
 The DAP was founded in 1965 by Malaya–based members of the Singaporean People's Action Party (PAP), Chen Man Hin and Devan Nair, shortly after Singapore's expulsion from Malaysia. […]
 
-## SOURCE 22: People's Justice Party (Malaysia) (revision of 2026-12-21)
+## SOURCE 22: People's Justice Party (Malaysia) (revision of 2026-12-28)
 president: Anwar Ibrahim
 leader1_name: Saifuddin Nasution Ismail (acting)
 secretary_general: Fuziah Salleh
@@ -394,7 +390,13 @@ In the first general election of its predecessor in 1999, the party won five sea
 A supporter of liberal democracy, PKR's constitution has as one of its core principles, the establishment of "a society that is just and a nation that is democratic, progressive and united". In practice, the party has primarily focused on promoting social and economic justice, eliminating political corruption, and addressing human rights issues within a non-ethnic framework.
 The party has also been described as having socially conservative and Islamic reformist factions influenced by the Malaysian Islamic Youth Movement (ABIM), of which Anwar was once president, which actively promotes Islamic values and maqasid syariah within its political platform. Another faction is influenced by Jamaah Islah Malaysia (JIM), now known as Ikram. The two factions have historically had an uneasy relationship owing to their shared constituency, with the latter considered more elitist.
 
-## SOURCE 23: World Bank: World Development Indicators and Global Economic Prospects
+## SOURCE 23: Portal:Current events/2026 December 21 (revision of 2026-12-24)
+Anwar Ibrahim cabinet > The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign. BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.
+
+## SOURCE 24: Portal:Current events/2026 December 27 (revision of 2026-12-29)
+Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.
+
+## SOURCE 25: World Bank: World Development Indicators and Global Economic Prospects
 Growth of real GDP in % a year (F = forecast): 2019: 4.4; 2020: -5.5; 2021: 3.3; 2022: 9; 2023: 3.6; 2024: 5.2; 2025: 5.2; 2026 F: 4.4; 2027 F: 4.4; 2028 F: 4.1
 Population 2025: 35977838
 GDP per person 2025: 13139 US dollars

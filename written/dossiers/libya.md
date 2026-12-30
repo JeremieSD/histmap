@@ -1,7 +1,7 @@
 # Libya (libya)
-Region: Middle East and North Africa. Collected on 2026-12-22.
+Region: Middle East and North Africa. Collected on 2026-12-30.
 
-## SOURCE 1: Libya (revision of 2026-12-20)
+## SOURCE 1: Libya (revision of 2026-12-28)
 capital: Tripoli; ;
 government_type: Unitary republic under a provisional government (GNU)
 leader_title1: Chairman of the Presidential Council
@@ -22,7 +22,7 @@ The World Bank defines Libya as an 'Upper Middle Income Economy', along with onl
 Libya faces many structural problems including a lack of institutions, weak governance, and chronic structural unemployment. The economy displays a lack of economic diversification and significant reliance on immigrant labour. Libya has traditionally relied on unsustainably high levels of public sector hiring to create employment. In the mid-2000s, the government employed about 70% of all national employees.
 Unemployment rose from 8% in 2008 to 21% in 2009, according to […]
 
-## SOURCE 2: 2026 in Libya (revision of 2026-12-21)
+## SOURCE 2: 2026 in Libya (revision of 2026-12-25)
 [Incumbents]
 * President: Mohamed al-Menfi
 * Prime Minister: Contested
@@ -75,11 +75,12 @@ Unemployment rose from 8% in 2008 to 21% in 2009, according to […]
 * 3 November – Grand Mufti Sadiq al-Gharyani bans the sale of Nike products, citing its pagan etymology and symbolism.
 * 7 November – Egypt reopens its embassy in Tripoli after a 12-year closure, citing an improvement in relations with the western-based Government of National Unity.
 * 11 November – One worker is killed in an explosion caused by a gas leak and a fire at the Sirte Oil Company's gas complex in Brega.
-* 17 November – Eastern Libyan authorities seize more than 4 million narcotic pills and of cocaine and hashish in Derna, after arresting multiple members of a drug-trafficking gang.
+* 17 November – Eastern Libyan authorities seize more than 4 million narcotic pills and 29 kg of cocaine and hashish in Derna, after arresting multiple members of a drug-trafficking gang.
 * 22 November – Ukrainian unmanned surface vehicles strike and destroy the Russian Navy corvette Merkury at the Benghazi naval base, killing two Libyan naval officers and injuring several personnel, including Russians and Libyans. Two cargo ships are also damaged.
 * 28 November – Authorities seize approximately 105,000 pregabalin pills and arrest two major drug traffickers in an ambush at a farm in Qatrun, Fezzan.
 === December ===
 * 21 December – The House of Representatives appoints Saddam Haftar as commander-in-chief of the Libyan National Army, succeeding his father Khalifa Haftar.
+* 25 December – Tripoli International Airport is reopened for commercial flights after 12 years of it being closed.
 
 ## SOURCE 3: List of next general elections (revision of 2026-12-22)
 Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):
@@ -131,7 +132,11 @@ The next Libyan presidential election is scheduled to take place by 17 February 
 
 [Background] In a surprise offensive on 3 March 2017, the Islamist-dominated Benghazi Defense Brigades seized a number of oil ports from the Libyan National Army-backed House of Representatives (HoR). On 7 March 2017, the ports were handed over to the Government of National Accord, prompting the House of Representatives to abandon the UN-brokered peace deal it had previously agreed to with that government, denouncing the BDB capture of the ports as "terrorist attacks". The House then called for Libya's electoral commission to make "all the necessary arrangements to prepare for presidential and parliamentary elections before February 2018".
 
-## SOURCE 9: Economy of Libya (revision of 2026-12-04)
+## SOURCE 9: Economy of Libya (revision of 2026-12-28)
+{{Infobox economy | country = Libya | image = File:Tripoli_Central_Business_District_from_Oea_Park.JPG | caption = Tripoli, financial capital of Libya | currency = Libyan dinar (LYD, ل.د) | year = calendar year | organs = OPEC, COMESA, CEN-SAD, AMU | group = Developing/Emerging
+Upper-middle income economy | population = 7,417,134 (2024) | gdp =
+$56.95 billion (nominal)
+$137.32 billion (PPP)
 Libya has a developing economy. It depends primarily on revenues from the petroleum sector, which represents over 95% of export earnings and 60% of GDP. These oil revenues and a small population have given Libya one of the highest nominal per capita GDP in Africa.
 After 2000, Libya recorded favorable growth rates with an estimated 10.6% growth of GDP in 2010. This development was interrupted by the Libyan Civil War, which resulted in contraction of the economy by 62.1% in 2011. After the war, the economy rebounded by 104.5% in 2012. It crashed again following the Second Libyan Civil War. As of 2024, Libya's per capita PPP GDP stands at only 65% of its pre-war level in 2010.
 
@@ -158,7 +163,7 @@ Emad al-Banani of Misrata is the head of the party, and Mohamed Gaair is its spo
 [What it wants]
 The Muslim Brotherhood's spokesman Mohamed Gaair stated that the party would seek "to work on security and stability. We are still a new founded party, but we will work on the basis of Islamic principles and that doesn't mean the shallow meaning of religion most people think of like banning women from leaving home." This followed an announcement by the National Transitional Council's interim government, which promoted sharia law as the foundation for new Libyan legislation. The party has also called for a nationally united government to end sectarianism and further conflict through civil dialogue in post-revolutionary Libya.
 
-## SOURCE 12: National Front Party (Libya) (revision of 2026-12-01)
+## SOURCE 12: National Front Party (Libya) (revision of 2026-12-25)
 leader: Mohammed Ali Abdallah
 founded: 9 May 2012
 ideology: Liberalism; Libyan nationalism; Civic nationalism; Progressivism; Decentralization; Parliamentarianism
@@ -225,7 +230,7 @@ The Arabic word waṭan can be translated as "nation" or "homeland". The party c
 ideology: Islamism; Salafism
 The Party of Reform and Development (PRD; حزب الاصلاح والتنمية, Hizb Al-Islah Wal-Tanmiyah) is a political party in Libya, that was founded on 10 January 2012 in Benghazi. It is an Islamist party, promoting the principles of Sharia law. It is led by Khaled al-Werchefani, a former member of the Muslim Brotherhood.
 
-## SOURCE 20: Popular Front for the Liberation of Libya (revision of 2026-12-11)
+## SOURCE 20: Popular Front for the Liberation of Libya (revision of 2026-12-29)
 leader: Vacant
 secretary_general: Vacant
 founded: 2016-12-26

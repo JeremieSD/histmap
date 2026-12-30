@@ -1,9 +1,9 @@
 # Serbia (serbia): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 The list of armed conflicts that go on now has no conflict on the territory of this country.
 
 ## SOURCE L2: Terrorism in Serbia (2026-12-20)
@@ -29,7 +29,7 @@ People aged 15 to 64 who used a generative AI tool: 24% (quarter that ended on 2
 ## SOURCE L6: ILOSTAT: employment by exposure to generative AI (2026-12-22)
 Workers in occupations that generative AI can change (all four levels of exposure): 25% (2019); in the highest level, where most tasks can be automated: 4.3%.
 
-## SOURCE L7: Demographics of Serbia (2026-12-07)
+## SOURCE L7: Demographics of Serbia (2026-12-25)
 Demographic features of the population of Serbia include vital statistics; marriages and divorces; age structure and life expectancy; urbanisation; ethnic, religious, and linguistic statistics; migrations; education level of population.
 The demography of Serbia is monitored by the Statistical Office of Serbia.
 [Migrations] Serbia has experienced predominantly negative net migration for decades. Over the past decade, Serbia saw an average annual net migration loss of approximately 12,000 people, underscoring a persistent demographic outflow, though recent influxes of Russian expatriates and South Asian laborers have occasionally tipped the balance toward positive in specific years like 2022.
@@ -49,11 +49,11 @@ One third of foreign-born population comes from elsewhere, primarily Russia, and
 The emigration from Serbia consists of citizens of Serbia or Serbia-born people living outside Serbia and its neighboring countries. It is not to be confused with the Serb diaspora, which refers to ethnic Serb people from not just Serbia but also from its neighbouring countries and their descendants living abroad. Recent estimates indicate that about 800,000 Serbian nationals live abroad, predominantly in Europe and, to a much lesser extent, overseas (primarily in North America and Oceania).
 Citizens of Serbia in most of the countries and territories bordering Serbia (Bosnia and Herzegovina, Montenegro, Croatia, Kosovo, and North Macedonia) are generally not considered part of the emigrant population from Serbia, as they are largely indistinguishable from the autochthonous ethnic Serb communities in those states, which have the legal status of recognized ethnic minorities or, in the […]
 
-## SOURCE L10: OECD.AI: national AI policies of Serbia (2026-12-22)
+## SOURCE L10: OECD.AI: national AI policies of Serbia (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 f7f0b1640a 230bafe689 eef62998f5 bbdf06fcdf be7f22a422 99a2285158 c95efd1f5c 1559ab9d46 b1d0defa0c 5e52eecbce 3535defb3a b31032d811
 
-## SOURCE L11: Serbia (2026-12-21)
+## SOURCE L11: Serbia (2026-12-27)
 [Sentences about AI, chips and data centres]
 Serbia has begun to develop hyperscale computing infrastructure, with one tier IV data center in Kragujevac, which, with a capacity of 14 MW and planned expansion to 54 MW by 2030, is currently the largest supercomputer cluster in Southeastern Europe.
 Ominimo, an AI-driven car insurance startup, became Serbia's first unicorn in 2026, when a funding round valued it at $1.6 billion.
@@ -78,8 +78,8 @@ Floods have become the dominant natural disaster in Serbia and it is projected t
 Droughts, which are already frequent in Serbia, are also expected to become more common. They have significantly impacted agriculture, fruit farming and the wine industry.
 [Floods] Floods have become the dominant natural disaster in Serbia and it is projected that the number of floods will grow. In the past ten years, the most affected areas were western and central Serbia.
 
-## SOURCE L15: Serbia (2026-12-21)
-[Climate] Serbia has a temperate climate, more precisely classified as a humid continental and humid subtropical climate. In the north, the climate is more continental, with cold winters and hot, humid summers, along with well-distributed rainfall. In the south, summers and autumns are drier, while winters are relatively cold, with heavy snowfall in the mountains and highlands. Differences in elevation, proximity to the large river basins, as well as exposure to winds, account for climate variations. The coldest part of the country is the Pešter plateau in the Dinaric Alps in the southwest, where […]
+## SOURCE L15: Serbia (2026-12-27)
+[Climate] Serbia has a temperate climate, classified as humid continental and humid subtropical. In the north, the climate is more continental, with cold winters and hot, humid summers, along with well-distributed rainfall. In the south, summers and autumns are drier, while winters are relatively cold, with heavy snowfall in the mountains and highlands. Differences in elevation, proximity to the large river basins, as well as exposure to winds, account for climate variations. The coldest part of the country is the Pešter plateau in the Dinaric Alps in the southwest, where winters are particularly […]
 [Science and technology] In 2024, Serbia's expenditure on research and development (R&D) amounted to 1% of GDP, below the European average of over 2%. Serbia was ranked 54th in the Global Innovation Index in 2025.
 The information and communications technology sector contributes roughly 8.5% of GDP and has grown into the country's largest export category, with ICT services exports reaching $5.3 billion in 2025.
 Serbia has begun to develop hyperscale computing infrastructure, with one tier IV data center in Kragujevac, which, with a capacity of 14 MW and planned expansion to 54 MW by 2030, is currently the largest […]

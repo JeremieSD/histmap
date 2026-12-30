@@ -1,12 +1,12 @@
 # Dominican Republic (dominican-republic): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 The list of armed conflicts that go on now has no conflict on the territory of this country.
 
-## SOURCE L2: List of active separatist movements in North America (2026-12-09)
+## SOURCE L2: List of active separatist movements in North America (2026-12-25)
 Cibao
 * Proposed state: República del Cibao or autonomy
 ** Advocacy group: MiCibao
@@ -31,11 +31,11 @@ People aged 15 to 64 who used a generative AI tool: 25% (quarter that ended on 2
 ## SOURCE L6: ILOSTAT: employment by exposure to generative AI (2026-12-22)
 Workers in occupations that generative AI can change (all four levels of exposure): 26% (2025); in the highest level, where most tasks can be automated: 1.1%.
 
-## SOURCE L7: Demographics of the Dominican Republic (2026-12-13)
+## SOURCE L7: Demographics of the Dominican Republic (2026-12-29)
 This is a demography of the population of the Dominican Republic including population density, ethnicity, education level, health of the populace, economic status, religious affiliations and other aspects of the population.
 [Fertility] Total Fertility Rate (TFR) (Wanted Fertility Rate) and Crude Birth Rate (CBR):
 
-## SOURCE L8: OECD.AI: national AI policies of the Dominican Republic (2026-12-22)
+## SOURCE L8: OECD.AI: national AI policies of the Dominican Republic (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 aa34370eed 10527235f2 b3a994e2c5 6f98118a42 35ca4bb20c 5975fd82f3 00cc10f4eb dfa7f91a3f
 
@@ -50,7 +50,7 @@ d11e05b5aa 1a141f8968 2400732c98 f958afcb0f d80a7a9ba1 c37d37f0b3
 ## SOURCE L11: Climate change in the Caribbean (2026-12-08)
 A temperature rise of 2°C above preindustrial levels can increase the likelihood of extreme hurricane rainfall by 4–5 times in the Bahamas, 3 times in Cuba and Dominican Republic.
 
-## SOURCE L12: Dominican Republic (2026-12-22)
+## SOURCE L12: Dominican Republic (2026-12-27)
 [Climate] The Dominican Republic has a tropical rainforest climate in the coastal and lowland areas. Some areas, such as most of the Cibao region, have a tropical savanna climate. Due to its diverse topography, Dominican Republic's climate shows considerable variation over short distances and is the most varied of all the Antilles. The annual average temperature is 25 C. At higher elevations the temperature averages 18 C while near sea level the average temperature is 28 C. Low temperatures of 0 C are possible in the mountains while high temperatures of 40 C are possible in protected valleys. January and February are the coolest months of the year while August is the hottest month. Snowfall can be seen on rare occasions on the summit of Pico Duarte.
 The wet season along the northern coast lasts from November through January. Elsewhere the wet season stretches from May through November, with May being the wettest month. Average annual rainfall is 1500 mm countrywide, with individual locations in the Valle de Neiba seeing averages as low as 350 mm while the Cordillera Oriental averages 2740 mm. The driest part of the country lies in the west.
 Tropical cyclones strike the Dominican Republic every couple of years, with 65% of the impacts along the southern coast. Hurricanes are most likely between June and October. The last major hurricane that struck the country was Hurricane Georges in 1998.

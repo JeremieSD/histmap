@@ -1,19 +1,19 @@
 # Ethiopia (ethiopia): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 Rows about this country (start | conflict | continent | places | all deaths | deaths in 2025 | deaths in 2026):
-1955; * Sudanese civil wars (tribal conflicts); ** South Sudanese civil war; *** Abyei border conflict; *** Jonglei clashes; ** North Sudanese civil war; *** Kordofan campaign; *** Salamat-Beni Halba war; *** Blue Nile campaign | Africa | Sudan; South Sudan; Egypt; Libya; Chad; Ethiopia; Central African Republic | 1521000+ | 21994–80,000+ | 14518
-1978; * Somali Civil War (since 2009); ** Ethiopian–Somali conflict; ** Naval operations against Somali piracy; *** Operation Atalanta; ** American intervention; ** Puntland–Somaliland conflict; ** ISIS insurgency in Puntland; *** Puntland counter-terrorism operations; ** Somalian constitutional crisis; *** Jubaland crisis; ** Spillover in Kenya | Africa | Somalia; Somaliland; Kenya; Ethiopia | 376200–1000000+ | 10788 | 7616
-1961; * Ethiopian civil wars (since 2018); ** 2026 Ethiopian offensive; *** Eritrean invasion of Ethiopia; ** Oromo conflict; *** OLA insurgency; ** Gambela conflict; ** Amhara war; *** Drone strikes during the Amhara war; *** Spillover of the Amhara war; ** Ethiopian–Somali conflict | Africa | Ethiopia; Eritrea; Somalia; Sudan | 500000–616300+ | 6332 | 7293
+1955; * Sudanese civil wars (tribal conflicts); ** South Sudanese civil war; *** Abyei border conflict; *** Jonglei clashes; ** North Sudanese civil war; *** Kordofan campaign; *** Salamat-Beni Halba war; *** Blue Nile campaign | Africa | Sudan; South Sudan; Egypt; Libya; Chad; Ethiopia; Central African Republic | 1521000+ | 21994–80,000+ | 14790
+1978; * Somali Civil War (since 2009); ** Ethiopian–Somali conflict; ** Naval operations against Somali piracy; *** Operation Atalanta; ** American intervention; ** Puntland–Somaliland conflict; ** ISIS insurgency in Puntland; *** Puntland counter-terrorism operations; ** Somalian constitutional crisis; *** Jubaland crisis; ** Spillover in Kenya | Africa | Somalia; Somaliland; Kenya; Ethiopia | 376200–1000000+ | 10788 | 7699
+1961; * Ethiopian civil wars (since 2018); ** 2026 Ethiopian offensive; *** Eritrean invasion of Ethiopia; ** Oromo conflict; *** OLA insurgency; ** Gambela conflict; ** Amhara war; *** Drone strikes during the Amhara war; *** Spillover of the Amhara war; ** Ethiopian–Somali conflict | Africa | Ethiopia; Eritrea; Somalia; Sudan | 500000–616300+ | 6332 | 7417
 
-## SOURCE L2: List of rebel groups that control territory (2026-12-21)
+## SOURCE L2: List of rebel groups that control territory (2026-12-30)
 Rows (state | group | conflict | since | territory | notes | leader | seat):
 Fano | Fano insurgency | 2023 | Parts of the Amhara Region | Major Fano factions merged into Amhara Fano National Movement in 2026 | Zemene Kassie | Unknown
 
-## SOURCE L3: 2026 Eritrean incursion into Ethiopia (2026-12-11)
+## SOURCE L3: 2026 Eritrean incursion into Ethiopia (2026-12-29)
 date: 29 September 2026 – 12 October 2026; Continued crisis: 31 October 2026 –present
 combatant1: Ethiopia
 combatant2: Eritrea
@@ -31,17 +31,17 @@ The Ethiopian civil conflict is a series of armed conflicts in Ethiopia that hav
 In March 2018, the EPRDF nominated Abiy Ahmed to succeed Desalegn, and he was made Prime Minister by the Ethiopian parliament on April 2. The 42-year-old Abiy reformed the country's economy, released political opponents, allowed the return of exiles, relaxed press restrictions, and freed diverse political groups to organize. He was awarded the Nobel Peace Prize in 2019 for ending the war with Eritrea. Although his early reforms generated optimism for a departure from the deeply entrenched ethnic politics of the EPRDF era, the ethnic federalist system remained in place, and ethnic polarization and violence significantly worsened.
 In November 2020, war broke out in Tigray between the federal government and the regional government. The Ethiopian National Defense Force (ENDF) and Eritrean Defence Forces (EDF) occupied Tigray's capital of Mekelle. The Tigray Defense Forces retook most of Tigray in mid-2021, and in late 2021 allied with the Oromo Liberation Army (OLA) along with seven smaller rebel groups including Tigray […]
 
-## SOURCE L5: 2026 Ethiopian offensive (2026-12-22)
+## SOURCE L5: 2026 Ethiopian offensive (2026-12-30)
 date: 23 September 2026 – present; ()
 status: Ongoing
 territory: * ENDF military control of part of Tigray; * 2026 Eritrean incursion into Ethiopia
-combatant1: * Ethiopia; ** Tigray Peace and Change Council; * RSF (alleged by Sudan and Fano rebels)
-combatant2: * Ethiopian Peoples' Forces Coalition for Survival; * Eritrea; * Sudan (alleged by Ethiopia)
-On 23 September 2026, the Ethiopian Peoples' Forces Coalition for Survival, a coalition of various Ethiopian rebel and insurgent groups, launched a large-scale military offensive against the Ethiopian National Defense Force (ENDF) in Tigray, Afar and Amhara. The Tigray People's Liberation Front (TPLF) described the offensive as a defensive war against the federal government of Ethiopia.
+combatant1: * Ethiopia; ** Tigray Peace and Change Council; * RSF
+combatant2: * Ethiopian Peoples' Forces Coalition for Survival; * Eritrea; * Sudan
+On 23 September 2026, the Ethiopian Peoples' Forces Coalition for Survival, a coalition of various Ethiopian rebel and insurgent groups including the Tigray People's Liberation Front (TPLF), launched a large-scale military offensive against the Ethiopian National Defense Force (ENDF) in Tigray, Afar and Amhara. The TPLF described the offensive as a defensive war against the federal government of Ethiopia.
 The TPLF took control of several towns bordering Tigray Region. Control shifted back to federal forces, with the ENDF retaking control of Afar towns and capturing the Tigray capital Mekelle. Eritrean troops entered Tigray while the ENDF continued advancing north in Tigray Region.
 The offensive is the largest escalation in fighting since the Tigray war (2020–2022), which was one of the bloodiest conflicts of the 21st century.
 
-## SOURCE L6: Ethiopian–Somali conflict (2026-12-21)
+## SOURCE L6: Ethiopian–Somali conflict (2026-12-28)
 date: 1328present
 status: Ongoing
 combatant1: Ethiopia
@@ -59,12 +59,12 @@ strength2: * OLF:; ** 13,000 (1982); ** 14,000 (1991); ** 10,000–40,000 (1992;
 casualties3: 1,600–8,900 killed overall
 The Oromo conflict or Oromia conflict is a decades-long armed conflict that began in 1973 between the Oromo Liberation Front (OLF) and the Ethiopian government. The Oromo Liberation Front formed to fight the Ethiopian Empire to liberate the Oromo people and establish an independent state of Oromia. The conflict began in 1973, when Oromo nationalists established the OLF and its armed wing, the Oromo Liberation Army (OLA). These groups formed in response to prejudice against the Oromo people during the Haile Selassie and Derg era, when their language was banned from public administration, courts, church and schools, and the stereotype of Oromo people as a hindrance to expanding Ethiopian national identity.
 
-## SOURCE L8: Sudanese civil war (2023–present) (2026-12-20)
+## SOURCE L8: Sudanese civil war (2023–present) (2026-12-30)
 date: 15 April 2023 – present; ()
 status: Ongoing
-territory: * RSF occupies parts of Darfur and Kordofan; * SPLM–N (al-Hilu) occupies parts of South Kordofan and Blue Nile; * SLM (al-Nur) occupies parts of Darfur; * SAF controls an estimated 60% of Sudan
+territory: * RSF occupies parts of Darfur and Kordofan; * SPLM–N (al-Hilu) occupies parts of South Kordofan and Blue Nile; * SLM (al-Nur) occupies parts of Darfur; * SAF and allied groups control over 60% of Sudan's territory
 combatant1: * Government of Sudan (TSC); ** SAF; ** SSF; ** CRP; ** PDF; ** Popular Resistance; *** Al-Bara' ibn Malik; ** SPLM–N (Agar); ** SLM-Tambour (from Jul. 2023); * Joint Force (from Nov. 2023); ** SLM-Minnawi; ** JEM; ** SNA; ** Masalit militias; * Tamazuj (from Aug. 2025); * Egypt (from 2025); * Ukraine; -----; Otoro rebel groups (May–Nov. 2026)
-combatant2: * Government of Peace and Unity (SFA) (from Apr. 2025); ** RSF; ** Janjaweed; ** SLM-TC (from Jul. 2025); ** SPLM–N (al-Hilu) (from Jul. 2025); * LNA; * CPC (from Aug. 2023); * Wagner Group (until early 2024); * Desert Wolves; * Chadian mercenaries; -----; * Liberated Areas; ** SLM-al Nur
+combatant2: * Government of Peace and Unity (SFA) (from Apr. 2025); ** RSF; ** Janjaweed; ** SLM-TC (from Jul. 2025); ** SPLM–N (al-Hilu) (from Jul. 2025); * LNA; * CPC (from Aug. 2023); * Wagner Group (until early 2024); * Desert Wolves; -----; * Liberated Areas; ** SLM-al Nur
 strength1: 2024; ~300,000
 strength2: * 2023; * 120,000 total fighters (14 April 2023, per SAF); ** 67,135 fighters; ** 39,490 recruits; ** 2,000 Colombian mercenaries; * 2,950 vehicles; * 104 APCs; * 171 vehicles with machine guns; * 2024; * ~100,000; * 2026; * 450,000 (per Hemedti)
 Since April 2023, there has been a civil war in Sudan between the two main factions of the country's military government. The conflict involves the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan; against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti (Muhammad Hamdan Dagalo Musa). Smaller armed groups have also taken part on both sides, most notably Sudan Liberation Movement splinter groups, the Tamazuj militia, and the Darfur Joint Protection Force.
@@ -128,7 +128,7 @@ leader: Thowath Pal Chay
 headquarters: South Sudan
 The Ethiopian Unity Patriots Front (abbreviated EUPF) is a political party and militant rebel organization that waged an insurgency against the Ethiopian government from 1993 to 2012. Formed by ex-officials of the Derg regime, the EUPF was mostly active in Ethiopia's Gambela Region as well as eastern Sudan and South Sudan. The group agreed to a ceasefire with the Ethiopian government in 2012, and officially ended its insurgency in 2016. The EUPF remains active, however, and its armed wing has reportedly been involved in the South Sudanese Civil War, although to what extent is disputed.
 
-## SOURCE L17: List of active separatist movements in Africa (2026-12-17)
+## SOURCE L17: List of active separatist movements in Africa (2026-12-25)
 Amhara
 * Ethnic group: Amhara people
 ** Proposed: self determination and/or autonomy for Amhara
@@ -183,15 +183,15 @@ Workers in occupations that generative AI can change (all four levels of exposur
 ## SOURCE L23: Uppsala Conflict Data Program, by Our World in Data (2026-12-22)
 Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): 2025: 5419; 2026, first three quarters, provisional: 3175.
 
-## SOURCE L24: Demographics of Ethiopia (2026-12-13)
+## SOURCE L24: Demographics of Ethiopia (2026-12-28)
 The demographics of Ethiopia encompass the demographic features of inhabitants in Ethiopia, including ethnicity, languages, population density, education level, health, economic status, religious affiliations and other aspects of the population. The Official Ethiopian Statistics Services put the Ethiopian population for 2024 at 109 million, around 20 million less than UN Numbers.
 [Census data on fertility] As per 2007 Population and Housing Census of Ethiopia
 
-## SOURCE L25: OECD.AI: national AI policies of Ethiopia (2026-12-22)
+## SOURCE L25: OECD.AI: national AI policies of Ethiopia (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 d6b6bf771b 57f9e70d9b
 
-## SOURCE L26: Regulation of artificial intelligence (2026-12-18)
+## SOURCE L26: Regulation of artificial intelligence (2026-12-28)
 [African Union] The African Union (AU) has increasingly been active in the field. Most importantly, the African Commission on Human and Peoples' Rights published a study on AI and human rights and advocated for an African Framework Convention on AI and Human Rights. This initiative builds on earlier debates within the AU, particularly discussions on autonomous lethal weapons, which African representatives had previously raised in international forums.
 A distinctive feature of the proposed African Framework is its strong emphasis on collective rights, as enshrined in the African Charter on Human and Peoples' Rights. This approach is situated within the broader debate on aligning AI governance with African values, including ethical traditions such as Ubuntu ("humanity to others").
 The AU launched its Continental Artificial Intelligence Strategy to promote the ethical, inclusive and responsible development of AI across Africa. The strategy's development began in 2023, when the AU Specialized Technical […]
@@ -230,7 +230,7 @@ Research from the International Food Policy Research Institute (IFPRI) suggest a
 Therefore, the rainfall seasonality varies from a single wet season per year in July–August in parts of the northwest (including Ethiopia and South Sudan, which are meteorologically more connected to West Africa, with the West African monsoon bringing the rains) to a single wet season per year in December – February in the south (over Tanzania), with many areas close to the equator having two rainy seasons per year, approximately in March–May (the "Long Rains") and October to December (the "Short Rains").
 As of 2023, about a third of all African climate funding flows to five major markets: Morocco (7% of African climate investment in 2019/2022), Nigeria […]
 
-## SOURCE L33: Desertification (2026-11-24)
+## SOURCE L33: Desertification (2026-12-29)
 The Humbo Assisted Regeneration Project which uses FMNR techniques in Ethiopia has received money from The World Bank's BioCarbon Fund, which supports projects that sequester or conserve carbon in forests or agricultural ecosystems.
 
 ## SOURCE L34: Ethiopia (2026-12-21)

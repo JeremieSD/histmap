@@ -1,13 +1,19 @@
 # Dominican Republic (dominican-republic)
-Region: North America and the Caribbean. Collected on 2026-12-22.
+Region: North America and the Caribbean. Collected on 2026-12-30.
 
-## SOURCE 1: Dominican Republic (revision of 2026-12-17)
+## SOURCE 1: Dominican Republic (revision of 2026-12-27)
 capital: Santo Domingo
 government_type: Unitary presidential constitutional republic
 leader_title1: President
 leader_name1: Luis Abinader
 leader_title2: Vice President
 leader_name2: Raquel Peña
+leader_name3: Ricardo De Los Santos
+leader_title3: President of the Senate
+leader_name4: Alfredo Pacheco
+leader_title4: President of the Chamber of Deputies
+leader_title5: Chief Justice
+leader_name5: Justiniano Montero
 legislature: Congress
 upper_house: Senate
 lower_house: Chamber of Deputies
@@ -22,7 +28,7 @@ Remittances in Dominican Republic increased to US$4571.30 million in 2014 from U
 This recession followed the collapse of the second-largest commercial bank in the country, Baninter, linked to a major incident of fraud valued at US$3.5 billion. The Baninter fraud had a devastating effect on the Dominican economy, with GDP dropping by 1% in 2003 as inflation ballooned by over 27%. All defendants, including the star of the trial, Ramón Báez Figueroa (the great-grandson of President Buenaventura Báez), were convicted.
 The Dominican Republic has a noted problem of child labor in its coffee, rice, sugarcane, and tomato industries. The labor […]
 
-## SOURCE 2: 2026 in the Dominican Republic (revision of 2026-11-13)
+## SOURCE 2: 2026 in the Dominican Republic (revision of 2026-12-28)
 [Incumbents]
 * President: Luis Abinader
 * Vice President: Raquel Peña de Antuña
@@ -43,7 +49,9 @@ The Dominican Republic has a noted problem of child labor in its coffee, rice, s
 === September ===
 * 5 September – Joheirry Mola is crowned Miss World 2026 in Vietnam.
 === October ===
-* 24 October – The Dominican Republic deploys 10,000 soldiers to along its border with Haiti amid the Salvadoran military intervention in Haiti.
+* 24 October – The Dominican Republic deploys 10,000 soldiers along its border with Haiti amid the Salvadoran military intervention in Haiti.
+=== December ===
+* 26 December – Authorities intercept the Comoros-flagged vessel MV Grace and seize 70,000 gallons of diesel bound for Cuba during a stop in Bajos de Haina.
 === Predicted and scheduled ===
 * TBA – 10th Summit of the Americas
 
@@ -54,7 +62,7 @@ Dominican Republic | 4 | 19 May 2024 | Aug 2028 | 4 | 19 May 2024 | Aug 2028 | P
 ## SOURCE 4: Politics of the Dominican Republic (revision of 2026-11-20)
 The Dominican Republic is a representative democracy where the president of the Dominican Republic functions as both the head of the government and head of the multi-party system. Executive power is exercised by the government. Legislative power is vested in the bicameral National Congress. The Judiciary is independent of the executive and the legislature.
 
-## SOURCE 5: Chamber of Deputies of the Dominican Republic (revision of 2026-12-16)
+## SOURCE 5: Chamber of Deputies of the Dominican Republic (revision of 2026-12-27)
 Chamber of Deputies
 Cámara de Diputados (Spanish)
 2nd Ordinary Legislative Session of 2026
@@ -62,7 +70,8 @@ Coat of arms of the Dominican Republic
 Type
 Type: Lower house of the Congress of the Dominican Republic
 History
-Established: November 6, 1844; 182 years ago (1844-11-06)
+Established: 6 November 1844
+(182 years ago) (1844-11-06)
 New session started: 16 August 2026
 Leadership
 President: Alfredo Pacheco Osoria (PRM)
@@ -78,6 +87,7 @@ since 10 August 2026 – 16 August 2027
 Structure
 Seats: 190
 Political groups: Government (146)
+RD-Avanza coalition;
 (PRM and allies)
 PRM (140)
 PRSC (1)
@@ -126,12 +136,12 @@ Incumbent President Luis Abinader won re-election to a second term with a majori
 [Aftermath] Both Leonel Fernandez and Abel Martínez conceded to Abinader shortly after the release of the result. In his victory speech, Abinader said that the "changes that we’ve made are going to be irreversible”, adding that the "best is yet to come".
 Re-elected President Abinader, after obtaining a supermajority in both houses, announced a constitutional reform.
 
-## SOURCE 7: Economy of the Dominican Republic (revision of 2026-12-12)
+## SOURCE 7: Economy of the Dominican Republic (revision of 2026-12-25)
 The economy of the Dominican Republic is the seventh largest
 in Latin America, and is the largest in the Caribbean and Central American region. The Dominican Republic is an upper-middle income developing country with important sectors including mining, tourism, manufacturing (medical devices, electrical equipment, pharmaceuticals, and chemicals), energy, real estate, infrastructure, telecommunications and agriculture.
 The Dominican Republic is on track to achieve its goal of becoming a high-income country by 2030, and is expected to grow 79% in this decade. The country is the site of the single largest gold mine in Latin America, the Pueblo Viejo mine. Although the service sector is currently the leading employer of Dominicans (due principally to growth in tourism and free-trade zones), agriculture remains an important sector in terms of the domestic market and is in second place (behind mining) in terms of export earnings.
 
-## SOURCE 8: Modern Revolutionary Party (revision of 2026-12-14)
+## SOURCE 8: Modern Revolutionary Party (revision of 2026-12-28)
 leader: Luis Abinader
 president: Luis Abinader
 leader1_name: 1. Deligne Ascención; 2. Milagros Ortiz Bosch; 3. Eddy Olivares; 4. Nelson Arroyo; 5. Salvador Ramos
@@ -195,12 +205,12 @@ The Social Christian Reformist Party (Partido Reformista Social Cristiano, PRSC)
 The PRSC is strongly associated with Balaguer, who was the presidential candidate of the PRSC and its predecessor party in all but one election between 1966 and 2000. The party was often in power during this period, but declined rapidly following Balaguer's death in 2002. After the mid-2000s the party was relegated to being a junior partner of the PRD or PLD, and ceased running a presidential candidate in 2012.
 The PRSC was in an alliance with […]
 
-## SOURCE 13: Country Alliance (Dominican Republic) (revision of 2026-12-14)
+## SOURCE 13: Country Alliance (Dominican Republic) (revision of 2026-12-28)
 leader1_name: Guillermo Moreno
 founded: 20 February 2011
 ideology: Democratic socialism
 seats1_title: Chamber of Deputies
-seats1: 2/190
+seats1: 1/190
 seats2_title: Senate
 seats2: 1/32
 The Country Alliance (Alianza País, ALPAÍS) is a political party in the Dominican Republic founded in 2011 by Guillermo Moreno and other citizens.
@@ -250,7 +260,10 @@ seats2_title: Senate
 seats2: 0/32
 The Quisqueyano Christian Democratic Party (Partido Quisqueyano Demócrata Cristiano) is a minor social-conservative, nationalist, Christian-democratic political party of the Dominican Republic. In the 16 May 2006 election, the party was a member of the defeated Grand National Alliance.
 
-## SOURCE 18: World Bank: World Development Indicators and Global Economic Prospects
+## SOURCE 18: Portal:Current events/2026 December 26 (revision of 2026-12-28)
+2026 United States fuel blockade on Cuba > The Dominican Republic government seizes 70,000 gallons of fuel from the Comoros Islands-flagged merchant vessel Grace docked in Bajos de Haina, on the suspicion that it was bound for Cuba.
+
+## SOURCE 19: World Bank: World Development Indicators and Global Economic Prospects
 Growth of real GDP in % a year (F = forecast): 2019: 4.9; 2020: -7.9; 2021: 14; 2022: 5.2; 2023: 2.2; 2024: 5; 2025: 2.1; 2026 F: 3.6; 2027 F: 4.4; 2028 F: 4.5
 Population 2025: 11520487
 GDP per person 2025: 11059 US dollars

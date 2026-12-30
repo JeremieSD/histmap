@@ -1,12 +1,12 @@
 # Cuba (cuba): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 The list of armed conflicts that go on now has no conflict on the territory of this country.
 
-## SOURCE L2: List of active separatist movements in North America (2026-12-09)
+## SOURCE L2: List of active separatist movements in North America (2026-12-25)
 Isla de la Juventud
 * Ethnic group: Mestizo
 ** Proposed: independence or greater autonomy for Isla de la Juventud
@@ -30,7 +30,7 @@ These are projections (medium variant), not facts: say "the UN expects".
 ## SOURCE L5: Microsoft AI Diffusion, by Our World in Data (2026-12-22)
 People aged 15 to 64 who used a generative AI tool: 7% (quarter that ended on 2026-03-31), 6% (quarter that ended on 2025-06-30). The world: 18.8% in the second quarter of 2026. An estimate from Microsoft, made from the use of its own products.
 
-## SOURCE L6: Demographics of Cuba (2026-12-17)
+## SOURCE L6: Demographics of Cuba (2026-12-27)
 The demographic characteristics of Cuba are known through census which have been conducted and analyzed by different bureaus since 1774. The National Office of Statistics of and Information of Cuba (ONEI) is doing it since 1953. The most recent census was conducted in September 2012. The population of Cuba at the 2012 census was nearly 11.2 million. It declined to 9,748,007 people in 2024 and 9,434,593 in 2025.
 Although not a census, in July 2024, Juan Carlos Alfonso Fraga, deputy head of the ONEI, presented data on Cuba's effective population to the deputies. According to ONEI data, as of 31 December 2023, the effective Cuban population was 10,055,968 people.
 According to the 2012 census, the population density at that time was 101 inhabitants per square kilometer, and the overall life expectancy in Cuba was 78 years. The population has always increased from one census to the next in the 20th century, with the exception of the 2012 census, when the count decreased by 10,000. The 2024 data by ONEI seems to corroborate that trend.
@@ -38,7 +38,7 @@ In 2020 Cuba's birth rate has surpassed its death rate. Cuba is currently in the
 [Registered births and deaths] Source: National Office of Statistics of and Information of Cuba (ONEI)
 [Life expectancy at birth] :Total population: 79.64 years. Country comparison to the world: 59th
 
-## SOURCE L7: OECD.AI: national AI policies of Cuba (2026-12-22)
+## SOURCE L7: OECD.AI: national AI policies of Cuba (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 6c5f2fffc3 5045c55ad0 be304821b7
 
@@ -68,12 +68,12 @@ A temperature rise of 2°C above preindustrial levels can increase the likelihoo
 ## SOURCE L12: Sea level rise (2026-12-21)
 Starting around 2050, some nesting sites in Florida, Cuba, Ecuador and the island of Sint Eustatius for leatherback, loggerhead, hawksbill, green and olive ridley turtles are expected to be flooded.
 
-## SOURCE L13: Cuba (2026-12-15)
+## SOURCE L13: Cuba (2026-12-30)
 [Climate] With the entire island south of the Tropic of Cancer, the local climate is tropical, moderated by northeasterly trade winds that blow year-round. The temperature is also shaped by the Caribbean Current which brings in warm water from the Equator. This makes the climate of Cuba warmer than that of Hong Kong, which is at around the same latitude as Cuba but has a subtropical rather than a tropical climate. In general (with local variations), there is a drier season from November to April, and a rainier season from May to October. The average temperature is 21 C in January and 27 C in July. The […]
 [Demographics] According to the official census of 2010, Cuba's population was 11,241,161, comprising 5,628,996 men and 5,612,165 women. Its birth rate (9.88 births per thousand population in 2006) is one of the lowest in the Western Hemisphere. Although the country's population has grown by about four million people since 1961, the rate of growth slowed during that period, and the population began to decline in 2006, due to the country's low fertility rate (1.43 children per woman) coupled with emigration.
 Cuba's population descends primarily from three groups: Spanish settlers and immigrants—drawn […]
 
-## SOURCE L14: Economy of Cuba (2026-12-09)
+## SOURCE L14: Economy of Cuba (2026-12-29)
 [International debt repayment] Cuba has borrowed extensively since 1959 and been heavily indebted since the 1970s and 1980s with debts incurred under Fidel Castro. His brother, Raúl Castro, began a concerted effort to restructure and to ask for forgiveness of loans and debts with creditor countries following the 2009 global recession. Since the 2010s, Cuba has defaulted on a significant amount of its sovereign debt, with large portion of their debt preemptively forgiven by many foreign creditors.
 In 2011, China forgave $6 billion in debt owed to it by Cuba.
 In 2013, Mexico's Finance Minister Luis Videgaray announced a loan issued by Mexico's foreign trade development bank Bancomext to Cuba more than 15 years prior was worth $487 million. The governments agreed to "waive" 70% of it, approximately $340.9 million. Cuba would repay the remaining $146.1 million over ten years.

@@ -1,13 +1,13 @@
 # Malaysia (malaysia): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 Rows about this country (start | conflict | continent | places | all deaths | deaths in 2025 | deaths in 2026):
 1962; * Cross border attacks in Sabah | Asia | Malaysia; Philippines | 134+ | 3–6 | 3+
 
-## SOURCE L2: Cross border attacks in Sabah (2026-11-17)
+## SOURCE L2: Cross border attacks in Sabah (2026-12-28)
 date: 8 December 1962 – present; ()
 status: Ongoing
 combatant1: * Malaysia; ** Sabah; * Philippines (1986–2016); * Indonesia;; * Vietnam; * Singapore; * Thailand; * Bangsamoro militia support:;; * MILF; * MNLF (Mus Sema faction)
@@ -18,15 +18,15 @@ casualties3: Civilian casualties; ~estimated 50+ killed; ~estimated 23 wounded
 The cross border attacks in Sabah are a series of cross border terrorist attacks perpetrated by Moro pirates from Mindanao, Philippines, in the state of Sabah, Malaysia, that began even before the British colonial period. Many civilians have died or suffered during these incidents, causing an increase in anti-Filipino sentiment among the native peoples of Sabah, especially after major attacks in 1985, 2000 and 2013. The attacks were more intense during the presidential terms of Diosdado Macapagal and Ferdinand Marcos, who supported irredentist claims to include eastern Sabah as part of the Philippines territory. In addition, recent infiltration and attacks by militants as well as uncontrolled human migration from Mindanao to Sabah has led to more unease among the local residents of Sabah, with around 78% of prison inmates that were caught in the state due to involvement in criminal activities and lawlessness issues mainly originating from the southern Philippines.
 Prior to a large-scale military operation initiated by Philippine President Rodrigo Duterte to combat the rampant lawlessness in the southern Philippines since mid-2016, Malaysian security forces had been told to tighten its security and to ensure that terrorists do not attempt to flee prosecution by escaping to uninhabited areas. Sabahan leaders also ordered Malaysian security forces to "shoot on sight" any trespassers who continue to ignore laws despite repeated warnings and that those escaping militants be dealt with by the country's laws more effectively. Following the declaration of martial law in the neighbouring Philippines since 23 May 2017, Malaysian authorities increased their border security. Sabah Chief Minister Shafie Apdal also urged the Malaysian security forces to stop taking a defensive attitude and be offensive towards the rampant crimes perpetrated by southern Filipino criminals and […]
 
-## SOURCE L3: Abu Sayyaf (2026-12-22)
+## SOURCE L3: Abu Sayyaf (2026-12-29)
 ideology: Islamic Statism
 leader: Abdurajak Abubakar Janjalani; Khadaffy Janjalani; Abu Sabaya; Jainal Antel Sali Jr.; Albader Parad; Isnilon Hapilon; Mahmur Japuri; Hajan Sawadjaan; Radullan Sahiron
 headquarters: Jolo, Sulu, Philippines
-size: 50 members (December 2025, est. by the AFP)
+size: 20 members (2024, est. by the AFP)
 Abu Sayyaf (ASG), officially as the Islamic State – East Asia Province, is a Jihadist militant group, pirate group and former province of the Islamic State that follows the Wahhabi doctrine of Sunni Islam. It is based in and around Jolo and Basilan islands in the southwestern part of the Philippines, where Moro groups had been engaged in an insurgency seeking to create a Moro nation state. The group was responsible for the Philippines' deadliest terrorist attack, the bombing of the MV Superferry 14 which killed 116 people in 2004. The name of the group is derived from Arabic abu (أبو; "father of"), and sayyaf (سيّاف; "swordsmith"), which in turn was inspired by the Afghan militant "Abdul Rasul Sayyaf". 2023, the group was estimated to have about 20 members, down from 1,250 in 2000.
 The group carries out bombings, kidnappings, assassinations and extortion as their strategy. It has been involved in criminal activities, including rape, child sexual assault, forced marriage, drive-by shootings and drug trafficking. The goals of the group "appear to have alternated over time between […]
 
-## SOURCE L4: List of active separatist movements in Asia (2026-12-09)
+## SOURCE L4: List of active separatist movements in Asia (2026-12-26)
 Johor
 * Ethnic groups: Johor Malays and Johoreans
 ** proposed state: Johor
@@ -63,7 +63,7 @@ These are projections (medium variant), not facts: say "the UN expects".
 ## SOURCE L8: Microsoft AI Diffusion, by Our World in Data (2026-12-22)
 People aged 15 to 64 who used a generative AI tool: 22% (quarter that ended on 2026-03-31), 18% (quarter that ended on 2025-06-30). The world: 18.8% in the second quarter of 2026. An estimate from Microsoft, made from the use of its own products.
 
-## SOURCE L9: Demographics of Malaysia (2026-12-17)
+## SOURCE L9: Demographics of Malaysia (2026-12-28)
 Malaysia is a multi-ethnic country with a diverse population. As of 2026, the official population estimate is about 36.3 million. According to the 2020 census, there were 32,447,385 people including non-citizens, placing Malaysia as the 43rd most populous country globally. In 2025, around 6.2 million lived in East Malaysia and 27.8 million in Peninsular Malaysia. Population distribution is uneven, with about 79 percent of citizens residing in Peninsular Malaysia, which covers less than 40 percent of the country's total land area.
 As of 2017, Malaysia's population was growing at an annual rate of 1.94 percent. Based on projections from the 2010 census, fertility rates among the three largest ethnic groups were estimated at 2.4 children per woman for Malays and Bumiputeras, 1.8 for Indians and 1.4 for Chinese. Malay fertility rates were about 40 percent higher than those of Indians and 56 percent higher than those of Chinese. By 2023, Malays and other Bumiputeras made up 69.9 percent of the population, while Chinese and Indians comprised 22.8 and 6.6 percent respectively.
 Although the absolute number of Chinese increased from 2.4 million in 1957 to 6.6 million in 2017, their proportion of the population has declined since independence, when they formed around 45 percent of Malaya. […]
@@ -75,11 +75,11 @@ Total fertility rate (TFR) by state according to year:
 Immigration to Malaysia is the process by which people migrate to Malaysia to reside in the country. The majority of these individuals become Malaysian citizens. After 1957, domestic immigration law and policy went through major changes, most notably with the Immigration Act 1959/63. Malaysian immigration policies are still evolving.
 In Malaysia there are four categories of immigrants: family class (closely related persons of Malaysian residents living in Malaysia), economic immigrants (skilled workers and business people), other (people accepted as immigrants for humanitarian or compassionate reasons) and refugees (people who are escaping persecution, torture or cruel and unusual punishment).
 
-## SOURCE L11: OECD.AI: national AI policies of Malaysia (2026-12-22)
+## SOURCE L11: OECD.AI: national AI policies of Malaysia (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 1619b51254 ec5dbefdd1 1f5b254d63 d22ce5f635 301e95a84d adf9a180c6 20f228eb94 943758b0c6 79e9ae0333 fccd7dcbce
 
-## SOURCE L12: 2026 in Malaysia (2026-12-21)
+## SOURCE L12: 2026 in Malaysia (2026-12-29)
 [Sentences about AI, chips and data centres]
 * 11 January – The government blocks access to Grok AI over its usage in generating sexualised images of women and children.
 
@@ -91,7 +91,7 @@ Malaysia is one of the world's largest exporters of semiconductor devices, elect
 [Sentences about AI, chips and data centres]
 Furthermore, there is a persistent issue of internet congestion between Malaysia and Singapore data centers, particularly during the afternoon to midnight period.
 
-## SOURCE L15: Economy of Malaysia (2026-12-19)
+## SOURCE L15: Economy of Malaysia (2026-12-28)
 [Sentences about AI, chips and data centres]
 The Malaysian economy has developed vertical and horizontal integration across several export linked industries while capturing a significant global market share for manufactured products and commodities ranging from integrated circuit, semiconductor, and palm oil to liquefied natural gas.
 Malaysia holds a significant position in the global semiconductor market and was a major exporter of semiconductor devices in 2024.
@@ -122,7 +122,7 @@ A reliance on surface water leaves Malaysia vulnerable to precipitation changes,
 ## SOURCE L19: Climate change in Asia (2026-12-13)
 Association of Southeast Asian Nations (ASEAN) – Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, and Vietnam – are among the most vulnerable to the effects of climate change in the world, but their climate mitigation efforts have been described as not commensurate with the climate risks faced.
 
-## SOURCE L20: Malaysia (2026-12-21)
+## SOURCE L20: Malaysia (2026-12-29)
 [Infrastructure] Railway transport in Malaysia is state-run, and spans some 2783 km. 2016, Malaysia has the world's 26th-largest road network, with some 238823 km of roads. Malaysia's inland waterways are the world's 22nd-longest, and total 7200 km. Among Malaysia's 114 airports, the busiest one is Kuala Lumpur International Airport (KLIA), located in the Sepang District; it is also the 12th-busiest airport in Asia. Among the seven federal ports, the major one is Port Klang, which is the 13th-busiest container port. Malaysia's flag carrier is Malaysia Airlines, providing international and domestic air […]
 [Demographics] According to the Malaysian Department of Statistics, the country's population was 32,447,385 in 2020, making it the 42nd-most populated country. According to a 2012 estimate, the population is increasing by 1.54% per year. Malaysia has an average population density of 96 people per km2, ranking it 116th in the world for population density. People within the 15–64 age group constitute 70.3% of the total population; the 0–14 age group corresponds to 21.2%; while senior citizens aged 65 years or older make up 8.4%. In 1960, when the first official census was recorded in Malaysia, the population […]
 

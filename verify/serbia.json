@@ -1,14 +1,20 @@
 [
- {
-  "where": "armed text",
-  "claim": "No armed conflict is going on in Serbia.",
-  "ref": "l1",
-  "quote": "has no conflict on the territory of this country"
- },
- {
-  "where": "armed text",
-  "claim": "Crime in Serbia includes organised crime, corruption and mass shootings, among others, and the police combat it.",
-  "ref": "l3",
-  "quote": "Crime in Serbia includes murder, organised crime, corruption, piracy, false bomb threats and mass shootings among others. It is combated by the Serbian police and other government agencies."
- }
+  {
+    "where": "armed text",
+    "claim": "No armed conflict is going on on Serbian territory.",
+    "ref": "l1",
+    "quote": "has no conflict on the territory of this country"
+  },
+  {
+    "where": "armed text",
+    "claim": "the police combat organised crime.",
+    "ref": "l3",
+    "quote": "Crime in Serbia includes murder, organised crime, corruption, piracy, false bomb threats and mass shootings among others. It is combated by the Serbian police and other government agencies."
+  },
+  {
+    "where": "armed text",
+    "claim": "In November 2026 two women were wounded in a gun attack at a high school in Kragujevac",
+    "ref": 2,
+    "quote": "24 November – Two women are wounded in a gun attack at a high school in Kragujevac."
+  }
 ]

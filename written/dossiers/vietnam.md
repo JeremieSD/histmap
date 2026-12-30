@@ -1,7 +1,7 @@
 # Vietnam (vietnam)
-Region: East and South-East Asia. Collected on 2026-12-22.
+Region: East and South-East Asia. Collected on 2026-12-30.
 
-## SOURCE 1: Vietnam (revision of 2026-12-22)
+## SOURCE 1: Vietnam (revision of 2026-12-27)
 capital: Hanoi
 government_type: Unitary communist state
 leader_title1: Party General Secretary and President
@@ -10,6 +10,8 @@ leader_title2: Prime Minister
 leader_name2: Lê Minh Hưng
 leader_title3: National Assembly Chairman
 leader_name3: Trần Thanh Mẫn
+leader_title4: Secretariat Permanent Member
+leader_name4: Trần Cẩm Tú
 legislature: National Assembly
 sovereignty_type: Formation
 [Government and politics] Vietnam is a unitary communist state that self-designates as a socialist republic, one of the two communist states (the other being Laos) in Southeast Asia. While Vietnam remains officially committed to socialism as its defining creed, some external observers have stated its economic policies have grown increasingly capitalist, with The Economist characterising its leadership as "ardently capitalist communists". Under the constitution, the Communist Party of Vietnam (CPV) asserts their role in all sectors of the country's politics. The president is the elected head of state and the commander-in-chief of the military, serving as the chairman of the Council of Supreme Defence and Security, and holds the second highest office in Vietnam as well as performing executive functions and state appointments and setting policy.
@@ -113,7 +115,7 @@ The National Assembly is a unicameral legislative body of 500 members, indirectl
 Public officials supervised by the National Assembly include those holding executive power. The government (Chính phủ), the main executive state power of Vietnam, is headed by the Prime Minister, who has several Deputy Prime Ministers and ministers in charge of particular ministries that implement political, economic, cultural, and social public policies. The executive branch is also responsible for national defence, security and external activities of the state through a President elected by National Assembly for a five-year term. They act as the de jure commander-in-chief of the Vietnam People's Armed Forces and Chairman of the National Defense and Security Council because the de facto commander-in-chief is the Secretary of the Central Military Commission of the Communist Party of Vietnam.
 Vietnam has a judicial system whose members are appointed by the […]
 
-## SOURCE 5: National Assembly of Vietnam (revision of 2026-12-16)
+## SOURCE 5: National Assembly of Vietnam (revision of 2026-12-24)
 National Assembly of Vietnam
 Quốc hội Việt Nam
 16th National Assembly
@@ -167,12 +169,12 @@ The results were announced on 21 March 2026, paving the way for the 16th Nationa
 [results] party1=Communist Party of Vietnam; seats1=482; sc1=–3; party2=Independents; seats2=18; sc2=+4; total_sc=0; valid=75892848; invalid=298705; electorate=76423940
 [Background] All participating candidates and elected members are expected to be nominal members of the Vietnamese Fatherland Front. Meanwhile, for the ruling Communist Party of Vietnam (CPV), the incumbent General Secretary of the Central Committee was Tô Lâm. After multiple rumors and speculations, the 14th National Congress of the Communist Party of Vietnam ultimately confirmed Tô Lâm to stay as the Party General Secretary for the next term, alongside the new Central Committee and Politburo, effectively platforming the Vietnamese political orientation for the 2026–2031 term.
 
-## SOURCE 7: 2026 Vietnamese presidential election (revision of 2026-11-08)
+## SOURCE 7: 2026 Vietnamese presidential election (revision of 2026-12-25)
 A presidential election was held in Vietnam on 7 April 2026. The election took place after a day following the first session of the 16th National Assembly of Vietnam.
-General Secretary Tô Lâm was elected as Vietnam's 15th president by the National Assembly of Vietnam, with all 495 delegates present voting in favor. The current Vice President Võ Thị Ánh Xuân was reelected as Vietnam’s Vice President for second term with all 485 delegates present voting in favor.
+General Secretary Tô Lâm was elected as Vietnam's 15th president by the National Assembly of Vietnam, with all 495 delegates present voting in favor. The current Vice President Võ Thị Ánh Xuân was reelected as Vietnam’s Vice President for a second term with all 485 delegates present voting in favor.
 [results] cand1=Tô Lâm; party1=Communist Party of Vietnam; votes1=495; invalid=0; electorate=500
 
-## SOURCE 8: Economy of Vietnam (revision of 2026-12-11)
+## SOURCE 8: Economy of Vietnam (revision of 2026-12-29)
 The economy of Vietnam is a developing mixed socialist-oriented market economy. It is the 34th-largest economy in the world by nominal gross domestic product (GDP) and the 22nd-largest economy in the world by purchasing power parity (PPP). It is an upper-middle income country with rising living standards, specifically in urban areas like Ho Chi Minh City and Hanoi. Vietnam is a member of the Asia-Pacific Economic Cooperation, the Association of Southeast Asian Nations and the World Trade Organization.
 Since the mid-1980s, through the Đổi Mới reform period, Vietnam has made a shift from a highly centralized planned economy to a mixed economy. Before, South Vietnam was reliant on U.S. aid, while North Vietnam and reunified Vietnam relied on Soviet aid until the Soviet Union's dissolution.
 The economy uses both directive and indicative planning through five-year plans, with support from an open market-based economy. Over that period, the economy has experienced rapid growth. In the 21st century, Vietnam is in a period of being integrated into the global economy. Almost all Vietnamese enterprises are small and medium enterprises (SMEs). Vietnam has become a leading agricultural exporter and served as an attractive destination for foreign investment in Southeast Asia.

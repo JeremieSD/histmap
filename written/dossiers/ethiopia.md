@@ -1,5 +1,5 @@
 # Ethiopia (ethiopia)
-Region: Sub-Saharan Africa. Collected on 2026-12-22.
+Region: Sub-Saharan Africa. Collected on 2026-12-30.
 
 ## SOURCE 1: Ethiopia (revision of 2026-12-21)
 capital: Addis Ababa
@@ -30,7 +30,7 @@ Article 40 of the Ethiopian constitution specifies that rights to own land belon
 === Energy and hydropower ===
 Ethiopia has 14 major rivers flowing […]
 
-## SOURCE 2: 2026 in Ethiopia (revision of 2026-12-07)
+## SOURCE 2: 2026 in Ethiopia (revision of 2026-12-29)
 [Incumbents]
 * President: Taye Atskeselassie
 * Prime Minister: Abiy Ahmed
@@ -80,11 +80,13 @@ Ethiopia has 14 major rivers flowing […]
 * 8 October – Prime Minister Abiy appoints Fitsum Assefa as finance minister, replacing Ahmed Shide, who becomes speaker of the House of Peoples' Representatives.
 * 23 October – Nine people are killed in clashes between Oromo and Somali ethnic groups in Moyale; thousands flee across the Ethiopia–Kenya border as a result.
 * 24 October – At least 60 Orthodox Christians are killed in two attacks within the Oromia region on the Ethiopian Orthodox Tewahedo Church.
-* 30 October – At least 15 people are killed after multiple drone strikes hit the Jari 2 displacement camp in the Amhara region.
+* 30 October – At least 15 people are killed after multiple drone strikes hit the Jari 2 displacement camp in Amhara Region.
 === November ===
 * 4 November – The government closes the Sudanese consulate in Asosa, ordering its six diplomats to leave within 48 hours amid escalating diplomatic tensions between the two countries.
 === December ===
 * 3 December – The House of Peoples' Representatives approves constitutional amendments that include the abolition of the office of prime minister and the right of secession by component administrative regions.
+* 24 December – The government orders the Sudan-based Rapid Support Forces to withdraw from the Ethiopia–Sudan border.
+* 27 December – Sudan recalls its ambassador to Ethiopia for consultations, closes the Gallabat–Metemma border crossing, and declares Ethiopia an "aggressor state" over its alleged backing for the RSF.
 
 ## SOURCE 3: List of next general elections (revision of 2026-12-22)
 Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):
@@ -152,7 +154,7 @@ The National Election Board of Ethiopia (NEBE) published an updated list of elec
 A presidential election was held in Ethiopia on 7 October 2024 to elect its next president.
 Diplomat and outgoing minister of foreign affairs Taye Atske Selassie was elected without contest to a six-year term amid tensions between former president Sahle-Work Zewde and prime minister Abiy Ahmed.
 
-## SOURCE 8: Economy of Ethiopia (revision of 2026-12-21)
+## SOURCE 8: Economy of Ethiopia (revision of 2026-12-26)
 Ethiopia has a mixed transition economy with a large public sector. The government of the Federal Republic of Ethiopia is in the process of privatizing many of the state-owned businesses and moving toward a market economy.
 The banking, telecommunication and transportation sectors of the economy are influenced by government-owned companies.
 It has one of the fastest-growing economies in the world and is Africa's second most populous country. Many properties owned by the government during the previous regime have now been privatized or are in the process of privatization and the liberalization of its financial sector in the near future. However, certain sectors such as telecommunications, financial and insurance services, air and land transportation services, and retail, are considered to be strategic sectors and are expected to remain under state control for the foreseeable future.
@@ -202,7 +204,16 @@ The Gedeo People's Democratic Party (የጌዲዮን ህዝቦች ዲሞክራ�
 In the 2021 Ethiopian general election, GPDP won two seats in the House of Peoples' Representatives as well as 14 seats in SNNPR regional council, making the largest legislative body in the region.
 On 22 October 2024, the National Election Board of Ethiopia suspended the GPDP and prohibited them from engaging in any political activities or being nominated in elections for non-compliance.
 
-## SOURCE 13: World Bank: World Development Indicators and Global Economic Prospects
+## SOURCE 13: Portal:Current events/2026 December 25 (revision of 2026-12-29)
+Sudanese civil war > The Sudanese Armed Forces subdues a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.
+
+## SOURCE 14: Portal:Current events/2026 December 27 (revision of 2026-12-29)
+Sudanese civil war > 2026 Blue Nile campaign > Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.
+
+## SOURCE 15: Portal:Current events/2026 December 28 (revision of 2026-12-30)
+Sudanese civil war, Amhara war > At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.
+
+## SOURCE 16: World Bank: World Development Indicators and Global Economic Prospects
 Growth of real GDP in % a year (F = forecast): 2019: 8.4; 2020: 6.1; 2021: 5.6; 2022: 5.3; 2023: 6.6; 2024: 7.6; 2025: 9.8; 2026 F: 8; 2027 F: 6.9; 2028 F: 8.4
 Population 2025: 135472051
 GDP per person 2025: 933 US dollars

@@ -1,11 +1,11 @@
 # United States (united-states): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 Rows about this country (start | conflict | continent | places | all deaths | deaths in 2025 | deaths in 2026):
-2006; * Mexican drug war; ** Gulf Cartel infighting; ** Los Zetas infighting; ** Sinaloa Cartel infighting; ** Spillover in Texas | North America | Mexico; Belize; El Salvador; Honduras; Guatemala; Nicaragua; United States | 358000–417,000 | 8973–10,767 | 7116
+2006; * Mexican drug war; ** Gulf Cartel infighting; ** Los Zetas infighting; ** Sinaloa Cartel infighting; ** Spillover in Texas | North America | Mexico; Belize; El Salvador; Honduras; Guatemala; Nicaragua; United States | 358000–417,000 | 8973–10,767 | 7155
 
 ## SOURCE L2: Operation Lone Star (2026-12-22)
 date: 2021-03-06–present; ()
@@ -15,7 +15,7 @@ combatant2: * Mexican drug cartels; ** Drug trafficking organizations; ** Human 
 Operation Lone Star (OLS) is a joint operation between the Texas Department of Public Safety and the Texas Military Department along the Mexico–United States border in southern Texas. The operation started in 2021 and is ongoing. According to Texas governor Greg Abbott, the operation is intended to counter a rise in illegal immigration, the illegal drug trade, and human smuggling. Between fiscal year 2020 and fiscal year 2021, migrant apprehensions had risen 278% along the US–Mexico border. According to The Center Square, OLS has resulted in 538,141 migrant apprehensions, 63,659 criminal arrests (including 51,091 felony charges), and 489 million doses of fentanyl seized. As of April 2022, OLS was spending approximately $2.5 million per week and was expected to cost approximately $2 billion per year. Approximately 10,000 National Guard members were deployed in support of OLS at the height of the operation, with around 6,000 deployed as of November 2022. One year after the start of Operation Lone Star, Texas saw a 9% increase in migrant encounters along its border with Mexico, compared to a 62% increase in Arizona, California, and New Mexico along their respective borders with Mexico. As of July 2024, the Department of Public Safety has estimated a 85% drop in illegal border crossings since the start of OLS.
 OLS has drawn support from many Republican Party state governors. OLS drew criticism from the federal government under then-president Biden, Democratic Party governors and mayors, and migrant advocates for its treatment of migrants, including the withholding of water and orders to push migrants back into the Rio Grande. Migrants have had a more difficult time crossing areas of the Rio Grande due to razor wire set up by OLS, leading to some migrants becoming injured and/or captured in the wire. Human Rights Watch (HRW) has criticized high speed pursuits in counties […]
 
-## SOURCE L3: Mexican drug war (2026-12-19)
+## SOURCE L3: Mexican drug war (2026-12-30)
 date: 2006-12-11 – present; ()
 status: Ongoing
 combatant1: * Mexico; ** Armed Forces; ***; **** Special Forces Corps; ***; ***; **** Marine Corps; ***** FES; *** National Guard (since 2019); ** Secretariat of Security and Citizen Protection; *** Federal Police (until 2019); *** National Intelligence Centre; ** Attorney General's Office; *** Federal Ministerial Police; ** State and municipal police forces; […]
@@ -36,9 +36,9 @@ The Gulf Cartel (Cártel del Golfo , or Golfos) is a criminal syndicate, drug tr
 Their network is international, and is believed to have dealings with crime groups in Europe, West Africa, Asia, Central America, South America, and the United States. Besides drug trafficking, the Gulf Cartel operates through protection rackets, assassinations, kidnappings, and other criminal activities. The members of the Gulf Cartel are known for intimidating the population and for being particularly violent.
 Although its founder Juan Nepomuceno Guerra smuggled alcohol in large quantities to the United States during the Prohibition era as well as heroin, it was not until the 1980s that the cartel shifted to trafficking cocaine, methamphetamine and marijuana under the command of Nepomuceno Guerra and Juan García Ábrego.
 
-## SOURCE L5: Sinaloa Cartel (2026-12-21)
+## SOURCE L5: Sinaloa Cartel (2026-12-28)
 territory: Mexico:; Sinaloa, Baja California, Baja California Sur, Durango, Sonora, Chihuahua, Coahuila, Edomex, Mexico City, Jalisco, Nayarit, Toluca, Zacatecas, San Luis Potosi, Colima, Aguascalientes, Querétaro, Oaxaca, Chiapas, Tabasco, Campeche, […]
-The Sinaloa Cartel (Cártel de Sinaloa) is a fractured Mexican drug trafficking organization and transnational organized crime syndicate based in Culiacán, Sinaloa, Mexico. It specializes in illegal drug trafficking, money laundering, and murder. As of 2025, the cartel remains Mexico's most dominant drug cartel.
+The Sinaloa Cartel (Cártel de Sinaloa, ) is a fractured Mexican drug trafficking organization and transnational organized crime syndicate based in Culiacán, Sinaloa, Mexico. It specializes in illegal drug trafficking, money laundering, and murder. As of 2025, the cartel remains Mexico's most dominant drug cartel.
 The Sinaloa Cartel was originally founded as a branch ("plaza") of the Guadalajara Cartel, co-founded by Miguel Félix Gallardo between 1978 and 1980. During Gallardo's leadership, the cartel controlled much of Mexico's drug trafficking corridors along the U.S. border throughout the 1980s, until his arrest in 1989, after which the Guadalajara Cartel dissolved and its branches (which included the Sinaloa Cartel) became independent organizations.
 Throughout the 1990s and 2000s, the Sinaloa Cartel, under the leaderships of Ismael Zambada García ("El Mayo") and Joaquín Guzmán Loera ("El Chapo"), significantly expanded its operations, establishing itself as one of the most powerful and influential criminal organizations in the world. The cartel would become heavily involved in […]
 
@@ -51,14 +51,14 @@ Mara Salvatrucha (; ), commonly known as MS-13, is an international criminal gan
 Many MS-13 members were deported to El Salvador after the end of the Salvadoran Civil War in 1992, or upon being arrested, facilitating the spread of the gang to Central America. The gang is active in many parts of the continental United States, Canada, Mexico, and Central America. Most members are Central American—Salvadorans in particular.
 As an international gang, its history is closely tied to United States–El Salvador relations. In 2018, the gang's US membership of up to 10,000 accounted for less than 1% of the 1.4 million gang members in the United States, and a similar share of gang murders. On January 20, 2025, President Donald Trump signed an executive order initiating the process to designate various drug […]
 
-## SOURCE L7: Cartel of the Suns (2026-12-03)
+## SOURCE L7: Cartel of the Suns (2026-12-28)
 leaders: Nicolás Maduro (captured, allegedly); Delcy Rodríguez (co-ringleader, allegedly); Jorge Rodríguez (co-ringleader, allegedly); Diosdado Cabello (head of operations, allegedly); Hugo Carvajal (convicted); Tareck El Aissami (convicted)
 territory: Venezuela
 allies: Venezuela (allegedly); Cuba (allegedly); Nicaragua (allegedly); Tren de Aragua (allegedly); Mexican drug cartels (allegedly); FARC (allegedly, until 2016); FARC dissidents (allegedly); Hezbollah (allegedly); ELN (allegedly)
 Cartel of the Suns (Cartel de los Soles, ) is an umbrella term used to describe an alleged loose network or networks of cells involved in drug trafficking and also accused of participating in other criminal activity related to illegal state funding involving members of the Bolivarian Venezuelan Government, the Armed Forces and Intelligence Service, including high-ranking officers and political officials. Experts studying the drug trade do not use the term to refer to a single hierarchical organization or a literal drug cartel, but as journalistic shorthand for an informal system of corruption by which military and political officials profit by working with drug traffickers.
 The term Cartel of the Suns was first used in 1993 as a journalistic label following a political scandal involving Venezuelan military officials who were implicated in a CIA plot to smuggle cocaine into the United States in order to infiltrate Colombian cartels. The term was inspired by the "soles" (sun emblems) on Venezuelan generals' uniforms. Apart from drug trafficking, members of the Venezuelan Armed Forces […]
 
-## SOURCE L8: Jalisco New Generation Cartel (2026-12-19)
+## SOURCE L8: Jalisco New Generation Cartel (2026-12-30)
 leaders: Juan Carlos Valencia González ; Julio Alberto Castillo Rodríguez ; Ricardo Ruiz Velasco; Gonzalo Mendoza Gaytán
 founded: 2009-08-31
 territory: Mexico:; Jalisco, Nayarit, Aguascalientes, Baja California, Baja California Sur, Veracruz, Tamaulipas, Chiapas, Tlaxcala, Querétaro, Michoacan.
@@ -137,7 +137,7 @@ The Ejército Popular Boricua ("Boricua Popular/People's Army"), EPB also known 
 During their first decade of existence, they had an average of two actions per year. The group claimed responsibility for the 1978 bombing of a small power station in the San Juan area, the 1979 retaliation attacks against the United States armed forces personnel, the 1981 Muñiz Air National Guard Base attack, and a 1983 Wells Fargo bank robbery.
 Boricua Popular Army was led primarily by former FBI fugitive Filiberto Ojeda Ríos until he was killed by the FBI in 2005. Ojeda Rios' killing was termed "an illegal killing" by the Government of Puerto Rico's Comisión de Derechos Civiles (Civil Rights Commission) after a seven-year investigation and a 227-page report issued on 22 September 2011.
 
-## SOURCE L17: List of active separatist movements in North America (2026-12-09)
+## SOURCE L17: List of active separatist movements in North America (2026-12-25)
 Alaska
 * Regional & ideological movement
 * Proposed state: Republic of Alaska
@@ -147,7 +147,7 @@ Aztlán
 * Proposed: Greater autonomy for Aztlán
 ** Advocacy groups: MEChA (Movimiento Estudiantil Chicano de Aztlán, "Chicano Student Movement of Aztlán"), Freedom Road Socialist Organization, which calls for self-determination for the Chicano nation in Aztlan up to and including the right to secession.
 California
-* Proposed state or autonomous area: Second Californian Republic / New California or autonomy
+* Proposed state or autonomous area: Second Californian Republic or autonomy
 ** Regional & ideological movement
 ** Advocacy groups: Yes California, Californians for Independence
 ** Political parties: California National Party, California Freedom Coalition
@@ -187,7 +187,7 @@ Southern United States
 ** Advocacy groups: League of the South, other neo-Confederate and non-confederate southern separatist groups.
 Texas
 * Proposed state or autonomous area: Republic of Texas
-** Texas independence movements seek independence […]
+** Texas independence movements seek independence for their state […]
 
 ## SOURCE L18: List of active separatist movements in Oceania (2026-12-11)
 Hawaii
@@ -205,7 +205,7 @@ In the United States, terrorism is defined as the systematic or threatened use o
 During the American Civil War, pro-Confederate Bushwhackers and pro-Union Jayhawkers in Missouri and Kansas respectively engaged in cross border raids, committed acts of violence against civilians and soldiers, stole goods, and burned farms down. The most infamous event was the 1863 Lawrence Massacre in Lawrence, Kansas, on August 21, 1863, when around 150 people were killed by Quantrill's Raiders because of the town's anti-slavery sentiment. Other acts of terrorism which occurred during the war included the 1863 Chesapeake Affair and the 1864 St. Albans Raid, the former being committed by British subjects.
 Since the end of the Civil War, organized groups […]
 
-## SOURCE L20: Organized crime (2026-12-22)
+## SOURCE L20: Organized crime (2026-12-28)
 Organized crime refers to groups of centralized enterprises that engage in, and aim to profit from, illegal activities. Some forms of organized crime exist simply to meet demand for illegal goods or to facilitate trade in products and services banned by the state, such as illegal drugs or firearms. In other cases, criminal organizations force people to do business with them, as when gangs extort protection money from shopkeepers.
 In the United States, the Organized Crime Control Act (1970) defines organized crime as "[t]he unlawful activities of [...] a highly organized, disciplined association [...]". Criminal activity as a structured process is referred to as racketeering. In the UK, police estimate that organized crime involves up to 38,000 people operating in 6,000 various groups. Historically, the largest organized crime force in the United States has been Cosa Nostra (Italian-American Mafia), but other transnational criminal organizations have also risen in prominence in recent decades. A 2012 article in a U.S. Department of Justice journal stated that: "Since the end of the Cold War, organized crime groups from Russia, China, Italy, Nigeria, and Japan have increased their international presence and worldwide networks or have become involved in more transnational criminal […]
 
@@ -227,10 +227,10 @@ These are projections (medium variant), not facts: say "the UN expects".
 ## SOURCE L23: Microsoft AI Diffusion, by Our World in Data (2026-12-22)
 People aged 15 to 64 who used a generative AI tool: 31% (quarter that ended on 2026-03-31), 26% (quarter that ended on 2025-06-30). The world: 18.8% in the second quarter of 2026. An estimate from Microsoft, made from the use of its own products.
 
-## SOURCE L24: Demographics of the United States (2026-12-19)
-With about 4% of the world's population, the United States is the third most populous country (after India and China), and the most populous in the Americas and the Western Hemisphere. The U.S. Census Bureau estimated the country's population to be roughly 342.3 million on July 1, 2026. Between 2025 and 2026, the population grew by 0.5 million, or 0.15%—a slower rate than the previous two years because international migration turned slightly negative and natural increase was the sole contributor to demographic growth. These figures cover the 50 states and the District of Columbia. They exclude residents of the U.S. territories.
-The U.S. population almost quadrupled during the 20th century, with an average growth rate of about 1.3% a year, from about 76 million in 1900 to 281 million in 2000. Since 2000, net international migration has accounted for most of the increase in the U.S. population. Exceptions were in 2020 and 2026, during which natural growth accounted for most of the population growth in the United States.
-In July 2025, the median age of the U.S. population was 39.4 years.
+## SOURCE L24: Demographics of the United States (2026-12-29)
+With about 4% of the world's population, the United States is the third most populous country (after India and China), and the most populous in the Americas and the Western Hemisphere.
+The U.S. Census Bureau estimated the country's population to be roughly 342.3 million on July 1, 2026. Between 2025 and 2026, the population grew by 0.5 million, or 0.15%—a slower rate than the previous two years because international migration turned slightly negative and natural increase was the sole contributor to demographic growth. These figures cover the 50 states and the District of Columbia. They exclude residents of the U.S. territories.
+The U.S. population almost quadrupled during the 20th century, with an average growth rate of about 1.3% a year, from about 76 million in 1900 to 281 million in 2000. Since 2015, net international migration has accounted for most of the increase in the U.S. population. The latest exception was in 2026, during which natural growth accounted for most of the population growth in the United States. In July 2025, the median age of the U.S. population was 39.4 years.
 [Population growth] The U.S. Census Bureau recorded unusually slow growth in 2021. The population increased by fewer than one million people for the first time since 1937. The annual growth rate rose to 0.96% in 2024 and fell to 0.5% in 2025.
 [Population projections] In its 2023 main series, the U.S. Census Bureau projected a U.S. population of 345.1 million in 2030, 355.3 million in 2040 and 364.3 million in 2060. Under its zero-immigration scenario, the population would fall to 299 million in 2060.
 In 2023, the U.S. Census Bureau published an updated projection of the U.S. population for 2023–2100, taking into account the results of the 2020 census. The future size and composition of the U.S. population were estimated using the cohort-component method and historical trends in fertility, mortality, and international migration. The projection included a main variant and three alternative variants reflecting different international migration scenarios ("high immigration", "low immigration", and "zero immigration"), since immigration is the most uncertain component in population forecasting.
@@ -248,27 +248,27 @@ At […]
 By the late 2010s, the United States found itself facing a […]
 [Social welfare and healthcare] An aging population has implications for social-welfare programs. The U.S. federal social security system functions through collecting payroll taxes to support older citizens. It is possible that a smaller workforce, coupled with increased numbers of longer-living elderly, may have a negative impact on the social security system. The Social Security Administration (SSA) estimates that the dependency ratio (people ages 65+ divided by people ages 20–64) in 2080 will be over 40%, compared to the 20% in 2005. SSA data shows one out of every four 65-year-olds today will live past the age of 90, while one out of 10 will live past 95. Indeed, 60% of baby boomers are more worried about outliving their savings than dying. Rising life expectancy may result in reductions in social security benefits, […]
 
-## SOURCE L26: Immigration to the United States (2026-12-21)
+## SOURCE L26: Immigration to the United States (2026-12-28)
 Immigration has been a major source of population growth and cultural change in the United States throughout much of its history. As of January 2025, the United States has the largest immigrant population in the world in absolute terms, with 53.3 million foreign-born residents, representing 15.8% of the total U.S. population—both record highs. While the United States represented about 4% of the total global population in 2024, 17% of all international migrants resided in the United States. In March 2025, the Federation for American Immigration Reform (FAIR) estimated that approximately 18.6 million illegal immigrants resided in the United States. In 2024, immigrants and their U.S.-born children number more than 93 million people, or 28% of the total U.S. population. According to the 2016 Yearbook of Immigration Statistics, the United States admitted a total of 1.18 million legal […]
 
-## SOURCE L27: Emigration from the United States (2026-12-20)
+## SOURCE L27: Emigration from the United States (2026-12-27)
 Emigration from the United States is the process where citizens and nationals from the United States move to live in countries other than the US, creating an American Diaspora (Overseas Americans). The process is the reverse of the immigration to the United States. The United States does not keep track of emigration and counts of Americans abroad are thus only available based on statistics kept by the destination countries.
 
-## SOURCE L28: OECD.AI: national AI policies of the United States (2026-12-22)
+## SOURCE L28: OECD.AI: national AI policies of the United States (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 3199fcf54b f8c4dfc2fb 5e5dcb333f 38a9e03b27 03d193a6aa ad8514da92 ba088314e7 b6da9d947e f5495b65ff
 
-## SOURCE L29: Artificial intelligence industry in the United States (2026-12-16)
+## SOURCE L29: Artificial intelligence industry in the United States (2026-12-29)
 In 2025, the federal government of the United States allocated approximately $2 billion to integrate artificial intelligence (AI) and robotics in manufacturing and logistics. State governments supplemented this with funding for service robots, such as those deployed in warehouses to fulfill verbal commands for inventory management or in eldercare facilities to respond to residents' requests for assistance. Some funds were directed to defense, including lethal autonomous weapon and military robots.
 In January 2025, Executive Order 14179 established an "AI Action Plan" to accelerate innovation and deployment of these technologies with the declared intent of "world domination" and "victory".
 Also in January 2025, Stargate LLC was formed as a joint venture of OpenAI, SoftBank, Oracle, and MGX, who announced plans to invest US$500 billion in AI infrastructure in the United States by 2029. The venture was formally announced by U.S. President Donald Trump on 21 January 2025, with SoftBank CEO Masayoshi Son appointed as chairman.
 
-## SOURCE L30: Regulation of artificial intelligence (2026-12-18)
+## SOURCE L30: Regulation of artificial intelligence (2026-12-28)
 [United States] Discussions on regulation of AI in the United States cover topics such as the timeliness of regulating AI, how to update regulations in the face of rapidly changing technology, the roles of state governments and courts, and the nature of the federal regulatory framework to govern and promote AI (what agency should lead and with what regulatory and governing powers).
 In October 2023, the Executive Order 14110 presented federal requirements on the safety, security and trustworthiness of AI development and deployment. The order also requires individuals who develop the most capable AI systems to share any safety testing results with government agencies before releasing them to the public. It was revoked in January 2025 when Donald Trump became president.
 On December 11, 2025, President Trump signed an executive order trying to preempt state AI laws. The executive order additionally directs federal agencies to develop a unified national approach to AI policy, evaluate state AI laws for potential conflicts, challenge them through legal action, and condition certain federal funding on state compliance, while exempting state laws related to child safety, data center infrastructure, and state government procurement. White House aide Will Scharf said that the executive order aims to "ensure that AI can operate within a single national framework in this country, as opposed to being subject to state level regulation that could potentially cripple the industry". Walter Donway, writing for a publication of the American Institute for Economic Research, criticized the order, saying, "The premise behind it is philosophically wrong: that a central authority can foresee the risks of an emergent technology better than the distributed knowledge of millions of actors operating within a […]
 
-## SOURCE L31: 2026 in the United States (2026-12-22)
+## SOURCE L31: 2026 in the United States (2026-12-29)
 [Sentences about AI, chips and data centres]
 ** Meta agrees to purchase millions of artificial intelligence chips from AMD, with AMD committing to supply up to six gigawatts of graphics processing units and issuing Meta warrants convertible into 160 million shares as part of a long-term partnership.
 **The Pentagon officially designates artificial intelligence company Anthropic a supply chain risk – the first time the government has given this label to a domestic firm.
@@ -280,12 +280,25 @@ Department of Commerce issues an export control directive requiring Anthropic to
 **New York becomes the first state to impose a moratorium on data centers.
 **OpenAI reveals that an autonomous […]
 
-## SOURCE L32: United States (2026-12-21)
+## SOURCE L32: 2025 in the United States (2026-12-24)
+[Sentences about AI, chips and data centres]
+** Hussain Sajwani announces a $20 billion investment in the US data center industry over the coming years.
+**Oracle Corporation, MGX, SoftBank Group, OpenAI, and other partners have announced the launch of The Stargate Project, a joint venture focused on developing AI infrastructure in the US.
+**Apple announces a $500 billion investment plan in the US over the next five years, aiming to hire 20,000 new employees and manufacture AI servers.
+**OpenAI announces GPT-4.5, its largest and most advanced AI model to date.
+* April 8 – Trump signs an executive order directing the federal government to start using "beautiful, clean coal" to power AI data centers.
+**Nvidia announces plans to produce up to $500 billion worth of AI infrastructure in the US over the next four years.
+*May 13 – Saudi Arabia announces a $600 billion investment in the US, including Nvidia AI chips, Boeing planes, a $142 billion defense deal, a $20 billion DataVolt energy project, $14.2 billion in GE Vernova exports, and others.
+*May 15 – The United Arab Emirates announces plans to invest $1.4 trillion in the US over the next 10 years, focusing on AI infrastructure, semiconductors, energy, quantum computing, biotechnology, and manufacturing.
+**Micron announces a $200 billion investment in semiconductor manufacturing and research and development (R&D) in the US.
+**Manufacturing company Jabil announces plans to […]
+
+## SOURCE L33: United States (2026-12-29)
 [Sentences about AI, chips and data centres]
 The United States is at the forefront of technological advancement and innovation in many economic fields, especially in artificial intelligence; electronics and computers; pharmaceuticals; and medical, aerospace and military equipment.
 The United States is considered to be a world leader in the development of artificial intelligence technology.
 
-## SOURCE L33: Economy of the United States (2026-12-22)
+## SOURCE L34: Economy of the United States (2026-12-28)
 [Sentences about AI, chips and data centres]
 The New York Times and Inc. reported that part of the increase in business formations is likely due to the availability of artificial intelligence and its role in simplifying the process of getting started, either by providing answers to questions, or completing tasks that previously required the hiring of employees.
 Dominated by major firms like Lockheed Martin, RTX Corporation and Northrop Grumman, the sector is shifting toward autonomous systems, artificial intelligence and software-defined platforms.
@@ -294,15 +307,15 @@ In 2011, half of the world's 20 largest semiconductor manufacturers by sales wer
 More recently, Congress under the presidency of Joe Biden passed a bipartisan bill, the CHIPS and Science Act, which bolstered semiconductor production.
 Some of America's largest semiconductor firms and chip companies are Broadcom, Intel, AMD, and Qualcomm.
 
-## SOURCE L34: One in four jobs at risk of being transformed by GenAI (2025-05-20)
+## SOURCE L35: One in four jobs at risk of being transformed by GenAI (2025-05-20)
 [Not a free text: only a hash of each sentence]
 b36ef4b232 d6209dbd64 0523250de4 687c1f1d6a 25bec454aa
 
-## SOURCE L35: AI Offers Lifeline to Developing Economies in an Era of Weak Growth (2026-08-04)
+## SOURCE L36: AI Offers Lifeline to Developing Economies in an Era of Weak Growth (2026-08-04)
 [Not a free text: only a hash of each sentence]
 d11e05b5aa 1a141f8968 2400732c98 f958afcb0f d80a7a9ba1 c37d37f0b3
 
-## SOURCE L36: Climate change in the United States (2026-12-10)
+## SOURCE L37: Climate change in the United States (2026-12-10)
 Climate change has led to the United States warming by 2.6°F (1.4°C) since 1970. In 2023, the global average near-surface temperature reached 1.45 °C above pre-industrial levels, making it the warmest year on record. The climate of the United States is shifting in ways that are widespread and varied between regions. From 2010 to 2019, the United States experienced its hottest decade on record. Extreme weather events, invasive species, floods and droughts are increasing. Climate change's impacts on tropical cyclones and sea level rise also affect regions of the country.
 Cumulatively since 1850, the U.S. has emitted a larger share than any country of the greenhouse gases causing current climate change, with some 20% of the global total of carbon dioxide alone. Current US emissions per person are among the largest in the world. Various state and federal climate change policies have been introduced, and the US has ratified the Paris Agreement despite temporarily withdrawing. In 2021, the country set a target of halving its annual greenhouse gas emissions by 2030; however oil and gas companies still receive tax breaks.
 Climate change is having considerable impacts on the environment and society of the United States. This includes implications for agriculture, the economy (especially the affordability and availability of insurance), human health, and indigenous peoples, and it is seen as a national security threat. US States that emit more carbon dioxide per person and introduce policies to oppose climate action are generally experiencing greater impacts. 2020 was a historic […]
@@ -313,33 +326,33 @@ According to the American government's Climate Change Science Program, "With con
 More specifically, NOAA's February 2022 Sea Level Rise Technical Report estimated that rise in the following three decades is anticipated to be, on average: 10-14 inches (0.25-0.35 m) for the East coast; 14-18 inches (0.35-0.45 m) for the Gulf coast; 4-8 inches (0.1-0.2 m) for the West coast; 8-10 inches (0.2-0.25 m) for the Caribbean; 6-8 inches (0.15-0.2 m) for the Hawaiian Islands; and 8-10 inches (0.2-0.25 m) for northern Alaska. Also, by 2050, "moderate" (typically damaging) flooding is expected to occur, on average, more than 10 times as often as it does today, and "major" (often destructive) flooding is expected to occur five times as often as it does today.
 The U.S. Geological Survey has conducted research on sea level rise, addressing coastal vulnerability, and incorporating six physical variables to analyze the changes in […]
 
-## SOURCE L37: Climate change in Europe (2026-10-17)
+## SOURCE L38: Climate change in Europe (2026-10-17)
 The United States (U.S.) and the European Union drove these trends in the developed world.
 Only 9% of Europeans do not think climate change is occurring, compared to 18% in the United States.
 
-## SOURCE L38: Climate change in Asia (2026-12-13)
+## SOURCE L39: Climate change in Asia (2026-12-13)
 While the United States remains the world's largest oil consumer, by 2050 it is projected to move to third place, behind China and India.
 
-## SOURCE L39: Climate change in the Caribbean (2026-12-08)
+## SOURCE L40: Climate change in the Caribbean (2026-12-08)
 In September 2017, the United States National Hurricane Center reported that the North Atlantic basin was highly active with four tropical storms forming, all of which developed into hurricanes.
 
-## SOURCE L40: Effects of climate change on small island countries (2026-11-23)
+## SOURCE L41: Effects of climate change on small island countries (2026-11-23)
 In 2002, Tuvalu threatened to sue the United States and Australia in the International Court of Justice for their contribution to climate change and for not ratifying the Kyoto Protocol.
 
-## SOURCE L41: Sea level rise (2026-12-21)
+## SOURCE L42: Sea level rise (2026-12-21)
 For instance, sea level rise in the United States is likely to be two to three times greater than the global average by the end of the century.
 Although it does not affect everywhere it has a large effect on coasts such as the United States East Coast.
 In places such as the Gulf Coast of the United States, land is sinking by an inch (2.5cm) every five to ten years.
 A study of coastal regions in the United States by natural scientist Jeremy Martinich and his colleagues found that socially vulnerable communities are more likely to be exposed to sea level rise and less likely to receive protection measures, like seawalls or beach nourishment.
 Another study found that over 75% of regional sea level rise assessments from the West and Northeastern United States included at least three estimates.
 
-## SOURCE L42: United States (2026-12-21)
+## SOURCE L43: United States (2026-12-29)
 [Climate] With its large size and geographic variety, the United States includes most climate types. East of the 100th meridian, the climate ranges from humid continental in the north to humid subtropical in the south. The western Great Plains are semi-arid. Many mountainous areas of the American West have an alpine climate. The climate is arid in the Southwest, Mediterranean in coastal California, and oceanic in coastal Oregon, Washington, and southern Alaska. Most of Alaska is subarctic or polar. Hawaii, the southern tip of Florida and U.S. territories in the Caribbean and Pacific are tropical.
 The […]
 [Science and technology] The United States has been a leader in technological innovation since the late 19th century and scientific research since the mid-20th century. Methods for producing interchangeable parts and the establishment of a machine tool industry enabled the large-scale manufacturing of U.S. consumer products in the late 19th century. By the early 20th century, factory electrification, the introduction of the assembly line, and other labor-saving techniques created the system of mass production.
 In the 21st century, the United States continues to be one of the world's foremost scientific powers, […]
 
-## SOURCE L43: Renewable energy in the United States (2026-12-05)
+## SOURCE L44: Renewable energy in the United States (2026-12-05)
 According to data from the US Energy Information Administration, renewable energy accounted for 17.8% of total primary energy production and 22.7% of total utility-scale electricity generation in the United States in 2024, up from 8.4% and 21% in 2022.
 Since 2019, wind power has been the largest producer of renewable electricity in the country. In 2025, wind generated about 464 terawatt-hours and utility-scale solar generated about 296 terawatt-hours. Together, these utility-scale sources accounted for 17% of U.S. electricity generation. Including small-scale solar, wind and solar supplied 19% of total net generation. By January 2023, the United States nameplate generating capacity for wind power was 141.3 gigawatts (GW). Texas remained firmly established as the leader in wind power deployment, followed by Iowa and Oklahoma as of the first quarter of 2023.
 The United States is the fourth largest producer of hydroelectricity in the world after China, Canada and Brazil.
@@ -351,11 +364,11 @@ In 2022, utility scale solar contributed 145.6 TWh to the grid, with 142.6 TWh f
 In 2020, 2021, and 2022, EIA estimated that distributed solar generated 41.522 TWh, 49.164 TWh and 58.512 TWh respectively.
 While utility-grade systems have […]
 
-## SOURCE L44: United States: overview
+## SOURCE L45: United States: overview
 [Not a free text: only a hash of each sentence]
 2555e9ab32 09072ea75a 8834dda6ec 32e862e965 9e643cd2b0 8e083fc1af 3b7118c900 09e20f6875 22a35b1b41
 
-## SOURCE L45: Economy of the United States (2026-12-22)
+## SOURCE L46: Economy of the United States (2026-12-28)
 [Federal budget and debt] During FY2017, the federal government spent $3.98trillion on a budget or cash basis, up $128billion or 3.3% vs. FY2016 spending of $3.85trillion. Major categories of FY 2017 spending included: Healthcare such as Medicare and Medicaid ($1,077B or 27% of spending), Social Security ($939B or 24%), non-defense discretionary spending used to run federal Departments and Agencies ($610B or 15%), Defense Department ($590B or 15%), and interest ($263B or 7%).
 During FY2017, the federal government collected approximately $3.32trillion in tax revenue, up $48billion or 1.5% versus FY2016. Primary receipt categories included individual income taxes ($1,587billion or 48% of total receipts), Social Security/Social Insurance taxes ($1,162billion or 35%), and corporate taxes ($297billion or 9%). Other revenue types included excise, estate and gift taxes. FY 2017 revenues were 17.3% of gross domestic product (GDP), versus 17.7% in FY 2016. Tax revenues averaged approximately 17.4% GDP over the 1980–2017 period.
 The federal budget deficit (i.e., expenses greater than revenues) was $665billion in FY2017, versus $585billion in 2016, an increase of $80billion or 14%. The budget deficit was 3.5% GDP in […]

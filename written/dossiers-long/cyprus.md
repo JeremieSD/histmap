@@ -1,9 +1,9 @@
 # Cyprus (cyprus): armed groups and the long term
-Collected on 2026-12-22.
+Collected on 2026-12-30.
 
 # PART 1: ARMED GROUPS
 
-## SOURCE L1: List of ongoing armed conflicts (2026-12-19)
+## SOURCE L1: List of ongoing armed conflicts (2026-12-30)
 The list of armed conflicts that go on now has no conflict on the territory of this country.
 
 ## SOURCE L2: Terrorism in Europe (2026-12-21)
@@ -26,7 +26,7 @@ Workers in occupations that generative AI can change (all four levels of exposur
 ## SOURCE L5: Uppsala Conflict Data Program, by Our World in Data (2026-12-22)
 Deaths in armed conflicts on the territory of the country (fighters and civilians, best estimate): 2025: 0; 2026, first three quarters, provisional: 1.
 
-## SOURCE L6: Demographics of Cyprus (2026-12-14)
+## SOURCE L6: Demographics of Cyprus (2026-12-24)
 The people of Cyprus are broadly divided into two main ethnic communities, Greek Cypriots and Turkish Cypriots, who share many cultural traits but maintain distinct identities based on ethnicity, religion, language, and close ties with Greece and Turkey respectively. Before the dispute started in 1964 the peoples of Cyprus (then 77.1% Greek Cypriots, 18.2% Turkish Cypriots, <5% other communities, primarily Armenians, Maronites, and other Lebanese) were dispersed over the entire island.
 The Turkish invasion of Cyprus in 1974 de facto partitioned the island into two political areas: 99.5% of Greek Cypriots now live in the south part of the Republic of Cyprus while 98.7% of Turkish Cypriots live in northern areas. (99.2% of other nationalities live in the Greek Cypriot areas in the center, west, east and south). Greek and Cypriot dialect are predominantly spoken in the east, west, south and centre, where the majority are Greek Cypriots, and Turkish Cypriot Dialect in the north, where the majority are Turkish Cypriots. English is widely used throughout the island, as a common language.
 The total population of Cyprus as of the end of 2006 was slightly over 1 million, comprising 789,300 in the territory controlled by the government of the Republic of Cyprus and 294,406 in the northern […]
@@ -37,11 +37,11 @@ The demographic character of northern Cyprus changed after the Turkish invasion 
 This ageing trend has implications for the country’s labour supply, pension system, and health-care services.
 [Net migration rate] :Net migration rate: 9.4 migrant(s)/1,000 population
 
-## SOURCE L7: OECD.AI: national AI policies of Cyprus (2026-12-22)
+## SOURCE L7: OECD.AI: national AI policies of Cyprus (2026-12-30)
 [Not a free text: only a hash of each sentence]
 9319bc7226 e2762ea8ae c690b95969 41fd51e028 bb0ea46a44 05b7f305f8
 
-## SOURCE L8: Regulation of artificial intelligence (2026-12-18)
+## SOURCE L8: Regulation of artificial intelligence (2026-12-28)
 [European Union] The EU is one of the largest jurisdictions in the world and plays an active role in the global regulation of digital technology through the GDPR, Digital Services Act, and the Digital Markets Act. For AI in particular, the Artificial intelligence Act was regarded as the most far-reaching regulation of AI worldwide in 2023.
 Most European Union (EU) countries have their own national strategies towards regulating AI, but these are largely convergent. The European Union is guided by a European Strategy on Artificial Intelligence, supported by a High-Level Expert Group on Artificial Intelligence. In April 2019, the European Commission published its Ethics Guidelines for Trustworthy Artificial Intelligence (AI), following this with its Policy and investment recommendations for trustworthy Artificial Intelligence in June 2019. The EU Commission's High Level Expert Group on Artificial Intelligence carries out work on Trustworthy AI, and the commission has issued reports on the Safety and […]
 
@@ -71,7 +71,7 @@ Cyprus is situated in the Eastern Mediterranean and is described as "amongst the
 ## SOURCE L13: Climate change in Europe (2026-10-17)
 Cyprus and Greece have the lowest percentage of enterprises in terms of both investments made and planned investments.
 
-## SOURCE L14: Cyprus (2026-12-20)
+## SOURCE L14: Cyprus (2026-12-27)
 [Climate] Cyprus has a subtropical climate – Mediterranean and semi-arid type (in the north-eastern part of the island) – Köppen climate classifications Csa and BSh, with very mild winters (on the coast) and warm to hot summers. Snow is possible only in the Troodos Mountains in the central part of island. Rain occurs mainly in winter, with summer being generally dry.
 Cyprus has one of the warmest climates in the Mediterranean part of the European Union. The average annual temperature on the coast is around 24 °C during the day and 14 °C at night. Generally, summers last about eight months, beginning in […]
 [Infrastructure] Cyprus is the last EU member fully isolated from energy interconnections and it is expected that it will be connected to European network via the EuroAsia Interconnector, a 2000 MW high-voltage direct current undersea power cable. EuroAsia Interconnector will connect Greek, Cypriot, and Israeli power grids. It is a leading Project of Common Interest of the European Union and also priority Electricity Highway Interconnector Project.

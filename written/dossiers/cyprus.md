@@ -1,7 +1,7 @@
 # Cyprus (cyprus)
-Region: Europe. Collected on 2026-12-22.
+Region: Europe. Collected on 2026-12-30.
 
-## SOURCE 1: Cyprus (revision of 2026-12-20)
+## SOURCE 1: Cyprus (revision of 2026-12-27)
 capital: Nicosia
 government_type: Unitary presidential republic
 leader_title1: President
@@ -25,7 +25,7 @@ Cyprus made a staggering economic recovery in the 2010s, and according to the 20
 === Oil and gas ===
 In recent years significant quantities of offshore natural gas have been discovered […]
 
-## SOURCE 2: 2026 in Cyprus (revision of 2026-12-06)
+## SOURCE 2: 2026 in Cyprus (revision of 2026-12-29)
 [Incumbents]
 * President: Nikos Christodoulides
 * President of the Parliament: Annita Demetriou
@@ -56,6 +56,8 @@ Ongoing: Cyprus dispute
 * 14 November – Cyprus signs the instruments of accession to the Treaty of Amity and Cooperation in Southeast Asia by ASEAN.
 === December ===
 * 6 December – 2026 Northern Cypriot parliamentary election
+* 25 December – The Republican Turkish Party and the Communal Democracy Party agree to form a coalition government in Northern Cyprus led by Sıla Usar İncirli.
+* 29 December – Hundreds gather outside the United States embassy in Nicosia, to protest against the American military strikes on Cuba.
 
 ## SOURCE 3: List of next general elections (revision of 2026-12-22)
 Table row (country | term, last, next legislative election | term, last, next presidential election | fairness | in power now; a "next" date can be the latest legal date):
@@ -93,7 +95,7 @@ Republic of Cyprus
 The House of Representatives (Βουλή των Αντιπροσώπων ; Temsilciler Meclisi) is the national unicameral legislature of the Republic of Cyprus. Members and three observers representing Armenian, Latin, and Maronite Cypriots are elected by proportional representation every five years. 30% of seats are allocated to Turkish Cypriots, but these have been vacant since 1964. The House of Representatives of Cyprus is the only legislature in the European Union within a fully presidential system.
 The logo of the Cypriot Parliament is derived from the mural "Cyprus Eternal" (Cyprus Aeterna), designed by British artist Sigmund Pollizer in 1955 for the Parliament Building.
 
-## SOURCE 5: 2026 Cypriot legislative election (revision of 2026-12-12)
+## SOURCE 5: 2026 Cypriot legislative election (revision of 2026-12-28)
 Parliamentary elections were held in Cyprus on 24 May 2026 to elect 56 of the 80 members of the House of Representatives.
 The election marked little change for the largest parties, despite strong anti-establishment feeling among the electorate and the parties' internal struggles in their respective campaigns ahead of the vote; the centre-right Democratic Rally (DISY) led by Annita Demetriou (who won a plurality of seats) and their main rivals, the Stefanos Stefanou-led communist Progressive Party of Working People (AKEL), both retained the same number of seats and the centrist Democratic Party (DIKO) lost one seat compared to the previous election in 2021.
 The election was marked by the relative success of the far-right National People's Front (ELAM) who became the joint-third largest party. The biggest impacts were on the smaller parties, in particular centrist parties supporting the incumbent president Nikos Christodoulides. The EDEK Socialist Party, Democratic Alignment (DIPA), and the Movement of Ecologists (KOSP) each lost all their seats, and so are no longer represented in the Parliament of Cyprus. They were in turn replaced by new political parties which entered the legislature for the first time; ALMA, who ran on an accountability and anti-corruption platform, and Direct Democracy (ADK), a party founded by a social media personality.
@@ -136,7 +138,7 @@ ideology: Centrism; Greek Cypriot nationalism
 The Democratic Party (Δημοκρατικό Κόμμα (ΔΗΚΟ), Dimokratikó Kómma (DIKO)) is a centrist political party in Cyprus founded in 1976 by Spyros Kyprianou.
 DIKO is variously described as centrist, centre-left or centre-right; internationally, it is a member of the Progressive Alliance, which groups together mainly centre-left parties. Among all Cypriot political parties, DIKO claims to be the most loyal follower of the policies of Archbishop Makarios, the founding father of the Republic of Cyprus.
 
-## SOURCE 12: ELAM (Cyprus) (revision of 2026-12-01)
+## SOURCE 12: ELAM (Cyprus) (revision of 2026-12-28)
 leader: Christos Christou
 founded: 2008
 The National People's Front (Εθνικό Λαϊκό Μέτωπο, ΕΛΑΜ, ELAM) is a Cypriot political party with a far-right ultranationalist, neo-fascist, and neo-Nazi ideology. 2011, it has been approved as a legal political party.
@@ -160,7 +162,11 @@ ideology: Direct democracy
 Direct Democracy Cyprus (Άμεση Δημοκρατία Κύπρου) is a political party in Cyprus established by YouTuber and MEP Fidias Panayiotou.
 Initially declared "Direct Democracy" on 16 October 2025, the party was legally founded on 27 February 2026, under the name "Direct Democracy Cyprus".
 
-## SOURCE 15: World Bank: World Development Indicators and Global Economic Prospects
+## SOURCE 15: Portal:Current events/2026 December 29 (revision of 2026-12-30)
+2026 Northern Cypriot parliamentary election > Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.
+2026 United States attack on Cuba > Hundreds of people gather outside the United States embassy in Nicosia, Cyprus, to protest against the American military strikes on Cuba, condemning the intervention as a violation of the United Nations Charter and of Cuba's sovereignty.
+
+## SOURCE 16: World Bank: World Development Indicators and Global Economic Prospects
 Growth of real GDP in % a year (F = forecast): 2019: 5.9; 2020: -3.2; 2021: 11.4; 2022: 8.9; 2023: 6; 2024: 6.6; 2025: 4.8
 Population 2025: 1370754
 GDP per person 2025: 43880 US dollars
